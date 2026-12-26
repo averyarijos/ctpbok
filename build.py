@@ -7,7 +7,7 @@ Output: dist/ — plain HTML/CSS/JS/JSON deployable to any static host.
 The Word/PDF v1.4 publication remains authoritative; this site is a
 checked derivative with source-page provenance on every entry.
 """
-import base64, hashlib, html, json, re, shutil, sys, zipfile
+import base64, gzip, hashlib, html, json, re, shutil, sys, zipfile
 from pathlib import Path
 from xml.etree import ElementTree as ET
 
@@ -18,7 +18,10 @@ DOCX = ROOT.parent / "ctpbok-reference-edition-v1-4" / "CTPBOK-Reference-Edition
 EDITION = "v1.4"
 COMPANION = "v1.4.1"
 
-corpus = json.loads((DATA / "CTPBOK-Reference-Edition-v1.4.1.json").read_text(encoding="utf-8"))
+_corpus_gz = DATA / "CTPBOK-Reference-Edition-v1.4.1.json.gz.b64"
+corpus = json.loads(gzip.decompress(base64.b64decode(_corpus_gz.read_bytes()))
+                    if _corpus_gz.exists() else
+                    (DATA / "CTPBOK-Reference-Edition-v1.4.1.json").read_bytes())
 domains = {d["id"]: d for d in corpus["domains"]}
 components = {c["id"]: c for c in corpus["components"]}
 operations = {o["id"]: o for o in corpus["operations"]}
@@ -175,7 +178,8 @@ def extract_figures():
     figdir = ROOT / "data" / "derived" / "figures"
     if not DOCX.exists() and cache.exists():
         figs = json.loads(cache.read_text(encoding="utf-8"))
-        encoded = json.loads((ROOT / "data" / "derived" / "figures.b64.json").read_text(encoding="utf-8"))
+        encoded = json.loads("".join(p.read_text(encoding="utf-8") for p in
+                        sorted((ROOT / "data" / "derived").glob("figures.b64.part*"))))
         for f in figs: f["blob"] = base64.b64decode(encoded[f["file"]])
         return figs
     import docx
@@ -203,8 +207,10 @@ def extract_figures():
             ext = Path(part.partname).suffix or ".png"
             figures.append({"id": fid, "title": title, "alt": alt or title,
                             "file": f"figure-{slug(fid)}{ext}", "blob": part.blob})
-    (ROOT / "data" / "derived" / "figures.b64.json").write_text(
-        json.dumps({f["file"]: base64.b64encode(f["blob"]).decode() for f in figures}), encoding="utf-8")
+    _fig_text = json.dumps({f["file"]: base64.b64encode(f["blob"]).decode() for f in figures})
+    for _i in range(0, len(_fig_text), 950000):
+        (ROOT / "data" / "derived" / f"figures.b64.part{_i//950000+1:02d}").write_text(
+            _fig_text[_i:_i+950000], encoding="utf-8")
     cache.write_text(json.dumps([{k: f[k] for k in ("id","title","alt","file")} for f in figures],
                                  ensure_ascii=False, indent=1), encoding="utf-8")
     return figures
@@ -505,8 +511,12 @@ your judgment (§§8.1, 8.8).</p>
     # Data endpoints
     data_files = []
     for src in sorted(DATA.iterdir()):
-        if src.is_file():
+        if src.is_file() and not src.name.endswith(".gz.b64"):
             write(f"data/{COMPANION}/{src.name}", src.read_bytes()); data_files.append(src.name)
+    if _corpus_gz.exists() and "CTPBOK-Reference-Edition-v1.4.1.json" not in data_files:
+        write(f"data/{COMPANION}/CTPBOK-Reference-Edition-v1.4.1.json",
+              gzip.decompress(base64.b64decode(_corpus_gz.read_bytes())))
+        data_files.append("CTPBOK-Reference-Edition-v1.4.1.json")
     write(f"data/{COMPANION}/glossary.json", json.dumps(glossary, ensure_ascii=False, indent=1))
     write(f"data/{COMPANION}/figures.json", json.dumps(
         [{k: f[k] for k in ("id", "title", "alt", "file")} for f in figures], ensure_ascii=False, indent=1))
