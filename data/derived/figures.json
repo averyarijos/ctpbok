@@ -1,0 +1,398 @@
+[
+ {
+  "id": "I.1",
+  "title": "The scope of the claim determines which records the reviewer needs. A count of completed visits leaves canceled bookings out of view.",
+  "alt": "Question. Did access improve for everyone? Evidence. Compare original bookings with completed visits. Judgment. Report whose access changed and who was left out.",
+  "file": "figure-i-1.png"
+ },
+ {
+  "id": "I.2",
+  "title": "A shared definition lets teams compare their reasoning even when they assign different costs to a missed visit.",
+  "alt": "Shared vocabulary. Teams use the same definition of a cancellation. Local judgment. Each team explains how it weighs a missed visit. Separate test. Did using the guide help reviewers catch errors?",
+  "file": "figure-i-2.png"
+ },
+ {
+  "id": "0.1",
+  "title": "Choose the question that could change your decision. Switch operations if a different obstacle becomes decisive (§8.1).",
+  "alt": "Unclear question. Clarify the disputed term in §2.2. Doubtful evidence. Trace the claim to its original record in §6.1. Limited options. Explore other ways to meet the need in §5.1. Pending decision. State what would justify action in §7.1.",
+  "file": "figure-0-1.png"
+ },
+ {
+  "id": "0.2",
+  "title": "The timing rule changes the question. The team must investigate callers who never reached an agent before it can judge access.",
+  "alt": "Frame. Did shorter waits improve access? Investigate. The timer starts after a caller gets through. Reconsider. Who gave up before the timer started? Check again. Compare call attempts with answered calls.",
+  "file": "figure-0-2.png"
+ },
+ {
+  "id": "0.3",
+  "title": "Both totals equal 44 when a cancellation counts as 2.6 late visits. Below that weight the trial reduces burden. Above it the trial increases burden (§6.6).",
+  "alt": "Before the trial, burden equals 18 plus 10 times the cancellation weight. During the trial it equals 5 plus 15 times that weight. Both equal 44 at a weight of 2.6.",
+  "file": "figure-0-3.png"
+ },
+ {
+  "id": "0.4",
+  "title": "Use the explanation to orient yourself, then consult the analytical definition when the scope of an operation is in doubt.",
+  "alt": "Meaning. Read the definition and its explanation. Application. Start with the inputs and follow the procedure. Quality. Compare your result with the output criteria. Decision. Use the review questions to decide when to stop.",
+  "file": "figure-0-4.png"
+ },
+ {
+  "id": "0.5",
+  "title": "The section number connects the figure to the full discussion. The caption explains how to interpret the example.",
+  "alt": "Section numbers. Use §6.1 to find the discussion of evidence. Row labels. Read across a row to connect a term to its use. Captions. Check the conclusion and its limits below the figure.",
+  "file": "figure-0-5.png"
+ },
+ {
+  "id": "0.6",
+  "title": "Interviews can reveal reasons for leaving. Estimating how widespread those reasons are requires evidence about the broader group of former members.",
+  "alt": "Method selection. Choose interviews to explore why people left. Method in use. Ask former members to describe their last month. Reassessment. Use exit records to test how common each reason was.",
+  "file": "figure-0-6.png"
+ },
+ {
+  "id": "0.7",
+  "title": "A single service decision can raise questions in all eight domains. Start with the question most likely to affect your choice.",
+  "alt": "Foundations and scope. What counts as a completed repair?   §§1–2 Analysis and critique. How can closing a ticket hide a delay?   §§3–4 Options and judgment. Which alternatives reduce repeat visits?   §§5–6 Action and review. What would justify expanding the trial?   §§7–8",
+  "file": "figure-0-7.png"
+ },
+ {
+  "id": "0.8",
+  "title": "The eight domains contain 64 components and 143 operations. The counts describe the organization of the manual and do not prescribe how much effort to spend in each domain.",
+  "alt": "Foundations has 8 components and 18 operations. Constitution of inquiry has 8 components and 18 operations. Analysis of actuality has 10 components and 21 operations. Critical interrogation has 7 components and 15 operations. Analysis of possibility has 7 components and 15 operations. Evaluation and intellectual judgment has 10 components and 23 operations. Practical and transformative thinking has 5 components and 11 operations. Meta-methodological integration has 9 components and 22 operations. ",
+  "file": "figure-0-8.png"
+ },
+ {
+  "id": "1.0",
+  "title": "Choose the component closest to your question. The count beside each title shows how many operations you can consult in that section.",
+  "alt": "1.1. Ontological orientation 1.2. Epistemic fallibilism and realism 1.3. Material grounding 1.4. Pluralism and non-monism 1.5. Normative transparency 1.6. Technical rationality and intellectual autonomy 1.7. Epistemic warrant 1.8. The knowing subject",
+  "file": "figure-1-0.png"
+ },
+ {
+  "id": "1.1",
+  "title": "When recognition ends, the document and the right it once conferred follow different paths. Identify whose recognition sustains each right (§1.1.1).",
+  "alt": "Physical object. The paper remains when a permit expires. Institutional status. The permit no longer authorizes entry. Practical test. Who can renew it, and whose acceptance matters?",
+  "file": "figure-1-1.png"
+ },
+ {
+  "id": "1.2",
+  "title": "A count of machines overstates capacity when trained operators are scarce. Include the work that keeps both staff and equipment available (§1.3).",
+  "alt": "Available resource. The clinic owns two testing machines. Usable capacity. One technician can operate only one at a time. Renewal. Training and maintenance protect future capacity.",
+  "file": "figure-1-2.png"
+ },
+ {
+  "id": "1.3",
+  "title": "The timetable and the rider’s account can both be accurate. Checking actual connections reveals what each account explains (§1.4).",
+  "alt": "Accounts. Staff cite delays. Riders describe missed transfers. Discriminating test. Compare arrival times with actual connections. Bounded finding. The route ran on time but missed the last train.",
+  "file": "figure-1-3.png"
+ },
+ {
+  "id": "1.4",
+  "title": "The log records answered calls. A claim about all attempts requires evidence that calls outside opening hours were captured too (§1.7).",
+  "alt": "Event and access. A resident calls while the service line is closed. Record. The call log captures only answered calls. Inference. An empty log cannot establish that nobody called.",
+  "file": "figure-1-4.png"
+ },
+ {
+  "id": "2.0",
+  "title": "Choose the component closest to your question. The count beside each title shows how many operations you can consult in that section.",
+  "alt": "2.1. Problematization 2.2. Conceptual analysis 2.3. Boundary determination 2.4. Abstraction and analytical levels 2.5. Standpoint and interpretive inquiry 2.6. Question classification and analytical purpose 2.7. Construction and transfer of abstractions 2.8. Representation and modeling",
+  "file": "figure-2-0.png"
+ },
+ {
+  "id": "2.1",
+  "title": "The longer queue establishes a reason to investigate. Finding where cases accumulate helps the team decide whether hiring another reviewer would help (§2.1).",
+  "alt": "Observation. The queue doubled in a month. Expectation. Residents expect a reply within two days. Proposed remedy. The manager wants to hire another reviewer. Open question. Where does work accumulate, and why?",
+  "file": "figure-2-1.png"
+ },
+ {
+  "id": "2.2",
+  "title": "Including applicants reverses the conclusion about time saved. State whose time the comparison covers before reporting a gain (§2.3).",
+  "alt": "Team boundary. Automated intake saves staff ten minutes per case. Household boundary. Applicants spend fifteen extra minutes entering data. Combined view. The change adds five minutes of total work per case.",
+  "file": "figure-2-2.png"
+ },
+ {
+  "id": "2.3",
+  "title": "The shared specialist connects decisions made by separate teams to a system-wide delay. Identify that connection before moving between levels (§2.4).",
+  "alt": "Individual. Each team sends urgent cases to a specialist. Interaction. Several teams depend on the same specialist. System. Simultaneous referrals produce a bottleneck.",
+  "file": "figure-2-3.png"
+ },
+ {
+  "id": "2.4",
+  "title": "A model can follow its specification exactly and still miss a part of the experience that matters to users (§2.8).",
+  "alt": "Verification. Does the clock follow the specified start rule? Validation. Does that start rule capture the wait users face? Consequence. A correct calculation can omit the queue outside.",
+  "file": "figure-2-4.png"
+ },
+ {
+  "id": "3.0",
+  "title": "Choose the component closest to your question. The count beside each title shows how many operations you can consult in that section.",
+  "alt": "3.1. Structural thinking 3.2. Functional thinking 3.3. Technical and mechanism-oriented thinking 3.4. Material thinking 3.5. Relational and systemic thinking 3.6. Causal thinking 3.7. Processual and temporal thinking 3.8. Historical and contextual thinking 3.9. Agent, institutional, and interpretive thinking 3.10. Meaning, experience and aesthetic judgment",
+  "file": "figure-3-0.png"
+ },
+ {
+  "id": "3.1",
+  "title": "Knowing who approves a payment tells us where authority sits. Explaining how the reviewer detects duplicates requires a closer look at the work (§§3.1–3.3).",
+  "alt": "Structure. Only supervisors can release payments. Function. A second review can catch duplicate claims. Mechanism. The reviewer matches invoice IDs before release.",
+  "file": "figure-3-1.png"
+ },
+ {
+  "id": "3.2",
+  "title": "A second keyholder reduces dependence on the caretaker only if that person can authorize entry at the required time (§3.5).",
+  "alt": "Recipient. The repair crew needs access by 9 a.m. Provider. The caretaker holds the only key. Interruption. A late handover delays every later visit. Alternative. A second authorized keyholder can restore access.",
+  "file": "figure-3-2.png"
+ },
+ {
+  "id": "3.3",
+  "title": "A shorter queue fits both accounts. Counts of arrivals and abandoned applications help distinguish them (§3.6).",
+  "alt": "Account A. Additional staff handled more cases per hour. Account B. A new form discouraged people from applying. Test. Compare arrivals, completions and abandoned forms.",
+  "file": "figure-3-3.png"
+ },
+ {
+  "id": "3.4",
+  "title": "The apparent gain depends on when the review ends. Follow maintenance deferrals long enough to observe their effect on downtime (§3.7).",
+  "alt": "This week. Deferring maintenance frees a technician for repairs. Next month. Repeated deferrals leave more equipment offline. Later review. Count downtime as well as hours initially saved.",
+  "file": "figure-3-4.png"
+ },
+ {
+  "id": "3.5",
+  "title": "Several meanings fit the same silence. Compare participants’ accounts with the sequence of events before attributing agreement (§3.10).",
+  "alt": "Description. Nobody spoke after the chair announced the vote. Context. Earlier speakers had been interrupted. Interpretation. Ask participants what silence meant before inferring consent.",
+  "file": "figure-3-5.png"
+ },
+ {
+  "id": "4.0",
+  "title": "Choose the component closest to your question. The count beside each title shows how many operations you can consult in that section.",
+  "alt": "4.1. Assumption analysis 4.2. Constitutive and parametric critique 4.3. Contradiction, constraint, and failure analysis 4.4. Power and dependency critique 4.5. Ideological and normative critique 4.6. Epistemological critique and adversarial testing 4.7. Formation and revision of objectives",
+  "file": "figure-4-0.png"
+ },
+ {
+  "id": "4.1",
+  "title": "If reporting became harder, the drop in complaints offers weaker support for a claim of better service (§4.1).",
+  "alt": "Conclusion. Fewer complaints suggest better service. Hidden premise. People can still report problems as easily as before. Challenge. Check whether the office reduced its opening hours.",
+  "file": "figure-4-1.png"
+ },
+ {
+  "id": "4.2",
+  "title": "Changing the deadline changes a parameter. Changing the event that stops the clock alters what the target rewards (§4.2).",
+  "alt": "Parameter. Shorten the target response time from five days to three. Constitutive rule. Count resolution instead of the first reply. Implication. The second change redefines successful service.",
+  "file": "figure-4-2.png"
+ },
+ {
+  "id": "4.3",
+  "title": "The time needed to qualify a substitute gives the current supplier leverage when the contract comes up for renewal (§4.4).",
+  "alt": "High dependence. A single supplier holds the required certification. Few alternatives. Qualifying another supplier takes six months. Leverage. The supplier can demand new terms during renewal.",
+  "file": "figure-4-3.png"
+ },
+ {
+  "id": "4.4",
+  "title": "Compare the date the ticket closed with the date the household regained heat. A gap reveals where the target can diverge from the need (§4.7).",
+  "alt": "Need. Residents need safe, usable housing. Objective. Restore essential services promptly. Indicator. Track the time until heating actually works. Distortion risk. Closing a ticket early can improve the recorded time.",
+  "file": "figure-4-4.png"
+ },
+ {
+  "id": "5.0",
+  "title": "Choose the component closest to your question. The count beside each title shows how many operations you can consult in that section.",
+  "alt": "5.1. Possibilistic thinking 5.2. Counterfactual thinking 5.3. Parametric and configurational thinking 5.4. Functional equivalence and substitution 5.5. Architectural and design thinking 5.6. Modal differentiation and possibility frontier 5.7. Discovery and intellectual creativity",
+  "file": "figure-5-0.png"
+ },
+ {
+  "id": "5.1",
+  "title": "Separating functions makes new combinations visible. Test the responsibilities at each handoff before treating a design as workable (§5.1).",
+  "alt": "Separate. Distinguish booking, job assignment and appeals. Recombine. Let residents book and crews assign daily work. Check the fit. Who handles an appeal when a crew changes a booking?",
+  "file": "figure-5-1.png"
+ },
+ {
+  "id": "5.2",
+  "title": "The other district provides a useful comparison only if its earlier trajectory and exposure to other changes make it credible (§5.2).",
+  "alt": "Branch point. One district extended opening hours in June. Alternative. Estimate June demand under the previous hours. Check. Compare prior trends and other changes in both districts.",
+  "file": "figure-5-2.png"
+ },
+ {
+  "id": "5.3",
+  "title": "Identify the specific obstacle. A design can be technically possible even when the team lacks a credible path to implement or maintain it (§5.6).",
+  "alt": "Logical and technical. Is the proposal coherent, and could it work in principle? Material and historical. Can we obtain the inputs and reach the new arrangement? Long-term viability. Can we renew the resources that keep it working? Desirability. Who values the outcome and accepts the costs?",
+  "file": "figure-5-3.png"
+ },
+ {
+  "id": "5.4",
+  "title": "Each question generates a candidate for investigation. Test the candidate against the conditions that made the original example work (§5.7).",
+  "alt": "Surprise. Why did one small team avoid the shared backlog? Analogy. Could a clinic’s standby list work for repairs? Reframing. Could we prevent repeat visits instead of adding slots?",
+  "file": "figure-5-4.png"
+ },
+ {
+  "id": "6.0",
+  "title": "Choose the component closest to your question. The count beside each title shows how many operations you can consult in that section.",
+  "alt": "6.1. Evidential and epistemic judgment 6.2. Comparative and contextual judgment 6.3. Normative reasoning and objective constitution 6.4. Objective plurality and multi-agent judgment 6.5. Feasibility, viability, and robustness reasoning 6.6. Trade-off and opportunity reasoning 6.7. Distributional and consequence analysis 6.8. Epistemic adjudication 6.9. Uncertainty, ignorance and adaptive judgment 6.10. Meta-ethics of evaluation",
+  "file": "figure-6-0.png"
+ },
+ {
+  "id": "6.1",
+  "title": "Three reports based on one register repeat its omissions. A survey and an audit add independent support only to the extent that they can reveal errors the register misses (§§6.1.1–6.1.2).",
+  "alt": "Three reports draw on one register. In the second case, a log, survey and audit each inform a report. Check whether the collection methods share sources of error.",
+  "file": "figure-6-1.png"
+ },
+ {
+  "id": "6.2",
+  "title": "Compare both completed visits and original bookings. The gap between the rates shows how the choice of denominator affects the finding (§6.3).",
+  "alt": "End. Households receive repairs when promised. Indicator. The share of completed visits that start on time rises. Limit. Canceled appointments disappear from this measure.",
+  "file": "figure-6-2.png"
+ },
+ {
+  "id": "6.3",
+  "title": "Before reporting a net saving, account for the work that residents and helpers now perform outside the service (§6.7).",
+  "alt": "Dispatchers. Fewer manual calls free time for scheduling. Residents. People without internet access need help booking. Support workers. Unpaid helpers take on the missing work.",
+  "file": "figure-6-3.png"
+ },
+ {
+  "id": "6.4",
+  "title": "The records establish a change in reported complaints. Evidence about access to reporting would help distinguish the explanations (§6.8).",
+  "alt": "Shared fact. Recorded complaints fell after the change. Rival readings. Service improved, or reporting became harder. Judgment. Only the fall in recorded complaints is established.",
+  "file": "figure-6-4.png"
+ },
+ {
+  "id": "6.5",
+  "title": "Collect more data when a specific gap can be filled. Where outcomes remain variable, preserve room to adapt (§6.9).",
+  "alt": "Variable demand. Plan for a range of daily arrivals. Missing information. Sample the cases excluded from the register. Disputed model. Test the decision under competing accounts. Unexpected events. Keep a reserve and give staff authority to pause.",
+  "file": "figure-6-5.png"
+ },
+ {
+  "id": "7.0",
+  "title": "Choose the component closest to your question. The count beside each title shows how many operations you can consult in that section.",
+  "alt": "7.1. Practical judgment and intervention 7.2. Capability and enabling-condition analysis 7.3. Strategic and transition thinking 7.4. Experimental, adaptive, and reproductive thinking 7.5. Experimental design and iterative learning",
+  "file": "figure-7-0.png"
+ },
+ {
+  "id": "7.1",
+  "title": "A decision to wait also affects residents. Include those consequences when deciding how much evidence to require before acting (§7.1).",
+  "alt": "Reversible step. Try a new reminder with one consenting group. Lasting change. Check exclusion risks before closing a phone line. Cost of delay. Track missed repairs while further evidence arrives.",
+  "file": "figure-7-1.png"
+ },
+ {
+  "id": "7.2",
+  "title": "A field test can reveal missing permissions that an inventory of equipment would overlook (§7.2).",
+  "alt": "Resource. A team receives mobile diagnostic kits. Missing condition. Staff lack permission to access the necessary records. Capability test. Can a trained worker complete a case on site?",
+  "file": "figure-7-2.png"
+ },
+ {
+  "id": "7.3",
+  "title": "Working from both dates exposes a gap in the transition plan while there is still time to adjust training or launch (§7.3).",
+  "alt": "Work backward. A July launch requires trained staff by June. Work forward. The first available training ends in August. Resolve the gap. Arrange earlier training or revise the launch date.",
+  "file": "figure-7-3.png"
+ },
+ {
+  "id": "7.4",
+  "title": "A successful local pilot demonstrates delivery under the tested conditions. Attributing its results to a particular change requires a credible comparison (§7.5).",
+  "alt": "Prototype. Can a user complete the proposed form? Simulation. How would a surge affect the modeled queue? Pilot. Can staff deliver the service under local conditions? Causal test. Did the change itself produce the observed effect?",
+  "file": "figure-7-4.png"
+ },
+ {
+  "id": "8.0",
+  "title": "Choose the component closest to your question. The count beside each title shows how many operations you can consult in that section.",
+  "alt": "8.1. Selection of intellectual operations 8.2. Integration across levels and perspectives 8.3. Resolution of methodological conflict 8.4. Synthesis and provisional closure 8.5. Reflexivity and meta-methodological revision 8.6. Intersubjective and collective inquiry 8.7. Methodological interoperability 8.8. Methodological economy and closure 8.9. Methodological validation",
+  "file": "figure-8-0.png"
+ },
+ {
+  "id": "8.1",
+  "title": "Choose the operation whose answer could change the decision. An unresolved definition may need attention before a causal test can help (§8.1).",
+  "alt": "Definition. What counts as a late visit?   §2.2 Source. Which bookings entered the rate?   §6.1 Cause. Did earlier notices change attendance?   §3.6 Decision. Should the team expand the trial?   §7.1",
+  "file": "figure-8-1.png"
+ },
+ {
+  "id": "8.2",
+  "title": "Both reports can be accurate because the form changes where the work takes place. Retain the scope of each finding when combining them (§8.2).",
+  "alt": "Office records. Average handling time fell. Resident accounts. Applicants spent longer preparing documents. Connection. The new form moved work to the applicant.",
+  "file": "figure-8-2.png"
+ },
+ {
+  "id": "8.3",
+  "title": "Establish where the accounts diverge before seeking more evidence. A dispute over priorities can persist after the facts are agreed (§8.3).",
+  "alt": "Fact or meaning. Check the records and agree on what “late” means. Cause. Find a result the rival explanations predict differently. Scope or timing. Compare the same groups over the same period. Value. Explain whose priorities govern the decision.",
+  "file": "figure-8-3.png"
+ },
+ {
+  "id": "8.4",
+  "title": "A team can close the question of recorded punctuality while assigning responsibility for investigating cancellations (§8.4).",
+  "alt": "Finding. The new schedule improved recorded punctuality. Open question. We do not know why cancellations rose. Review trigger. Reassess when follow-up interviews are available.",
+  "file": "figure-8-4.png"
+ },
+ {
+  "id": "8.5",
+  "title": "The quality of a reference and its effect on user performance are separate questions. Specify which one the comparison addresses (§§8.9, 9.11).",
+  "alt": "Reference quality. Can readers locate and distinguish the operations? Performance claim. Do users catch more errors with this guide? Comparison. Give both groups equivalent cases and equal time.",
+  "file": "figure-8-5.png"
+ },
+ {
+  "id": "9.1",
+  "title": "Two housing cooperatives can share an ownership label while allocating debt, authority and access differently (§9.1).",
+  "alt": "Land and finance. Who holds title and who carries the debt? Management. Who schedules repairs and approves spending? Access and exit. Who can join, leave or recover an investment?",
+  "file": "figure-9-1.png"
+ },
+ {
+  "id": "9.2",
+  "title": "The inquiry changes direction as each answer reveals a new question. Record why the next operation became relevant (§8.1).",
+  "alt": "Measurement. Check which appointments count in the rate.   §2.4 Evaluation. Ask how much a cancellation matters.   §6.6 Explanation. Test whether the scheduling change caused the gain.   §3.6",
+  "file": "figure-9-2.png"
+ },
+ {
+  "id": "9.3",
+  "title": "The comparison concerns a package of changes. A decision about permanent scheduling authority requires more specific evidence (§9.5).",
+  "alt": "Trial package. Notice, reassignment and authority changed together. Supported finding. Punctuality rose during the trial. Further test. Vary authority while holding the other changes stable.",
+  "file": "figure-9-3.png"
+ },
+ {
+  "id": "9.4",
+  "title": "Identify what still divides the participants. The most useful next step depends on whether they disagree about meaning, evidence or priorities.",
+  "alt": "Same word, two senses. Compare borderline cases.   §2.2 Same data, two stories. Seek a discriminating observation.   §6.8 Same facts, two choices. Examine priorities and trade-offs.   §6.6",
+  "file": "figure-9-4.png"
+ },
+ {
+  "id": "9.5",
+  "title": "The denominator supports the comparison of punctuality. The remaining objection concerns how residents value a cancellation relative to a delay.",
+  "alt": "Claim and grounds. More bookings were on time, rising from 72 to 80. Warrant. Both periods began with 100 bookings. Qualification. The finding covers these two periods. Challenge. More cancellations may outweigh the punctuality gain.",
+  "file": "figure-9-5.png"
+ },
+ {
+  "id": "9.6",
+  "title": "An initial comparison can reveal problems worth investigating. More reviewers and cases are needed to separate the effect of the guide from individual differences (§9.11).",
+  "alt": "Hold constant. Give two reviewers the same new case and time limit. Vary. Give one the concise text and one the full guide. Compare. Score missed errors, reasons given and time used. Limit. Repeat with more reviewers before generalizing.",
+  "file": "figure-9-6.png"
+ },
+ {
+  "id": "10.1",
+  "title": "The output should identify exactly which bookings the rate describes so another reader can reproduce the comparison.",
+  "alt": "Input. Gather the original booking register. Technique. Check which appointments enter the denominator. Process. Compare all bookings with completed visits. Output. State which population each rate describes.",
+  "file": "figure-10-1.png"
+ },
+ {
+  "id": "10.2",
+  "title": "A district-level count cannot establish regional demand without evidence about reporting and conditions elsewhere (§8.7).",
+  "alt": "Available result. Recorded requests fell in one district. Proposed use. Cut repair capacity across the entire region. Missing support. Check unmet need and conditions in other districts.",
+  "file": "figure-10-2.png"
+ },
+ {
+  "id": "10.5",
+  "title": "Appendix B links each component to its table. Use the table for a concise procedure and the working form when someone needs a record.",
+  "alt": "Component. Open §6.1 to assess the support for a claim. Quick reference. Use Table 10.6.1 to trace the evidence. Working form. Use the evidence record in §10.10 to share the result.",
+  "file": "figure-10-5.png"
+ },
+ {
+  "id": "10.3",
+  "title": "Choose a form according to what another person must inspect, reproduce or act on. The six editable worksheets appear in §10.10.",
+  "alt": "Claims and reliance. Use the evidence record or dependency register. Options and choice. Use the design matrix or decision record. Testing and review. Use the trial plan or synthesis and closure note.",
+  "file": "figure-10-3.png"
+ },
+ {
+  "id": "10.6",
+  "title": "A useful record preserves the reasons for a decision and identifies what would justify reconsidering it (§§8.4, 10.10).",
+  "alt": "Create. Name the claim, its source and the person responsible. Review. Record objections and the changes they prompted. Close. Specify who can reopen the record and on what grounds.",
+  "file": "figure-10-6.png"
+ },
+ {
+  "id": "10.4",
+  "title": "The worked sequence in §10.11 shows how the team can resolve the measurement question while keeping the question of authority open.",
+  "alt": "Steps 1 and 2. Recover the measure and check the indicator. Steps 3 and 4. Identify the value judgment and seek missing evidence. Steps 5 and 6. Test the causal claim and state what remains open.",
+  "file": "figure-10-4.png"
+ },
+ {
+  "id": "C.1",
+  "title": "Version 1.4 retains the eight domains, 64 components and 143 operations. The DOI in the history below identifies version 1.1.",
+  "alt": "Version 1.1. First open publication of the reference. Version 1.2. Analytical definitions for components and operations. Version 1.3. Figures, captions and guidance on evaluation. Version 1.4. Revised figures, practical questions and a linked glossary.",
+  "file": "figure-c-1.png"
+ }
+]

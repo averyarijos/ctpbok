@@ -1,0 +1,1853 @@
+[
+ {
+  "term": "Abstraction",
+  "slug": "abstraction",
+  "letter": "A",
+  "definition": "An abstraction retains features relevant to a purpose while omitting others. Its transfer to another case depends on whether the omitted features matter there.",
+  "section_id": "2.7",
+  "section_name": "Construction and transfer of abstractions",
+  "see_also": [
+   "Model"
+  ]
+ },
+ {
+  "term": "Access",
+  "slug": "access",
+  "letter": "A",
+  "definition": "The opportunity to observe an event, use a service or enter a record. An access barrier can make an affected group disappear from the evidence.",
+  "section_id": "6.1",
+  "section_name": "Evidential and epistemic judgment",
+  "see_also": [
+   "Evidence"
+  ]
+ },
+ {
+  "term": "Accumulation",
+  "slug": "accumulation",
+  "letter": "A",
+  "definition": "The buildup of a quantity over time as additions exceed removals. A queue grows whenever arrivals consistently exceed completions.",
+  "section_id": "3.7",
+  "section_name": "Processual and temporal thinking",
+  "see_also": [
+   "Temporal sequence"
+  ]
+ },
+ {
+  "term": "Adaptation",
+  "slug": "adaptation",
+  "letter": "A",
+  "definition": "Adaptation is the revision of an arrangement in response to experience or changing conditions. A useful review identifies what must remain stable during the change.",
+  "section_id": "7.4",
+  "section_name": "Experimental, adaptive, and reproductive thinking",
+  "see_also": [
+   "Temporal sequence"
+  ]
+ },
+ {
+  "term": "Adjudication",
+  "slug": "adjudication",
+  "letter": "A",
+  "definition": "Adjudication compares competing claims against relevant reasons and evidence. A judgment can resolve part of a disagreement while identifying what remains unsettled.",
+  "section_id": "6.8",
+  "section_name": "Epistemic adjudication",
+  "see_also": [
+   "Methodological conflict"
+  ]
+ },
+ {
+  "term": "Admissibility",
+  "slug": "admissibility",
+  "letter": "A",
+  "definition": "The conditions a contribution must meet to deserve consideration. Admitting an account leaves its credibility and weight open for assessment.",
+  "section_id": "1.4",
+  "section_name": "Pluralism and non-monism",
+  "see_also": [
+   "Pluralism"
+  ]
+ },
+ {
+  "term": "Adversarial testing",
+  "slug": "adversarial-testing",
+  "letter": "A",
+  "definition": "Adversarial testing develops a serious challenge to a preferred account and seeks evidence that could expose its weaknesses.",
+  "section_id": "4.6",
+  "section_name": "Epistemological critique and adversarial testing",
+  "see_also": [
+   "Adjudication"
+  ]
+ },
+ {
+  "term": "Agency",
+  "slug": "agency",
+  "letter": "A",
+  "definition": "Agency is the capacity to act within particular conditions. A formal right to refuse an assignment may offer little practical choice when refusal threatens a livelihood.",
+  "section_id": "3.9",
+  "section_name": "Agent, institutional, and interpretive thinking",
+  "see_also": [
+   "Power"
+  ]
+ },
+ {
+  "term": "Aggregation",
+  "slug": "aggregation",
+  "letter": "A",
+  "definition": "Combining observations into a summary. An overall rate can change when the mix of groups changes, even if every group’s rate stays constant.",
+  "section_id": "2.4",
+  "section_name": "Abstraction and analytical levels",
+  "see_also": [
+   "Level of analysis"
+  ]
+ },
+ {
+  "term": "Alternative",
+  "slug": "alternative",
+  "letter": "A",
+  "definition": "A distinct course of action or arrangement against which to compare a proposal. Include continuation of current practice when that remains possible.",
+  "section_id": "5.1",
+  "section_name": "Possibilistic thinking",
+  "see_also": [
+   "Possibility space"
+  ]
+ },
+ {
+  "term": "Analogy",
+  "slug": "analogy",
+  "letter": "A",
+  "definition": "A comparison that transfers a relationship from a familiar case to a new one. Check whether the conditions that make the relationship work also transfer.",
+  "section_id": "5.7",
+  "section_name": "Discovery and intellectual creativity",
+  "see_also": [
+   "Discovery"
+  ]
+ },
+ {
+  "term": "Analytical definition",
+  "slug": "analytical-definition",
+  "letter": "A",
+  "definition": "A statement identifying the scope and distinguishing features of a concept. In this manual it establishes what a component or operation covers.",
+  "section_id": "2.2",
+  "section_name": "Conceptual analysis",
+  "see_also": [
+   "Conceptual analysis"
+  ]
+ },
+ {
+  "term": "Analytical purpose",
+  "slug": "analytical-purpose",
+  "letter": "A",
+  "definition": "The analytical purpose identifies what the answer must accomplish. Describing a change, explaining it and deciding whether to repeat it require different kinds of support.",
+  "section_id": "2.6",
+  "section_name": "Question classification and analytical purpose",
+  "see_also": [
+   "Method selection"
+  ]
+ },
+ {
+  "term": "Anomaly",
+  "slug": "anomaly",
+  "letter": "A",
+  "definition": "An observation that conflicts with an expectation. Check the record before treating the discrepancy as grounds to revise an explanation.",
+  "section_id": "5.7",
+  "section_name": "Discovery and intellectual creativity",
+  "see_also": [
+   "Discovery"
+  ]
+ },
+ {
+  "term": "Architecture",
+  "slug": "architecture",
+  "letter": "A",
+  "definition": "Architecture describes how the parts of a design fit together, where decisions occur and how information or resources pass between parts.",
+  "section_id": "5.5",
+  "section_name": "Architectural and design thinking",
+  "see_also": [
+   "Structure"
+  ]
+ },
+ {
+  "term": "Assumption",
+  "slug": "assumption",
+  "letter": "A",
+  "definition": "An assumption is a proposition an argument takes for granted. Making it explicit lets a reader test whether the conclusion survives a plausible alternative.",
+  "section_id": "4.1",
+  "section_name": "Assumption analysis",
+  "see_also": [
+   "Warrant"
+  ]
+ },
+ {
+  "term": "Authority",
+  "slug": "authority",
+  "letter": "A",
+  "definition": "The recognized right to make or enforce a decision within a particular scope. People may hold authority while lacking the resources to exercise it.",
+  "section_id": "4.4",
+  "section_name": "Power and dependency critique",
+  "see_also": [
+   "Power",
+   "Legitimacy"
+  ]
+ },
+ {
+  "term": "Baseline",
+  "slug": "baseline",
+  "letter": "B",
+  "definition": "The reference condition used to assess change. A historical baseline may need adjustment when circumstances have changed independently of the intervention.",
+  "section_id": "6.2",
+  "section_name": "Comparative and contextual judgment",
+  "see_also": [
+   "Comparability"
+  ]
+ },
+ {
+  "term": "Bias",
+  "slug": "bias",
+  "letter": "B",
+  "definition": "A systematic tendency for a procedure to produce a distorted result. A larger sample cannot by itself repair a selection rule that excludes a relevant group.",
+  "section_id": "6.1",
+  "section_name": "Evidential and epistemic judgment",
+  "see_also": [
+   "Selection",
+   "Representativeness"
+  ]
+ },
+ {
+  "term": "Bottleneck",
+  "slug": "bottleneck",
+  "letter": "B",
+  "definition": "The point that limits the rate at which work passes through a system. Adding capacity elsewhere may only increase the queue at that point.",
+  "section_id": "3.5",
+  "section_name": "Relational and systemic thinking",
+  "see_also": [
+   "Dependency"
+  ]
+ },
+ {
+  "term": "Boundary",
+  "slug": "boundary",
+  "letter": "B",
+  "definition": "A boundary sets the people, processes, places and time periods an inquiry includes. Changing it can reveal that a local improvement transfers work elsewhere.",
+  "section_id": "2.3",
+  "section_name": "Boundary determination",
+  "see_also": [
+   "Distributional analysis"
+  ]
+ },
+ {
+  "term": "Break-even value",
+  "slug": "break-even-value",
+  "letter": "B",
+  "definition": "The value of an uncertain quantity or weight at which two options have equal scores. Values on either side may favor different choices.",
+  "section_id": "6.6",
+  "section_name": "Trade-off and opportunity reasoning",
+  "see_also": [
+   "Trade-off",
+   "Opportunity cost"
+  ]
+ },
+ {
+  "term": "Capability",
+  "slug": "capability",
+  "letter": "C",
+  "definition": "Capability is the effective ability to perform an activity under specified conditions. Equipment contributes only when people can access, operate and maintain it.",
+  "section_id": "7.2",
+  "section_name": "Capability and enabling-condition analysis",
+  "see_also": [
+   "Material grounding"
+  ]
+ },
+ {
+  "term": "Capacity",
+  "slug": "capacity",
+  "letter": "C",
+  "definition": "The amount of work a person or system can perform over a specified period under stated conditions.",
+  "section_id": "7.2",
+  "section_name": "Capability and enabling-condition analysis",
+  "see_also": [
+   "Capability"
+  ]
+ },
+ {
+  "term": "Causal attribution",
+  "slug": "causal-attribution",
+  "letter": "C",
+  "definition": "A judgment about how much of an observed change arose from a particular factor. It requires a credible account of what would otherwise have happened.",
+  "section_id": "3.6",
+  "section_name": "Causal thinking",
+  "see_also": [
+   "Causation"
+  ]
+ },
+ {
+  "term": "Causation",
+  "slug": "causation",
+  "letter": "C",
+  "definition": "A causal claim says that changing a factor would make a difference to an outcome under specified conditions. A credible account explains why the difference arises.",
+  "section_id": "3.6",
+  "section_name": "Causal thinking",
+  "see_also": [
+   "Mechanism",
+   "Counterfactual"
+  ]
+ },
+ {
+  "term": "Claim",
+  "slug": "claim",
+  "letter": "C",
+  "definition": "An assertion that someone might rely on. A precise claim identifies the subject, the asserted relationship and the conditions under which it holds.",
+  "section_id": "1.7",
+  "section_name": "Epistemic warrant",
+  "see_also": [
+   "Observation",
+   "Inference"
+  ]
+ },
+ {
+  "term": "Closure",
+  "slug": "closure",
+  "letter": "C",
+  "definition": "A decision to stop inquiry for a particular purpose. State what has been settled, what remains open and who can request further review.",
+  "section_id": "8.4",
+  "section_name": "Synthesis and provisional closure",
+  "see_also": [
+   "Reopening trigger",
+   "Stop condition"
+  ]
+ },
+ {
+  "term": "Collective inquiry",
+  "slug": "collective-inquiry",
+  "letter": "C",
+  "definition": "Collective inquiry organizes the contributions of several people so that they can compare evidence, question assumptions and preserve important disagreements.",
+  "section_id": "8.6",
+  "section_name": "Intersubjective and collective inquiry",
+  "see_also": [
+   "Pluralism"
+  ]
+ },
+ {
+  "term": "Comparability",
+  "slug": "comparability",
+  "letter": "C",
+  "definition": "Comparability is the degree to which differences in definitions, populations, time periods and conditions allow a comparison to answer the intended question.",
+  "section_id": "6.2",
+  "section_name": "Comparative and contextual judgment",
+  "see_also": [
+   "Boundary"
+  ]
+ },
+ {
+  "term": "Component",
+  "slug": "component",
+  "letter": "C",
+  "definition": "A subdivision of a domain that groups operations addressing a shared analytical problem. For example, §6.1 brings together evidence tracing and independence assessment.",
+  "section_id": "8.1",
+  "section_name": "Selection of intellectual operations",
+  "see_also": [
+   "Domain",
+   "Operation"
+  ]
+ },
+ {
+  "term": "Conceptual analysis",
+  "slug": "conceptual-analysis",
+  "letter": "C",
+  "definition": "Conceptual analysis clarifies how a term is used, which cases it includes and where a change in meaning would alter an argument.",
+  "section_id": "2.2",
+  "section_name": "Conceptual analysis",
+  "see_also": [
+   "Problematization"
+  ]
+ },
+ {
+  "term": "Confidence",
+  "slug": "confidence",
+  "letter": "C",
+  "definition": "The degree of reliance a judgment merits given its evidence, remaining objections and scope. Explain what would raise or lower that confidence.",
+  "section_id": "6.8",
+  "section_name": "Epistemic adjudication",
+  "see_also": [
+   "Adjudication"
+  ]
+ },
+ {
+  "term": "Configuration",
+  "slug": "configuration",
+  "letter": "C",
+  "definition": "A configuration is a particular combination of roles, rules, resources and settings. A change that works in one combination may fail in another.",
+  "section_id": "5.3",
+  "section_name": "Parametric and configurational thinking",
+  "see_also": [
+   "Architecture"
+  ]
+ },
+ {
+  "term": "Confounding",
+  "slug": "confounding",
+  "letter": "C",
+  "definition": "A distortion that arises when a factor influences both exposure to a proposed cause and the outcome under study.",
+  "section_id": "3.6",
+  "section_name": "Causal thinking",
+  "see_also": [
+   "Causation"
+  ]
+ },
+ {
+  "term": "Constitutive critique",
+  "slug": "constitutive-critique",
+  "letter": "C",
+  "definition": "Constitutive critique examines the rules and categories that define an arrangement, including who counts, what gets measured and which choices participants may make.",
+  "section_id": "4.2",
+  "section_name": "Constitutive and parametric critique",
+  "see_also": [
+   "Parameter",
+   "Parametric critique"
+  ]
+ },
+ {
+  "term": "Constraint",
+  "slug": "constraint",
+  "letter": "C",
+  "definition": "A condition that limits available actions or outcomes. Test whether a rule, resource shortage or physical limit is responsible before deciding how to respond.",
+  "section_id": "4.3",
+  "section_name": "Contradiction, constraint, and failure analysis",
+  "see_also": [
+   "Contradiction"
+  ]
+ },
+ {
+  "term": "Context",
+  "slug": "context",
+  "letter": "C",
+  "definition": "The surrounding conditions that affect the meaning or operation of a relationship. A procedure can depend on local practices absent from another setting.",
+  "section_id": "3.8",
+  "section_name": "Historical and contextual thinking",
+  "see_also": [
+   "Historical contingency"
+  ]
+ },
+ {
+  "term": "Contradiction",
+  "slug": "contradiction",
+  "letter": "C",
+  "definition": "A practical contradiction arises when meeting one requirement erodes the conditions for meeting another, as when cutting training hours undermines a service commitment.",
+  "section_id": "4.3",
+  "section_name": "Contradiction, constraint, and failure analysis",
+  "see_also": [
+   "Material constraint"
+  ]
+ },
+ {
+  "term": "Corroboration",
+  "slug": "corroboration",
+  "letter": "C",
+  "definition": "Additional support for a claim from evidence that can reveal errors in the original source. Repeating a source adds little protection against its blind spots.",
+  "section_id": "6.1",
+  "section_name": "Evidential and epistemic judgment",
+  "see_also": [
+   "Independence of evidence",
+   "Provenance"
+  ]
+ },
+ {
+  "term": "Counterfactual",
+  "slug": "counterfactual",
+  "letter": "C",
+  "definition": "A counterfactual describes a plausible alternative course of events under a specified change. It provides a comparison for judging the difference an intervention made.",
+  "section_id": "5.2",
+  "section_name": "Counterfactual thinking",
+  "see_also": [
+   "Mechanism",
+   "Causation"
+  ]
+ },
+ {
+  "term": "Criterion",
+  "slug": "criterion",
+  "letter": "C",
+  "definition": "A criterion is a standard for judging an option. Reliable access is a criterion a team might assess using several measures, including cancellations and waiting times.",
+  "section_id": "6.3",
+  "section_name": "Normative reasoning and objective constitution",
+  "see_also": [
+   "Objective",
+   "Indicator"
+  ]
+ },
+ {
+  "term": "Critical Technical Pluralism (CTP)",
+  "slug": "critical-technical-pluralism-ctp",
+  "letter": "C",
+  "definition": "A meta-methodology for choosing, combining and revising approaches to inquiry in light of a question, its purpose and its conditions.",
+  "section_id": "8.1",
+  "section_name": "Selection of intellectual operations",
+  "see_also": [
+   "Method",
+   "Methodology"
+  ]
+ },
+ {
+  "term": "CTP Body of Knowledge (CTPBOK)",
+  "slug": "ctp-body-of-knowledge-ctpbok",
+  "letter": "C",
+  "definition": "The reference manual that organizes CTP into domains, components and operations. Users select relevant entries according to their purpose.",
+  "section_id": "8.1",
+  "section_name": "Selection of intellectual operations",
+  "see_also": [
+   "Method",
+   "Methodology"
+  ]
+ },
+ {
+  "term": "Decision record",
+  "slug": "decision-record",
+  "letter": "D",
+  "definition": "A record of the alternatives, criteria, evidence and reasons for a choice. It allows a reviewer to identify which change would reverse the decision.",
+  "section_id": "6.6",
+  "section_name": "Trade-off and opportunity reasoning",
+  "see_also": [
+   "Trade-off"
+  ]
+ },
+ {
+  "term": "Delay",
+  "slug": "delay",
+  "letter": "D",
+  "definition": "The interval between an action and its effect. Reviewing a change too early may miss later benefits or harms.",
+  "section_id": "3.7",
+  "section_name": "Processual and temporal thinking",
+  "see_also": [
+   "Temporal sequence"
+  ]
+ },
+ {
+  "term": "Denominator",
+  "slug": "denominator",
+  "letter": "D",
+  "definition": "The quantity against which a count is expressed as a rate or proportion. Its inclusion rules determine whom the result describes.",
+  "section_id": "2.4",
+  "section_name": "Abstraction and analytical levels",
+  "see_also": [
+   "Unit of analysis",
+   "Population"
+  ]
+ },
+ {
+  "term": "Dependency",
+  "slug": "dependency",
+  "letter": "D",
+  "definition": "A dependency exists when one party needs a condition, resource or action supplied by another. The cost of interruption depends partly on available substitutes.",
+  "section_id": "3.5",
+  "section_name": "Relational and systemic thinking",
+  "see_also": [
+   "Power"
+  ]
+ },
+ {
+  "term": "Desirability",
+  "slug": "desirability",
+  "letter": "D",
+  "definition": "The degree to which an option serves defensible aims for the parties concerned. People may agree that a proposal can work while disagreeing about its worth.",
+  "section_id": "5.6",
+  "section_name": "Modal differentiation and possibility frontier",
+  "see_also": [
+   "Feasibility",
+   "Viability"
+  ]
+ },
+ {
+  "term": "Discovery",
+  "slug": "discovery",
+  "letter": "D",
+  "definition": "Discovery generates new candidate explanations or designs by investigating surprises, borrowing relationships from another setting or changing how the problem is represented.",
+  "section_id": "5.7",
+  "section_name": "Discovery and intellectual creativity",
+  "see_also": [
+   "Possibility space"
+  ]
+ },
+ {
+  "term": "Discriminating evidence",
+  "slug": "discriminating-evidence",
+  "letter": "D",
+  "definition": "An observation that favors one account because its rivals predict a different result. Evidence expected under every account does little to resolve the dispute.",
+  "section_id": "6.8",
+  "section_name": "Epistemic adjudication",
+  "see_also": [
+   "Adjudication"
+  ]
+ },
+ {
+  "term": "Distributional analysis",
+  "slug": "distributional-analysis",
+  "letter": "D",
+  "definition": "Distributional analysis traces the benefits, burdens and risks of a change to the particular groups that experience them, including those outside the decision process.",
+  "section_id": "6.7",
+  "section_name": "Distributional and consequence analysis",
+  "see_also": [
+   "Power"
+  ]
+ },
+ {
+  "term": "Domain",
+  "slug": "domain",
+  "letter": "D",
+  "definition": "One of eight broad areas of inquiry in this reference. A single practical question may require operations from several domains.",
+  "section_id": "8.1",
+  "section_name": "Selection of intellectual operations",
+  "see_also": [
+   "Component",
+   "Operation"
+  ]
+ },
+ {
+  "term": "Emergence",
+  "slug": "emergence",
+  "letter": "E",
+  "definition": "A pattern that arises through interactions among parts. A traffic jam can develop even when no driver intends to obstruct the road.",
+  "section_id": "3.5",
+  "section_name": "Relational and systemic thinking",
+  "see_also": [
+   "Dependency"
+  ]
+ },
+ {
+  "term": "Enabling condition",
+  "slug": "enabling-condition",
+  "letter": "E",
+  "definition": "A circumstance that allows a capability to be exercised. Access to a system may require a current credential even when training is complete.",
+  "section_id": "7.2",
+  "section_name": "Capability and enabling-condition analysis",
+  "see_also": [
+   "Capability"
+  ]
+ },
+ {
+  "term": "Error",
+  "slug": "error",
+  "letter": "E",
+  "definition": "A discrepancy between what a record or estimate reports and the quantity or event it is meant to represent.",
+  "section_id": "6.1",
+  "section_name": "Evidential and epistemic judgment",
+  "see_also": [
+   "Evidence"
+  ]
+ },
+ {
+  "term": "Evaluation",
+  "slug": "evaluation",
+  "letter": "E",
+  "definition": "An assessment of a claim, option or outcome against stated criteria. Readers need to know why the criteria apply and whose interests they reflect.",
+  "section_id": "6.3",
+  "section_name": "Normative reasoning and objective constitution",
+  "see_also": [
+   "Criterion"
+  ]
+ },
+ {
+  "term": "Evidence",
+  "slug": "evidence",
+  "letter": "E",
+  "definition": "Evidence is information that bears on a claim. Its force depends on how people obtained it, what the record omits and how well it distinguishes competing accounts.",
+  "section_id": "6.1",
+  "section_name": "Evidential and epistemic judgment",
+  "see_also": [
+   "Warrant"
+  ]
+ },
+ {
+  "term": "Experimental design",
+  "slug": "experimental-design",
+  "letter": "E",
+  "definition": "Experimental design sets out what will vary, what will be compared and how results will be assessed so the test can answer a specified question.",
+  "section_id": "7.5",
+  "section_name": "Experimental design and iterative learning",
+  "see_also": [
+   "Causation"
+  ]
+ },
+ {
+  "term": "Explication",
+  "slug": "explication",
+  "letter": "E",
+  "definition": "An explanation that develops the meaning of a definition by clarifying its implications, boundaries or use in a concrete case.",
+  "section_id": "2.2",
+  "section_name": "Conceptual analysis",
+  "see_also": [
+   "Conceptual analysis"
+  ]
+ },
+ {
+  "term": "Failure mode",
+  "slug": "failure-mode",
+  "letter": "F",
+  "definition": "A particular way an arrangement or line of reasoning can fail. Identifying the mechanism of failure helps select a correction.",
+  "section_id": "4.3",
+  "section_name": "Contradiction, constraint, and failure analysis",
+  "see_also": [
+   "Contradiction"
+  ]
+ },
+ {
+  "term": "Fallibilism",
+  "slug": "fallibilism",
+  "letter": "F",
+  "definition": "Fallibilism holds that even a well-supported belief may require correction. Realism allows that the object of inquiry can resist our preferred interpretation.",
+  "section_id": "1.2",
+  "section_name": "Epistemic fallibilism and realism",
+  "see_also": [
+   "Warrant"
+  ]
+ },
+ {
+  "term": "Feasibility",
+  "slug": "feasibility",
+  "letter": "F",
+  "definition": "Feasibility is the ability to carry out a proposal with the resources, permissions, knowledge and time available in the specified setting.",
+  "section_id": "6.5",
+  "section_name": "Feasibility, viability, and robustness reasoning",
+  "see_also": [
+   "Viability",
+   "Reachability"
+  ]
+ },
+ {
+  "term": "Feedback",
+  "slug": "feedback",
+  "letter": "F",
+  "definition": "A process in which the effects of an activity influence its later operation. A backlog may generate repeat calls that further slow responses.",
+  "section_id": "3.5",
+  "section_name": "Relational and systemic thinking",
+  "see_also": [
+   "Dependency"
+  ]
+ },
+ {
+  "term": "Framing",
+  "slug": "framing",
+  "letter": "F",
+  "definition": "The way an inquiry defines its problem, relevant parties and acceptable answers. Framing delay as a staffing issue may hide avoidable approval steps.",
+  "section_id": "2.1",
+  "section_name": "Problematization",
+  "see_also": [
+   "Problematization"
+  ]
+ },
+ {
+  "term": "Function",
+  "slug": "function",
+  "letter": "F",
+  "definition": "A function is the contribution an activity makes to a specified outcome or system. Its actual contribution can differ from its stated purpose.",
+  "section_id": "3.2",
+  "section_name": "Functional thinking",
+  "see_also": [
+   "Mechanism"
+  ]
+ },
+ {
+  "term": "Functional equivalence",
+  "slug": "functional-equivalence",
+  "letter": "F",
+  "definition": "Two arrangements are functionally equivalent for a purpose when both meet the specified requirement under relevant conditions. They may differ in cost, access or control.",
+  "section_id": "5.4",
+  "section_name": "Functional equivalence and substitution",
+  "see_also": [
+   "Function"
+  ]
+ },
+ {
+  "term": "Handoff",
+  "slug": "handoff",
+  "letter": "H",
+  "definition": "The transfer of a finding to another person, operation or decision. Include its source, scope and unresolved uncertainty so the recipient can judge its use.",
+  "section_id": "8.7",
+  "section_name": "Methodological interoperability",
+  "see_also": [
+   "Output",
+   "Input"
+  ]
+ },
+ {
+  "term": "Historical contingency",
+  "slug": "historical-contingency",
+  "letter": "H",
+  "definition": "An arrangement is historically contingent when its present form depends on a particular sequence of events that could plausibly have unfolded differently.",
+  "section_id": "3.8",
+  "section_name": "Historical and contextual thinking",
+  "see_also": [
+   "Counterfactual"
+  ]
+ },
+ {
+  "term": "Hypothesis",
+  "slug": "hypothesis",
+  "letter": "H",
+  "definition": "A proposed explanation or relationship that guides inquiry. Specify what would be expected if it held and what would count against it.",
+  "section_id": "3.6",
+  "section_name": "Causal thinking",
+  "see_also": [
+   "Causation"
+  ]
+ },
+ {
+  "term": "Ideology",
+  "slug": "ideology",
+  "letter": "I",
+  "definition": "Ideology refers here to patterns of interpretation that make particular social arrangements appear natural, necessary or legitimate. Assess specific claims on their evidence as well.",
+  "section_id": "4.5",
+  "section_name": "Ideological and normative critique",
+  "see_also": [
+   "Normative transparency"
+  ]
+ },
+ {
+  "term": "Ignorance",
+  "slug": "ignorance",
+  "letter": "I",
+  "definition": "A gap in knowledge that matters to a judgment. Some gaps can be named and investigated, while others become visible only after a surprise.",
+  "section_id": "6.9",
+  "section_name": "Uncertainty, ignorance and adaptive judgment",
+  "see_also": [
+   "Uncertainty"
+  ]
+ },
+ {
+  "term": "Independence of evidence",
+  "slug": "independence-of-evidence",
+  "letter": "I",
+  "definition": "The extent to which sources can support a claim without sharing the same routes to error. Separate authors may still rely on one underlying register.",
+  "section_id": "6.1",
+  "section_name": "Evidential and epistemic judgment",
+  "see_also": [
+   "Corroboration",
+   "Provenance"
+  ]
+ },
+ {
+  "term": "Indicator",
+  "slug": "indicator",
+  "letter": "I",
+  "definition": "An observable measure used to track an objective. A rise in the indicator supports a claim of improvement only while the relationship to the objective holds.",
+  "section_id": "6.3",
+  "section_name": "Normative reasoning and objective constitution",
+  "see_also": [
+   "Objective",
+   "Criterion"
+  ]
+ },
+ {
+  "term": "Inference",
+  "slug": "inference",
+  "letter": "I",
+  "definition": "The move from evidence or premises to a conclusion. A sound assessment makes the connecting reason explicit and considers competing interpretations.",
+  "section_id": "1.7",
+  "section_name": "Epistemic warrant",
+  "see_also": [
+   "Claim",
+   "Observation"
+  ]
+ },
+ {
+  "term": "Input",
+  "slug": "input",
+  "letter": "I",
+  "definition": "The evidence, assumptions, decisions or resources an operation requires. A missing input may limit the strength of the output.",
+  "section_id": "8.7",
+  "section_name": "Methodological interoperability",
+  "see_also": [
+   "Output",
+   "Handoff"
+  ]
+ },
+ {
+  "term": "Institution",
+  "slug": "institution",
+  "letter": "I",
+  "definition": "A durable arrangement of rules, roles and expectations that shapes recurring activity. Informal practices can reinforce or weaken its formal rules.",
+  "section_id": "3.9",
+  "section_name": "Agent, institutional, and interpretive thinking",
+  "see_also": [
+   "Agency"
+  ]
+ },
+ {
+  "term": "Integration",
+  "slug": "integration",
+  "letter": "I",
+  "definition": "Integration connects findings while preserving their scope and assumptions. The connecting account explains how one process affects another.",
+  "section_id": "8.2",
+  "section_name": "Integration across levels and perspectives",
+  "see_also": [
+   "Level of analysis"
+  ]
+ },
+ {
+  "term": "Intellectual operation",
+  "slug": "intellectual-operation",
+  "letter": "I",
+  "definition": "A defined act of inquiry, such as tracing evidence or comparing explanations, that changes what someone can understand, decide or do.",
+  "section_id": "8.1",
+  "section_name": "Selection of intellectual operations",
+  "see_also": [
+   "Method selection"
+  ]
+ },
+ {
+  "term": "Interest",
+  "slug": "interest",
+  "letter": "I",
+  "definition": "A stake a party has in an outcome. People may have interests they have yet to express or recognize.",
+  "section_id": "4.7",
+  "section_name": "Formation and revision of objectives",
+  "see_also": [
+   "Objective formation"
+  ]
+ },
+ {
+  "term": "Interoperability",
+  "slug": "interoperability",
+  "letter": "I",
+  "definition": "Methods are interoperable when an output can serve as an input elsewhere without losing the definitions, qualifications or units needed for its use.",
+  "section_id": "8.7",
+  "section_name": "Methodological interoperability",
+  "see_also": [
+   "Integration"
+  ]
+ },
+ {
+  "term": "Interpretive inquiry",
+  "slug": "interpretive-inquiry",
+  "letter": "I",
+  "definition": "Interpretive inquiry reconstructs how participants understand an action or experience in context. Different roles may give the same event different meanings.",
+  "section_id": "2.5",
+  "section_name": "Standpoint and interpretive inquiry",
+  "see_also": [
+   "Lived experience"
+  ]
+ },
+ {
+  "term": "Intervention",
+  "slug": "intervention",
+  "letter": "I",
+  "definition": "An intervention is a deliberate change intended to influence an outcome. The case for acting depends on expected effects, possible harms and the consequences of waiting.",
+  "section_id": "7.1",
+  "section_name": "Practical judgment and intervention",
+  "see_also": [
+   "Feasibility"
+  ]
+ },
+ {
+  "term": "Intervention fidelity",
+  "slug": "intervention-fidelity",
+  "letter": "I",
+  "definition": "The extent to which a team delivered an intervention as planned. Check delivery before attributing a disappointing result to the design.",
+  "section_id": "7.5",
+  "section_name": "Experimental design and iterative learning",
+  "see_also": [
+   "Experimental design"
+  ]
+ },
+ {
+  "term": "Legitimacy",
+  "slug": "legitimacy",
+  "letter": "L",
+  "definition": "The grounds on which people can justify a rule, authority or decision to those affected by it. Technical success alone leaves this question open.",
+  "section_id": "6.3",
+  "section_name": "Normative reasoning and objective constitution",
+  "see_also": [
+   "Power",
+   "Authority"
+  ]
+ },
+ {
+  "term": "Level of analysis",
+  "slug": "level-of-analysis",
+  "letter": "L",
+  "definition": "The level of analysis is the scale at which a claim applies. A pattern across teams can arise even when no individual team shows that pattern.",
+  "section_id": "2.4",
+  "section_name": "Abstraction and analytical levels",
+  "see_also": [
+   "Abstraction"
+  ]
+ },
+ {
+  "term": "Lived experience",
+  "slug": "lived-experience",
+  "letter": "L",
+  "definition": "Lived experience is how a person encounters and makes sense of a situation. A waiting-time average can conceal the strain of waiting without knowing when help will arrive.",
+  "section_id": "3.10",
+  "section_name": "Meaning, experience and aesthetic judgment",
+  "see_also": [
+   "Interpretive inquiry"
+  ]
+ },
+ {
+  "term": "Material constraint",
+  "slug": "material-constraint",
+  "letter": "M",
+  "definition": "A material constraint limits an activity through conditions such as space, equipment, energy or available labor. Identify where the limit binds and over what period.",
+  "section_id": "3.4",
+  "section_name": "Material thinking",
+  "see_also": [
+   "Material grounding"
+  ]
+ },
+ {
+  "term": "Material feasibility",
+  "slug": "material-feasibility",
+  "letter": "M",
+  "definition": "The availability of the labor, resources, infrastructure and time needed to realize an arrangement in a specific setting.",
+  "section_id": "5.6",
+  "section_name": "Modal differentiation and possibility frontier",
+  "see_also": [
+   "Possibility frontier"
+  ]
+ },
+ {
+  "term": "Material grounding",
+  "slug": "material-grounding",
+  "letter": "M",
+  "definition": "An account is materially grounded when it identifies the labor, time, infrastructure and resources that make an activity possible and keep it going.",
+  "section_id": "1.3",
+  "section_name": "Material grounding",
+  "see_also": [
+   "Capability"
+  ]
+ },
+ {
+  "term": "Mechanism",
+  "slug": "mechanism",
+  "letter": "M",
+  "definition": "A mechanism is the process through which an outcome comes about. A reminder can improve attendance by giving someone enough time to rearrange a shift.",
+  "section_id": "3.3",
+  "section_name": "Technical and mechanism-oriented thinking",
+  "see_also": [
+   "Causation",
+   "Counterfactual"
+  ]
+ },
+ {
+  "term": "Meta-ethics",
+  "slug": "meta-ethics",
+  "letter": "M",
+  "definition": "Meta-ethics examines what moral claims mean and what could justify them. It helps distinguish disagreement about a principle from disagreement about how to apply it.",
+  "section_id": "6.10",
+  "section_name": "Meta-ethics of evaluation",
+  "see_also": [
+   "Normative transparency"
+  ]
+ },
+ {
+  "term": "Meta-methodology",
+  "slug": "meta-methodology",
+  "letter": "M",
+  "definition": "Inquiry into how people select, combine, evaluate and revise methodologies, including the assumptions that guide those choices.",
+  "section_id": "8.5",
+  "section_name": "Reflexivity and meta-methodological revision",
+  "see_also": [
+   "Method",
+   "Methodology"
+  ]
+ },
+ {
+  "term": "Method",
+  "slug": "method",
+  "letter": "M",
+  "definition": "An organized way of answering a question, such as observation, comparative analysis or an experiment.",
+  "section_id": "8.1",
+  "section_name": "Selection of intellectual operations",
+  "see_also": [
+   "Methodology",
+   "Meta-methodology"
+  ]
+ },
+ {
+  "term": "Method selection",
+  "slug": "method-selection",
+  "letter": "M",
+  "definition": "Method selection matches the question that matters most to an operation capable of answering it with the available evidence and resources.",
+  "section_id": "8.1",
+  "section_name": "Selection of intellectual operations",
+  "see_also": [
+   "Analytical purpose"
+  ]
+ },
+ {
+  "term": "Methodological conflict",
+  "slug": "methodological-conflict",
+  "letter": "M",
+  "definition": "A methodological conflict arises when approaches use incompatible assumptions, definitions or standards of support. Locating the disagreement helps determine whether it can be resolved.",
+  "section_id": "8.3",
+  "section_name": "Resolution of methodological conflict",
+  "see_also": [
+   "Adjudication"
+  ]
+ },
+ {
+  "term": "Methodological economy",
+  "slug": "methodological-economy",
+  "letter": "M",
+  "definition": "Methodological economy weighs the likely value of further inquiry against the time, expense and consequences of delay.",
+  "section_id": "8.8",
+  "section_name": "Methodological economy and closure",
+  "see_also": [
+   "Provisional closure"
+  ]
+ },
+ {
+  "term": "Methodology",
+  "slug": "methodology",
+  "letter": "M",
+  "definition": "The rationale and arrangement of methods used for a particular inquiry. It explains why the selected methods can answer the question together.",
+  "section_id": "8.1",
+  "section_name": "Selection of intellectual operations",
+  "see_also": [
+   "Method",
+   "Meta-methodology"
+  ]
+ },
+ {
+  "term": "Modal differentiation",
+  "slug": "modal-differentiation",
+  "letter": "M",
+  "definition": "Distinguishing the senses in which something is possible. An internally consistent design may remain beyond available technical means or resources.",
+  "section_id": "5.6",
+  "section_name": "Modal differentiation and possibility frontier",
+  "see_also": [
+   "Possibility frontier"
+  ]
+ },
+ {
+  "term": "Model",
+  "slug": "model",
+  "letter": "M",
+  "definition": "A model represents selected features and relationships for a defined purpose. A model that forecasts demand accurately may still give poor explanations of its causes.",
+  "section_id": "2.8",
+  "section_name": "Representation and modeling",
+  "see_also": [
+   "Validation"
+  ]
+ },
+ {
+  "term": "Monitoring",
+  "slug": "monitoring",
+  "letter": "M",
+  "definition": "Repeated observation of conditions and results so responsible parties can detect change and decide when to intervene.",
+  "section_id": "7.4",
+  "section_name": "Experimental, adaptive, and reproductive thinking",
+  "see_also": [
+   "Adaptation"
+  ]
+ },
+ {
+  "term": "Necessary condition",
+  "slug": "necessary-condition",
+  "letter": "N",
+  "definition": "A condition without which the specified outcome cannot occur. Its presence alone may leave other requirements unmet.",
+  "section_id": "3.6",
+  "section_name": "Causal thinking",
+  "see_also": [
+   "Sufficient condition",
+   "Causation"
+  ]
+ },
+ {
+  "term": "Need",
+  "slug": "need",
+  "letter": "N",
+  "definition": "A condition required for a person, activity or system to function or flourish in a specified respect.",
+  "section_id": "4.7",
+  "section_name": "Formation and revision of objectives",
+  "see_also": [
+   "Objective formation"
+  ]
+ },
+ {
+  "term": "Normative judgment",
+  "slug": "normative-judgment",
+  "letter": "N",
+  "definition": "A judgment about what ought to be done or valued. Its justification depends on reasons for accepting the underlying standard.",
+  "section_id": "6.3",
+  "section_name": "Normative reasoning and objective constitution",
+  "see_also": [
+   "Criterion"
+  ]
+ },
+ {
+  "term": "Normative transparency",
+  "slug": "normative-transparency",
+  "letter": "N",
+  "definition": "A judgment is normatively transparent when readers can identify the values it uses, who endorsed them and how a different priority would change the result.",
+  "section_id": "1.5",
+  "section_name": "Normative transparency",
+  "see_also": [
+   "Criterion"
+  ]
+ },
+ {
+  "term": "Objective",
+  "slug": "objective",
+  "letter": "O",
+  "definition": "An outcome a person or group chooses to pursue. A clear objective identifies the intended change and the people it should benefit.",
+  "section_id": "4.7",
+  "section_name": "Formation and revision of objectives",
+  "see_also": [
+   "Indicator",
+   "Criterion"
+  ]
+ },
+ {
+  "term": "Objective formation",
+  "slug": "objective-formation",
+  "letter": "O",
+  "definition": "Objective formation is the process through which people translate needs, interests and values into goals. The choice of a measurable target can shift the original priority.",
+  "section_id": "4.7",
+  "section_name": "Formation and revision of objectives",
+  "see_also": [
+   "Criterion"
+  ]
+ },
+ {
+  "term": "Objective plurality",
+  "slug": "objective-plurality",
+  "letter": "O",
+  "definition": "Objective plurality arises when a decision must accommodate several goals that may belong to different parties and resist reduction to a single score.",
+  "section_id": "6.4",
+  "section_name": "Objective plurality and multi-agent judgment",
+  "see_also": [
+   "Trade-off"
+  ]
+ },
+ {
+  "term": "Observation",
+  "slug": "observation",
+  "letter": "O",
+  "definition": "Something a person or instrument registers under particular conditions. Explain how the event became observable before drawing a wider conclusion.",
+  "section_id": "6.1",
+  "section_name": "Evidential and epistemic judgment",
+  "see_also": [
+   "Claim",
+   "Inference"
+  ]
+ },
+ {
+  "term": "Ontology",
+  "slug": "ontology",
+  "letter": "O",
+  "definition": "Ontology concerns what exists and what makes something the kind of thing it is. A building can survive the dissolution of the organization that owns it.",
+  "section_id": "1.1",
+  "section_name": "Ontological orientation",
+  "see_also": [
+   "Material grounding"
+  ]
+ },
+ {
+  "term": "Operation",
+  "slug": "operation",
+  "letter": "O",
+  "definition": "The smallest numbered unit of practice in the manual. Each operation identifies a purpose, inputs, a procedure and criteria for evaluating the result.",
+  "section_id": "8.1",
+  "section_name": "Selection of intellectual operations",
+  "see_also": [
+   "Domain",
+   "Component"
+  ]
+ },
+ {
+  "term": "Opportunity cost",
+  "slug": "opportunity-cost",
+  "letter": "O",
+  "definition": "The value of the best alternative forgone when resources are committed to a choice. Include displaced work even when it creates no cash expense.",
+  "section_id": "6.6",
+  "section_name": "Trade-off and opportunity reasoning",
+  "see_also": [
+   "Trade-off",
+   "Weight"
+  ]
+ },
+ {
+  "term": "Output",
+  "slug": "output",
+  "letter": "O",
+  "definition": "The result an operation makes available for further use. A narrower claim or a precisely identified disagreement can be a useful output.",
+  "section_id": "8.7",
+  "section_name": "Methodological interoperability",
+  "see_also": [
+   "Handoff",
+   "Input"
+  ]
+ },
+ {
+  "term": "Parameter",
+  "slug": "parameter",
+  "letter": "P",
+  "definition": "A setting that can vary while the organizing rules of an arrangement remain fixed, such as the number of staff assigned to a shift.",
+  "section_id": "5.3",
+  "section_name": "Parametric and configurational thinking",
+  "see_also": [
+   "Parametric critique",
+   "Constitutive critique"
+  ]
+ },
+ {
+  "term": "Parametric critique",
+  "slug": "parametric-critique",
+  "letter": "P",
+  "definition": "An examination of whether different settings within an existing arrangement would improve its performance.",
+  "section_id": "4.2",
+  "section_name": "Constitutive and parametric critique",
+  "see_also": [
+   "Parameter",
+   "Constitutive critique"
+  ]
+ },
+ {
+  "term": "Path dependence",
+  "slug": "path-dependence",
+  "letter": "P",
+  "definition": "The influence of earlier choices on the cost or availability of later options. A long-standing software platform may make migration expensive.",
+  "section_id": "3.8",
+  "section_name": "Historical and contextual thinking",
+  "see_also": [
+   "Historical contingency"
+  ]
+ },
+ {
+  "term": "Pilot",
+  "slug": "pilot",
+  "letter": "P",
+  "definition": "A limited implementation that tests delivery in a real setting. The conditions of a pilot may differ substantially from those of full deployment.",
+  "section_id": "7.5",
+  "section_name": "Experimental design and iterative learning",
+  "see_also": [
+   "Prototype",
+   "Simulation"
+  ]
+ },
+ {
+  "term": "Pluralism",
+  "slug": "pluralism",
+  "letter": "P",
+  "definition": "Pluralism allows several approaches to inform a judgment while requiring each claim to meet standards appropriate to the question it answers.",
+  "section_id": "1.4",
+  "section_name": "Pluralism and non-monism",
+  "see_also": [
+   "Integration"
+  ]
+ },
+ {
+  "term": "Population",
+  "slug": "population",
+  "letter": "P",
+  "definition": "The full set of cases a claim is meant to describe. Compare it with the cases that actually entered the data.",
+  "section_id": "2.4",
+  "section_name": "Abstraction and analytical levels",
+  "see_also": [
+   "Unit of analysis",
+   "Denominator"
+  ]
+ },
+ {
+  "term": "Possibility frontier",
+  "slug": "possibility-frontier",
+  "letter": "P",
+  "definition": "The possibility frontier marks the limit of what appears attainable under stated conditions. New knowledge or investment can change the boundary or reveal an earlier mistake.",
+  "section_id": "5.6",
+  "section_name": "Modal differentiation and possibility frontier",
+  "see_also": [
+   "Feasibility"
+  ]
+ },
+ {
+  "term": "Possibility space",
+  "slug": "possibility-space",
+  "letter": "P",
+  "definition": "A possibility space contains the arrangements an inquiry can specify under stated assumptions. Changing a rule or a dependency may reveal previously excluded options.",
+  "section_id": "5.1",
+  "section_name": "Possibilistic thinking",
+  "see_also": [
+   "Configuration"
+  ]
+ },
+ {
+  "term": "Power",
+  "slug": "power",
+  "letter": "P",
+  "definition": "Power is the capacity to shape other people’s options, decisions or exposure to consequences. Control of a hard-to-replace resource is one source of power.",
+  "section_id": "4.4",
+  "section_name": "Power and dependency critique",
+  "see_also": [
+   "Authority",
+   "Legitimacy"
+  ]
+ },
+ {
+  "term": "Preference",
+  "slug": "preference",
+  "letter": "P",
+  "definition": "A ranking or expressed inclination among alternatives. The choices people make can also reflect limited access or pressure.",
+  "section_id": "4.7",
+  "section_name": "Formation and revision of objectives",
+  "see_also": [
+   "Objective formation"
+  ]
+ },
+ {
+  "term": "Problematization",
+  "slug": "problematization",
+  "letter": "P",
+  "definition": "Problematization separates the condition that prompted concern from the expectations, explanations and proposed remedies built into the question.",
+  "section_id": "2.1",
+  "section_name": "Problematization",
+  "see_also": [
+   "Assumption"
+  ]
+ },
+ {
+  "term": "Prototype",
+  "slug": "prototype",
+  "letter": "P",
+  "definition": "An early version of a design used to investigate a specific feature or interaction before committing to implementation.",
+  "section_id": "7.5",
+  "section_name": "Experimental design and iterative learning",
+  "see_also": [
+   "Pilot",
+   "Simulation"
+  ]
+ },
+ {
+  "term": "Provenance",
+  "slug": "provenance",
+  "letter": "P",
+  "definition": "The history of how information was produced, selected, transformed and passed on. It helps identify where several reports share an origin.",
+  "section_id": "6.1",
+  "section_name": "Evidential and epistemic judgment",
+  "see_also": [
+   "Independence of evidence",
+   "Corroboration"
+  ]
+ },
+ {
+  "term": "Provisional closure",
+  "slug": "provisional-closure",
+  "letter": "P",
+  "definition": "Provisional closure ends an inquiry for a stated purpose while recording the limits of the answer and the conditions under which it should be reconsidered.",
+  "section_id": "8.4",
+  "section_name": "Synthesis and provisional closure",
+  "see_also": [
+   "Methodological economy"
+  ]
+ },
+ {
+  "term": "Reachability",
+  "slug": "reachability",
+  "letter": "R",
+  "definition": "The existence of a credible path from current conditions to a proposed state, including the resources and permissions needed along the way.",
+  "section_id": "5.6",
+  "section_name": "Modal differentiation and possibility frontier",
+  "see_also": [
+   "Feasibility",
+   "Viability"
+  ]
+ },
+ {
+  "term": "Rebutter",
+  "slug": "rebutter",
+  "letter": "R",
+  "definition": "A reason to believe a conclusion is false. A dated receipt can rebut a claim that no payment occurred.",
+  "section_id": "1.7",
+  "section_name": "Epistemic warrant",
+  "see_also": [
+   "Warrant",
+   "Undercutter"
+  ]
+ },
+ {
+  "term": "Reflexivity",
+  "slug": "reflexivity",
+  "letter": "R",
+  "definition": "Reflexivity examines how the investigator’s position, categories and methods shaped what became visible and how the result was interpreted.",
+  "section_id": "8.5",
+  "section_name": "Reflexivity and meta-methodological revision",
+  "see_also": [
+   "Standpoint"
+  ]
+ },
+ {
+  "term": "Reopening trigger",
+  "slug": "reopening-trigger",
+  "letter": "R",
+  "definition": "An event or threshold that calls for a fresh review of a provisional conclusion. Assign someone to monitor it and initiate review.",
+  "section_id": "8.4",
+  "section_name": "Synthesis and provisional closure",
+  "see_also": [
+   "Closure",
+   "Stop condition"
+  ]
+ },
+ {
+  "term": "Representativeness",
+  "slug": "representativeness",
+  "letter": "R",
+  "definition": "How closely the observed cases reflect the population in respects that matter to the claim. The answer can differ across properties of the same sample.",
+  "section_id": "6.1",
+  "section_name": "Evidential and epistemic judgment",
+  "see_also": [
+   "Bias",
+   "Selection"
+  ]
+ },
+ {
+  "term": "Reproduction",
+  "slug": "reproduction",
+  "letter": "R",
+  "definition": "The recurring work that renews the resources, skills and relationships an activity depends on over time.",
+  "section_id": "1.3",
+  "section_name": "Material grounding",
+  "see_also": [
+   "Material grounding"
+  ]
+ },
+ {
+  "term": "Reversibility",
+  "slug": "reversibility",
+  "letter": "R",
+  "definition": "The extent to which an action and its consequences can be undone within tolerable time and cost. Restoring a rule may leave earlier harms in place.",
+  "section_id": "7.1",
+  "section_name": "Practical judgment and intervention",
+  "see_also": [
+   "Intervention"
+  ]
+ },
+ {
+  "term": "Robustness",
+  "slug": "robustness",
+  "letter": "R",
+  "definition": "The ability of a conclusion or design to remain acceptable across plausible variations in assumptions or conditions.",
+  "section_id": "6.5",
+  "section_name": "Feasibility, viability, and robustness reasoning",
+  "see_also": [
+   "Feasibility"
+  ]
+ },
+ {
+  "term": "Scope",
+  "slug": "scope",
+  "letter": "S",
+  "definition": "The range of cases, conditions and periods to which a claim applies. State it explicitly when passing a result to another user.",
+  "section_id": "2.3",
+  "section_name": "Boundary determination",
+  "see_also": [
+   "Boundary"
+  ]
+ },
+ {
+  "term": "Selection",
+  "slug": "selection",
+  "letter": "S",
+  "definition": "The process that determines which cases enter an observation or record. Eligibility rules and willingness to participate can both affect selection.",
+  "section_id": "6.1",
+  "section_name": "Evidential and epistemic judgment",
+  "see_also": [
+   "Bias",
+   "Representativeness"
+  ]
+ },
+ {
+  "term": "Sensitivity analysis",
+  "slug": "sensitivity-analysis",
+  "letter": "S",
+  "definition": "Varying assumptions or weights to see when a conclusion changes. Report the threshold and whether reaching it is plausible.",
+  "section_id": "6.6",
+  "section_name": "Trade-off and opportunity reasoning",
+  "see_also": [
+   "Trade-off"
+  ]
+ },
+ {
+  "term": "Simulation",
+  "slug": "simulation",
+  "letter": "S",
+  "definition": "An investigation of how a model behaves under specified conditions. Applying its results to practice depends on how well the model represents that setting.",
+  "section_id": "7.5",
+  "section_name": "Experimental design and iterative learning",
+  "see_also": [
+   "Prototype",
+   "Pilot"
+  ]
+ },
+ {
+  "term": "Spillover",
+  "slug": "spillover",
+  "letter": "S",
+  "definition": "An effect on people or activities outside the immediate target of an intervention, such as extra work transferred to another team.",
+  "section_id": "6.7",
+  "section_name": "Distributional and consequence analysis",
+  "see_also": [
+   "Distributional analysis"
+  ]
+ },
+ {
+  "term": "Stakeholder",
+  "slug": "stakeholder",
+  "letter": "S",
+  "definition": "A person or group that can affect a decision or experience its consequences, including those without formal representation.",
+  "section_id": "6.4",
+  "section_name": "Objective plurality and multi-agent judgment",
+  "see_also": [
+   "Objective plurality"
+  ]
+ },
+ {
+  "term": "Standpoint",
+  "slug": "standpoint",
+  "letter": "S",
+  "definition": "A standpoint is the position from which someone encounters a situation. Duties, access and exposure to consequences can shape what that person notices or can safely report.",
+  "section_id": "1.8",
+  "section_name": "The knowing subject",
+  "see_also": [
+   "Interpretive inquiry"
+  ]
+ },
+ {
+  "term": "Stop condition",
+  "slug": "stop-condition",
+  "letter": "S",
+  "definition": "An agreed circumstance that requires a trial to pause or end. Specify who can act and how participants will be protected.",
+  "section_id": "7.5",
+  "section_name": "Experimental design and iterative learning",
+  "see_also": [
+   "Closure",
+   "Reopening trigger"
+  ]
+ },
+ {
+  "term": "Structure",
+  "slug": "structure",
+  "letter": "S",
+  "definition": "Structure is the arrangement of parts and relationships that channels action. A reporting hierarchy, for example, determines who can formally approve a change.",
+  "section_id": "3.1",
+  "section_name": "Structural thinking",
+  "see_also": [
+   "Function"
+  ]
+ },
+ {
+  "term": "Sufficient condition",
+  "slug": "sufficient-condition",
+  "letter": "S",
+  "definition": "A condition or combination of conditions that guarantees a specified outcome within the stated scope.",
+  "section_id": "3.6",
+  "section_name": "Causal thinking",
+  "see_also": [
+   "Necessary condition",
+   "Causation"
+  ]
+ },
+ {
+  "term": "Synthesis",
+  "slug": "synthesis",
+  "letter": "S",
+  "definition": "An account that brings findings together into a justified answer while retaining important qualifications and unresolved disagreements.",
+  "section_id": "8.4",
+  "section_name": "Synthesis and provisional closure",
+  "see_also": [
+   "Provisional closure"
+  ]
+ },
+ {
+  "term": "Technical possibility",
+  "slug": "technical-possibility",
+  "letter": "T",
+  "definition": "The existence of a workable means of realizing an idea in principle. Local resources and permissions still require assessment.",
+  "section_id": "5.6",
+  "section_name": "Modal differentiation and possibility frontier",
+  "see_also": [
+   "Possibility frontier"
+  ]
+ },
+ {
+  "term": "Technical rationality",
+  "slug": "technical-rationality",
+  "letter": "T",
+  "definition": "Technical rationality examines how a design or action could achieve an end under specific conditions. It leaves the legitimacy of that end open to separate scrutiny.",
+  "section_id": "1.6",
+  "section_name": "Technical rationality and intellectual autonomy",
+  "see_also": [
+   "Objective formation"
+  ]
+ },
+ {
+  "term": "Temporal sequence",
+  "slug": "temporal-sequence",
+  "letter": "T",
+  "definition": "A temporal sequence describes the order and spacing of events. Delays, repeated exposure and accumulation can change the effect of an otherwise identical action.",
+  "section_id": "3.7",
+  "section_name": "Processual and temporal thinking",
+  "see_also": [
+   "Historical contingency"
+  ]
+ },
+ {
+  "term": "Testimony",
+  "slug": "testimony",
+  "letter": "T",
+  "definition": "Information received through another person’s account. Its value depends on the person’s access to the event and the conditions under which they report it.",
+  "section_id": "6.1",
+  "section_name": "Evidential and epistemic judgment",
+  "see_also": [
+   "Claim",
+   "Observation"
+  ]
+ },
+ {
+  "term": "Threshold",
+  "slug": "threshold",
+  "letter": "T",
+  "definition": "A value at which a decision, classification or ranking changes. Explain who set it and what follows from crossing it.",
+  "section_id": "6.6",
+  "section_name": "Trade-off and opportunity reasoning",
+  "see_also": [
+   "Trade-off"
+  ]
+ },
+ {
+  "term": "Tool or technique",
+  "slug": "tool-or-technique",
+  "letter": "T",
+  "definition": "A means of carrying out an operation. A dependency register, for example, helps a team document who relies on whom.",
+  "section_id": "8.1",
+  "section_name": "Selection of intellectual operations",
+  "see_also": [
+   "Domain",
+   "Component"
+  ]
+ },
+ {
+  "term": "Traceability",
+  "slug": "traceability",
+  "letter": "T",
+  "definition": "The ability to follow a claim back through its supporting records, assumptions and transformations to the original evidence.",
+  "section_id": "6.1",
+  "section_name": "Evidential and epistemic judgment",
+  "see_also": [
+   "Evidence"
+  ]
+ },
+ {
+  "term": "Trade-off",
+  "slug": "trade-off",
+  "letter": "T",
+  "definition": "A trade-off occurs when gaining more of one valued outcome requires sacrificing another under the options currently available.",
+  "section_id": "6.6",
+  "section_name": "Trade-off and opportunity reasoning",
+  "see_also": [
+   "Opportunity cost",
+   "Weight"
+  ]
+ },
+ {
+  "term": "Transition",
+  "slug": "transition",
+  "letter": "T",
+  "definition": "A transition is the sequence of changes connecting a current arrangement to a proposed one. Each intermediate stage needs support while essential services continue.",
+  "section_id": "7.3",
+  "section_name": "Strategic and transition thinking",
+  "see_also": [
+   "Possibility frontier"
+  ]
+ },
+ {
+  "term": "Uncertainty",
+  "slug": "uncertainty",
+  "letter": "U",
+  "definition": "Uncertainty concerns what remains unknown or variable in a judgment. The appropriate response depends on what can be learned and what would change the decision.",
+  "section_id": "6.9",
+  "section_name": "Uncertainty, ignorance and adaptive judgment",
+  "see_also": [
+   "Experimental design"
+  ]
+ },
+ {
+  "term": "Undercutter",
+  "slug": "undercutter",
+  "letter": "U",
+  "definition": "A reason to doubt the connection between evidence and conclusion. A faulty clock weakens an inference about arrival time without proving the person was late.",
+  "section_id": "1.7",
+  "section_name": "Epistemic warrant",
+  "see_also": [
+   "Warrant",
+   "Rebutter"
+  ]
+ },
+ {
+  "term": "Unit of analysis",
+  "slug": "unit-of-analysis",
+  "letter": "U",
+  "definition": "The entity a conclusion describes. A register may count visits while the inquiry concerns households, each of which may make several visits.",
+  "section_id": "2.4",
+  "section_name": "Abstraction and analytical levels",
+  "see_also": [
+   "Denominator",
+   "Population"
+  ]
+ },
+ {
+  "term": "Validation",
+  "slug": "validation",
+  "letter": "V",
+  "definition": "Validation examines whether a method or representation supports the intended use under relevant conditions. The test must address the specific claim made for it.",
+  "section_id": "8.9",
+  "section_name": "Methodological validation",
+  "see_also": [
+   "Verification",
+   "Model"
+  ]
+ },
+ {
+  "term": "Verification",
+  "slug": "verification",
+  "letter": "V",
+  "definition": "Checking whether an implementation or calculation follows its specification. A verified formula can still answer the wrong question.",
+  "section_id": "2.8",
+  "section_name": "Representation and modeling",
+  "see_also": [
+   "Validation",
+   "Model"
+  ]
+ },
+ {
+  "term": "Viability",
+  "slug": "viability",
+  "letter": "V",
+  "definition": "The ability of an arrangement to continue operating over time as resources are consumed, conditions change and maintenance becomes necessary.",
+  "section_id": "6.5",
+  "section_name": "Feasibility, viability, and robustness reasoning",
+  "see_also": [
+   "Feasibility",
+   "Reachability"
+  ]
+ },
+ {
+  "term": "Warrant",
+  "slug": "warrant",
+  "letter": "W",
+  "definition": "A warrant is the reason a particular observation supports a claim. Inferring demand from registrations requires a reason to believe that people who need the service can register.",
+  "section_id": "1.7",
+  "section_name": "Epistemic warrant",
+  "see_also": [
+   "Undercutter",
+   "Rebutter"
+  ]
+ },
+ {
+  "term": "Weight",
+  "slug": "weight",
+  "letter": "W",
+  "definition": "The relative importance assigned to a criterion in a comparison. Explain whose priorities the weight represents and test plausible alternatives.",
+  "section_id": "6.6",
+  "section_name": "Trade-off and opportunity reasoning",
+  "see_also": [
+   "Trade-off",
+   "Opportunity cost"
+  ]
+ }
+]

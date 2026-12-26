@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use the CTPBOK, please cite it as below."
+title: "The CTP Body of Knowledge (CTPBOK)"
+abstract: "A standardized methodological reference system organizing 8 domains, 64 components and 143 intellectual operations for thinking, analysis and inquiry. This repository is the standalone digital reference platform; the Word/PDF publication is authoritative."
+authors:
+  - family-names: "Rijos"
+    given-names: "Avery"
+version: "1.4.1"
+date-released: "2026-12-25"
+license: CC-BY-4.0
+doi: "10.5281/zenodo.25640933"
+url: "https://github.com/averyarijos/ctpbok"
+repository-code: "https://github.com/averyarijos/ctpbok"
+keywords:
+  - methodology
+  - meta-methodology
+  - critical thinking
+  - systems thinking
+  - reference architecture
+  - knowledge organization

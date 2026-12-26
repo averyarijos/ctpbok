@@ -1,0 +1,804 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "CTPBOK-Schema-v1.4.1.json",
+  "title": "CTPBOK v1.4.1 machine-readable reference schema",
+  "description": "Schema for the structured text, metadata and candidate dependency graph based on CTPBOK Reference Edition v1.4.",
+  "type": "object",
+  "properties": {
+    "$schema": {
+      "const": "CTPBOK-Schema-v1.4.1.json"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "short_title": {
+      "const": "CTPBOK"
+    },
+    "version": {
+      "const": "1.4.1"
+    },
+    "base_version": {
+      "const": "1.4"
+    },
+    "author": {
+      "const": "Avery Rijos"
+    },
+    "license": {
+      "const": "CC BY 4.0"
+    },
+    "source": {
+      "type": "object",
+      "properties": {
+        "filename": {
+          "type": "string",
+          "minLength": 1
+        },
+        "pages": {
+          "const": 680
+        },
+        "source_lines": {
+          "const": 32184
+        },
+        "representation": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "filename",
+        "pages",
+        "source_lines",
+        "representation"
+      ],
+      "additionalProperties": false
+    },
+    "release_status": {
+      "type": "string",
+      "minLength": 1
+    },
+    "usage_constraints": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "statistics": {
+      "type": "object",
+      "properties": {
+        "domains": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "components": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "operations": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "source_pages": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "source_lines": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "nodes": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "edges": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "missing_required_operation_fields": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "missing_quick_reference_fields": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "optional_completion_check_present": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "edge_counts": {
+          "type": "object",
+          "properties": {
+            "contains": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "handoff_candidate": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "dependency_candidate": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "scope_boundary_reference": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "handoff_or_scope_reference": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "contextual_reference": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "operation_rollup": {
+              "type": "integer",
+              "minimum": 0
+            }
+          },
+          "required": [
+            "contains",
+            "handoff_candidate",
+            "dependency_candidate",
+            "scope_boundary_reference",
+            "handoff_or_scope_reference",
+            "contextual_reference",
+            "operation_rollup"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "domains",
+        "components",
+        "operations",
+        "source_pages",
+        "source_lines",
+        "nodes",
+        "edges",
+        "missing_required_operation_fields",
+        "missing_quick_reference_fields",
+        "optional_completion_check_present",
+        "edge_counts"
+      ],
+      "additionalProperties": false
+    },
+    "domains": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/domain"
+      },
+      "minItems": 8,
+      "maxItems": 8
+    },
+    "components": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/component"
+      },
+      "minItems": 64,
+      "maxItems": 64
+    },
+    "operations": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/operation"
+      },
+      "minItems": 143,
+      "maxItems": 143
+    },
+    "dependency_graph": {
+      "type": "object",
+      "properties": {
+        "direction": {
+          "type": "string",
+          "minLength": 1
+        },
+        "relation_types": {
+          "type": "object",
+          "properties": {
+            "contains": {
+              "type": "string",
+              "minLength": 1
+            },
+            "handoff_candidate": {
+              "type": "string",
+              "minLength": 1
+            },
+            "dependency_candidate": {
+              "type": "string",
+              "minLength": 1
+            },
+            "scope_boundary_reference": {
+              "type": "string",
+              "minLength": 1
+            },
+            "handoff_or_scope_reference": {
+              "type": "string",
+              "minLength": 1
+            },
+            "contextual_reference": {
+              "type": "string",
+              "minLength": 1
+            },
+            "operation_rollup": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "contains",
+            "handoff_candidate",
+            "dependency_candidate",
+            "scope_boundary_reference",
+            "handoff_or_scope_reference",
+            "contextual_reference",
+            "operation_rollup"
+          ],
+          "additionalProperties": false
+        },
+        "nodes": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/node"
+          },
+          "minItems": 215,
+          "maxItems": 215
+        },
+        "edges": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/edge"
+          }
+        }
+      },
+      "required": [
+        "direction",
+        "relation_types",
+        "nodes",
+        "edges"
+      ],
+      "additionalProperties": false
+    },
+    "source_pages": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/page"
+      },
+      "minItems": 680,
+      "maxItems": 680
+    }
+  },
+  "required": [
+    "$schema",
+    "title",
+    "short_title",
+    "version",
+    "base_version",
+    "author",
+    "license",
+    "source",
+    "release_status",
+    "usage_constraints",
+    "statistics",
+    "domains",
+    "components",
+    "operations",
+    "dependency_graph",
+    "source_pages"
+  ],
+  "additionalProperties": false,
+  "$defs": {
+    "locator": {
+      "type": "object",
+      "properties": {
+        "source_line_start": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "source_line_end": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "page_start": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "page_end": {
+          "type": "integer",
+          "minimum": 1
+        }
+      },
+      "required": [
+        "source_line_start",
+        "source_line_end",
+        "page_start",
+        "page_end"
+      ],
+      "additionalProperties": false
+    },
+    "domain": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[1-8]\\.0$"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "kind": {
+          "const": "domain"
+        },
+        "source": {
+          "$ref": "#/$defs/locator"
+        },
+        "outgoing_edge_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^E\\d{5}$"
+          }
+        },
+        "incoming_edge_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^E\\d{5}$"
+          }
+        },
+        "overview_text": {
+          "type": "string",
+          "minLength": 1
+        },
+        "integrative_exposition": {
+          "type": "string",
+          "minLength": 1
+        },
+        "integrative_exposition_source": {
+          "$ref": "#/$defs/locator"
+        },
+        "component_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[1-8]\\.[1-9]\\d*$"
+          }
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "kind",
+        "source",
+        "outgoing_edge_ids",
+        "incoming_edge_ids",
+        "overview_text",
+        "integrative_exposition",
+        "integrative_exposition_source",
+        "component_ids"
+      ],
+      "additionalProperties": false
+    },
+    "component": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[1-8]\\.[1-9]\\d*$"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "kind": {
+          "const": "component"
+        },
+        "source": {
+          "$ref": "#/$defs/locator"
+        },
+        "outgoing_edge_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^E\\d{5}$"
+          }
+        },
+        "incoming_edge_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^E\\d{5}$"
+          }
+        },
+        "domain_id": {
+          "type": "string",
+          "pattern": "^[1-8]\\.0$"
+        },
+        "quick_reference_table": {
+          "type": "string",
+          "minLength": 1
+        },
+        "operation_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[1-8]\\.[1-9]\\d*\\.[1-9]\\d*$"
+          }
+        },
+        "in_practice": {
+          "type": "string",
+          "minLength": 1
+        },
+        "analytical_definition": {
+          "type": "string",
+          "minLength": 1
+        },
+        "overview_text": {
+          "type": "string",
+          "minLength": 1
+        },
+        "synthesis_text": {
+          "type": "string",
+          "minLength": 1
+        },
+        "synthesis_source": {
+          "$ref": "#/$defs/locator"
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "kind",
+        "source",
+        "outgoing_edge_ids",
+        "incoming_edge_ids",
+        "domain_id",
+        "quick_reference_table",
+        "operation_ids",
+        "in_practice",
+        "analytical_definition",
+        "overview_text",
+        "synthesis_text",
+        "synthesis_source"
+      ],
+      "additionalProperties": false
+    },
+    "operation": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[1-8]\\.[1-9]\\d*\\.[1-9]\\d*$"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "kind": {
+          "const": "operation"
+        },
+        "source": {
+          "$ref": "#/$defs/locator"
+        },
+        "outgoing_edge_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^E\\d{5}$"
+          }
+        },
+        "incoming_edge_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^E\\d{5}$"
+          }
+        },
+        "domain_id": {
+          "type": "string",
+          "pattern": "^[1-8]\\.0$"
+        },
+        "component_id": {
+          "type": "string",
+          "pattern": "^[1-8]\\.[1-9]\\d*$"
+        },
+        "quick_reference_table": {
+          "type": "string",
+          "minLength": 1
+        },
+        "metadata": {
+          "type": "object",
+          "properties": {
+            "in_practice": {
+              "type": "string",
+              "minLength": 1
+            },
+            "analytical_definition": {
+              "type": "string",
+              "minLength": 1
+            },
+            "purpose": {
+              "type": "string",
+              "minLength": 1
+            },
+            "key_distinctions": {
+              "type": "string",
+              "minLength": 1
+            },
+            "when_to_use": {
+              "type": "string",
+              "minLength": 1
+            },
+            "inputs": {
+              "type": "string",
+              "minLength": 1
+            },
+            "procedure": {
+              "type": "string",
+              "minLength": 1
+            },
+            "tools_and_techniques": {
+              "type": "string",
+              "minLength": 1
+            },
+            "outputs_and_quality_criteria": {
+              "type": "string",
+              "minLength": 1
+            },
+            "worked_example": {
+              "type": "string",
+              "minLength": 1
+            },
+            "failure_modes_and_corrections": {
+              "type": "string",
+              "minLength": 1
+            },
+            "limits_and_handoffs": {
+              "type": "string",
+              "minLength": 1
+            },
+            "review_and_closure": {
+              "type": "string",
+              "minLength": 1
+            },
+            "completion_check": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "minLength": 1
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          },
+          "required": [
+            "in_practice",
+            "analytical_definition",
+            "purpose",
+            "key_distinctions",
+            "when_to_use",
+            "inputs",
+            "procedure",
+            "tools_and_techniques",
+            "outputs_and_quality_criteria",
+            "worked_example",
+            "failure_modes_and_corrections",
+            "limits_and_handoffs",
+            "review_and_closure",
+            "completion_check"
+          ],
+          "additionalProperties": false
+        },
+        "procedure_steps": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "number": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "text": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "number",
+              "text"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "quick_reference": {
+          "type": "object",
+          "properties": {
+            "source": {
+              "$ref": "#/$defs/locator"
+            },
+            "input": {
+              "type": "string",
+              "minLength": 1
+            },
+            "tool_or_technique": {
+              "type": "string",
+              "minLength": 1
+            },
+            "process": {
+              "type": "string",
+              "minLength": 1
+            },
+            "output": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "source",
+            "input",
+            "tool_or_technique",
+            "process",
+            "output"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "kind",
+        "source",
+        "outgoing_edge_ids",
+        "incoming_edge_ids",
+        "domain_id",
+        "component_id",
+        "quick_reference_table",
+        "metadata",
+        "procedure_steps",
+        "quick_reference"
+      ],
+      "additionalProperties": false
+    },
+    "node": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[1-8]\\.\\d+(?:\\.\\d+)?$"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "kind": {
+          "enum": [
+            "domain",
+            "component",
+            "operation"
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "kind"
+      ],
+      "additionalProperties": false
+    },
+    "edge": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^E\\d{5}$"
+        },
+        "from": {
+          "type": "string",
+          "pattern": "^[1-8]\\.\\d+(?:\\.\\d+)?$"
+        },
+        "to": {
+          "type": "string",
+          "pattern": "^[1-8]\\.\\d+(?:\\.\\d+)?$"
+        },
+        "type": {
+          "enum": [
+            "contains",
+            "handoff_candidate",
+            "dependency_candidate",
+            "scope_boundary_reference",
+            "handoff_or_scope_reference",
+            "contextual_reference",
+            "operation_rollup"
+          ]
+        },
+        "status": {
+          "enum": [
+            "structural",
+            "source-linked candidate",
+            "derived navigational link"
+          ]
+        },
+        "mandatory": {
+          "const": false
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "source": {
+                "$ref": "#/$defs/locator"
+              },
+              "field": {
+                "type": "string",
+                "minLength": 1
+              },
+              "excerpt": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "source",
+              "field",
+              "excerpt"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "derived_from_edge_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^E\\d{5}$"
+          }
+        }
+      },
+      "required": [
+        "id",
+        "from",
+        "to",
+        "type",
+        "status",
+        "mandatory",
+        "evidence",
+        "derived_from_edge_ids"
+      ],
+      "additionalProperties": false
+    },
+    "page": {
+      "type": "object",
+      "properties": {
+        "page": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "source_line_start": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "source_line_end": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "text": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "page",
+        "source_line_start",
+        "source_line_end",
+        "text"
+      ],
+      "additionalProperties": false
+    }
+  }
+}
