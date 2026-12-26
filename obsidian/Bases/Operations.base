@@ -1,0 +1,17 @@
+filters:
+  and:
+    - "type == \"operation\""
+properties:
+  ctpbok_id:
+    displayName: ID
+  file.name:
+    displayName: Note
+views:
+  - type: table
+    name: Operations
+    order:
+      - ctpbok_id
+      - file.name
+      - domain
+      - component
+      - parent

@@ -1,0 +1,13 @@
+filters:
+  or:
+    - type == "worksheet"
+    - type == "form"
+    - type == "quick-reference"
+views:
+  - type: table
+    name: Worksheets and forms
+    order:
+      - type
+      - ctpbok_id
+      - file.name
+      - parent

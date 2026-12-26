@@ -1,0 +1,16 @@
+filters:
+  and:
+    - "type == \"glossary-term\""
+properties:
+  ctpbok_id:
+    displayName: ID
+  file.name:
+    displayName: Note
+views:
+  - type: table
+    name: Glossary
+    order:
+      - file.name
+      - letter
+      - section
+      - related

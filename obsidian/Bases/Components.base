@@ -1,0 +1,16 @@
+filters:
+  and:
+    - "type == \"component\""
+properties:
+  ctpbok_id:
+    displayName: ID
+  file.name:
+    displayName: Note
+views:
+  - type: table
+    name: Components
+    order:
+      - ctpbok_id
+      - file.name
+      - domain
+      - parent

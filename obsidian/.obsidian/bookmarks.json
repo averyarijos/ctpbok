@@ -1,0 +1,19 @@
+{
+  "items": [
+    {
+      "type": "file",
+      "path": "00 Start Here.md",
+      "title": "CTPBOK \u2014 Start Here"
+    },
+    {
+      "type": "file",
+      "path": "Guide/01 Contents.md",
+      "title": "Contents"
+    },
+    {
+      "type": "file",
+      "path": "Canvas/CTPBOK Architecture.canvas",
+      "title": "CTPBOK Architecture"
+    }
+  ]
+}

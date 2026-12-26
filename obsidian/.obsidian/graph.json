@@ -1,0 +1,35 @@
+{
+  "colorGroups": [
+    {
+      "query": "path:Domains",
+      "color": {
+        "a": 1,
+        "rgb": 2686997
+      }
+    },
+    {
+      "query": "tag:#ctpbok/glossary-term",
+      "color": {
+        "a": 1,
+        "rgb": 16096779
+      }
+    },
+    {
+      "query": "path:Applications",
+      "color": {
+        "a": 1,
+        "rgb": 5431378
+      }
+    },
+    {
+      "query": "path:\"Tools and Techniques\"",
+      "color": {
+        "a": 1,
+        "rgb": 11657298
+      }
+    }
+  ],
+  "showTags": false,
+  "showAttachments": false,
+  "hideUnresolved": true
+}
