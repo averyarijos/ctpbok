@@ -21,4 +21,14 @@ for b64 in sorted(root.rglob("*.b64")):
     target.write_bytes(base64.b64decode(b64.read_text()))
     count += 1
     print("restored", target.relative_to(root))
+# large binaries are split as <filename>.b64.part01, .part02, ...
+parts = {}
+for part in sorted(root.rglob("*.b64.part*")):
+    base_name = part.name.split(".b64.part")[0]
+    parts.setdefault(part.parent / base_name, []).append(part)
+for target, chunks in sorted(parts.items()):
+    data = "".join(c.read_text() for c in sorted(chunks))
+    target.write_bytes(base64.b64decode(data))
+    count += 1
+    print("restored", target.relative_to(root), f"({len(chunks)} parts)")
 print(f"{count} binary files restored.")
