@@ -1,3 +1,10 @@
+<nav class="drawer-primary" aria-label="Primary navigation">
+  <ul>
+    {% for item in site.data.topnav.topnav %}
+    <li><a href="{% if item.url == '/index.html' %}{{ '/' | relative_url }}#search{% else %}{{ item.url | relative_url }}{% endif %}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title }}</a></li>
+    {% endfor %}
+  </ul>
+</nav>
 <ul class="sidebar-nav">
 {% for entry in site.data.sidebars.mydoc_sidebar.entries %}
   <li class="sidebar-product">{{ entry.product }} <span class="version">v{{ entry.version }}</span></li>

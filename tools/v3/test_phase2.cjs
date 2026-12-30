@@ -420,10 +420,20 @@ function el(tag, cls, text, attrs) {
   // Homepage hero search: shortcuts on empty focus, ranking, keyboard,
   // Escape, chip fill, "+" reopen, "/" focus, native submit path.
   heroInput.value = '';
+  const heroList = document.getElementById('hero-search-input-suggestions');
+  // Landing autofocus: focused but collapsed, even after the async index
+  // load completes (regression: suppression was deleted on focus, so the
+  // load completion popped the shortcuts panel over the chips).
+  await sleep(50);
+  assert.ok(heroList && heroList.hidden,
+    'landing autofocus stays collapsed after index load');
+  assert.equal(heroInput.getAttribute('aria-expanded'), 'false',
+    'landing autofocus aria-expanded=false');
+  // A deliberate refocus (blur, then focus) opens the shortcuts.
+  fire(heroInput, 'blur', {});
   heroInput.focus();
   await sleep(20);
-  const heroList = document.getElementById('hero-search-input-suggestions');
-  assert.ok(heroList && !heroList.hidden, 'hero shortcuts open on empty focus');
+  assert.ok(heroList && !heroList.hidden, 'hero shortcuts open on refocus');
   assert.equal(heroInput.getAttribute('role'), 'combobox', 'hero combobox semantics');
   let heroOptions = heroList.querySelectorAll('.search-suggestion');
   assert.equal(heroOptions.length, 4, 'four start-here shortcuts');
@@ -465,6 +475,44 @@ function el(tag, cls, text, attrs) {
   assert.ok(/@media\(min-width:881px\)\{body\.home #sidebar\{display:none\}\}/.test(css),
     'sidebar hidden on homepage desktop, drawer kept on mobile');
   assert.ok(/\.home-hero\{display:none!important\}/.test(css), 'hero print-hidden');
+  // Below-hero column: one centered 50rem measure for text/figure/router.
+  assert.ok(/\.home-content-inner\{width:min\(50rem,100%\);margin:0 auto/.test(css),
+    'home column centered at article measure');
+  assert.ok(/\.home-post \.post-content>p,[^{]*\{max-width:none\}/.test(css),
+    'home intro text spans the column, not the narrower text measure');
+  assert.ok(/\.home-post \.post-content \.figure-frame\{max-width:100%\}/.test(css),
+    'home figure constrained to the column');
+  assert.ok(/\.home-post \.post-content \.figure-frame img\{[^}]*max-height:min\(70dvh,36rem\)/.test(css),
+    'home figure height capped');
+  assert.ok(/\.home-post \.post-content>h1:first-child\{position:absolute!important/.test(css),
+    'duplicate homepage title heading suppressed');
+  assert.ok(/body\.home \.post-header,body\.home \.home-post>\.post-meta\{display:none\}/.test(css),
+    'stale article-style home header never renders');
+  assert.ok(js.includes("input.dataset.suppressFocusSuggestions==='true') return;"),
+    'render() itself respects landing suppression');
+  assert.ok(/\.topnav-inner\{min-height:3\.5rem;[^}]*padding:\.45rem 1\.25rem/.test(css),
+    'menu flush top-left with modest gutter, not shell-inset');
+  assert.ok(!/\.topnav-inner\{max-width:var\(--shell\)/.test(css),
+    'header inner no longer centered to shell width');
+  // Top-left menu button + navigation drawer.
+  assert.ok(/\.js #sidebar-toggle\{display:grid\}/.test(css),
+    'menu button visible site-wide with JS');
+  assert.ok(/\.js \.home \.topnav-links\{display:none\}/.test(css),
+    'inline nav links move into drawer on homepage');
+  assert.ok(/#sidebar\.open\{position:fixed;[^}]*left:0;width:min\(20rem,90vw\)/.test(css),
+    'sidebar becomes left drawer overlay at all widths');
+  assert.ok(/body\.home #sidebar\.open\{display:block\}/.test(css),
+    'drawer opens on homepage despite suppressed sidebar');
+  assert.ok(/#sidebar\.open \.drawer-primary\{display:block\}/.test(css),
+    'drawer contains primary nav links');
+  const sidebarInclude = fs.readFileSync(path.join(root, '_includes/sidebar.html'), 'utf8');
+  assert.ok(sidebarInclude.includes('drawer-primary') &&
+    sidebarInclude.includes('site.data.topnav.topnav'),
+    'drawer primary nav reuses topnav data');
+  const topnavInclude = fs.readFileSync(path.join(root, '_includes/topnav.html'), 'utf8');
+  assert.ok(topnavInclude.includes('aria-label="Open navigation menu"') &&
+    topnavInclude.includes('data-tooltip="Menu"'), 'menu button label + tooltip');
+  assert.ok(js.includes("'Close navigation menu'"), 'menu button label swaps on open');
 
   // Root URL = search landing: autofocus gating + #search deep link.
   const landing = context.window.CTPBOK_HERO_LANDING;

@@ -72,6 +72,7 @@
     t.addEventListener('click',function(){
       var open=s.classList.toggle('open');
       t.setAttribute('aria-expanded',String(open));
+      t.setAttribute('aria-label',open?'Close navigation menu':'Open navigation menu');
       if(realDOM && scrim) scrim.hidden=!open;
       if(open) {
         if(realDOM){
@@ -87,15 +88,17 @@
     function closeDrawer(returnFocus){
       if(!s.classList.contains('open')) return;
       s.classList.remove('open');t.setAttribute('aria-expanded','false');
+      t.setAttribute('aria-label','Open navigation menu');
       if(scrim) scrim.hidden=true;
       if(returnFocus) t.focus();
     }
     if(scrim) scrim.addEventListener('click',function(){closeDrawer(true);});
+    s.addEventListener('click',function(e){if(e.target.closest('a[href]')) closeDrawer(false);});
     document.addEventListener('keydown',function(e){
-      if(e.key==='Escape' && mobile.matches && s.classList.contains('open')) closeDrawer(true);
+      if(e.key==='Escape' && s.classList.contains('open')) closeDrawer(true);
     });
     document.addEventListener('focusin',function(e){
-      if(mobile.matches && s.classList.contains('open') && !s.contains(e.target) && e.target!==t) closeDrawer(false);
+      if(s.classList.contains('open') && !s.contains(e.target) && e.target!==t) closeDrawer(false);
     });
     mobile.addEventListener('change',function(){closeDrawer(false);requestAnimationFrame(revealCurrentSection);});
   }
@@ -296,6 +299,12 @@
       return el;
     }
     function render(){
+      // Landing autofocus stays collapsed until the reader actually
+      // interacts (typing, "+", chips, "/", arrow keys, click, refocus).
+      // The flag must survive the async index load: deleting it on the
+      // autofocus focus event let ensureIndex()'s completion render()
+      // pop the shortcuts panel open intermittently.
+      if(input.dataset && input.dataset.suppressFocusSuggestions==='true') return;
       var query=input.value.trim();
       var terms=query.toLowerCase().split(/\s+/).filter(Boolean);
       scrollRegion.replaceChildren();
@@ -364,12 +373,11 @@
       // Landing autofocus (root / #search) focuses the pill ready to type
       // without popping the shortcuts dropdown over the calm hero; typing,
       // the "+" button, or a later refocus opens suggestions as usual.
-      if(input.dataset && input.dataset.suppressFocusSuggestions==='true'){
-        delete input.dataset.suppressFocusSuggestions; return;
-      }
+      if(input.dataset && input.dataset.suppressFocusSuggestions==='true') return;
       render();
     });
     input.addEventListener('input',function(){
+      if(input.dataset) delete input.dataset.suppressFocusSuggestions;
       form.classList.toggle('has-query',!!input.value);
       ensureIndex();
       clearTimeout(timer);
@@ -377,6 +385,7 @@
     });
     input.addEventListener('keydown',function(e){
       if(e.key==='ArrowDown' || e.key==='ArrowUp'){
+        if(input.dataset) delete input.dataset.suppressFocusSuggestions;
         e.preventDefault();
         if(!open){ensureIndex();render();}
         if(!items.length) return;
@@ -395,6 +404,15 @@
       } else if(e.key==='Tab'){
         setOpen(false);
       }
+    });
+    input.addEventListener('pointerdown',function(){
+      // A deliberate click into the already-focused pill opens shortcuts.
+      if(input.dataset && input.dataset.suppressFocusSuggestions==='true'){
+        delete input.dataset.suppressFocusSuggestions; ensureIndex(); render();
+      }
+    });
+    input.addEventListener('blur',function(){
+      if(input.dataset) delete input.dataset.suppressFocusSuggestions;
     });
     document.addEventListener('pointerdown',function(e){
       if(open && !form.contains(e.target)) setOpen(false);
@@ -422,6 +440,7 @@
     document.querySelectorAll('[data-hero-query]').forEach(function(chip){
       chip.addEventListener('click',function(e){
         e.preventDefault();
+        if(heroInput.dataset) delete heroInput.dataset.suppressFocusSuggestions;
         heroInput.value=chip.dataset.heroQuery||'';
         heroInput.focus();
         heroInput.dispatchEvent(new Event('input',{bubbles:true}));
@@ -506,6 +525,7 @@
       if(el && (el.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(el.tagName))) return;
       e.preventDefault();
       var target=heroInput||headerInput;
+      if(target.dataset) delete target.dataset.suppressFocusSuggestions;
       target.focus(); target.select();
     });
   }
@@ -789,12 +809,18 @@
       tools.appendChild(mark);
     }
   }
-  if(header && !isSearch){
+  if(!isSearch){
     var minutes=readMinutes(content.textContent);
     if(minutes){
       var meta=document.createElement('p');
       meta.className='post-meta'; meta.textContent=minutes+' min read';
-      header.insertAdjacentElement('afterend',meta);
+      if(isHome){
+        // Aligned to the centered home column, beside Edit me/Copy citation.
+        var bar=post.querySelector('.home-content-bar');
+        if(bar) bar.insertBefore(meta,bar.querySelector('.post-tools'));
+      } else if(header){
+        header.insertAdjacentElement('afterend',meta);
+      }
     }
   }
 
