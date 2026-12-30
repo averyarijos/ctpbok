@@ -1,21 +1,26 @@
-The CTP Body of Knowledge (CTPBOK) and this digital reference platform
+The Critical Technical Pluralism Body of Knowledge (CTPBOK),
+Reference Edition Version 2.0
 Copyright (c) 2026 Avery Rijos
 
-SPDX-License-Identifier: CC-BY-4.0
+Content license: Creative Commons Attribution 4.0 International (CC BY 4.0)
 
-This work is licensed under the Creative Commons Attribution 4.0
-International License (CC BY 4.0).
+You are free to share and adapt this material for any purpose, even
+commercially, provided you give appropriate credit, provide a link to the
+license, and indicate if changes were made.
 
-You are free to share and adapt the material for any purpose, even
-commercially, provided you give appropriate credit to Avery Rijos,
-provide a link to the license, and indicate if changes were made.
-You may not apply legal terms or technological measures that legally
-restrict others from doing anything the license permits. No warranties
-are given.
+Full license text: https://creativecommons.org/licenses/by/4.0/legalcode
+Published edition: https://doi.org/10.5281/zenodo.25736733
 
-License deed:  https://creativecommons.org/licenses/by/4.0/
-Legal code:    https://creativecommons.org/licenses/by/4.0/legalcode
+Site code (layouts in _layouts/ and _includes/, CSS/JS in assets/, and
+scripts in tools/) is original to this build and licensed under the MIT
+License:
 
-Suggested attribution:
-  Rijos, Avery. The CTP Body of Knowledge (CTPBOK), Reference Edition.
-  Licensed under CC BY 4.0. https://doi.org/10.5281/zenodo.25640933
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions: the above copyright
+notice and this permission notice shall be included in all copies or
+substantial portions of the Software. THE SOFTWARE IS PROVIDED "AS IS",
+WITHOUT WARRANTY OF ANY KIND.

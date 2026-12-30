@@ -1,0 +1,578 @@
+entries:
+- title: sidebar
+  product: CTPBOK
+  version: "2.0"
+  folders:
+  - title: Home
+    output: web
+    folderitems:
+    - title: CTPBOK home
+      url: /index.html
+      output: web
+  - title: "Front matter"
+    output: web
+    folderitems:
+    - title: "Title page"
+      url: /title-page.html
+      output: web
+  - title: "Contents"
+    output: web
+    folderitems:
+    - title: "Contents"
+      url: /contents.html
+      output: web
+  - title: "List of Figures"
+    output: web
+    folderitems:
+    - title: "List of Figures"
+      url: /list-of-figures.html
+      output: web
+  - title: "Author’s Note"
+    output: web
+    folderitems:
+    - title: "Author’s Note"
+      url: /authors-note.html
+      output: web
+  - title: "Introduction to the Critical Technical Pluralism Body of Knowledge (CTPBOK)"
+    output: web
+    folderitems:
+    - title: "Introduction to the Critical Technical Pluralism Body of Knowledge (CTPBOK)"
+      url: /introduction-to-the-critical-technical-pluralism-body-of-knowledge-ctpbok.html
+      output: web
+    - title: "1. Introduction"
+      url: /1-introduction.html
+      output: web
+    - title: "2. Background and rationale"
+      url: /2-background-and-rationale.html
+      output: web
+    - title: "3. The problem addressed by the CTPBOK"
+      url: /3-the-problem-addressed-by-the-ctpbok.html
+      output: web
+    - title: "4. What is Critical Technical Pluralism?"
+      url: /4-what-is-critical-technical-pluralism.html
+      output: web
+    - title: "5. CTP as a meta-methodology"
+      url: /5-ctp-as-a-meta-methodology.html
+      output: web
+    - title: "The CTPBOK as a Methodological Reference"
+      url: /the-ctpbok-as-a-methodological-reference.html
+      output: web
+    - title: "The Purpose and Function of the CTPBOK"
+      url: /the-purpose-and-function-of-the-ctpbok.html
+      output: web
+    - title: "6. Purpose and objectives"
+      url: /6-purpose-and-objectives.html
+      output: web
+    - title: "7. Structure of the CTPBOK"
+      url: /7-structure-of-the-ctpbok.html
+      output: web
+    - title: "8. How the CTPBOK is applied"
+      url: /8-how-the-ctpbok-is-applied.html
+      output: web
+    - title: "9. Toward the professionalization of thinking and analysis"
+      url: /9-toward-the-professionalization-of-thinking-and-analysis.html
+      output: web
+    - title: "10. Relationship to existing intellectual traditions"
+      url: /10-relationship-to-existing-intellectual-traditions.html
+      output: web
+    - title: "11. Application to artificial intelligence"
+      url: /11-application-to-artificial-intelligence.html
+      output: web
+    - title: "12. Intended audience and scope of application"
+      url: /12-intended-audience-and-scope-of-application.html
+      output: web
+    - title: "13. Methodological quality and proportionality"
+      url: /13-methodological-quality-and-proportionality.html
+      output: web
+    - title: "14. Constitutive revisability and methodological validation"
+      url: /14-constitutive-revisability-and-methodological-validation.html
+      output: web
+    - title: "15. Limitations and boundaries"
+      url: /15-limitations-and-boundaries.html
+      output: web
+    - title: "16. Vision and long-term development"
+      url: /16-vision-and-long-term-development.html
+      output: web
+    - title: "17. Concluding statement"
+      url: /17-concluding-statement.html
+      output: web
+  - title: "How to use this reference"
+    output: web
+    folderitems:
+    - title: "How to use this reference"
+      url: /how-to-use-this-reference.html
+      output: web
+  - title: "What counts as better service?"
+    output: web
+    folderitems:
+    - title: "What counts as better service?"
+      url: /what-counts-as-better-service.html
+      output: web
+  - title: "Key terms and conventions"
+    output: web
+    folderitems:
+    - title: "Key terms and conventions"
+      url: /key-terms-and-conventions.html
+      output: web
+  - title: "The purpose of a meta-methodology"
+    output: web
+    folderitems:
+    - title: "The purpose of a meta-methodology"
+      url: /the-purpose-of-a-meta-methodology.html
+      output: web
+  - title: "Reference architecture of the CTP Body of Knowledge"
+    output: web
+    folderitems:
+    - title: "Reference architecture of the CTP Body of Knowledge"
+      url: /reference-architecture-of-the-ctp-body-of-knowledge.html
+      output: web
+    - title: "How to use this body of knowledge"
+      url: /how-to-use-this-body-of-knowledge.html
+      output: web
+    - title: "Reading map"
+      url: /reading-map.html
+      output: web
+  - title: "1.0 Foundations"
+    output: web
+    folderitems:
+    - title: "1.0 Foundations"
+      url: /1-0-foundations.html
+      output: web
+    - title: "1.1 Ontological orientation"
+      url: /1-1-ontological-orientation.html
+      output: web
+    - title: "1.2 Epistemic fallibilism and realism"
+      url: /1-2-epistemic-fallibilism-and-realism.html
+      output: web
+    - title: "1.3 Material grounding"
+      url: /1-3-material-grounding.html
+      output: web
+    - title: "1.4 Pluralism and non-monism"
+      url: /1-4-pluralism-and-non-monism.html
+      output: web
+    - title: "1.5 Normative transparency"
+      url: /1-5-normative-transparency.html
+      output: web
+    - title: "1.6 Technical rationality and intellectual autonomy"
+      url: /1-6-technical-rationality-and-intellectual-autonomy.html
+      output: web
+    - title: "1.7 Epistemic warrant"
+      url: /1-7-epistemic-warrant.html
+      output: web
+    - title: "1.8 The knowing subject"
+      url: /1-8-the-knowing-subject.html
+      output: web
+    - title: "1.X Integrative exposition"
+      url: /1-x-integrative-exposition.html
+      output: web
+  - title: "2.0 Constitution of inquiry"
+    output: web
+    folderitems:
+    - title: "2.0 Constitution of inquiry"
+      url: /2-0-constitution-of-inquiry.html
+      output: web
+    - title: "2.1 Problematization"
+      url: /2-1-problematization.html
+      output: web
+    - title: "2.2 Conceptual analysis"
+      url: /2-2-conceptual-analysis.html
+      output: web
+    - title: "2.3 Boundary determination"
+      url: /2-3-boundary-determination.html
+      output: web
+    - title: "2.4 Abstraction and analytical levels"
+      url: /2-4-abstraction-and-analytical-levels.html
+      output: web
+    - title: "2.5 Standpoint and interpretive inquiry"
+      url: /2-5-standpoint-and-interpretive-inquiry.html
+      output: web
+    - title: "2.6 Question classification and analytical purpose"
+      url: /2-6-question-classification-and-analytical-purpose.html
+      output: web
+    - title: "2.7 Construction and transfer of abstractions"
+      url: /2-7-construction-and-transfer-of-abstractions.html
+      output: web
+    - title: "2.8 Representation and modeling"
+      url: /2-8-representation-and-modeling.html
+      output: web
+    - title: "2.X Integrative exposition"
+      url: /2-x-integrative-exposition.html
+      output: web
+  - title: "3.0 Analysis of actuality"
+    output: web
+    folderitems:
+    - title: "3.0 Analysis of actuality"
+      url: /3-0-analysis-of-actuality.html
+      output: web
+    - title: "3.1 Structural thinking"
+      url: /3-1-structural-thinking.html
+      output: web
+    - title: "3.2 Functional thinking"
+      url: /3-2-functional-thinking.html
+      output: web
+    - title: "3.3 Technical and mechanism-oriented thinking"
+      url: /3-3-technical-and-mechanism-oriented-thinking.html
+      output: web
+    - title: "3.4 Material thinking"
+      url: /3-4-material-thinking.html
+      output: web
+    - title: "3.5 Relational and systemic thinking"
+      url: /3-5-relational-and-systemic-thinking.html
+      output: web
+    - title: "3.6 Causal thinking"
+      url: /3-6-causal-thinking.html
+      output: web
+    - title: "3.7 Processual and temporal thinking"
+      url: /3-7-processual-and-temporal-thinking.html
+      output: web
+    - title: "3.8 Historical and contextual thinking"
+      url: /3-8-historical-and-contextual-thinking.html
+      output: web
+    - title: "3.9 Agent, institutional, and interpretive thinking"
+      url: /3-9-agent-institutional-and-interpretive-thinking.html
+      output: web
+    - title: "3.10 Meaning, experience and aesthetic judgment"
+      url: /3-10-meaning-experience-and-aesthetic-judgment.html
+      output: web
+    - title: "3.X Integrative exposition"
+      url: /3-x-integrative-exposition.html
+      output: web
+  - title: "4.0 Critical interrogation"
+    output: web
+    folderitems:
+    - title: "4.0 Critical interrogation"
+      url: /4-0-critical-interrogation.html
+      output: web
+    - title: "4.1 Assumption analysis"
+      url: /4-1-assumption-analysis.html
+      output: web
+    - title: "4.2 Constitutive and parametric critique"
+      url: /4-2-constitutive-and-parametric-critique.html
+      output: web
+    - title: "4.3 Contradiction, constraint, and failure analysis"
+      url: /4-3-contradiction-constraint-and-failure-analysis.html
+      output: web
+    - title: "4.4 Power and dependency critique"
+      url: /4-4-power-and-dependency-critique.html
+      output: web
+    - title: "4.5 Ideological and normative critique"
+      url: /4-5-ideological-and-normative-critique.html
+      output: web
+    - title: "4.6 Epistemological critique and adversarial testing"
+      url: /4-6-epistemological-critique-and-adversarial-testing.html
+      output: web
+    - title: "4.7 Formation and revision of objectives"
+      url: /4-7-formation-and-revision-of-objectives.html
+      output: web
+    - title: "4.X Integrative exposition"
+      url: /4-x-integrative-exposition.html
+      output: web
+  - title: "5.0 Analysis of possibility"
+    output: web
+    folderitems:
+    - title: "5.0 Analysis of possibility"
+      url: /5-0-analysis-of-possibility.html
+      output: web
+    - title: "5.1 Possibilistic thinking"
+      url: /5-1-possibilistic-thinking.html
+      output: web
+    - title: "5.2 Counterfactual thinking"
+      url: /5-2-counterfactual-thinking.html
+      output: web
+    - title: "5.3 Parametric and configurational thinking"
+      url: /5-3-parametric-and-configurational-thinking.html
+      output: web
+    - title: "5.4 Functional equivalence and substitution"
+      url: /5-4-functional-equivalence-and-substitution.html
+      output: web
+    - title: "5.5 Architectural and design thinking"
+      url: /5-5-architectural-and-design-thinking.html
+      output: web
+    - title: "5.6 Modal differentiation and possibility frontier"
+      url: /5-6-modal-differentiation-and-possibility-frontier.html
+      output: web
+    - title: "5.7 Discovery and intellectual creativity"
+      url: /5-7-discovery-and-intellectual-creativity.html
+      output: web
+    - title: "5.X Integrative exposition"
+      url: /5-x-integrative-exposition.html
+      output: web
+  - title: "6.0 Evaluation and intellectual judgment"
+    output: web
+    folderitems:
+    - title: "6.0 Evaluation and intellectual judgment"
+      url: /6-0-evaluation-and-intellectual-judgment.html
+      output: web
+    - title: "6.1 Evidential and epistemic judgment"
+      url: /6-1-evidential-and-epistemic-judgment.html
+      output: web
+    - title: "6.2 Comparative and contextual judgment"
+      url: /6-2-comparative-and-contextual-judgment.html
+      output: web
+    - title: "6.3 Normative reasoning and objective constitution"
+      url: /6-3-normative-reasoning-and-objective-constitution.html
+      output: web
+    - title: "6.4 Objective plurality and multi-agent judgment"
+      url: /6-4-objective-plurality-and-multi-agent-judgment.html
+      output: web
+    - title: "6.5 Feasibility, viability, and robustness reasoning"
+      url: /6-5-feasibility-viability-and-robustness-reasoning.html
+      output: web
+    - title: "6.6 Trade-off and opportunity reasoning"
+      url: /6-6-trade-off-and-opportunity-reasoning.html
+      output: web
+    - title: "6.7 Distributional and consequence analysis"
+      url: /6-7-distributional-and-consequence-analysis.html
+      output: web
+    - title: "6.8 Epistemic adjudication"
+      url: /6-8-epistemic-adjudication.html
+      output: web
+    - title: "6.9 Uncertainty, ignorance and adaptive judgment"
+      url: /6-9-uncertainty-ignorance-and-adaptive-judgment.html
+      output: web
+    - title: "6.10 Meta-ethics of evaluation"
+      url: /6-10-meta-ethics-of-evaluation.html
+      output: web
+    - title: "6.X Integrative exposition"
+      url: /6-x-integrative-exposition.html
+      output: web
+  - title: "7.0 Practical and transformative thinking"
+    output: web
+    folderitems:
+    - title: "7.0 Practical and transformative thinking"
+      url: /7-0-practical-and-transformative-thinking.html
+      output: web
+    - title: "7.1 Practical judgment and intervention"
+      url: /7-1-practical-judgment-and-intervention.html
+      output: web
+    - title: "7.2 Capability and enabling-condition analysis"
+      url: /7-2-capability-and-enabling-condition-analysis.html
+      output: web
+    - title: "7.3 Strategic and transition thinking"
+      url: /7-3-strategic-and-transition-thinking.html
+      output: web
+    - title: "7.4 Experimental, adaptive, and reproductive thinking"
+      url: /7-4-experimental-adaptive-and-reproductive-thinking.html
+      output: web
+    - title: "7.5 Experimental design and iterative learning"
+      url: /7-5-experimental-design-and-iterative-learning.html
+      output: web
+    - title: "7.X Integrative exposition"
+      url: /7-x-integrative-exposition.html
+      output: web
+  - title: "8.0 Meta-methodological integration"
+    output: web
+    folderitems:
+    - title: "8.0 Meta-methodological integration"
+      url: /8-0-meta-methodological-integration.html
+      output: web
+    - title: "8.1 Selection of intellectual operations"
+      url: /8-1-selection-of-intellectual-operations.html
+      output: web
+    - title: "8.2 Integration across levels and perspectives"
+      url: /8-2-integration-across-levels-and-perspectives.html
+      output: web
+    - title: "8.3 Resolution of methodological conflict"
+      url: /8-3-resolution-of-methodological-conflict.html
+      output: web
+    - title: "8.4 Synthesis and provisional closure"
+      url: /8-4-synthesis-and-provisional-closure.html
+      output: web
+    - title: "8.5 Reflexivity and meta-methodological revision"
+      url: /8-5-reflexivity-and-meta-methodological-revision.html
+      output: web
+    - title: "8.6 Intersubjective and collective inquiry"
+      url: /8-6-intersubjective-and-collective-inquiry.html
+      output: web
+    - title: "8.7 Methodological interoperability"
+      url: /8-7-methodological-interoperability.html
+      output: web
+    - title: "8.8 Methodological economy and closure"
+      url: /8-8-methodological-economy-and-closure.html
+      output: web
+    - title: "8.9 Methodological validation"
+      url: /8-9-methodological-validation.html
+      output: web
+    - title: "8.X Integrative exposition"
+      url: /8-x-integrative-exposition.html
+      output: web
+  - title: "9.0 Applied synthesis and use of the reference architecture"
+    output: web
+    folderitems:
+    - title: "9.0 Applied synthesis and use of the reference architecture"
+      url: /9-0-applied-synthesis-and-use-of-the-reference-architecture.html
+      output: web
+    - title: "9.1 Worked inquiry — housing provision"
+      url: /9-1-worked-inquiry-housing-provision.html
+      output: web
+    - title: "9.2 Navigating the domains during inquiry"
+      url: /9-2-navigating-the-domains-during-inquiry.html
+      output: web
+    - title: "9.3 Intellectual outcomes rather than formal deliverables"
+      url: /9-3-intellectual-outcomes-rather-than-formal-deliverables.html
+      output: web
+    - title: "9.4 Development and revision of the body of knowledge"
+      url: /9-4-development-and-revision-of-the-body-of-knowledge.html
+      output: web
+    - title: "9.5 Worked decision — who should control the work schedule?"
+      url: /9-5-worked-decision-who-should-control-the-work-schedule.html
+      output: web
+    - title: "9.6 Selecting a method when inquiry stalls"
+      url: /9-6-selecting-a-method-when-inquiry-stalls.html
+      output: web
+    - title: "9.7 A reusable form of argument"
+      url: /9-7-a-reusable-form-of-argument.html
+      output: web
+    - title: "9.8 Assessing the quality of an inquiry"
+      url: /9-8-assessing-the-quality-of-an-inquiry.html
+      output: web
+    - title: "9.9 Developing and testing CTP"
+      url: /9-9-developing-and-testing-ctp.html
+      output: web
+    - title: "9.10 Worked adjudication — what did the cooperative improve?"
+      url: /9-10-worked-adjudication-what-did-the-cooperative-improve.html
+      output: web
+    - title: "9.11 A comparative test of the framework"
+      url: /9-11-a-comparative-test-of-the-framework.html
+      output: web
+  - title: "10.0 Tools and techniques for thinking and analysis"
+    output: web
+    folderitems:
+    - title: "10.0 Tools and techniques for thinking and analysis"
+      url: /10-0-tools-and-techniques-for-thinking-and-analysis.html
+      output: web
+    - title: "10.1 Foundations"
+      url: /10-1-foundations.html
+      output: web
+    - title: "10.2 Constitution of inquiry"
+      url: /10-2-constitution-of-inquiry.html
+      output: web
+    - title: "10.3 Analysis of actuality"
+      url: /10-3-analysis-of-actuality.html
+      output: web
+    - title: "10.4 Critical interrogation"
+      url: /10-4-critical-interrogation.html
+      output: web
+    - title: "10.5 Analysis of possibility"
+      url: /10-5-analysis-of-possibility.html
+      output: web
+    - title: "10.6 Evaluation and intellectual judgment"
+      url: /10-6-evaluation-and-intellectual-judgment.html
+      output: web
+    - title: "10.7 Practical and transformative thinking"
+      url: /10-7-practical-and-transformative-thinking.html
+      output: web
+    - title: "10.8 Meta-methodological integration"
+      url: /10-8-meta-methodological-integration.html
+      output: web
+    - title: "10.9 Applied synthesis and use of the reference architecture"
+      url: /10-9-applied-synthesis-and-use-of-the-reference-architecture.html
+      output: web
+    - title: "10.10 Reusable tools and working forms"
+      url: /10-10-reusable-tools-and-working-forms.html
+      output: web
+    - title: "10.11 Worked sequence from a record to a decision"
+      url: /10-11-worked-sequence-from-a-record-to-a-decision.html
+      output: web
+  - title: "Conclusion"
+    output: web
+    folderitems:
+    - title: "Conclusion"
+      url: /conclusion.html
+      output: web
+  - title: "Appendix A — Reference index for the fifteen extensions"
+    output: web
+    folderitems:
+    - title: "Appendix A — Reference index for the fifteen extensions"
+      url: /appendix-a-reference-index-for-the-fifteen-extensions.html
+      output: web
+  - title: "Appendix B — Index of components"
+    output: web
+    folderitems:
+    - title: "Appendix B — Index of components"
+      url: /appendix-b-index-of-components.html
+      output: web
+    - title: "Component index  /  continued"
+      url: /component-index-continued.html
+      output: web
+    - title: "Component index  /  continued"
+      url: /component-index-continued-2.html
+      output: web
+    - title: "Component index  /  continued"
+      url: /component-index-continued-3.html
+      output: web
+  - title: "Appendix C — Document history and editorial notes"
+    output: web
+    folderitems:
+    - title: "Appendix C — Document history and editorial notes"
+      url: /appendix-c-document-history-and-editorial-notes.html
+      output: web
+  - title: "Appendix D   /   Cross-referenced glossary"
+    output: web
+    folderitems:
+    - title: "Appendix D   /   Cross-referenced glossary"
+      url: /appendix-d-cross-referenced-glossary.html
+      output: web
+    - title: "A      Glossary index"
+      url: /a-glossary-index.html
+      output: web
+    - title: "B      Glossary index"
+      url: /b-glossary-index.html
+      output: web
+    - title: "C      Glossary index"
+      url: /c-glossary-index.html
+      output: web
+    - title: "D      Glossary index"
+      url: /d-glossary-index.html
+      output: web
+    - title: "E      Glossary index"
+      url: /e-glossary-index.html
+      output: web
+    - title: "F      Glossary index"
+      url: /f-glossary-index.html
+      output: web
+    - title: "H      Glossary index"
+      url: /h-glossary-index.html
+      output: web
+    - title: "I      Glossary index"
+      url: /i-glossary-index.html
+      output: web
+    - title: "L      Glossary index"
+      url: /l-glossary-index.html
+      output: web
+    - title: "M      Glossary index"
+      url: /m-glossary-index.html
+      output: web
+    - title: "N      Glossary index"
+      url: /n-glossary-index.html
+      output: web
+    - title: "O      Glossary index"
+      url: /o-glossary-index.html
+      output: web
+    - title: "P      Glossary index"
+      url: /p-glossary-index.html
+      output: web
+    - title: "R      Glossary index"
+      url: /r-glossary-index.html
+      output: web
+    - title: "S      Glossary index"
+      url: /s-glossary-index.html
+      output: web
+    - title: "T      Glossary index"
+      url: /t-glossary-index.html
+      output: web
+    - title: "U      Glossary index"
+      url: /u-glossary-index.html
+      output: web
+    - title: "V      Glossary index"
+      url: /v-glossary-index.html
+      output: web
+    - title: "W      Glossary index"
+      url: /w-glossary-index.html
+      output: web
+  - title: "Copyright, Licensing, Attribution, and Disclaimer"
+    output: web
+    folderitems:
+    - title: "Copyright, Licensing, Attribution, and Disclaimer"
+      url: /copyright-licensing-attribution-and-disclaimer.html
+      output: web

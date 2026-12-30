@@ -1,0 +1,15 @@
+<ul class="sidebar-nav">
+{% for entry in site.data.sidebars.mydoc_sidebar.entries %}
+  <li class="sidebar-product">{{ entry.product }} <span class="version">v{{ entry.version }}</span></li>
+  {% for folder in entry.folders %}
+  <li class="sidebar-folder">
+    <span class="folder-title">{{ folder.title }}</span>
+    <ul>
+      {% for item in folder.folderitems %}
+      <li><a href="{{ item.url | remove_first: '/' }}"{% if page.url == item.url %} class="active"{% endif %}>{{ item.title }}</a></li>
+      {% endfor %}
+    </ul>
+  </li>
+  {% endfor %}
+{% endfor %}
+</ul>

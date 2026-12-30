@@ -1,0 +1,20 @@
+topnav:
+- title: Home
+  url: /index.html
+- title: Introduction
+  url: /introduction-to-the-critical-technical-pluralism-body-of-knowledge-ctpbok.html
+- title: Domains
+  url: /1-0-foundations.html
+- title: Tools and techniques
+  url: /10-0-tools-and-techniques-for-thinking-and-analysis.html
+- title: Glossary
+  url: /appendix-d-cross-referenced-glossary.html
+- title: Contribute
+  url: /contributing.html
+topnav_dropdowns:
+- title: About
+  folders:
+  - title: Zenodo record (v2.0)
+    url: https://doi.org/10.5281/zenodo.25736733
+  - title: License (CC BY 4.0)
+    url: https://creativecommons.org/licenses/by/4.0/
