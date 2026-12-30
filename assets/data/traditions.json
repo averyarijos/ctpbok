@@ -1,0 +1,955 @@
+{
+ "version": "3.1-draft",
+ "section": "11.0 Comparative Analysis of Intellectual Traditions",
+ "fields": [
+  {
+   "id": "11.2",
+   "name": "Philosophy and epistemology",
+   "schools": [
+    "Philosophy and epistemology"
+   ],
+   "url": "11-2-philosophy-and-epistemology.html"
+  },
+  {
+   "id": "11.3",
+   "name": "Logic and argumentation",
+   "schools": [
+    "Logic and argumentation"
+   ],
+   "url": "11-3-logic-and-argumentation.html"
+  },
+  {
+   "id": "11.4",
+   "name": "Philosophy of science",
+   "schools": [
+    "Philosophy of science and research methods"
+   ],
+   "url": "11-4-philosophy-of-science.html"
+  },
+  {
+   "id": "11.5",
+   "name": "Systems and cybernetic traditions",
+   "schools": [
+    "Systems thinking, cybernetics and complexity"
+   ],
+   "url": "11-5-systems-and-cybernetic-traditions.html"
+  },
+  {
+   "id": "11.6",
+   "name": "Critical and dialectical traditions",
+   "schools": [
+    "Critical theory, Marxism and political economy",
+    "Social theory, institutions and power"
+   ],
+   "url": "11-6-critical-and-dialectical-traditions.html"
+  },
+  {
+   "id": "11.7",
+   "name": "Engineering and design traditions",
+   "schools": [
+    "Engineering, design and architecture"
+   ],
+   "url": "11-7-engineering-and-design-traditions.html"
+  },
+  {
+   "id": "11.8",
+   "name": "Management and organizational traditions",
+   "schools": [
+    "Management, operations and organizations"
+   ],
+   "url": "11-8-management-and-organizational-traditions.html"
+  },
+  {
+   "id": "11.9",
+   "name": "Decision and mathematical traditions",
+   "schools": [
+    "Economics and decision theory",
+    "Statistics, measurement and data",
+    "Computation, information and AI"
+   ],
+   "url": "11-9-decision-and-mathematical-traditions.html"
+  },
+  {
+   "id": "11.10",
+   "name": "Social and interpretive traditions",
+   "schools": [
+    "Social theory, institutions and power",
+    "History, hermeneutics and phenomenology",
+    "Cognitive science and psychology",
+    "Ethics and political philosophy",
+    "Ecology, material and process thought",
+    "Futures, strategy and foresight"
+   ],
+   "url": "11-10-social-and-interpretive-traditions.html"
+  }
+ ],
+ "traditions": [
+  {
+   "id": "11.2.1",
+   "field_id": "11.2",
+   "field": "Philosophy and epistemology",
+   "schools": [
+    "Philosophy and epistemology"
+   ],
+   "name": "Analytic philosophy",
+   "slug": "analytic-philosophy",
+   "url": "tradition-analytic-philosophy.html"
+  },
+  {
+   "id": "11.2.2",
+   "field_id": "11.2",
+   "field": "Philosophy and epistemology",
+   "schools": [
+    "Philosophy and epistemology"
+   ],
+   "name": "Continental philosophy",
+   "slug": "continental-philosophy",
+   "url": "tradition-continental-philosophy.html"
+  },
+  {
+   "id": "11.2.3",
+   "field_id": "11.2",
+   "field": "Philosophy and epistemology",
+   "schools": [
+    "Philosophy and epistemology"
+   ],
+   "name": "Pragmatism",
+   "slug": "pragmatism",
+   "url": "tradition-pragmatism.html"
+  },
+  {
+   "id": "11.2.4",
+   "field_id": "11.2",
+   "field": "Philosophy and epistemology",
+   "schools": [
+    "Philosophy and epistemology"
+   ],
+   "name": "Phenomenology",
+   "slug": "phenomenology",
+   "url": "tradition-phenomenology.html"
+  },
+  {
+   "id": "11.2.5",
+   "field_id": "11.2",
+   "field": "Philosophy and epistemology",
+   "schools": [
+    "Philosophy and epistemology"
+   ],
+   "name": "Hermeneutics",
+   "slug": "hermeneutics",
+   "url": "tradition-hermeneutics.html"
+  },
+  {
+   "id": "11.2.6",
+   "field_id": "11.2",
+   "field": "Philosophy and epistemology",
+   "schools": [
+    "Philosophy and epistemology"
+   ],
+   "name": "Empiricism",
+   "slug": "empiricism",
+   "url": "tradition-empiricism.html"
+  },
+  {
+   "id": "11.2.7",
+   "field_id": "11.2",
+   "field": "Philosophy and epistemology",
+   "schools": [
+    "Philosophy and epistemology"
+   ],
+   "name": "Rationalism",
+   "slug": "rationalism",
+   "url": "tradition-rationalism.html"
+  },
+  {
+   "id": "11.2.8",
+   "field_id": "11.2",
+   "field": "Philosophy and epistemology",
+   "schools": [
+    "Philosophy and epistemology"
+   ],
+   "name": "Critical realism",
+   "slug": "critical-realism",
+   "url": "tradition-critical-realism.html"
+  },
+  {
+   "id": "11.2.9",
+   "field_id": "11.2",
+   "field": "Philosophy and epistemology",
+   "schools": [
+    "Philosophy and epistemology"
+   ],
+   "name": "Constructivism and social constructionism",
+   "slug": "constructivism-and-social-constructionism",
+   "url": "tradition-constructivism-and-social-constructionism.html"
+  },
+  {
+   "id": "11.3.1",
+   "field_id": "11.3",
+   "field": "Logic and argumentation",
+   "schools": [
+    "Logic and argumentation"
+   ],
+   "name": "Formal logic",
+   "slug": "formal-logic",
+   "url": "tradition-formal-logic.html"
+  },
+  {
+   "id": "11.3.2",
+   "field_id": "11.3",
+   "field": "Logic and argumentation",
+   "schools": [
+    "Logic and argumentation"
+   ],
+   "name": "Informal logic and argumentation theory",
+   "slug": "informal-logic-and-argumentation-theory",
+   "url": "tradition-informal-logic-and-argumentation-theory.html"
+  },
+  {
+   "id": "11.3.3",
+   "field_id": "11.3",
+   "field": "Logic and argumentation",
+   "schools": [
+    "Logic and argumentation"
+   ],
+   "name": "Rhetoric",
+   "slug": "rhetoric",
+   "url": "tradition-rhetoric.html"
+  },
+  {
+   "id": "11.3.4",
+   "field_id": "11.3",
+   "field": "Logic and argumentation",
+   "schools": [
+    "Logic and argumentation"
+   ],
+   "name": "Dialectic as a method of argument",
+   "slug": "dialectic-as-a-method-of-argument",
+   "url": "tradition-dialectic-as-a-method-of-argument.html"
+  },
+  {
+   "id": "11.3.5",
+   "field_id": "11.3",
+   "field": "Logic and argumentation",
+   "schools": [
+    "Logic and argumentation"
+   ],
+   "name": "Bayesian reasoning",
+   "slug": "bayesian-reasoning",
+   "url": "tradition-bayesian-reasoning.html"
+  },
+  {
+   "id": "11.3.6",
+   "field_id": "11.3",
+   "field": "Logic and argumentation",
+   "schools": [
+    "Logic and argumentation"
+   ],
+   "name": "The critical thinking movement",
+   "slug": "the-critical-thinking-movement",
+   "url": "tradition-the-critical-thinking-movement.html"
+  },
+  {
+   "id": "11.4.1",
+   "field_id": "11.4",
+   "field": "Philosophy of science",
+   "schools": [
+    "Philosophy of science and research methods"
+   ],
+   "name": "Logical positivism and logical empiricism",
+   "slug": "logical-positivism-and-logical-empiricism",
+   "url": "tradition-logical-positivism-and-logical-empiricism.html"
+  },
+  {
+   "id": "11.4.2",
+   "field_id": "11.4",
+   "field": "Philosophy of science",
+   "schools": [
+    "Philosophy of science and research methods"
+   ],
+   "name": "Popperian falsificationism",
+   "slug": "popperian-falsificationism",
+   "url": "tradition-popperian-falsificationism.html"
+  },
+  {
+   "id": "11.4.3",
+   "field_id": "11.4",
+   "field": "Philosophy of science",
+   "schools": [
+    "Philosophy of science and research methods"
+   ],
+   "name": "Kuhnian paradigms and scientific revolutions",
+   "slug": "kuhnian-paradigms-and-scientific-revolutions",
+   "url": "tradition-kuhnian-paradigms-and-scientific-revolutions.html"
+  },
+  {
+   "id": "11.4.4",
+   "field_id": "11.4",
+   "field": "Philosophy of science",
+   "schools": [
+    "Philosophy of science and research methods"
+   ],
+   "name": "Lakatosian research programmes",
+   "slug": "lakatosian-research-programmes",
+   "url": "tradition-lakatosian-research-programmes.html"
+  },
+  {
+   "id": "11.4.5",
+   "field_id": "11.4",
+   "field": "Philosophy of science",
+   "schools": [
+    "Philosophy of science and research methods"
+   ],
+   "name": "Feyerabendian methodological pluralism",
+   "slug": "feyerabendian-methodological-pluralism",
+   "url": "tradition-feyerabendian-methodological-pluralism.html"
+  },
+  {
+   "id": "11.4.6",
+   "field_id": "11.4",
+   "field": "Philosophy of science",
+   "schools": [
+    "Philosophy of science and research methods"
+   ],
+   "name": "Scientific realism and instrumentalism",
+   "slug": "scientific-realism-and-instrumentalism",
+   "url": "tradition-scientific-realism-and-instrumentalism.html"
+  },
+  {
+   "id": "11.4.7",
+   "field_id": "11.4",
+   "field": "Philosophy of science",
+   "schools": [
+    "Philosophy of science and research methods"
+   ],
+   "name": "Feminist and standpoint philosophy of science",
+   "slug": "feminist-and-standpoint-philosophy-of-science",
+   "url": "tradition-feminist-and-standpoint-philosophy-of-science.html"
+  },
+  {
+   "id": "11.4.8",
+   "field_id": "11.4",
+   "field": "Philosophy of science",
+   "schools": [
+    "Philosophy of science and research methods"
+   ],
+   "name": "Science and technology studies",
+   "slug": "science-and-technology-studies",
+   "url": "tradition-science-and-technology-studies.html"
+  },
+  {
+   "id": "11.5.1",
+   "field_id": "11.5",
+   "field": "Systems and cybernetic traditions",
+   "schools": [
+    "Systems thinking, cybernetics and complexity"
+   ],
+   "name": "General systems theory",
+   "slug": "general-systems-theory",
+   "url": "tradition-general-systems-theory.html"
+  },
+  {
+   "id": "11.5.2",
+   "field_id": "11.5",
+   "field": "Systems and cybernetic traditions",
+   "schools": [
+    "Systems thinking, cybernetics and complexity"
+   ],
+   "name": "First-order cybernetics",
+   "slug": "first-order-cybernetics",
+   "url": "tradition-first-order-cybernetics.html"
+  },
+  {
+   "id": "11.5.3",
+   "field_id": "11.5",
+   "field": "Systems and cybernetic traditions",
+   "schools": [
+    "Systems thinking, cybernetics and complexity"
+   ],
+   "name": "Second-order cybernetics",
+   "slug": "second-order-cybernetics",
+   "url": "tradition-second-order-cybernetics.html"
+  },
+  {
+   "id": "11.5.4",
+   "field_id": "11.5",
+   "field": "Systems and cybernetic traditions",
+   "schools": [
+    "Systems thinking, cybernetics and complexity"
+   ],
+   "name": "System dynamics",
+   "slug": "system-dynamics",
+   "url": "tradition-system-dynamics.html"
+  },
+  {
+   "id": "11.5.5",
+   "field_id": "11.5",
+   "field": "Systems and cybernetic traditions",
+   "schools": [
+    "Systems thinking, cybernetics and complexity"
+   ],
+   "name": "Complexity science and complex adaptive systems",
+   "slug": "complexity-science-and-complex-adaptive-systems",
+   "url": "tradition-complexity-science-and-complex-adaptive-systems.html"
+  },
+  {
+   "id": "11.5.6",
+   "field_id": "11.5",
+   "field": "Systems and cybernetic traditions",
+   "schools": [
+    "Systems thinking, cybernetics and complexity"
+   ],
+   "name": "Soft systems methodology",
+   "slug": "soft-systems-methodology",
+   "url": "tradition-soft-systems-methodology.html"
+  },
+  {
+   "id": "11.5.7",
+   "field_id": "11.5",
+   "field": "Systems and cybernetic traditions",
+   "schools": [
+    "Systems thinking, cybernetics and complexity"
+   ],
+   "name": "Management cybernetics and the viable system model",
+   "slug": "management-cybernetics-and-the-viable-system-model",
+   "url": "tradition-management-cybernetics-and-the-viable-system-model.html"
+  },
+  {
+   "id": "11.5.8",
+   "field_id": "11.5",
+   "field": "Systems and cybernetic traditions",
+   "schools": [
+    "Systems thinking, cybernetics and complexity"
+   ],
+   "name": "Critical systems heuristics and boundary critique",
+   "slug": "critical-systems-heuristics-and-boundary-critique",
+   "url": "tradition-critical-systems-heuristics-and-boundary-critique.html"
+  },
+  {
+   "id": "11.5.9",
+   "field_id": "11.5",
+   "field": "Systems and cybernetic traditions",
+   "schools": [
+    "Systems thinking, cybernetics and complexity"
+   ],
+   "name": "Actor-network theory",
+   "slug": "actor-network-theory",
+   "url": "tradition-actor-network-theory.html"
+  },
+  {
+   "id": "11.5.10",
+   "field_id": "11.5",
+   "field": "Systems and cybernetic traditions",
+   "schools": [
+    "Systems thinking, cybernetics and complexity"
+   ],
+   "name": "Socio-technical systems theory",
+   "slug": "socio-technical-systems-theory",
+   "url": "tradition-socio-technical-systems-theory.html"
+  },
+  {
+   "id": "11.6.1",
+   "field_id": "11.6",
+   "field": "Critical and dialectical traditions",
+   "schools": [
+    "Critical theory, Marxism and political economy",
+    "Social theory, institutions and power"
+   ],
+   "name": "Historical materialism and Marxism",
+   "slug": "historical-materialism-and-marxism",
+   "url": "tradition-historical-materialism-and-marxism.html"
+  },
+  {
+   "id": "11.6.2",
+   "field_id": "11.6",
+   "field": "Critical and dialectical traditions",
+   "schools": [
+    "Critical theory, Marxism and political economy",
+    "Social theory, institutions and power"
+   ],
+   "name": "The dialectical method",
+   "slug": "the-dialectical-method",
+   "url": "tradition-the-dialectical-method.html"
+  },
+  {
+   "id": "11.6.3",
+   "field_id": "11.6",
+   "field": "Critical and dialectical traditions",
+   "schools": [
+    "Critical theory, Marxism and political economy",
+    "Social theory, institutions and power"
+   ],
+   "name": "Frankfurt School critical theory",
+   "slug": "frankfurt-school-critical-theory",
+   "url": "tradition-frankfurt-school-critical-theory.html"
+  },
+  {
+   "id": "11.6.4",
+   "field_id": "11.6",
+   "field": "Critical and dialectical traditions",
+   "schools": [
+    "Critical theory, Marxism and political economy",
+    "Social theory, institutions and power"
+   ],
+   "name": "Gramscian hegemony theory",
+   "slug": "gramscian-hegemony-theory",
+   "url": "tradition-gramscian-hegemony-theory.html"
+  },
+  {
+   "id": "11.6.5",
+   "field_id": "11.6",
+   "field": "Critical and dialectical traditions",
+   "schools": [
+    "Critical theory, Marxism and political economy",
+    "Social theory, institutions and power"
+   ],
+   "name": "Feminist theory",
+   "slug": "feminist-theory",
+   "url": "tradition-feminist-theory.html"
+  },
+  {
+   "id": "11.6.6",
+   "field_id": "11.6",
+   "field": "Critical and dialectical traditions",
+   "schools": [
+    "Critical theory, Marxism and political economy",
+    "Social theory, institutions and power"
+   ],
+   "name": "Postcolonial and decolonial theory",
+   "slug": "postcolonial-and-decolonial-theory",
+   "url": "tradition-postcolonial-and-decolonial-theory.html"
+  },
+  {
+   "id": "11.6.7",
+   "field_id": "11.6",
+   "field": "Critical and dialectical traditions",
+   "schools": [
+    "Critical theory, Marxism and political economy",
+    "Social theory, institutions and power"
+   ],
+   "name": "Foucauldian genealogy and analytics of power",
+   "slug": "foucauldian-genealogy-and-analytics-of-power",
+   "url": "tradition-foucauldian-genealogy-and-analytics-of-power.html"
+  },
+  {
+   "id": "11.6.8",
+   "field_id": "11.6",
+   "field": "Critical and dialectical traditions",
+   "schools": [
+    "Critical theory, Marxism and political economy",
+    "Social theory, institutions and power"
+   ],
+   "name": "Critical race theory",
+   "slug": "critical-race-theory",
+   "url": "tradition-critical-race-theory.html"
+  },
+  {
+   "id": "11.7.1",
+   "field_id": "11.7",
+   "field": "Engineering and design traditions",
+   "schools": [
+    "Engineering, design and architecture"
+   ],
+   "name": "Systems engineering",
+   "slug": "systems-engineering",
+   "url": "tradition-systems-engineering.html"
+  },
+  {
+   "id": "11.7.2",
+   "field_id": "11.7",
+   "field": "Engineering and design traditions",
+   "schools": [
+    "Engineering, design and architecture"
+   ],
+   "name": "Design science and the sciences of the artificial",
+   "slug": "design-science-and-the-sciences-of-the-artificial",
+   "url": "tradition-design-science-and-the-sciences-of-the-artificial.html"
+  },
+  {
+   "id": "11.7.3",
+   "field_id": "11.7",
+   "field": "Engineering and design traditions",
+   "schools": [
+    "Engineering, design and architecture"
+   ],
+   "name": "Human-centered design and design thinking",
+   "slug": "human-centered-design-and-design-thinking",
+   "url": "tradition-human-centered-design-and-design-thinking.html"
+  },
+  {
+   "id": "11.7.4",
+   "field_id": "11.7",
+   "field": "Engineering and design traditions",
+   "schools": [
+    "Engineering, design and architecture"
+   ],
+   "name": "Requirements engineering",
+   "slug": "requirements-engineering",
+   "url": "tradition-requirements-engineering.html"
+  },
+  {
+   "id": "11.7.5",
+   "field_id": "11.7",
+   "field": "Engineering and design traditions",
+   "schools": [
+    "Engineering, design and architecture"
+   ],
+   "name": "Model-based systems engineering",
+   "slug": "model-based-systems-engineering",
+   "url": "tradition-model-based-systems-engineering.html"
+  },
+  {
+   "id": "11.7.6",
+   "field_id": "11.7",
+   "field": "Engineering and design traditions",
+   "schools": [
+    "Engineering, design and architecture"
+   ],
+   "name": "Resilience and safety engineering",
+   "slug": "resilience-and-safety-engineering",
+   "url": "tradition-resilience-and-safety-engineering.html"
+  },
+  {
+   "id": "11.7.7",
+   "field_id": "11.7",
+   "field": "Engineering and design traditions",
+   "schools": [
+    "Engineering, design and architecture"
+   ],
+   "name": "Software engineering and agile methods",
+   "slug": "software-engineering-and-agile-methods",
+   "url": "tradition-software-engineering-and-agile-methods.html"
+  },
+  {
+   "id": "11.7.8",
+   "field_id": "11.7",
+   "field": "Engineering and design traditions",
+   "schools": [
+    "Engineering, design and architecture"
+   ],
+   "name": "Architecture and urban design",
+   "slug": "architecture-and-urban-design",
+   "url": "tradition-architecture-and-urban-design.html"
+  },
+  {
+   "id": "11.8.1",
+   "field_id": "11.8",
+   "field": "Management and organizational traditions",
+   "schools": [
+    "Management, operations and organizations"
+   ],
+   "name": "Scientific management",
+   "slug": "scientific-management",
+   "url": "tradition-scientific-management.html"
+  },
+  {
+   "id": "11.8.2",
+   "field_id": "11.8",
+   "field": "Management and organizational traditions",
+   "schools": [
+    "Management, operations and organizations"
+   ],
+   "name": "Human relations and organizational behavior",
+   "slug": "human-relations-and-organizational-behavior",
+   "url": "tradition-human-relations-and-organizational-behavior.html"
+  },
+  {
+   "id": "11.8.3",
+   "field_id": "11.8",
+   "field": "Management and organizational traditions",
+   "schools": [
+    "Management, operations and organizations"
+   ],
+   "name": "Organizational theory: contingency and institutional schools",
+   "slug": "organizational-theory-contingency-and-institutional-schools",
+   "url": "tradition-organizational-theory-contingency-and-institutional-schools.html"
+  },
+  {
+   "id": "11.8.4",
+   "field_id": "11.8",
+   "field": "Management and organizational traditions",
+   "schools": [
+    "Management, operations and organizations"
+   ],
+   "name": "Operations research and management science",
+   "slug": "operations-research-and-management-science",
+   "url": "tradition-operations-research-and-management-science.html"
+  },
+  {
+   "id": "11.8.5",
+   "field_id": "11.8",
+   "field": "Management and organizational traditions",
+   "schools": [
+    "Management, operations and organizations"
+   ],
+   "name": "Lean production and quality management",
+   "slug": "lean-production-and-quality-management",
+   "url": "tradition-lean-production-and-quality-management.html"
+  },
+  {
+   "id": "11.8.6",
+   "field_id": "11.8",
+   "field": "Management and organizational traditions",
+   "schools": [
+    "Management, operations and organizations"
+   ],
+   "name": "Organizational learning",
+   "slug": "organizational-learning",
+   "url": "tradition-organizational-learning.html"
+  },
+  {
+   "id": "11.8.7",
+   "field_id": "11.8",
+   "field": "Management and organizational traditions",
+   "schools": [
+    "Management, operations and organizations"
+   ],
+   "name": "Strategic management",
+   "slug": "strategic-management",
+   "url": "tradition-strategic-management.html"
+  },
+  {
+   "id": "11.8.8",
+   "field_id": "11.8",
+   "field": "Management and organizational traditions",
+   "schools": [
+    "Management, operations and organizations"
+   ],
+   "name": "Professional bodies of knowledge: project, business analysis, and systems engineering",
+   "slug": "professional-bodies-of-knowledge-project-business-analysis-and-systems-engineering",
+   "url": "tradition-professional-bodies-of-knowledge-project-business-analysis-and-systems-engineering.html"
+  },
+  {
+   "id": "11.9.1",
+   "field_id": "11.9",
+   "field": "Decision and mathematical traditions",
+   "schools": [
+    "Economics and decision theory",
+    "Statistics, measurement and data",
+    "Computation, information and AI"
+   ],
+   "name": "Decision theory and expected utility",
+   "slug": "decision-theory-and-expected-utility",
+   "url": "tradition-decision-theory-and-expected-utility.html"
+  },
+  {
+   "id": "11.9.2",
+   "field_id": "11.9",
+   "field": "Decision and mathematical traditions",
+   "schools": [
+    "Economics and decision theory",
+    "Statistics, measurement and data",
+    "Computation, information and AI"
+   ],
+   "name": "Behavioral decision research",
+   "slug": "behavioral-decision-research",
+   "url": "tradition-behavioral-decision-research.html"
+  },
+  {
+   "id": "11.9.3",
+   "field_id": "11.9",
+   "field": "Decision and mathematical traditions",
+   "schools": [
+    "Economics and decision theory",
+    "Statistics, measurement and data",
+    "Computation, information and AI"
+   ],
+   "name": "Game theory",
+   "slug": "game-theory",
+   "url": "tradition-game-theory.html"
+  },
+  {
+   "id": "11.9.4",
+   "field_id": "11.9",
+   "field": "Decision and mathematical traditions",
+   "schools": [
+    "Economics and decision theory",
+    "Statistics, measurement and data",
+    "Computation, information and AI"
+   ],
+   "name": "Multi-criteria decision analysis",
+   "slug": "multi-criteria-decision-analysis",
+   "url": "tradition-multi-criteria-decision-analysis.html"
+  },
+  {
+   "id": "11.9.5",
+   "field_id": "11.9",
+   "field": "Decision and mathematical traditions",
+   "schools": [
+    "Economics and decision theory",
+    "Statistics, measurement and data",
+    "Computation, information and AI"
+   ],
+   "name": "Statistical inference and measurement theory",
+   "slug": "statistical-inference-and-measurement-theory",
+   "url": "tradition-statistical-inference-and-measurement-theory.html"
+  },
+  {
+   "id": "11.9.6",
+   "field_id": "11.9",
+   "field": "Decision and mathematical traditions",
+   "schools": [
+    "Economics and decision theory",
+    "Statistics, measurement and data",
+    "Computation, information and AI"
+   ],
+   "name": "Mathematical modeling and simulation",
+   "slug": "mathematical-modeling-and-simulation",
+   "url": "tradition-mathematical-modeling-and-simulation.html"
+  },
+  {
+   "id": "11.9.7",
+   "field_id": "11.9",
+   "field": "Decision and mathematical traditions",
+   "schools": [
+    "Economics and decision theory",
+    "Statistics, measurement and data",
+    "Computation, information and AI"
+   ],
+   "name": "Information theory",
+   "slug": "information-theory",
+   "url": "tradition-information-theory.html"
+  },
+  {
+   "id": "11.9.8",
+   "field_id": "11.9",
+   "field": "Decision and mathematical traditions",
+   "schools": [
+    "Economics and decision theory",
+    "Statistics, measurement and data",
+    "Computation, information and AI"
+   ],
+   "name": "Computation and artificial intelligence",
+   "slug": "computation-and-artificial-intelligence",
+   "url": "tradition-computation-and-artificial-intelligence.html"
+  },
+  {
+   "id": "11.10.1",
+   "field_id": "11.10",
+   "field": "Social and interpretive traditions",
+   "schools": [
+    "Social theory, institutions and power",
+    "History, hermeneutics and phenomenology",
+    "Cognitive science and psychology",
+    "Ethics and political philosophy",
+    "Ecology, material and process thought",
+    "Futures, strategy and foresight"
+   ],
+   "name": "Classical sociology",
+   "slug": "classical-sociology",
+   "url": "tradition-classical-sociology.html"
+  },
+  {
+   "id": "11.10.2",
+   "field_id": "11.10",
+   "field": "Social and interpretive traditions",
+   "schools": [
+    "Social theory, institutions and power",
+    "History, hermeneutics and phenomenology",
+    "Cognitive science and psychology",
+    "Ethics and political philosophy",
+    "Ecology, material and process thought",
+    "Futures, strategy and foresight"
+   ],
+   "name": "Interpretive social inquiry and ethnography",
+   "slug": "interpretive-social-inquiry-and-ethnography",
+   "url": "tradition-interpretive-social-inquiry-and-ethnography.html"
+  },
+  {
+   "id": "11.10.3",
+   "field_id": "11.10",
+   "field": "Social and interpretive traditions",
+   "schools": [
+    "Social theory, institutions and power",
+    "History, hermeneutics and phenomenology",
+    "Cognitive science and psychology",
+    "Ethics and political philosophy",
+    "Ecology, material and process thought",
+    "Futures, strategy and foresight"
+   ],
+   "name": "Institutional economics and the theory of the commons",
+   "slug": "institutional-economics-and-the-theory-of-the-commons",
+   "url": "tradition-institutional-economics-and-the-theory-of-the-commons.html"
+  },
+  {
+   "id": "11.10.4",
+   "field_id": "11.10",
+   "field": "Social and interpretive traditions",
+   "schools": [
+    "Social theory, institutions and power",
+    "History, hermeneutics and phenomenology",
+    "Cognitive science and psychology",
+    "Ethics and political philosophy",
+    "Ecology, material and process thought",
+    "Futures, strategy and foresight"
+   ],
+   "name": "Political economy",
+   "slug": "political-economy",
+   "url": "tradition-political-economy.html"
+  },
+  {
+   "id": "11.10.5",
+   "field_id": "11.10",
+   "field": "Social and interpretive traditions",
+   "schools": [
+    "Social theory, institutions and power",
+    "History, hermeneutics and phenomenology",
+    "Cognitive science and psychology",
+    "Ethics and political philosophy",
+    "Ecology, material and process thought",
+    "Futures, strategy and foresight"
+   ],
+   "name": "Cognitive science and metacognition",
+   "slug": "cognitive-science-and-metacognition",
+   "url": "tradition-cognitive-science-and-metacognition.html"
+  },
+  {
+   "id": "11.10.6",
+   "field_id": "11.10",
+   "field": "Social and interpretive traditions",
+   "schools": [
+    "Social theory, institutions and power",
+    "History, hermeneutics and phenomenology",
+    "Cognitive science and psychology",
+    "Ethics and political philosophy",
+    "Ecology, material and process thought",
+    "Futures, strategy and foresight"
+   ],
+   "name": "Futures studies and foresight",
+   "slug": "futures-studies-and-foresight",
+   "url": "tradition-futures-studies-and-foresight.html"
+  },
+  {
+   "id": "11.10.7",
+   "field_id": "11.10",
+   "field": "Social and interpretive traditions",
+   "schools": [
+    "Social theory, institutions and power",
+    "History, hermeneutics and phenomenology",
+    "Cognitive science and psychology",
+    "Ethics and political philosophy",
+    "Ecology, material and process thought",
+    "Futures, strategy and foresight"
+   ],
+   "name": "Ethics and political philosophy",
+   "slug": "ethics-and-political-philosophy",
+   "url": "tradition-ethics-and-political-philosophy.html"
+  },
+  {
+   "id": "11.10.8",
+   "field_id": "11.10",
+   "field": "Social and interpretive traditions",
+   "schools": [
+    "Social theory, institutions and power",
+    "History, hermeneutics and phenomenology",
+    "Cognitive science and psychology",
+    "Ethics and political philosophy",
+    "Ecology, material and process thought",
+    "Futures, strategy and foresight"
+   ],
+   "name": "Ecological and resilience thought",
+   "slug": "ecological-and-resilience-thought",
+   "url": "tradition-ecological-and-resilience-thought.html"
+  }
+ ]
+}

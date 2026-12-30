@@ -9,6 +9,9 @@ entries:
     - title: CTPBOK home
       url: /index.html
       output: web
+    - title: Connect via MCP
+      url: /connect-via-mcp.html
+      output: web
     - title: Practitioner pathways
       url: /practitioner-pathways.html
       output: web
@@ -494,6 +497,267 @@ entries:
       output: web
     - title: "10.11 Worked sequence from a record to a decision"
       url: /10-11-worked-sequence-from-a-record-to-a-decision.html
+      output: web
+  - title: "11.0 Comparative Analysis of Intellectual Traditions"
+    output: web
+    folderitems:
+    - title: "11.0 Comparative Analysis of Intellectual Traditions"
+      url: /11-0-comparative-analysis-of-intellectual-traditions.html
+      output: web
+    - title: "11.1 Purpose, scope, and methodology of comparative inquiry"
+      url: /11-1-purpose-scope-and-methodology-of-comparative-inquiry.html
+      output: web
+    - title: "11.2 Philosophy and epistemology"
+      url: /11-2-philosophy-and-epistemology.html
+      output: web
+    - title: "11.3 Logic and argumentation"
+      url: /11-3-logic-and-argumentation.html
+      output: web
+    - title: "11.4 Philosophy of science"
+      url: /11-4-philosophy-of-science.html
+      output: web
+    - title: "11.5 Systems and cybernetic traditions"
+      url: /11-5-systems-and-cybernetic-traditions.html
+      output: web
+    - title: "11.6 Critical and dialectical traditions"
+      url: /11-6-critical-and-dialectical-traditions.html
+      output: web
+    - title: "11.7 Engineering and design traditions"
+      url: /11-7-engineering-and-design-traditions.html
+      output: web
+    - title: "11.8 Management and organizational traditions"
+      url: /11-8-management-and-organizational-traditions.html
+      output: web
+    - title: "11.9 Decision and mathematical traditions"
+      url: /11-9-decision-and-mathematical-traditions.html
+      output: web
+    - title: "11.10 Social and interpretive traditions"
+      url: /11-10-social-and-interpretive-traditions.html
+      output: web
+    - title: "11.11 Comparative methodological synthesis"
+      url: /11-11-comparative-methodological-synthesis.html
+      output: web
+    - title: "11.12 Reflexive analysis of Critical Technical Pluralism"
+      url: /11-12-reflexive-analysis-of-critical-technical-pluralism.html
+      output: web
+    - title: "11.2.1 Analytic philosophy"
+      url: /tradition-analytic-philosophy.html
+      output: web
+    - title: "11.2.2 Continental philosophy"
+      url: /tradition-continental-philosophy.html
+      output: web
+    - title: "11.2.3 Pragmatism"
+      url: /tradition-pragmatism.html
+      output: web
+    - title: "11.2.4 Phenomenology"
+      url: /tradition-phenomenology.html
+      output: web
+    - title: "11.2.5 Hermeneutics"
+      url: /tradition-hermeneutics.html
+      output: web
+    - title: "11.2.6 Empiricism"
+      url: /tradition-empiricism.html
+      output: web
+    - title: "11.2.7 Rationalism"
+      url: /tradition-rationalism.html
+      output: web
+    - title: "11.2.8 Critical realism"
+      url: /tradition-critical-realism.html
+      output: web
+    - title: "11.2.9 Constructivism and social constructionism"
+      url: /tradition-constructivism-and-social-constructionism.html
+      output: web
+    - title: "11.3.1 Formal logic"
+      url: /tradition-formal-logic.html
+      output: web
+    - title: "11.3.2 Informal logic and argumentation theory"
+      url: /tradition-informal-logic-and-argumentation-theory.html
+      output: web
+    - title: "11.3.3 Rhetoric"
+      url: /tradition-rhetoric.html
+      output: web
+    - title: "11.3.4 Dialectic as a method of argument"
+      url: /tradition-dialectic-as-a-method-of-argument.html
+      output: web
+    - title: "11.3.5 Bayesian reasoning"
+      url: /tradition-bayesian-reasoning.html
+      output: web
+    - title: "11.3.6 The critical thinking movement"
+      url: /tradition-the-critical-thinking-movement.html
+      output: web
+    - title: "11.4.1 Logical positivism and logical empiricism"
+      url: /tradition-logical-positivism-and-logical-empiricism.html
+      output: web
+    - title: "11.4.2 Popperian falsificationism"
+      url: /tradition-popperian-falsificationism.html
+      output: web
+    - title: "11.4.3 Kuhnian paradigms and scientific revolutions"
+      url: /tradition-kuhnian-paradigms-and-scientific-revolutions.html
+      output: web
+    - title: "11.4.4 Lakatosian research programmes"
+      url: /tradition-lakatosian-research-programmes.html
+      output: web
+    - title: "11.4.5 Feyerabendian methodological pluralism"
+      url: /tradition-feyerabendian-methodological-pluralism.html
+      output: web
+    - title: "11.4.6 Scientific realism and instrumentalism"
+      url: /tradition-scientific-realism-and-instrumentalism.html
+      output: web
+    - title: "11.4.7 Feminist and standpoint philosophy of science"
+      url: /tradition-feminist-and-standpoint-philosophy-of-science.html
+      output: web
+    - title: "11.4.8 Science and technology studies"
+      url: /tradition-science-and-technology-studies.html
+      output: web
+    - title: "11.5.1 General systems theory"
+      url: /tradition-general-systems-theory.html
+      output: web
+    - title: "11.5.2 First-order cybernetics"
+      url: /tradition-first-order-cybernetics.html
+      output: web
+    - title: "11.5.3 Second-order cybernetics"
+      url: /tradition-second-order-cybernetics.html
+      output: web
+    - title: "11.5.4 System dynamics"
+      url: /tradition-system-dynamics.html
+      output: web
+    - title: "11.5.5 Complexity science and complex adaptive systems"
+      url: /tradition-complexity-science-and-complex-adaptive-systems.html
+      output: web
+    - title: "11.5.6 Soft systems methodology"
+      url: /tradition-soft-systems-methodology.html
+      output: web
+    - title: "11.5.7 Management cybernetics and the viable system model"
+      url: /tradition-management-cybernetics-and-the-viable-system-model.html
+      output: web
+    - title: "11.5.8 Critical systems heuristics and boundary critique"
+      url: /tradition-critical-systems-heuristics-and-boundary-critique.html
+      output: web
+    - title: "11.5.9 Actor-network theory"
+      url: /tradition-actor-network-theory.html
+      output: web
+    - title: "11.5.10 Socio-technical systems theory"
+      url: /tradition-socio-technical-systems-theory.html
+      output: web
+    - title: "11.6.1 Historical materialism and Marxism"
+      url: /tradition-historical-materialism-and-marxism.html
+      output: web
+    - title: "11.6.2 The dialectical method"
+      url: /tradition-the-dialectical-method.html
+      output: web
+    - title: "11.6.3 Frankfurt School critical theory"
+      url: /tradition-frankfurt-school-critical-theory.html
+      output: web
+    - title: "11.6.4 Gramscian hegemony theory"
+      url: /tradition-gramscian-hegemony-theory.html
+      output: web
+    - title: "11.6.5 Feminist theory"
+      url: /tradition-feminist-theory.html
+      output: web
+    - title: "11.6.6 Postcolonial and decolonial theory"
+      url: /tradition-postcolonial-and-decolonial-theory.html
+      output: web
+    - title: "11.6.7 Foucauldian genealogy and analytics of power"
+      url: /tradition-foucauldian-genealogy-and-analytics-of-power.html
+      output: web
+    - title: "11.6.8 Critical race theory"
+      url: /tradition-critical-race-theory.html
+      output: web
+    - title: "11.7.1 Systems engineering"
+      url: /tradition-systems-engineering.html
+      output: web
+    - title: "11.7.2 Design science and the sciences of the artificial"
+      url: /tradition-design-science-and-the-sciences-of-the-artificial.html
+      output: web
+    - title: "11.7.3 Human-centered design and design thinking"
+      url: /tradition-human-centered-design-and-design-thinking.html
+      output: web
+    - title: "11.7.4 Requirements engineering"
+      url: /tradition-requirements-engineering.html
+      output: web
+    - title: "11.7.5 Model-based systems engineering"
+      url: /tradition-model-based-systems-engineering.html
+      output: web
+    - title: "11.7.6 Resilience and safety engineering"
+      url: /tradition-resilience-and-safety-engineering.html
+      output: web
+    - title: "11.7.7 Software engineering and agile methods"
+      url: /tradition-software-engineering-and-agile-methods.html
+      output: web
+    - title: "11.7.8 Architecture and urban design"
+      url: /tradition-architecture-and-urban-design.html
+      output: web
+    - title: "11.8.1 Scientific management"
+      url: /tradition-scientific-management.html
+      output: web
+    - title: "11.8.2 Human relations and organizational behavior"
+      url: /tradition-human-relations-and-organizational-behavior.html
+      output: web
+    - title: "11.8.3 Organizational theory: contingency and institutional schools"
+      url: /tradition-organizational-theory-contingency-and-institutional-schools.html
+      output: web
+    - title: "11.8.4 Operations research and management science"
+      url: /tradition-operations-research-and-management-science.html
+      output: web
+    - title: "11.8.5 Lean production and quality management"
+      url: /tradition-lean-production-and-quality-management.html
+      output: web
+    - title: "11.8.6 Organizational learning"
+      url: /tradition-organizational-learning.html
+      output: web
+    - title: "11.8.7 Strategic management"
+      url: /tradition-strategic-management.html
+      output: web
+    - title: "11.8.8 Professional bodies of knowledge: project, business analysis, and systems engineering"
+      url: /tradition-professional-bodies-of-knowledge-project-business-analysis-and-systems-engineering.html
+      output: web
+    - title: "11.9.1 Decision theory and expected utility"
+      url: /tradition-decision-theory-and-expected-utility.html
+      output: web
+    - title: "11.9.2 Behavioral decision research"
+      url: /tradition-behavioral-decision-research.html
+      output: web
+    - title: "11.9.3 Game theory"
+      url: /tradition-game-theory.html
+      output: web
+    - title: "11.9.4 Multi-criteria decision analysis"
+      url: /tradition-multi-criteria-decision-analysis.html
+      output: web
+    - title: "11.9.5 Statistical inference and measurement theory"
+      url: /tradition-statistical-inference-and-measurement-theory.html
+      output: web
+    - title: "11.9.6 Mathematical modeling and simulation"
+      url: /tradition-mathematical-modeling-and-simulation.html
+      output: web
+    - title: "11.9.7 Information theory"
+      url: /tradition-information-theory.html
+      output: web
+    - title: "11.9.8 Computation and artificial intelligence"
+      url: /tradition-computation-and-artificial-intelligence.html
+      output: web
+    - title: "11.10.1 Classical sociology"
+      url: /tradition-classical-sociology.html
+      output: web
+    - title: "11.10.2 Interpretive social inquiry and ethnography"
+      url: /tradition-interpretive-social-inquiry-and-ethnography.html
+      output: web
+    - title: "11.10.3 Institutional economics and the theory of the commons"
+      url: /tradition-institutional-economics-and-the-theory-of-the-commons.html
+      output: web
+    - title: "11.10.4 Political economy"
+      url: /tradition-political-economy.html
+      output: web
+    - title: "11.10.5 Cognitive science and metacognition"
+      url: /tradition-cognitive-science-and-metacognition.html
+      output: web
+    - title: "11.10.6 Futures studies and foresight"
+      url: /tradition-futures-studies-and-foresight.html
+      output: web
+    - title: "11.10.7 Ethics and political philosophy"
+      url: /tradition-ethics-and-political-philosophy.html
+      output: web
+    - title: "11.10.8 Ecological and resilience thought"
+      url: /tradition-ecological-and-resilience-thought.html
       output: web
   - title: "Conclusion"
     output: web

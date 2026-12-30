@@ -127,3 +127,8 @@ Ways of studying wholes made of interacting parts: feedback, boundaries, delays,
 [Engineering, design and architecture](school-engineering-design-and-architecture.html) · [Ecology, material and process thought](school-ecology-material-and-process-thought.html) · [Computation, information and AI](school-computation-information-and-ai.html)
 
 [All schools of thought](glossary-schools.html) · [Full glossary A–Z](appendix-d-cross-referenced-glossary.html)
+
+
+## Comparative analysis (Section 11)
+
+This school is a vocabulary entry point. The substantive comparative analyses of the traditions behind it are in Section 11: [11.5 Systems and cybernetic traditions](11-5-systems-and-cybernetic-traditions.html). See [11.0 Comparative Analysis of Intellectual Traditions](11-0-comparative-analysis-of-intellectual-traditions.html).

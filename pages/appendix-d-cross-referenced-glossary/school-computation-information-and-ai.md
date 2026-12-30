@@ -94,3 +94,8 @@ How information is represented, processed, and automated, and what changes when 
 [Engineering, design and architecture](school-engineering-design-and-architecture.html) · [Statistics, measurement and data](school-statistics-measurement-and-data.html) · [Cognitive science and psychology](school-cognitive-science-and-psychology.html)
 
 [All schools of thought](glossary-schools.html) · [Full glossary A–Z](appendix-d-cross-referenced-glossary.html)
+
+
+## Comparative analysis (Section 11)
+
+This school is a vocabulary entry point. The substantive comparative analyses of the traditions behind it are in Section 11: [11.9 Decision and mathematical traditions](11-9-decision-and-mathematical-traditions.html). See [11.0 Comparative Analysis of Intellectual Traditions](11-0-comparative-analysis-of-intellectual-traditions.html).

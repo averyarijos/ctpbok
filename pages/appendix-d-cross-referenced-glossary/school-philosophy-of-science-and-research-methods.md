@@ -190,3 +190,8 @@ How inquiry is designed so that evidence can actually distinguish between rival 
 [Statistics, measurement and data](school-statistics-measurement-and-data.html) · [Philosophy and epistemology](school-philosophy-and-epistemology.html) · [History, hermeneutics and phenomenology](school-history-hermeneutics-and-phenomenology.html)
 
 [All schools of thought](glossary-schools.html) · [Full glossary A–Z](appendix-d-cross-referenced-glossary.html)
+
+
+## Comparative analysis (Section 11)
+
+This school is a vocabulary entry point. The substantive comparative analyses of the traditions behind it are in Section 11: [11.4 Philosophy of science](11-4-philosophy-of-science.html). See [11.0 Comparative Analysis of Intellectual Traditions](11-0-comparative-analysis-of-intellectual-traditions.html).

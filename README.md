@@ -59,6 +59,13 @@ search box for live suggestions, press `/` anywhere to focus it, or press
 Ctrl/Cmd+K for the command palette. The homepage "What are you trying to
 do?" router suggests entry points by situation.
 
+
+> **v3.1 draft (this branch):** Section 11, Comparative Analysis of
+> Intellectual Traditions (nine fields, 73 tradition analyses, synthesis,
+> reflexive analysis), plus an MCP server for connecting AI tools to the
+> corpus. Draft for authorial review; Version 3.0 remains authoritative
+> until v3.1 is approved, merged, and deposited.
+
 ## The authoritative edition
 
 **Version 3.0 is the current, authoritative edition.** This website is its web edition, and the same Version 3.0 text is archived on Zenodo as a PDF, an EPUB, an Obsidian corpus, and a validation document:

@@ -200,3 +200,8 @@ How coordinated work is planned, resourced, monitored, and corrected inside orga
 [Economics and decision theory](school-economics-and-decision-theory.html) · [Engineering, design and architecture](school-engineering-design-and-architecture.html) · [Social theory, institutions and power](school-social-theory-institutions-and-power.html)
 
 [All schools of thought](glossary-schools.html) · [Full glossary A–Z](appendix-d-cross-referenced-glossary.html)
+
+
+## Comparative analysis (Section 11)
+
+This school is a vocabulary entry point. The substantive comparative analyses of the traditions behind it are in Section 11: [11.8 Management and organizational traditions](11-8-management-and-organizational-traditions.html). See [11.0 Comparative Analysis of Intellectual Traditions](11-0-comparative-analysis-of-intellectual-traditions.html).

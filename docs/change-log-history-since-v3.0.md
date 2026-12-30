@@ -1,0 +1,159 @@
+# CTPBOK — Change Log History since Version 3.0 was initialized
+
+Prepared December 30, 2026, so the PDF, EPUB, and Obsidian corpus can be
+regenerated from the web edition at a later date. This log records every
+change to the CTPBOK web edition (`averyarijos/ctpbok`) from the
+initialization of Version 3.0 through the v3.1 draft, and marks for each
+change whether it affects the **substantive text** (must be carried into
+PDF/EPUB/Obsidian), the **apparatus** (glossary, indexes, cross-references —
+carry in adapted form), or only the **web interface** (no print equivalent).
+
+## Baseline: Version 3.0 initialized (December 29, 2026)
+
+- Commit `7628153` — "Publish CTPBOK Version 3.0 living web edition for open
+  review." 171 articles; 8 domains, 64 components, 143 operations unchanged
+  in number from v2.0; five new articles (Mode of Coordination origin,
+  practitioner pathways, scholarly reading map, adjacent operations,
+  computational reference); 221 analytical-aid figures (288 total); 186
+  tables; 171-term glossary.
+- Commit `ac49215` — versioned site assets to refresh cached sidebar/search.
+- Commit `7ef5a5e` — authorial sources updated. **This commit is the
+  snapshot deposited on Zenodo as Version 3.0** (DOI
+  10.5281/zenodo.25776736): PDF (958 pp.), EPUB (171 chapters), Obsidian 3.0
+  corpus (551 notes), validation document. Everything below postdates the
+  deposit and is **not** in the deposited PDF/EPUB/Obsidian files.
+
+## Post-deposit changes on the live site (December 29–30, 2026)
+
+### Interface and design (web only — no PDF/EPUB equivalent)
+
+- `a4b0506` — LinkedIn connection information for the author added.
+- `89cae41` + `4700a8b` (PR #1) — interface redesign, "Cybernetic Editorial
+  Minimalism."
+- `a16a7a9` — site title updated to include the abbreviation (CTPBOK).
+- `5440998` — Version 3.0 declared authoritative site-wide (homepage,
+  footer, README, CITATION.cff, Contributing, Title page, Appendix C),
+  citing DOI 10.5281/zenodo.25776736; live search-suggestions dropdown;
+  About the author page added. *(Substantive: version framing and author
+  page text should be carried into future editions.)*
+- `2fbdc3a` — reader tools: pinned search footer, copy citation, heading
+  anchors, reading progress/read-time, bookmarks, Continue reading.
+- `66ac77d` — inquiry router, domain map, hover previews, Ctrl/Cmd+K
+  command palette, glossary tap-definitions; anchor audit fixing 1,731
+  fragment links and 143 operation URLs.
+- `acc1575` — glossary cross-reference preview fixes.
+- `2c5592f` — design-system elevation (light warm-paper / dark
+  teal-graphite, contrast ≥ 4.5:1).
+- `a63e7c8` — homepage search hero ("What are you trying to think
+  through?").
+- `5d06474` — root URL lands focused in search; `#search` deep link.
+- `f15e1c4` — below-hero layout fix; top-left menu button/drawer.
+- `45219a9` — search-term highlighting in result titles and snippets.
+- `ab23410` — "On this page" outline shows all sub-sub sections.
+
+### Glossary and cross-link apparatus (carry into PDF/EPUB/Obsidian in adapted form)
+
+- `a0e3075` — **Appendix D glossary expanded 171 → 715 terms**, using only
+  vocabulary already in the CTPBOK, plain-language definitions assuming no
+  prior knowledge (System, Input, Output now defined and marked). 560 terms
+  marked for first-mention tap-definitions with distinction/school/related
+  links. **18 school-of-thought indexes** group terms by tradition. Every
+  entry links to sections, operations, reciprocal related terms, and
+  schools. Articles gained Cross-references panels (concepts, schools,
+  sections cited, operations cited), automatic section/component/operation
+  number links (§9.1, §§8.5 and 8.9, bare 1.1.1), and glossary/school search
+  results. **No article body text was changed.**
+- `ec22634` — versioned glossary data fetches; "Section 10"-style
+  references linked.
+- `b8d4345` — glossary terms as outline subsections with Used in /
+  Operations / Related terms / Schools sub-subsections.
+- `8a20f14` — sentence-final section numbers linked. Link audit clean;
+  verified live December 30, 2026.
+
+*Print implication:* the deposited PDF/EPUB/Obsidian retain the 171-term
+glossary. A future deposit should include the 715-term glossary, the 18
+school indexes (as appendix sections), and, where the format allows,
+cross-reference panels as end-of-article apparatus.
+
+## Version 3.1 draft (December 30, 2026 — branch, not merged, not published)
+
+Prepared on branch `ctpbok-v3.1-comparative-traditions` for authorial
+review. Version 3.0 remains the authoritative published edition until v3.1
+is approved, merged, and deposited.
+
+### New substantive text (must be carried into PDF/EPUB/Obsidian)
+
+- **Section 11.0 — Comparative Analysis of Intellectual Traditions**, placed
+  after §10.0 Tools and techniques and before the Conclusion. An applied,
+  comparative, integrative, and reflexive layer; no ninth domain; no
+  foundational commitment changed.
+  - 11.0 landing: bidirectional (reciprocal critique) principle, placement
+    rationale, field table, reading guide, status/limits.
+  - 11.1 Purpose, scope, and methodology of comparative inquiry: taxonomy
+    distinctions (discipline / field / tradition / school / position /
+    framework / formal theory / technical method / professional
+    discipline), many-to-many classification reconciled with the 18
+    schools, the eleven-part analytical schema, method of comparison, and
+    the full 73-tradition inventory.
+  - Nine field pages (11.2–11.10), each with framing essays and a
+    comparative matrix (unit of analysis, causality, actuality/possibility,
+    totality/particularity).
+  - **73 tradition analyses** (11.2.1–11.10.8), each 1,000–1,400 words
+    under the common schema: identification and historical constitution;
+    philosophical constitution; functional and technical architecture;
+    actuality and possibility; totality and particularity; critical
+    evaluation; mapping to the CTPBOK (typed: influence / affinity /
+    functional equivalence / complementarity / incompatibility);
+    methodological interoperability; worked example; reciprocal critique of
+    CTP; canonical references.
+  - 11.11 Comparative methodological synthesis: recurring intellectual
+    functions, field-level comparative matrix, Methodological Selection and
+    Interoperability Framework (conditional heuristics, not a workflow),
+    five interoperability rules, limits of synthesis.
+  - 11.12 Reflexive analysis of Critical Technical Pluralism: the schema
+    applied to CTP itself, failure conditions, and a register of 18
+    proposed improvements (R-01–R-18) with evidential status. No proposal
+    silently incorporated into foundational text.
+  - Two figures (11.1 reciprocal critique loop; 11.2 selection loop),
+    inline SVG with text alternatives. *(Print: redraw as static figures.)*
+
+### Apparatus and navigation changes
+
+- Sidebar: new "11.0 Comparative Analysis of Intellectual Traditions"
+  section between §10.0 and Conclusion (86 entries); "Connect via MCP"
+  added under Home.
+- Contents page: Section 11 entry added, marked new in v3.1 draft.
+- Sixteen school-of-thought pages gained a "Comparative analysis
+  (Section 11)" entry-point section linking to the relevant fields.
+- New machine-readable registry: `assets/data/traditions.json` (fields,
+  traditions, schools, URLs).
+- Appendix C: Version 3.1 draft row added to the document history.
+- README: v3.1 draft notice (branch only).
+- Homepage: "Use it in your AI tools" block linking the MCP page.
+  *(Web only; print editions may carry a short equivalent note.)*
+
+### MCP connection (web/repository only)
+
+- `mcp-server/` — zero-dependency Node.js Model Context Protocol server
+  (stdio) exposing `ctpbok_info`, `search_ctpbok`, `get_page`,
+  `get_glossary_term`, `list_sections`, `list_schools`,
+  `list_traditions`, `get_tradition`, and an `analyze_with_ctpbok` prompt.
+  Reads the published corpus data, so it always serves the current edition.
+- `connect-via-mcp.html` — connect guide (Claude Desktop / Cursor config),
+  linked from the homepage and sidebar as a first action for visitors.
+- Limit: static hosting means no hosted remote MCP endpoint yet; the
+  server runs locally. A remote endpoint needs separate hosting.
+
+## Divergence summary for the next deposit
+
+| Layer | Zenodo v3.0 deposit | Live site | v3.1 branch |
+|---|---|---|---|
+| Body text §§1–10 | 171 articles | unchanged | unchanged |
+| Glossary | 171 terms | 715 terms, 18 schools | + Section 11 links |
+| Section 11 traditions | — | — | 73 analyses + synthesis + reflexive |
+| Interface | — | search hero, router, palette, reader tools | + MCP connect page |
+| MCP server | — | — | `mcp-server/` in repo |
+
+A v3.1 deposit should therefore regenerate PDF, EPUB, and Obsidian corpus
+from the merged site (body + Section 11 + 715-term glossary + school
+indexes), with a validation document, following the v3.0 package pattern.

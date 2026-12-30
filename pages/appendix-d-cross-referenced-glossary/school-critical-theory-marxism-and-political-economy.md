@@ -121,3 +121,8 @@ Traditions that ask how power, ownership, and material interests shape what appe
 [Social theory, institutions and power](school-social-theory-institutions-and-power.html) · [Ethics and political philosophy](school-ethics-and-political-philosophy.html) · [History, hermeneutics and phenomenology](school-history-hermeneutics-and-phenomenology.html)
 
 [All schools of thought](glossary-schools.html) · [Full glossary A–Z](appendix-d-cross-referenced-glossary.html)
+
+
+## Comparative analysis (Section 11)
+
+This school is a vocabulary entry point. The substantive comparative analyses of the traditions behind it are in Section 11: [11.6 Critical and dialectical traditions](11-6-critical-and-dialectical-traditions.html). See [11.0 Comparative Analysis of Intellectual Traditions](11-0-comparative-analysis-of-intellectual-traditions.html).
