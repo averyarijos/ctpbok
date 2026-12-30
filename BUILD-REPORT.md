@@ -141,3 +141,5 @@ Deployment route: push to `averyarijos/ctpbok` `main` →
 `.github/workflows/pages.yml` (decode figures → Jekyll build → GitHub
 Pages), requiring Settings → Pages → Source: GitHub Actions. Live site:
 https://averyarijos.github.io/ctpbok/
+
+Deployment note (Dec. 29, 2026): GitHub Pages source set to GitHub Actions so the workflow decodes `images/*.png.b64` to PNGs before the Jekyll build; figures do not render under branch deployment.
