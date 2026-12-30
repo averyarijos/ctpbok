@@ -39,3 +39,6 @@ img{max-width:100%;height:auto;display:block;margin:1rem auto}
   #content{padding:1rem}
   .search-form{margin-left:0}
 }
+
+/* Layout renders page.title; hide the identical first heading in article body */
+.post-content > h1:first-child,.post-content > h2:first-child{display:none}
