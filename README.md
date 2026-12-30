@@ -70,7 +70,7 @@ do?" router suggests entry points by situation.
 
 > **Section 12 (web edition, December 30, 2026):** Section 12, Constitutive Reconfiguration and Meta-Methodological Adjudication — adjudications of all 73 Section 11 reciprocal criticisms, a constitutive parameter inventory, alternative architectures, and a revision register extending R-01–R-18. Outcomes may be retention, revision, or supersession. Published in the web edition and awaiting a versioned deposit; nothing in §§1–10 is changed by this section, and every register disposition remains proposed, none author-approved or implemented.
 
-> **Section 13 (web edition, December 30, 2026):** Section 13, Intellectual Positioning, Historical Differentiation, and Architectural Contribution — genealogy, differentiation, and positioning of the CTPBOK relative to systems engineering, systems science, and meta-methodological traditions. Published in the web edition and awaiting a versioned deposit, together with Sections 11–12.
+> **Section 13 (web edition, December 30, 2026):** Section 13, Intellectual Positioning, Historical Differentiation, and Architectural Contribution — genealogy, differentiation, and positioning of the CTPBOK relative to systems engineering, systems science, and meta-methodological traditions. Published in the web edition and awaiting a versioned deposit, together with Sections 11–12. The Section 13 positioning was adopted by the author as their own positioning on December 30, 2026 (authorial ratification, not peer validation).
 
 ## The authoritative edition
 
