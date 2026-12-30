@@ -51,10 +51,14 @@ jobs:
           python3 -m http.server 8765 --bind 127.0.0.1 --directory /tmp/ctpbok-search-preview &
           trap 'kill $!' EXIT
           for i in $(seq 1 20); do curl -fsS http://127.0.0.1:8765/ctpbok/search.html >/dev/null && break; sleep 1; done
-          CTPBOK_SEARCH_SCREENSHOTS=/tmp/search-screenshots node tools/search-browser.test.cjs
+          search_status=0
+          CTPBOK_SEARCH_SCREENSHOTS=/tmp/search-screenshots node tools/search-browser.test.cjs || search_status=$?
           mkdir -p /tmp/workspace-screenshots
           set -o pipefail
-          CTPBOK_UX_SCREENSHOTS=/tmp/workspace-screenshots node tools/workspace-browser.test.cjs | tee /tmp/workspace-screenshots/report.json
+          workspace_status=0
+          CTPBOK_UX_SCREENSHOTS=/tmp/workspace-screenshots node tools/workspace-browser.test.cjs | tee /tmp/workspace-screenshots/report.json || workspace_status=$?
+          echo "Search suite: $search_status; workspace suite: $workspace_status"
+          test "$search_status" -eq 0 && test "$workspace_status" -eq 0
       - name: Upload search UI previews
         if: always()
         uses: actions/upload-artifact@v4
