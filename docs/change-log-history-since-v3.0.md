@@ -260,6 +260,37 @@ is approved, merged, and deposited.
   "Show schools & components" toggle. Asset version `?v=3.1.7`.
   *(Web interface/apparatus only.)*
 
+### Conclusion and Introduction: final analysis (December 30, 2026)
+
+- The **Conclusion** (`conclusion.html`), previously two paragraphs
+  predating Sections 11–12, was rewritten to conclude the entire
+  work — §§1–10, Section 11, and Section 12 — and to state the final
+  analysis of the CTPBOK as an expression of a philosophy of systems
+  engineering: systems engineering turned on inquiry itself, the
+  dependency relation as fundamental primitive, coordination costs
+  that move rather than vanish, and tradeoffs as design issues
+  (systems inherently require tradeoffs; designs always have
+  tradeoffs), with the §12.11 register read as a tradeoff register
+  and retention/revision/supersession as tradeoff decisions. Bounded
+  verdict preserved: register entries all proposed, none
+  author-approved or implemented; comparative validation (§9.11)
+  unmet; incompatibilities preserved, not reconciled. Existing
+  figure and caption retained. *(Substantive: carry into future
+  PDF/EPUB/Obsidian.)*
+- The same final analysis is now explicated on entry in the
+  **Introduction** landing page
+  (`introduction-to-the-critical-technical-pluralism-body-of-knowledge-ctpbok.html`),
+  as a new opening section before the article list, with
+  cross-references from Introduction articles 5 and 17 and inbound
+  links from §11.11 and §12.14 to the Conclusion. No sidebar or
+  contents change; no foundational commitment, domain, component, or
+  operation changed. Published in the web edition December 30, 2026;
+  the Zenodo Version 3.0 deposit (DOI 10.5281/zenodo.25776736)
+  remains the authoritative deposited edition, and Sections 11–12,
+  the rewritten Conclusion, and the Introduction explication await a
+  versioned deposit. *(Substantive: carry into future
+  PDF/EPUB/Obsidian.)*
+
 ## Divergence summary for the next deposit
 
 | Layer | Zenodo v3.0 deposit | Live site | v3.1 branch |

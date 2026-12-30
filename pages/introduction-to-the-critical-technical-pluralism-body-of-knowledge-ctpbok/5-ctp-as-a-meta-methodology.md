@@ -28,3 +28,5 @@ The distinction can be expressed through four levels:
 | Body of knowledge | How relevant concepts, operations, practices, and guidance are systematically organized and communicated. |
 
 The CTPBOK is the organized reference through which CTP's meta-methodological commitments are elaborated and made operationally accessible.
+
+Stated as a philosophy of systems engineering, this meta-methodological level is systems engineering turned on inquiry itself: the reference architecture, interface control, configuration management, and lifecycle of the thinking process that constitutes problems and warrants conclusions for every other system, tradeoffs included. That analysis is explicated on entry in the [Introduction](introduction-to-the-critical-technical-pluralism-body-of-knowledge-ctpbok.html) and concluded, after Sections 11 and 12, in the [Conclusion](conclusion.html).

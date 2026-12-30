@@ -81,3 +81,5 @@ Five rules, distilled from the interoperability headings across Section 11, gove
 Some disagreements in this section are not resolvable by better method, because they concern what inquiry is for. Whether analysis should aim at emancipation, prediction, control, understanding, or design is a normative and political question that traditions answer differently and that CTP, by its own §1.5, must state rather than smuggle. The synthesis therefore ends in a bounded judgment: the functions above are genuinely shared, the selection heuristics are usable, and the underlying disputes about purpose remain open, to be decided in each inquiry by the people answerable for it, with the costs of each choice made visible.
 
 The consequences of these comparisons for CTP's own constitution are taken up in [12.5 Cross-traditional convergence and contradiction](12-5-cross-traditional-convergence-and-contradiction.html) and adjudicated tradition by tradition in [12.4](12-4-adjudication-of-criticisms-from-intellectual-traditions.html).
+
+The [Conclusion](conclusion.html) draws the final analysis of Sections 11 and 12 together with §§1–10.

@@ -60,3 +60,5 @@ A final word on tone is warranted because syntheses tend to inflate. Nothing in 
 - Kuhn, Thomas S. *The Structure of Scientific Revolutions*. 1962.
 - Lakatos, Imre. "Falsification and the Methodology of Scientific Research Programmes." 1970.
 - Popper, Karl. *Conjectures and Refutations*. 1963.
+
+The [Conclusion](conclusion.html) states the bounded verdict on the whole work on these terms.
