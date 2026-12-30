@@ -1,5 +1,5 @@
 ---
-title: Critical Technical Pluralism Body of Knowledge
+title: Critical Technical Pluralism Body of Knowledge (CTPBOK)
 keywords: CTPBOK
 sidebar: mydoc_sidebar
 permalink: index.html
