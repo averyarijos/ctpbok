@@ -9,8 +9,8 @@ folder: site
 <section class="network-home" aria-labelledby="network-home-title">
 <h2 id="network-home-title">Network Analysis: how criticism reaches the architecture</h2>
 <p>Section 12 adjudicates the reciprocal criticisms of all 73 intellectual traditions in Section 11. This live diagram maps that traceability structure — traditions, the constitutive parameters they criticize, register entries, and alternative architectures — computed from the corpus itself. Select a tradition to trace its path: criticism → parameter → register entry → alternative architecture. Outcomes may be retention, revision, or supersession; every proposal is recorded for authorial review, none is silently implemented.</p>
-<div data-network data-mode="embed" data-src="assets/data/network.json?v=3.1.5"></div>
-<script src="assets/js/network.js?v=3.1.5" defer></script>
+<div data-network data-mode="embed" data-src="assets/data/network.json?v=3.1.6"></div>
+<script src="assets/js/network.js?v=3.1.6" defer></script>
 </section>
 
 <a class="mcp-banner" href="connect-via-mcp.html">
@@ -22,7 +22,7 @@ folder: site
 
 The Critical Technical Pluralism Body of Knowledge (CTPBOK) is a free, open reference for thinking and analysis: a standardized methodological reference system that helps you decide how to investigate a question, assess a claim, or compare possible actions. This public **Version 3.0 web edition** builds on Reference Edition Version 2.0 — eight domains, 64 components, and 143 operations — as a set of linked articles you can read, search, and propose corrections to.
 
-**Version 3.0 is the current, authoritative edition.** This web edition and the archived Version 3.0 deposit on Zenodo — PDF, EPUB, Obsidian corpus, and validation document — carry the same Version 3.0 text, open access under CC BY 4.0 at [doi:10.5281/zenodo.25776736](https://doi.org/10.5281/zenodo.25776736) (all versions: [doi:10.5281/zenodo.25640933](https://doi.org/10.5281/zenodo.25640933)). Version 3.0 remains a living revision published for open review: scholarly lineage, conceptual boundaries, and computational semantics remain revisable, and substantive changes are versioned rather than silently edited. The prior Reference Edition Version 2.0 remains available for citation of that edition at [doi:10.5281/zenodo.25736733](https://doi.org/10.5281/zenodo.25736733).
+**Version 3.0 is the authoritative deposited edition.** The archived Version 3.0 deposit on Zenodo — PDF, EPUB, Obsidian corpus, and validation document — is open access under CC BY 4.0 at [doi:10.5281/zenodo.25776736](https://doi.org/10.5281/zenodo.25776736) (all versions: [doi:10.5281/zenodo.25640933](https://doi.org/10.5281/zenodo.25640933)). The web edition now runs ahead of that deposit: Sections 11–12 were published here on December 30, 2026 and await a versioned deposit, and every §12.11 register disposition remains proposed, none author-approved or implemented. Version 3.0 remains a living revision published for open review: scholarly lineage, conceptual boundaries, and computational semantics remain revisable, and substantive changes are versioned rather than silently edited. The prior Reference Edition Version 2.0 remains available for citation of that edition at [doi:10.5281/zenodo.25736733](https://doi.org/10.5281/zenodo.25736733).
 
 ![The eight domains contain 64 components and 143 operations.](images/figure-0-8.png)
 

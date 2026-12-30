@@ -10,7 +10,7 @@ folder: 12-0-constitutive-reconfiguration-and-meta-methodological-adjudication
 
 [12.0 Constitutive Reconfiguration and Meta-Methodological Adjudication](12-0-constitutive-reconfiguration-and-meta-methodological-adjudication.html) › 12.10 Methodological validation and adversarial testing
 
-*Status: draft for authorial review. Version 3.0 remains authoritative; Section 11 is a v3.1 draft. Nothing proposed here is author-approved or implemented unless already true in the corpus.*
+*Status: published in the web edition (December 30, 2026). The Zenodo Version 3.0 deposit remains the authoritative deposited edition; Sections 11–12 await a versioned deposit. Nothing proposed here is author-approved or implemented unless already true in the corpus.*
 
 The current evidence state must be stated before any validation program is described, because describing the program can otherwise be mistaken for having run it. **Comparative evidence for CTP does not yet exist.** No matched inquiries with and without CTP have been conducted under pre-registered criteria; no adversarial review by independent practitioners has been completed; no practitioner feedback study has been run. Section 9.11 states the standard: claims that CTP improves judgment require comparative evidence against credible alternatives, and favorable examples do not supply it. That standard is currently unmet, as [§11.12](11-12-reflexive-analysis-of-critical-technical-pluralism.html) records and register item R-01 proposes to remedy. Everything in this section is therefore a specification of tests, thresholds, and decision rules, not a report of results. Any sentence in the corpus that reads as a performance claim should be read against this paragraph.
 

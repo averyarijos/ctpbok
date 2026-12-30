@@ -18,8 +18,9 @@
  *   assets  stable runtime cache for images and other static files
  *           (stale-while-revalidate, size-capped).
  *   data    stable runtime cache for the JSON search/glossary indexes
- *           (stale-while-revalidate), which is what makes search work
- *           offline after first use or a corpus download.
+ *           (network-first with cache fallback, so a new deploy's index
+ *           is never masked by the previous one online, while search
+ *           still works offline after first use or a corpus download).
  *
  * Nothing here caches cross-origin requests, non-GET requests, or
  * responses that are not successful same-origin basics. External links
@@ -29,7 +30,7 @@
 
 /* Bump on every release that changes the shell (HTML/CSS/JS/icons).
  * Keep in step with the ?v= asset query in _layouts/default.html. */
-var VERSION = '3.1.5';
+var VERSION = '3.1.6';
 var SHELL_CACHE = 'ctpbok-shell-v' + VERSION;
 var PAGES_CACHE = 'ctpbok-pages-v1';
 var ASSETS_CACHE = 'ctpbok-assets-v1';
@@ -147,7 +148,10 @@ function pageKey(url) {
 /* Data cache keys ignore the ?v= cache-bust the site appends to its
  * JSON indexes, so a corpus download of the plain URL satisfies the
  * versioned fetch site.js makes (and vice versa). Freshness online is
- * handled by stale-while-revalidate, not by the query string. */
+ * handled by the network-first strategy below, not the query string:
+ * stale-while-revalidate here once served the pre-Section-12 search
+ * index on the first load after that deploy, hiding new pages from
+ * hero suggestions while full search (a later fetch) ranked them. */
 function dataKey(url) {
   var key = new URL(url.href);
   key.searchParams.delete('v');
@@ -227,6 +231,32 @@ function handleStaleWhileRevalidate(event, cacheName, key) {
   });
 }
 
+/* JSON indexes: network-first with a timeout, cache fallback. Online
+ * readers always search the current corpus; offline readers search the
+ * last cached index. A slow network falls back to cache and refreshes
+ * it in the background, mirroring navigations. */
+function handleData(event, key) {
+  var network = fetchWithTimeout(event.request, NAV_TIMEOUT_MS).then(function (response) {
+    if (isCacheable(response)) {
+      event.waitUntil(putInCache(DATA_CACHE, key, response.clone()));
+    }
+    return response;
+  });
+  return network.catch(function () {
+    return caches.open(DATA_CACHE).then(function (cache) {
+      return cache.match(key);
+    }).then(function (cached) {
+      if (cached) {
+        event.waitUntil(fetch(event.request).then(function (response) {
+          return putInCache(DATA_CACHE, key, response);
+        }).catch(function () {}));
+        return cached;
+      }
+      return fetch(event.request);
+    });
+  });
+}
+
 self.addEventListener('fetch', function (event) {
   var request = event.request;
   if (request.method !== 'GET') return;
@@ -251,7 +281,7 @@ self.addEventListener('fetch', function (event) {
   }
 
   if (/\.json$/.test(url.pathname)) {
-    event.respondWith(handleStaleWhileRevalidate(event, DATA_CACHE, dataKey(url)));
+    event.respondWith(handleData(event, dataKey(url)));
     return;
   }
 

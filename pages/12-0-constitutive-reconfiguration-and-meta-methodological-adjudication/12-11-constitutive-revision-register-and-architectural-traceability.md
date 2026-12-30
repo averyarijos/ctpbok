@@ -10,7 +10,7 @@ folder: 12-0-constitutive-reconfiguration-and-meta-methodological-adjudication
 
 [12.0 Constitutive Reconfiguration and Meta-Methodological Adjudication](12-0-constitutive-reconfiguration-and-meta-methodological-adjudication.html) › 12.11 Constitutive revision register and architectural traceability
 
-*Status: draft for authorial review. Version 3.0 remains authoritative; Section 11 is a v3.1 draft. Nothing proposed here is author-approved or implemented unless already true in the corpus.*
+*Status: published in the web edition (December 30, 2026). The Zenodo Version 3.0 deposit remains the authoritative deposited edition; Sections 11–12 await a versioned deposit. Nothing proposed here is author-approved or implemented unless already true in the corpus.*
 
 A criticism that leaves no trace can be praised and ignored. This register is the trace. It records, for every tradition adjudicated in [§12.4](12-4-adjudication-of-criticisms-from-intellectual-traditions.html), what was criticized, which constitutive parameters ([§12.6](12-6-constitutive-parameter-analysis.html)) are affected, what alternative configuration is proposed, which [alternative architecture (§12.7)](12-7-alternative-methodological-architectures.html) could carry it, how it is provisionally disposed of, and what validation it still owes. The mechanism moving an entry to change or recorded refusal is [§12.9](12-9-constitutive-revision-and-architectural-transformation.html); tests are [§12.10](12-10-methodological-validation-and-adversarial-testing.html); cross-entry patterns are [§12.5](12-5-cross-traditional-convergence-and-contradiction.html); one entry is worked end to end in [§12.12](12-12-worked-example-of-constitutive-reconfiguration.html).
 

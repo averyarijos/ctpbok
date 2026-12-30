@@ -1,5 +1,5 @@
 {
- "version": "3.1-draft",
+ "version": "3.1",
  "section": "11.0 Comparative Analysis of Intellectual Traditions",
  "fields": [
   {
@@ -1173,7 +1173,7 @@
  ],
  "section_12": {
   "section": "12.0 Constitutive Reconfiguration and Meta-Methodological Adjudication",
-  "status": "draft for authorial review",
+  "status": "published in the web edition (December 30, 2026); awaiting a versioned deposit; register dispositions proposed, none author-approved or implemented",
   "hub_url": "12-4-adjudication-of-criticisms-from-intellectual-traditions.html",
   "register_url": "12-11-constitutive-revision-register-and-architectural-traceability.html",
   "note": "Each tradition carries adjudication_id, adjudication_url, and register_id (CR-<tradition id>) for its Section 12.4 adjudication and 12.11 register entry."

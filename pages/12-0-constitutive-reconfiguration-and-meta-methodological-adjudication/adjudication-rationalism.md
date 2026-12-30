@@ -10,7 +10,7 @@ folder: 12-0-constitutive-reconfiguration-and-meta-methodological-adjudication
 
 [12.0 Constitutive Reconfiguration and Meta-Methodological Adjudication](12-0-constitutive-reconfiguration-and-meta-methodological-adjudication.html) › [12.4 Adjudication of Criticisms from Intellectual Traditions](12-4-adjudication-of-criticisms-from-intellectual-traditions.html) › [11.2 Philosophy and epistemology](11-2-philosophy-and-epistemology.html)
 
-This page adjudicates the reciprocal criticism of Critical Technical Pluralism (CTP) stated in [11.2.7 Rationalism](tradition-rationalism.html), in the field [11.2 Philosophy and epistemology](11-2-philosophy-and-epistemology.html) and the [Philosophy and epistemology](school-philosophy-and-epistemology.html) school of thought. The corresponding register entry is [CR-11.2.7](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-2-7). This is a draft for authorial review; nothing proposed here is approved or implemented.
+This page adjudicates the reciprocal criticism of Critical Technical Pluralism (CTP) stated in [11.2.7 Rationalism](tradition-rationalism.html), in the field [11.2 Philosophy and epistemology](11-2-philosophy-and-epistemology.html) and the [Philosophy and epistemology](school-philosophy-and-epistemology.html) school of thought. The corresponding register entry is [CR-11.2.7](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-2-7). Section 12 is published in the web edition (December 30, 2026) and awaits a versioned deposit; the Zenodo Version 3.0 deposit remains the authoritative deposited edition. Nothing proposed here is author-approved or implemented.
 
 ## 1. The strongest defensible criticism
 

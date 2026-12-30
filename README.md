@@ -60,17 +60,19 @@ Ctrl/Cmd+K for the command palette. The homepage "What are you trying to
 do?" router suggests entry points by situation.
 
 
-> **v3.1 draft (this branch):** Section 11, Comparative Analysis of
-> Intellectual Traditions (nine fields, 73 tradition analyses, synthesis,
-> reflexive analysis), plus an MCP server for connecting AI tools to the
-> corpus. Draft for authorial review; Version 3.0 remains authoritative
-> until v3.1 is approved, merged, and deposited.
+> **v3.1 (web edition, December 30, 2026):** Section 11, Comparative
+> Analysis of Intellectual Traditions (nine fields, 73 tradition
+> analyses, synthesis, reflexive analysis), plus an MCP server for
+> connecting AI tools to the corpus. Published in the web edition; the
+> Zenodo Version 3.0 deposit remains the authoritative deposited
+> edition until Sections 11–12 are incorporated into a versioned
+> deposit.
 
-> **Section 12 draft (review branch):** Section 12, Constitutive Reconfiguration and Meta-Methodological Adjudication — adjudications of all 73 Section 11 reciprocal criticisms, a constitutive parameter inventory, alternative architectures, and a revision register extending R-01–R-18. Outcomes may be retention, revision, or supersession. Draft for authorial review; nothing in §§1–10 is changed by the draft.
+> **Section 12 (web edition, December 30, 2026):** Section 12, Constitutive Reconfiguration and Meta-Methodological Adjudication — adjudications of all 73 Section 11 reciprocal criticisms, a constitutive parameter inventory, alternative architectures, and a revision register extending R-01–R-18. Outcomes may be retention, revision, or supersession. Published in the web edition and awaiting a versioned deposit; nothing in §§1–10 is changed by this section, and every register disposition remains proposed, none author-approved or implemented.
 
 ## The authoritative edition
 
-**Version 3.0 is the current, authoritative edition.** This website is its web edition, and the same Version 3.0 text is archived on Zenodo as a PDF, an EPUB, an Obsidian corpus, and a validation document:
+**Version 3.0 is the authoritative deposited edition,** archived on Zenodo as a PDF, an EPUB, an Obsidian corpus, and a validation document. This website is the web edition and now runs ahead of that deposit (Sections 11–12, published December 30, 2026, awaiting a versioned deposit):
 
 - **Version 3.0:** [doi:10.5281/zenodo.25776736](https://doi.org/10.5281/zenodo.25776736)
 - **All versions:** [doi:10.5281/zenodo.25640933](https://doi.org/10.5281/zenodo.25640933)

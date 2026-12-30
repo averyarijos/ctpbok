@@ -128,7 +128,7 @@
 
     var data = null, nodes = [], edges = [], byId = {};
     var view = { x: 0, y: 0, k: 1 };
-    var selected = null, highlighted = new Set(), highlightEdges = new Set();
+    var selected = null, hovered = null, highlighted = new Set(), highlightEdges = new Set();
     var drag = null, pan = null, raf = null, ticks = 0;
     var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
@@ -219,6 +219,34 @@
       draw();
     }
 
+    /* Label density follows zoom and node degree: at the default view only
+     * fields, the highest-degree architectures, and the most-targeted
+     * parameters are named, so the centre stays readable; zooming reveals
+     * progressively more, and hover/selection/highlight always label. */
+    function showLabel(n) {
+      if (selected === n || hovered === n) return true;
+      if (highlighted.size) return highlighted.has(n.id);
+      var d = n.degree || 0, k = view.k;
+      if (mode === 'embed') {
+        if (k < 1.5) return n.type === 'field' ||
+          (n.type === 'architecture' && d >= 27) ||
+          (n.type === 'parameter' && d >= 48);
+        if (k < 2.4) return n.type === 'field' || n.type === 'architecture' ||
+          (n.type === 'parameter' && d >= 28) ||
+          (n.type === 'tradition' && d >= 18);
+        return k > 3.2 || (n.type !== 'component' && n.type !== 'school' &&
+          !(n.type === 'register' && d < 10));
+      }
+      if (k < 1.3) return n.type === 'field' || n.type === 'architecture' ||
+        (n.type === 'parameter' && d >= 36);
+      if (k < 2.0) return n.type === 'field' || n.type === 'architecture' ||
+        (n.type === 'parameter' && d >= 24) ||
+        (n.type === 'tradition' && d >= 16);
+      if (k < 2.8) return n.type !== 'component' && n.type !== 'school' &&
+        !(n.type === 'register' && d < 10);
+      return true;
+    }
+
     function draw() {
       if (!data) return;
       var ctx = canvas.getContext('2d');
@@ -252,11 +280,15 @@
           ctx.strokeStyle = textColor; ctx.lineWidth = 2 / view.k;
           ctx.beginPath(); ctx.arc(n.x, n.y, (n.r + 4) / Math.sqrt(view.k), 0, 7); ctx.stroke();
         }
-        if (view.k > 0.85 && (n.type !== 'component' && n.type !== 'school') || selected === n) {
-          ctx.fillStyle = textColor;
+        if (showLabel(n)) {
+          var label = n.label.length > 34 ? n.label.slice(0, 33) + '…' : n.label;
           ctx.font = (11 / view.k) + 'px sans-serif';
           ctx.textAlign = 'center';
-          var label = n.label.length > 34 ? n.label.slice(0, 33) + '…' : n.label;
+          /* Halo so labels stay legible over edges and neighbouring nodes. */
+          ctx.strokeStyle = styles.getPropertyValue('--bg').trim() || '#fff';
+          ctx.lineWidth = 3 / view.k;
+          ctx.strokeText(label, n.x, n.y - (n.r + 5) / Math.sqrt(view.k));
+          ctx.fillStyle = textColor;
           ctx.fillText(label, n.x, n.y - (n.r + 5) / Math.sqrt(view.k));
         }
       });
@@ -446,7 +478,17 @@
         view.y = pan.vy + (ev.clientY - pan.y);
         if (Math.abs(ev.clientX - pan.x) + Math.abs(ev.clientY - pan.y) > 4) pan.moved = true;
         draw();
+      } else {
+        var h = pick(ev);
+        if (h !== hovered) {
+          hovered = h;
+          canvas.style.cursor = h ? 'pointer' : '';
+          draw();
+        }
       }
+    });
+    canvas.addEventListener('pointerleave', function () {
+      if (hovered) { hovered = null; canvas.style.cursor = ''; draw(); }
     });
     canvas.addEventListener('pointerup', function (ev) {
       if (drag && !drag.moved) select(drag.node, false);
@@ -498,7 +540,11 @@
         return r.json();
       }).then(function (json) {
         data = json; nodes = json.nodes; edges = json.edges;
-        nodes.forEach(function (n) { byId[n.id] = n; });
+        nodes.forEach(function (n) { byId[n.id] = n; n.degree = 0; });
+        edges.forEach(function (e) {
+          if (byId[e.source]) byId[e.source].degree++;
+          if (byId[e.target]) byId[e.target].degree++;
+        });
         nodes.forEach(function (n) {
           var opt = document.createElement('option');
           opt.value = n.label; datalist.appendChild(opt);

@@ -10,7 +10,7 @@ folder: 12-0-constitutive-reconfiguration-and-meta-methodological-adjudication
 
 [12.0 Constitutive Reconfiguration and Meta-Methodological Adjudication](12-0-constitutive-reconfiguration-and-meta-methodological-adjudication.html) › [12.4 Adjudication of criticisms from intellectual traditions](12-4-adjudication-of-criticisms-from-intellectual-traditions.html) › [11.3 Logic and argumentation](11-3-logic-and-argumentation.html)
 
-This page adjudicates the reciprocal critique in [11.3.1 Formal logic](tradition-formal-logic.html), in the field [11.3 Logic and argumentation](11-3-logic-and-argumentation.html) and the [Logic and argumentation](school-logic-and-argumentation.html) school. Section 12 is a draft for authorial review. Nothing proposed here is author-approved or implemented, and Version 3.0 remains authoritative.
+This page adjudicates the reciprocal critique in [11.3.1 Formal logic](tradition-formal-logic.html), in the field [11.3 Logic and argumentation](11-3-logic-and-argumentation.html) and the [Logic and argumentation](school-logic-and-argumentation.html) school. Section 12 is published in the web edition (December 30, 2026) and awaits a versioned deposit; the Zenodo Version 3.0 deposit remains the authoritative deposited edition. Nothing proposed here is author-approved or implemented.
 
 ## 1. The strongest defensible criticism
 

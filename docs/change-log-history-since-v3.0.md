@@ -229,6 +229,27 @@ is approved, merged, and deposited.
 - MCP server gained `list_adjudications` and `get_adjudication`
   (10 tools total). *(Apparatus.)*
 
+### Sections 11–12 published; status-wording correction (December 30, 2026)
+
+- Section 11 (v3.1) and Section 12 + Network Analysis were merged to
+  `main` and published in the web edition on December 30, 2026
+  (Section 12 via PR #3, merge `99f6b69`), at Avery's approval. The
+  Zenodo Version 3.0 deposit remains the authoritative deposited
+  edition; Sections 11–12 await a versioned deposit, and every
+  §12.11 register disposition remains proposed — none author-approved
+  or implemented.
+- Status banners and labels corrected site-wide (screenshot-flagged):
+  "draft for authorial review" / "v3.1 draft" replaced with published
+  web-edition status on Section 11/12 pages, all 73 adjudications,
+  contents, network page, README, and Appendix C. Historical entries
+  above describing the draft/branch stage are unchanged.
+- Network diagram labels are now degree- and zoom-aware (hover,
+  selection, and highlight always label), topnav tabs show on the
+  homepage, and JSON search indexes are network-first in the service
+  worker so a deploy's index is not masked by the previous one.
+  Asset version `?v=3.1.6`. *(Web interface/apparatus; status text
+  substantive only as to publication state.)*
+
 ## Divergence summary for the next deposit
 
 | Layer | Zenodo v3.0 deposit | Live site | v3.1 branch |

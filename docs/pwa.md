@@ -50,10 +50,13 @@ Four tiers, by resource type, size, and volatility. The corpus is
    CSS/JS URLs are immutable, so a release naturally fetches fresh
    files while old entries age out.
 4. **Data** (`ctpbok-data-v1`, stable): `search.json` and the
-   `assets/data/*.json` indexes — stale-while-revalidate with the
-   `?v=` cache-bust stripped from cache keys. This is what makes
-   search, glossary popovers, and the command palette work offline
-   after first use.
+   `assets/data/*.json` indexes — network-first with cache fallback
+   (the `?v=` cache-bust is stripped from cache keys), so a new
+   deploy's index is never masked by the previous one online, while
+   search, glossary popovers, and the command palette still work
+   offline after first use. (Changed from stale-while-revalidate on
+   Dec. 30, 2026 after the Section 12 deploy: the stale index hid
+   new pages from hero suggestions on first load.)
 
 Only successful same-origin GET responses inside the worker's scope
 are cached. Cross-origin requests (DOI, GitHub, license), non-GET

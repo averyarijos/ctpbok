@@ -8,7 +8,7 @@ folder: 12-0-constitutive-reconfiguration-and-meta-methodological-adjudication
 
 # 12.0 Constitutive Reconfiguration and Meta-Methodological Adjudication
 
-*Status: draft for authorial review. Version 3.0 remains authoritative; Section 11 is a v3.1 draft. Nothing in this section silently revises §§1–11. Proposed revisions are recorded for authorial decision, never implemented by assertion.*
+*Status: published in the web edition (December 30, 2026). The Zenodo Version 3.0 deposit remains the authoritative deposited edition; Sections 11–12 await a versioned deposit. Nothing in this section silently revises §§1–11. Proposed revisions are recorded for authorial decision, never implemented by assertion.*
 
 Section 11 asked what seventy-three intellectual traditions reveal about Critical Technical Pluralism. Section 12 asks the harder question that comparison makes unavoidable: what should happen to CTP when a criticism succeeds? A meta-methodology that can describe every rival but cannot be displaced by any of them has exempted itself from its own discipline. This section therefore adjudicates the criticisms gathered in Section 11, examines the constitutive parameters on which CTP rests, constructs alternative methodological architectures, and states the conditions under which the existing architecture should be retained, revised, or superseded.
 

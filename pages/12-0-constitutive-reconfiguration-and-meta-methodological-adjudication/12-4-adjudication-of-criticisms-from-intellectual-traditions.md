@@ -10,7 +10,7 @@ folder: 12-0-constitutive-reconfiguration-and-meta-methodological-adjudication
 
 [12.0 Constitutive Reconfiguration and Meta-Methodological Adjudication](12-0-constitutive-reconfiguration-and-meta-methodological-adjudication.html)
 
-*Status: draft for authorial review. Version 3.0 remains authoritative; Section 11 is a v3.1 draft. Nothing on this page or on the adjudication pages it indexes is approved or implemented.*
+*Status: published in the web edition (December 30, 2026). The Zenodo Version 3.0 deposit remains the authoritative deposited edition; Sections 11–12 await a versioned deposit. Nothing on this page or on the adjudication pages it indexes is approved or implemented.*
 
 ## Purpose and coverage
 
@@ -53,7 +53,7 @@ Each adjudication ends in a provisional disposition drawn from a fixed vocabular
 
 ## How to read the verdicts
 
-Every verdict on these pages is **proposed, not approved and not implemented**. The adjudications are drafts for authorial review. They do not revise §§1–11, they do not change the authoritative Version 3.0 text, and no register entry in [12.11](12-11-constitutive-revision-register-and-architectural-traceability.html) takes effect by being written down. A reader who wants to know what CTP currently is should read §§1–10; a reader who wants to know what CTP might become, and on what arguments, reads here and in [12.5 Cross-traditional convergence and contradiction](12-5-cross-traditional-convergence-and-contradiction.html), [12.6](12-6-constitutive-parameter-analysis.html), and [12.7](12-7-alternative-methodological-architectures.html).
+Every verdict on these pages is **proposed, not approved and not implemented**. The adjudications are published in the web edition, but their verdicts remain proposals for authorial decision. They do not revise §§1–11, they do not change the authoritative deposited Version 3.0 text, and no register entry in [12.11](12-11-constitutive-revision-register-and-architectural-traceability.html) takes effect by being written down. A reader who wants to know what CTP currently is should read §§1–10; a reader who wants to know what CTP might become, and on what arguments, reads here and in [12.5 Cross-traditional convergence and contradiction](12-5-cross-traditional-convergence-and-contradiction.html), [12.6](12-6-constitutive-parameter-analysis.html), and [12.7](12-7-alternative-methodological-architectures.html).
 
 At the architectural level, outcomes are stated in three terms, consistent with Figure 12.1 on the [12.0 landing page](12-0-constitutive-reconfiguration-and-meta-methodological-adjudication.html): **retention** of the existing form, **revision** into a modified form, and **supersession** by an alternative form. Retention is a conclusion that must be earned against the criticism, not the default when a criticism is inconvenient. Revision covers most dispositions from clarify through restructure. Supersession remains a live outcome throughout, most explicitly where a tradition challenges the body-of-knowledge form itself or where comparative evidence, if it were gathered, might favor a simpler rival. The worked example in [12.12](12-12-worked-example-of-constitutive-reconfiguration.html) shows one path from adjudication to reconfiguration; it illustrates the mechanism and does not prejudge the other seventy-two.
 

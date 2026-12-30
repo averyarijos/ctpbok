@@ -10,7 +10,7 @@ folder: 12-0-constitutive-reconfiguration-and-meta-methodological-adjudication
 
 [12.0 Constitutive Reconfiguration and Meta-Methodological Adjudication](12-0-constitutive-reconfiguration-and-meta-methodological-adjudication.html) › [12.4 Adjudication of Criticisms from Intellectual Traditions](12-4-adjudication-of-criticisms-from-intellectual-traditions.html) › [11.4 Philosophy of science](11-4-philosophy-of-science.html)
 
-This page adjudicates the reciprocal criticism recorded in [11.4.8 Science and technology studies](tradition-science-and-technology-studies.html), in the field [11.4 Philosophy of science](11-4-philosophy-of-science.html) and the school [Philosophy of science and research methods](school-philosophy-of-science-and-research-methods.html). Section 12 is a draft for authorial review. Nothing proposed here is author-approved or implemented, and Version 3.0 remains authoritative.
+This page adjudicates the reciprocal criticism recorded in [11.4.8 Science and technology studies](tradition-science-and-technology-studies.html), in the field [11.4 Philosophy of science](11-4-philosophy-of-science.html) and the school [Philosophy of science and research methods](school-philosophy-of-science-and-research-methods.html). Section 12 is published in the web edition (December 30, 2026) and awaits a versioned deposit; the Zenodo Version 3.0 deposit remains the authoritative deposited edition. Nothing proposed here is author-approved or implemented.
 
 ## 1. The strongest defensible criticism
 

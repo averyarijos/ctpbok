@@ -10,7 +10,7 @@ folder: 12-0-constitutive-reconfiguration-and-meta-methodological-adjudication
 
 [12.0 Constitutive Reconfiguration and Meta-Methodological Adjudication](12-0-constitutive-reconfiguration-and-meta-methodological-adjudication.html) › 12.12 Worked example of constitutive reconfiguration
 
-*Status: draft for authorial review. Version 3.0 remains authoritative; Section 11 is a v3.1 draft. Nothing proposed here is author-approved or implemented unless already true in the corpus.*
+*Status: published in the web edition (December 30, 2026). The Zenodo Version 3.0 deposit remains the authoritative deposited edition; Sections 11–12 await a versioned deposit. Nothing proposed here is author-approved or implemented unless already true in the corpus.*
 
 A revision mechanism is only credible if it can be traced on real cases, including a case it decides against changing. This page works two examples end to end, following the mechanism in [12.9 Constitutive revision and architectural transformation](12-9-constitutive-revision-and-architectural-transformation.html): criticism, reconstruction, alternatives, dependency analysis, comparative evaluation, adversarial testing, and a provisional disposition with reopening conditions. The first example reaches a candidate **architectural revision**. The second reaches **provisional retention**. Both are proposals for authorial review: the same discipline that can move standpoint out of one component among sixty-four can also refuse, for stated and revisable reasons, to redraw the eight domains.
 
