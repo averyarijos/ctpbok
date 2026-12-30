@@ -168,7 +168,8 @@ select:focus{outline:none;border-color:var(--accent);box-shadow:var(--ring)}
 .search-suggestion.active .search-suggestion-title{color:var(--accent-strong)}
 .search-suggestion-meta{display:block;font:400 .66rem/1.5 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--faint)}
 .search-suggestion-snippet{display:-webkit-box;margin-top:.05rem;font-size:.8rem;line-height:1.55;color:var(--muted);-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere}
-.search-suggestion mark{background:transparent;color:var(--accent-strong);font-weight:700;padding:0}
+/* Search match highlighting: one treatment on results page, suggestions, palette. */
+#search-results mark,.search-suggestion mark,.palette-item mark{background:color-mix(in srgb,var(--accent) 24%,transparent);color:var(--accent-strong);font-weight:700;border-radius:.22em;padding:0 .07em;margin:0 -.07em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
 .search-suggestion-all{flex:none;border-top:1px solid var(--hairline-soft);background:var(--inset);border-radius:0;padding:.68rem 1rem}
 .search-suggestion-all .search-suggestion-title{font-size:.85rem;color:var(--accent)}
 .search-suggestion-all.active .search-suggestion-title{color:var(--accent-strong)}
@@ -326,7 +327,7 @@ html:not(.js) table{display:block;overflow-x:auto}
 #search-results li:hover{background:var(--hover)}
 #search-results li a{font-family:var(--display);font-weight:650;font-size:1.02rem;display:inline-block;margin-bottom:.25rem;text-decoration:none}
 #search-results li a:hover{text-decoration:underline}
-#search-results small{color:var(--faint)}
+#search-results small{color:var(--muted);line-height:1.65}
 
 /* ---- 7. Homepage: calm search hero, inquiry router, domain map --------- */
 /* First screen is one question and one pill; the full reference (intro,

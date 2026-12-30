@@ -166,11 +166,23 @@
     if(p.kind==='glossary' || (p.url||'').indexOf('appendix-d')===0) return 'Glossary';
     return 'Article';
   }
+  // Highlights every case-insensitive substring occurrence (so "manage"
+  // marks inside "manager"/"management", preserving casing) with <mark>,
+  // built only from text nodes — never innerHTML. Terms are literal, not
+  // regex, so "5.6.1" and "c++" match as typed. A trailing-e term also
+  // marks its -ing form whole ("manage" -> "managing"), which substring
+  // matching alone would miss.
   function appendHighlighted(parent,text,terms){
+    var needles=[];
+    (terms||[]).filter(Boolean).forEach(function(term){
+      needles.push(term);
+      if(term.length>3 && term.charAt(term.length-1)==='e')
+        needles.push(term.slice(0,-1)+'ing');
+    });
     var lower=text.toLowerCase(), pos=0;
     while(pos<text.length){
       var best=-1,bestTerm='';
-      terms.forEach(function(term){
+      needles.forEach(function(term){
         var i=lower.indexOf(term,pos);
         if(i>-1 && (best===-1 || i<best || (i===best && term.length>bestTerm.length))){best=i;bestTerm=term;}
       });
@@ -182,13 +194,24 @@
       pos=best+bestTerm.length;
     }
   }
-  function snippetFor(p,terms){
+  // Snippet window centered on the earliest match, trimmed to word
+  // boundaries so it never starts/ends mid-word and the matched term
+  // (highlighted by appendHighlighted) is always visible in the window.
+  function snippetFor(p,terms,before,after){
     var content=(p.content||'').replace(/\s+/g,' ').trim();
     if(!content) return '';
     var lower=content.toLowerCase(), i=-1;
     terms.forEach(function(term){var j=lower.indexOf(term); if(j>-1 && (i===-1||j<i)) i=j;});
     if(i===-1) i=0;
-    var start=Math.max(0,i-50), end=Math.min(content.length,i+110);
+    var start=Math.max(0,i-(before||50)), end=Math.min(content.length,i+(after||110));
+    if(start>0){
+      var firstSpace=content.indexOf(' ',start);
+      if(firstSpace>-1 && firstSpace<i) start=firstSpace+1;
+    }
+    if(end<content.length){
+      var lastSpace=content.lastIndexOf(' ',end);
+      if(lastSpace>i) end=lastSpace;
+    }
     return (start>0?'…':'')+content.slice(start,end)+(end<content.length?'…':'');
   }
 
@@ -511,7 +534,7 @@
 
   // Shared with the command palette and cross-reference previews (below).
   window.CTPBOK_SEARCH={load:loadSearchIndex,rank:rankSuggestions,safe:safeUrl,
-    kind:kindLabel,snippet:snippetFor,shortcuts:SHORTCUTS};
+    kind:kindLabel,snippet:snippetFor,highlight:appendHighlighted,shortcuts:SHORTCUTS};
 
   // "/" focuses search from anywhere outside a text field: the hero pill
   // on the homepage, the header search everywhere else.
@@ -548,9 +571,9 @@
         var p=h.p, li=document.createElement('li'), a=document.createElement('a'), small=document.createElement('small');
         var url=safeUrl(p.url);
         if(!url) return;
-        a.href=url; a.textContent=p.title;
-        var content=p.content||'', i=Math.max(0,content.toLowerCase().indexOf(terms[0]));
-        small.textContent=(p.kind==='operation'?'Operation · ':'')+content.slice(Math.max(0,i-60),i+150)+(content.length>i+150?'…':'');
+        a.href=url; appendHighlighted(a,p.title||'',terms);
+        if(p.kind==='operation') small.appendChild(document.createTextNode('Operation · '));
+        appendHighlighted(small,snippetFor(p,terms,70,170),terms);
         li.append(a,document.createElement('br'),small);ul.appendChild(li);
       });box.appendChild(ul);
     };
@@ -1209,12 +1232,14 @@
     paletteInput.addEventListener('input',function(){renderPalette();});
     paletteInput.addEventListener('keydown',paletteKeydown);
   }
-  function paletteRow(item,index){
+  function paletteRow(item,index,terms){
     var el=document.createElement('div');
     el.className='palette-item'; el.id='palette-option-'+index;
     el.setAttribute('role','option'); el.setAttribute('aria-selected','false');
     var title=document.createElement('span');
-    title.className='palette-item-title'; title.textContent=item.title;
+    title.className='palette-item-title';
+    if(search && terms && terms.length) search.highlight(title,item.title,terms);
+    else title.textContent=item.title;
     var meta=document.createElement('span');
     meta.className='palette-item-meta'; meta.textContent=item.meta||'';
     el.append(title,meta);
@@ -1243,7 +1268,7 @@
     paletteItems=[]; paletteActive=-1;
     paletteList.replaceChildren();
     paletteInput.removeAttribute('aria-activedescendant');
-    function addSection(label,items){
+    function addSection(label,items,terms){
       if(!items.length) return;
       var head=document.createElement('div');
       head.className='palette-section'; head.textContent=label;
@@ -1251,7 +1276,7 @@
       paletteList.appendChild(head);
       items.forEach(function(item){
         paletteItems.push(item);
-        paletteList.appendChild(paletteRow(item,paletteList.children.length));
+        paletteList.appendChild(paletteRow(item,paletteList.children.length,terms));
       });
     }
     if(!query){
@@ -1279,7 +1304,8 @@
     var actionHits=ACTIONS.filter(function(a){
       return a.title.toLowerCase().indexOf(query.toLowerCase())>-1;
     });
-    if(!search){ addSection('Actions',actionHits); return; }
+    var terms=query.toLowerCase().split(/\s+/).filter(Boolean);
+    if(!search){ addSection('Actions',actionHits,terms); return; }
     var loading=document.createElement('div');
     loading.className='palette-note is-loading'; loading.textContent='Searching…';
     paletteList.appendChild(loading);
@@ -1291,8 +1317,8 @@
         .map(function(h){
           return {title:h.p.title,meta:search.kind(h.p),url:h.p.url};
         });
-      addSection('Results',hits);
-      addSection('Actions',actionHits);
+      addSection('Results',hits,terms);
+      addSection('Actions',actionHits,terms);
       if(!paletteItems.length){
         var note=document.createElement('div');
         note.className='palette-note';
