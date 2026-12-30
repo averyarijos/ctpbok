@@ -14,6 +14,10 @@ How rules, roles, organizations, and unequal capacities shape what people can do
 
 **How the CTPBOK uses it:** CTP uses this school for institutions, authority, legitimacy, standpoint, and collective inquiry.
 
+## Comparative analysis (Section 11)
+
+For the full explication of the traditions behind this school, start with Section 11: [11.6 Critical and dialectical traditions](11-6-critical-and-dialectical-traditions.html) · [11.10 Social and interpretive traditions](11-10-social-and-interpretive-traditions.html). This page is the vocabulary entry point: the terms, key sections, and related schools follow below. See [11.0 Comparative Analysis of Intellectual Traditions](11-0-comparative-analysis-of-intellectual-traditions.html) for the whole comparative project.
+
 ## Start with these terms
 
 [Access](a-glossary-index.html#glossary-access) · [Authority](a-glossary-index.html#glossary-authority) · [Capability](c-glossary-index.html#glossary-capability) · [Collective inquiry](c-glossary-index.html#glossary-collective-inquiry) · [Context](c-glossary-index.html#glossary-context) · [Dependency](d-glossary-index.html#glossary-dependency) · [Enabling condition](e-glossary-index.html#glossary-enabling-condition) · [Framing](f-glossary-index.html#glossary-framing) · [Historical contingency](h-glossary-index.html#glossary-historical-contingency) · [Ideology](i-glossary-index.html#glossary-ideology) · [Institution](i-glossary-index.html#glossary-institution) · [Interpretive inquiry](i-glossary-index.html#glossary-interpretive-inquiry)
@@ -183,8 +187,3 @@ How rules, roles, organizations, and unequal capacities shape what people can do
 [Critical theory, Marxism and political economy](school-critical-theory-marxism-and-political-economy.html) · [Management, operations and organizations](school-management-operations-and-organizations.html) · [Ethics and political philosophy](school-ethics-and-political-philosophy.html)
 
 [All schools of thought](glossary-schools.html) · [Full glossary A–Z](appendix-d-cross-referenced-glossary.html)
-
-
-## Comparative analysis (Section 11)
-
-This school is a vocabulary entry point. The substantive comparative analyses of the traditions behind it are in Section 11: [11.6 Critical and dialectical traditions](11-6-critical-and-dialectical-traditions.html) · [11.10 Social and interpretive traditions](11-10-social-and-interpretive-traditions.html). See [11.0 Comparative Analysis of Intellectual Traditions](11-0-comparative-analysis-of-intellectual-traditions.html).

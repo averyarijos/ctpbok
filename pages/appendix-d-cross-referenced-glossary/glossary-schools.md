@@ -10,6 +10,23 @@ folder: appendix-d-cross-referenced-glossary
 
 The CTPBOK draws on many traditions and claims none of them as its own. Its 715 glossary terms are grouped here by the school of thought each term comes from, so a reader can follow a whole tradition through the reference. A term may belong to more than one school; listing records lineage, not endorsement.
 
+## Comparative analysis by school of thought (Section 11)
+
+For the full explication of each tradition — its history, constitution, critique, mapping to the CTPBOK, and reciprocal critique of CTP — start with [11.0 Comparative Analysis of Intellectual Traditions](11-0-comparative-analysis-of-intellectual-traditions.html), organised by field:
+
+- [11.2 Philosophy and epistemology](11-2-philosophy-and-epistemology.html)
+- [11.3 Logic and argumentation](11-3-logic-and-argumentation.html)
+- [11.4 Philosophy of science](11-4-philosophy-of-science.html)
+- [11.5 Systems and cybernetic traditions](11-5-systems-and-cybernetic-traditions.html)
+- [11.6 Critical and dialectical traditions](11-6-critical-and-dialectical-traditions.html)
+- [11.7 Engineering and design traditions](11-7-engineering-and-design-traditions.html)
+- [11.8 Management and organizational traditions](11-8-management-and-organizational-traditions.html)
+- [11.9 Decision and mathematical traditions](11-9-decision-and-mathematical-traditions.html)
+- [11.10 Social and interpretive traditions](11-10-social-and-interpretive-traditions.html)
+- [11.12 Reflexive analysis of Critical Technical Pluralism](11-12-reflexive-analysis-of-critical-technical-pluralism.html) — CTP analysed under its own schema
+
+The school pages below are the vocabulary entry points into the same traditions.
+
 ## [Critical Technical Pluralism](school-critical-technical-pluralism.html)
 
 The CTPBOK's own vocabulary: terms coined or given a specific technical meaning by Critical Technical Pluralism itself. **128 terms.**

@@ -14,6 +14,10 @@ Ways of understanding meaning in context: how the past constrains the present, h
 
 **How the CTPBOK uses it:** CTP uses this school for historical contingency, interpretation, lived experience, and meaning that resists paraphrase.
 
+## Comparative analysis (Section 11)
+
+For the full explication of the traditions behind this school, start with Section 11: [11.10 Social and interpretive traditions](11-10-social-and-interpretive-traditions.html). This page is the vocabulary entry point: the terms, key sections, and related schools follow below. See [11.0 Comparative Analysis of Intellectual Traditions](11-0-comparative-analysis-of-intellectual-traditions.html) for the whole comparative project.
+
 ## Start with these terms
 
 [Context](c-glossary-index.html#glossary-context) · [Explication](e-glossary-index.html#glossary-explication) · [Historical contingency](h-glossary-index.html#glossary-historical-contingency) · [Institution](i-glossary-index.html#glossary-institution) · [Interpretive inquiry](i-glossary-index.html#glossary-interpretive-inquiry) · [Lived experience](l-glossary-index.html#glossary-lived-experience) · [Particularity](p-glossary-index.html#glossary-particularity) · [Path dependence](p-glossary-index.html#glossary-path-dependence) · [Provenance](p-glossary-index.html#glossary-provenance) · [Temporal sequence](t-glossary-index.html#glossary-temporal-sequence) · [Testimony](t-glossary-index.html#glossary-testimony) · [Aesthetic judgment](a-glossary-index.html#glossary-aesthetic-judgment)
@@ -75,8 +79,3 @@ Ways of understanding meaning in context: how the past constrains the present, h
 [Philosophy and epistemology](school-philosophy-and-epistemology.html) · [Social theory, institutions and power](school-social-theory-institutions-and-power.html) · [Critical theory, Marxism and political economy](school-critical-theory-marxism-and-political-economy.html)
 
 [All schools of thought](glossary-schools.html) · [Full glossary A–Z](appendix-d-cross-referenced-glossary.html)
-
-
-## Comparative analysis (Section 11)
-
-This school is a vocabulary entry point. The substantive comparative analyses of the traditions behind it are in Section 11: [11.10 Social and interpretive traditions](11-10-social-and-interpretive-traditions.html). See [11.0 Comparative Analysis of Intellectual Traditions](11-0-comparative-analysis-of-intellectual-traditions.html).

@@ -14,6 +14,10 @@ Traditions that ask how power, ownership, and material interests shape what appe
 
 **How the CTPBOK uses it:** CTP uses this school for ideology, dependency, reproduction, and objective formation. Listing a term here records its lineage, not agreement with every claim made in its name.
 
+## Comparative analysis (Section 11)
+
+For the full explication of the traditions behind this school, start with Section 11: [11.6 Critical and dialectical traditions](11-6-critical-and-dialectical-traditions.html). This page is the vocabulary entry point: the terms, key sections, and related schools follow below. See [11.0 Comparative Analysis of Intellectual Traditions](11-0-comparative-analysis-of-intellectual-traditions.html) for the whole comparative project.
+
 ## Start with these terms
 
 [Constitutive critique](c-glossary-index.html#glossary-constitutive-critique) · [Contradiction](c-glossary-index.html#glossary-contradiction) · [Dependency](d-glossary-index.html#glossary-dependency) · [Distributional analysis](d-glossary-index.html#glossary-distributional-analysis) · [Historical contingency](h-glossary-index.html#glossary-historical-contingency) · [Ideology](i-glossary-index.html#glossary-ideology) · [Institution](i-glossary-index.html#glossary-institution) · [Legitimacy](l-glossary-index.html#glossary-legitimacy) · [Material constraint](m-glossary-index.html#glossary-material-constraint) · [Material grounding](m-glossary-index.html#glossary-material-grounding) · [Mediation](m-glossary-index.html#glossary-mediation) · [Normative transparency](n-glossary-index.html#glossary-normative-transparency)
@@ -121,8 +125,3 @@ Traditions that ask how power, ownership, and material interests shape what appe
 [Social theory, institutions and power](school-social-theory-institutions-and-power.html) · [Ethics and political philosophy](school-ethics-and-political-philosophy.html) · [History, hermeneutics and phenomenology](school-history-hermeneutics-and-phenomenology.html)
 
 [All schools of thought](glossary-schools.html) · [Full glossary A–Z](appendix-d-cross-referenced-glossary.html)
-
-
-## Comparative analysis (Section 11)
-
-This school is a vocabulary entry point. The substantive comparative analyses of the traditions behind it are in Section 11: [11.6 Critical and dialectical traditions](11-6-critical-and-dialectical-traditions.html). See [11.0 Comparative Analysis of Intellectual Traditions](11-0-comparative-analysis-of-intellectual-traditions.html).

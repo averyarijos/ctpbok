@@ -14,6 +14,10 @@ Attention to matter, energy, maintenance, and reproduction: nothing continues fo
 
 **How the CTPBOK uses it:** CTP uses this school for material grounding, reproduction of capacity, thresholds, and spillovers.
 
+## Comparative analysis (Section 11)
+
+For the full explication of the traditions behind this school, start with Section 11: [11.10 Social and interpretive traditions](11-10-social-and-interpretive-traditions.html). This page is the vocabulary entry point: the terms, key sections, and related schools follow below. See [11.0 Comparative Analysis of Intellectual Traditions](11-0-comparative-analysis-of-intellectual-traditions.html) for the whole comparative project.
+
 ## Start with these terms
 
 [Accumulation](a-glossary-index.html#glossary-accumulation) · [Adaptation](a-glossary-index.html#glossary-adaptation) · [Capacity](c-glossary-index.html#glossary-capacity) · [Emergence](e-glossary-index.html#glossary-emergence) · [Material constraint](m-glossary-index.html#glossary-material-constraint) · [Material feasibility](m-glossary-index.html#glossary-material-feasibility) · [Material grounding](m-glossary-index.html#glossary-material-grounding) · [Reproduction](r-glossary-index.html#glossary-reproduction) · [Spillover](s-glossary-index.html#glossary-spillover) · [Threshold](t-glossary-index.html#glossary-threshold) · [Viability](v-glossary-index.html#glossary-viability) · [Complexity science](c-glossary-index.html#glossary-complexity-science)
@@ -86,8 +90,3 @@ Attention to matter, energy, maintenance, and reproduction: nothing continues fo
 [Systems thinking, cybernetics and complexity](school-systems-thinking-cybernetics-and-complexity.html) · [Critical theory, Marxism and political economy](school-critical-theory-marxism-and-political-economy.html) · [History, hermeneutics and phenomenology](school-history-hermeneutics-and-phenomenology.html)
 
 [All schools of thought](glossary-schools.html) · [Full glossary A–Z](appendix-d-cross-referenced-glossary.html)
-
-
-## Comparative analysis (Section 11)
-
-This school is a vocabulary entry point. The substantive comparative analyses of the traditions behind it are in Section 11: [11.10 Social and interpretive traditions](11-10-social-and-interpretive-traditions.html). See [11.0 Comparative Analysis of Intellectual Traditions](11-0-comparative-analysis-of-intellectual-traditions.html).

@@ -14,6 +14,10 @@ How inquiry is designed so that evidence can actually distinguish between rival 
 
 **How the CTPBOK uses it:** CTP uses this school for experimental design, corroboration, representativeness, and the limits of any single study.
 
+## Comparative analysis (Section 11)
+
+For the full explication of the traditions behind this school, start with Section 11: [11.4 Philosophy of science](11-4-philosophy-of-science.html). This page is the vocabulary entry point: the terms, key sections, and related schools follow below. See [11.0 Comparative Analysis of Intellectual Traditions](11-0-comparative-analysis-of-intellectual-traditions.html) for the whole comparative project.
+
 ## Start with these terms
 
 [Abstraction](a-glossary-index.html#glossary-abstraction) · [Adversarial testing](a-glossary-index.html#glossary-adversarial-testing) · [Aggregation](a-glossary-index.html#glossary-aggregation) · [Analogy](a-glossary-index.html#glossary-analogy) · [Analytical purpose](a-glossary-index.html#glossary-analytical-purpose) · [Anomaly](a-glossary-index.html#glossary-anomaly) · [Assumption](a-glossary-index.html#glossary-assumption) · [Baseline](b-glossary-index.html#glossary-baseline) · [Bias](b-glossary-index.html#glossary-bias) · [Causal attribution](c-glossary-index.html#glossary-causal-attribution) · [Causation](c-glossary-index.html#glossary-causation) · [Comparability](c-glossary-index.html#glossary-comparability)
@@ -190,8 +194,3 @@ How inquiry is designed so that evidence can actually distinguish between rival 
 [Statistics, measurement and data](school-statistics-measurement-and-data.html) · [Philosophy and epistemology](school-philosophy-and-epistemology.html) · [History, hermeneutics and phenomenology](school-history-hermeneutics-and-phenomenology.html)
 
 [All schools of thought](glossary-schools.html) · [Full glossary A–Z](appendix-d-cross-referenced-glossary.html)
-
-
-## Comparative analysis (Section 11)
-
-This school is a vocabulary entry point. The substantive comparative analyses of the traditions behind it are in Section 11: [11.4 Philosophy of science](11-4-philosophy-of-science.html). See [11.0 Comparative Analysis of Intellectual Traditions](11-0-comparative-analysis-of-intellectual-traditions.html).

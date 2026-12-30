@@ -14,6 +14,10 @@ Disciplined ways of thinking about what could happen: scenarios, transitions, ro
 
 **How the CTPBOK uses it:** CTP uses this school for possibility spaces, reachability, transition thinking, and provisional closure under uncertainty.
 
+## Comparative analysis (Section 11)
+
+For the full explication of the traditions behind this school, start with Section 11: [11.10 Social and interpretive traditions](11-10-social-and-interpretive-traditions.html). This page is the vocabulary entry point: the terms, key sections, and related schools follow below. See [11.0 Comparative Analysis of Intellectual Traditions](11-0-comparative-analysis-of-intellectual-traditions.html) for the whole comparative project.
+
 ## Start with these terms
 
 [Desirability](d-glossary-index.html#glossary-desirability) · [Feasibility](f-glossary-index.html#glossary-feasibility) · [Ignorance](i-glossary-index.html#glossary-ignorance) · [Material feasibility](m-glossary-index.html#glossary-material-feasibility) · [Modal differentiation](m-glossary-index.html#glossary-modal-differentiation) · [Possibility frontier](p-glossary-index.html#glossary-possibility-frontier) · [Possibility space](p-glossary-index.html#glossary-possibility-space) · [Reachability](r-glossary-index.html#glossary-reachability) · [Reversibility](r-glossary-index.html#glossary-reversibility) · [Technical possibility](t-glossary-index.html#glossary-technical-possibility) · [Transition](t-glossary-index.html#glossary-transition) · [Uncertainty](u-glossary-index.html#glossary-uncertainty)
@@ -75,8 +79,3 @@ Disciplined ways of thinking about what could happen: scenarios, transitions, ro
 [Economics and decision theory](school-economics-and-decision-theory.html) · [Systems thinking, cybernetics and complexity](school-systems-thinking-cybernetics-and-complexity.html) · [Management, operations and organizations](school-management-operations-and-organizations.html)
 
 [All schools of thought](glossary-schools.html) · [Full glossary A–Z](appendix-d-cross-referenced-glossary.html)
-
-
-## Comparative analysis (Section 11)
-
-This school is a vocabulary entry point. The substantive comparative analyses of the traditions behind it are in Section 11: [11.10 Social and interpretive traditions](11-10-social-and-interpretive-traditions.html). See [11.0 Comparative Analysis of Intellectual Traditions](11-0-comparative-analysis-of-intellectual-traditions.html).

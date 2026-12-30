@@ -14,6 +14,10 @@ Reasoning about what ought to be done, what is owed to whom, and what makes auth
 
 **How the CTPBOK uses it:** CTP uses this school for normative judgment, distributional analysis, rights, and the standing to set objectives.
 
+## Comparative analysis (Section 11)
+
+For the full explication of the traditions behind this school, start with Section 11: [11.10 Social and interpretive traditions](11-10-social-and-interpretive-traditions.html). This page is the vocabulary entry point: the terms, key sections, and related schools follow below. See [11.0 Comparative Analysis of Intellectual Traditions](11-0-comparative-analysis-of-intellectual-traditions.html) for the whole comparative project.
+
 ## Start with these terms
 
 [Access](a-glossary-index.html#glossary-access) · [Authority](a-glossary-index.html#glossary-authority) · [Capability](c-glossary-index.html#glossary-capability) · [Criterion](c-glossary-index.html#glossary-criterion) · [Desirability](d-glossary-index.html#glossary-desirability) · [Distributional analysis](d-glossary-index.html#glossary-distributional-analysis) · [Evaluation](e-glossary-index.html#glossary-evaluation) · [Intervention](i-glossary-index.html#glossary-intervention) · [Legitimacy](l-glossary-index.html#glossary-legitimacy) · [Meta-ethics](m-glossary-index.html#glossary-meta-ethics) · [Normative judgment](n-glossary-index.html#glossary-normative-judgment) · [Normative transparency](n-glossary-index.html#glossary-normative-transparency)
@@ -118,8 +122,3 @@ Reasoning about what ought to be done, what is owed to whom, and what makes auth
 [Philosophy and epistemology](school-philosophy-and-epistemology.html) · [Economics and decision theory](school-economics-and-decision-theory.html) · [Social theory, institutions and power](school-social-theory-institutions-and-power.html)
 
 [All schools of thought](glossary-schools.html) · [Full glossary A–Z](appendix-d-cross-referenced-glossary.html)
-
-
-## Comparative analysis (Section 11)
-
-This school is a vocabulary entry point. The substantive comparative analyses of the traditions behind it are in Section 11: [11.10 Social and interpretive traditions](11-10-social-and-interpretive-traditions.html). See [11.0 Comparative Analysis of Intellectual Traditions](11-0-comparative-analysis-of-intellectual-traditions.html).

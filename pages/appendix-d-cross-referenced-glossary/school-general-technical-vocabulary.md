@@ -14,6 +14,10 @@ Everyday-looking words that carry a precise load in technical writing: system, i
 
 **How the CTPBOK uses it:** Start here if a sentence looks simple but will not settle. Each entry gives the plain meaning first, then the sharper use in this reference.
 
+## Comparative analysis (Section 11)
+
+For the full explication of the traditions behind this vocabulary, start with [11.0 Comparative Analysis of Intellectual Traditions](11-0-comparative-analysis-of-intellectual-traditions.html): these everyday-looking words carry loads assigned by many schools, so no single field owns them. This page is the vocabulary entry point: the terms, key sections, and related schools follow below.
+
 ## Start with these terms
 
 [Abstraction](a-glossary-index.html#glossary-abstraction) · [Access](a-glossary-index.html#glossary-access) · [Analytical definition](a-glossary-index.html#glossary-analytical-definition) · [Analytical purpose](a-glossary-index.html#glossary-analytical-purpose) · [Assumption](a-glossary-index.html#glossary-assumption) · [Boundary](b-glossary-index.html#glossary-boundary) · [Claim](c-glossary-index.html#glossary-claim) · [Component](c-glossary-index.html#glossary-component) · [Constraint](c-glossary-index.html#glossary-constraint) · [Context](c-glossary-index.html#glossary-context) · [Criterion](c-glossary-index.html#glossary-criterion) · [Denominator](d-glossary-index.html#glossary-denominator)

@@ -14,6 +14,10 @@ How minds actually perceive, remember, judge, and err, including expertise that 
 
 **How the CTPBOK uses it:** CTP uses this school for tacit expertise, metacognition, bias, and the design of inquiry that fits human limits.
 
+## Comparative analysis (Section 11)
+
+For the full explication of the traditions behind this school, start with Section 11: [11.10 Social and interpretive traditions](11-10-social-and-interpretive-traditions.html). This page is the vocabulary entry point: the terms, key sections, and related schools follow below. See [11.0 Comparative Analysis of Intellectual Traditions](11-0-comparative-analysis-of-intellectual-traditions.html) for the whole comparative project.
+
 ## Start with these terms
 
 [Analogy](a-glossary-index.html#glossary-analogy) · [Bias](b-glossary-index.html#glossary-bias) · [Framing](f-glossary-index.html#glossary-framing) · [Preference](p-glossary-index.html#glossary-preference) · [Confidence](c-glossary-index.html#glossary-confidence) · [Discovery](d-glossary-index.html#glossary-discovery) · [Adoption](a-glossary-index.html#glossary-adoption) · [Anchoring](a-glossary-index.html#glossary-anchoring) · [Availability heuristic](a-glossary-index.html#glossary-availability-heuristic) · [Bounded rationality](b-glossary-index.html#glossary-bounded-rationality) · [Checklist](c-glossary-index.html#glossary-checklist) · [Cognition](c-glossary-index.html#glossary-cognition)
@@ -81,8 +85,3 @@ How minds actually perceive, remember, judge, and err, including expertise that 
 [Philosophy and epistemology](school-philosophy-and-epistemology.html) · [Logic and argumentation](school-logic-and-argumentation.html) · [Computation, information and AI](school-computation-information-and-ai.html)
 
 [All schools of thought](glossary-schools.html) · [Full glossary A–Z](appendix-d-cross-referenced-glossary.html)
-
-
-## Comparative analysis (Section 11)
-
-This school is a vocabulary entry point. The substantive comparative analyses of the traditions behind it are in Section 11: [11.10 Social and interpretive traditions](11-10-social-and-interpretive-traditions.html). See [11.0 Comparative Analysis of Intellectual Traditions](11-0-comparative-analysis-of-intellectual-traditions.html).

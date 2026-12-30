@@ -144,6 +144,22 @@ is approved, merged, and deposited.
 - Limit: static hosting means no hosted remote MCP endpoint yet; the
   server runs locally. A remote endpoint needs separate hosting.
 
+### Comparative analysis first on school pages (December 30, 2026, apparatus)
+
+- On all 18 school-of-thought glossary pages, the "Comparative analysis
+  (Section 11)" section moved from the bottom to the top, immediately
+  after the school's introduction and before "Start with these terms,"
+  reworded to route readers to the full explication in Section 11 first
+  and present the school page as the vocabulary entry point. The two
+  schools that had no such section gained one: Critical Technical
+  Pluralism points to 11.12 (reflexive analysis) and 11.11, and General
+  technical vocabulary points to 11.0.
+- The schools index (`glossary-schools.html`) gained a "Comparative
+  analysis by school of thought (Section 11)" section at the top listing
+  fields 11.2-11.10 and 11.12, before the vocabulary school list.
+  *(Apparatus: carry the ordering into PDF/EPUB/Obsidian regeneration;
+  no body text changed.)*
+
 ## Divergence summary for the next deposit
 
 | Layer | Zenodo v3.0 deposit | Live site | v3.1 branch |

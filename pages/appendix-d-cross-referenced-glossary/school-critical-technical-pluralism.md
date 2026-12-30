@@ -14,6 +14,10 @@ The CTPBOK's own vocabulary: terms coined or given a specific technical meaning 
 
 **How the CTPBOK uses it:** These entries state CTP's own usage. Where a term also belongs to an older school, that school is listed too, and the full section governs interpretation.
 
+## Comparative analysis (Section 11)
+
+For the full explication, start with Section 11: Critical Technical Pluralism is analysed under its own schema in [11.12 Reflexive analysis of Critical Technical Pluralism](11-12-reflexive-analysis-of-critical-technical-pluralism.html), alongside the traditions it draws on in [11.0 Comparative Analysis of Intellectual Traditions](11-0-comparative-analysis-of-intellectual-traditions.html) and the synthesis at [11.11 Comparative methodological synthesis](11-11-comparative-methodological-synthesis.html). This page is the vocabulary entry point: CTP's own terms, key sections, and related schools follow below.
+
 ## Start with these terms
 
 [Adjudication](a-glossary-index.html#glossary-adjudication) · [Admissibility](a-glossary-index.html#glossary-admissibility) · [Analytical definition](a-glossary-index.html#glossary-analytical-definition) · [Analytical purpose](a-glossary-index.html#glossary-analytical-purpose) · [Boundary](b-glossary-index.html#glossary-boundary) · [Closure](c-glossary-index.html#glossary-closure) · [Collective inquiry](c-glossary-index.html#glossary-collective-inquiry) · [Component](c-glossary-index.html#glossary-component) · [Conceptual analysis](c-glossary-index.html#glossary-conceptual-analysis) · [Configuration](c-glossary-index.html#glossary-configuration) · [Constitutive critique](c-glossary-index.html#glossary-constitutive-critique) · [Constitutive dimension](c-glossary-index.html#glossary-constitutive-dimension)

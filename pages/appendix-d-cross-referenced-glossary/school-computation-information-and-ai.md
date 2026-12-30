@@ -14,6 +14,10 @@ How information is represented, processed, and automated, and what changes when 
 
 **How the CTPBOK uses it:** CTP uses this school for models, simulation, interoperability, and the computational reference, without treating computation as neutral.
 
+## Comparative analysis (Section 11)
+
+For the full explication of the traditions behind this school, start with Section 11: [11.9 Decision and mathematical traditions](11-9-decision-and-mathematical-traditions.html). This page is the vocabulary entry point: the terms, key sections, and related schools follow below. See [11.0 Comparative Analysis of Intellectual Traditions](11-0-comparative-analysis-of-intellectual-traditions.html) for the whole comparative project.
+
 ## Start with these terms
 
 [Architecture](a-glossary-index.html#glossary-architecture) · [Decision record](d-glossary-index.html#glossary-decision-record) · [Feedback](f-glossary-index.html#glossary-feedback) · [Handoff](h-glossary-index.html#glossary-handoff) · [Interoperability](i-glossary-index.html#glossary-interoperability) · [Ontology](o-glossary-index.html#glossary-ontology) · [Prototype](p-glossary-index.html#glossary-prototype) · [Provenance](p-glossary-index.html#glossary-provenance) · [Simulation](s-glossary-index.html#glossary-simulation) · [Traceability](t-glossary-index.html#glossary-traceability) · [Verification](v-glossary-index.html#glossary-verification) · [Acceptance criteria](a-glossary-index.html#glossary-acceptance-criteria)
@@ -94,8 +98,3 @@ How information is represented, processed, and automated, and what changes when 
 [Engineering, design and architecture](school-engineering-design-and-architecture.html) · [Statistics, measurement and data](school-statistics-measurement-and-data.html) · [Cognitive science and psychology](school-cognitive-science-and-psychology.html)
 
 [All schools of thought](glossary-schools.html) · [Full glossary A–Z](appendix-d-cross-referenced-glossary.html)
-
-
-## Comparative analysis (Section 11)
-
-This school is a vocabulary entry point. The substantive comparative analyses of the traditions behind it are in Section 11: [11.9 Decision and mathematical traditions](11-9-decision-and-mathematical-traditions.html). See [11.0 Comparative Analysis of Intellectual Traditions](11-0-comparative-analysis-of-intellectual-traditions.html).

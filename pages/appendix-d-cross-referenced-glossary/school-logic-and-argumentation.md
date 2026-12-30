@@ -14,6 +14,10 @@ The study of how conclusions follow from reasons, and of the moves that strength
 
 **How the CTPBOK uses it:** CTP uses this school for claims, warrants, rebutters, undercutters, and adjudication between rival accounts.
 
+## Comparative analysis (Section 11)
+
+For the full explication of the traditions behind this school, start with Section 11: [11.3 Logic and argumentation](11-3-logic-and-argumentation.html). This page is the vocabulary entry point: the terms, key sections, and related schools follow below. See [11.0 Comparative Analysis of Intellectual Traditions](11-0-comparative-analysis-of-intellectual-traditions.html) for the whole comparative project.
+
 ## Start with these terms
 
 [Adjudication](a-glossary-index.html#glossary-adjudication) · [Admissibility](a-glossary-index.html#glossary-admissibility) · [Adversarial testing](a-glossary-index.html#glossary-adversarial-testing) · [Analogy](a-glossary-index.html#glossary-analogy) · [Assumption](a-glossary-index.html#glossary-assumption) · [Claim](c-glossary-index.html#glossary-claim) · [Contradiction](c-glossary-index.html#glossary-contradiction) · [Corroboration](c-glossary-index.html#glossary-corroboration) · [Discriminating evidence](d-glossary-index.html#glossary-discriminating-evidence) · [Evidence](e-glossary-index.html#glossary-evidence) · [Hypothesis](h-glossary-index.html#glossary-hypothesis) · [Independence of evidence](i-glossary-index.html#glossary-independence-of-evidence)
@@ -87,8 +91,3 @@ The study of how conclusions follow from reasons, and of the moves that strength
 [Philosophy and epistemology](school-philosophy-and-epistemology.html) · [Statistics, measurement and data](school-statistics-measurement-and-data.html) · [Cognitive science and psychology](school-cognitive-science-and-psychology.html)
 
 [All schools of thought](glossary-schools.html) · [Full glossary A–Z](appendix-d-cross-referenced-glossary.html)
-
-
-## Comparative analysis (Section 11)
-
-This school is a vocabulary entry point. The substantive comparative analyses of the traditions behind it are in Section 11: [11.3 Logic and argumentation](11-3-logic-and-argumentation.html). See [11.0 Comparative Analysis of Intellectual Traditions](11-0-comparative-analysis-of-intellectual-traditions.html).

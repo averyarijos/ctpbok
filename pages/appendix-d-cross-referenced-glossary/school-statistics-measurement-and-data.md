@@ -14,6 +14,10 @@ How numbers are produced, summarized, and kept honest: samples, denominators, in
 
 **How the CTPBOK uses it:** CTP uses this school wherever a claim rests on a quantity, and insists the counting rules travel with the number.
 
+## Comparative analysis (Section 11)
+
+For the full explication of the traditions behind this school, start with Section 11: [11.9 Decision and mathematical traditions](11-9-decision-and-mathematical-traditions.html). This page is the vocabulary entry point: the terms, key sections, and related schools follow below. See [11.0 Comparative Analysis of Intellectual Traditions](11-0-comparative-analysis-of-intellectual-traditions.html) for the whole comparative project.
+
 ## Start with these terms
 
 [Aggregation](a-glossary-index.html#glossary-aggregation) · [Anomaly](a-glossary-index.html#glossary-anomaly) · [Baseline](b-glossary-index.html#glossary-baseline) · [Bias](b-glossary-index.html#glossary-bias) · [Causal attribution](c-glossary-index.html#glossary-causal-attribution) · [Causation](c-glossary-index.html#glossary-causation) · [Comparability](c-glossary-index.html#glossary-comparability) · [Confounding](c-glossary-index.html#glossary-confounding) · [Denominator](d-glossary-index.html#glossary-denominator) · [Experimental design](e-glossary-index.html#glossary-experimental-design) · [Independence of evidence](i-glossary-index.html#glossary-independence-of-evidence) · [Indicator](i-glossary-index.html#glossary-indicator)
@@ -162,8 +166,3 @@ How numbers are produced, summarized, and kept honest: samples, denominators, in
 [Philosophy of science and research methods](school-philosophy-of-science-and-research-methods.html) · [Logic and argumentation](school-logic-and-argumentation.html) · [Computation, information and AI](school-computation-information-and-ai.html)
 
 [All schools of thought](glossary-schools.html) · [Full glossary A–Z](appendix-d-cross-referenced-glossary.html)
-
-
-## Comparative analysis (Section 11)
-
-This school is a vocabulary entry point. The substantive comparative analyses of the traditions behind it are in Section 11: [11.9 Decision and mathematical traditions](11-9-decision-and-mathematical-traditions.html). See [11.0 Comparative Analysis of Intellectual Traditions](11-0-comparative-analysis-of-intellectual-traditions.html).

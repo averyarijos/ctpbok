@@ -14,6 +14,10 @@ The disciplined making of things that must work under constraints: requirements,
 
 **How the CTPBOK uses it:** CTP borrows this school's respect for constraints and testing, and applies it to intellectual operations as well as physical systems.
 
+## Comparative analysis (Section 11)
+
+For the full explication of the traditions behind this school, start with Section 11: [11.7 Engineering and design traditions](11-7-engineering-and-design-traditions.html). This page is the vocabulary entry point: the terms, key sections, and related schools follow below. See [11.0 Comparative Analysis of Intellectual Traditions](11-0-comparative-analysis-of-intellectual-traditions.html) for the whole comparative project.
+
 ## Start with these terms
 
 [Architecture](a-glossary-index.html#glossary-architecture) · [Bottleneck](b-glossary-index.html#glossary-bottleneck) · [Component](c-glossary-index.html#glossary-component) · [Configuration](c-glossary-index.html#glossary-configuration) · [Constraint](c-glossary-index.html#glossary-constraint) · [Experimental design](e-glossary-index.html#glossary-experimental-design) · [Failure mode](f-glossary-index.html#glossary-failure-mode) · [Feasibility](f-glossary-index.html#glossary-feasibility) · [Functional equivalence](f-glossary-index.html#glossary-functional-equivalence) · [Interoperability](i-glossary-index.html#glossary-interoperability) · [Material constraint](m-glossary-index.html#glossary-material-constraint) · [Material feasibility](m-glossary-index.html#glossary-material-feasibility)
@@ -133,8 +137,3 @@ The disciplined making of things that must work under constraints: requirements,
 [Systems thinking, cybernetics and complexity](school-systems-thinking-cybernetics-and-complexity.html) · [Management, operations and organizations](school-management-operations-and-organizations.html) · [Computation, information and AI](school-computation-information-and-ai.html)
 
 [All schools of thought](glossary-schools.html) · [Full glossary A–Z](appendix-d-cross-referenced-glossary.html)
-
-
-## Comparative analysis (Section 11)
-
-This school is a vocabulary entry point. The substantive comparative analyses of the traditions behind it are in Section 11: [11.7 Engineering and design traditions](11-7-engineering-and-design-traditions.html). See [11.0 Comparative Analysis of Intellectual Traditions](11-0-comparative-analysis-of-intellectual-traditions.html).
