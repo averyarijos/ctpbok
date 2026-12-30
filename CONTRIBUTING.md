@@ -10,10 +10,10 @@ itself are versioned and deposited with a DOI rather than silently edited.
 - **Markdown articles.** One article per file under `pages/`, with front
   matter: `title`, `sidebar: mydoc_sidebar`, `permalink`, `folder`. Keep the
   front matter intact.
-- **Wording fidelity.** This site is a checked derivative of the published
-  Reference Edition v2.0 (doi:10.5281/zenodo.25736733). Transcription-error
-  fixes are welcome; substantive text changes are proposals for the next
-  versioned edition.
+- **Wording fidelity.** This site is the Version 3.0 web edition, carrying
+  the same text as the archived Version 3.0 deposit on Zenodo
+  (doi:10.5281/zenodo.25776736). Transcription-error fixes are welcome;
+  substantive text changes are proposals for the next versioned edition.
 - **Images.** Figures live in `images/` (PNG). New images must be freely
   licensed or contributor-created, with permission stated in the pull
   request, and need a caption in the article text.

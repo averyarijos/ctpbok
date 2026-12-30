@@ -103,50 +103,328 @@
     requestAnimationFrame(revealCurrentSection);
     window.addEventListener('pageshow',revealCurrentSection);
   }
+  // ---- Search: shared index/scoring, header + search-page suggestions ----
   var box=document.getElementById('search-results');
-  if(!box) return;
-  if(realDOM) box.setAttribute('aria-live','polite');
-  var q=new URLSearchParams(location.search).get('q')||'';
-  var input=document.getElementById('search-page-input');
-  if(input) input.value=q;
+  var pageInput=document.getElementById('search-page-input');
   var headerInput=document.getElementById('search-input');
-  if(headerInput) headerInput.value=q;
-  function run(index){
-    var terms=q.toLowerCase().split(/\s+/).filter(Boolean);
-    box.replaceChildren();
-    function message(content){var e=document.createElement('p'); e.textContent=content; box.appendChild(e);}
-    if(!terms.length){message('Type an operation number, concept, or keyword above.');return;}
-    var normalized=q.trim().toLowerCase();
-    var hits=index.map(function(p){
-      var title=(p.title||'').toLowerCase(), content=(p.content||'').toLowerCase(), id=p.id||'';
-      var hay=title+' '+content;
-      if(!terms.every(function(term){return hay.indexOf(term)>-1;})) return null;
-      var score=(id===normalized?1000:0)+(title===normalized?100:0)+(title.indexOf(normalized)>-1?20:0)+terms.filter(function(t){return title.indexOf(t)>-1;}).length*4+(p.kind==='operation'?2:0);
-      return {p:p,score:score};
-    }).filter(Boolean).sort(function(a,b){return b.score-a.score;});
-    if(!hits.length){message('No results for '+q+'.');return;}
-    message('Showing '+Math.min(50,hits.length)+' of '+hits.length+' results.');
-    var ul=document.createElement('ul');
-    hits.slice(0,50).forEach(function(h){
-      var p=h.p, li=document.createElement('li'), a=document.createElement('a'), small=document.createElement('small');
-      var url=new URL(p.url,location.href);
-      if(url.origin!==location.origin||!/^https?:$/.test(url.protocol)) return;
-      a.href=url.href; a.textContent=p.title;
-      var content=p.content||'', i=Math.max(0,content.toLowerCase().indexOf(terms[0]));
-      small.textContent=(p.kind==='operation'?'Operation · ':'')+content.slice(Math.max(0,i-60),i+150)+(content.length>i+150?'…':'');
-      li.append(a,document.createElement('br'),small);ul.appendChild(li);
-    });box.appendChild(ul);
+  var indexPromise=null;
+  function loadSearchIndex(){
+    if(indexPromise) return indexPromise;
+    var articleIndex=window.CTPBOK_SEARCH_INDEX?Promise.resolve(window.CTPBOK_SEARCH_INDEX):fetch('search.json').then(function(r){if(!r.ok)throw Error('index');return r.json();});
+    var operationIndex=fetch('assets/data/operation-search.json').then(function(r){if(!r.ok)throw Error('operation index');return r.json();});
+    indexPromise=Promise.allSettled([articleIndex,operationIndex]).then(function(results){
+      var all=results.filter(function(r){return r.status==='fulfilled';}).flatMap(function(r){return r.value;});
+      return {entries:all,partial:results.some(function(r){return r.status==='rejected';})};
+    });
+    return indexPromise;
   }
-  var articleIndex=window.CTPBOK_SEARCH_INDEX?Promise.resolve(window.CTPBOK_SEARCH_INDEX):fetch('search.json').then(function(r){if(!r.ok)throw Error('index');return r.json();});
-  var operationIndex=fetch('assets/data/operation-search.json').then(function(r){if(!r.ok)throw Error('operation index');return r.json();});
-  Promise.allSettled([articleIndex,operationIndex]).then(function(results){
-    var all=results.filter(function(r){return r.status==='fulfilled';}).flatMap(function(r){return r.value;});
-    if(!all.length){box.textContent='Search index unavailable.';return;}
-    run(all);
-    if(results.some(function(r){return r.status==='rejected';})){
-      var warning=document.createElement('p');warning.textContent='Some search sources could not be loaded.';box.appendChild(warning);
+  function scoreEntry(p,terms,normalized){
+    var title=(p.title||'').toLowerCase(), content=(p.content||'').toLowerCase(), id=p.id||'';
+    var hay=title+' '+content;
+    if(!terms.every(function(term){return hay.indexOf(term)>-1;})) return null;
+    return (id===normalized?1000:0)+(title===normalized?100:0)+(title.indexOf(normalized)>-1?20:0)+terms.filter(function(t){return title.indexOf(t)>-1;}).length*4+(p.kind==='operation'?2:0);
+  }
+  function rankEntries(index,query){
+    var terms=query.toLowerCase().split(/\s+/).filter(Boolean);
+    var normalized=query.trim().toLowerCase();
+    return index.map(function(p){
+      var score=scoreEntry(p,terms,normalized);
+      return score===null?null:{p:p,score:score};
+    }).filter(Boolean).sort(function(a,b){return b.score-a.score;});
+  }
+  // Suggestion ranking: same base score, plus exact/prefix operation-number
+  // boosts so "5.6" and "5.6.1" surface their operations first.
+  function rankSuggestions(index,query,limit){
+    var terms=query.toLowerCase().split(/\s+/).filter(Boolean);
+    var normalized=query.trim().toLowerCase();
+    var byUrl={};
+    index.forEach(function(p){
+      var score=scoreEntry(p,terms,normalized);
+      if(score===null) return;
+      var title=(p.title||'').toLowerCase(), id=p.id||'';
+      if(id && id.indexOf(normalized)===0) score+=300;
+      if(title.indexOf(normalized)===0) score+=40;
+      var prev=byUrl[p.url];
+      if(!prev || score>prev.score) byUrl[p.url]={p:p,score:score};
+    });
+    return Object.keys(byUrl).map(function(k){return byUrl[k];})
+      .sort(function(a,b){return b.score-a.score || (a.p.title||'').length-(b.p.title||'').length;})
+      .slice(0,limit);
+  }
+  function safeUrl(url){
+    try {
+      var u=new URL(url,location.href);
+      return (u.origin===location.origin && /^https?:$/.test(u.protocol)) ? u.href : null;
+    } catch (_) { return null; }
+  }
+  function kindLabel(p){
+    if(p.kind==='operation') return 'Operation '+(p.id||'');
+    if((p.url||'').indexOf('appendix-d')===0) return 'Glossary';
+    return 'Article';
+  }
+  function appendHighlighted(parent,text,terms){
+    var lower=text.toLowerCase(), pos=0;
+    while(pos<text.length){
+      var best=-1,bestTerm='';
+      terms.forEach(function(term){
+        var i=lower.indexOf(term,pos);
+        if(i>-1 && (best===-1 || i<best || (i===best && term.length>bestTerm.length))){best=i;bestTerm=term;}
+      });
+      if(best===-1){parent.appendChild(document.createTextNode(text.slice(pos)));break;}
+      if(best>pos) parent.appendChild(document.createTextNode(text.slice(pos,best)));
+      var mark=document.createElement('mark');
+      mark.textContent=text.slice(best,best+bestTerm.length);
+      parent.appendChild(mark);
+      pos=best+bestTerm.length;
     }
-  });
+  }
+  function snippetFor(p,terms){
+    var content=(p.content||'').replace(/\s+/g,' ').trim();
+    if(!content) return '';
+    var lower=content.toLowerCase(), i=-1;
+    terms.forEach(function(term){var j=lower.indexOf(term); if(j>-1 && (i===-1||j<i)) i=j;});
+    if(i===-1) i=0;
+    var start=Math.max(0,i-50), end=Math.min(content.length,i+110);
+    return (start>0?'…':'')+content.slice(start,end)+(end<content.length?'…':'');
+  }
+
+  var SHORTCUTS=[
+    {title:'How to use this reference',url:'how-to-use-this-reference.html',kind:'shortcut',content:'Choose a rapid, structured, advanced or reference approach to your inquiry.'},
+    {title:'Practitioner pathways',url:'practitioner-pathways.html',kind:'shortcut',content:'Pathways through the reference by the kind of work you are doing.'},
+    {title:'Glossary',url:'appendix-d-cross-referenced-glossary.html',kind:'shortcut',content:'Cross-referenced definitions of the reference’s key terms.'},
+    {title:'Computational reference',url:'computational-reference.html',kind:'shortcut',content:'Explore the structured draft operation registry.'}
+  ];
+
+  function initSuggestions(input){
+    if(!realDOM || !input) return;
+    var form=input.closest('form');
+    if(!form) return;
+    form.classList.add('search-suggest-wrap');
+    var listId=input.id+'-suggestions';
+    var list=document.createElement('div');
+    list.className='search-suggestions'; list.id=listId;
+    list.setAttribute('role','listbox');
+    list.setAttribute('aria-label','Search suggestions');
+    list.hidden=true;
+    var status=document.createElement('div');
+    status.className='visually-hidden'; status.setAttribute('aria-live','polite');
+    form.append(list,status);
+    input.setAttribute('role','combobox');
+    input.setAttribute('aria-expanded','false');
+    input.setAttribute('aria-controls',listId);
+    input.setAttribute('aria-autocomplete','list');
+    input.setAttribute('autocomplete','off');
+
+    var items=[], activeIndex=-1, open=false, timer=null, loadState='idle', requestSeq=0;
+
+    function position(){
+      var formRect=form.getBoundingClientRect(), inputRect=input.getBoundingClientRect();
+      var width=Math.min(448,window.innerWidth-16);
+      // Wide (search-page) input: align under it. Narrow header input:
+      // right-align the wider dropdown to it. Clamp inside the viewport.
+      var desired=inputRect.width>=320?inputRect.left:inputRect.right-width;
+      var left=Math.max(8,Math.min(desired,window.innerWidth-width-8));
+      list.style.width=width+'px';
+      list.style.left=(left-formRect.left)+'px';
+    }
+    function setOpen(value){
+      open=value; list.hidden=!value;
+      input.setAttribute('aria-expanded',String(value));
+      if(value) position();
+      if(!value){activeIndex=-1;input.removeAttribute('aria-activedescendant');}
+    }
+    function setActive(index){
+      activeIndex=index;
+      Array.from(list.children).forEach(function(el,i){
+        var on=i===index;
+        el.classList.toggle('active',on);
+        el.setAttribute('aria-selected',String(on));
+        if(on){
+          input.setAttribute('aria-activedescendant',el.id);
+          el.scrollIntoView({block:'nearest'});
+        }
+      });
+      if(index<0) input.removeAttribute('aria-activedescendant');
+    }
+    function optionEl(item,index,terms){
+      var el=document.createElement('div');
+      el.className='search-suggestion'+(item.allResults?' search-suggestion-all':'');
+      el.id=listId+'-option-'+index;
+      el.setAttribute('role','option');
+      el.setAttribute('aria-selected','false');
+      var title=document.createElement('span'); title.className='search-suggestion-title';
+      if(item.allResults) title.textContent='See all results for “'+item.query+'”';
+      else appendHighlighted(title,item.p.title||'',terms);
+      el.appendChild(title);
+      if(!item.allResults){
+        var meta=document.createElement('span'); meta.className='search-suggestion-meta';
+        meta.textContent=item.p.kind==='shortcut'?'Start here':kindLabel(item.p);
+        el.appendChild(meta);
+        var snip=snippetFor(item.p,terms);
+        if(snip){
+          var small=document.createElement('span'); small.className='search-suggestion-snippet';
+          appendHighlighted(small,snip,terms);
+          el.appendChild(small);
+        }
+      }
+      el.addEventListener('mousedown',function(e){e.preventDefault();});
+      el.addEventListener('mouseenter',function(){setActive(index);});
+      el.addEventListener('click',function(){go(item);});
+      return el;
+    }
+    function noteEl(text){
+      var el=document.createElement('div');
+      el.className='search-suggestion-note'; el.textContent=text;
+      return el;
+    }
+    function render(){
+      var query=input.value.trim();
+      var terms=query.toLowerCase().split(/\s+/).filter(Boolean);
+      list.replaceChildren(); items=[]; activeIndex=-1;
+      input.removeAttribute('aria-activedescendant');
+      if(!query){
+        items=SHORTCUTS.map(function(p){return {p:p};});
+        items.forEach(function(item,i){list.appendChild(optionEl(item,i,[]));});
+        status.textContent='Search shortcuts. Type to search the CTPBOK.';
+        setOpen(true); return;
+      }
+      if(loadState==='loading'){
+        list.appendChild(noteEl('Searching…'));
+        status.textContent='Searching…';
+        setOpen(true); return;
+      }
+      if(loadState==='failed'){
+        list.appendChild(noteEl('Suggestions unavailable — press Enter to search.'));
+        items=[{allResults:true,query:query}];
+        list.appendChild(optionEl(items[0],0,terms));
+        status.textContent='Suggestions unavailable. Press Enter to search.';
+        setOpen(true); return;
+      }
+      var hits=rankSuggestions(loadState.entries,query,8)
+        .filter(function(h){return safeUrl(h.p.url);});
+      if(!hits.length){
+        list.appendChild(noteEl('No matches for “'+query+'” — press Enter to search anyway.'));
+        items=[{allResults:true,query:query}];
+        list.appendChild(optionEl(items[0],0,terms));
+        status.textContent='No suggestions for '+query+'.';
+        setOpen(true); return;
+      }
+      items=hits.map(function(h){return {p:h.p};});
+      items.push({allResults:true,query:query});
+      items.forEach(function(item,i){list.appendChild(optionEl(item,i,terms));});
+      status.textContent=hits.length+' suggestion'+(hits.length===1?'':'s')+' for '+query+'. Use arrow keys to choose.';
+      setOpen(true);
+    }
+    function ensureIndex(){
+      if(loadState!=='idle') return;
+      loadState='loading';
+      var seq=++requestSeq;
+      loadSearchIndex().then(function(result){
+        if(seq!==requestSeq) return;
+        loadState=result.entries.length?result:'failed';
+        if(document.activeElement===input) render();
+      }).catch(function(){
+        if(seq!==requestSeq) return;
+        loadState='failed';
+        if(document.activeElement===input) render();
+      });
+    }
+    function go(item){
+      setOpen(false);
+      if(item.allResults){
+        var action=form.getAttribute('action')||'search.html';
+        location.href=action+(action.indexOf('?')>-1?'&':'?')+'q='+encodeURIComponent(item.query);
+        return;
+      }
+      var url=safeUrl(item.p.url);
+      if(url) location.href=url;
+    }
+    input.addEventListener('focus',function(){ensureIndex();render();});
+    input.addEventListener('input',function(){
+      form.classList.toggle('has-query',!!input.value);
+      ensureIndex();
+      clearTimeout(timer);
+      timer=setTimeout(render,120);
+    });
+    input.addEventListener('keydown',function(e){
+      if(e.key==='ArrowDown' || e.key==='ArrowUp'){
+        e.preventDefault();
+        if(!open){ensureIndex();render();}
+        if(!items.length) return;
+        var next=e.key==='ArrowDown'
+          ? (activeIndex+1)%items.length
+          : (activeIndex<=0?items.length-1:activeIndex-1);
+        setActive(next);
+      } else if(e.key==='Home' && open && items.length){
+        e.preventDefault(); setActive(0);
+      } else if(e.key==='End' && open && items.length){
+        e.preventDefault(); setActive(items.length-1);
+      } else if(e.key==='Enter' && open && activeIndex>=0 && items[activeIndex]){
+        e.preventDefault(); go(items[activeIndex]);
+      } else if(e.key==='Escape' && open){
+        e.preventDefault(); e.stopPropagation(); setOpen(false);
+      } else if(e.key==='Tab'){
+        setOpen(false);
+      }
+    });
+    document.addEventListener('pointerdown',function(e){
+      if(open && !form.contains(e.target)) setOpen(false);
+    });
+    form.addEventListener('focusout',function(e){
+      if(open && !form.contains(e.relatedTarget)) setOpen(false);
+    });
+    window.addEventListener('resize',function(){if(open) position();});
+  }
+  initSuggestions(headerInput);
+  initSuggestions(pageInput);
+
+  // "/" focuses the header search from anywhere outside a text field.
+  if(realDOM && headerInput && headerInput.closest('form')){
+    var chip=document.createElement('kbd');
+    chip.className='search-kbd'; chip.textContent='/'; chip.setAttribute('aria-hidden','true');
+    headerInput.closest('form').appendChild(chip);
+    document.addEventListener('keydown',function(e){
+      if(e.key!=='/' || e.metaKey || e.ctrlKey || e.altKey) return;
+      var el=document.activeElement;
+      if(el && (el.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(el.tagName))) return;
+      e.preventDefault();
+      headerInput.focus(); headerInput.select();
+    });
+  }
+
+  if(box){
+    if(realDOM) box.setAttribute('aria-live','polite');
+    var q=new URLSearchParams(location.search).get('q')||'';
+    if(pageInput) pageInput.value=q;
+    if(headerInput){headerInput.value=q;headerInput.closest('form').classList.toggle('has-query',!!q);}
+    var run=function(index){
+      var terms=q.toLowerCase().split(/\s+/).filter(Boolean);
+      box.replaceChildren();
+      function message(content){var e=document.createElement('p'); e.textContent=content; box.appendChild(e);}
+      if(!terms.length){message('Type an operation number, concept, or keyword above.');return;}
+      var hits=rankEntries(index,q);
+      if(!hits.length){message('No results for '+q+'.');return;}
+      message('Showing '+Math.min(50,hits.length)+' of '+hits.length+' results.');
+      var ul=document.createElement('ul');
+      hits.slice(0,50).forEach(function(h){
+        var p=h.p, li=document.createElement('li'), a=document.createElement('a'), small=document.createElement('small');
+        var url=safeUrl(p.url);
+        if(!url) return;
+        a.href=url; a.textContent=p.title;
+        var content=p.content||'', i=Math.max(0,content.toLowerCase().indexOf(terms[0]));
+        small.textContent=(p.kind==='operation'?'Operation · ':'')+content.slice(Math.max(0,i-60),i+150)+(content.length>i+150?'…':'');
+        li.append(a,document.createElement('br'),small);ul.appendChild(li);
+      });box.appendChild(ul);
+    };
+    loadSearchIndex().then(function(result){
+      if(!result.entries.length){box.textContent='Search index unavailable.';return;}
+      run(result.entries);
+      if(result.partial){
+        var warning=document.createElement('p');warning.textContent='Some search sources could not be loaded.';box.appendChild(warning);
+      }
+    });
+  }
+
 })();
 
 // Presentation enhancement. The Markdown-rendered contents and heading IDs remain intact.

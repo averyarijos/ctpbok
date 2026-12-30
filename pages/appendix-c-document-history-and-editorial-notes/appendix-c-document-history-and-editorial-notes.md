@@ -12,7 +12,7 @@ folder: appendix-c-document-history-and-editorial-notes
 
 **Figure C.1**   Version 2.0 retains the eight domains, 64 components and 143 operations. The DOI in the history below identifies version 1.1.
 
-Avery Rijos   /   December 28, 2026   /   Version 2.0
+Avery Rijos   /   December 29, 2026   /   Version 3.0
 
 | **Version** | **Editorial history** |
 | --- | --- |
@@ -28,11 +28,11 @@ Avery Rijos   /   December 28, 2026   /   Version 2.0
 | Version 1.4 (December 25, 2026) | Redesigned all 66 figures, added a practical question to each component and linked the operations to their quick references. Appendix D defines 163 terms and connects them to related concepts and sections. The analytical architecture remains unchanged. |
 | Version 1.4.3 (December 25, 2026) | Added the Author’s Note to this Word edition and corrected the Contents and page references, which now include the Author’s Note, the Introduction, and the copyright and licensing statement. Version 1.4.2 also designates the digital and Obsidian vault editions of the same reference. The eight domains, 64 components and 143 operations remain unchanged. |
 | Version 2.0 (December 28, 2026) | Integrated the modal and constitutive dimensions throughout the eight-domain architecture; clarified relative constitution and mediation, cross-level effects, architectural alternatives, and limits of inference. Retained 64 components and 143 operations; added a transversal figure, revised guidance, worked application, quick references, glossary and methodological redundancy audit. |
-| Version 3.0 (development preview; not released) | Retains the numbered architecture; introduces the technical Mode of Coordination origin, candidate comparative scholarly lineage, boundary and reuse guide, practitioner pathways, graphical operation aids, operation search, sidebar navigation improvements and a structured draft registry. Final citation, semantic, rendered site and release QA remain outstanding. |
+| Version 3.0 (December 29, 2026) | Current authoritative edition, published as this web edition and archived on Zenodo (DOI 10.5281/zenodo.25776736) as a PDF, an EPUB, an Obsidian corpus, and a validation document, validated article-by-article against the web edition. Adds five articles — the Mode of Coordination and the origin of the CTPBOK, practitioner pathways, a scholarly reading map tracing comparative disciplinary grounding for every component, a guide to choosing between adjacent operations, and a computational reference describing the structured draft operation registry — and 221 analytical-aid figures with captions, for 171 articles, 186 tables, and 288 figures in total. Retains the eight domains, 64 components, and 143 operations unchanged in number. |
 
 **Editorial scope**
 
-The numbered operations, together with their analytical definitions and explications, remain the reference points for interpretation. The additional guidance illustrates how to use them; it does not establish their originality, effectiveness, or standing as a professional standard. Version 2.0 adds transversal distinctions to the existing definitions and guidance; the numbered architecture remains unchanged.
+The numbered operations, together with their analytical definitions and explications, remain the reference points for interpretation. The additional guidance illustrates how to use them; it does not establish their originality, effectiveness, or standing as a professional standard. Version 2.0 added transversal distinctions to the existing definitions and guidance, and Version 3.0 retains them; the numbered architecture remains unchanged.
 
 Evaluate this reference for conceptual accuracy, disciplinary grounding, coherence, coverage and practical clarity. To assess a claim about performance, specify the outcome, the comparison and the conditions of use. Section 9.11 offers a design for such a test.
 

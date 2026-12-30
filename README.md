@@ -13,7 +13,7 @@ hidden assumption, a contested value, an unexamined alternative — and choose
 the analytical operations that actually address that uncertainty.
 
 It is organized as **eight domains, 64 components, and 143 operations**,
-with the v2.0 reference's 175 tables and 67 original figures, and new explanatory visuals in v3.0. Think of it the way engineers use a body of
+with 186 tables and 288 figures across 171 articles. Think of it the way engineers use a body of
 knowledge: you do not read it cover to cover before starting work; you look
 up the part that matches the difficulty in front of you.
 
@@ -52,16 +52,18 @@ are used and collected in a cross-referenced glossary.
    process, and the output it should produce.
 
 Use the site's search and sidebar to jump straight to a component by name
-or number (for example, "4.1 Assumption analysis").
+or number (for example, "4.1 Assumption analysis"): start typing in the
+search box for live suggestions, or press `/` anywhere to focus it.
 
 ## The authoritative edition
 
-This website presents the living Version 3.0 web revision, built on the archived Reference Edition Version 2.0. The archival Word/PDF publication remains available on Zenodo:
+**Version 3.0 is the current, authoritative edition.** This website is its web edition, and the same Version 3.0 text is archived on Zenodo as a PDF, an EPUB, an Obsidian corpus, and a validation document:
 
-- **Version 2.0:** [doi:10.5281/zenodo.25736733](https://doi.org/10.5281/zenodo.25736733)
-- **All versions:** doi:10.5281/zenodo.25640933
+- **Version 3.0:** [doi:10.5281/zenodo.25776736](https://doi.org/10.5281/zenodo.25776736)
+- **All versions:** [doi:10.5281/zenodo.25640933](https://doi.org/10.5281/zenodo.25640933)
+- **Prior version (2.0):** [doi:10.5281/zenodo.25736733](https://doi.org/10.5281/zenodo.25736733)
 
-Version 3.0 introduces new theoretical, scholarly, practical, visual and computational material for open review. See [publication status](docs/v3-publication-status.md) for review limits. `BUILD-REPORT.md` records verification of the original v2.0 source.
+Version 3.0 builds on Version 2.0 and introduces new theoretical, scholarly, practical, visual and computational material for open review. See [publication status](docs/v3-publication-status.md) for review limits. `BUILD-REPORT.md` records verification of the original v2.0 source.
 
 ## License and reuse
 
@@ -104,7 +106,9 @@ Structure:
   before the Jekyll build; decode locally with
   `python3 tools/decode_images.py` (this replaces the `.b64` files with
   PNGs in your working copy — do not commit the PNGs)
-- `search.json` + `pages/site/search.md` — client-side search
+- `search.json` + `pages/site/search.md` — client-side search; the header
+  search box shows live, keyboard-navigable suggestions from the same
+  indexes (`/` focuses it), and the search page shows full results
 - `tools/` — converter, preview renderer, and verification scripts
 
 Deployment is automatic: every push to `main` runs

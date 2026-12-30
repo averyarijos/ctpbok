@@ -42,4 +42,4 @@ It is, above all, an expression of my belief that the world as it exists does no
 Architect, Critical Technical Pluralism  
 December 2026
 
-Connect with me on Linkedin: https://www.linkedin.com/in/avery-rijos/
+Connect with me on [LinkedIn](https://www.linkedin.com/in/avery-rijos/).

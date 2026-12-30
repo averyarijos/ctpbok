@@ -45,6 +45,12 @@ entries:
     - title: "Author’s Note"
       url: /authors-note.html
       output: web
+  - title: "About the author"
+    output: web
+    folderitems:
+    - title: "About the author"
+      url: /about-the-author.html
+      output: web
   - title: "Introduction to the Critical Technical Pluralism Body of Knowledge (CTPBOK)"
     output: web
     folderitems:

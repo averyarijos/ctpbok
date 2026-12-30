@@ -1,10 +1,11 @@
 cff-version: 1.2.0
-message: "Cite the Version 3.0 web edition when using this revision; use the separate v2.0 DOI for the archived Reference Edition."
-title: "The Critical Technical Pluralism Body of Knowledge (CTPBOK), Version 3.0 web edition"
+message: "Cite Version 3.0 (DOI 10.5281/zenodo.25776736) when using this edition."
+title: "The Critical Technical Pluralism Body of Knowledge (CTPBOK), Version 3.0"
 authors:
   - family-names: Rijos
     given-names: Avery
 version: "3.0"
+doi: 10.5281/zenodo.25776736
 date-released: 2026-12-29
 license: CC-BY-4.0
 url: "https://averyarijos.github.io/ctpbok/"

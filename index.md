@@ -8,7 +8,7 @@ folder: site
 
 The Critical Technical Pluralism Body of Knowledge (CTPBOK) is a free, open reference for thinking and analysis: a standardized methodological reference system that helps you decide how to investigate a question, assess a claim, or compare possible actions. This public **Version 3.0 web edition** builds on Reference Edition Version 2.0 — eight domains, 64 components, and 143 operations — as a set of linked articles you can read, search, and propose corrections to.
 
-The Word/PDF Reference Edition v2.0 remains the archival publication. Version 3.0 is the living web revision, published for open review; scholarly lineage, conceptual boundaries, and computational semantics remain revisable. The v2.0 published edition is open access under CC BY 4.0 at [doi:10.5281/zenodo.25736733](https://doi.org/10.5281/zenodo.25736733) (all versions: [doi:10.5281/zenodo.25640933](https://doi.org/10.5281/zenodo.25640933)).
+**Version 3.0 is the current, authoritative edition.** This web edition and the archived Version 3.0 deposit on Zenodo — PDF, EPUB, Obsidian corpus, and validation document — carry the same Version 3.0 text, open access under CC BY 4.0 at [doi:10.5281/zenodo.25776736](https://doi.org/10.5281/zenodo.25776736) (all versions: [doi:10.5281/zenodo.25640933](https://doi.org/10.5281/zenodo.25640933)). Version 3.0 remains a living revision published for open review: scholarly lineage, conceptual boundaries, and computational semantics remain revisable, and substantive changes are versioned rather than silently edited. The prior Reference Edition Version 2.0 remains available for citation of that edition at [doi:10.5281/zenodo.25736733](https://doi.org/10.5281/zenodo.25736733).
 
 ![The eight domains contain 64 components and 143 operations.](images/figure-0-8.png)
 
@@ -40,11 +40,13 @@ Version 2.0 formally integrates Totality and Particularity as a transversal cons
 
 ## Roadmap
 
-The CTPBOK is constitutively revisable: its own reflexivity and validation requirements (§§8.5, 8.9) apply to itself. Corrections, clarifications, and proposed extensions are welcome through the contribution process below; substantive changes are versioned and documented rather than silently edited. Archival DOI deposits are separate from web releases.
+The CTPBOK is constitutively revisable: its own reflexivity and validation requirements (§§8.5, 8.9) apply to itself. Corrections, clarifications, and proposed extensions are welcome through the contribution process below; substantive changes are versioned, documented, and deposited on Zenodo with a DOI rather than silently edited.
 
-## Committers and editors
+## About the author
 
-The CTPBOK is maintained by its author, Avery Rijos. As an open body of knowledge, anyone can propose a correction or addition by pull request; the maintainer reviews proposals for accuracy, consistency with the reference architecture, and fidelity to the published edition before merging.
+The CTPBOK is written and maintained by **Avery Rijos**, the architect of Critical Technical Pluralism, whose background spans management, politics and economics, portfolio governance, financial planning and analysis, and operations analysis, and whose current work is oriented toward systems analysis and systems architecture. The work is motivated by enlarging human intellectual agency: no single tradition exhausts wisdom, and the resources for thinking well should be open to everyone. Read more [about the author](about-the-author.html) and in the [Author's Note](authors-note.html).
+
+As an open body of knowledge, anyone can propose a correction or addition by pull request; the maintainer reviews proposals for accuracy, consistency with the reference architecture, and fidelity to the published edition before merging.
 
 ## CTPBOK editing guidelines
 

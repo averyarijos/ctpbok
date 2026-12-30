@@ -11,10 +11,12 @@ topnav:
   url: /appendix-d-cross-referenced-glossary.html
 - title: Contribute
   url: /contributing.html
+- title: About
+  url: /about-the-author.html
 topnav_dropdowns:
 - title: About
   folders:
-  - title: Zenodo record (v2.0)
-    url: https://doi.org/10.5281/zenodo.25736733
+  - title: Zenodo record (v3.0)
+    url: https://doi.org/10.5281/zenodo.25776736
   - title: License (CC BY 4.0)
     url: https://creativecommons.org/licenses/by/4.0/

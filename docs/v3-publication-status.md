@@ -1,5 +1,5 @@
 # CTPBOK Version 3.0 web edition
-Published for open review by author Avery Rijos. CC BY 4.0 for content; existing MIT code license remains. This living web revision builds on the archived v2.0 reference (DOI 10.5281/zenodo.25736733) and retains its 8 domains, 64 components and 143 operation identifiers. The archived DOI is not a v3 DOI.
+Published for open review by author Avery Rijos. CC BY 4.0 for content; existing MIT code license remains. Version 3.0 is the current authoritative edition: this web edition and the archived Zenodo Version 3.0 deposit (DOI 10.5281/zenodo.25776736; PDF, EPUB, Obsidian corpus, and validation document) carry the same text. It builds on Version 2.0 (DOI 10.5281/zenodo.25736733) and retains its 8 domains, 64 components and 143 operation identifiers.
 
 ## Changes
 - Neutral theoretical introduction: Mode of Coordination and AI-mediated redistribution of coordination work.
