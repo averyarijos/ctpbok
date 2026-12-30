@@ -52,6 +52,8 @@ Consider a regional hospital system where adding beds repeatedly fails to reduce
 
 System dynamics presses CTP on dynamics and accumulation. CTP's components are largely synchronic: they classify thinking at a moment, but say little about stocks that embody history, delays between action and effect, or behaviour modes that only appear over time. An inquiry, too, accumulates commitments, reputations, and sunk costs that constrain later judgment, and CTP has no equivalent of a reference mode against which to test its account of itself. The tradition also challenges CTP's qualitative register: where feedback structure is the decisive uncertainty, refusing quantification is not pluralism but omission, and CTP's selection component (8.1) gives no criterion for when a formal model is obligatory. Finally, model-testing discipline — extreme conditions, dimensional consistency, behaviour reproduction — exposes how loosely CTP's own validation (8.9) is specified by comparison.
 
+*Adjudication:* this reciprocal critique is adjudicated in [12.4.5.4 Adjudication: System dynamics](adjudication-system-dynamics.html), with its register entry [CR-11.5.4](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-5-4).
+
 ## References
 
 - Forrester, Jay W. *Industrial Dynamics*. 1961.

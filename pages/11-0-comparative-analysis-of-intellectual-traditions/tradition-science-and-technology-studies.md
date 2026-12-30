@@ -52,6 +52,8 @@ Consider the adoption of a risk-scoring system in a benefits agency. STS follows
 
 STS turns its standard operation on CTP: open the black box. CTP presents itself as a reference architecture, but STS asks how it was made — by whom, with what tools including AI assistance, under what institutional conditions, enrolling which allies, and closing which alternatives. Its glossary, cross-references, and comparative apparatus are inscriptions that stabilize CTP's categories and make them travel; each stabilization is also a closure that could have gone otherwise. The field would note that CTP has no account of its own maintenance: who updates the architecture, whose corrections are accepted, what infrastructure of hosting, versioning, and citation keeps it alive, and what happens to its claims when that work stops. It would also press the reflexivity problem CTP shares with STS itself: a framework that analyzes the social constitution of knowledge must state the standing of its own knowledge claims. [8.5 Reflexivity and meta-methodological revision](8-5-reflexivity-and-meta-methodological-revision.html#85-reflexivity-and-meta-methodological-revision) names the requirement; an STS-grade account of CTP's own production, dependencies, and closures has not yet been written, and this section is only a beginning.
 
+*Adjudication:* this reciprocal critique is adjudicated in [12.4.4.8 Adjudication: Science and technology studies](adjudication-science-and-technology-studies.html), with its register entry [CR-11.4.8](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-4-8).
+
 ## References
 
 - Bloor, David. *Knowledge and Social Imagery*. 1976.

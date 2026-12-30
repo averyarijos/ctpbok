@@ -52,6 +52,8 @@ Consider the displacement of behaviorism by cognitive psychology in the mid-twen
 
 Kuhn's challenge is that CTP may itself be a paradigm bid disguised as a neutral meta-methodology. Its domains, components, and glossary constitute a disciplinary matrix in formation: exemplars, values, and a trained way of seeing problems. From inside, rival approaches will look like incomplete versions of CTP; from outside, CTP's categories will look like one community's local taxonomy claiming universal jurisdiction. Kuhn would ask whether CTP's pluralism survives contact with its own success — whether a professionalized CTP community would practice normal science, treating anomalies as puzzles rather than as reasons to revise the matrix. He would also note that [8.5 Reflexivity and meta-methodological revision](8-5-reflexivity-and-meta-methodological-revision.html#85-reflexivity-and-meta-methodological-revision) cannot be performed from nowhere: the revisers share the paradigm they revise. CTP's defense must be institutional as well as intellectual — protected channels for anomaly, dissent, and rival exemplars.
 
+*Adjudication:* this reciprocal critique is adjudicated in [12.4.4.3 Adjudication: Kuhnian paradigms and scientific revolutions](adjudication-kuhnian-paradigms-and-scientific-revolutions.html), with its register entry [CR-11.4.3](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-4-3).
+
 ## References
 
 - Kuhn, Thomas S. *The Structure of Scientific Revolutions*. 1962.

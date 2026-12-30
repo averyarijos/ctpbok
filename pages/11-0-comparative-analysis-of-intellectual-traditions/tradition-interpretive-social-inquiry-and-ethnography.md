@@ -52,6 +52,8 @@ A hospital introduces a new electronic record system and error reports rise. Sur
 
 Ethnography's critique is pointed: CTP is a framework for thinking that rarely specifies how to *find out* — its operations presuppose access to the phenomenon that fieldwork shows is itself an achievement, negotiated and partial. CTP's reflexivity (8.5) is cognitive and procedural; ethnography shows position is also embodied, affective, and relational, affecting what people will show you. CTP also lacks an ethics of representation: who is described, who reads the description, who can answer back. Finally, CTP's preference for explicit, articulable operations undervalues tacit, inarticulate competence that participants and fieldworkers both rely on — a capacity 1.8 gestures at but does not develop.
 
+*Adjudication:* this reciprocal critique is adjudicated in [12.4.10.2 Adjudication: Interpretive social inquiry and ethnography](adjudication-interpretive-social-inquiry-and-ethnography.html), with its register entry [CR-11.10.2](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-10-2).
+
 ## References
 
 - Malinowski, Bronisław. *Argonauts of the Western Pacific* (1922).

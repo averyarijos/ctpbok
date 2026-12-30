@@ -52,6 +52,8 @@ Consider redesigning a benefits application process with high abandonment. Human
 
 This tradition exposes CTP's distance from practice. CTP analyzes inquiry in the abstract but offers no method for discovering how its own operations are actually used, where practitioners stumble, or what workarounds they invent; it has no usability discipline for its own artifact. Its knowing subject is theorized but never observed. The tradition also challenges CTP's textual bias: CTP privileges articulated reasons, while design research shows that much knowledge about a configuration appears only when people act with a concrete version of it. A meta-methodology without prototyping will systematically overvalue what can be said in advance. Finally, participatory design asks who co-determines CTP's revisions — a question CTP's reflexivity component raises without an institutional answer.
 
+*Adjudication:* this reciprocal critique is adjudicated in [12.4.7.3 Adjudication: Human-centered design and design thinking](adjudication-human-centered-design-and-design-thinking.html), with its register entry [CR-11.7.3](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-7-3).
+
 ## References
 
 - Norman, D. A. *The Design of Everyday Things*. Basic Books, 1988.

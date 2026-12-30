@@ -52,6 +52,8 @@ Consider a global health program designed in a Northern capital and delivered in
 
 Decolonial theory asks from where CTP speaks. A body of knowledge written in English, modeled on professional standards, and organized as a universal architecture of thinking may reproduce the geopolitics of knowledge it should interrogate: European and North American traditions appear as theory, others as context or application. Its pluralism includes many methods but within one frame, on one platform, under one author's architecture — inclusion without epistemic redistribution. The challenge is concrete: which traditions set the categories, which are merely mapped into them, whose languages and citation practices count, and what would change if Indigenous and Southern epistemologies could revise the architecture rather than be represented inside it.
 
+*Adjudication:* this reciprocal critique is adjudicated in [12.4.6.6 Adjudication: Postcolonial and decolonial theory](adjudication-postcolonial-and-decolonial-theory.html), with its register entry [CR-11.6.6](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-6-6).
+
 ## References
 
 - Fanon, Frantz. *Black Skin, White Masks* (1952).

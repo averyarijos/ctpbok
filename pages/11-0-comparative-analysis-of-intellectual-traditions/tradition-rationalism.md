@@ -58,6 +58,8 @@ Consider designing a voting rule for a cooperative. Rationalist treatment begins
 
 Rationalism asks CTP for its first principles and finds an architecture instead. CTP enumerates domains, components, and operations, but a rationalist will ask what justifies the enumeration: why eight domains rather than seven or nine, and what would count as a derivation rather than a stipulation. Without stated principles from which the architecture follows, CTP looks like an empirically assembled inventory claiming systematic status. Rationalism also exposes CTP's reliance on unargued modal claims: assertions about what inquiry could become, or which operations are possible, are made without a theory of possibility to discipline them. A framework for thinking that cannot state its own foundations invites the charge of well-organized opinion.
 
+*Adjudication:* this reciprocal critique is adjudicated in [12.4.2.7 Adjudication: Rationalism](adjudication-rationalism.html), with its register entry [CR-11.2.7](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-2-7).
+
 ## References
 
 - Descartes, René. *Meditations on First Philosophy*. 1641.

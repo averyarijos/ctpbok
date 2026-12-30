@@ -52,6 +52,8 @@ A climate model projects regional rainfall under specified emissions. The instru
 
 This dispute exposes a specific CTP risk: reification of its own architecture. CTP speaks of domains, components, and operations as if they were features of thinking itself, and its glossary stabilizes hundreds of terms into apparent entities. The instrumentalist asks what predictive or practical work each posit does and whether the same work could be done with fewer; the realist asks whether there is evidence that thought actually decomposes this way, rather than evidence that the decomposition is convenient. On the pessimistic meta-induction, CTP's categories are likely to be partly discarded by its successors, and its texts should be written so that the working parts survive that discarding. [8.9 Methodological validation](8-9-methodological-validation.html#89-methodological-validation) currently validates usefulness; this tradition demands the harder distinction between usefulness and truth about cognition, and CTP has not yet stated which claim it is making.
 
+*Adjudication:* this reciprocal critique is adjudicated in [12.4.4.6 Adjudication: Scientific realism and instrumentalism](adjudication-scientific-realism-and-instrumentalism.html), with its register entry [CR-11.4.6](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-4-6).
+
 ## References
 
 - van Fraassen, Bas C. *The Scientific Image*. 1980.

@@ -52,6 +52,8 @@ A hospital redesigning discharge: timing each step finds pharmacy the constraint
 
 Scientific management exposes a real CTP weakness: CTP is rich in operations for questioning and comparing, but thin on the disciplined, granular description of work as actually performed, and on the unglamorous standardization that makes any method repeatable. A CTP inquiry can adjudicate between accounts of a workflow without ever timing it. The tradition also challenges CTP's pluralism with an uncomfortable question: where a method demonstrably dominates on agreed criteria, does CTP's non-monism become an excuse for never standardizing? And CTP, like Taylorism, is a technique for organizing thought whose distributional consequences — who is certified as thinking well? — it has not examined.
 
+*Adjudication:* this reciprocal critique is adjudicated in [12.4.8.1 Adjudication: Scientific management](adjudication-scientific-management.html), with its register entry [CR-11.8.1](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-8-1).
+
 ## References
 
 - Taylor, Frederick Winslow. *The Principles of Scientific Management*. 1911.

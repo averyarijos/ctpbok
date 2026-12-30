@@ -52,6 +52,8 @@ Consider a university where a new student-records system is failing and every pa
 
 SSM exposes CTP's procedural abstraction. CTP names problematization and standpoint, but provides no comparably concrete, facilitated practice for surfacing rival worldviews among actual participants and negotiating accommodations among them; its inquirer is typically a solitary analyst, where SSM's is a convened group. The tradition also challenges CTP's realism from practice: in messy situations, insisting on the real problem can be a power move by whoever claims to see it, and SSM's discipline of rival root definitions is a safeguard CTP's components do not operationalize. Finally, SSM's learning cycle — action changes the situation, which changes the inquiry — presses CTP's largely linear architecture of domains, in which constitution precedes analysis and integration concludes it. CTP acknowledges iteration; SSM shows what iteration costs and requires organizationally.
 
+*Adjudication:* this reciprocal critique is adjudicated in [12.4.5.6 Adjudication: Soft systems methodology](adjudication-soft-systems-methodology.html), with its register entry [CR-11.5.6](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-5-6).
+
 ## References
 
 - Checkland, Peter. *Systems Thinking, Systems Practice*. 1981.

@@ -52,6 +52,8 @@ Consider a long-running research programme on a disease mechanism that has produ
 
 Lakatos would appraise CTP itself as a research programme and ask for its hard core, its positive heuristic, and its record of novel predictions. The hard core is presumably pluralism, fallibilism, and the domain architecture; the protective belt is the expanding glossary, cross-references, and comparative apparatus. His warning is precise: apparatus growth is not progressiveness. A programme degenerates when its belt grows to accommodate criticism without predicting anything new — when each objection is absorbed by a new distinction, component, or cross-reference. By that standard, CTP's expansion, including this comparative section, is ambiguous evidence: it may be a positive heuristic generating new discriminations, or a protective belt immunizing the core. Lakatos would demand novel facts: cases where CTP, applied in advance, identifies a methodological error or a fruitful combination that rival approaches miss, recorded before the outcome is known. [9.11 A comparative test of the framework](9-11-a-comparative-test-of-the-framework.html#911-a-comparative-test-of-the-framework) gestures at this; it has not yet been run as a programme appraisal.
 
+*Adjudication:* this reciprocal critique is adjudicated in [12.4.4.4 Adjudication: Lakatosian research programmes](adjudication-lakatosian-research-programmes.html), with its register entry [CR-11.4.4](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-4-4).
+
 ## References
 
 - Lakatos, Imre. "Falsification and the Methodology of Scientific Research Programmes." 1970.

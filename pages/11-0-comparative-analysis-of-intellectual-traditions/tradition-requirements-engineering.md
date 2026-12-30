@@ -52,6 +52,8 @@ Consider specifying a medication-dispensing system for a hospital. Requirements 
 
 Requirements engineering asks CTP an uncomfortable question: what, exactly, is required of an inquiry, and how would anyone verify that a CTP-guided analysis satisfied it? CTP's operations are stated as intellectual moves without acceptance criteria, environment assumptions, or traceability from question to conclusion; two practitioners can both claim fidelity and produce incompatible work, with no specification against which to adjudicate. The discipline also exposes CTP's missing change management for objectives: CTP celebrates revisability but provides no impact analysis when an objective changes mid-inquiry, so downstream conclusions silently inherit superseded premises. And it notes that CTP has no stakeholder model for inquiry itself — who may change the question, who must be consulted, whose requirements the analysis must satisfy. Pluralism without requirements discipline risks unaccountable discretion.
 
+*Adjudication:* this reciprocal critique is adjudicated in [12.4.7.4 Adjudication: Requirements engineering](adjudication-requirements-engineering.html), with its register entry [CR-11.7.4](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-7-4).
+
 ## References
 
 - ISO/IEC/IEEE 29148. *Systems and Software Engineering — Life Cycle Processes — Requirements Engineering*.

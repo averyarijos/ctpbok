@@ -52,6 +52,8 @@ A regional authority must site a waste facility among four candidate locations. 
 
 MCDA exposes CTP's reluctance to operationalize its own pluralism. CTP insists objectives are plural, trade-offs must be explicit, and distributional consequences named — then provides no procedure by which a group must actually state weights, confront a dominated alternative, or discover that its ranking depends on one contestable judgment. Qualitative pluralism can therefore function as permission to keep every consideration in play and decide by unexamined gestalt, which is what MCDA was invented to prevent. The tradition also demonstrates that procedural legitimacy is achievable: an auditable matrix, however imperfect, gives losers something specific to contest. CTP owes an account of when its richer, less commensurating judgment outperforms a transparent matrix, and that account cannot rest on the matrix's known flaws alone, since unstructured judgment has the same flaws without the audit trail.
 
+*Adjudication:* this reciprocal critique is adjudicated in [12.4.9.4 Adjudication: Multi-criteria decision analysis](adjudication-multi-criteria-decision-analysis.html), with its register entry [CR-11.9.4](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-9-4).
+
 ## References
 
 - Keeney, Ralph L., and Howard Raiffa (1976). *Decisions with Multiple Objectives*.

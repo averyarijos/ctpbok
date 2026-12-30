@@ -52,6 +52,8 @@ Consider a warehouse introducing algorithmic task allocation. A technology-led i
 
 STS theory presses CTP on the material organization of inquiry itself. CTP analyses thinking as operations an inquirer performs, but inquiry is also a work system: tools, platforms, deadlines, incentives, and divisions of labour jointly determine what thinking occurs, and optimizing the intellectual subsystem alone — better components, finer distinctions — can degrade the whole, as any overloaded analyst with an excellent framework demonstrates. Minimal critical specification challenges CTP's comprehensiveness: a body of knowledge that specifies 143 operations may violate the principle that specification beyond necessity destroys the situated judgment it aims to support. Participation poses the sharpest question: those affected by inquiry rarely co-design it, and CTP's collective inquiry component (8.6) does not require that they do. A socio-technical CTP would treat its own use as a design problem, which the current architecture does not.
 
+*Adjudication:* this reciprocal critique is adjudicated in [12.4.5.10 Adjudication: Socio-technical systems theory](adjudication-socio-technical-systems-theory.html), with its register entry [CR-11.5.10](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-5-10).
+
 ## References
 
 - Trist, Eric L., and Ken W. Bamforth. "Some Social and Psychological Consequences of the Longwall Method of Coal-Getting." *Human Relations*, 1951.

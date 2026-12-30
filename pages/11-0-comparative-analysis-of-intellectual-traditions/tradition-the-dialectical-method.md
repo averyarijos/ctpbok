@@ -52,6 +52,8 @@ Consider a platform cooperative that must compete with venture-funded rivals. Di
 
 Dialectic charges CTP with a static architecture: domains, components, and operations are presented as a stable inventory, while the objects of inquiry — and inquiry itself — develop through contradictions the inventory may freeze. Selection among methods (8.1) can look like choosing tools from a shelf, understating that methods transform their objects and each other in use. CTP also lacks an account of determinate negation for its own revision: [8.5 Reflexivity and meta-methodological revision](8-5-reflexivity-and-meta-methodological-revision.html#85-reflexivity-and-meta-methodological-revision) permits revision but does not say how CTP's internal tensions — pluralism versus standardization, technical versus critical — generate specific successors. A dialectical revision would historicize the architecture itself.
 
+*Adjudication:* this reciprocal critique is adjudicated in [12.4.6.2 Adjudication: The dialectical method](adjudication-the-dialectical-method.html), with its register entry [CR-11.6.2](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-6-2).
+
 ## References
 
 - Hegel, G. W. F. *The Phenomenology of Spirit* (1807).

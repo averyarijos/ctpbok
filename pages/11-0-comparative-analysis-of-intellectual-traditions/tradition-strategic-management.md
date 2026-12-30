@@ -52,6 +52,8 @@ A regional health system considers acquiring physician practices to secure refer
 
 Strategic management notes that CTP, for all its talk of objectives, has no theory of commitment under rivalry: inquirers do not compete for position, and CTP's operations assume time and attention that strategic actors must allocate against opponents who react. It also observes that CTP lacks an account of its own strategy — which audiences, which arenas, what it will not do — and so risks the fate Mintzberg described for planners: elaborate architecture, emergent irrelevance. Finally, it presses the resource question: CTP's advantage, if any, must reside in capabilities that are hard to imitate, and a published body of knowledge is by design imitable; CTP has not said what, beyond the text, would make its practice distinctive.
 
+*Adjudication:* this reciprocal critique is adjudicated in [12.4.8.7 Adjudication: Strategic management](adjudication-strategic-management.html), with its register entry [CR-11.8.7](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-8-7).
+
 ## References
 
 - Chandler, Alfred D. *Strategy and Structure*. 1962.

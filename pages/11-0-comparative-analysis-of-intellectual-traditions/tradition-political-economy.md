@@ -52,6 +52,8 @@ A city considers congestion pricing. A transport-economics analysis computes eff
 
 Political economy's critique: CTP's pluralism is methodologically generous but politically unlocated. It does not ask who funds inquiry, whose questions get operationalized, or which traditions are institutionally dominant — yet those facts determine which methods are actually available to a practitioner, whatever CTP recommends. Its treatment of objectives (4.7) notes they are formed, but without a theory of interests it cannot say by whom, with what resources, against what resistance. CTP also risks a technocratic self-image — the neutral coordinator of methods — that political economy reads as itself a position within a field of power, requiring the same critique CTP applies elsewhere. A meta-methodology that cannot analyze its own material conditions of production is incomplete by its own standard (1.3 Material grounding).
 
+*Adjudication:* this reciprocal critique is adjudicated in [12.4.10.4 Adjudication: Political economy](adjudication-political-economy.html), with its register entry [CR-11.10.4](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-10-4).
+
 ## References
 
 - Smith, Adam. *The Wealth of Nations* (1776).

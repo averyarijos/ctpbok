@@ -52,6 +52,8 @@ A clinic's referral process takes six weeks, with forms bouncing between departm
 
 Lean exposes CTP's distance from the point of work. CTP has no equivalent of genchi genbutsu — no disciplined obligation to go and see the phenomenon before theorizing it — and its operations can be performed entirely on documents about a process. It also lacks lean's theory of the standard: CTP revises its architecture in editions, but offers practitioners no small-cycle method for improving an inquiry method while using it, with the current best way written down and owned by its users. Finally, lean notes that CTP measures nothing about its own process — no defect rate for inquiries, no lead time for decisions — and so cannot improve as a practice in the way it recommends others think.
 
+*Adjudication:* this reciprocal critique is adjudicated in [12.4.8.5 Adjudication: Lean production and quality management](adjudication-lean-production-and-quality-management.html), with its register entry [CR-11.8.5](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-8-5).
+
 ## References
 
 - Ohno, Taiichi. *Toyota Production System: Beyond Large-Scale Production*. 1988.

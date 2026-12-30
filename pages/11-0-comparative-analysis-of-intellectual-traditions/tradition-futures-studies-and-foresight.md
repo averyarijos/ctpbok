@@ -52,6 +52,8 @@ A regional water authority must plan infrastructure for 2050. Trend extrapolatio
 
 Foresight shows CTP that possibility analysis is a social process, not only a cognitive one: whose futures get imagined depends on who is in the room, and CTP's operations give no guidance on constituting that room or handling the power asymmetries within it. The field also has decades of practitioner knowledge about failure modes — scenario theatre, ignored reports, planning fallacy at organizational scale — that CTP's abstract operations do not encode. Conversely, CTP could learn from foresight's honesty about validation: the field knows its products cannot be verified like predictions and has developed process criteria instead. CTP's validation component (8.9) has not yet faced its equivalent problem squarely.
 
+*Adjudication:* this reciprocal critique is adjudicated in [12.4.10.6 Adjudication: Futures studies and foresight](adjudication-futures-studies-and-foresight.html), with its register entry [CR-11.10.6](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-10-6).
+
 ## References
 
 - de Jouvenel, Bertrand. *The Art of Conjecture* (1964).

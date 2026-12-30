@@ -52,6 +52,8 @@ A software firm repeatedly ships features customers do not use. Single-loop anal
 
 This tradition asks whether CTP can learn. CTP has revision components, but no account of its own routines, memory, or competency traps: a body of knowledge that cannot detect its own superstitious learning — crediting its architecture for successes it did not cause — will entrench itself. It also notes that CTP treats knowledge as explicit and articulable, underweighting the tacit, practice-bound knowledge that communities of practice carry and that no glossary captures. Finally, it observes that CTP's inquirer is an individual or a team in a single inquiry, while most consequential learning is organizational and longitudinal; CTP has little to say about how inquiry capability accumulates, decays, or is lost when people leave.
 
+*Adjudication:* this reciprocal critique is adjudicated in [12.4.8.6 Adjudication: Organizational learning](adjudication-organizational-learning.html), with its register entry [CR-11.8.6](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-8-6).
+
 ## References
 
 - Cyert, Richard M., and James G. March. *A Behavioral Theory of the Firm*. 1963.

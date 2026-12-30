@@ -52,6 +52,8 @@ A city models traffic to decide whether removing a highway segment will gridlock
 
 Modeling exposes CTP's tolerance for unexecuted abstraction. CTP's diagrams, dimensions, and component relations assert that things depend, mediate, and interact, but nothing in the framework requires those assertions to be made precise enough to run — to specify variables, directions, magnitudes, or the conditions under which the claimed relation would fail to appear. A body of knowledge about thinking that never has to survive contact with a formalization can mistake verbal plausibility for understanding, exactly the failure simulation was built to catch. The tradition also offers CTP a standard for its own claims: sensitivity analysis asks which assumption the conclusion turns on, and CTP's conclusions rarely answer. If CTP's architecture is a model of inquiry, modeling practice is entitled to ask for its verification, its validation, and its stated domain of applicability.
 
+*Adjudication:* this reciprocal critique is adjudicated in [12.4.9.6 Adjudication: Mathematical modeling and simulation](adjudication-mathematical-modeling-and-simulation.html), with its register entry [CR-11.9.6](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-9-6).
+
 ## References
 
 - Forrester, Jay W. (1961). *Industrial Dynamics*.

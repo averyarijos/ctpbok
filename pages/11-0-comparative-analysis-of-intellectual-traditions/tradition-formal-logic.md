@@ -52,6 +52,8 @@ A housing authority states: every household above the income threshold is inelig
 
 Formal logic exposes a real weakness in CTP: its operations are described in prose, and prose descriptions of reasoning can conceal equivocation, scope ambiguity, and invalid transitions between components. CTP claims that conclusions should not carry more warrant than their inputs support, but it provides no formal or even semi-formal calculus for checking whether a synthesis actually follows from the analyses it integrates, or whether two components' outputs are mutually consistent. A logician would also note that CTP's vocabulary — warrant, rebutter, undercutter — is borrowed from argumentation theory without the precise semantics those terms have in formal argumentation frameworks, creating an appearance of rigor that the underlying apparatus does not yet cash out. CTP could answer by formalizing selected interfaces, but it has not done so, and its pluralism sometimes functions as a reason not to try.
 
+*Adjudication:* this reciprocal critique is adjudicated in [12.4.3.1 Adjudication: Formal logic](adjudication-formal-logic.html), with its register entry [CR-11.3.1](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-3-1).
+
 ## References
 
 - Aristotle, *Prior Analytics*.

@@ -52,6 +52,8 @@ A regional hospital must set nurse staffing across wards. An OR model uses arriv
 
 OR's critique is bracing: CTP talks about trade-offs, feasibility, and possibility frontiers (5.6 Modal differentiation and possibility frontier) without the mathematics that makes those notions exact, and risks producing the appearance of rigor — numbered components, matrices — where OR produces checkable quantities. Where a decision is genuinely allocative, CTP's qualitative operations are not a substitute for optimization, and CTP should say so plainly. The tradition also notes that CTP has no validation culture comparable to model verification, sensitivity analysis, and post-implementation audit; 8.9 Methodological validation remains aspirational beside OR's routine practice of checking whether the recommended policy actually performed.
 
+*Adjudication:* this reciprocal critique is adjudicated in [12.4.8.4 Adjudication: Operations research and management science](adjudication-operations-research-and-management-science.html), with its register entry [CR-11.8.4](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-8-4).
+
 ## References
 
 - Morse, Philip M., and George E. Kimball. *Methods of Operations Research*. 1951.

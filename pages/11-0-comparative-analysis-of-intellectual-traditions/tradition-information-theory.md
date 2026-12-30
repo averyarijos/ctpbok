@@ -52,6 +52,8 @@ A hospital designs an alert system for deteriorating patients. Information theor
 
 Information theory asks CTP an embarrassing quantitative question: how much does the framework reduce uncertainty? CTP multiplies distinctions, dimensions, and components, but offers no account of the informational cost of its own apparatus — the channel capacity of the analyst or organization asked to carry 8 domains, 64 components, and 143 operations. A methodology is also a code, and a code whose redundancy, error behavior, and compression losses are unexamined will fail in transmission between practitioners however sound it is in the author's mind. The theory further presses on CTP's use of "information" and related terms, which slide between statistical, semantic, and institutional senses without marking the transitions. CTP's pluralism about meaning is defensible; its inattention to the economics of attention and transmission is a practical limitation the theory makes visible.
 
+*Adjudication:* this reciprocal critique is adjudicated in [12.4.9.7 Adjudication: Information theory](adjudication-information-theory.html), with its register entry [CR-11.9.7](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-9-7).
+
 ## References
 
 - Shannon, Claude E. (1948). "A Mathematical Theory of Communication."

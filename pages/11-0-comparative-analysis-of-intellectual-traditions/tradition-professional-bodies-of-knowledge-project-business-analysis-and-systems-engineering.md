@@ -52,6 +52,8 @@ A city procures a benefits-eligibility system. Business analysis elicits require
 
 No tradition in this field is better placed to criticize CTP, because CTP shares its form and therefore its pathologies. Bodies of knowledge warn that codification invites certification, jurisdiction claims, and exam-driven freezing; that consensus of the already-convinced is not validation; that a numbered architecture creates an appearance of completeness its contents may not earn; and that edition cycles lag practice while claiming authority. They also note what CTP lacks that they possess: a practitioner community, a feedback channel from field failures, maintenance governance, and any mechanism — however imperfect — for distinguishing competent from incompetent use. If CTP remains a text without a profession, it avoids their rents but also their learning loops; if it acquires one, it must answer Abbott's critique of itself.
 
+*Adjudication:* this reciprocal critique is adjudicated in [12.4.8.8 Adjudication: Professional bodies of knowledge: project, business analysis, and systems engineering](adjudication-professional-bodies-of-knowledge-project-business-analysis-and-systems-engineering.html), with its register entry [CR-11.8.8](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-8-8).
+
 ## References
 
 - Project Management Institute. *A Guide to the Project Management Body of Knowledge (PMBOK Guide)*. 7th edition, 2021.

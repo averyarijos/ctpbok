@@ -52,6 +52,8 @@ A city official argues: traffic engineers recommend the congestion charge; there
 
 Argumentation theory exposes CTP's lack of an explicit account of argumentative obligation. CTP recommends adversarial testing, steelmanning, and provisional closure, but it does not specify who bears the burden of proof at each stage, what counts as a legitimate challenge versus an obstruction, or when a participant may reasonably refuse to continue — the very procedural questions pragma-dialectics and Walton's dialogue theory answer in detail. Without such rules, CTP's collective inquiry (8.6) risks being dominated by whoever has the most stamina, status, or fluency, a failure mode its own power critique should predict. The tradition also notes that CTP evaluates inquiries (9.8 Assessing the quality of an inquiry) without argument-level criteria: an inquiry could deploy the right operations in the right order while every individual argument inside it is scheme-defective.
 
+*Adjudication:* this reciprocal critique is adjudicated in [12.4.3.2 Adjudication: Informal logic and argumentation theory](adjudication-informal-logic-and-argumentation-theory.html), with its register entry [CR-11.3.2](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-3-2).
+
 ## References
 
 - Aristotle, *Topics* and *Sophistical Refutations*.

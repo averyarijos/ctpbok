@@ -52,6 +52,8 @@ Consider a school district's "at-risk student" early-warning system. A technical
 
 Foucault asks what regime of truth the CTPBOK installs. A standardized architecture of thinking, with domains, operations, and tools, is a disciplinary apparatus: it classifies inquiries, normalizes some moves as rigorous and others as deficient, and produces a subject — the professional thinker — who governs themselves by its norms. Pluralism inside the architecture may coexist with normalization by the architecture. Genealogy would trace the CTPBOK's own origins — management science, bodies of knowledge, AI-assisted production — and ask what forms of thought it renders invisible or pathological. The proposed revision is reflexive genealogy of the framework itself, under [8.5 Reflexivity and meta-methodological revision](8-5-reflexivity-and-meta-methodological-revision.html#85-reflexivity-and-meta-methodological-revision).
 
+*Adjudication:* this reciprocal critique is adjudicated in [12.4.6.7 Adjudication: Foucauldian genealogy and analytics of power](adjudication-foucauldian-genealogy-and-analytics-of-power.html), with its register entry [CR-11.6.7](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-6-7).
+
 ## References
 
 - Foucault, Michel. *Madness and Civilization* (1961).

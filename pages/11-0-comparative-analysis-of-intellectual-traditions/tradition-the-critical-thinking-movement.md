@@ -52,6 +52,8 @@ Students are given a viral post claiming that a city's new bus lanes caused cong
 
 The critical thinking movement exposes CTP's missing pedagogy and missing psychology. CTP specifies operations at a level of abstraction that presupposes an already-formed inquirer; it says little about how the capacities it requires are developed, how novices predictably fail, how dispositions are cultivated, or how anyone would know whether using CTP improved their thinking — questions the movement has studied empirically for decades, including the sobering transfer literature that any claim for CTP's general benefit must confront. Its assessment tradition also presses CTP's validation component (8.9 Methodological validation): if CTP cannot state what observable performance would count as better thinking, its claims risk unfalsifiability. Finally, the movement's democratic educational mission challenges CTP's professional framing: a body of knowledge addressed to analysts may entrench the very asymmetry between expert and public reasoning that critical thinking education exists to reduce.
 
+*Adjudication:* this reciprocal critique is adjudicated in [12.4.3.6 Adjudication: The critical thinking movement](adjudication-the-critical-thinking-movement.html), with its register entry [CR-11.3.6](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-3-6).
+
 ## References
 
 - Dewey, John, *How We Think* (1910).

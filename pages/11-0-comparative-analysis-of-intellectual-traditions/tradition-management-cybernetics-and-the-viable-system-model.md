@@ -52,6 +52,8 @@ Consider a growing cooperative whose founder still approves every decision and i
 
 The VSM presses CTP on necessary structure. CTP's architecture is permissive — operations may be selected as judgment dictates — but Beer would ask which functions any viable inquiry must instantiate regardless of preference: operations, coordination among them, control of resources and accountability, intelligence about the changing environment, and policy-level identity. CTP has analogues scattered across domains but no viability test for an inquiry or an intellectual institution, and no account of recursion: how inquiry functions repeat at individual, team, and organizational levels. The algedonic channel is a further challenge — CTP has no designed route by which pain signals from those affected by inquiry bypass its own hierarchy of components and force attention. These are architectural gaps a cybernetician can state precisely and CTP currently cannot answer in kind.
 
+*Adjudication:* this reciprocal critique is adjudicated in [12.4.5.7 Adjudication: Management cybernetics and the viable system model](adjudication-management-cybernetics-and-the-viable-system-model.html), with its register entry [CR-11.5.7](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-5-7).
+
 ## References
 
 - Beer, Stafford. *Cybernetics and Management*. 1959.

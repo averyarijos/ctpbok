@@ -52,6 +52,8 @@ Two firms repeatedly set prices in a concentrated market. A one-shot game predic
 
 Game theory presses CTP on a point its qualitative vocabulary evades: interdependence has logical structure, and claims about coordination, dependency, and collective outcomes can be simply wrong in ways that formal analysis detects. CTP speaks of modes of [coordination](c-glossary-index.html#glossary-coordination) and mutual dependency, but without something like equilibrium reasoning it cannot distinguish a stable bad arrangement from an unstable one, or say whether an intervention changes incentives or merely exhorts. The tradition also models the analyst's own situation: methodological recommendations are moves in a professional game with its own incentives, a reflexivity CTP asserts but does not formalize. CTP's defense — that many situations are not well-defined games — is correct and insufficient; it owes criteria for when strategic structure is tight enough that refusing formal treatment is a loss of rigor rather than a defense of plurality.
 
+*Adjudication:* this reciprocal critique is adjudicated in [12.4.9.3 Adjudication: Game theory](adjudication-game-theory.html), with its register entry [CR-11.9.3](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-9-3).
+
 ## References
 
 - von Neumann, John, and Oskar Morgenstern (1944). *Theory of Games and Economic Behavior*.

@@ -52,6 +52,8 @@ A city claims that a congestion charge "will cut traffic by twenty percent." The
 
 Popper's challenge to CTP is direct: what would falsify it? A meta-methodology that accommodates every tradition and revises itself in response to every criticism risks immunizing itself against refutation, the exact vice falsificationism exists to expose. CTP's [8.5 Reflexivity and meta-methodological revision](8-5-reflexivity-and-meta-methodological-revision.html#85-reflexivity-and-meta-methodological-revision) and [8.9 Methodological validation](8-9-methodological-validation.html#89-methodological-validation) state that comparative validation is required, but the comparative tests in [9.11 A comparative test of the framework](9-11-a-comparative-test-of-the-framework.html#911-a-comparative-test-of-the-framework) remain proposals rather than executed severe tests with pre-registered failure conditions. Popper would also warn that CTP's pluralism, without a demarcation discipline, cannot distinguish a fruitful tradition from a pseudoscientific one it happens to find congenial. CTP should answer with specified conditions under which its own architecture would be judged worse than a simpler rival.
 
+*Adjudication:* this reciprocal critique is adjudicated in [12.4.4.2 Adjudication: Popperian falsificationism](adjudication-popperian-falsificationism.html), with its register entry [CR-11.4.2](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-4-2).
+
 ## References
 
 - Popper, Karl. *The Logic of Scientific Discovery*. 1959.
