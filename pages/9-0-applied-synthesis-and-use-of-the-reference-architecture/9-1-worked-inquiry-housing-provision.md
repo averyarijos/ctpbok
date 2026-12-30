@@ -1,0 +1,43 @@
+---
+title: "9.1 Worked inquiry — housing provision"
+keywords: CTPBOK
+sidebar: mydoc_sidebar
+permalink: 9-1-worked-inquiry-housing-provision.html
+folder: 9-0-applied-synthesis-and-use-of-the-reference-architecture
+---
+
+## 9.1 Worked inquiry — housing provision
+
+![Figure 9.1   Two housing cooperatives can share an ownership label while allocating debt, authority and access differently (§9.1).](images/figure-9-1.png)
+
+**Figure 9.1**   Two housing cooperatives can share an ownership label while allocating debt, authority and access differently (§9.1).
+
+**Application.**  Consider the proposition that housing should be provided through cooperative ownership. CTP begins by clarifying whether the proposal concerns the ownership of buildings, land, management rights, finance, access, allocation, or all of these together. Cooperative ownership is not a complete housing system. Establishing the exact object avoids presupposing that a single institutional form performs every relevant function.
+
+Functional thinking identifies housing-related operations: acquiring and maintaining land, financing development, designing and constructing dwellings, allocating access, managing occupancy, and renewing infrastructure. Material thinking examines land availability, construction capacity, labor, infrastructure, operating costs, financing access, and maintenance requirements. Relational and systemic thinking investigates how households, cooperatives, lenders, firms, governments, and landowners depend upon one another. Historical thinking considers why the present institutional arrangements exist and what capacities they have developed.
+
+Normative thinking then asks what the proposal seeks to achieve: affordability, resident agency, security of tenure, distributional equity, supply responsiveness, or other objectives. The existence of these objectives does not establish that cooperative ownership produces them in every context. Comparative thinking examines the conditions under which cooperative, public, private, or mixed architectures might contribute to the objectives. Functional equivalence allows the analyst to separate construction from ownership and ownership from allocation. A system could combine competitive construction firms, cooperative ownership of dwellings, privately held land under regulated leases, and public or hybrid allocation mechanisms.
+
+Possibilistic and parametric thinking explore variations within that architecture. Technical thinking asks whether financing, maintenance, dispute resolution, and exit rights could be coordinated effectively. Power analysis examines who controls land, capital, membership decisions, and the distribution of risk. Strategic thinking investigates whether the arrangement could be reached under existing conditions or whether intermediary institutions would be required. Empirical judgment limits the conclusions: no proposed architecture is proven superior merely by its conceptual coherence.
+
+The resulting analysis is richer than either defending or rejecting cooperatives in the abstract. It may establish potentially workable conditions, reveal contradictions, identify questions requiring evidence, and distinguish disagreements over mechanisms from disagreements over values. It does not force a conclusion where the available knowledge does not warrant one.
+
+What the example shows.  The housing case is CTP's canonical unbundling exercise. A slogan-like proposition — housing through cooperative ownership — arrives with its conclusion apparently built in, and the inquiry's first act is to refuse that packaging. Ownership turns out to be one function among many, and possibly not the decisive one. A cooperative can own dwellings it cannot finance, allocate access inequitably, or maintain badly; by contrast, a non-cooperative arrangement might secure tenure and affordability through other means. The point of the demonstration is therefore not skepticism about cooperatives. It is that institutional loyalty, for or against, is not an analysis, and that the interesting questions begin after the label is set aside.
+
+**Reasoning**
+
+Constitution of inquiry (§2.0) does the opening work by asking which object is actually proposed. Analysis of actuality (§3.0) then maps functions, materials, dependencies, and history before any alternative is praised; in particular, historical thinking inventories the capacities the present system has developed, rather than merely indicting its origins. Critical interrogation (§4.0) appears mainly through power analysis — who controls land, capital, membership, and risk — because a formally democratic form can still reproduce exclusion. Possibility (§5.0) generates the mixed architecture by functional equivalence. Evaluation (§6.0) is deliberately conditional, since whether any architecture produces the named objectives is an empirical, context-varying question. Practical judgment (§7.0) appears as reachability and intermediary institutions. Finally, integration (§8.0) sorts the residue — conditions, contradictions, evidence needs, and value disagreements — rather than collapsing it into a verdict.
+
+Decision points and alternatives.  Three forks matter. First, the analyst could have accepted “cooperative ownership” as the unit and debated it whole; unbundling was chosen instead, at the cost of a less rallying conclusion. Second, the objectives could have been treated as inherent in the form. The entry instead separates ends from means, which permits the uncomfortable finding that a favored form serves a favored end poorly under some conditions. Third, the mixed architecture could have been presented as a compromise. It is instead presented as a recombination, which is a different claim: each function is assigned to whichever bearer performs it best under stated conditions, with no presumption that mixing dilutes.
+
+Conditions for revision.  Evidence about financing access and maintenance performance under specific conditions would move the analysis from conditions to comparison. So would specifying which objective dominates when affordability and resident agency conflict — for instance, if member control over allocation restricts non-member access. Changes in land tenure rules or lender behavior could likewise make an unreachable architecture reachable, or the reverse. The refusal to conclude is therefore revisable, not agnostic: it states what finding would warrant concluding.
+
+Lessons for practice.  Apply the same unbundling to any proposal named after an institution: a public option, a platform cooperative, a land trust, or a municipal service. List the functions first and the bearers second. Then ask of each pairing what it costs, whom it empowers, and how it fails. Throughout, preserve the distinction between mechanism disagreements, which evidence can narrow, and value disagreements, which evidence can clarify but not settle.
+
+Constitutive extension of the housing example. Treat a dwelling as a totality relative to its components and services, a particular within a housing development, and the development as a particular within a regional system. Specify the reference configuration for each claim: a household’s ability to access a dwelling is not equivalent to regional supply or system-wide affordability.
+
+The four orientations organize evidence and alternatives: actual regional provision and actual household conditions; possible regional allocation and production arrangements and possible household or provider capacities. Map property rights, construction capacity, maintenance, allocation interfaces and financing as mediators. A locally viable project may depend on a scarce resource already committed by other projects; a regional supply increase may leave access unchanged for some households.
+
+Compare candidate architectures rather than assuming centralized unity or decentralized plurality is preferable. For example, a common eligibility and interoperability rule can coexist with heterogeneous providers; locally autonomous providers can also be constrained by rigid financing rules. Test compatibility, revision authority, cost, displacement risks and differentiated access. A conclusion requires evidence and explicit evaluative criteria, not the analytical distinction itself. Use §5.3–5.6, §6.4–6.7 and §8.2.
+
+Limits.  This is a map of an inquiry, not the inquiry itself, so no claim about cooperatives anywhere is supported. One tension should be flagged: the walkthrough's order could be misread as a sequence, whereas 9.2 insists that movement is recursive. The original's “then” is expository, not a procedure.

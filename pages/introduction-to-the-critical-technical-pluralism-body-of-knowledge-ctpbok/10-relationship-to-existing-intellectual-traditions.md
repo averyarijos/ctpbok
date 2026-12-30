@@ -1,0 +1,41 @@
+---
+title: "10. Relationship to existing intellectual traditions"
+keywords: CTPBOK
+sidebar: mydoc_sidebar
+permalink: 10-relationship-to-existing-intellectual-traditions.html
+folder: introduction-to-the-critical-technical-pluralism-body-of-knowledge-ctpbok
+---
+
+## 10. Relationship to existing intellectual traditions
+
+Critical Technical Pluralism draws upon a broad range of intellectual traditions, and maintains methodological openness toward them, including:
+
+- Philosophy and epistemology.
+
+- Logic and argumentation theory.
+
+- Scientific methodology and philosophy of science.
+
+- Systems thinking and complexity science.
+
+- Engineering and design science.
+
+- Management science and operations research.
+
+- Historical and dialectical analysis.
+
+- Critical theory and social inquiry.
+
+- Pragmatism and practical reasoning.
+
+- Decision theory and multi-criteria evaluation.
+
+- Cognitive science and metacognition.
+
+- Futures studies and scenario analysis.
+
+The CTPBOK does not claim that the intellectual operations it organizes are wholly novel. Many of them possess extensive histories within established disciplines and philosophical traditions.
+
+Its intended contribution lies principally elsewhere: in their systematic organization, methodological articulation, contextual selection, and operational elaboration, and in their integration within a general architecture of inquiry.
+
+CTP consequently treats established bodies of knowledge as complementary resources, rather than as intellectual competitors that must be displaced.

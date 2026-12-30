@@ -1,0 +1,12 @@
+<header class="topnav">
+  <button id="sidebar-toggle" aria-label="Toggle navigation">&#9776;</button>
+  <a class="brand" href="index.html">CTPBOK <span>Reference Edition v2.0</span></a>
+  <nav class="topnav-links">
+    {% for item in site.data.topnav.topnav %}
+    <a href="{{ item.url | remove_first: '/' }}">{{ item.title }}</a>
+    {% endfor %}
+  </nav>
+  <form class="search-form" action="search.html" method="get" role="search">
+    <input type="search" name="q" id="search-input" placeholder="Search the CTPBOK" aria-label="Search the CTPBOK">
+  </form>
+</header>
