@@ -8,14 +8,16 @@ folder: site
 
 # Network Analysis
 
+**In plain terms:** 73 schools of thought were given their say on what is wrong with Critical Technical Pluralism, and Section 12 answers every one of those criticisms. This diagram shows the whole exchange — who raised which problem, what fix was proposed, and whether the recommendation is to keep the current approach, change it, or replace it. Pick any tradition to follow its criticism from start to finish. Nothing has been changed behind the scenes: every proposal is on record, waiting for the author's decision. Schools of thought and §§1–10 components are hidden by default so the structure stays readable; tick "Show schools & components" for the complete graph.
+
 This page is an analytical instrument for [Section 12, Constitutive Reconfiguration and Meta-Methodological Adjudication](12-0-constitutive-reconfiguration-and-meta-methodological-adjudication.html), not a decorative graph. It renders the traceability structure of the whole reflexive loop: the 73 intellectual traditions of [Section 11](11-0-comparative-analysis-of-intellectual-traditions.html), their fields and schools of thought, the constitutive parameters they criticize in [§12.6](12-6-constitutive-parameter-analysis.html), the register entries their criticisms originate in [§12.11](12-11-constitutive-revision-register-and-architectural-traceability.html), the alternative architectures those entries propose in [§12.7](12-7-alternative-methodological-architectures.html), and the §§1–10 components each adjudication implicates.
 
 Every node links into the corpus. Selecting a tradition highlights its full path — criticism → parameter → register entry → alternative architecture — so a reader can trace how an external criticism reaches CTP's constitution, and where it stops. The insights panel below the diagram is computed from the same generated data, not asserted: most-targeted parameters are the convergence hubs analyzed in [§12.5](12-5-cross-traditional-convergence-and-contradiction.html), and the disposition distribution matches the counts stated in [§12.4](12-4-adjudication-of-criticisms-from-intellectual-traditions.html) and §12.11.
 
 The data is generated reproducibly from the corpus by `tools/build_network_data.py` into `assets/data/network.json`; it is not hand-maintained. Section 12 is published in the web edition (December 30, 2026) and awaits a versioned deposit: every register entry shown here is still proposed, none is author-approved or implemented, and outcomes may be retention, revision, or supersession.
 
-<div data-network data-mode="full" data-src="assets/data/network.json?v=3.1.6"></div>
-<script src="assets/js/network.js?v=3.1.6" defer></script>
+<div data-network data-mode="full" data-src="assets/data/network.json?v=3.1.7"></div>
+<script src="assets/js/network.js?v=3.1.7" defer></script>
 
 ## How to read this network
 

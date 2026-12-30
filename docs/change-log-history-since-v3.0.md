@@ -250,6 +250,16 @@ is approved, merged, and deposited.
   Asset version `?v=3.1.6`. *(Web interface/apparatus; status text
   substantive only as to publication state.)*
 
+- Network Analysis presentation redesigned (screenshot-flagged as too
+  jumbled on the homepage): the homepage embed is now an aggregated
+  layered overview (9 fields → 8 most-targeted parameters + remainder
+  → register outcomes → 7 architectures; 29 items) computed from the
+  same generated data, with a plain-language introduction; the full
+  tab keeps all 306 nodes/1,661 edges with a layered column layout,
+  muted edges, and schools/components hidden by default behind a
+  "Show schools & components" toggle. Asset version `?v=3.1.7`.
+  *(Web interface/apparatus only.)*
+
 ## Divergence summary for the next deposit
 
 | Layer | Zenodo v3.0 deposit | Live site | v3.1 branch |

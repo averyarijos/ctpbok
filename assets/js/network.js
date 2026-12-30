@@ -43,7 +43,7 @@
     var searchWrap = el('label', 'network-search');
     searchWrap.appendChild(el('span', null, 'Search nodes'));
     var search = document.createElement('input');
-    search.type = 'search'; search.placeholder = 'e.g. Pragmatism, P-A7, CR-11.4.5';
+    search.type = 'search'; search.placeholder = mode === 'embed' ? 'e.g. Pragmatism field, P-A7, Revision' : 'e.g. Pragmatism, P-A7, CR-11.4.5';
     search.setAttribute('aria-label', 'Search network nodes');
     var datalist = document.createElement('datalist');
     datalist.id = 'network-nodes-' + mode;
@@ -75,6 +75,15 @@
         ['retention', 'Outcome: retention'], ['revision', 'Outcome: revision'],
         ['supersession', 'Outcome: supersession']]);
     }
+    var showAll = null;
+    if (mode === 'full') {
+      var showWrap = el('label', 'network-filter network-showall');
+      showAll = document.createElement('input');
+      showAll.type = 'checkbox';
+      showAll.setAttribute('aria-label', 'Show schools and components');
+      showWrap.append(showAll, document.createTextNode(' Show schools & components'));
+      toolbar.appendChild(showWrap);
+    }
     var resetBtn = el('button', 'network-reset', 'Reset view');
     resetBtn.type = 'button';
     toolbar.appendChild(resetBtn);
@@ -94,7 +103,7 @@
       item.append(dot, document.createTextNode(TYPE_LABELS[t]));
       legend.appendChild(item);
     });
-    container.appendChild(legend);
+    if (mode === 'full') container.appendChild(legend);
 
     var main = el('div', 'network-main');
     var canvas = document.createElement('canvas');
@@ -106,22 +115,25 @@
       'Drag to pan, scroll to zoom, click a node for details. Use the search box or the node list below for keyboard access.');
     var detail = el('aside', 'network-detail');
     detail.setAttribute('aria-live', 'polite');
-    detail.appendChild(el('p', 'network-detail-hint',
-      'Select a node to see what it is, its connections grouped by type, and links into the corpus. ' +
-      'Selecting a tradition highlights its path: criticism → parameter → register entry → alternative architecture.'));
+    detail.appendChild(el('p', 'network-detail-hint', mode === 'embed'
+      ? 'Select any item to see what it represents and how strongly it connects. ' +
+        'Reading left to right: fields of traditions criticize constitutive parameters; ' +
+        'register entries propose outcomes; outcomes point to alternative architectures.'
+      : 'Select a node to see what it is, its connections grouped by type, and links into the corpus. ' +
+        'Selecting a tradition highlights its path: criticism → parameter → register entry → alternative architecture.'));
     main.append(canvas, detail);
     container.appendChild(main);
 
     var statsBox = el('section', 'network-stats');
     statsBox.setAttribute('aria-label', 'Computed network insights');
-    container.appendChild(statsBox);
+    if (mode === 'full') container.appendChild(statsBox);
 
     var fallback = el('details', 'network-fallback');
     var summary = el('summary', null, 'Node list (keyboard-accessible equivalent)');
     fallback.appendChild(summary);
     var fallbackBody = el('div', 'network-fallback-body');
     fallback.appendChild(fallbackBody);
-    container.appendChild(fallback);
+    if (mode === 'full') container.appendChild(fallback);
 
     var status = el('p', 'network-status', 'Loading network data…');
     container.appendChild(status);
@@ -133,6 +145,9 @@
     var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
     function visible(node) {
+      if (mode === 'full' && showAll && !showAll.checked &&
+          (node.type === 'school' || node.type === 'component') &&
+          !(typeSelect && typeSelect.value === node.type)) return false;
       if (typeSelect && typeSelect.value !== 'all' && node.type !== typeSelect.value) return false;
       if (fieldSelect && fieldSelect.value !== 'all') {
         if (node.field && node.field !== fieldSelect.value) return false;
@@ -147,24 +162,41 @@
       return true;
     }
 
+    /* Layered initial layout for the full graph: columns follow the
+     * analytical story (fields/schools -> traditions -> parameters ->
+     * register -> architectures -> components), nodes ordered by degree
+     * within each column, with a soft anchor keeping columns readable
+     * while the force simulation relaxes spacing. */
+    var COLUMN_X = { field: -580, school: -580, tradition: -350,
+      parameter: -100, register: 150, architecture: 390, component: 590 };
+    var fitK = 1;
     function layout() {
-      var types = Object.keys(TYPE_LABELS);
-      var counts = {};
-      nodes.forEach(function (n) {
-        var ti = types.indexOf(n.type);
-        counts[n.type] = (counts[n.type] || 0) + 1;
-        var i = counts[n.type];
-        var angle = (i * 2.399963) + ti * 0.9; // golden-angle spiral per type
-        var radius = 60 + ti * 55 + Math.sqrt(i) * 26;
-        n.x = Math.cos(angle) * radius;
-        n.y = Math.sin(angle) * radius;
-        n.vx = 0; n.vy = 0;
-        n.r = n.type === 'field' ? 9 : n.type === 'parameter' ? 7 :
-              n.type === 'architecture' ? 8 : n.type === 'tradition' ? 5 : 4;
+      var byType = {};
+      nodes.forEach(function (n) { (byType[n.type] = byType[n.type] || []).push(n); });
+      Object.keys(byType).forEach(function (type) {
+        var list = byType[type].slice().sort(function (a, b) {
+          return (b.degree || 0) - (a.degree || 0);
+        });
+        list.forEach(function (n, i) {
+          var frac = list.length === 1 ? 0.5 : i / (list.length - 1);
+          n.anchorX = COLUMN_X[type] || 0;
+          n.x = n.anchorX + ((i % 3) - 1) * 26;
+          n.y = -430 + frac * 860;
+          n.vx = 0; n.vy = 0;
+          n.r = n.type === 'field' ? 9 : n.type === 'parameter' ? 7 :
+                n.type === 'architecture' ? 8 : n.type === 'tradition' ? 5 : 4;
+        });
       });
       ticks = 0;
-      step(reduced ? 160 : 0);
+      step(reduced ? 220 : 60);
+      fitView();
       if (!reduced) animate();
+    }
+    function fitView() {
+      var rect = canvas.getBoundingClientRect();
+      var w = Math.max(300, rect.width), h = Math.max(300, rect.height);
+      fitK = Math.min(w / 1420, h / 980);
+      view = { x: 0, y: 0, k: fitK };
     }
 
     function step(n) {
@@ -177,20 +209,20 @@
             var b = vis[j];
             var dx = a.x - b.x, dy = a.y - b.y;
             var d2 = dx * dx + dy * dy + 40;
-            var f = 2600 / d2;
+            var f = Math.min(2.2, 9000 / d2);
             var d = Math.sqrt(d2);
             a.vx += dx / d * f; a.vy += dy / d * f;
             b.vx -= dx / d * f; b.vy -= dy / d * f;
           }
-          a.vx -= a.x * 0.004; a.vy -= a.y * 0.004;
+          a.vx += ((a.anchorX || 0) - a.x) * 0.012; a.vy -= a.y * 0.0016;
         }
         edges.forEach(function (e) {
           if (!visSet.has(e.source) || !visSet.has(e.target)) return;
           var s = byId[e.source], t = byId[e.target];
           var dx = t.x - s.x, dy = t.y - s.y;
           var d = Math.sqrt(dx * dx + dy * dy) + 0.01;
-          var rest = e.type === 'member-of-school' ? 190 : 120;
-          var f = (d - rest) * 0.008;
+          var rest = e.type === 'member-of-school' ? 230 : 165;
+          var f = (d - rest) * 0.0035;
           s.vx += dx / d * f; s.vy += dy / d * f;
           t.vx -= dx / d * f; t.vy -= dy / d * f;
         });
@@ -206,7 +238,7 @@
       if (raf) cancelAnimationFrame(raf);
       var frame = function () {
         step(2); draw(); ticks += 2;
-        if (ticks < 220) raf = requestAnimationFrame(frame);
+        if (ticks < 300) raf = requestAnimationFrame(frame);
       };
       raf = requestAnimationFrame(frame);
     }
@@ -226,29 +258,20 @@
     function showLabel(n) {
       if (selected === n || hovered === n) return true;
       if (highlighted.size) return highlighted.has(n.id);
-      var d = n.degree || 0, k = view.k;
-      if (mode === 'embed') {
-        if (k < 1.5) return n.type === 'field' ||
-          (n.type === 'architecture' && d >= 27) ||
-          (n.type === 'parameter' && d >= 48);
-        if (k < 2.4) return n.type === 'field' || n.type === 'architecture' ||
-          (n.type === 'parameter' && d >= 28) ||
-          (n.type === 'tradition' && d >= 18);
-        return k > 3.2 || (n.type !== 'component' && n.type !== 'school' &&
-          !(n.type === 'register' && d < 10));
-      }
-      if (k < 1.3) return n.type === 'field' || n.type === 'architecture' ||
-        (n.type === 'parameter' && d >= 36);
-      if (k < 2.0) return n.type === 'field' || n.type === 'architecture' ||
-        (n.type === 'parameter' && d >= 24) ||
-        (n.type === 'tradition' && d >= 16);
-      if (k < 2.8) return n.type !== 'component' && n.type !== 'school' &&
+      var d = n.degree || 0, z = view.k / (fitK || 1);
+      if (z < 1.35) return n.type === 'field' || n.type === 'architecture' ||
+        (n.type === 'parameter' && d >= 44);
+      if (z < 2.1) return n.type === 'field' || n.type === 'architecture' ||
+        (n.type === 'parameter' && d >= 26) ||
+        (n.type === 'tradition' && d >= 17);
+      if (z < 3.0) return n.type !== 'component' && n.type !== 'school' &&
         !(n.type === 'register' && d < 10);
       return true;
     }
 
     function draw() {
       if (!data) return;
+      if (mode === 'embed') { drawOverview(); return; }
       var ctx = canvas.getContext('2d');
       var dpr = window.devicePixelRatio || 1;
       var w = canvas.width / dpr, h = canvas.height / dpr;
@@ -265,7 +288,7 @@
         if (!visible(s) || !visible(t)) return;
         var hot = highlightEdges.has(e);
         ctx.strokeStyle = hot ? '#0e7c86' : edgeColor;
-        ctx.globalAlpha = highlighted.size && !hot ? 0.12 : hot ? 0.95 : 0.45;
+        ctx.globalAlpha = highlighted.size && !hot ? 0.05 : hot ? 0.95 : 0.16;
         ctx.lineWidth = (hot ? 2 : 0.7) / view.k;
         ctx.beginPath(); ctx.moveTo(s.x, s.y); ctx.lineTo(t.x, t.y); ctx.stroke();
       });
@@ -294,6 +317,288 @@
       });
       ctx.restore();
       ctx.globalAlpha = 1;
+    }
+
+    /* ---------- Homepage overview: aggregated layered flow ----------
+     * The homepage shows the analytical story, not all 306 nodes:
+     * fields (73 traditions) -> most-targeted parameters -> register
+     * outcomes (keep / change / replace / undecided) -> architectures.
+     * Every count and edge weight is aggregated here from the same
+     * generated network.json the full tab renders; nothing is asserted. */
+    var ovNodes = [], ovEdges = [], ovById = {};
+    var ovSelected = null, ovHovered = null;
+    var OV_COLUMNS = [
+      { title: 'Fields (§11)', short: 'Fields', sub: '73 traditions' },
+      { title: 'Most-targeted parameters (§12.6)', short: 'Parameters', sub: 'what is criticized' },
+      { title: 'Register outcomes (§12.11)', short: 'Outcomes', sub: 'proposed, none implemented' },
+      { title: 'Architectures (§12.7)', short: 'Architectures', sub: 'where proposals point' }
+    ];
+    function buildOverview() {
+      ovNodes = []; ovEdges = []; ovById = {};
+      function add(n) { ovNodes.push(n); ovById[n.id] = n; return n; }
+      function link(a, b, w, label) {
+        if (w > 0) ovEdges.push({ source: a, target: b, weight: w, label: label });
+      }
+      var traditions = nodes.filter(function (n) { return n.type === 'tradition'; });
+      var registers = nodes.filter(function (n) { return n.type === 'register'; });
+      // Column 0: fields
+      nodes.filter(function (n) { return n.type === 'field'; })
+        .sort(function (a, b) { return a.id.localeCompare(b.id, undefined, { numeric: true }); })
+        .forEach(function (f) {
+          var count = traditions.filter(function (t) {
+            return 'field:' + t.field === f.id;
+          }).length;
+          add({ id: f.id, col: 0, type: 'field', url: f.url, weight: count,
+            label: f.label.replace(/^[0-9.]+ /, '').replace(/ traditions$/, '')
+              .replace(/ and /g, ' & '),
+            full: f.label, sub: count + ' traditions',
+            summary: count + ' tradition analyses in this field each state a reciprocal criticism of CTP (§11), adjudicated in §12.4.' });
+        });
+      // Column 1: top 8 parameters + aggregate remainder
+      var critCount = {};
+      edges.forEach(function (e) {
+        if (e.type === 'criticizes-parameter')
+          critCount[e.target] = (critCount[e.target] || 0) + 1;
+      });
+      var params = nodes.filter(function (n) { return n.type === 'parameter'; })
+        .sort(function (a, b) { return (critCount[b.id] || 0) - (critCount[a.id] || 0); });
+      var topParams = params.slice(0, 8), restParams = params.slice(8);
+      topParams.forEach(function (p) {
+        add({ id: p.id, col: 1, type: 'parameter', url: p.url,
+          weight: critCount[p.id] || 0,
+          label: p.label.replace(' The ', ' '),
+          full: p.label, sub: (critCount[p.id] || 0) + ' traditions',
+          summary: 'Criticized by ' + (critCount[p.id] || 0) +
+            ' of 73 traditions — a convergence hub (§12.5). Full analysis in §12.6.' });
+      });
+      var restWeight = restParams.reduce(function (a, p) {
+        return a + (critCount[p.id] || 0); }, 0);
+      add({ id: 'parameter:rest', col: 1, type: 'parameter',
+        url: '12-6-constitutive-parameter-analysis.html', weight: restWeight,
+        label: restParams.length + ' more parameters', full: 'Remaining parameters (§12.6)',
+        sub: restWeight + ' criticisms',
+        summary: 'The other ' + restParams.length + ' constitutive parameters, each criticized by at least one tradition. See the full inventory in §12.6.' });
+      var paramCol = function (id) {
+        return ovById[id] ? id : 'parameter:rest';
+      };
+      // Column 2: outcomes
+      var OUTCOMES = [
+        ['retention', 'Retention', 'keep the current form'],
+        ['revision', 'Revision', 'change the current form'],
+        ['supersession', 'Supersession', 'replace / defer to another approach'],
+        ['undecided', 'Undecided', 'investigate further or defer']
+      ];
+      OUTCOMES.forEach(function (o) {
+        var count = registers.filter(function (r) {
+          return (r.outcomes || []).indexOf(o[0]) >= 0;
+        }).length;
+        add({ id: 'outcome:' + o[0], col: 2, type: 'register',
+          url: '12-11-constitutive-revision-register-and-architectural-traceability.html',
+          weight: count, label: o[1], full: o[1] + ' — ' + o[2],
+          sub: count + ' entries', summary: count + ' of ' + registers.length +
+            ' register entries carry this outcome (an entry can carry more than one). ' +
+            'Every entry is proposed; none is author-approved or implemented.' });
+      });
+      // Column 3: architectures
+      nodes.filter(function (n) { return n.type === 'architecture'; })
+        .sort(function (a, b) { return a.id.localeCompare(b.id); })
+        .forEach(function (a) {
+          var count = edges.filter(function (e) {
+            return e.type === 'register-proposes-architecture' && e.target === a.id;
+          }).length;
+          add({ id: a.id, col: 3, type: 'architecture', url: a.url, weight: count,
+            label: a.label.replace('Architecture ', '').replace(': ', ' · '),
+            full: a.label, sub: count + ' proposals',
+            summary: count + ' register entries point to this architecture as the shallowest change that could carry their proposal (§12.7).' });
+        });
+      // Aggregated edges
+      var w = {};
+      function bump(key, label) {
+        if (!w[key]) w[key] = { weight: 0, label: label };
+        w[key].weight++;
+      }
+      edges.forEach(function (e) {
+        if (e.type === 'criticizes-parameter') {
+          var t = byId[e.source];
+          if (t) bump('field:' + t.field + '|' + paramCol(e.target), 'criticisms');
+        }
+        if (e.type === 'register-affects-parameter') {
+          var r = byId[e.source];
+          (r.outcomes || []).forEach(function (o) {
+            bump(paramCol(e.target) + '|outcome:' + o, 'entries');
+          });
+        }
+        if (e.type === 'register-proposes-architecture') {
+          var r2 = byId[e.source];
+          (r2.outcomes || []).forEach(function (o) {
+            bump('outcome:' + o + '|' + e.target, 'proposals');
+          });
+        }
+      });
+      Object.keys(w).forEach(function (key) {
+        var parts = key.split('|');
+        link(parts[0], parts[1], w[key].weight, w[key].label);
+      });
+    }
+    function ovConnected(node) {
+      var set = new Set();
+      if (!node) return set;
+      set.add(node.id);
+      ovEdges.forEach(function (e) {
+        if (e.source === node.id) set.add(e.target);
+        if (e.target === node.id) set.add(e.source);
+      });
+      return set;
+    }
+    function wrapLabel(ctx, text, maxWidth, maxLines) {
+      var words = text.split(' '), lines = [], line = '';
+      words.forEach(function (word) {
+        var trial = line ? line + ' ' + word : word;
+        if (ctx.measureText(trial).width > maxWidth && line) {
+          lines.push(line); line = word;
+        } else line = trial;
+      });
+      if (line) lines.push(line);
+      if (lines.length > maxLines) {
+        lines = lines.slice(0, maxLines);
+        lines[maxLines - 1] = lines[maxLines - 1].replace(/…?$/, '…');
+      }
+      return lines;
+    }
+    function drawOverview() {
+      var ctx = canvas.getContext('2d');
+      var dpr = window.devicePixelRatio || 1;
+      var w = canvas.width / dpr, h = canvas.height / dpr;
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      ctx.clearRect(0, 0, w, h);
+      var styles = getComputedStyle(document.documentElement);
+      var textColor = styles.getPropertyValue('--text').trim() || '#111';
+      var muted = styles.getPropertyValue('--muted').trim() || '#666';
+      var bg = styles.getPropertyValue('--canvas').trim() ||
+               styles.getPropertyValue('--bg').trim() || '#fff';
+      var narrow = w < 620;
+      var colX = [0.125, 0.375, 0.625, 0.875].map(function (f) { return f * w; });
+      var top = 66, bottom = h - 18;
+      // positions
+      [0, 1, 2, 3].forEach(function (col) {
+        var list = ovNodes.filter(function (n) { return n.col === col; });
+        var span = Math.min(bottom - top - 34, Math.max(0, list.length - 1) * 92);
+        var startY = top + (bottom - top - 34 - span) / 2;
+        list.forEach(function (n, i) {
+          n.sx = colX[col];
+          n.sy = startY + (list.length === 1 ? span / 2 : i / (list.length - 1) * span);
+          n.sr = Math.min(15, 6.5 + Math.sqrt(n.weight) * 1.15);
+        });
+      });
+      // headers
+      ctx.textAlign = 'center';
+      OV_COLUMNS.forEach(function (c, i) {
+        ctx.font = '600 ' + (narrow ? 11 : 12.5) + 'px sans-serif';
+        ctx.fillStyle = textColor;
+        wrapLabel(ctx, narrow ? c.short : c.title, w / 4 - 10, 2)
+          .forEach(function (line, li) { ctx.fillText(line, colX[i], 20 + li * 14); });
+        ctx.font = (narrow ? 9.5 : 10.5) + 'px sans-serif';
+        ctx.fillStyle = muted;
+        ctx.fillText(c.sub, colX[i], narrow ? 50 : 50);
+        if (i < 3) {
+          ctx.font = '14px sans-serif'; ctx.fillStyle = muted;
+          ctx.fillText('›', (colX[i] + colX[i + 1]) / 2, 30);
+        }
+      });
+      var focus = ovSelected || ovHovered;
+      var connected = ovConnected(focus);
+      // edges
+      ovEdges.forEach(function (e) {
+        var s = ovById[e.source], t = ovById[e.target];
+        if (!s || !t) return;
+        var hot = focus && (e.source === focus.id || e.target === focus.id);
+        ctx.strokeStyle = hot ? TYPE_COLORS[s.type] : muted;
+        ctx.globalAlpha = focus ? (hot ? 0.75 : 0.04)
+                                 : Math.min(0.34, 0.07 + e.weight * 0.012);
+        ctx.lineWidth = hot ? 2 : Math.min(3.2, 0.6 + Math.sqrt(e.weight) * 0.45);
+        var mx = (s.sx + t.sx) / 2;
+        ctx.beginPath();
+        ctx.moveTo(s.sx + s.sr, s.sy);
+        ctx.bezierCurveTo(mx, s.sy, mx, t.sy, t.sx - t.sr, t.sy);
+        ctx.stroke();
+      });
+      ctx.globalAlpha = 1;
+      // nodes + labels (labels always shown; spacing guarantees no overlap)
+      ovNodes.forEach(function (n) {
+        var dim = focus && !connected.has(n.id);
+        ctx.globalAlpha = dim ? 0.25 : 1;
+        ctx.fillStyle = TYPE_COLORS[n.type] || '#888';
+        ctx.beginPath(); ctx.arc(n.sx, n.sy, n.sr, 0, 7); ctx.fill();
+        if (ovSelected === n) {
+          ctx.strokeStyle = textColor; ctx.lineWidth = 2;
+          ctx.beginPath(); ctx.arc(n.sx, n.sy, n.sr + 4, 0, 7); ctx.stroke();
+        }
+        ctx.font = (narrow ? 10 : 11.5) + 'px sans-serif';
+        var lines = wrapLabel(ctx, n.label, w / 4 - 14, 2);
+        lines.forEach(function (line, li) {
+          var y = n.sy + n.sr + 12 + li * 12;
+          ctx.strokeStyle = bg; ctx.lineWidth = 3;
+          ctx.strokeText(line, n.sx, y);
+          ctx.fillStyle = textColor;
+          ctx.fillText(line, n.sx, y);
+        });
+        ctx.font = (narrow ? 9 : 10) + 'px sans-serif';
+        ctx.fillStyle = muted;
+        ctx.fillText(n.sub, n.sx, n.sy + n.sr + 12 + lines.length * 12);
+      });
+      ctx.globalAlpha = 1;
+    }
+    function ovPick(ev) {
+      var rect = canvas.getBoundingClientRect();
+      var x = ev.clientX - rect.left, y = ev.clientY - rect.top;
+      var best = null, bestD = 26;
+      ovNodes.forEach(function (n) {
+        var d = Math.hypot(n.sx - x, n.sy - y);
+        if (d < bestD) { bestD = d; best = n; }
+      });
+      return best;
+    }
+    function ovSelect(node) {
+      ovSelected = node;
+      detail.replaceChildren();
+      if (!node) {
+        detail.appendChild(el('p', 'network-detail-hint',
+          'Select any item to see what it represents and how strongly it connects.'));
+        draw(); return;
+      }
+      detail.appendChild(el('h3', 'network-detail-title', node.full));
+      detail.appendChild(el('p', 'network-detail-type',
+        OV_COLUMNS[node.col].title + ' · ' + node.sub));
+      detail.appendChild(el('p', 'network-detail-meta', node.summary));
+      var links = el('p', 'network-detail-links');
+      var a = el('a', null, 'Open page →'); a.href = node.url;
+      links.appendChild(a);
+      links.appendChild(document.createTextNode(' · '));
+      var b = el('a', null, 'Full Network Analysis →'); b.href = 'network-analysis.html';
+      links.appendChild(b);
+      detail.appendChild(links);
+      var conns = ovEdges.filter(function (e) {
+        return e.source === node.id || e.target === node.id;
+      }).map(function (e) {
+        var other = ovById[e.source === node.id ? e.target : e.source];
+        return { other: other, weight: e.weight, label: e.label,
+                 dir: e.source === node.id ? '→' : '←' };
+      }).sort(function (x, y) { return y.weight - x.weight; });
+      detail.appendChild(el('h4', 'network-detail-group',
+        'Strongest connections (' + conns.length + ')'));
+      var ul = el('ul', 'network-detail-list');
+      conns.slice(0, 10).forEach(function (c) {
+        var li = el('li');
+        var link = el('a', null, c.dir + ' ' + c.other.label +
+          ' — ' + c.weight + ' ' + c.label);
+        link.href = c.other.url;
+        link.addEventListener('click', function (ev) {
+          ev.preventDefault(); ovSelect(c.other);
+        });
+        li.appendChild(link); ul.appendChild(li);
+      });
+      detail.appendChild(ul);
+      draw();
     }
 
     function computeHighlight(node) {
@@ -464,12 +769,22 @@
       return best;
     }
     canvas.addEventListener('pointerdown', function (ev) {
+      if (mode === 'embed') return;
       canvas.setPointerCapture(ev.pointerId);
       var n = pick(ev);
       if (n) drag = { node: n, moved: false };
       else pan = { x: ev.clientX, y: ev.clientY, vx: view.x, vy: view.y, moved: false };
     });
     canvas.addEventListener('pointermove', function (ev) {
+      if (mode === 'embed') {
+        var oh = ovPick(ev);
+        if (oh !== ovHovered) {
+          ovHovered = oh;
+          canvas.style.cursor = oh ? 'pointer' : '';
+          draw();
+        }
+        return;
+      }
       if (drag) {
         var p = toWorld(ev);
         drag.node.x = p.x; drag.node.y = p.y; drag.moved = true; draw();
@@ -489,18 +804,29 @@
     });
     canvas.addEventListener('pointerleave', function () {
       if (hovered) { hovered = null; canvas.style.cursor = ''; draw(); }
+      if (ovHovered) { ovHovered = null; canvas.style.cursor = ''; draw(); }
     });
     canvas.addEventListener('pointerup', function (ev) {
+      if (mode === 'embed') { ovSelect(ovPick(ev)); return; }
       if (drag && !drag.moved) select(drag.node, false);
       else if (pan && !pan.moved) select(null, false);
       drag = null; pan = null;
     });
     canvas.addEventListener('wheel', function (ev) {
+      if (mode === 'embed') return; // overview is fitted; page scroll wins
       ev.preventDefault();
       view.k = Math.min(4, Math.max(0.25, view.k * (ev.deltaY < 0 ? 1.12 : 0.89)));
       draw();
     }, { passive: false });
     canvas.addEventListener('keydown', function (ev) {
+      if (mode === 'embed') {
+        var idx = ovSelected ? ovNodes.indexOf(ovSelected) : -1;
+        if (ev.key === ']' || ev.key === 'ArrowRight') { ev.preventDefault(); ovSelect(ovNodes[(idx + 1) % ovNodes.length]); }
+        if (ev.key === '[' || ev.key === 'ArrowLeft') { ev.preventDefault(); ovSelect(ovNodes[(idx - 1 + ovNodes.length) % ovNodes.length]); }
+        if (ev.key === 'Enter' && ovSelected) { ev.preventDefault(); window.location.href = ovSelected.url; }
+        if (ev.key === 'Escape') ovSelect(null);
+        return;
+      }
       var vis = nodes.filter(visible);
       if (!vis.length) return;
       var idx = selected ? vis.indexOf(selected) : -1;
@@ -512,6 +838,14 @@
 
     search.addEventListener('change', function () {
       var q = search.value.trim().toLowerCase();
+      if (mode === 'embed') {
+        var ohit = ovNodes.find(function (n) {
+          return n.label.toLowerCase().indexOf(q) >= 0 ||
+                 n.full.toLowerCase().indexOf(q) >= 0;
+        });
+        if (ohit) ovSelect(ohit);
+        return;
+      }
       var hit = nodes.find(function (n) { return n.label.toLowerCase() === q; }) ||
                 nodes.find(function (n) { return n.label.toLowerCase().indexOf(q) >= 0; });
       if (hit) {
@@ -520,14 +854,16 @@
         view.x = -hit.x * view.k; view.y = -hit.y * view.k; draw();
       }
     });
-    [typeSelect, fieldSelect, dispSelect].forEach(function (sel) {
+    [typeSelect, fieldSelect, dispSelect, showAll].forEach(function (sel) {
       if (sel) sel.addEventListener('change', function () { ticks = 0; animate(); draw(); });
     });
     resetBtn.addEventListener('click', function () {
-      view = { x: 0, y: 0, k: 1 };
+      if (mode === 'embed') { search.value = ''; ovSelect(null); return; }
+      view = { x: 0, y: 0, k: fitK };
       if (typeSelect) typeSelect.value = 'all';
       if (fieldSelect) fieldSelect.value = 'all';
       if (dispSelect) dispSelect.value = 'all';
+      if (showAll) showAll.checked = false;
       search.value = ''; select(null, false); layout(); draw();
     });
     window.addEventListener('resize', resize);
@@ -545,7 +881,8 @@
           if (byId[e.source]) byId[e.source].degree++;
           if (byId[e.target]) byId[e.target].degree++;
         });
-        nodes.forEach(function (n) {
+        if (mode === 'embed') buildOverview();
+        (mode === 'embed' ? ovNodes : nodes).forEach(function (n) {
           var opt = document.createElement('option');
           opt.value = n.label; datalist.appendChild(opt);
         });
@@ -556,10 +893,19 @@
             fieldSelect.appendChild(opt);
           });
         }
-        status.textContent = nodes.length + ' nodes · ' + edges.length +
-          ' edges · generated from the corpus by tools/build_network_data.py. ' +
-          'Drag to pan, scroll to zoom, click a node; [ and ] cycle nodes on the canvas.';
-        renderStats(); renderFallback(); resize(); layout(); draw();
+        if (mode === 'embed') {
+          status.textContent = 'Overview of ' + nodes.length + ' nodes and ' +
+            edges.length + ' edges, aggregated from the corpus by ' +
+            'tools/build_network_data.py. Select an item for detail; ' +
+            'the full diagram has every tradition, parameter, and register entry.';
+          resize(); draw();
+        } else {
+          status.textContent = nodes.length + ' nodes · ' + edges.length +
+            ' edges · generated from the corpus by tools/build_network_data.py. ' +
+            'Schools and components are hidden by default for legibility; ' +
+            'drag to pan, scroll to zoom, click a node; [ and ] cycle nodes on the canvas.';
+          renderStats(); renderFallback(); resize(); layout(); draw();
+        }
       }).catch(function (err) {
         status.textContent = 'Network data could not be loaded (' + err.message +
           '). The node list and full analysis remain available in §§12.4–12.5 and §12.11.';
