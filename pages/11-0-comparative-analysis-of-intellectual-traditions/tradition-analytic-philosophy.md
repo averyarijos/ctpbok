@@ -58,6 +58,8 @@ Consider the claim that a hospital's triage algorithm is "fair." Analytic treatm
 
 Analytic philosophy exposes a weakness in CTP's own vocabulary. Terms such as operation, component, and integration carry heavy loads in the CTPBOK, and an analytic reader will ask for their necessary and sufficient conditions, and for cases that would count as failures of integration rather than successes. The CTPBOK's preference for architecturally suggestive language over regimentation can conceal equivocation between describing inquiry and prescribing it. CTP also lacks a formal treatment of inference: it commends adjudication without specifying the logic by which rebutters and undercutters defeat a claim. Until those standards are stated with analytic explicitness, CTP's claim to methodological rigor rests partly on tone.
 
+*Adjudication:* this reciprocal critique is adjudicated in [12.4.2.1 Adjudication: Analytic philosophy](adjudication-analytic-philosophy.html), with its register entry [CR-11.2.1](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-2-1).
+
 ## References
 
 - Frege, Gottlob. *Begriffsschrift*. 1879.

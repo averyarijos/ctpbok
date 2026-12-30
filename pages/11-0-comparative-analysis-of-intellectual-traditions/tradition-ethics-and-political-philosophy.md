@@ -52,6 +52,8 @@ A health system must allocate scarce intensive-care beds during a surge. Consequ
 
 Ethics and political philosophy press CTP hardest on its normative thinness. CTP values pluralism, transparency, and revisability, but does not argue for them as this tradition would demand, nor say what happens when pluralism conflicts with justice — for example, when a methodological perspective denies some participants' standing as knowers. CTP's proceduralism can become a way of avoiding substantive judgment: coordinating perspectives indefinitely while a decision with moral stakes waits. The tradition also notes that CTP's "objectives" language (4.7, 6.3) treats ends as given by inquirers, without a theory of which ends are worthy, obligatory, or forbidden. A meta-methodology needs a meta-ethics; 6.10 names the need more than it meets it.
 
+*Adjudication:* this reciprocal critique is adjudicated in [12.4.10.7 Adjudication: Ethics and political philosophy](adjudication-ethics-and-political-philosophy.html), with its register entry [CR-11.10.7](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-10-7).
+
 ## References
 
 - Aristotle. *Nicomachean Ethics* (4th century BCE).

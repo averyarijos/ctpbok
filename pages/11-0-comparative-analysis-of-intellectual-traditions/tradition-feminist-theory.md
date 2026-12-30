@@ -52,6 +52,8 @@ Consider a firm's "meritocratic" promotion system with few women in senior roles
 
 Feminist theory asks who the knowing subject of CTP is presumed to be: an unencumbered professional whose care obligations, body, and social position never enter the architecture. A technical-pluralist frame can list standpoint as one component (2.5) while the rest of the system proceeds as if inquiry were disembodied. It also asks whose labor maintains the body of knowledge, who is cited as a tradition and who as a topic, and whether "professionalizing thinking" reproduces masculine-coded norms of detachment and mastery. The proposed revision: treat situatedness, care, and reproduction as constitutive conditions of every operation, not a preliminary consideration.
 
+*Adjudication:* this reciprocal critique is adjudicated in [12.4.6.5 Adjudication: Feminist theory](adjudication-feminist-theory.html), with its register entry [CR-11.6.5](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-6-5).
+
 ## References
 
 - Wollstonecraft, Mary. *A Vindication of the Rights of Woman* (1792).

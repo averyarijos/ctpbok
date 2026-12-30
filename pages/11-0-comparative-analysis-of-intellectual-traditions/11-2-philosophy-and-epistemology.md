@@ -43,3 +43,17 @@ This field draws together the existing glossary schools: [Philosophy and epistem
 | [Constructivism and social constructionism](tradition-constructivism-and-social-constructionism.html) | Constructions, categories, discourse | Social production of facts | Possibility as alternative constructions | Categories constitute their particulars |
 
 The matrix is a finding aid, not a verdict. Each cell compresses an analysis that qualifies it, and several traditions would contest their own row; that contest is recorded in the individual treatments and in the synthesis at [11.11](11-11-comparative-methodological-synthesis.html).
+
+## Adjudications in Section 12
+
+Each reciprocal critique in this field is adjudicated in [12.4 Adjudication of criticisms from intellectual traditions](12-4-adjudication-of-criticisms-from-intellectual-traditions.html), with register entries in [12.11](12-11-constitutive-revision-register-and-architectural-traceability.html):
+
+- [12.4.2.1 Adjudication: Analytic philosophy](adjudication-analytic-philosophy.html) — adjudicates the reciprocal critique in [11.2.1 Analytic philosophy](tradition-analytic-philosophy.html)
+- [12.4.2.2 Adjudication: Continental philosophy](adjudication-continental-philosophy.html) — adjudicates the reciprocal critique in [11.2.2 Continental philosophy](tradition-continental-philosophy.html)
+- [12.4.2.3 Adjudication: Pragmatism](adjudication-pragmatism.html) — adjudicates the reciprocal critique in [11.2.3 Pragmatism](tradition-pragmatism.html)
+- [12.4.2.4 Adjudication: Phenomenology](adjudication-phenomenology.html) — adjudicates the reciprocal critique in [11.2.4 Phenomenology](tradition-phenomenology.html)
+- [12.4.2.5 Adjudication: Hermeneutics](adjudication-hermeneutics.html) — adjudicates the reciprocal critique in [11.2.5 Hermeneutics](tradition-hermeneutics.html)
+- [12.4.2.6 Adjudication: Empiricism](adjudication-empiricism.html) — adjudicates the reciprocal critique in [11.2.6 Empiricism](tradition-empiricism.html)
+- [12.4.2.7 Adjudication: Rationalism](adjudication-rationalism.html) — adjudicates the reciprocal critique in [11.2.7 Rationalism](tradition-rationalism.html)
+- [12.4.2.8 Adjudication: Critical realism](adjudication-critical-realism.html) — adjudicates the reciprocal critique in [11.2.8 Critical realism](tradition-critical-realism.html)
+- [12.4.2.9 Adjudication: Constructivism and social constructionism](adjudication-constructivism-and-social-constructionism.html) — adjudicates the reciprocal critique in [11.2.9 Constructivism and social constructionism](tradition-constructivism-and-social-constructionism.html)

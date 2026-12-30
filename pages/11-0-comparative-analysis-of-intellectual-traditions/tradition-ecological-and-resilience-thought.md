@@ -52,6 +52,8 @@ A shallow lake is turbid with algae despite reduced nutrient inflow. Equilibrium
 
 Ecological thought exposes CTP's equilibrium bias: CTP imagines inquiry converging through adjudication and provisional closure (6.8, 8.4), but knowledge systems, like ecosystems, have regimes, lock-ins, and thresholds — a discipline can be stuck in a basin where CTP-style operations are performed fluently and nothing changes. CTP has no theory of intellectual regime shift, of slow variables (funding structures, training pipelines) that constrain fast methodological choice, or of diversity as insurance: resilience thought would counsel maintaining methodological variety even when one approach currently dominates, where CTP's selection operation (8.1) might optimize variety away. It also asks CTP the distributive question in temporal form: resilient for whom, over what horizon, at whose expense.
 
+*Adjudication:* this reciprocal critique is adjudicated in [12.4.10.8 Adjudication: Ecological and resilience thought](adjudication-ecological-and-resilience-thought.html), with its register entry [CR-11.10.8](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-10-8).
+
 ## References
 
 - Leopold, Aldo. *A Sand County Almanac* (1949).

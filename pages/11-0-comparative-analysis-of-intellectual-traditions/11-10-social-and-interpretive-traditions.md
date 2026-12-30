@@ -41,3 +41,16 @@ This field draws together the existing glossary schools: [Social theory, institu
 | [Ecological and resilience thought](tradition-ecological-and-resilience-thought.html) | Ecosystems, panarchy, thresholds | Feedback, adaptation, collapse | Possibility as resilience or regime shift | Nested wholes, cross-scale |
 
 The matrix is a finding aid, not a verdict. Each cell compresses an analysis that qualifies it, and several traditions would contest their own row; that contest is recorded in the individual treatments and in the synthesis at [11.11](11-11-comparative-methodological-synthesis.html).
+
+## Adjudications in Section 12
+
+Each reciprocal critique in this field is adjudicated in [12.4 Adjudication of criticisms from intellectual traditions](12-4-adjudication-of-criticisms-from-intellectual-traditions.html), with register entries in [12.11](12-11-constitutive-revision-register-and-architectural-traceability.html):
+
+- [12.4.10.1 Adjudication: Classical sociology](adjudication-classical-sociology.html) — adjudicates the reciprocal critique in [11.10.1 Classical sociology](tradition-classical-sociology.html)
+- [12.4.10.2 Adjudication: Interpretive social inquiry and ethnography](adjudication-interpretive-social-inquiry-and-ethnography.html) — adjudicates the reciprocal critique in [11.10.2 Interpretive social inquiry and ethnography](tradition-interpretive-social-inquiry-and-ethnography.html)
+- [12.4.10.3 Adjudication: Institutional economics and the theory of the commons](adjudication-institutional-economics-and-the-theory-of-the-commons.html) — adjudicates the reciprocal critique in [11.10.3 Institutional economics and the theory of the commons](tradition-institutional-economics-and-the-theory-of-the-commons.html)
+- [12.4.10.4 Adjudication: Political economy](adjudication-political-economy.html) — adjudicates the reciprocal critique in [11.10.4 Political economy](tradition-political-economy.html)
+- [12.4.10.5 Adjudication: Cognitive science and metacognition](adjudication-cognitive-science-and-metacognition.html) — adjudicates the reciprocal critique in [11.10.5 Cognitive science and metacognition](tradition-cognitive-science-and-metacognition.html)
+- [12.4.10.6 Adjudication: Futures studies and foresight](adjudication-futures-studies-and-foresight.html) — adjudicates the reciprocal critique in [11.10.6 Futures studies and foresight](tradition-futures-studies-and-foresight.html)
+- [12.4.10.7 Adjudication: Ethics and political philosophy](adjudication-ethics-and-political-philosophy.html) — adjudicates the reciprocal critique in [11.10.7 Ethics and political philosophy](tradition-ethics-and-political-philosophy.html)
+- [12.4.10.8 Adjudication: Ecological and resilience thought](adjudication-ecological-and-resilience-thought.html) — adjudicates the reciprocal critique in [11.10.8 Ecological and resilience thought](tradition-ecological-and-resilience-thought.html)

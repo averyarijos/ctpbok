@@ -52,6 +52,8 @@ A hospital board debates whether to centralize emergency services. Dialectically
 
 Dialectic exposes CTP's thin account of opposition. CTP recommends adversarial testing and steelmanning, but largely as operations a single inquirer performs on their own reasoning; it under-specifies the social form — who may object, with what standing, under what rules of commitment, and with what protection against retaliation — that makes opposition real rather than simulated. A lone analyst steelmanning an opponent they have invented is not dialectic, and CTP does not mark the difference sharply. The tradition also presses CTP on closure: dialectic knows that exchanges end by exhaustion, authority, or genuine resolution, and that these endings have different epistemic values; CTP's provisional closure (8.4) names the virtue but not the discriminating criteria. Finally, dialectic's long history warns CTP that any method of structured disagreement will be gamed by skilled participants, a failure condition CTP's validation component (8.9) has yet to address for its own procedures.
 
+*Adjudication:* this reciprocal critique is adjudicated in [12.4.3.4 Adjudication: Dialectic as a method of argument](adjudication-dialectic-as-a-method-of-argument.html), with its register entry [CR-11.3.4](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-3-4).
+
 ## References
 
 - Plato, *Apology*, *Gorgias*, and *Theaetetus*.

@@ -52,6 +52,8 @@ Consider declining trust in public institutions. A Durkheimian analysis asks whe
 
 Classical sociology exposes three CTP weaknesses. First, CTP's knowing subject (1.8) is under-socialized: it analyzes the inquirer's position but has no theory of how institutions form the inquirer, distribute credibility, or make some questions unaskable — a sociology of knowledge is missing. Second, CTP treats legitimacy and authority as topics for critique (4.4, 4.5) but lacks Weber's typological discipline for distinguishing kinds of authority, so its power analysis can flatten unlike phenomena. Third, CTP's operations are synchronic tools; classical sociology insists the analyst's own categories have a history (rationalization, secularization) that shapes what counts as a good explanation. A CTP that cannot historicize itself fails its own reflexivity standard (8.5).
 
+*Adjudication:* this reciprocal critique is adjudicated in [12.4.10.1 Adjudication: Classical sociology](adjudication-classical-sociology.html), with its register entry [CR-11.10.1](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-10-1).
+
 ## References
 
 - Comte, Auguste. *Course of Positive Philosophy* (1830–1842).

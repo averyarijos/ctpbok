@@ -52,6 +52,8 @@ A city must choose between reinforcing a flood barrier now, buying out the most 
 
 Decision theory exposes a genuine weakness in CTP: its qualitative language of trade-offs, robustness, and decisive uncertainty can recommend attention without ever stating how much of one good is being exchanged for another, or what probability would change the conclusion. A pluralism that refuses all commensuration can hide inconsistency behind richness of description, and two analysts applying CTP to the same case may reach opposite recommendations with no internal test of which has reasoned more coherently. Expected utility supplies that test within its scope. CTP's reply — that scope is the issue — is sound but incomplete unless CTP specifies when a question has become closed enough that refusing the calculus is evasion rather than pluralism. That specification is presently underdeveloped.
 
+*Adjudication:* this reciprocal critique is adjudicated in [12.4.9.1 Adjudication: Decision theory and expected utility](adjudication-decision-theory-and-expected-utility.html), with its register entry [CR-11.9.1](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-9-1).
+
 ## References
 
 - Bernoulli, Daniel (1738). "Specimen Theoriae Novae de Mensura Sortis."

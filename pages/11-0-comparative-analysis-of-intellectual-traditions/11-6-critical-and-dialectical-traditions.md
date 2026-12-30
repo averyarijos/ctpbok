@@ -41,3 +41,16 @@ This field draws together the existing glossary schools: [Critical theory, Marxi
 | [Critical race theory](tradition-critical-race-theory.html) | Race, law, institutions | Racism as ordinary, structural | Possibility as racial justice, interest convergence | Whole legal order in particular cases |
 
 The matrix is a finding aid, not a verdict. Each cell compresses an analysis that qualifies it, and several traditions would contest their own row; that contest is recorded in the individual treatments and in the synthesis at [11.11](11-11-comparative-methodological-synthesis.html).
+
+## Adjudications in Section 12
+
+Each reciprocal critique in this field is adjudicated in [12.4 Adjudication of criticisms from intellectual traditions](12-4-adjudication-of-criticisms-from-intellectual-traditions.html), with register entries in [12.11](12-11-constitutive-revision-register-and-architectural-traceability.html):
+
+- [12.4.6.1 Adjudication: Historical materialism and Marxism](adjudication-historical-materialism-and-marxism.html) — adjudicates the reciprocal critique in [11.6.1 Historical materialism and Marxism](tradition-historical-materialism-and-marxism.html)
+- [12.4.6.2 Adjudication: The dialectical method](adjudication-the-dialectical-method.html) — adjudicates the reciprocal critique in [11.6.2 The dialectical method](tradition-the-dialectical-method.html)
+- [12.4.6.3 Adjudication: Frankfurt School critical theory](adjudication-frankfurt-school-critical-theory.html) — adjudicates the reciprocal critique in [11.6.3 Frankfurt School critical theory](tradition-frankfurt-school-critical-theory.html)
+- [12.4.6.4 Adjudication: Gramscian hegemony theory](adjudication-gramscian-hegemony-theory.html) — adjudicates the reciprocal critique in [11.6.4 Gramscian hegemony theory](tradition-gramscian-hegemony-theory.html)
+- [12.4.6.5 Adjudication: Feminist theory](adjudication-feminist-theory.html) — adjudicates the reciprocal critique in [11.6.5 Feminist theory](tradition-feminist-theory.html)
+- [12.4.6.6 Adjudication: Postcolonial and decolonial theory](adjudication-postcolonial-and-decolonial-theory.html) — adjudicates the reciprocal critique in [11.6.6 Postcolonial and decolonial theory](tradition-postcolonial-and-decolonial-theory.html)
+- [12.4.6.7 Adjudication: Foucauldian genealogy and analytics of power](adjudication-foucauldian-genealogy-and-analytics-of-power.html) — adjudicates the reciprocal critique in [11.6.7 Foucauldian genealogy and analytics of power](tradition-foucauldian-genealogy-and-analytics-of-power.html)
+- [12.4.6.8 Adjudication: Critical race theory](adjudication-critical-race-theory.html) — adjudicates the reciprocal critique in [11.6.8 Critical race theory](tradition-critical-race-theory.html)

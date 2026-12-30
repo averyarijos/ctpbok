@@ -93,7 +93,10 @@
    ],
    "name": "Analytic philosophy",
    "slug": "analytic-philosophy",
-   "url": "tradition-analytic-philosophy.html"
+   "url": "tradition-analytic-philosophy.html",
+   "adjudication_id": "12.4.2.1",
+   "adjudication_url": "adjudication-analytic-philosophy.html",
+   "register_id": "CR-11.2.1"
   },
   {
    "id": "11.2.2",
@@ -104,7 +107,10 @@
    ],
    "name": "Continental philosophy",
    "slug": "continental-philosophy",
-   "url": "tradition-continental-philosophy.html"
+   "url": "tradition-continental-philosophy.html",
+   "adjudication_id": "12.4.2.2",
+   "adjudication_url": "adjudication-continental-philosophy.html",
+   "register_id": "CR-11.2.2"
   },
   {
    "id": "11.2.3",
@@ -115,7 +121,10 @@
    ],
    "name": "Pragmatism",
    "slug": "pragmatism",
-   "url": "tradition-pragmatism.html"
+   "url": "tradition-pragmatism.html",
+   "adjudication_id": "12.4.2.3",
+   "adjudication_url": "adjudication-pragmatism.html",
+   "register_id": "CR-11.2.3"
   },
   {
    "id": "11.2.4",
@@ -126,7 +135,10 @@
    ],
    "name": "Phenomenology",
    "slug": "phenomenology",
-   "url": "tradition-phenomenology.html"
+   "url": "tradition-phenomenology.html",
+   "adjudication_id": "12.4.2.4",
+   "adjudication_url": "adjudication-phenomenology.html",
+   "register_id": "CR-11.2.4"
   },
   {
    "id": "11.2.5",
@@ -137,7 +149,10 @@
    ],
    "name": "Hermeneutics",
    "slug": "hermeneutics",
-   "url": "tradition-hermeneutics.html"
+   "url": "tradition-hermeneutics.html",
+   "adjudication_id": "12.4.2.5",
+   "adjudication_url": "adjudication-hermeneutics.html",
+   "register_id": "CR-11.2.5"
   },
   {
    "id": "11.2.6",
@@ -148,7 +163,10 @@
    ],
    "name": "Empiricism",
    "slug": "empiricism",
-   "url": "tradition-empiricism.html"
+   "url": "tradition-empiricism.html",
+   "adjudication_id": "12.4.2.6",
+   "adjudication_url": "adjudication-empiricism.html",
+   "register_id": "CR-11.2.6"
   },
   {
    "id": "11.2.7",
@@ -159,7 +177,10 @@
    ],
    "name": "Rationalism",
    "slug": "rationalism",
-   "url": "tradition-rationalism.html"
+   "url": "tradition-rationalism.html",
+   "adjudication_id": "12.4.2.7",
+   "adjudication_url": "adjudication-rationalism.html",
+   "register_id": "CR-11.2.7"
   },
   {
    "id": "11.2.8",
@@ -170,7 +191,10 @@
    ],
    "name": "Critical realism",
    "slug": "critical-realism",
-   "url": "tradition-critical-realism.html"
+   "url": "tradition-critical-realism.html",
+   "adjudication_id": "12.4.2.8",
+   "adjudication_url": "adjudication-critical-realism.html",
+   "register_id": "CR-11.2.8"
   },
   {
    "id": "11.2.9",
@@ -181,7 +205,10 @@
    ],
    "name": "Constructivism and social constructionism",
    "slug": "constructivism-and-social-constructionism",
-   "url": "tradition-constructivism-and-social-constructionism.html"
+   "url": "tradition-constructivism-and-social-constructionism.html",
+   "adjudication_id": "12.4.2.9",
+   "adjudication_url": "adjudication-constructivism-and-social-constructionism.html",
+   "register_id": "CR-11.2.9"
   },
   {
    "id": "11.3.1",
@@ -192,7 +219,10 @@
    ],
    "name": "Formal logic",
    "slug": "formal-logic",
-   "url": "tradition-formal-logic.html"
+   "url": "tradition-formal-logic.html",
+   "adjudication_id": "12.4.3.1",
+   "adjudication_url": "adjudication-formal-logic.html",
+   "register_id": "CR-11.3.1"
   },
   {
    "id": "11.3.2",
@@ -203,7 +233,10 @@
    ],
    "name": "Informal logic and argumentation theory",
    "slug": "informal-logic-and-argumentation-theory",
-   "url": "tradition-informal-logic-and-argumentation-theory.html"
+   "url": "tradition-informal-logic-and-argumentation-theory.html",
+   "adjudication_id": "12.4.3.2",
+   "adjudication_url": "adjudication-informal-logic-and-argumentation-theory.html",
+   "register_id": "CR-11.3.2"
   },
   {
    "id": "11.3.3",
@@ -214,7 +247,10 @@
    ],
    "name": "Rhetoric",
    "slug": "rhetoric",
-   "url": "tradition-rhetoric.html"
+   "url": "tradition-rhetoric.html",
+   "adjudication_id": "12.4.3.3",
+   "adjudication_url": "adjudication-rhetoric.html",
+   "register_id": "CR-11.3.3"
   },
   {
    "id": "11.3.4",
@@ -225,7 +261,10 @@
    ],
    "name": "Dialectic as a method of argument",
    "slug": "dialectic-as-a-method-of-argument",
-   "url": "tradition-dialectic-as-a-method-of-argument.html"
+   "url": "tradition-dialectic-as-a-method-of-argument.html",
+   "adjudication_id": "12.4.3.4",
+   "adjudication_url": "adjudication-dialectic-as-a-method-of-argument.html",
+   "register_id": "CR-11.3.4"
   },
   {
    "id": "11.3.5",
@@ -236,7 +275,10 @@
    ],
    "name": "Bayesian reasoning",
    "slug": "bayesian-reasoning",
-   "url": "tradition-bayesian-reasoning.html"
+   "url": "tradition-bayesian-reasoning.html",
+   "adjudication_id": "12.4.3.5",
+   "adjudication_url": "adjudication-bayesian-reasoning.html",
+   "register_id": "CR-11.3.5"
   },
   {
    "id": "11.3.6",
@@ -247,7 +289,10 @@
    ],
    "name": "The critical thinking movement",
    "slug": "the-critical-thinking-movement",
-   "url": "tradition-the-critical-thinking-movement.html"
+   "url": "tradition-the-critical-thinking-movement.html",
+   "adjudication_id": "12.4.3.6",
+   "adjudication_url": "adjudication-the-critical-thinking-movement.html",
+   "register_id": "CR-11.3.6"
   },
   {
    "id": "11.4.1",
@@ -258,7 +303,10 @@
    ],
    "name": "Logical positivism and logical empiricism",
    "slug": "logical-positivism-and-logical-empiricism",
-   "url": "tradition-logical-positivism-and-logical-empiricism.html"
+   "url": "tradition-logical-positivism-and-logical-empiricism.html",
+   "adjudication_id": "12.4.4.1",
+   "adjudication_url": "adjudication-logical-positivism-and-logical-empiricism.html",
+   "register_id": "CR-11.4.1"
   },
   {
    "id": "11.4.2",
@@ -269,7 +317,10 @@
    ],
    "name": "Popperian falsificationism",
    "slug": "popperian-falsificationism",
-   "url": "tradition-popperian-falsificationism.html"
+   "url": "tradition-popperian-falsificationism.html",
+   "adjudication_id": "12.4.4.2",
+   "adjudication_url": "adjudication-popperian-falsificationism.html",
+   "register_id": "CR-11.4.2"
   },
   {
    "id": "11.4.3",
@@ -280,7 +331,10 @@
    ],
    "name": "Kuhnian paradigms and scientific revolutions",
    "slug": "kuhnian-paradigms-and-scientific-revolutions",
-   "url": "tradition-kuhnian-paradigms-and-scientific-revolutions.html"
+   "url": "tradition-kuhnian-paradigms-and-scientific-revolutions.html",
+   "adjudication_id": "12.4.4.3",
+   "adjudication_url": "adjudication-kuhnian-paradigms-and-scientific-revolutions.html",
+   "register_id": "CR-11.4.3"
   },
   {
    "id": "11.4.4",
@@ -291,7 +345,10 @@
    ],
    "name": "Lakatosian research programmes",
    "slug": "lakatosian-research-programmes",
-   "url": "tradition-lakatosian-research-programmes.html"
+   "url": "tradition-lakatosian-research-programmes.html",
+   "adjudication_id": "12.4.4.4",
+   "adjudication_url": "adjudication-lakatosian-research-programmes.html",
+   "register_id": "CR-11.4.4"
   },
   {
    "id": "11.4.5",
@@ -302,7 +359,10 @@
    ],
    "name": "Feyerabendian methodological pluralism",
    "slug": "feyerabendian-methodological-pluralism",
-   "url": "tradition-feyerabendian-methodological-pluralism.html"
+   "url": "tradition-feyerabendian-methodological-pluralism.html",
+   "adjudication_id": "12.4.4.5",
+   "adjudication_url": "adjudication-feyerabendian-methodological-pluralism.html",
+   "register_id": "CR-11.4.5"
   },
   {
    "id": "11.4.6",
@@ -313,7 +373,10 @@
    ],
    "name": "Scientific realism and instrumentalism",
    "slug": "scientific-realism-and-instrumentalism",
-   "url": "tradition-scientific-realism-and-instrumentalism.html"
+   "url": "tradition-scientific-realism-and-instrumentalism.html",
+   "adjudication_id": "12.4.4.6",
+   "adjudication_url": "adjudication-scientific-realism-and-instrumentalism.html",
+   "register_id": "CR-11.4.6"
   },
   {
    "id": "11.4.7",
@@ -324,7 +387,10 @@
    ],
    "name": "Feminist and standpoint philosophy of science",
    "slug": "feminist-and-standpoint-philosophy-of-science",
-   "url": "tradition-feminist-and-standpoint-philosophy-of-science.html"
+   "url": "tradition-feminist-and-standpoint-philosophy-of-science.html",
+   "adjudication_id": "12.4.4.7",
+   "adjudication_url": "adjudication-feminist-and-standpoint-philosophy-of-science.html",
+   "register_id": "CR-11.4.7"
   },
   {
    "id": "11.4.8",
@@ -335,7 +401,10 @@
    ],
    "name": "Science and technology studies",
    "slug": "science-and-technology-studies",
-   "url": "tradition-science-and-technology-studies.html"
+   "url": "tradition-science-and-technology-studies.html",
+   "adjudication_id": "12.4.4.8",
+   "adjudication_url": "adjudication-science-and-technology-studies.html",
+   "register_id": "CR-11.4.8"
   },
   {
    "id": "11.5.1",
@@ -346,7 +415,10 @@
    ],
    "name": "General systems theory",
    "slug": "general-systems-theory",
-   "url": "tradition-general-systems-theory.html"
+   "url": "tradition-general-systems-theory.html",
+   "adjudication_id": "12.4.5.1",
+   "adjudication_url": "adjudication-general-systems-theory.html",
+   "register_id": "CR-11.5.1"
   },
   {
    "id": "11.5.2",
@@ -357,7 +429,10 @@
    ],
    "name": "First-order cybernetics",
    "slug": "first-order-cybernetics",
-   "url": "tradition-first-order-cybernetics.html"
+   "url": "tradition-first-order-cybernetics.html",
+   "adjudication_id": "12.4.5.2",
+   "adjudication_url": "adjudication-first-order-cybernetics.html",
+   "register_id": "CR-11.5.2"
   },
   {
    "id": "11.5.3",
@@ -368,7 +443,10 @@
    ],
    "name": "Second-order cybernetics",
    "slug": "second-order-cybernetics",
-   "url": "tradition-second-order-cybernetics.html"
+   "url": "tradition-second-order-cybernetics.html",
+   "adjudication_id": "12.4.5.3",
+   "adjudication_url": "adjudication-second-order-cybernetics.html",
+   "register_id": "CR-11.5.3"
   },
   {
    "id": "11.5.4",
@@ -379,7 +457,10 @@
    ],
    "name": "System dynamics",
    "slug": "system-dynamics",
-   "url": "tradition-system-dynamics.html"
+   "url": "tradition-system-dynamics.html",
+   "adjudication_id": "12.4.5.4",
+   "adjudication_url": "adjudication-system-dynamics.html",
+   "register_id": "CR-11.5.4"
   },
   {
    "id": "11.5.5",
@@ -390,7 +471,10 @@
    ],
    "name": "Complexity science and complex adaptive systems",
    "slug": "complexity-science-and-complex-adaptive-systems",
-   "url": "tradition-complexity-science-and-complex-adaptive-systems.html"
+   "url": "tradition-complexity-science-and-complex-adaptive-systems.html",
+   "adjudication_id": "12.4.5.5",
+   "adjudication_url": "adjudication-complexity-science-and-complex-adaptive-systems.html",
+   "register_id": "CR-11.5.5"
   },
   {
    "id": "11.5.6",
@@ -401,7 +485,10 @@
    ],
    "name": "Soft systems methodology",
    "slug": "soft-systems-methodology",
-   "url": "tradition-soft-systems-methodology.html"
+   "url": "tradition-soft-systems-methodology.html",
+   "adjudication_id": "12.4.5.6",
+   "adjudication_url": "adjudication-soft-systems-methodology.html",
+   "register_id": "CR-11.5.6"
   },
   {
    "id": "11.5.7",
@@ -412,7 +499,10 @@
    ],
    "name": "Management cybernetics and the viable system model",
    "slug": "management-cybernetics-and-the-viable-system-model",
-   "url": "tradition-management-cybernetics-and-the-viable-system-model.html"
+   "url": "tradition-management-cybernetics-and-the-viable-system-model.html",
+   "adjudication_id": "12.4.5.7",
+   "adjudication_url": "adjudication-management-cybernetics-and-the-viable-system-model.html",
+   "register_id": "CR-11.5.7"
   },
   {
    "id": "11.5.8",
@@ -423,7 +513,10 @@
    ],
    "name": "Critical systems heuristics and boundary critique",
    "slug": "critical-systems-heuristics-and-boundary-critique",
-   "url": "tradition-critical-systems-heuristics-and-boundary-critique.html"
+   "url": "tradition-critical-systems-heuristics-and-boundary-critique.html",
+   "adjudication_id": "12.4.5.8",
+   "adjudication_url": "adjudication-critical-systems-heuristics-and-boundary-critique.html",
+   "register_id": "CR-11.5.8"
   },
   {
    "id": "11.5.9",
@@ -434,7 +527,10 @@
    ],
    "name": "Actor-network theory",
    "slug": "actor-network-theory",
-   "url": "tradition-actor-network-theory.html"
+   "url": "tradition-actor-network-theory.html",
+   "adjudication_id": "12.4.5.9",
+   "adjudication_url": "adjudication-actor-network-theory.html",
+   "register_id": "CR-11.5.9"
   },
   {
    "id": "11.5.10",
@@ -445,7 +541,10 @@
    ],
    "name": "Socio-technical systems theory",
    "slug": "socio-technical-systems-theory",
-   "url": "tradition-socio-technical-systems-theory.html"
+   "url": "tradition-socio-technical-systems-theory.html",
+   "adjudication_id": "12.4.5.10",
+   "adjudication_url": "adjudication-socio-technical-systems-theory.html",
+   "register_id": "CR-11.5.10"
   },
   {
    "id": "11.6.1",
@@ -457,7 +556,10 @@
    ],
    "name": "Historical materialism and Marxism",
    "slug": "historical-materialism-and-marxism",
-   "url": "tradition-historical-materialism-and-marxism.html"
+   "url": "tradition-historical-materialism-and-marxism.html",
+   "adjudication_id": "12.4.6.1",
+   "adjudication_url": "adjudication-historical-materialism-and-marxism.html",
+   "register_id": "CR-11.6.1"
   },
   {
    "id": "11.6.2",
@@ -469,7 +571,10 @@
    ],
    "name": "The dialectical method",
    "slug": "the-dialectical-method",
-   "url": "tradition-the-dialectical-method.html"
+   "url": "tradition-the-dialectical-method.html",
+   "adjudication_id": "12.4.6.2",
+   "adjudication_url": "adjudication-the-dialectical-method.html",
+   "register_id": "CR-11.6.2"
   },
   {
    "id": "11.6.3",
@@ -481,7 +586,10 @@
    ],
    "name": "Frankfurt School critical theory",
    "slug": "frankfurt-school-critical-theory",
-   "url": "tradition-frankfurt-school-critical-theory.html"
+   "url": "tradition-frankfurt-school-critical-theory.html",
+   "adjudication_id": "12.4.6.3",
+   "adjudication_url": "adjudication-frankfurt-school-critical-theory.html",
+   "register_id": "CR-11.6.3"
   },
   {
    "id": "11.6.4",
@@ -493,7 +601,10 @@
    ],
    "name": "Gramscian hegemony theory",
    "slug": "gramscian-hegemony-theory",
-   "url": "tradition-gramscian-hegemony-theory.html"
+   "url": "tradition-gramscian-hegemony-theory.html",
+   "adjudication_id": "12.4.6.4",
+   "adjudication_url": "adjudication-gramscian-hegemony-theory.html",
+   "register_id": "CR-11.6.4"
   },
   {
    "id": "11.6.5",
@@ -505,7 +616,10 @@
    ],
    "name": "Feminist theory",
    "slug": "feminist-theory",
-   "url": "tradition-feminist-theory.html"
+   "url": "tradition-feminist-theory.html",
+   "adjudication_id": "12.4.6.5",
+   "adjudication_url": "adjudication-feminist-theory.html",
+   "register_id": "CR-11.6.5"
   },
   {
    "id": "11.6.6",
@@ -517,7 +631,10 @@
    ],
    "name": "Postcolonial and decolonial theory",
    "slug": "postcolonial-and-decolonial-theory",
-   "url": "tradition-postcolonial-and-decolonial-theory.html"
+   "url": "tradition-postcolonial-and-decolonial-theory.html",
+   "adjudication_id": "12.4.6.6",
+   "adjudication_url": "adjudication-postcolonial-and-decolonial-theory.html",
+   "register_id": "CR-11.6.6"
   },
   {
    "id": "11.6.7",
@@ -529,7 +646,10 @@
    ],
    "name": "Foucauldian genealogy and analytics of power",
    "slug": "foucauldian-genealogy-and-analytics-of-power",
-   "url": "tradition-foucauldian-genealogy-and-analytics-of-power.html"
+   "url": "tradition-foucauldian-genealogy-and-analytics-of-power.html",
+   "adjudication_id": "12.4.6.7",
+   "adjudication_url": "adjudication-foucauldian-genealogy-and-analytics-of-power.html",
+   "register_id": "CR-11.6.7"
   },
   {
    "id": "11.6.8",
@@ -541,7 +661,10 @@
    ],
    "name": "Critical race theory",
    "slug": "critical-race-theory",
-   "url": "tradition-critical-race-theory.html"
+   "url": "tradition-critical-race-theory.html",
+   "adjudication_id": "12.4.6.8",
+   "adjudication_url": "adjudication-critical-race-theory.html",
+   "register_id": "CR-11.6.8"
   },
   {
    "id": "11.7.1",
@@ -552,7 +675,10 @@
    ],
    "name": "Systems engineering",
    "slug": "systems-engineering",
-   "url": "tradition-systems-engineering.html"
+   "url": "tradition-systems-engineering.html",
+   "adjudication_id": "12.4.7.1",
+   "adjudication_url": "adjudication-systems-engineering.html",
+   "register_id": "CR-11.7.1"
   },
   {
    "id": "11.7.2",
@@ -563,7 +689,10 @@
    ],
    "name": "Design science and the sciences of the artificial",
    "slug": "design-science-and-the-sciences-of-the-artificial",
-   "url": "tradition-design-science-and-the-sciences-of-the-artificial.html"
+   "url": "tradition-design-science-and-the-sciences-of-the-artificial.html",
+   "adjudication_id": "12.4.7.2",
+   "adjudication_url": "adjudication-design-science-and-the-sciences-of-the-artificial.html",
+   "register_id": "CR-11.7.2"
   },
   {
    "id": "11.7.3",
@@ -574,7 +703,10 @@
    ],
    "name": "Human-centered design and design thinking",
    "slug": "human-centered-design-and-design-thinking",
-   "url": "tradition-human-centered-design-and-design-thinking.html"
+   "url": "tradition-human-centered-design-and-design-thinking.html",
+   "adjudication_id": "12.4.7.3",
+   "adjudication_url": "adjudication-human-centered-design-and-design-thinking.html",
+   "register_id": "CR-11.7.3"
   },
   {
    "id": "11.7.4",
@@ -585,7 +717,10 @@
    ],
    "name": "Requirements engineering",
    "slug": "requirements-engineering",
-   "url": "tradition-requirements-engineering.html"
+   "url": "tradition-requirements-engineering.html",
+   "adjudication_id": "12.4.7.4",
+   "adjudication_url": "adjudication-requirements-engineering.html",
+   "register_id": "CR-11.7.4"
   },
   {
    "id": "11.7.5",
@@ -596,7 +731,10 @@
    ],
    "name": "Model-based systems engineering",
    "slug": "model-based-systems-engineering",
-   "url": "tradition-model-based-systems-engineering.html"
+   "url": "tradition-model-based-systems-engineering.html",
+   "adjudication_id": "12.4.7.5",
+   "adjudication_url": "adjudication-model-based-systems-engineering.html",
+   "register_id": "CR-11.7.5"
   },
   {
    "id": "11.7.6",
@@ -607,7 +745,10 @@
    ],
    "name": "Resilience and safety engineering",
    "slug": "resilience-and-safety-engineering",
-   "url": "tradition-resilience-and-safety-engineering.html"
+   "url": "tradition-resilience-and-safety-engineering.html",
+   "adjudication_id": "12.4.7.6",
+   "adjudication_url": "adjudication-resilience-and-safety-engineering.html",
+   "register_id": "CR-11.7.6"
   },
   {
    "id": "11.7.7",
@@ -618,7 +759,10 @@
    ],
    "name": "Software engineering and agile methods",
    "slug": "software-engineering-and-agile-methods",
-   "url": "tradition-software-engineering-and-agile-methods.html"
+   "url": "tradition-software-engineering-and-agile-methods.html",
+   "adjudication_id": "12.4.7.7",
+   "adjudication_url": "adjudication-software-engineering-and-agile-methods.html",
+   "register_id": "CR-11.7.7"
   },
   {
    "id": "11.7.8",
@@ -629,7 +773,10 @@
    ],
    "name": "Architecture and urban design",
    "slug": "architecture-and-urban-design",
-   "url": "tradition-architecture-and-urban-design.html"
+   "url": "tradition-architecture-and-urban-design.html",
+   "adjudication_id": "12.4.7.8",
+   "adjudication_url": "adjudication-architecture-and-urban-design.html",
+   "register_id": "CR-11.7.8"
   },
   {
    "id": "11.8.1",
@@ -640,7 +787,10 @@
    ],
    "name": "Scientific management",
    "slug": "scientific-management",
-   "url": "tradition-scientific-management.html"
+   "url": "tradition-scientific-management.html",
+   "adjudication_id": "12.4.8.1",
+   "adjudication_url": "adjudication-scientific-management.html",
+   "register_id": "CR-11.8.1"
   },
   {
    "id": "11.8.2",
@@ -651,7 +801,10 @@
    ],
    "name": "Human relations and organizational behavior",
    "slug": "human-relations-and-organizational-behavior",
-   "url": "tradition-human-relations-and-organizational-behavior.html"
+   "url": "tradition-human-relations-and-organizational-behavior.html",
+   "adjudication_id": "12.4.8.2",
+   "adjudication_url": "adjudication-human-relations-and-organizational-behavior.html",
+   "register_id": "CR-11.8.2"
   },
   {
    "id": "11.8.3",
@@ -662,7 +815,10 @@
    ],
    "name": "Organizational theory: contingency and institutional schools",
    "slug": "organizational-theory-contingency-and-institutional-schools",
-   "url": "tradition-organizational-theory-contingency-and-institutional-schools.html"
+   "url": "tradition-organizational-theory-contingency-and-institutional-schools.html",
+   "adjudication_id": "12.4.8.3",
+   "adjudication_url": "adjudication-organizational-theory-contingency-and-institutional-schools.html",
+   "register_id": "CR-11.8.3"
   },
   {
    "id": "11.8.4",
@@ -673,7 +829,10 @@
    ],
    "name": "Operations research and management science",
    "slug": "operations-research-and-management-science",
-   "url": "tradition-operations-research-and-management-science.html"
+   "url": "tradition-operations-research-and-management-science.html",
+   "adjudication_id": "12.4.8.4",
+   "adjudication_url": "adjudication-operations-research-and-management-science.html",
+   "register_id": "CR-11.8.4"
   },
   {
    "id": "11.8.5",
@@ -684,7 +843,10 @@
    ],
    "name": "Lean production and quality management",
    "slug": "lean-production-and-quality-management",
-   "url": "tradition-lean-production-and-quality-management.html"
+   "url": "tradition-lean-production-and-quality-management.html",
+   "adjudication_id": "12.4.8.5",
+   "adjudication_url": "adjudication-lean-production-and-quality-management.html",
+   "register_id": "CR-11.8.5"
   },
   {
    "id": "11.8.6",
@@ -695,7 +857,10 @@
    ],
    "name": "Organizational learning",
    "slug": "organizational-learning",
-   "url": "tradition-organizational-learning.html"
+   "url": "tradition-organizational-learning.html",
+   "adjudication_id": "12.4.8.6",
+   "adjudication_url": "adjudication-organizational-learning.html",
+   "register_id": "CR-11.8.6"
   },
   {
    "id": "11.8.7",
@@ -706,7 +871,10 @@
    ],
    "name": "Strategic management",
    "slug": "strategic-management",
-   "url": "tradition-strategic-management.html"
+   "url": "tradition-strategic-management.html",
+   "adjudication_id": "12.4.8.7",
+   "adjudication_url": "adjudication-strategic-management.html",
+   "register_id": "CR-11.8.7"
   },
   {
    "id": "11.8.8",
@@ -717,7 +885,10 @@
    ],
    "name": "Professional bodies of knowledge: project, business analysis, and systems engineering",
    "slug": "professional-bodies-of-knowledge-project-business-analysis-and-systems-engineering",
-   "url": "tradition-professional-bodies-of-knowledge-project-business-analysis-and-systems-engineering.html"
+   "url": "tradition-professional-bodies-of-knowledge-project-business-analysis-and-systems-engineering.html",
+   "adjudication_id": "12.4.8.8",
+   "adjudication_url": "adjudication-professional-bodies-of-knowledge-project-business-analysis-and-systems-engineering.html",
+   "register_id": "CR-11.8.8"
   },
   {
    "id": "11.9.1",
@@ -730,7 +901,10 @@
    ],
    "name": "Decision theory and expected utility",
    "slug": "decision-theory-and-expected-utility",
-   "url": "tradition-decision-theory-and-expected-utility.html"
+   "url": "tradition-decision-theory-and-expected-utility.html",
+   "adjudication_id": "12.4.9.1",
+   "adjudication_url": "adjudication-decision-theory-and-expected-utility.html",
+   "register_id": "CR-11.9.1"
   },
   {
    "id": "11.9.2",
@@ -743,7 +917,10 @@
    ],
    "name": "Behavioral decision research",
    "slug": "behavioral-decision-research",
-   "url": "tradition-behavioral-decision-research.html"
+   "url": "tradition-behavioral-decision-research.html",
+   "adjudication_id": "12.4.9.2",
+   "adjudication_url": "adjudication-behavioral-decision-research.html",
+   "register_id": "CR-11.9.2"
   },
   {
    "id": "11.9.3",
@@ -756,7 +933,10 @@
    ],
    "name": "Game theory",
    "slug": "game-theory",
-   "url": "tradition-game-theory.html"
+   "url": "tradition-game-theory.html",
+   "adjudication_id": "12.4.9.3",
+   "adjudication_url": "adjudication-game-theory.html",
+   "register_id": "CR-11.9.3"
   },
   {
    "id": "11.9.4",
@@ -769,7 +949,10 @@
    ],
    "name": "Multi-criteria decision analysis",
    "slug": "multi-criteria-decision-analysis",
-   "url": "tradition-multi-criteria-decision-analysis.html"
+   "url": "tradition-multi-criteria-decision-analysis.html",
+   "adjudication_id": "12.4.9.4",
+   "adjudication_url": "adjudication-multi-criteria-decision-analysis.html",
+   "register_id": "CR-11.9.4"
   },
   {
    "id": "11.9.5",
@@ -782,7 +965,10 @@
    ],
    "name": "Statistical inference and measurement theory",
    "slug": "statistical-inference-and-measurement-theory",
-   "url": "tradition-statistical-inference-and-measurement-theory.html"
+   "url": "tradition-statistical-inference-and-measurement-theory.html",
+   "adjudication_id": "12.4.9.5",
+   "adjudication_url": "adjudication-statistical-inference-and-measurement-theory.html",
+   "register_id": "CR-11.9.5"
   },
   {
    "id": "11.9.6",
@@ -795,7 +981,10 @@
    ],
    "name": "Mathematical modeling and simulation",
    "slug": "mathematical-modeling-and-simulation",
-   "url": "tradition-mathematical-modeling-and-simulation.html"
+   "url": "tradition-mathematical-modeling-and-simulation.html",
+   "adjudication_id": "12.4.9.6",
+   "adjudication_url": "adjudication-mathematical-modeling-and-simulation.html",
+   "register_id": "CR-11.9.6"
   },
   {
    "id": "11.9.7",
@@ -808,7 +997,10 @@
    ],
    "name": "Information theory",
    "slug": "information-theory",
-   "url": "tradition-information-theory.html"
+   "url": "tradition-information-theory.html",
+   "adjudication_id": "12.4.9.7",
+   "adjudication_url": "adjudication-information-theory.html",
+   "register_id": "CR-11.9.7"
   },
   {
    "id": "11.9.8",
@@ -821,7 +1013,10 @@
    ],
    "name": "Computation and artificial intelligence",
    "slug": "computation-and-artificial-intelligence",
-   "url": "tradition-computation-and-artificial-intelligence.html"
+   "url": "tradition-computation-and-artificial-intelligence.html",
+   "adjudication_id": "12.4.9.8",
+   "adjudication_url": "adjudication-computation-and-artificial-intelligence.html",
+   "register_id": "CR-11.9.8"
   },
   {
    "id": "11.10.1",
@@ -837,7 +1032,10 @@
    ],
    "name": "Classical sociology",
    "slug": "classical-sociology",
-   "url": "tradition-classical-sociology.html"
+   "url": "tradition-classical-sociology.html",
+   "adjudication_id": "12.4.10.1",
+   "adjudication_url": "adjudication-classical-sociology.html",
+   "register_id": "CR-11.10.1"
   },
   {
    "id": "11.10.2",
@@ -853,7 +1051,10 @@
    ],
    "name": "Interpretive social inquiry and ethnography",
    "slug": "interpretive-social-inquiry-and-ethnography",
-   "url": "tradition-interpretive-social-inquiry-and-ethnography.html"
+   "url": "tradition-interpretive-social-inquiry-and-ethnography.html",
+   "adjudication_id": "12.4.10.2",
+   "adjudication_url": "adjudication-interpretive-social-inquiry-and-ethnography.html",
+   "register_id": "CR-11.10.2"
   },
   {
    "id": "11.10.3",
@@ -869,7 +1070,10 @@
    ],
    "name": "Institutional economics and the theory of the commons",
    "slug": "institutional-economics-and-the-theory-of-the-commons",
-   "url": "tradition-institutional-economics-and-the-theory-of-the-commons.html"
+   "url": "tradition-institutional-economics-and-the-theory-of-the-commons.html",
+   "adjudication_id": "12.4.10.3",
+   "adjudication_url": "adjudication-institutional-economics-and-the-theory-of-the-commons.html",
+   "register_id": "CR-11.10.3"
   },
   {
    "id": "11.10.4",
@@ -885,7 +1089,10 @@
    ],
    "name": "Political economy",
    "slug": "political-economy",
-   "url": "tradition-political-economy.html"
+   "url": "tradition-political-economy.html",
+   "adjudication_id": "12.4.10.4",
+   "adjudication_url": "adjudication-political-economy.html",
+   "register_id": "CR-11.10.4"
   },
   {
    "id": "11.10.5",
@@ -901,7 +1108,10 @@
    ],
    "name": "Cognitive science and metacognition",
    "slug": "cognitive-science-and-metacognition",
-   "url": "tradition-cognitive-science-and-metacognition.html"
+   "url": "tradition-cognitive-science-and-metacognition.html",
+   "adjudication_id": "12.4.10.5",
+   "adjudication_url": "adjudication-cognitive-science-and-metacognition.html",
+   "register_id": "CR-11.10.5"
   },
   {
    "id": "11.10.6",
@@ -917,7 +1127,10 @@
    ],
    "name": "Futures studies and foresight",
    "slug": "futures-studies-and-foresight",
-   "url": "tradition-futures-studies-and-foresight.html"
+   "url": "tradition-futures-studies-and-foresight.html",
+   "adjudication_id": "12.4.10.6",
+   "adjudication_url": "adjudication-futures-studies-and-foresight.html",
+   "register_id": "CR-11.10.6"
   },
   {
    "id": "11.10.7",
@@ -933,7 +1146,10 @@
    ],
    "name": "Ethics and political philosophy",
    "slug": "ethics-and-political-philosophy",
-   "url": "tradition-ethics-and-political-philosophy.html"
+   "url": "tradition-ethics-and-political-philosophy.html",
+   "adjudication_id": "12.4.10.7",
+   "adjudication_url": "adjudication-ethics-and-political-philosophy.html",
+   "register_id": "CR-11.10.7"
   },
   {
    "id": "11.10.8",
@@ -949,7 +1165,17 @@
    ],
    "name": "Ecological and resilience thought",
    "slug": "ecological-and-resilience-thought",
-   "url": "tradition-ecological-and-resilience-thought.html"
+   "url": "tradition-ecological-and-resilience-thought.html",
+   "adjudication_id": "12.4.10.8",
+   "adjudication_url": "adjudication-ecological-and-resilience-thought.html",
+   "register_id": "CR-11.10.8"
   }
- ]
+ ],
+ "section_12": {
+  "section": "12.0 Constitutive Reconfiguration and Meta-Methodological Adjudication",
+  "status": "draft for authorial review",
+  "hub_url": "12-4-adjudication-of-criticisms-from-intellectual-traditions.html",
+  "register_url": "12-11-constitutive-revision-register-and-architectural-traceability.html",
+  "note": "Each tradition carries adjudication_id, adjudication_url, and register_id (CR-<tradition id>) for its Section 12.4 adjudication and 12.11 register entry."
+ }
 }

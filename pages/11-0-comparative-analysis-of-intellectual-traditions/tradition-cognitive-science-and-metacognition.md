@@ -52,6 +52,8 @@ An analyst team must assess whether a project will finish on time. Unaided, they
 
 Cognitive science delivers the most uncomfortable critique in this section: CTP is a demanding, deliberative, text-heavy methodology proposed for a species with severe working-memory limits and strong tendencies toward premature closure, confirmation-seeking, and overconfidence. Nothing in CTP measures whether its users can actually execute 143 operations, remember which applies, or monitor their own performance; 8.8 gestures at economy without a cognitive budget. The tradition also shows that self-assessed methodological quality is poorly calibrated — CTP's reflexive checks (8.5) rely on the very monitoring whose fallibility metacognition research documents. And CTP has no account of expertise: how operations become fluent, chunked, and partly tacit, which is how real methodological competence develops. A validated CTP would need usability evidence, training design, and error rates, none of which it currently supplies.
 
+*Adjudication:* this reciprocal critique is adjudicated in [12.4.10.5 Adjudication: Cognitive science and metacognition](adjudication-cognitive-science-and-metacognition.html), with its register entry [CR-11.10.5](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-10-5).
+
 ## References
 
 - Neisser, Ulric. *Cognitive Psychology* (1967).

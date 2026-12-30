@@ -52,6 +52,8 @@ Consider a city trying to reduce traffic congestion with adaptive signal timing.
 
 First-order cybernetics presses CTP on mechanism and precision. CTP's components name kinds of thinking, but few specify variables, quantities, or stability conditions; a cybernetician would ask what, exactly, is being regulated in an inquiry, what the sensors are, and how the inquirer knows the process is within bounds. Requisite variety also challenges CTP's economy principle: [8.8 Methodological economy and closure](8-8-methodological-economy-and-closure.html#88-methodological-economy-and-closure) favours using fewer operations, but Ashby's law implies that an inquiry facing high-variety problems needs a correspondingly varied repertoire, and economy can become under-equipment. Finally, cybernetics models the inquirer as part of a feedback process with delays; CTP's reflexivity (8.5) is discursive where cybernetics would demand an account of correction speed and error signals. These are real limitations: CTP is stronger on judgment than on the dynamics of the judging process itself.
 
+*Adjudication:* this reciprocal critique is adjudicated in [12.4.5.2 Adjudication: First-order cybernetics](adjudication-first-order-cybernetics.html), with its register entry [CR-11.5.2](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-5-2).
+
 ## References
 
 - Wiener, Norbert. *Cybernetics: Or Control and Communication in the Animal and the Machine*. 1948.

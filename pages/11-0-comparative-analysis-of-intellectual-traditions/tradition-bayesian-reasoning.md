@@ -52,6 +52,8 @@ A screening programme introduces a test with 99 per cent sensitivity and 95 per 
 
 Bayesian reasoning exposes CTP's qualitative vagueness about evidence. CTP instructs inquirers to weigh warrant, consider base rates in spirit, and revise judgments, but it offers no disciplined way to say *how much* a piece of evidence should move a conclusion, and its prose operations can be performed in a way that feels rigorous while double-counting evidence, neglecting base rates, or updating in the wrong direction. Where quantities are available, CTP's refusal to formalize is not pluralism but imprecision. The tradition also challenges CTP's selection metaphor: choosing operations by the decisive uncertainty presupposes that uncertainties can be compared, and Bayesian decision theory shows what such comparison actually requires — explicit probabilities and utilities — which CTP neither supplies nor replaces with an alternative calculus. CTP may reply that many uncertainties resist quantification, which is true, but it has not drawn the boundary with the precision its own standards demand.
 
+*Adjudication:* this reciprocal critique is adjudicated in [12.4.3.5 Adjudication: Bayesian reasoning](adjudication-bayesian-reasoning.html), with its register entry [CR-11.3.5](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-3-5).
+
 ## References
 
 - Bayes, Thomas, "An Essay towards Solving a Problem in the Doctrine of Chances" (1763).

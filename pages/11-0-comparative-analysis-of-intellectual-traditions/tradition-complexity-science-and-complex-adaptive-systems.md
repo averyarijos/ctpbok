@@ -52,6 +52,8 @@ Consider the spread of a rumour, a practice, or an infection through a city. A c
 
 Complexity science challenges CTP's implicit linearity and control assumptions. CTP imagines inquiry as selecting operations and integrating results, but if inquiry itself is a complex adaptive process — many actors, thresholds, path dependence — then integration cannot be designed from above in the way Domain 8.0 suggests; it emerges, or fails to, under conditions the framework does not analyse. The tradition also presses CTP on scale: components written for an individual inquirer may not transfer to collective inquiry (8.6), where emergence and network structure dominate individual competence. Finally, complexity exposes a missing CTP capacity: reasoning about regimes and tipping points in the phenomena studied, and about when prediction must give way to pattern-level foresight and adaptive strategy. CTP's uncertainty component (6.9) gestures at this without the technical apparatus to do it.
 
+*Adjudication:* this reciprocal critique is adjudicated in [12.4.5.5 Adjudication: Complexity science and complex adaptive systems](adjudication-complexity-science-and-complex-adaptive-systems.html), with its register entry [CR-11.5.5](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-5-5).
+
 ## References
 
 - Holland, John H. *Hidden Order: How Adaptation Builds Complexity*. 1995.

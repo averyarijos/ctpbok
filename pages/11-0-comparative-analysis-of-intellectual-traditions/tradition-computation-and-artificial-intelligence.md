@@ -52,6 +52,8 @@ A benefits agency deploys a model to flag applications for fraud investigation. 
 
 This tradition challenges CTP from two directions at once. As capability, it asks why a meta-methodology of thinking should not itself be partly mechanized — operation selection, cross-referencing, consistency checking, and adversarial search are tasks at which systems now outperform unaided analysts, and CTP's silence about its own computational implementation looks increasingly like an unexamined humanist premise. As power, it shows that methodological pluralism is not only an intellectual stance but an infrastructural condition: if the tools of inquiry are owned by few firms, trained on unconsented data, and optimized for engagement, then the plurality CTP celebrates is being decided upstream of any analyst's choices. CTP currently theorizes neither its mechanization nor its material dependence adequately. A framework that cannot say which of its operations should be delegated to machines, under what verification, and at whose expense, is incomplete in the environment where it will actually be used.
 
+*Adjudication:* this reciprocal critique is adjudicated in [12.4.9.8 Adjudication: Computation and artificial intelligence](adjudication-computation-and-artificial-intelligence.html), with its register entry [CR-11.9.8](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-9-8).
+
 ## References
 
 - Turing, Alan M. (1936). "On Computable Numbers, with an Application to the Entscheidungsproblem."

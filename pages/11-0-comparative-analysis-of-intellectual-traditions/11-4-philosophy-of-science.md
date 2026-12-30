@@ -41,3 +41,16 @@ This field draws together the existing glossary schools: [Philosophy of science 
 | [Science and technology studies](tradition-science-and-technology-studies.html) | Laboratories, networks, practices | Co-production of facts and order | Possibility as stabilized or failed networks | Heterogeneous wholes, no pure parts |
 
 The matrix is a finding aid, not a verdict. Each cell compresses an analysis that qualifies it, and several traditions would contest their own row; that contest is recorded in the individual treatments and in the synthesis at [11.11](11-11-comparative-methodological-synthesis.html).
+
+## Adjudications in Section 12
+
+Each reciprocal critique in this field is adjudicated in [12.4 Adjudication of criticisms from intellectual traditions](12-4-adjudication-of-criticisms-from-intellectual-traditions.html), with register entries in [12.11](12-11-constitutive-revision-register-and-architectural-traceability.html):
+
+- [12.4.4.1 Adjudication: Logical positivism and logical empiricism](adjudication-logical-positivism-and-logical-empiricism.html) — adjudicates the reciprocal critique in [11.4.1 Logical positivism and logical empiricism](tradition-logical-positivism-and-logical-empiricism.html)
+- [12.4.4.2 Adjudication: Popperian falsificationism](adjudication-popperian-falsificationism.html) — adjudicates the reciprocal critique in [11.4.2 Popperian falsificationism](tradition-popperian-falsificationism.html)
+- [12.4.4.3 Adjudication: Kuhnian paradigms and scientific revolutions](adjudication-kuhnian-paradigms-and-scientific-revolutions.html) — adjudicates the reciprocal critique in [11.4.3 Kuhnian paradigms and scientific revolutions](tradition-kuhnian-paradigms-and-scientific-revolutions.html)
+- [12.4.4.4 Adjudication: Lakatosian research programmes](adjudication-lakatosian-research-programmes.html) — adjudicates the reciprocal critique in [11.4.4 Lakatosian research programmes](tradition-lakatosian-research-programmes.html)
+- [12.4.4.5 Adjudication: Feyerabendian methodological pluralism](adjudication-feyerabendian-methodological-pluralism.html) — adjudicates the reciprocal critique in [11.4.5 Feyerabendian methodological pluralism](tradition-feyerabendian-methodological-pluralism.html)
+- [12.4.4.6 Adjudication: Scientific realism and instrumentalism](adjudication-scientific-realism-and-instrumentalism.html) — adjudicates the reciprocal critique in [11.4.6 Scientific realism and instrumentalism](tradition-scientific-realism-and-instrumentalism.html)
+- [12.4.4.7 Adjudication: Feminist and standpoint philosophy of science](adjudication-feminist-and-standpoint-philosophy-of-science.html) — adjudicates the reciprocal critique in [11.4.7 Feminist and standpoint philosophy of science](tradition-feminist-and-standpoint-philosophy-of-science.html)
+- [12.4.4.8 Adjudication: Science and technology studies](adjudication-science-and-technology-studies.html) — adjudicates the reciprocal critique in [11.4.8 Science and technology studies](tradition-science-and-technology-studies.html)

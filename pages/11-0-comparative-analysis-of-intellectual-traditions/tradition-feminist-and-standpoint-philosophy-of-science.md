@@ -52,6 +52,8 @@ Consider research on chronic pain, historically studied with male subjects and m
 
 This tradition identifies CTP's deepest architectural assumption: that inquiry can be decomposed into operations selected by a subject whose own constitution is handled in one component among many. From a standpoint perspective, the selection of operations in [8.1 Selection of intellectual operations](8-1-selection-of-intellectual-operations.html#81-selection-of-intellectual-operations) is itself situated — by the inquirer's training, institutional position, and interests — and CTP provides no strong-objectivity requirement that the selecting subject be examined with the same rigor as the object. Its pluralism is a pluralism of methods, not yet a pluralism of knowers with institutional standing to contest framings. The glossary's neutral tone, the architecture's symmetry among domains, and the absence of any account of who is authorized to practice CTP all enact the unlocated subject this tradition criticizes. CTP would be strengthened, on this critique, by making standpoint audit a gating operation at constitution and appraisal, by specifying who may contest a framing and with what effect, and by treating its own authorship and position as part of its method rather than as front matter.
 
+*Adjudication:* this reciprocal critique is adjudicated in [12.4.4.7 Adjudication: Feminist and standpoint philosophy of science](adjudication-feminist-and-standpoint-philosophy-of-science.html), with its register entry [CR-11.4.7](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-4-7).
+
 ## References
 
 - Harding, Sandra. *The Science Question in Feminism*. 1986.

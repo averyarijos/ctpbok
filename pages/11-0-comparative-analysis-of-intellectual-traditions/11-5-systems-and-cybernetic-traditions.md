@@ -45,3 +45,18 @@ This field draws together the existing glossary schools: [Systems thinking, cybe
 | [Socio-technical systems theory](tradition-socio-technical-systems-theory.html) | Joint social and technical systems | Joint optimization | Possibility as redesigned work systems | Social and technical as one whole |
 
 The matrix is a finding aid, not a verdict. Each cell compresses an analysis that qualifies it, and several traditions would contest their own row; that contest is recorded in the individual treatments and in the synthesis at [11.11](11-11-comparative-methodological-synthesis.html).
+
+## Adjudications in Section 12
+
+Each reciprocal critique in this field is adjudicated in [12.4 Adjudication of criticisms from intellectual traditions](12-4-adjudication-of-criticisms-from-intellectual-traditions.html), with register entries in [12.11](12-11-constitutive-revision-register-and-architectural-traceability.html):
+
+- [12.4.5.1 Adjudication: General systems theory](adjudication-general-systems-theory.html) — adjudicates the reciprocal critique in [11.5.1 General systems theory](tradition-general-systems-theory.html)
+- [12.4.5.2 Adjudication: First-order cybernetics](adjudication-first-order-cybernetics.html) — adjudicates the reciprocal critique in [11.5.2 First-order cybernetics](tradition-first-order-cybernetics.html)
+- [12.4.5.3 Adjudication: Second-order cybernetics](adjudication-second-order-cybernetics.html) — adjudicates the reciprocal critique in [11.5.3 Second-order cybernetics](tradition-second-order-cybernetics.html)
+- [12.4.5.4 Adjudication: System dynamics](adjudication-system-dynamics.html) — adjudicates the reciprocal critique in [11.5.4 System dynamics](tradition-system-dynamics.html)
+- [12.4.5.5 Adjudication: Complexity science and complex adaptive systems](adjudication-complexity-science-and-complex-adaptive-systems.html) — adjudicates the reciprocal critique in [11.5.5 Complexity science and complex adaptive systems](tradition-complexity-science-and-complex-adaptive-systems.html)
+- [12.4.5.6 Adjudication: Soft systems methodology](adjudication-soft-systems-methodology.html) — adjudicates the reciprocal critique in [11.5.6 Soft systems methodology](tradition-soft-systems-methodology.html)
+- [12.4.5.7 Adjudication: Management cybernetics and the viable system model](adjudication-management-cybernetics-and-the-viable-system-model.html) — adjudicates the reciprocal critique in [11.5.7 Management cybernetics and the viable system model](tradition-management-cybernetics-and-the-viable-system-model.html)
+- [12.4.5.8 Adjudication: Critical systems heuristics and boundary critique](adjudication-critical-systems-heuristics-and-boundary-critique.html) — adjudicates the reciprocal critique in [11.5.8 Critical systems heuristics and boundary critique](tradition-critical-systems-heuristics-and-boundary-critique.html)
+- [12.4.5.9 Adjudication: Actor-network theory](adjudication-actor-network-theory.html) — adjudicates the reciprocal critique in [11.5.9 Actor-network theory](tradition-actor-network-theory.html)
+- [12.4.5.10 Adjudication: Socio-technical systems theory](adjudication-socio-technical-systems-theory.html) — adjudicates the reciprocal critique in [11.5.10 Socio-technical systems theory](tradition-socio-technical-systems-theory.html)
