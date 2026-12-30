@@ -1,6 +1,8 @@
 topnav:
 - title: Home
   url: /index.html
+- title: Connect via MCP
+  url: /connect-via-mcp.html
 - title: Introduction
   url: /introduction-to-the-critical-technical-pluralism-body-of-knowledge-ctpbok.html
 - title: Domains

@@ -535,3 +535,11 @@ body.home .home-post>.post-content,body.home .home-post>.post-trust,body.home .h
 .number-link:hover{color:var(--accent-strong);background:var(--accent-soft)}
 .glossary-term-heading{margin-top:1.6em}
 .post-content p.glossary-meta{margin:.15em 0}
+
+/* MCP banner — conspicuous first action on CTPBOK home */
+.mcp-banner{display:block;margin:0 0 1.6rem;padding:1.1rem 1.25rem;border:2px solid var(--accent);border-radius:14px;background:var(--accent-soft);color:var(--text);text-decoration:none}
+.mcp-banner:hover{border-color:var(--accent-strong);text-decoration:none}
+.mcp-banner .mcp-eyebrow{display:block;font:700 .7rem/1.5 var(--mono);text-transform:uppercase;letter-spacing:.09em;color:var(--accent-strong)}
+.mcp-banner .mcp-title{display:block;font-family:var(--display);font-weight:800;font-size:1.35rem;line-height:1.25;margin:.25rem 0}
+.mcp-banner .mcp-body{display:block;font-size:1rem;line-height:1.55}
+.mcp-banner .mcp-cta{display:inline-block;margin-top:.7rem;padding:.5rem 1rem;border-radius:999px;background:var(--accent);color:var(--on-accent);font-weight:700}

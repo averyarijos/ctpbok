@@ -6,15 +6,18 @@ permalink: index.html
 folder: site
 ---
 
+<a class="mcp-banner" href="connect-via-mcp.html">
+<span class="mcp-eyebrow">Start here · Model Context Protocol</span>
+<span class="mcp-title">Connect the CTPBOK to your AI tools</span>
+<span class="mcp-body">Plug this corpus into Claude Desktop, Cursor, or another MCP client and have your assistant search it, read the tradition analyses, and apply the reference to your question, citing sections by number. Two minutes, no account, no API key.</span>
+<span class="mcp-cta">Connect via MCP →</span>
+</a>
+
 The Critical Technical Pluralism Body of Knowledge (CTPBOK) is a free, open reference for thinking and analysis: a standardized methodological reference system that helps you decide how to investigate a question, assess a claim, or compare possible actions. This public **Version 3.0 web edition** builds on Reference Edition Version 2.0 — eight domains, 64 components, and 143 operations — as a set of linked articles you can read, search, and propose corrections to.
 
 **Version 3.0 is the current, authoritative edition.** This web edition and the archived Version 3.0 deposit on Zenodo — PDF, EPUB, Obsidian corpus, and validation document — carry the same Version 3.0 text, open access under CC BY 4.0 at [doi:10.5281/zenodo.25776736](https://doi.org/10.5281/zenodo.25776736) (all versions: [doi:10.5281/zenodo.25640933](https://doi.org/10.5281/zenodo.25640933)). Version 3.0 remains a living revision published for open review: scholarly lineage, conceptual boundaries, and computational semantics remain revisable, and substantive changes are versioned rather than silently edited. The prior Reference Edition Version 2.0 remains available for citation of that edition at [doi:10.5281/zenodo.25736733](https://doi.org/10.5281/zenodo.25736733).
 
 ![The eight domains contain 64 components and 143 operations.](images/figure-0-8.png)
-
-## Use it in your AI tools
-
-**[Connect via MCP](connect-via-mcp.html)** — plug the CTPBOK into Claude Desktop, Cursor, or another MCP client and have your assistant search the corpus, read the tradition analyses, and apply the reference to your question, citing sections by number. Two minutes, no account, no API key.
 
 ## Start with the inquiry you face
 
