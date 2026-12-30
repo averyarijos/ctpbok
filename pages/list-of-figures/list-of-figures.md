@@ -162,4 +162,14 @@ Select a figure title to open its discussion. Each caption explains what you can
 
 [**Figure 12.9   Criticism-to-architecture traceability, from tradition criticism to reconstituted archi…**](12-11-constitutive-revision-register-and-architectural-traceability.html#1211-constitutive-revision-register-and-architectural-traceability)
 
+[**Figure 13.1   Sequence of the reference and the feedback Section 13 is meant to close**](13-0-intellectual-positioning-historical-differentiation-and-architectural-contribution.html#130-intellectual-positioning-historical-differentiation-and-architectural-contribution)
+
+[**Figure 13.2   Inheritance map, genealogy movement I**](13-1-genealogy-i-systems-cybernetics-and-engineering.html#131-genealogy-i-systems-cybernetics-and-engineering)
+
+[**Figure 13.3   Four levels of intellectual object**](13-4-differentiation-of-intellectual-objects.html#134-differentiation-of-intellectual-objects)
+
+[**Figure 13.4   Three levels of critique and their recursion**](13-7-constitutive-revisability-and-recursive-critique.html#137-constitutive-revisability-and-recursive-critique)
+
+[**Figure 13.5   Inquiry as a functional system**](13-8-intellectual-inquiry-as-an-architectural-object.html#138-intellectual-inquiry-as-an-architectural-object)
+
 [**Figure C.1   Development of the reference edition**](appendix-c-document-history-and-editorial-notes.html#appendix-c--document-history-and-editorial-notes)	683

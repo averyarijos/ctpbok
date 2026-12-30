@@ -83,3 +83,5 @@ Some disagreements in this section are not resolvable by better method, because 
 The consequences of these comparisons for CTP's own constitution are taken up in [12.5 Cross-traditional convergence and contradiction](12-5-cross-traditional-convergence-and-contradiction.html) and adjudicated tradition by tradition in [12.4](12-4-adjudication-of-criticisms-from-intellectual-traditions.html).
 
 The [Conclusion](conclusion.html) draws the final analysis of Sections 11 and 12 together with §§1–10.
+
+*Cross-reference: the positioning synthesis this section makes possible, including the critical systems thinking, Critical Systems Practice, Total Systems Intervention, and multimethodology analyses absent here, is stated in [Section 13](13-0-intellectual-positioning-historical-differentiation-and-architectural-contribution.html), especially [§13.6](13-6-critical-systems-thinking-multimethodology-and-the-case-against-distinctiveness.html).*

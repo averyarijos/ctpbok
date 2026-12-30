@@ -62,3 +62,5 @@ A final word on tone is warranted because syntheses tend to inflate. Nothing in 
 - Popper, Karl. *Conjectures and Refutations*. 1963.
 
 The [Conclusion](conclusion.html) states the bounded verdict on the whole work on these terms.
+
+*Cross-reference: [Section 13](13-0-intellectual-positioning-historical-differentiation-and-architectural-contribution.html) positions the architecture this synthesis leaves open against its historical antecedents and states the comparative evidence that retention would have to earn; it approves and implements nothing in the §12.11 register.*
