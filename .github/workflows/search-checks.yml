@@ -2,7 +2,7 @@ name: Search validation (no deployment)
 on:
   pull_request:
     paths:
-      - 'assets/js/site.js'
+      - 'assets/js/**'
       - 'assets/css/**'
       - '_includes/topnav.html'
       - 'assets/data/**'
@@ -11,6 +11,8 @@ on:
       - 'service-worker.js'
       - '_layouts/**'
       - 'tools/search-*.test.cjs'
+      - 'tools/workspace-browser.test.cjs'
+      - '_includes/**'
       - '.github/workflows/search-checks.yml'
   workflow_dispatch:
 permissions:
@@ -49,12 +51,27 @@ jobs:
           python3 -m http.server 8765 --bind 127.0.0.1 --directory /tmp/ctpbok-search-preview &
           trap 'kill $!' EXIT
           for i in $(seq 1 20); do curl -fsS http://127.0.0.1:8765/ctpbok/search.html >/dev/null && break; sleep 1; done
-          CTPBOK_SEARCH_SCREENSHOTS=/tmp/search-screenshots node tools/search-browser.test.cjs
+          search_status=0
+          CTPBOK_SEARCH_SCREENSHOTS=/tmp/search-screenshots node tools/search-browser.test.cjs || search_status=$?
+          mkdir -p /tmp/workspace-screenshots
+          set -o pipefail
+          workspace_status=0
+          CTPBOK_UX_SCREENSHOTS=/tmp/workspace-screenshots node tools/workspace-browser.test.cjs | tee /tmp/workspace-screenshots/report.json || workspace_status=$?
+          echo "Search suite: $search_status; workspace suite: $workspace_status"
+          test "$search_status" -eq 0 && test "$workspace_status" -eq 0
       - name: Upload search UI previews
         if: always()
         uses: actions/upload-artifact@v4
         with:
           name: search-ui-previews
           path: /tmp/search-screenshots
+          if-no-files-found: ignore
+          retention-days: 7
+      - name: Upload workspace visual evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: workspace-ui-review
+          path: /tmp/workspace-screenshots
           if-no-files-found: ignore
           retention-days: 7

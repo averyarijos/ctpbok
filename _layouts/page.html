@@ -3,7 +3,13 @@ layout: default
 ---
 {% assign is_home = false %}
 {% if page.url == '/index.html' or page.url == '/' %}{% assign is_home = true %}{% endif %}
-<article class="post{% if is_home %} home-post{% elsif page.url == '/search.html' %} search-post{% endif %}" data-page-title="{{ page.title | escape }}" data-page-url="{% if is_home %}{{ '/' | absolute_url }}{% else %}{{ page.url | absolute_url }}{% endif %}">
+{% assign publication = 'web-reference' %}
+{% if page.path contains '/11-0-' or page.path contains '/12-0-' or page.url == '/network-analysis.html' or page.url == '/connect-via-mcp.html' %}
+  {% assign publication = 'web-extension' %}
+{% elsif page.path contains '/appendix-d-' %}
+  {% assign publication = 'expanded-glossary' %}
+{% endif %}
+<article data-publication="{{ publication }}" class="post{% if is_home %} home-post{% elsif page.url == '/search.html' %} search-post{% endif %}" data-page-title="{{ page.title | escape }}" data-page-url="{% if is_home %}{{ '/' | absolute_url }}{% else %}{{ page.url | absolute_url }}{% endif %}">
   {% if is_home %}
   <section class="home-hero" id="search" aria-labelledby="home-hero-title">
     <p class="home-eyebrow">Critical Technical Pluralism Body of Knowledge · v3.0</p>
@@ -34,6 +40,13 @@ layout: default
           <a class="editme" data-tooltip="Edit this page on GitHub" href="https://github.com/{{ site.github_editme_path }}{{ page.path }}">Edit me</a>
         </div>
       </div>
+      <nav class="home-reference-links" aria-label="Explore the reference">
+        <a href="#start-with-the-inquiry-you-face">Find an approach <span aria-hidden="true">↓</span></a>
+        <a href="#the-eight-domains">Browse domains <span aria-hidden="true">↓</span></a>
+        <a href="{{ '/11-0-comparative-analysis-of-intellectual-traditions.html' | relative_url }}">Intellectual traditions <span aria-hidden="true">↗</span></a>
+        <a href="{{ '/network-analysis.html' | relative_url }}">Network analysis <span aria-hidden="true">↗</span></a>
+        <a href="{{ '/connect-via-mcp.html' | relative_url }}">Connect via MCP <span aria-hidden="true">↗</span></a>
+      </nav>
       <div class="post-content">
         {{ content }}
       </div>
@@ -45,6 +58,20 @@ layout: default
       <a class="editme" data-tooltip="Edit this page on GitHub" href="https://github.com/{{ site.github_editme_path }}{{ page.path }}">Edit me</a>
     </div>
   </header>
+  {% unless page.url == '/search.html' %}
+  {% if publication == 'web-extension' %}
+    <p class="edition-notice"><strong>Web extension</strong><span>Published after the Version 3.0 deposit; cite this page directly.</span></p>
+  {% elsif publication == 'expanded-glossary' %}
+    <p class="edition-notice"><strong>Expanded web glossary</strong><span>Distinct from the archived Version 3.0 glossary; cite this page directly.</span></p>
+  {% endif %}
+  {% endunless %}
+  {% if page.url == '/network-analysis.html' %}<a class="workspace-jump" href="#network-workspace">Jump to interactive network ↓</a>{% endif %}
+  {% if page.url == '/appendix-d-cross-referenced-glossary.html' %}
+  <form class="glossary-search-form" action="{{ '/search.html' | relative_url }}" method="get" role="search" aria-label="Glossary search">
+    <label for="glossary-query">Find a concept</label>
+    <div><input id="glossary-query" type="search" name="q" placeholder="Search glossary terms…" maxlength="300" required><input type="hidden" name="type" value="Glossary"><button type="submit">Search glossary</button></div>
+  </form>
+  {% endif %}
   <div class="post-content">
     {{ content }}
   </div>
@@ -54,7 +81,7 @@ layout: default
   {% assign report_title = 'Error report: ' | append: page.title | url_encode %}
   {% assign report_body = 'Page: ' | append: page.title | append: ' (' | append: page_abs_url | append: '). What is wrong, and what should it say instead?' | url_encode %}
   <footer class="post-trust">
-    <p>CTPBOK Version 3.0 · <a href="https://doi.org/10.5281/zenodo.25776736">doi:10.5281/zenodo.25776736</a>
+    <p>CTPBOK web reference · <a href="https://doi.org/10.5281/zenodo.25776736">Version 3.0 deposit</a>{% if publication != 'web-reference' %} (related edition, not this web extension){% endif %}
     · <a class="report-error" href="https://github.com/averyarijos/ctpbok/issues/new?title={{ report_title }}&amp;body={{ report_body }}">Report an error</a></p>
   </footer>
   {% endunless %}

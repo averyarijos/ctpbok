@@ -4,8 +4,25 @@
     <a class="brand" href="{{ '/' | relative_url }}#search">CTPBOK <span class="version">v3.0</span></a>
     <nav class="topnav-links" aria-label="Primary navigation">
       {% for item in site.data.topnav.topnav %}
-      <a href="{% if item.url == '/index.html' %}{{ '/' | relative_url }}#search{% else %}{{ item.url | relative_url }}{% endif %}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title }}</a>
+      {% if item.title == 'Domains' or item.title == 'Tools and techniques' or item.title == 'Glossary' %}
+      <a class="nav-primary-link" href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title }}</a>
+      {% endif %}
       {% endfor %}
+      <details class="nav-explore" id="nav-explore">
+        <summary>Explore <span aria-hidden="true">⌄</span></summary>
+        <div class="nav-explore-panel">
+          {% for item in site.data.topnav.topnav %}
+          {% unless item.title == 'Home' %}
+          <a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title }}</a>
+          {% endunless %}
+          {% endfor %}
+          <a href="{{ '/11-0-comparative-analysis-of-intellectual-traditions.html' | relative_url }}">Intellectual traditions</a>
+          <a href="{{ '/12-0-constitutive-reconfiguration-and-meta-methodological-adjudication.html' | relative_url }}">Constitutive reconfiguration</a>
+          <a href="{{ '/computational-reference.html' | relative_url }}">Computational reference</a>
+          <a href="{{ '/install-ctpbok.html' | relative_url }}">Install &amp; offline use</a>
+          <a href="https://doi.org/10.5281/zenodo.25776736">Authoritative deposit ↗</a>
+        </div>
+      </details>
     </nav>
     <form class="search-form" action="{{ '/search.html' | relative_url }}" method="get" role="search">
       <span class="search-icon" aria-hidden="true"></span><input type="search" name="q" id="search-input" placeholder="Search the CTPBOK" maxlength="300" aria-label="Search the CTPBOK">
