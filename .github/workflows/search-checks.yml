@@ -1,0 +1,50 @@
+name: Search validation (no deployment)
+on:
+  pull_request:
+    paths:
+      - 'assets/js/site.js'
+      - 'assets/data/**'
+      - 'pages/**'
+      - 'search.json'
+      - 'service-worker.js'
+      - '_layouts/**'
+      - 'tools/search-*.test.cjs'
+      - '.github/workflows/search-checks.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: "3.3"
+          bundler-cache: true
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Decode images and build production corpus
+        run: |
+          python3 tools/decode_images.py
+          bundle exec jekyll build --baseurl /ctpbok
+        env:
+          JEKYLL_ENV: production
+      - name: Run relevance and target integrity tests
+        run: |
+          node --check assets/js/site.js
+          node tools/search-relevance.test.cjs _site
+      - name: Install development-only browser test tools
+        run: |
+          npm install --no-save --no-package-lock playwright@1.56.1 axe-core@4.10.3
+          npx playwright install --with-deps chromium
+      - name: Serve built site and test browser behavior
+        run: |
+          mkdir -p /tmp/ctpbok-search-preview
+          ln -s "$PWD/_site" /tmp/ctpbok-search-preview/ctpbok
+          python3 -m http.server 8765 --bind 127.0.0.1 --directory /tmp/ctpbok-search-preview &
+          trap 'kill $!' EXIT
+          for i in $(seq 1 20); do curl -fsS http://127.0.0.1:8765/ctpbok/search.html >/dev/null && break; sleep 1; done
+          node tools/search-browser.test.cjs

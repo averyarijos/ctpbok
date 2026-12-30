@@ -122,55 +122,174 @@
   var headerInput=document.getElementById('search-input');
   var heroInput=document.getElementById('hero-search-input');
   var indexPromise=null;
+  if(typeof window.addEventListener==='function')window.addEventListener('online',function(){indexPromise=null;});
   function loadSearchIndex(){
     if(indexPromise) return indexPromise;
-    var articleIndex=window.CTPBOK_SEARCH_INDEX?Promise.resolve(window.CTPBOK_SEARCH_INDEX):fetch('search.json?v=3.1.13').then(function(r){if(!r.ok)throw Error('index');return r.json();});
-    var operationIndex=fetch('assets/data/operation-search.json?v=3.1.13').then(function(r){if(!r.ok)throw Error('operation index');return r.json();});
-    var glossaryIndex=fetch('assets/data/glossary.json?v=3.1.13').then(function(r){if(!r.ok)throw Error('glossary index');return r.json();}).then(function(entries){
-      return entries.map(function(e){return {title:e.term,content:e.definition+' '+(e.distinction||'')+' '+((e.schools||[]).map(function(x){return x.name||x;}).join(' ')),url:e.url,kind:'glossary'};});
+    var articleIndex=window.CTPBOK_SEARCH_INDEX?Promise.resolve(window.CTPBOK_SEARCH_INDEX):fetch('search.json?v=3.1.14').then(function(r){if(!r.ok)throw Error('index');return r.json();});
+    var operationIndex=fetch('assets/data/operation-search.json?v=3.1.14').then(function(r){if(!r.ok)throw Error('operation index');return r.json();});
+    var glossaryIndex=fetch('assets/data/glossary.json?v=3.1.14').then(function(r){if(!r.ok)throw Error('glossary index');return r.json();}).then(function(entries){
+      return entries.map(function(e){return {title:e.term,content:e.definition+' '+(e.distinction||'')+' '+((e.schools||[]).map(function(x){return x.name||x;}).join(' ')),url:e.url,kind:'glossary',aliases:e.aliases,related:e.related,sections:e.sections,operations:e.operations};});
     });
-    var schoolIndex=fetch('assets/data/schools.json?v=3.1.13').then(function(r){if(!r.ok)throw Error('school index');return r.json();}).then(function(entries){
+    var schoolIndex=fetch('assets/data/schools.json?v=3.1.14').then(function(r){if(!r.ok)throw Error('school index');return r.json();}).then(function(entries){
       return entries.map(function(e){return {title:e.name,content:e.summary+' '+e.asks,url:e.url,kind:'school'};});
     });
     indexPromise=Promise.allSettled([articleIndex,operationIndex,glossaryIndex,schoolIndex]).then(function(results){
-      var all=results.filter(function(r){return r.status==='fulfilled';}).flatMap(function(r){return r.value;});
-      return {entries:all,partial:results.some(function(r){return r.status==='rejected';})};
+      var all=results.filter(function(r){return r.status==='fulfilled' && Array.isArray(r.value);}).flatMap(function(r){return r.value;})
+        .filter(function(p){return p && typeof p.title==='string' && typeof p.url==='string' && safeUrl(p.url);});
+      var partial=results.some(function(r){return r.status==='rejected' || !Array.isArray(r.value);});
+      return prepareSearchAsync(all).then(function(){return {entries:all,partial:partial};});
     });
     return indexPromise;
   }
-  function scoreEntry(p,terms,normalized){
-    var title=(p.title||'').toLowerCase(), content=(p.content||'').toLowerCase(), id=p.id||'';
-    var hay=title+' '+content;
-    if(!terms.every(function(term){return hay.indexOf(term)>-1;})) return null;
-    return (id===normalized?1000:0)+(title===normalized?100:0)+(title.indexOf(normalized)>-1?20:0)+terms.filter(function(t){return title.indexOf(t)>-1;}).length*4+(p.kind==='operation'?2:0);
+  // BEGIN SEARCH ENGINE (pure functions; exercised by tools/search-relevance.test.cjs)
+  // All weights and intent cues are local, inspectable configuration, not corpus claims.
+  var SEARCH_WEIGHTS={id:10000, exactTitle:360, titlePhrase:110, titlePrefix:35,
+    titleTerm:20, aliasTerm:17, bodyTerm:4, fuzzyTerm:12, coverage:24, intent:84};
+  var SEARCH_STOP=new Set('a an the how do does did i we you can could should would what which is are was were be been to of for in on with and or my our this that it its me about as by'.split(' '));
+  // Cues map only to existing section identifiers. These are retrieval hints,
+  // not recommendations, equivalences or interpretations added to the corpus.
+  var SEARCH_INTENTS=[
+    [/\b(?:compet(?:ing|e)|rival|alternative) (?:claims?|explanations?|hypotheses)\b/,['6.8','3.6.2']],
+    [/\b(?:hidden|implicit|unstated|unjustified) (?:assumptions?|premises?)\b/,['4.1']],
+    [/\b(?:why|caus\w+|diagnos\w+)\b.*\b(?:fail\w*|broke|breakdown)\b/,['4.3','3.6']],
+    [/\b(?:alternative|other|possible) (?:architectures?|designs?|configurations?)\b/,['5.5','5.1']],
+    [/\b(?:analy[sz]\w*|map\w*|identify)\b.*\bdependenc\w*\b/,['3.5.1','4.4']],
+    [/\b(?:feasible|feasibility|viable|viability)\b/,['6.5','5.6']],
+    [/\b(?:critique|test|evaluate|revise|revising)\b.*\b(?:my own|our own|methodolog\w*|analytical framework)\b/,['8.5','8.9']]
+  ];
+  var searchCache=new WeakMap();
+  function normalizeSearch(value){
+    return String(value||'').normalize('NFKD').replace(/[\u0300-\u036f]/g,'')
+      .toLowerCase().replace(/[^\p{L}\p{N}]+/gu,' ').trim();
+  }
+  function searchStem(word){
+    if(word.length>4 && /ies$/.test(word)) return word.slice(0,-3)+'y';
+    if(word.length>3 && /s$/.test(word) && !/(ss|us|is)$/.test(word)) return word.slice(0,-1);
+    return word;
+  }
+  function searchWords(value){
+    return normalizeSearch(value).split(' ').filter(Boolean).map(searchStem);
+  }
+  function queryWords(query){
+    var words=searchWords(query), useful=words.filter(function(w){return !SEARCH_STOP.has(w);});
+    return Array.from(new Set(useful.length?useful:words)).slice(0,24);
+  }
+  function searchId(p){
+    return String(p.id||((p.title||'').match(/^\s*§?\s*(\d+(?:\.\d+){1,3})(?![\d.])/)||[])[1]||'');
+  }
+  function createSearchPreparation(index){
+    var vocabulary=new Set(),rows=[],pos=0;
+    function next(){
+      var p=index[pos++];
+      if(!p || typeof p.title!=='string' || typeof p.url!=='string')return;
+      var title=normalizeSearch(p.title),titleWords=searchWords(p.title);
+      var aliases=(Array.isArray(p.aliases)?p.aliases:[]).filter(function(x){return typeof x==='string';});
+      var aliasWords=searchWords(aliases.join(' ')),id=searchId(p);
+      titleWords.concat(aliasWords).forEach(function(w){vocabulary.add(w);});
+      rows.push({p:p,title:title,titleTokens:titleWords,titleWords:new Set(titleWords),aliasWords:new Set(aliasWords),
+        plainTitle:id?normalizeSearch(p.title.replace(/^\s*§?\s*\d+(?:\.\d+){1,3}\s*/,'')):title,
+        aliases:aliases.map(normalizeSearch),body:' '+searchWords(p.content).join(' ')+' ',id:id});
+    }
+    return {
+      done:function(){return pos>=index.length;},
+      next:next,
+      finish:function(){
+        var cached={rows:rows,vocabulary:Array.from(vocabulary),vocabularySet:vocabulary};
+        searchCache.set(index,cached);return cached;
+      }
+    };
+  }
+  function prepareSearch(index){
+    var cached=searchCache.get(index);if(cached)return cached;
+    var preparation=createSearchPreparation(index);
+    while(!preparation.done())preparation.next();
+    return preparation.finish();
+  }
+  // Yield between cold-index batches so the existing loading state paints
+  // and user input/navigation remains responsive. Once prepared, all shared
+  // search surfaces reuse the same normalized records.
+  function prepareSearchAsync(index){
+    if(searchCache.has(index))return Promise.resolve();
+    var prep=createSearchPreparation(index);
+    return new Promise(function(resolve){
+      function batch(){
+        var deadline=Date.now()+8;
+        do{if(!prep.done())prep.next();}while(!prep.done()&&Date.now()<deadline);
+        if(prep.done()){prep.finish();resolve();}
+        else setTimeout(batch,0);
+      }
+      setTimeout(batch,0);
+    });
+  }
+  // One substitution, insertion, deletion or adjacent transposition.
+  function oneEdit(a,b){
+    if(a===b || Math.abs(a.length-b.length)>1) return false;
+    if(a.length===b.length){
+      var dif=[]; for(var i=0;i<a.length;i++) if(a[i]!==b[i]) dif.push(i);
+      return dif.length===1 || (dif.length===2 && dif[1]===dif[0]+1 &&
+        a[dif[0]]===b[dif[1]] && a[dif[1]]===b[dif[0]]);
+    }
+    if(a.length>b.length){var t=a;a=b;b=t;}
+    var j=0;while(j<a.length && a[j]===b[j])j++;
+    return a.slice(j)===b.slice(j+1);
   }
   function rankEntries(index,query){
-    var terms=query.toLowerCase().split(/\s+/).filter(Boolean);
-    var normalized=query.trim().toLowerCase();
-    return index.map(function(p){
-      var score=scoreEntry(p,terms,normalized);
-      return score===null?null:{p:p,score:score};
-    }).filter(Boolean).sort(function(a,b){return b.score-a.score;});
-  }
-  // Suggestion ranking: same base score, plus exact/prefix operation-number
-  // boosts so "5.6" and "5.6.1" surface their operations first.
-  function rankSuggestions(index,query,limit){
-    var terms=query.toLowerCase().split(/\s+/).filter(Boolean);
-    var normalized=query.trim().toLowerCase();
-    var byUrl={};
-    index.forEach(function(p){
-      var score=scoreEntry(p,terms,normalized);
-      if(score===null) return;
-      var title=(p.title||'').toLowerCase(), id=p.id||'';
-      if(id && id.indexOf(normalized)===0) score+=300;
-      if(title.indexOf(normalized)===0) score+=40;
-      var prev=byUrl[p.url];
-      if(!prev || score>prev.score) byUrl[p.url]={p:p,score:score};
+    query=String(query||'').trim().slice(0,300);
+    var normalized=normalizeSearch(query), terms=queryWords(query), W=SEARCH_WEIGHTS;
+    if(!terms.length) return [];
+    var prepared=prepareSearch(index), identifier=query.replace(/^§\s*/,'').trim();
+    var numeric=/^\d+(?:\.\d+){1,3}\.?$/.test(identifier);
+    if(numeric) identifier=identifier.replace(/\.$/,'');
+    var hints=[];
+    SEARCH_INTENTS.forEach(function(rule){if(rule[0].test(normalized)) hints=hints.concat(rule[1]);});
+    var fuzzy=new Map();
+    if(terms.length<=3) terms.forEach(function(term){
+      if(term.length>=5 && !prepared.vocabularySet.has(term)){
+        fuzzy.set(term,prepared.vocabulary.filter(function(w){return w.length>=4 && oneEdit(term,w);}).slice(0,30));
+      }
     });
-    return Object.keys(byUrl).map(function(k){return byUrl[k];})
-      .sort(function(a,b){return b.score-a.score || (a.p.title||'').length-(b.p.title||'').length;})
-      .slice(0,limit);
+    var best=new Map();
+    prepared.rows.forEach(function(row){
+      var p=row.p, score=0, matched=0, strong=0;
+      if(numeric){
+        if(row.id===identifier) score=W.id;
+        else if(row.id.indexOf(identifier+'.')===0) score=W.id/10;
+        else return;
+      }else{
+        var exact=row.title===normalized || row.plainTitle===normalized || row.aliases.indexOf(normalized)!==-1;
+        if(exact)score+=W.exactTitle;
+        if(row.title.indexOf(normalized)!==-1)score+=W.titlePhrase;
+        if(row.title.indexOf(normalized)===0)score+=W.titlePrefix;
+        terms.forEach(function(t){
+          if(row.titleWords.has(t)){score+=W.titleTerm;matched++;strong++;}
+          else if(row.aliasWords.has(t)){score+=W.aliasTerm;matched++;strong++;}
+          else if(row.body.indexOf(' '+t+' ')!==-1){score+=W.bodyTerm;matched++;}
+          else if(t.length>=3 && row.titleTokens.some(function(w){return w.indexOf(t)===0;})){
+            score+=W.fuzzyTerm;matched++;strong++;
+          }else if(fuzzy.has(t) && fuzzy.get(t).some(function(w){return row.titleWords.has(w)||row.aliasWords.has(w);})){
+            score+=W.fuzzyTerm;matched++;strong++;
+          }
+        });
+        var hinted=hints.some(function(id){return row.id===id || row.id.indexOf(id+'.')===0;});
+        if(!exact && !hinted && matched<Math.ceil(terms.length*0.6)) return;
+        if(!matched && !exact && !hinted) return;
+        score+=W.coverage*matched/terms.length;
+        if(hinted)score+=W.intent;
+        if(strong)score+=3*strong;
+        if(p.kind==='operation' && (strong||hinted))score+=3;
+      }
+      var previous=best.get(p.url);
+      if(!previous || score>previous.score)best.set(p.url,{p:p,score:score});
+    });
+    return Array.from(best.values()).sort(function(a,b){
+      return b.score-a.score || a.p.title.length-b.p.title.length ||
+        (a.p.url<b.p.url?-1:a.p.url>b.p.url?1:0);
+    });
   }
+  function rankSuggestions(index,query,limit){
+    return rankEntries(index,query).slice(0,limit);
+  }
+  // END SEARCH ENGINE
   function safeUrl(url){
     try {
       var u=new URL(url,location.href);
@@ -181,6 +300,13 @@
     if(p.kind==='operation') return 'Operation '+(p.id||'');
     if(p.kind==='school') return 'School of thought';
     if(p.kind==='glossary' || (p.url||'').indexOf('appendix-d')===0) return 'Glossary';
+    var id=searchId(p);
+    if(/^[1-8]\.0$/.test(id)) return 'Domain '+id;
+    if(/^[1-8]\.\d+$/.test(id)) return 'Component '+id;
+    if(/^11\./.test(id)) return 'Comparative analysis';
+    if(/^12\./.test(id)) return 'Adjudication / reconfiguration';
+    if(/^10\./.test(id)) return 'Tools and techniques';
+    if(/^9\./.test(id)) return 'Applied synthesis';
     return 'Article';
   }
   // Highlights every case-insensitive substring occurrence (so "manage"
@@ -222,9 +348,19 @@
       .replace(/(\d)([A-Za-z]{2})/g,'$1 $2')
       .replace(/\s+/g,' ').trim();
     if(!content) return '';
-    var lower=content.toLowerCase(), i=-1;
-    terms.forEach(function(term){var j=lower.indexOf(term); if(j>-1 && (i===-1||j<i)) i=j;});
-    if(i===-1) i=0;
+    var lower=content.toLowerCase(), i=0, best=-1, candidates=[];
+    terms.slice(0,24).forEach(function(term){
+      if(!term)return;
+      for(var pos=0,count=0;count<8;count++){
+        var j=lower.indexOf(term,pos);if(j<0)break;
+        candidates.push(j);pos=j+term.length;
+      }
+    });
+    candidates.forEach(function(j){
+      var windowText=lower.slice(Math.max(0,j-(before||50)),j+(after||110));
+      var score=terms.reduce(function(n,t){return n+(windowText.indexOf(t)!==-1?1:0);},0);
+      if(score>best || (score===best && j<i)){best=score;i=j;}
+    });
     var start=Math.max(0,i-(before||50)), end=Math.min(content.length,i+(after||110));
     if(start>0){
       var firstSpace=content.indexOf(' ',start);
@@ -350,8 +486,8 @@
       // autofocus focus event let ensureIndex()'s completion render()
       // pop the shortcuts panel open intermittently.
       if(input.dataset && input.dataset.suppressFocusSuggestions==='true') return;
-      var query=input.value.trim();
-      var terms=query.toLowerCase().split(/\s+/).filter(Boolean);
+      var query=input.value.trim().slice(0,300);
+      var terms=/^\s*§?\s*\d+(?:\.\d+)+\s*$/.test(query)?[query.replace(/^\s*§\s*/, '').trim()]:queryWords(query);
       scrollRegion.replaceChildren();
       Array.from(list.children).forEach(function(el){if(el!==scrollRegion) el.remove();});
       items=[]; optionEls=[]; activeIndex=-1;
@@ -390,7 +526,7 @@
       setOpen(true);
     }
     function ensureIndex(){
-      if(loadState!=='idle') return;
+      if(loadState!=='idle' && !(loadState==='failed' && !indexPromise) && !(loadState.partial && navigator.onLine && !indexPromise)) return;
       loadState='loading';
       var seq=++requestSeq;
       loadSearchIndex().then(function(result){
@@ -577,28 +713,72 @@
 
   if(box){
     if(realDOM) box.setAttribute('aria-live','polite');
-    var q=new URLSearchParams(location.search).get('q')||'';
+    var q=(new URLSearchParams(location.search).get('q')||'').slice(0,300);
     if(pageInput) pageInput.value=q;
     if(headerInput){headerInput.value=q;headerInput.closest('form').classList.toggle('has-query',!!q);}
     var run=function(index){
-      var terms=q.toLowerCase().split(/\s+/).filter(Boolean);
+      var terms=/^\s*§?\s*\d+(?:\.\d+)+\s*$/.test(q)?[q.replace(/^\s*§\s*/, '').trim()]:queryWords(q);
       box.replaceChildren();
       function message(content){var e=document.createElement('p'); e.textContent=content; box.appendChild(e);}
       if(!terms.length){message('Type an operation number, concept, or keyword above.');return;}
       var hits=rankEntries(index,q);
       if(!hits.length){message('No results for '+q+'.');return;}
-      message('Showing '+Math.min(50,hits.length)+' of '+hits.length+' results.');
-      var ul=document.createElement('ul');
-      hits.slice(0,50).forEach(function(h){
-        var p=h.p, li=document.createElement('li'), a=document.createElement('a'), small=document.createElement('small');
-        var url=safeUrl(p.url);
-        if(!url) return;
-        a.href=url; appendHighlighted(a,p.title||'',terms);
-        if(p.kind==='operation') small.appendChild(document.createTextNode('Operation · '));
-        appendHighlighted(small,snippetFor(p,terms,70,170),terms);
-        li.append(a,document.createElement('br'),small);ul.appendChild(li);
-      });box.appendChild(ul);
+      function category(p){
+        var label=kindLabel(p);
+        if(label.indexOf('Operation ')===0)return 'Operations';
+        if(label.indexOf('Domain ')===0)return 'Domains';
+        if(label.indexOf('Component ')===0)return 'Components';
+        if(label==='Glossary')return 'Glossary';
+        if(label==='School of thought')return 'Schools of thought';
+        if(label==='Comparative analysis')return 'Comparative analyses';
+        if(label==='Adjudication / reconfiguration')return 'Adjudications / reconfiguration';
+        return label;
+      }
+      var controls=document.createElement('div'),label=document.createElement('label'),filter=document.createElement('select');
+      filter.id='search-result-type';label.htmlFor=filter.id;label.textContent='Result type: ';
+      var counts=new Map();hits.forEach(function(h){var k=category(h.p);counts.set(k,(counts.get(k)||0)+1);});
+      function choice(value,name){var opt=document.createElement('option');opt.value=value;opt.textContent=name;filter.appendChild(opt);}
+      choice('all','All results ('+hits.length+')');
+      Array.from(counts.keys()).sort().forEach(function(k){choice(k,k+' ('+counts.get(k)+')');});
+      controls.append(label,filter);box.appendChild(controls);
+      var summary=document.createElement('p');summary.setAttribute('role','status');box.appendChild(summary);
+      var ul=document.createElement('ul');box.appendChild(ul);
+      var more=document.createElement('button');more.type='button';more.textContent='Show more results';box.appendChild(more);
+      var limit=50;
+      function renderResults(){
+        var filtered=hits.filter(function(h){return filter.value==='all'||category(h.p)===filter.value;});
+        ul.replaceChildren();
+        summary.textContent='Showing '+Math.min(limit,filtered.length)+' of '+filtered.length+' results.';
+        filtered.slice(0,limit).forEach(function(h){
+          var p=h.p, li=document.createElement('li'), a=document.createElement('a'), small=document.createElement('small');
+          var url=safeUrl(p.url);if(!url)return;
+          a.href=url;appendHighlighted(a,p.title||'',terms);
+          small.appendChild(document.createTextNode(kindLabel(p)+' · '));
+          appendHighlighted(small,snippetFor(p,terms,70,170),terms);
+          li.append(a,document.createElement('br'),small);
+          // Only explicit links in glossary records; never inferred associations.
+          var relationships=[].concat(p.related||[],p.sections||[],p.operations||[]);
+          var related=relationships.filter(function(r){return r && (r.term||r.title) && safeUrl(r.url);});
+          if(related.length){
+            var details=document.createElement('details'),heading=document.createElement('summary');
+            heading.textContent='Related reference entries';details.appendChild(heading);
+            var links=document.createElement('ul'),seen=new Set();
+            related.forEach(function(r){
+              var u=safeUrl(r.url);if(seen.has(u)||seen.size>=8)return;seen.add(u);
+              var item=document.createElement('li'),link=document.createElement('a');
+              link.href=u;link.textContent=r.term||r.title;item.appendChild(link);links.appendChild(item);
+            });
+            details.appendChild(links);li.appendChild(details);
+          }
+          ul.appendChild(li);
+        });
+        more.hidden=filtered.length<=limit;
+      }
+      filter.addEventListener('change',function(){limit=50;renderResults();});
+      more.addEventListener('click',function(){limit+=50;renderResults();});
+      renderResults();
     };
+    box.textContent='Searching the reference…';
     loadSearchIndex().then(function(result){
       if(!result.entries.length){box.textContent=navigator.onLine?'Search index unavailable.':'Search index is not on this device yet. Connect once and search, or download the corpus from the Install & offline guide, and search will work offline.';return;}
       run(result.entries);
@@ -1105,12 +1285,12 @@
   var preview=null, previewTimer=null, hideTimer=null, previewFor=null, indexByKey=null;
   function ensureIndexMap(){
     if(indexByKey || !search) return Promise.resolve(indexByKey);
-    var glossary=fetch('assets/data/glossary.json?v=3.1.13').then(function(r){
+    var glossary=fetch('assets/data/glossary.json?v=3.1.14').then(function(r){
       if(!r.ok) throw Error('glossary');
       return r.json();
     }).then(function(entries){
       return entries.map(function(e){
-        return {title:e.term,content:e.definition,url:e.url,kind:'glossary'};
+        return {title:e.term,content:e.definition,url:e.url,kind:'glossary',aliases:e.aliases,related:e.related,sections:e.sections,operations:e.operations};
       });
     });
     return Promise.allSettled([search.load(),glossary]).then(function(results){
@@ -1361,7 +1541,7 @@
     var actionHits=ACTIONS.filter(function(a){
       return a.title.toLowerCase().indexOf(query.toLowerCase())>-1;
     });
-    var terms=query.toLowerCase().split(/\s+/).filter(Boolean);
+    var terms=queryWords(query);
     if(!search){ addSection('Actions',actionHits,terms); return; }
     var loading=document.createElement('div');
     loading.className='palette-note is-loading'; loading.textContent='Searching…';
@@ -1724,8 +1904,8 @@
   }
   if(isArticle || isGlossaryPage){
     Promise.allSettled([
-      fetch('assets/data/sections.json?v=3.1.13').then(function(r){return r.ok?r.json():[];}),
-      fetch('assets/data/operation-search.json?v=3.1.13').then(function(r){return r.ok?r.json():[];})
+      fetch('assets/data/sections.json?v=3.1.14').then(function(r){return r.ok?r.json():[];}),
+      fetch('assets/data/operation-search.json?v=3.1.14').then(function(r){return r.ok?r.json():[];})
     ]).then(function(results){
       var sections=results[0].status==='fulfilled'?results[0].value:[];
       var operations=results[1].status==='fulfilled'?results[1].value:[];
@@ -1733,7 +1913,7 @@
     }).catch(function(){ /* cross-links are an enhancement */ });
   }
   if(isArticle){
-    fetch('assets/data/glossary.json?v=3.1.13').then(function(r){
+    fetch('assets/data/glossary.json?v=3.1.14').then(function(r){
       if(!r.ok) throw Error('glossary');
       return r.json();
     }).then(function(entries){
