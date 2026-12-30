@@ -29,7 +29,7 @@
 
 /* Bump on every release that changes the shell (HTML/CSS/JS/icons).
  * Keep in step with the ?v= asset query in _layouts/default.html. */
-var VERSION = '3.1.4';
+var VERSION = '3.1.5';
 var SHELL_CACHE = 'ctpbok-shell-v' + VERSION;
 var PAGES_CACHE = 'ctpbok-pages-v1';
 var ASSETS_CACHE = 'ctpbok-assets-v1';
@@ -58,6 +58,7 @@ var SHELL_URLS = [
   'assets/css/style.css?v=' + VERSION,
   'assets/js/site.js?v=' + VERSION,
   'assets/js/pwa.js?v=' + VERSION,
+  'assets/js/network.js?v=' + VERSION,
   'assets/fonts/inter-latin.woff2',
   'assets/fonts/inter-latin-ext.woff2',
   'assets/fonts/space-grotesk-latin.woff2',

@@ -8,7 +8,7 @@ folder: appendix-d-cross-referenced-glossary
 
 ## R      Glossary index
 
-56 terms. No knowledge is assumed: each entry defines the term in plain language, links to the sections that use it, to related terms, and to its school of thought. [All letters](appendix-d-cross-referenced-glossary.html) · [By school of thought](glossary-schools.html)
+58 terms. No knowledge is assumed: each entry defines the term in plain language, links to the sections that use it, to related terms, and to its school of thought. [All letters](appendix-d-cross-referenced-glossary.html) · [By school of thought](glossary-schools.html)
 
 ### Random sample
 {: #glossary-random-sample .glossary-term-heading}
@@ -253,6 +253,23 @@ A reason to believe a conclusion is false. A dated receipt can rebut a claim tha
 {: .glossary-meta}
 
 **Schools of thought:** [Logic and argumentation](school-logic-and-argumentation.html) · [Philosophy and epistemology](school-philosophy-and-epistemology.html)
+{: .glossary-meta}
+
+### Reciprocal critique
+{: #glossary-reciprocal-critique .glossary-term-heading}
+
+Reciprocal critique is two-way criticism: a framework examines other intellectual traditions, and those traditions are then used to examine the framework itself, with neither side occupying a position beyond criticism.
+
+*Criticism that runs in both directions, not only outward.*
+{: .glossary-distinction}
+
+**Used in:** [§11.0 Comparative Analysis of Intellectual Traditions](11-0-comparative-analysis-of-intellectual-traditions.html#110-comparative-analysis-of-intellectual-traditions) · [§12.4 Adjudication of criticisms from intellectual traditions](12-4-adjudication-of-criticisms-from-intellectual-traditions.html#124-adjudication-of-criticisms-from-intellectual-traditions)
+{: .glossary-meta}
+
+**Related terms:** [Critique](c-glossary-index.html#glossary-critique) · [Meta-methodological adjudication](m-glossary-index.html#glossary-meta-methodological-adjudication) · [Reflexivity](r-glossary-index.html#glossary-reflexivity) · [Pluralism](p-glossary-index.html#glossary-pluralism)
+{: .glossary-meta}
+
+**Schools of thought:** [Critical Technical Pluralism](school-critical-technical-pluralism.html) · [Philosophy and epistemology](school-philosophy-and-epistemology.html)
 {: .glossary-meta}
 
 ### Reciprocity
@@ -820,6 +837,23 @@ Responsibility is answerability for actions, omissions, roles, or outcomes, incl
 {: .glossary-meta}
 
 **Schools of thought:** [Ethics and political philosophy](school-ethics-and-political-philosophy.html) · [Social theory, institutions and power](school-social-theory-institutions-and-power.html) · [Management, operations and organizations](school-management-operations-and-organizations.html)
+{: .glossary-meta}
+
+### Retention, revision, supersession
+{: #glossary-retention-revision-supersession .glossary-term-heading}
+
+Retention, revision, and supersession are the three outcomes of constitutive adjudication: the existing form is kept, the form is modified, or an alternative form replaces it. Naming all three in advance prevents inquiry from presupposing that the present architecture must survive.
+
+*Keep, modify, or replace — decided by adjudication, not assumed beforehand.*
+{: .glossary-distinction}
+
+**Used in:** [§12.0 Constitutive Reconfiguration and Meta-Methodological Adjudication](12-0-constitutive-reconfiguration-and-meta-methodological-adjudication.html#120-constitutive-reconfiguration-and-meta-methodological-adjudication) · [§12.9 Constitutive revision and architectural transformation](12-9-constitutive-revision-and-architectural-transformation.html#129-constitutive-revision-and-architectural-transformation)
+{: .glossary-meta}
+
+**Related terms:** [Supersession](s-glossary-index.html#glossary-supersession) · [Revision](r-glossary-index.html#glossary-revision) · [Constitutive reconfiguration](c-glossary-index.html#glossary-constitutive-reconfiguration) · [Closure](c-glossary-index.html#glossary-closure)
+{: .glossary-meta}
+
+**Schools of thought:** [Critical Technical Pluralism](school-critical-technical-pluralism.html)
 {: .glossary-meta}
 
 ### Reverse causation

@@ -8,7 +8,7 @@ folder: appendix-d-cross-referenced-glossary
 
 ## C      Glossary index
 
-96 terms. No knowledge is assumed: each entry defines the term in plain language, links to the sections that use it, to related terms, and to its school of thought. [All letters](appendix-d-cross-referenced-glossary.html) · [By school of thought](glossary-schools.html)
+99 terms. No knowledge is assumed: each entry defines the term in plain language, links to the sections that use it, to related terms, and to its school of thought. [All letters](appendix-d-cross-referenced-glossary.html) · [By school of thought](glossary-schools.html)
 
 ### Calibration
 {: #glossary-calibration .glossary-term-heading}
@@ -1259,6 +1259,57 @@ The analytical distinction between a relatively constituted totality and its dif
 {: .glossary-meta}
 
 **Schools of thought:** [Critical Technical Pluralism](school-critical-technical-pluralism.html) · [Philosophy and epistemology](school-philosophy-and-epistemology.html) · [Systems thinking, cybernetics and complexity](school-systems-thinking-cybernetics-and-complexity.html)
+{: .glossary-meta}
+
+### Constitutive parameter
+{: #glossary-constitutive-parameter .glossary-term-heading}
+
+A constitutive parameter is one of the settings through which a methodology is constituted: a foundational commitment, an architectural choice, an operational rule, an evaluative standard, a normative stance, or a governance arrangement that could, in principle, be configured otherwise.
+
+*A parameter that helps make the methodology what it is, not merely a setting varied inside it.*
+{: .glossary-distinction}
+
+**Used in:** [§12.6 Constitutive parameter analysis](12-6-constitutive-parameter-analysis.html#126-constitutive-parameter-analysis) · [§12.0 Constitutive Reconfiguration and Meta-Methodological Adjudication](12-0-constitutive-reconfiguration-and-meta-methodological-adjudication.html#120-constitutive-reconfiguration-and-meta-methodological-adjudication)
+{: .glossary-meta}
+
+**Related terms:** [Parameter](p-glossary-index.html#glossary-parameter) · [Configuration](c-glossary-index.html#glossary-configuration) · [Constitutive critique](c-glossary-index.html#glossary-constitutive-critique) · [Methodology](m-glossary-index.html#glossary-methodology)
+{: .glossary-meta}
+
+**Schools of thought:** [Critical Technical Pluralism](school-critical-technical-pluralism.html)
+{: .glossary-meta}
+
+### Constitutive reconfiguration
+{: #glossary-constitutive-reconfiguration .glossary-term-heading}
+
+Constitutive reconfiguration is change to the parameters that constitute a methodology itself — its foundations, architecture, operations, evaluative criteria, or governance — as distinct from applying the methodology to a new problem.
+
+*Rebuilding the instrument, not just using it on a new object.*
+{: .glossary-distinction}
+
+**Used in:** [§12.0 Constitutive Reconfiguration and Meta-Methodological Adjudication](12-0-constitutive-reconfiguration-and-meta-methodological-adjudication.html#120-constitutive-reconfiguration-and-meta-methodological-adjudication) · [§12.9 Constitutive revision and architectural transformation](12-9-constitutive-revision-and-architectural-transformation.html#129-constitutive-revision-and-architectural-transformation)
+{: .glossary-meta}
+
+**Related terms:** [Constitutive parameter](c-glossary-index.html#glossary-constitutive-parameter) · [Constitutive revisability](c-glossary-index.html#glossary-constitutive-revisability) · [Revision](r-glossary-index.html#glossary-revision) · [Configuration](c-glossary-index.html#glossary-configuration)
+{: .glossary-meta}
+
+**Schools of thought:** [Critical Technical Pluralism](school-critical-technical-pluralism.html)
+{: .glossary-meta}
+
+### Constitutive revisability
+{: #glossary-constitutive-revisability .glossary-term-heading}
+
+Constitutive revisability is the standing capacity of a methodology to have its own constitutive parameters criticized, corrected, reconfigured, displaced, or superseded through an explicit, evidence-governed mechanism, rather than only asserted as openness in principle.
+
+*Revisability that can actually change the architecture, not only redescribe it.*
+{: .glossary-distinction}
+
+**Used in:** [§12.9 Constitutive revision and architectural transformation](12-9-constitutive-revision-and-architectural-transformation.html#129-constitutive-revision-and-architectural-transformation) · [§12.13 Reflexive critique of constitutive revisability](12-13-reflexive-critique-of-constitutive-revisability.html#1213-reflexive-critique-of-constitutive-revisability)
+{: .glossary-meta}
+
+**Related terms:** [Reflexivity](r-glossary-index.html#glossary-reflexivity) · [Revision](r-glossary-index.html#glossary-revision) · [Methodological self-sealing](m-glossary-index.html#glossary-methodological-self-sealing) · [Validation](v-glossary-index.html#glossary-validation)
+{: .glossary-meta}
+
+**Schools of thought:** [Critical Technical Pluralism](school-critical-technical-pluralism.html) · [Philosophy and epistemology](school-philosophy-and-epistemology.html)
 {: .glossary-meta}
 
 ### Constraint

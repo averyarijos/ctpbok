@@ -8,7 +8,7 @@ folder: appendix-d-cross-referenced-glossary
 
 # Glossary by school of thought
 
-The CTPBOK draws on many traditions and claims none of them as its own. Its 715 glossary terms are grouped here by the school of thought each term comes from, so a reader can follow a whole tradition through the reference. A term may belong to more than one school; listing records lineage, not endorsement.
+The CTPBOK draws on many traditions and claims none of them as its own. Its 725 glossary terms are grouped here by the school of thought each term comes from, so a reader can follow a whole tradition through the reference. A term may belong to more than one school; listing records lineage, not endorsement.
 
 ## Comparative analysis by school of thought (Section 11)
 
