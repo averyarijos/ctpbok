@@ -5,6 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{{ page.title }} | {{ site.site_title }}</title>
 <meta name="description" content="{{ site.description }}">
+{% if page.url == '/index.html' or page.url == '/' %}{% assign canonical_url = '/' | absolute_url %}{% else %}{% assign canonical_url = page.url | absolute_url %}{% endif %}
+<link rel="canonical" href="{{ canonical_url }}">
+<meta property="og:url" content="{{ canonical_url }}">
 <script>
 (function () {
   var root = document.documentElement, key = 'ctpbok.theme', pref = 'system';
@@ -16,7 +19,7 @@
 })();
 </script>
 <link rel="stylesheet" href="{{ '/assets/css/fonts.css' | relative_url }}">
-<link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}?v=3.0.8">
+<link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}?v=3.0.9">
 </head>
 <body{% if page.url == '/index.html' or page.url == '/' %} class="home"{% endif %}>
 <a href="#content" class="skip-link">Skip to main content</a>
@@ -34,6 +37,6 @@
   </aside>
 </div>
 {% include footer.html %}
-<script src="{{ '/assets/js/site.js' | relative_url }}?v=3.0.8" defer></script>
+<script src="{{ '/assets/js/site.js' | relative_url }}?v=3.0.9" defer></script>
 </body>
 </html>

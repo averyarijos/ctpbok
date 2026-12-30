@@ -466,7 +466,39 @@ function el(tag, cls, text, attrs) {
     'sidebar hidden on homepage desktop, drawer kept on mobile');
   assert.ok(/\.home-hero\{display:none!important\}/.test(css), 'hero print-hidden');
 
+  // Root URL = search landing: autofocus gating + #search deep link.
+  const landing = context.window.CTPBOK_HERO_LANDING;
+  assert.ok(landing, 'hero landing decision exposed');
+  const decide = o => landing.decision(Object.assign(
+    { hash: '', finePointer: true, navType: 'navigate', scrollY: 0 }, o));
+  assert.equal(decide({}), 'autofocus', 'root + fine pointer autofocuses pill');
+  assert.equal(decide({ finePointer: false }), 'none',
+    'coarse/touch root does not autofocus (no keyboard pop)');
+  assert.equal(decide({ hash: '#reference' }), 'none',
+    'content fragment is not hijacked');
+  assert.equal(decide({ hash: '#search', finePointer: false }), 'explicit',
+    '#search focuses even on touch (explicit)');
+  assert.equal(decide({ hash: '#hero-search-input' }), 'explicit');
+  assert.equal(decide({ navType: 'back_forward' }), 'none',
+    'back/forward scroll restoration is not hijacked');
+  assert.equal(decide({ scrollY: 600 }), 'none',
+    'restored mid-page position is not hijacked');
+  assert.ok(js.includes('suppressFocusSuggestions'),
+    'landing autofocus does not pop the shortcuts dropdown');
+  assert.ok(/\.home-hero\{[^}]*scroll-margin-top:var\(--header-height\)/.test(css),
+    '#search anchor clears the sticky header');
+  const pageLayout = fs.readFileSync(path.join(root, '_layouts/page.html'), 'utf8');
+  const defaultLayout = fs.readFileSync(path.join(root, '_layouts/default.html'), 'utf8');
+  const topnav = fs.readFileSync(path.join(root, '_includes/topnav.html'), 'utf8');
+  assert.ok(pageLayout.includes('class="home-hero" id="search"'),
+    'hero is the #search anchor target');
+  assert.ok(defaultLayout.includes('rel="canonical"') &&
+    defaultLayout.includes("assign canonical_url = '/' | absolute_url"),
+    'homepage canonical is the root URL');
+  assert.ok(topnav.includes("{{ '/' | relative_url }}#search"),
+    'brand/Home links point at the root search landing');
+
   console.log('PASS: router, glossary marking/popover, preview eligibility/show/Esc, ' +
     'palette open/actions/keyboard/search/navigate/focus-return, hero search ' +
-    'shortcuts/ranking/keyboard/chips, CSS fixes.');
+    'shortcuts/ranking/keyboard/chips, root/#search landing gating, CSS fixes.');
 })().catch(err => { console.error(err); process.exitCode = 1; });

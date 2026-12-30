@@ -359,7 +359,16 @@
       var url=safeUrl(item.p.url);
       if(url) location.href=url;
     }
-    input.addEventListener('focus',function(){ensureIndex();render();});
+    input.addEventListener('focus',function(){
+      ensureIndex();
+      // Landing autofocus (root / #search) focuses the pill ready to type
+      // without popping the shortcuts dropdown over the calm hero; typing,
+      // the "+" button, or a later refocus opens suggestions as usual.
+      if(input.dataset && input.dataset.suppressFocusSuggestions==='true'){
+        delete input.dataset.suppressFocusSuggestions; return;
+      }
+      render();
+    });
     input.addEventListener('input',function(){
       form.classList.toggle('has-query',!!input.value);
       ensureIndex();
@@ -405,6 +414,7 @@
   if(realDOM && heroInput){
     var plus=document.querySelector('[data-hero-shortcuts]');
     if(plus) plus.addEventListener('click',function(){
+      if(heroInput.dataset) delete heroInput.dataset.suppressFocusSuggestions;
       var wasFocused=document.activeElement===heroInput;
       if(wasFocused) heroInput.blur();
       heroInput.focus();
@@ -415,6 +425,67 @@
         heroInput.value=chip.dataset.heroQuery||'';
         heroInput.focus();
         heroInput.dispatchEvent(new Event('input',{bubbles:true}));
+      });
+    });
+  }
+
+  // Root URL = search landing: https://averyarijos.github.io/ctpbok/
+  // (and /index.html) land on the hero with the pill ready to type, and
+  // #search is the explicit deep link to the same state. Autofocus is
+  // gated so it never hijacks a content fragment (#reference, article
+  // anchors), a back/forward scroll restoration, or a touch device
+  // (no keyboard pop); #search is explicit, so it focuses even on touch.
+  function heroLandingDecision(opts){
+    if(opts.hash==='#search' || opts.hash==='#hero-search-input') return 'explicit';
+    if(opts.hash) return 'none'; // content fragment: leave it alone
+    if(!opts.finePointer) return 'none'; // coarse/touch: no keyboard pop
+    if(opts.navType==='back_forward') return 'none'; // scroll restoration
+    if(opts.scrollY>4) return 'none'; // restored mid-page
+    return 'autofocus';
+  }
+  window.CTPBOK_HERO_LANDING={decision:heroLandingDecision};
+  if(realDOM && heroInput){
+    var focusHeroSearch=function(){
+      if(heroInput.dataset) heroInput.dataset.suppressFocusSuggestions='true';
+      try { heroInput.focus({preventScroll:true}); }
+      catch (_) { heroInput.focus(); }
+    };
+    var navEntry=(window.performance && performance.getEntriesByType)
+      ? performance.getEntriesByType('navigation')[0] : null;
+    var landing=heroLandingDecision({
+      hash:location.hash||'',
+      finePointer:!!(window.matchMedia &&
+        matchMedia('(pointer:fine) and (hover:hover)').matches),
+      navType:navEntry ? navEntry.type : '',
+      scrollY:window.scrollY||0
+    });
+    if(landing==='explicit'){
+      window.scrollTo(0,0);
+      focusHeroSearch();
+    } else if(landing==='autofocus' &&
+        (!document.activeElement || document.activeElement===document.body)){
+      focusHeroSearch();
+    }
+    // Brand/Home links point at root#search; when already on the homepage
+    // that is a same-page hash change, so land on the pill then too.
+    window.addEventListener('hashchange',function(){
+      if(location.hash==='#search' || location.hash==='#hero-search-input'){
+        window.scrollTo(0,0);
+        focusHeroSearch();
+      }
+    });
+    // Same-hash brand/Home click (already at #search, scrolled down):
+    // no hashchange fires, so land on the pill explicitly.
+    document.querySelectorAll('a[href$="#search"]').forEach(function(link){
+      link.addEventListener('click',function(){
+        try {
+          var target=new URL(link.href,location.href);
+          var norm=function(path){return path.replace(/\/index\.html$/,'/');};
+          if(target.origin!==location.origin ||
+             norm(target.pathname)!==norm(location.pathname)) return;
+        } catch (_) { return; }
+        window.scrollTo(0,0);
+        focusHeroSearch();
       });
     });
   }

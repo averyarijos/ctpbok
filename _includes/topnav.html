@@ -1,10 +1,10 @@
 <header class="topnav">
   <div class="topnav-inner">
     <button id="sidebar-toggle" type="button" aria-label="Toggle navigation" aria-controls="sidebar" aria-expanded="false"><span class="menu-icon" aria-hidden="true"></span> <span>Menu</span></button>
-    <a class="brand" href="{{ '/index.html' | relative_url }}">CTPBOK <span class="version">v3.0</span></a>
+    <a class="brand" href="{{ '/' | relative_url }}#search">CTPBOK <span class="version">v3.0</span></a>
     <nav class="topnav-links" aria-label="Primary navigation">
       {% for item in site.data.topnav.topnav %}
-      <a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title }}</a>
+      <a href="{% if item.url == '/index.html' %}{{ '/' | relative_url }}#search{% else %}{{ item.url | relative_url }}{% endif %}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title }}</a>
       {% endfor %}
     </nav>
     <form class="search-form" action="{{ '/search.html' | relative_url }}" method="get" role="search">
