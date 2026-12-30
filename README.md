@@ -109,6 +109,9 @@ Structure:
 - `search.json` + `pages/site/search.md` — client-side search; the header
   search box shows live, keyboard-navigable suggestions from the same
   indexes (`/` focuses it), and the search page shows full results
+- Reader tools in `assets/js/site.js` — copy-citation (Version 3.0 DOI),
+  heading copy-links, reading progress/read time, and local-only
+  recently-viewed/bookmarks with a homepage "Continue reading" section
 - `tools/` — converter, preview renderer, and verification scripts
 
 Deployment is automatic: every push to `main` runs

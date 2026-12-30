@@ -206,6 +206,12 @@
     list.setAttribute('role','listbox');
     list.setAttribute('aria-label','Search suggestions');
     list.hidden=true;
+    // The suggestion rows scroll inside this region; the "See all results"
+    // row is a direct child of the popup so it stays pinned at the bottom.
+    var scrollRegion=document.createElement('div');
+    scrollRegion.className='search-suggestions-scroll';
+    scrollRegion.setAttribute('role','presentation');
+    list.appendChild(scrollRegion);
     var status=document.createElement('div');
     status.className='visually-hidden'; status.setAttribute('aria-live','polite');
     form.append(list,status);
@@ -215,7 +221,7 @@
     input.setAttribute('aria-autocomplete','list');
     input.setAttribute('autocomplete','off');
 
-    var items=[], activeIndex=-1, open=false, timer=null, loadState='idle', requestSeq=0;
+    var items=[], optionEls=[], activeIndex=-1, open=false, timer=null, loadState='idle', requestSeq=0;
 
     function position(){
       var formRect=form.getBoundingClientRect(), inputRect=input.getBoundingClientRect();
@@ -235,16 +241,23 @@
     }
     function setActive(index){
       activeIndex=index;
-      Array.from(list.children).forEach(function(el,i){
+      optionEls.forEach(function(el,i){
         var on=i===index;
         el.classList.toggle('active',on);
         el.setAttribute('aria-selected',String(on));
         if(on){
           input.setAttribute('aria-activedescendant',el.id);
-          el.scrollIntoView({block:'nearest'});
+          // The pinned footer row is always visible; only scroll the list.
+          if(el.parentNode===scrollRegion) el.scrollIntoView({block:'nearest'});
         }
       });
       if(index<0) input.removeAttribute('aria-activedescendant');
+    }
+    function addOption(item,index,terms){
+      var el=optionEl(item,index,terms);
+      optionEls[index]=el;
+      // "See all results" pins to the popup bottom, outside the scroll area.
+      if(item.allResults) list.appendChild(el); else scrollRegion.appendChild(el);
     }
     function optionEl(item,index,terms){
       var el=document.createElement('div');
@@ -280,38 +293,40 @@
     function render(){
       var query=input.value.trim();
       var terms=query.toLowerCase().split(/\s+/).filter(Boolean);
-      list.replaceChildren(); items=[]; activeIndex=-1;
+      scrollRegion.replaceChildren();
+      Array.from(list.children).forEach(function(el){if(el!==scrollRegion) el.remove();});
+      items=[]; optionEls=[]; activeIndex=-1;
       input.removeAttribute('aria-activedescendant');
       if(!query){
         items=SHORTCUTS.map(function(p){return {p:p};});
-        items.forEach(function(item,i){list.appendChild(optionEl(item,i,[]));});
+        items.forEach(function(item,i){addOption(item,i,[]);});
         status.textContent='Search shortcuts. Type to search the CTPBOK.';
         setOpen(true); return;
       }
       if(loadState==='loading'){
-        list.appendChild(noteEl('Searching…'));
+        scrollRegion.appendChild(noteEl('Searching…'));
         status.textContent='Searching…';
         setOpen(true); return;
       }
       if(loadState==='failed'){
-        list.appendChild(noteEl('Suggestions unavailable — press Enter to search.'));
+        scrollRegion.appendChild(noteEl('Suggestions unavailable — press Enter to search.'));
         items=[{allResults:true,query:query}];
-        list.appendChild(optionEl(items[0],0,terms));
+        addOption(items[0],0,terms);
         status.textContent='Suggestions unavailable. Press Enter to search.';
         setOpen(true); return;
       }
       var hits=rankSuggestions(loadState.entries,query,8)
         .filter(function(h){return safeUrl(h.p.url);});
       if(!hits.length){
-        list.appendChild(noteEl('No matches for “'+query+'” — press Enter to search anyway.'));
+        scrollRegion.appendChild(noteEl('No matches for “'+query+'” — press Enter to search anyway.'));
         items=[{allResults:true,query:query}];
-        list.appendChild(optionEl(items[0],0,terms));
+        addOption(items[0],0,terms);
         status.textContent='No suggestions for '+query+'.';
         setOpen(true); return;
       }
       items=hits.map(function(h){return {p:h.p};});
       items.push({allResults:true,query:query});
-      items.forEach(function(item,i){list.appendChild(optionEl(item,i,terms));});
+      items.forEach(function(item,i){addOption(item,i,terms);});
       status.textContent=hits.length+' suggestion'+(hits.length===1?'':'s')+' for '+query+'. Use arrow keys to choose.';
       setOpen(true);
     }
@@ -539,4 +554,268 @@
     }
     check();if(typeof ResizeObserver!=='undefined')new ResizeObserver(check).observe(wrap);
   });
+})();
+
+// Reader tools: copy citation, heading anchors, progress/read time,
+// recently viewed + bookmarks (localStorage only; nothing leaves the browser).
+(function(){
+  if(!document.querySelector) return;
+  var DOI='10.5281/zenodo.25776736';
+  var RECENT_KEY='ctpbok.recent.v1', BOOKMARK_KEY='ctpbok.bookmarks.v1', CAP=12;
+  var post=document.querySelector('.post'), content=document.querySelector('.post-content');
+  var path=location.pathname.replace(/\/index\.html$/,'/');
+  var isHome=path==='/' || /\/ctpbok\/?$/.test(path);
+  var isSearch=/\/search\.html$/.test(path);
+  var title=(post && post.dataset.pageTitle) || document.title.replace(/\s*\|\s*CTPBOK\s*$/,'');
+  var pageUrl=(post && post.dataset.pageUrl) || (location.origin+location.pathname);
+
+  // ---- storage helpers (private mode / quota safe) ----
+  function readList(key){
+    try {
+      var raw=localStorage.getItem(key), list=raw?JSON.parse(raw):[];
+      if(!Array.isArray(list)) return [];
+      return list.filter(function(e){
+        if(!e || typeof e.title!=='string' || typeof e.url!=='string') return false;
+        try { var u=new URL(e.url,location.href); return u.origin===location.origin && /^https?:$/.test(u.protocol); }
+        catch (_) { return false; }
+      }).slice(0,CAP);
+    } catch (_) { return []; }
+  }
+  function writeList(key,list){
+    try { localStorage.setItem(key,JSON.stringify(list.slice(0,CAP))); return true; }
+    catch (_) { return false; }
+  }
+  function upsert(list,entry){
+    return [entry].concat(list.filter(function(e){return e.url!==entry.url;})).slice(0,CAP);
+  }
+
+  // ---- clipboard with textarea fallback, then a selectable dialog ----
+  var status=document.createElement('div');
+  status.className='visually-hidden'; status.setAttribute('aria-live','polite');
+  document.body.appendChild(status);
+  function announce(message){ status.textContent=''; status.textContent=message; }
+  function showCopyDialog(text){
+    if(typeof HTMLDialogElement==='undefined' || !HTMLDialogElement.prototype.showModal){ announce(text); return; }
+    var dialog=document.createElement('dialog');
+    dialog.className='copy-dialog'; dialog.setAttribute('aria-label','Copy this text');
+    var label=document.createElement('p'); label.textContent='Copy this text:';
+    var area=document.createElement('textarea');
+    area.readOnly=true; area.rows=4; area.value=text; area.setAttribute('aria-label','Text to copy');
+    var close=document.createElement('button'); close.type='button'; close.textContent='Close';
+    close.addEventListener('click',function(){dialog.close();});
+    dialog.addEventListener('close',function(){dialog.remove();});
+    dialog.append(label,area,close); document.body.appendChild(dialog);
+    dialog.showModal(); area.focus(); area.select();
+  }
+  function copyText(text,done){
+    function fallback(){
+      var area=document.createElement('textarea');
+      area.value=text; area.setAttribute('readonly','');
+      area.style.position='fixed'; area.style.opacity='0';
+      document.body.appendChild(area); area.select();
+      var ok=false;
+      try { ok=document.execCommand('copy'); } catch (_) {}
+      area.remove();
+      if(ok) done(true); else { showCopyDialog(text); done(false); }
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){done(true);},fallback);
+    } else fallback();
+  }
+
+  function citationText(){
+    if(isHome) return 'Rijos, Avery (2026). The Critical Technical Pluralism Body of Knowledge (CTPBOK), Version 3.0. https://doi.org/'+DOI+' — '+pageUrl;
+    return 'Rijos, Avery (2026). “'+title+'.” In The Critical Technical Pluralism Body of Knowledge (CTPBOK), Version 3.0. https://doi.org/'+DOI+' — '+pageUrl;
+  }
+  function readMinutes(text){
+    var words=(text||'').trim().split(/\s+/).filter(Boolean).length;
+    return words<100?0:Math.max(1,Math.round(words/200));
+  }
+
+  // Exposed for the DOM-stub harness; not a public API.
+  window.CTPBOK_READER={citationText:citationText,readMinutes:readMinutes,
+    readList:readList,writeList:writeList,upsert:upsert,copyText:copyText};
+
+  if(!post || !content) return;
+
+  // ---- article header tools: citation, bookmark, read time ----
+  var tools=post.querySelector('.post-tools'), header=post.querySelector('.post-header');
+  if(tools && !isSearch){
+    var cite=document.createElement('button');
+    cite.type='button'; cite.className='tool-button'; cite.textContent='Copy citation';
+    cite.addEventListener('click',function(){
+      copyText(citationText(),function(ok){
+        if(!ok) return;
+        cite.textContent='Copied ✓'; announce('Citation copied.');
+        setTimeout(function(){cite.textContent='Copy citation';},2000);
+      });
+    });
+    tools.appendChild(cite);
+    if(!isHome){
+      var bookmarks=readList(BOOKMARK_KEY);
+      var saved=bookmarks.some(function(e){return e.url===pageUrl;});
+      var mark=document.createElement('button');
+      mark.type='button'; mark.className='tool-button bookmark-button';
+      function paintMark(){
+        mark.textContent=saved?'★ Bookmarked':'☆ Bookmark';
+        mark.setAttribute('aria-pressed',String(saved));
+        mark.setAttribute('aria-label',(saved?'Remove bookmark for ':'Bookmark ')+title);
+      }
+      paintMark();
+      mark.addEventListener('click',function(){
+        var list=readList(BOOKMARK_KEY);
+        if(saved) list=list.filter(function(e){return e.url!==pageUrl;});
+        else list=upsert(list,{title:title,url:pageUrl,ts:Date.now()});
+        if(writeList(BOOKMARK_KEY,list)){
+          saved=!saved; paintMark();
+          announce(saved?'Bookmarked. Saved only in this browser.':'Bookmark removed.');
+        } else announce('Bookmarks are unavailable in this browser.');
+      });
+      tools.appendChild(mark);
+    }
+  }
+  if(header && !isSearch){
+    var minutes=readMinutes(content.textContent);
+    if(minutes){
+      var meta=document.createElement('p');
+      meta.className='post-meta'; meta.textContent=minutes+' min read';
+      header.insertAdjacentElement('afterend',meta);
+    }
+  }
+
+  // ---- record the visit (articles only; homepage/search excluded) ----
+  if(!isHome && !isSearch){
+    writeList(RECENT_KEY,upsert(readList(RECENT_KEY),{title:title,url:pageUrl,ts:Date.now()}));
+  }
+
+  // ---- heading anchor copy links ----
+  content.querySelectorAll('h2[id],h3[id],h4[id]').forEach(function(h){
+    if(h.classList.contains('duplicate-heading')) return;
+    var label=h.textContent.trim().replace(/\s+/g,' ');
+    var button=document.createElement('button');
+    button.type='button'; button.className='heading-anchor';
+    button.setAttribute('aria-label','Copy link to section: '+label);
+    var glyph=document.createElement('span');
+    glyph.setAttribute('aria-hidden','true'); glyph.textContent='#';
+    button.appendChild(glyph);
+    button.addEventListener('click',function(){
+      var url=location.origin+location.pathname+'#'+encodeURIComponent(h.id);
+      try { history.replaceState(null,'','#'+encodeURIComponent(h.id)); } catch (_) {}
+      copyText(url,function(ok){
+        if(!ok) return;
+        glyph.textContent='✓'; announce('Link to “'+label+'” copied.');
+        setTimeout(function(){glyph.textContent='#';},2000);
+      });
+    });
+    h.appendChild(button);
+  });
+
+  // ---- deep-link landing below the sticky header ----
+  // Native fragment jumps can land before layout/images settle; re-align a
+  // few times shortly after load, unless the reader starts scrolling.
+  if(location.hash.length>1){
+    var userScrolled=false;
+    ['wheel','touchmove'].forEach(function(type){
+      window.addEventListener(type,function(){userScrolled=true;},{passive:true,once:true});
+    });
+    var alignHash=function(){
+      if(userScrolled) return;
+      var id;
+      try { id=decodeURIComponent(location.hash.slice(1)); } catch (_) { return; }
+      var target=document.getElementById(id);
+      if(!target) return;
+      var headerHeight=parseFloat(getComputedStyle(document.documentElement)
+        .getPropertyValue('--header-height'))||72;
+      var y=target.getBoundingClientRect().top+window.scrollY-headerHeight-20;
+      window.scrollTo({top:Math.max(0,y),behavior:'auto'});
+    };
+    requestAnimationFrame(alignHash);
+    window.addEventListener('load',alignHash);
+    setTimeout(alignHash,400);
+    window.addEventListener('hashchange',function(){userScrolled=false;requestAnimationFrame(alignHash);});
+  }
+
+  // ---- reading progress (article pages) ----
+  if(!isHome && !isSearch){
+    var bar=document.createElement('div');
+    bar.className='reading-progress'; bar.setAttribute('aria-hidden','true');
+    var fill=document.createElement('span'); bar.appendChild(fill);
+    document.body.appendChild(bar);
+    var queued=false;
+    var updateProgress=function(){
+      queued=false;
+      var rect=post.getBoundingClientRect();
+      var headerHeight=parseFloat(getComputedStyle(document.documentElement)
+        .getPropertyValue('--header-height'))||72;
+      var total=rect.height-window.innerHeight+headerHeight;
+      var done=headerHeight-rect.top;
+      var ratio=total>0?Math.min(1,Math.max(0,done/total)):0;
+      fill.style.transform='scaleX('+ratio+')';
+    };
+    var queueProgress=function(){
+      if(!queued){queued=true;requestAnimationFrame(updateProgress);}
+    };
+    window.addEventListener('scroll',queueProgress,{passive:true});
+    window.addEventListener('resize',queueProgress);
+    updateProgress();
+  }
+
+  // ---- homepage "Continue reading" (recent + bookmarked, local only) ----
+  if(isHome){
+    var recent=readList(RECENT_KEY), savedList=readList(BOOKMARK_KEY);
+    if(recent.length || savedList.length){
+      var section=document.createElement('section');
+      section.className='continue-reading';
+      section.setAttribute('aria-label','Continue reading');
+      var heading=document.createElement('h2'); heading.textContent='Continue reading';
+      var note=document.createElement('p'); note.className='continue-note';
+      note.textContent='Saved only in this browser — nothing leaves your device.';
+      section.append(heading,note);
+      function linkList(label,entries,removable){
+        if(!entries.length) return;
+        var sub=document.createElement('h3'); sub.textContent=label;
+        var ul=document.createElement('ul');
+        entries.forEach(function(entry){
+          var li=document.createElement('li'), a=document.createElement('a');
+          a.href=entry.url; a.textContent=entry.title; li.appendChild(a);
+          if(removable){
+            var remove=document.createElement('button');
+            remove.type='button'; remove.className='continue-remove';
+            remove.textContent='×';
+            remove.setAttribute('aria-label','Remove bookmark: '+entry.title);
+            remove.addEventListener('click',function(){
+              writeList(BOOKMARK_KEY,readList(BOOKMARK_KEY).filter(function(e){return e.url!==entry.url;}));
+              li.remove();
+              if(!section.querySelector('li')) section.remove();
+              announce('Bookmark removed.');
+            });
+            li.appendChild(remove);
+          }
+          ul.appendChild(li);
+        });
+        section.append(sub,ul);
+      }
+      var bookmarkedUrls=savedList.map(function(e){return e.url;});
+      linkList('Bookmarked',savedList,true);
+      linkList('Recently viewed',recent.filter(function(e){
+        return bookmarkedUrls.indexOf(e.url)===-1;
+      }).slice(0,5),false);
+      if(recent.length){
+        var clear=document.createElement('button');
+        clear.type='button'; clear.className='tool-button'; clear.textContent='Clear history';
+        clear.addEventListener('click',function(){
+          writeList(RECENT_KEY,[]);
+          section.remove(); announce('Reading history cleared.');
+        });
+        section.appendChild(clear);
+      }
+      // After the intro + "Start with the inquiry you face" block.
+      var anchor=null;
+      content.querySelectorAll('h2').forEach(function(h){
+        if(!anchor && /^Who is the CTPBOK for/.test(h.textContent.trim())) anchor=h;
+      });
+      if(anchor) anchor.insertAdjacentElement('beforebegin',section);
+      else content.appendChild(section);
+    }
+  }
 })();

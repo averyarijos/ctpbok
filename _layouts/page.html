@@ -1,14 +1,25 @@
 ---
 layout: default
 ---
-<article class="post">
+<article class="post" data-page-title="{{ page.title | escape }}" data-page-url="{{ page.url | absolute_url }}">
   {% include page-navigation.html kind="breadcrumbs" %}
   <header class="post-header">
     <h1 class="post-title">{{ page.title }}</h1>
-    <a class="editme" href="https://github.com/{{ site.github_editme_path }}{{ page.path }}">Edit me</a>
+    <div class="post-tools">
+      <a class="editme" href="https://github.com/{{ site.github_editme_path }}{{ page.path }}">Edit me</a>
+    </div>
   </header>
   <div class="post-content">
     {{ content }}
   </div>
+  {% unless page.url == '/search.html' %}
+  {% assign page_abs_url = page.url | absolute_url %}
+  {% assign report_title = 'Error report: ' | append: page.title | url_encode %}
+  {% assign report_body = 'Page: ' | append: page.title | append: ' (' | append: page_abs_url | append: '). What is wrong, and what should it say instead?' | url_encode %}
+  <footer class="post-trust">
+    <p>CTPBOK Version 3.0 · <a href="https://doi.org/10.5281/zenodo.25776736">doi:10.5281/zenodo.25776736</a>
+    · <a class="report-error" href="https://github.com/averyarijos/ctpbok/issues/new?title={{ report_title }}&amp;body={{ report_body }}">Report an error</a></p>
+  </footer>
+  {% endunless %}
   {% include page-navigation.html kind="pagination" %}
 </article>
