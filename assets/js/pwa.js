@@ -18,6 +18,14 @@
 
   function siteUrl(path) { return new URL(path, root).href; }
 
+  /* Service workers and Cache Storage exist only in secure contexts
+   * (https, or localhost). On an insecure http:// visit
+   * navigator.serviceWorker is undefined, so every access is guarded
+   * and the install guide explains instead of hanging or throwing. */
+  var swSupported = 'serviceWorker' in navigator;
+  var insecure = !window.isSecureContext;
+  var secureGuideUrl = 'https://ctpbok.org/install-ctpbok.html';
+
   var standalone = matchMedia('(display-mode: standalone)').matches ||
     matchMedia('(display-mode: minimal-ui)').matches ||
     navigator.standalone === true;
@@ -225,6 +233,10 @@
 
   installButtons.forEach(function (btn) {
     btn.addEventListener('click', function () {
+      if (insecure || !swSupported) {
+        showStatus('Installation needs the secure address: ' + secureGuideUrl, true);
+        return;
+      }
       if (deferredPrompt) {
         var promptEvent = deferredPrompt;
         deferredPrompt = null;
@@ -279,8 +291,11 @@
       }
     });
 
-  if ('serviceWorker' in navigator) {
+  if (swSupported) {
     navigator.serviceWorker.addEventListener('controllerchange', function () {
+      /* First install claims this page without a reload; refresh the
+       * guide status so its counts resolve instead of hanging. */
+      updateGuideStatus();
       if (reloadingForUpdate) {
         reloadingForUpdate = false;
         location.reload();
@@ -316,8 +331,13 @@
   function swMessage(message, onProgress) {
     return new Promise(function (resolve, reject) {
       var target = (registration && (registration.active || registration.waiting)) ||
-        navigator.serviceWorker.controller;
-      if (!target) { reject(new Error('service worker not active yet')); return; }
+        (swSupported ? navigator.serviceWorker.controller : null);
+      if (!target) {
+        reject(new Error(insecure || !swSupported
+          ? 'offline features need the secure address, ' + secureGuideUrl
+          : 'service worker not active yet'));
+        return;
+      }
       var channel = new MessageChannel();
       channel.port1.onmessage = function (event) {
         var data = event.data || {};
@@ -328,6 +348,16 @@
     });
   }
 
+  function syncGuideMeta() {
+    var meta = guideEl('.pwa-meta');
+    if (!meta) return;
+    var version = guideEl('[data-pwa-version]');
+    var storage = guideEl('[data-pwa-storage]');
+    var hasText = (version && version.textContent) ||
+      (storage && storage.textContent);
+    meta.hidden = !hasText;
+  }
+
   function renderStats(stats) {
     var cached = guideEl('[data-pwa-cached-pages]');
     if (cached && stats) {
@@ -336,6 +366,7 @@
     }
     var version = guideEl('[data-pwa-version]');
     if (version && stats) version.textContent = 'App shell v' + stats.version;
+    syncGuideMeta();
   }
 
   function updateGuideStatus() {
@@ -359,11 +390,21 @@
         storage.textContent = 'Storage used by this site: ' +
           formatBytes(estimate.usage) +
           (estimate.quota ? ' of ' + formatBytes(estimate.quota) + ' available.' : '.');
+        syncGuideMeta();
       }).catch(function () {});
     }
-    if ('serviceWorker' in navigator && navigator.serviceWorker.controller) {
+    var cached = guideEl('[data-pwa-cached-pages]');
+    if (insecure || !swSupported) {
+      if (cached) {
+        cached.textContent = insecure
+          ? 'Offline storage is unavailable on this insecure (http) address. ' +
+            'Open ' + secureGuideUrl + ' to install and read offline.'
+          : 'Offline storage is unavailable in this browser.';
+      }
+    } else if (navigator.serviceWorker.controller || registration) {
       swMessage({ type: 'GET_STATUS' }).then(renderStats).catch(function () {});
     }
+    syncGuideMeta();
   }
 
   function wireGuideControls() {
@@ -419,8 +460,11 @@
           updateGuideStatus();
         }).catch(function (err) {
           if (progress) {
-            progress.textContent = 'Download could not start (' + err.message +
-              '). Reload the page once, then try again.';
+            progress.textContent = (insecure || !swSupported)
+              ? 'Download could not start: offline features need the secure ' +
+                'address. Open ' + secureGuideUrl + ' and try there.'
+              : 'Download could not start (' + err.message +
+                '). Reload the page once, then try again.';
           }
           if (progressBar) progressBar.hidden = true;
         }).then(function () { setBusy(false); });
@@ -437,7 +481,14 @@
               'so CTPBOK still opens offline and re-caches pages as you read.';
           }
           updateGuideStatus();
-        }).catch(function () {}).then(function () { setBusy(false); });
+        }).catch(function (err) {
+          if (progress) {
+            progress.textContent = (insecure || !swSupported)
+              ? 'Nothing to remove here: offline storage needs the secure ' +
+                'address, ' + secureGuideUrl + '.'
+              : 'Could not remove the downloaded corpus (' + err.message + ').';
+          }
+        }).then(function () { setBusy(false); });
       });
     }
 

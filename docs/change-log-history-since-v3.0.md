@@ -314,6 +314,19 @@ is approved, merged, and deposited.
   any reachable zoom. Asset version bumped to `?v=3.1.13`.
   *(Web interface only.)*
 
+- Insecure-http install fix (Dec. 30, live-verification follow-up):
+  GitHub Pages was still serving http://ctpbok.org without redirecting
+  (Enforce HTTPS pending), where service workers do not exist, so the
+  install guide hung at "Counting pages stored on this device…", showed
+  a stray separator dot, and corpus download failed with a raw
+  `navigator.serviceWorker is undefined` error. The layout now upgrades
+  http visits on ctpbok.org/www/github.io to https before rendering;
+  `pwa.js` guards every service-worker access, explains the secure
+  address instead of hanging/throwing, refreshes guide counts when the
+  first install claims the page, and hides the empty status meta line.
+  Asset/service-worker version bumped to `3.1.17`.
+  *(Web interface only.)*
+
 ## Divergence summary for the next deposit
 
 | Layer | Zenodo v3.0 deposit | Live site | v3.1 branch |

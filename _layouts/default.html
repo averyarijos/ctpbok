@@ -3,6 +3,19 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<script>
+/* GitHub Pages does not yet enforce HTTPS for the custom domain, so an
+ * http:// visit loads insecurely and every PWA feature (service worker,
+ * offline cache, install) is unavailable there. Upgrade known hosts to
+ * https before anything renders. */
+(function () {
+  if (location.protocol === 'http:' &&
+      /^(www\.)?ctpbok\.org$|^averyarijos\.github\.io$/.test(location.hostname)) {
+    location.replace('https://' + location.host + location.pathname +
+      location.search + location.hash);
+  }
+})();
+</script>
 <title>{{ page.title }} | {{ site.site_title }}</title>
 <meta name="description" content="{{ site.description }}">
 <meta name="application-name" content="CTPBOK">
@@ -31,7 +44,7 @@
 })();
 </script>
 <link rel="stylesheet" href="{{ '/assets/css/fonts.css' | relative_url }}">
-<link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}?v=3.1.16">
+<link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}?v=3.1.17">
 </head>
 <body{% if page.url == '/index.html' or page.url == '/' %} class="home"{% elsif page.url == '/network-analysis.html' %} class="network-workspace"{% elsif page.url == '/search.html' %} class="search-workspace"{% endif %}>
 <a href="#content" class="skip-link">Skip to main content</a>
@@ -49,7 +62,7 @@
   </aside>
 </div>
 {% include footer.html %}
-<script src="{{ '/assets/js/site.js' | relative_url }}?v=3.1.16" defer></script>
-<script src="{{ '/assets/js/pwa.js' | relative_url }}?v=3.1.16" defer></script>
+<script src="{{ '/assets/js/site.js' | relative_url }}?v=3.1.17" defer></script>
+<script src="{{ '/assets/js/pwa.js' | relative_url }}?v=3.1.17" defer></script>
 </body>
 </html>
