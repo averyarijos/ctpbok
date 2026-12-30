@@ -594,7 +594,7 @@
       form.classList.toggle('has-query',!!input.value);
       ensureIndex();
       clearTimeout(timer);
-      timer=setTimeout(render,120);
+      timer=setTimeout(function(){if(document.activeElement===input)render();},120);
     });
     input.addEventListener('keydown',function(e){
       if(e.key==='ArrowDown' || e.key==='ArrowUp'){
@@ -625,6 +625,7 @@
       }
     });
     input.addEventListener('blur',function(){
+      clearTimeout(timer);
       if(input.dataset) delete input.dataset.suppressFocusSuggestions;
     });
     document.addEventListener('pointerdown',function(e){

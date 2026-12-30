@@ -717,7 +717,7 @@ body.home .home-post>.post-content,body.home .home-post>.post-trust,body.home .h
 .hero-dialog-trigger{display:none}
 .js .hero-dialog-trigger{display:inline-grid}
 .hero-dialog-trigger kbd{font:inherit}
-.search-form .search-kbd{pointer-events:auto;right:.45rem;top:50%;transform:translateY(-50%);height:1.6rem;min-height:1.6rem;min-width:1.55rem;padding:0;cursor:pointer}
+.search-form .search-kbd,.search-form.has-query .search-kbd,.search-form:focus-within .search-kbd{display:inline-grid;pointer-events:auto;right:.45rem;top:50%;transform:translateY(-50%);height:1.6rem;min-height:1.6rem;min-width:1.55rem;padding:0;cursor:pointer}
 .search-form input[type="search"]{padding-right:2.5rem}
 .hero-scope{display:flex;flex-wrap:wrap;gap:.4rem .6rem;justify-content:center;align-items:center;margin-top:1rem;color:var(--muted);font-size:.8rem;font-weight:500}
 .hero-scope span{color:var(--accent)}

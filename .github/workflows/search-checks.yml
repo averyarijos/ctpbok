@@ -3,6 +3,8 @@ on:
   pull_request:
     paths:
       - 'assets/js/site.js'
+      - 'assets/css/**'
+      - '_includes/topnav.html'
       - 'assets/data/**'
       - 'pages/**'
       - 'search.json'
@@ -47,4 +49,12 @@ jobs:
           python3 -m http.server 8765 --bind 127.0.0.1 --directory /tmp/ctpbok-search-preview &
           trap 'kill $!' EXIT
           for i in $(seq 1 20); do curl -fsS http://127.0.0.1:8765/ctpbok/search.html >/dev/null && break; sleep 1; done
-          node tools/search-browser.test.cjs
+          CTPBOK_SEARCH_SCREENSHOTS=/tmp/search-screenshots node tools/search-browser.test.cjs
+      - name: Upload search UI previews
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: search-ui-previews
+          path: /tmp/search-screenshots
+          if-no-files-found: ignore
+          retention-days: 7
