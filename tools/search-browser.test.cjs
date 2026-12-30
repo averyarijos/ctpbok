@@ -74,7 +74,7 @@ const base=process.env.CTPBOK_URL||'http://127.0.0.1:8765/ctpbok/';
   await page.setViewportSize({width:390,height:844});
   await page.goto(base+'index.html#search');
   await input.fill('dependency');
-  await page.getByRole('option').first().waitFor({timeout:30000});
+  await page.locator('.hero-search-form .search-suggestions').getByRole('option').first().waitFor({timeout:30000});
   assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'mobile hero overflow');
   await screenshot('mobile-suggestions-dark');
   await page.locator('.hero-dialog-trigger').click();
