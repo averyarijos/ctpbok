@@ -8,8 +8,6 @@ folder: 4-0-critical-interrogation
 
 ## 4.1 Assumption analysis
 
-![Figure 4.1   If reporting became harder, the drop in complaints offers weaker support for a claim of better service (§4.1).](images/figure-4-1.png)
-
 **Figure 4.1**   If reporting became harder, the drop in complaints offers weaker support for a claim of better service (§4.1).
 
 **Which premise would change the conclusion if it failed?**
