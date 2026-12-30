@@ -543,3 +543,9 @@ body.home .home-post>.post-content,body.home .home-post>.post-trust,body.home .h
 .mcp-banner .mcp-title{display:block;font-family:var(--display);font-weight:800;font-size:1.35rem;line-height:1.25;margin:.25rem 0}
 .mcp-banner .mcp-body{display:block;font-size:1rem;line-height:1.55}
 .mcp-banner .mcp-cta{display:inline-block;margin-top:.7rem;padding:.5rem 1rem;border-radius:999px;background:var(--accent);color:var(--on-accent);font-weight:700}
+
+/* Sidebar collapse/expand controls */
+.sidebar-controls{display:flex;gap:.5rem;padding:.35rem 0 .6rem}
+.sidebar-controls button{flex:1;padding:.42rem .5rem;border:1px solid var(--interactive-border);border-radius:8px;background:var(--surface);color:var(--text);font:600 .8rem/1.2 var(--sans,inherit);cursor:pointer}
+.sidebar-controls button:hover{border-color:var(--accent);color:var(--accent-strong)}
+.sidebar-controls button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}

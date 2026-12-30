@@ -8,6 +8,10 @@
 <ul class="sidebar-nav">
 {% for entry in site.data.sidebars.mydoc_sidebar.entries %}
   <li class="sidebar-product">{{ entry.product }} <span class="version">v{{ entry.version }}</span></li>
+  <li class="sidebar-controls">
+    <button type="button" id="nav-collapse-all">Collapse all</button>
+    <button type="button" id="nav-expand-all">Expand all</button>
+  </li>
   {% for folder in entry.folders %}
   {% assign folder_active = false %}
   {% for item in folder.folderitems %}{% if page.url == item.url %}{% assign folder_active = true %}{% endif %}{% endfor %}

@@ -34,6 +34,16 @@
       g.open=saved.open.indexOf(g.dataset.navGroup)!==-1 || g.classList.contains('current-group');
     });
     groups.forEach(function(g){g.addEventListener('toggle',saveNavState);});
+    var collapseBtn=document.getElementById('nav-collapse-all');
+    var expandBtn=document.getElementById('nav-expand-all');
+    if(collapseBtn) collapseBtn.addEventListener('click',function(){
+      groups.forEach(function(g){ g.open=g.classList.contains('current-group'); });
+      saveNavState(); s.scrollTop=0;
+    });
+    if(expandBtn) expandBtn.addEventListener('click',function(){
+      groups.forEach(function(g){ g.open=true; });
+      saveNavState();
+    });
     if(Number.isFinite(saved.scroll)) s.scrollTop=saved.scroll;
     s.addEventListener('click',function(e){if(e.target.closest('a[href]')) saveNavState();});
     window.addEventListener('pagehide',saveNavState);
