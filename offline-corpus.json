@@ -15,7 +15,7 @@ search: false
   "pages": [
     {%- assign first = true -%}
     {%- for page in site.pages -%}
-      {%- if page.title and page.search != false -%}
+      {%- if page.title and page.search != false and page.url contains ".html" -%}
         {%- unless first %},{% endunless -%}
         {%- if page.url == "/" %}"index.html"{% else %}{{ page.url | remove_first: "/" | jsonify }}{% endif -%}
         {%- assign first = false -%}
