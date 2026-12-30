@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page.title }} | {{ site.site_title }}</title>
+<meta name="description" content="{{ site.description }}">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+{% include topnav.html %}
+<div class="container">
+  <nav id="sidebar" aria-label="Table of contents">
+    {% include sidebar.html %}
+  </nav>
+  <main id="content">
+    {{ content }}
+  </main>
+</div>
+{% include footer.html %}
+<script src="assets/js/site.js"></script>
+</body>
+</html>
