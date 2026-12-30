@@ -5,20 +5,35 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{{ page.title }} | {{ site.site_title }}</title>
 <meta name="description" content="{{ site.description }}">
-<link rel="stylesheet" href="assets/css/style.css?v=3.0.1">
+<script>
+(function () {
+  var root = document.documentElement, key = 'ctpbok.theme', pref = 'system';
+  try { pref = localStorage.getItem(key) || 'system'; } catch (_) {}
+  if (!/^(system|light|dark)$/.test(pref)) pref = 'system';
+  root.dataset.themePreference = pref;
+  root.dataset.theme = pref === 'system' ? (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : pref;
+  root.classList.add('js');
+})();
+</script>
+<link rel="stylesheet" href="{{ '/assets/css/fonts.css' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}?v=3.0.2">
 </head>
-<body>
+<body{% if page.url == '/index.html' or page.url == '/' %} class="home"{% endif %}>
 <a href="#content" class="skip-link">Skip to main content</a>
 {% include topnav.html %}
 <div class="container">
-  <nav id="sidebar" aria-label="Table of contents">
+  <nav id="sidebar" aria-label="Reference navigation">
     {% include sidebar.html %}
   </nav>
+  <button id="nav-scrim" type="button" aria-label="Close navigation" hidden tabindex="-1"></button>
   <main id="content" tabindex="-1">
     {{ content }}
   </main>
+  <aside id="context-panel" aria-label="Page contents" hidden>
+    {% include context.html %}
+  </aside>
 </div>
 {% include footer.html %}
-<script src="assets/js/site.js?v=3.0.1"></script>
+<script src="{{ '/assets/js/site.js' | relative_url }}?v=3.0.2" defer></script>
 </body>
 </html>

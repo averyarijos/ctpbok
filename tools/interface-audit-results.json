@@ -1,0 +1,336 @@
+{
+  "integrity": {
+    "baseline_html_routes": 173,
+    "candidate_html_routes": 173,
+    "removed_routes": [],
+    "changed_rendered_articles": [],
+    "decoded_image_files": 288,
+    "images_identical": true,
+    "lost_ids": {},
+    "baseline_link_defects": 1667,
+    "candidate_link_defects": 1323,
+    "new_link_defects": []
+  },
+  "browser": {
+    "checks": 22,
+    "checkDetails": [
+      {
+        "route": "index.html",
+        "theme": "light",
+        "width": 1440,
+        "w": 1440,
+        "scrollWidth": 1440,
+        "font": true,
+        "nav": 1,
+        "height": 3709
+      },
+      {
+        "route": "1-1-ontological-orientation.html",
+        "theme": "light",
+        "width": 1440,
+        "w": 1440,
+        "scrollWidth": 1440,
+        "font": true,
+        "nav": 1,
+        "height": 11098
+      },
+      {
+        "route": "2-1-problematization.html",
+        "theme": "light",
+        "width": 1440,
+        "w": 1440,
+        "scrollWidth": 1440,
+        "font": true,
+        "nav": 1,
+        "height": 11235
+      },
+      {
+        "route": "3-0-analysis-of-actuality.html",
+        "theme": "light",
+        "width": 1440,
+        "w": 1440,
+        "scrollWidth": 1440,
+        "font": true,
+        "nav": 1,
+        "height": 3205
+      },
+      {
+        "route": "4-0-critical-interrogation.html",
+        "theme": "light",
+        "width": 1440,
+        "w": 1440,
+        "scrollWidth": 1440,
+        "font": true,
+        "nav": 1,
+        "height": 2443
+      },
+      {
+        "route": "5-6-modal-differentiation-and-possibility-frontier.html",
+        "theme": "light",
+        "width": 1440,
+        "w": 1440,
+        "scrollWidth": 1440,
+        "font": true,
+        "nav": 1,
+        "height": 11421
+      },
+      {
+        "route": "6-0-evaluation-and-intellectual-judgment.html",
+        "theme": "light",
+        "width": 1440,
+        "w": 1440,
+        "scrollWidth": 1440,
+        "font": true,
+        "nav": 1,
+        "height": 2855
+      },
+      {
+        "route": "7-0-practical-and-transformative-thinking.html",
+        "theme": "light",
+        "width": 1440,
+        "w": 1440,
+        "scrollWidth": 1440,
+        "font": true,
+        "nav": 1,
+        "height": 2520
+      },
+      {
+        "route": "8-0-meta-methodological-integration.html",
+        "theme": "light",
+        "width": 1440,
+        "w": 1440,
+        "scrollWidth": 1440,
+        "font": true,
+        "nav": 1,
+        "height": 3188
+      },
+      {
+        "route": "5-6-modal-differentiation-and-possibility-frontier.html",
+        "theme": "light",
+        "width": 1000,
+        "w": 1000,
+        "scrollWidth": 1000,
+        "font": true,
+        "nav": 1,
+        "height": 12101
+      },
+      {
+        "route": "5-6-modal-differentiation-and-possibility-frontier.html",
+        "theme": "light",
+        "width": 390,
+        "w": 390,
+        "scrollWidth": 390,
+        "font": true,
+        "nav": 1,
+        "height": 19438
+      },
+      {
+        "route": "index.html",
+        "theme": "dark",
+        "width": 1440,
+        "w": 1440,
+        "scrollWidth": 1440,
+        "font": true,
+        "nav": 1,
+        "height": 3709
+      },
+      {
+        "route": "1-1-ontological-orientation.html",
+        "theme": "dark",
+        "width": 1440,
+        "w": 1440,
+        "scrollWidth": 1440,
+        "font": true,
+        "nav": 1,
+        "height": 11098
+      },
+      {
+        "route": "2-1-problematization.html",
+        "theme": "dark",
+        "width": 1440,
+        "w": 1440,
+        "scrollWidth": 1440,
+        "font": true,
+        "nav": 1,
+        "height": 11235
+      },
+      {
+        "route": "3-0-analysis-of-actuality.html",
+        "theme": "dark",
+        "width": 1440,
+        "w": 1440,
+        "scrollWidth": 1440,
+        "font": true,
+        "nav": 1,
+        "height": 3205
+      },
+      {
+        "route": "4-0-critical-interrogation.html",
+        "theme": "dark",
+        "width": 1440,
+        "w": 1440,
+        "scrollWidth": 1440,
+        "font": true,
+        "nav": 1,
+        "height": 2443
+      },
+      {
+        "route": "5-6-modal-differentiation-and-possibility-frontier.html",
+        "theme": "dark",
+        "width": 1440,
+        "w": 1440,
+        "scrollWidth": 1440,
+        "font": true,
+        "nav": 1,
+        "height": 11421
+      },
+      {
+        "route": "6-0-evaluation-and-intellectual-judgment.html",
+        "theme": "dark",
+        "width": 1440,
+        "w": 1440,
+        "scrollWidth": 1440,
+        "font": true,
+        "nav": 1,
+        "height": 2855
+      },
+      {
+        "route": "7-0-practical-and-transformative-thinking.html",
+        "theme": "dark",
+        "width": 1440,
+        "w": 1440,
+        "scrollWidth": 1440,
+        "font": true,
+        "nav": 1,
+        "height": 2520
+      },
+      {
+        "route": "8-0-meta-methodological-integration.html",
+        "theme": "dark",
+        "width": 1440,
+        "w": 1440,
+        "scrollWidth": 1440,
+        "font": true,
+        "nav": 1,
+        "height": 3188
+      },
+      {
+        "route": "5-6-modal-differentiation-and-possibility-frontier.html",
+        "theme": "dark",
+        "width": 1000,
+        "w": 1000,
+        "scrollWidth": 1000,
+        "font": true,
+        "nav": 1,
+        "height": 12101
+      },
+      {
+        "route": "5-6-modal-differentiation-and-possibility-frontier.html",
+        "theme": "dark",
+        "width": 390,
+        "w": 390,
+        "scrollWidth": 390,
+        "font": true,
+        "nav": 1,
+        "height": 19438
+      }
+    ],
+    "axe": [
+      {
+        "page": "home",
+        "theme": "light",
+        "violations": []
+      },
+      {
+        "page": "5.6",
+        "theme": "light",
+        "violations": []
+      },
+      {
+        "page": "home",
+        "theme": "dark",
+        "violations": []
+      },
+      {
+        "page": "5.6",
+        "theme": "dark",
+        "violations": []
+      }
+    ],
+    "errors": []
+  },
+  "tables_and_local_performance": [
+    {
+      "mode": "light",
+      "width": 1440,
+      "bodyWidth": 1440,
+      "tables": 15,
+      "scrollableTables": 0,
+      "domInteractiveMs": 28,
+      "loadMs": 124
+    },
+    {
+      "mode": "light",
+      "width": 1000,
+      "bodyWidth": 1000,
+      "tables": 15,
+      "scrollableTables": 0,
+      "domInteractiveMs": 47,
+      "loadMs": 87
+    },
+    {
+      "mode": "light",
+      "width": 390,
+      "bodyWidth": 390,
+      "tables": 15,
+      "scrollableTables": 15,
+      "domInteractiveMs": 19,
+      "loadMs": 47
+    },
+    {
+      "mode": "light",
+      "width": 320,
+      "bodyWidth": 320,
+      "tables": 15,
+      "scrollableTables": 15,
+      "domInteractiveMs": 30,
+      "loadMs": 70
+    },
+    {
+      "mode": "dark",
+      "width": 1440,
+      "bodyWidth": 1440,
+      "tables": 15,
+      "scrollableTables": 0,
+      "domInteractiveMs": 33,
+      "loadMs": 70
+    },
+    {
+      "mode": "dark",
+      "width": 1000,
+      "bodyWidth": 1000,
+      "tables": 15,
+      "scrollableTables": 0,
+      "domInteractiveMs": 20,
+      "loadMs": 53
+    },
+    {
+      "mode": "dark",
+      "width": 390,
+      "bodyWidth": 390,
+      "tables": 15,
+      "scrollableTables": 15,
+      "domInteractiveMs": 29,
+      "loadMs": 68
+    },
+    {
+      "mode": "dark",
+      "width": 320,
+      "bodyWidth": 320,
+      "tables": 15,
+      "scrollableTables": 15,
+      "domInteractiveMs": 26,
+      "loadMs": 64
+    }
+  ]
+}

@@ -48,3 +48,5 @@ exclude:
   - CTPBOK-Digital-Reference-Platform-Plan.md
   - assets/app.js
   - assets/style.css
+
+  - docs/design-system.md
