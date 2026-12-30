@@ -6,12 +6,25 @@ permalink: index.html
 folder: site
 ---
 
+<section class="diff-lead" aria-labelledby="what-makes-this-different">
+<p class="diff-eyebrow">Why this reference exists</p>
+<h2 class="diff-title" id="what-makes-this-different">What makes this system different</h2>
+<p class="diff-intro">Most methodologies ask you to adopt their way of thinking and defend it against the rest. <strong>The CTPBOK does the opposite:</strong> it is a reference for choosing, combining, and justifying ways of thinking — and it submits itself to the same scrutiny it applies to everything else. Five structural differences set it apart.</p>
+<ol class="diff-list">
+<li><span class="diff-num">01</span><div class="diff-body"><h3>Not another methodology — a way to choose among them</h3><p>Critical Technical Pluralism is a meta-methodology: a standardized methodological reference system for deciding how to investigate a question, assess a claim, or compare actions, based on the uncertainty blocking your judgment. It is explicitly not a universal method, a mandatory sequence, or an algorithm. <a href="introduction-to-the-critical-technical-pluralism-body-of-knowledge-ctpbok.html">Read the introduction</a>.</p></div></li>
+<li><span class="diff-num">02</span><div class="diff-body"><h3>Its critics get the floor</h3><p>73 intellectual traditions are analyzed on their own terms — and each is given a reciprocal critique of CTP itself (<a href="11-0-comparative-analysis-of-intellectual-traditions.html">Section 11</a>). <a href="12-0-constitutive-reconfiguration-and-meta-methodological-adjudication.html">Section 12</a> then answers every criticism one by one. Where traditions genuinely conflict with CTP or with each other, the incompatibility is preserved and recorded, not flattened into a false synthesis.</p></div></li>
+<li><span class="diff-num">03</span><div class="diff-body"><h3>Built to be revised — or replaced</h3><p>The system names its own characteristic failure mode — self-sealing — and specifies how it can be retained, revised, or superseded. Every proposed change sits in a public traceability register and nothing is implemented silently; preserving CTP does not take precedence over advancing inquiry. That replacement path is part of the design, not an afterthought.</p></div></li>
+<li><span class="diff-num">04</span><div class="diff-body"><h3>Systems engineering, turned on inquiry itself</h3><p>Eight domains, 64 components, and 143 operations form a reference architecture for thinking, with interface discipline (a claim never gets stronger just by being handed off) and versioned, DOI-deposited editions. Tradeoffs are treated as design issues: systems inherently require tradeoffs and designs always have them, so this one makes its tradeoffs explicit and owned instead of pretending a method is costless.</p></div></li>
+<li><span class="diff-num">05</span><div class="diff-body"><h3>Judgment you can inspect</h3><p>The aim is professionalizing thinking: choices of method, evidence, and values made traceable and contestable, for human readers and AI systems alike, open access under CC BY 4.0. The <a href="conclusion.html">conclusion</a> states the final analysis — including what remains unproven and undecided.</p></div></li>
+</ol>
+</section>
+
 <section class="network-home" aria-labelledby="network-home-title">
 <h2 id="network-home-title">Network Analysis: how criticism reaches the architecture</h2>
 <p><strong>In plain terms:</strong> 73 schools of thought were given their say on what is wrong with Critical Technical Pluralism. Section 12 answers every one of those criticisms, one by one. This diagram shows the whole exchange at a glance — which fields raised which problems, what fix was proposed, and whether the recommendation is to keep the current approach, change it, or replace it. Select any item to see its strongest connections, or open the full diagram to follow a single tradition's criticism from start to finish. Nothing here has been changed behind the scenes: every proposal is on record, waiting for the author's decision.</p>
 <p>Section 12 adjudicates the reciprocal criticisms of all 73 intellectual traditions in Section 11. This live diagram maps that traceability structure — traditions, the constitutive parameters they criticize, register entries, and alternative architectures — computed from the corpus itself. Select a tradition to trace its path: criticism → parameter → register entry → alternative architecture. Outcomes may be retention, revision, or supersession; every proposal is recorded for authorial review, none is silently implemented.</p>
-<div data-network data-mode="embed" data-src="assets/data/network.json?v=3.1.9"></div>
-<script src="assets/js/network.js?v=3.1.9" defer></script>
+<div data-network data-mode="embed" data-src="assets/data/network.json?v=3.1.10"></div>
+<script src="assets/js/network.js?v=3.1.10" defer></script>
 </section>
 
 <a class="mcp-banner" href="connect-via-mcp.html">
