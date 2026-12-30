@@ -3,18 +3,21 @@ layout: default
 ---
 {% assign is_home = false %}
 {% if page.url == '/index.html' or page.url == '/' %}{% assign is_home = true %}{% endif %}
-<article class="post{% if is_home %} home-post{% endif %}" data-page-title="{{ page.title | escape }}" data-page-url="{% if is_home %}{{ '/' | absolute_url }}{% else %}{{ page.url | absolute_url }}{% endif %}">
+<article class="post{% if is_home %} home-post{% elsif page.url == '/search.html' %} search-post{% endif %}" data-page-title="{{ page.title | escape }}" data-page-url="{% if is_home %}{{ '/' | absolute_url }}{% else %}{{ page.url | absolute_url }}{% endif %}">
   {% if is_home %}
   <section class="home-hero" id="search" aria-labelledby="home-hero-title">
     <p class="home-eyebrow">Critical Technical Pluralism Body of Knowledge · v3.0</p>
     <h1 class="home-hero-title" id="home-hero-title">What are you trying to think through?</h1>
     <form class="hero-search-form" action="{{ '/search.html' | relative_url }}" method="get" role="search">
+      <div class="hero-search-input-row">
       <button class="hero-search-plus" type="button" data-hero-shortcuts aria-label="Show search shortcuts" data-tooltip="Start here"><span aria-hidden="true">+</span></button>
       <label class="visually-hidden" for="hero-search-input">Search the CTPBOK</label>
-      <input type="search" name="q" id="hero-search-input" placeholder="Search 143 operations, 64 components, glossary…" aria-label="Search the CTPBOK" enterkeyhint="search">
-      <span class="hero-search-meta" aria-hidden="true"><span>v3.0</span><kbd>/</kbd></span>
-      <button class="hero-search-submit" type="submit" aria-label="Search" data-tooltip="Search"><span aria-hidden="true">↑</span></button>
+      <input type="search" name="q" id="hero-search-input" placeholder="Ask a question, find a concept, or enter a section…" maxlength="300" aria-label="Search the CTPBOK" enterkeyhint="search">
+      <button class="search-dialog-trigger hero-dialog-trigger" type="button" data-open-palette aria-label="Open search dialog" title="Open search dialog (/ or Ctrl+K)"><kbd aria-hidden="true">/</kbd></button>
+      <button class="hero-search-submit" type="submit" aria-label="Search" data-tooltip="Search"><span class="search-submit-label">Search</span><span aria-hidden="true">↗</span></button>
+      </div>
     </form>
+    <div class="hero-scope" aria-label="Reference coverage">143 operations <span aria-hidden="true">·</span> 64 components <span aria-hidden="true">·</span> Full reference and glossary</div>
     <div class="hero-chips" aria-label="Example searches">
       <a class="hero-chip" href="{{ '/search.html' | relative_url }}?q=5.6.1" data-hero-query="5.6.1">5.6.1 Classify the obstacle</a>
       <a class="hero-chip" href="{{ '/search.html' | relative_url }}?q=epistemic+warrant" data-hero-query="epistemic warrant">Epistemic warrant</a>
