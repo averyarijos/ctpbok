@@ -736,7 +736,7 @@
   }
 
   if(box){
-    if(realDOM) box.setAttribute('aria-live','polite');
+    if(realDOM) box.setAttribute('aria-busy','true');
     var q=(new URLSearchParams(location.search).get('q')||'').slice(0,300);
     if(pageInput) pageInput.value=q;
     if(headerInput){headerInput.value=q;headerInput.closest('form').classList.toggle('has-query',!!q);}
@@ -764,6 +764,9 @@
       function choice(value,name){var opt=document.createElement('option');opt.value=value;opt.textContent=name;filter.appendChild(opt);}
       choice('all','All results ('+hits.length+')');
       Array.from(counts.keys()).sort().forEach(function(k){choice(k,k+' ('+counts.get(k)+')');});
+      var requestedType=new URLSearchParams(location.search).get('type');
+      if(requestedType==='Glossary'&&!counts.has('Glossary'))choice('Glossary','Glossary (0)');
+      if(requestedType&&(counts.has(requestedType)||requestedType==='Glossary'))filter.value=requestedType;
       var summary=document.createElement('p');summary.className='search-result-count';summary.setAttribute('role','status');
       var facet=document.createElement('div');facet.className='search-result-facet';facet.append(label,filter);
       controls.append(summary,facet);box.appendChild(controls);
@@ -799,14 +802,23 @@
           }
           ul.appendChild(li);
         });
+        if(!filtered.length){var empty=document.createElement('li');empty.className='search-empty-state';empty.textContent='No results in this category. Choose All results to broaden your search.';ul.appendChild(empty);}
         more.hidden=filtered.length<=limit;
       }
-      filter.addEventListener('change',function(){limit=50;renderResults();});
-      more.addEventListener('click',function(){limit+=50;renderResults();});
+      filter.addEventListener('change',function(){
+        limit=50;
+        try{var current=new URL(location.href);if(filter.value==='all')current.searchParams.delete('type');else current.searchParams.set('type',filter.value);history.replaceState(null,'',current.href);}catch(_){}
+        renderResults();
+      });
+      more.addEventListener('click',function(){
+        var previous=limit;limit+=50;renderResults();
+        var next=ul.children[previous];if(next){var link=next.querySelector('a');if(link)link.focus();}
+      });
       renderResults();
     };
     box.textContent='Searching the reference…';
     loadSearchIndex().then(function(result){
+      if(realDOM)box.removeAttribute('aria-busy');
       if(!result.entries.length){box.textContent=navigator.onLine?'Search index unavailable.':'Search index is not on this device yet. Connect once and search, or download the corpus from the Install & offline guide, and search will work offline.';return;}
       run(result.entries);
       if(result.partial){
@@ -985,7 +997,8 @@
   var isHome=path==='/' || /\/ctpbok\/?$/.test(path);
   var isSearch=/\/search\.html$/.test(path);
   var title=(post && post.dataset.pageTitle) || document.title.replace(/\s*\|\s*CTPBOK\s*$/,'');
-  var pageUrl=(post && post.dataset.pageUrl) || (location.origin+location.pathname);
+  var canonicalPageUrl=(post && post.dataset.pageUrl) || (location.origin+location.pathname);
+  var pageUrl=location.origin+location.pathname;
 
   // ---- storage helpers (private mode / quota safe) ----
   function readList(key){
@@ -1042,6 +1055,12 @@
   }
 
   function citationText(){
+    var publication=post && post.dataset.publication;
+    if(publication){
+      var edition=publication==='web-extension'?'Web extension (not in the Version 3.0 deposit)':publication==='expanded-glossary'?'Expanded web glossary (not the archived glossary)':'Live web reference';
+      var date=new Date().toISOString().slice(0,10);
+      return 'Rijos, Avery (2026). “'+title+'.” CTPBOK. '+edition+'. '+canonicalPageUrl+' (accessed '+date+'). Related authoritative deposit: https://doi.org/'+DOI+'.';
+    }
     if(isHome) return 'Rijos, Avery (2026). The Critical Technical Pluralism Body of Knowledge (CTPBOK), Version 3.0. https://doi.org/'+DOI+' — '+pageUrl;
     return 'Rijos, Avery (2026). “'+title+'.” In The Critical Technical Pluralism Body of Knowledge (CTPBOK), Version 3.0. https://doi.org/'+DOI+' — '+pageUrl;
   }
@@ -1063,7 +1082,7 @@
   if(tools && !isSearch){
     var cite=document.createElement('button');
     cite.type='button'; cite.className='tool-button'; cite.textContent='Copy citation';
-    cite.setAttribute('data-tooltip','Copy a Version 3.0 citation');
+    cite.setAttribute('data-tooltip','Copy citation for the current web page');
     cite.addEventListener('click',function(){
       copyText(citationText(),function(ok){
         if(!ok) return;
@@ -2007,4 +2026,63 @@
     numberLinks:function(){return numberLinks;},
     markGlossary:markGlossary
   };
+})();
+
+// Shared workspace controls. Native details and links provide no-script navigation.
+// Preferences are local and namespaced independently of existing reading data.
+(function(){
+  if(!document.querySelector || !document.createElement) return;
+  var explore=document.getElementById('nav-explore');
+  if(explore){
+    document.addEventListener('pointerdown',function(e){if(explore.open&&!explore.contains(e.target))explore.open=false;});
+    document.addEventListener('focusin',function(e){if(explore.open&&!explore.contains(e.target))explore.open=false;});
+    explore.addEventListener('keydown',function(e){if(e.key==='Escape'&&explore.open){e.preventDefault();explore.open=false;explore.querySelector('summary').focus();}});
+  }
+  var post=document.querySelector('.post:not(.home-post):not(.search-post)');
+  if(!post || document.body.classList.contains('network-workspace')) return;
+  function stored(key,fallback){try{var value=localStorage.getItem(key);return value===null?fallback:value==='true';}catch(_){return fallback;}}
+  function persist(key,value){try{localStorage.setItem(key,String(value));}catch(_){}}
+  var tools=post.querySelector('.post-tools');
+  if(tools){
+    var button=document.createElement('button');
+    button.type='button';button.className='tool-button focus-mode-button';
+    button.setAttribute('data-tooltip','Hide reference navigation and page outline');
+    function mode(on){
+      document.body.classList.toggle('reader-focus',on);
+      button.setAttribute('aria-pressed',String(on));
+      button.textContent=on?'Exit focus':'Focus mode';
+    }
+    mode(stored('ctpbok.reader.focus',false));
+    button.addEventListener('click',function(){var on=!document.body.classList.contains('reader-focus');mode(on);persist('ctpbok.reader.focus',on);});
+    tools.appendChild(button);
+  }
+  var toc=document.getElementById('page-toc');
+  if(toc && toc.querySelector('.toc-label')){
+    var key='ctpbok.reader.outlineDetails',lastActive=null;
+    var label=document.createElement('label');label.className='outline-mode-control';
+    var check=document.createElement('input');check.type='checkbox';check.checked=stored(key,false);
+    label.append(check,document.createTextNode('Show all subsection details'));
+    toc.parentNode.insertBefore(label,toc);
+    function update(force){
+      var current=toc.querySelector('[aria-current="location"]');
+      if(force!==true && current===lastActive)return;lastActive=current;
+      toc.classList.toggle('outline-condensed',!check.checked);
+      var items=Array.from(toc.querySelectorAll('li'));
+      var active=items.findIndex(function(li){return li.querySelector('[aria-current="location"]');});
+      var group=active;
+      while(group>=0&&items[group].classList.contains('toc-label'))group--;
+      items.forEach(function(li,i){
+        var inGroup=false;
+        if(group>=0&&i>group&&li.classList.contains('toc-label')){
+          var start=i;while(start>=0&&items[start].classList.contains('toc-label'))start--;
+          inGroup=start===group;
+        }
+        if(!li.classList.contains('toc-label'))return;
+        li.classList.toggle('toc-active-group',inGroup);
+      });
+    }
+    check.addEventListener('change',function(){persist(key,check.checked);update(true);});
+    if(typeof MutationObserver!=='undefined')new MutationObserver(update).observe(toc,{subtree:true,attributes:true,attributeFilter:['aria-current']});
+    update(true);
+  }
 })();

@@ -37,6 +37,7 @@
     var mode = container.getAttribute('data-mode') || 'full';
     var src = container.getAttribute('data-src') || 'assets/data/network.json';
     container.classList.add('network-app');
+    if(mode==='full') container.id='network-workspace';
     container.setAttribute('aria-label', 'Interactive network diagram analysis');
 
     var toolbar = el('div', 'network-toolbar');
@@ -87,6 +88,17 @@
     var resetBtn = el('button', 'network-reset', 'Reset view');
     resetBtn.type = 'button';
     toolbar.appendChild(resetBtn);
+    if(mode==='full'){
+      var zoomControls=el('div','network-zoom-controls');
+      function zoomButton(label,text,action){
+        var button=el('button','network-reset',text);button.type='button';button.setAttribute('aria-label',label);
+        button.addEventListener('click',action);zoomControls.appendChild(button);
+      }
+      zoomButton('Zoom out','−',function(){zoomGraph(.8);});
+      zoomButton('Zoom in','+',function(){zoomGraph(1.25);});
+      zoomButton('Fit graph to view','Fit',function(){if(data){fitView();draw();}});
+      toolbar.appendChild(zoomControls);
+    }
     if (mode === 'embed') {
       var open = el('a', 'network-open-full', 'Open full Network Analysis →');
       open.href = 'network-analysis.html';
@@ -112,7 +124,7 @@
     canvas.setAttribute('role', 'img');
     canvas.setAttribute('aria-label',
       'Force-directed network of traditions, parameters, register entries, and architectures. ' +
-      'Drag to pan, scroll to zoom, click a node for details. Use the search box or the node list below for keyboard access.');
+      'Drag to pan, focus the canvas to use wheel zoom, or use the zoom buttons. Click a node for details. Use the search box or the node list below for keyboard access.');
     var detail = el('aside', 'network-detail');
     detail.setAttribute('aria-live', 'polite');
     detail.appendChild(el('p', 'network-detail-hint', mode === 'embed'
@@ -135,7 +147,9 @@
     fallback.appendChild(fallbackBody);
     if (mode === 'full') container.appendChild(fallback);
 
+    var searchMessage=el('p','network-status');searchMessage.setAttribute('role','status');container.insertBefore(searchMessage,legend.parentNode===container?legend:main);
     var status = el('p', 'network-status', 'Loading network data…');
+    status.setAttribute('role','status');
     container.appendChild(status);
 
     var data = null, nodes = [], edges = [], byId = {};
@@ -871,12 +885,20 @@
       }
       drag = null; pan = null;
     });
-    canvas.addEventListener('wheel', function (ev) {
-      if (mode === 'embed') return; // overview is fitted; page scroll wins
-      ev.preventDefault();
-      view.k = Math.min(4, Math.max(0.25, view.k * (ev.deltaY < 0 ? 1.12 : 0.89)));
+    function zoomGraph(factor){
+      if(!data)return;
+      var before=view.k;
+      view.k=Math.min(4,Math.max(Math.min(.1,fitK),before*factor));
+      view.x*=view.k/before;view.y*=view.k/before;
       draw();
+    }
+    canvas.addEventListener('wheel', function (ev) {
+      // Page scrolling and native browser zoom remain available unless the graph has focus.
+      if (mode === 'embed' || document.activeElement!==canvas || ev.ctrlKey || ev.metaKey) return;
+      ev.preventDefault();zoomGraph(ev.deltaY < 0 ? 1.12 : 0.89);
     }, { passive: false });
+    canvas.addEventListener('pointercancel',function(){drag=null;pan=null;});
+    canvas.addEventListener('lostpointercapture',function(){drag=null;pan=null;});
     canvas.addEventListener('keydown', function (ev) {
       if (mode === 'embed') {
         var idx = ovSelected ? ovNodes.indexOf(ovSelected) : -1;
@@ -896,22 +918,28 @@
     });
 
     search.addEventListener('change', function () {
+      searchMessage.textContent='';
       var q = search.value.trim().toLowerCase();
+      if(!q){if(mode==='embed')ovSelect(null);else select(null,false);return;}
       if (mode === 'embed') {
         var ohit = ovNodes.find(function (n) {
           return n.label.toLowerCase().indexOf(q) >= 0 ||
                  n.full.toLowerCase().indexOf(q) >= 0;
         });
-        if (ohit) ovSelect(ohit);
+        if (ohit) ovSelect(ohit); else searchMessage.textContent='No matching network node.';
         return;
       }
       var hit = nodes.find(function (n) { return n.label.toLowerCase() === q; }) ||
                 nodes.find(function (n) { return n.label.toLowerCase().indexOf(q) >= 0; });
       if (hit) {
         if (typeSelect) typeSelect.value = 'all';
+        if (fieldSelect) fieldSelect.value = 'all';
+        if (dispSelect) dispSelect.value = 'all';
+        if (showAll && (hit.type==='component'||hit.type==='school')) showAll.checked=true;
         select(hit, true);
         view.x = -hit.x * view.k; view.y = -hit.y * view.k; draw();
-      }
+        searchMessage.textContent='Selected '+hit.label+'.';
+      }else searchMessage.textContent='No matching network node.';
     });
     [typeSelect, fieldSelect, dispSelect, showAll].forEach(function (sel) {
       if (sel) sel.addEventListener('change', function () { ticks = 0; fitView(); animate(); draw(); });
@@ -925,7 +953,8 @@
       if (showAll) showAll.checked = false;
       search.value = ''; select(null, false); layout(); draw();
     });
-    window.addEventListener('resize', resize);
+    if(typeof ResizeObserver!=='undefined')new ResizeObserver(resize).observe(canvas);
+    else window.addEventListener('resize', resize);
     new MutationObserver(draw).observe(document.documentElement,
       { attributes: true, attributeFilter: ['data-theme'] });
 
@@ -962,7 +991,7 @@
           status.textContent = nodes.length + ' nodes · ' + edges.length +
             ' edges · generated from the corpus by tools/build_network_data.py. ' +
             'Schools and components are hidden by default for legibility; ' +
-            'drag to pan, scroll to zoom, click a node; [ and ] cycle nodes on the canvas.';
+            'drag to pan, use zoom controls or focus canvas for wheel zoom; [ and ] cycle nodes on the canvas.';
           renderStats(); renderFallback(); resize(); layout(); draw();
         }
       }).catch(function (err) {
