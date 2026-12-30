@@ -512,3 +512,24 @@ body.home .home-post>.post-content,body.home .home-post>.post-trust,body.home .h
   a{color:#000;text-decoration:underline}
   .site-footer{padding:1rem 0;background:#fff}
 }
+
+/* ---- 12. Mass cross-linking: glossary meta, schools, panels ------------ */
+.glossary-popover-distinction{font-size:.84rem;line-height:1.55;color:var(--text)}
+.glossary-popover-meta{font-size:.8rem;line-height:1.55;color:var(--muted)}
+.glossary-popover-meta a{font-weight:600}
+.post-content p.glossary-meta{font-size:.86rem;line-height:1.65;color:var(--muted);border-left:3px solid var(--accent-soft);padding:.15rem 0 .15rem .8rem;margin:.35rem 0 1.4rem}
+.post-content p.glossary-meta strong{color:var(--text)}
+.post-content p.glossary-distinction{color:var(--muted);font-style:italic}
+.cross-reference-panel{margin-top:2.6rem;border-top:1px solid var(--border);padding-top:1.2rem}
+.cross-reference-panel h2{margin-top:0}
+.cross-reference-intro{color:var(--muted);font-size:.92rem}
+.cross-reference-row{display:flex;flex-wrap:wrap;gap:.4rem;align-items:baseline;margin:.7rem 0}
+.cross-reference-row strong{flex:0 0 100%;font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;color:var(--faint)}
+.cross-reference-chip{display:inline-block;padding:.18rem .6rem;border:1px solid var(--border);border-radius:999px;background:var(--inset);font-size:.84rem;line-height:1.45;text-decoration:none}
+.cross-reference-chip:hover{border-color:var(--accent);color:var(--accent-strong);background:var(--accent-soft)}
+.cross-reference-hub{font-weight:600}
+.school-term-list{columns:2;column-gap:2.2rem}
+.school-term-list li{break-inside:avoid;margin:.22rem 0}
+@media(max-width:640px){.school-term-list{columns:1}}
+.number-link{font-variant-numeric:tabular-nums;text-decoration:underline dotted var(--accent) .08em;text-underline-offset:.24em}
+.number-link:hover{color:var(--accent-strong);background:var(--accent-soft)}

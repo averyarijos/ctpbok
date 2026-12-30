@@ -116,7 +116,13 @@
     if(indexPromise) return indexPromise;
     var articleIndex=window.CTPBOK_SEARCH_INDEX?Promise.resolve(window.CTPBOK_SEARCH_INDEX):fetch('search.json').then(function(r){if(!r.ok)throw Error('index');return r.json();});
     var operationIndex=fetch('assets/data/operation-search.json').then(function(r){if(!r.ok)throw Error('operation index');return r.json();});
-    indexPromise=Promise.allSettled([articleIndex,operationIndex]).then(function(results){
+    var glossaryIndex=fetch('assets/data/glossary.json').then(function(r){if(!r.ok)throw Error('glossary index');return r.json();}).then(function(entries){
+      return entries.map(function(e){return {title:e.term,content:e.definition+' '+(e.distinction||'')+' '+((e.schools||[]).join(' ')),url:e.url,kind:'glossary'};});
+    });
+    var schoolIndex=fetch('assets/data/schools.json').then(function(r){if(!r.ok)throw Error('school index');return r.json();}).then(function(entries){
+      return entries.map(function(e){return {title:e.name,content:e.summary+' '+e.asks,url:e.url,kind:'school'};});
+    });
+    indexPromise=Promise.allSettled([articleIndex,operationIndex,glossaryIndex,schoolIndex]).then(function(results){
       var all=results.filter(function(r){return r.status==='fulfilled';}).flatMap(function(r){return r.value;});
       return {entries:all,partial:results.some(function(r){return r.status==='rejected';})};
     });
@@ -163,6 +169,7 @@
   }
   function kindLabel(p){
     if(p.kind==='operation') return 'Operation '+(p.id||'');
+    if(p.kind==='school') return 'School of thought';
     if(p.kind==='glossary' || (p.url||'').indexOf('appendix-d')===0) return 'Glossary';
     return 'Article';
   }
@@ -1432,10 +1439,14 @@
     }
   });
 
-  // ---- glossary tap-definitions ----
-  var glossaryMarked=0, glossaryPopover=null, glossaryFor=null;
-  var isArticle=content && reader && !reader.isHome && !reader.isSearch &&
-    !/glossary-index\.html$|appendix-d-cross-referenced-glossary\.html$/.test(location.pathname);
+  // ---- glossary tap-definitions + mass cross-linking ----
+  // Every technical term is defined in the glossary (no assumed knowledge);
+  // the first mention in an article becomes a tap-definition, and each
+  // article ends with a Cross-references panel linking the concepts it
+  // uses, the schools of thought they come from, and the sections it cites.
+  var glossaryMarked=0, glossaryPopover=null, glossaryFor=null, crossRefCount=0;
+  var isGlossaryPage=/glossary-index\.html$|appendix-d-cross-referenced-glossary\.html$|glossary-schools\.html$|school-[a-z0-9-]+\.html$/.test(location.pathname);
+  var isArticle=content && reader && !reader.isHome && !reader.isSearch && !isGlossaryPage;
   function hideGlossary(returnFocus){
     if(glossaryPopover) glossaryPopover.hidden=true;
     if(glossaryFor){
@@ -1443,6 +1454,12 @@
       if(returnFocus) glossaryFor.focus();
     }
     glossaryFor=null;
+  }
+  function glossaryLink(url,text,className){
+    var a=document.createElement('a');
+    a.href=search?search.safe(url)||url:url;
+    a.textContent=text; if(className) a.className=className;
+    return a;
   }
   function showGlossary(button,entry){
     if(glossaryFor===button && glossaryPopover && !glossaryPopover.hidden){
@@ -1461,38 +1478,65 @@
     term.className='glossary-popover-term'; term.textContent=entry.term;
     var def=document.createElement('span');
     def.className='glossary-popover-def'; def.textContent=entry.definition;
-    var link=document.createElement('a');
-    link.className='glossary-popover-link';
-    link.href=search?search.safe(entry.url)||entry.url:entry.url;
-    link.textContent='Full glossary entry →';
-    glossaryPopover.append(term,def,link);
+    glossaryPopover.append(term,def);
+    if(entry.distinction){
+      var dist=document.createElement('span');
+      dist.className='glossary-popover-distinction'; dist.textContent=entry.distinction;
+      glossaryPopover.appendChild(dist);
+    }
+    if(entry.schools && entry.schools.length){
+      var schools=document.createElement('span');
+      schools.className='glossary-popover-meta';
+      schools.appendChild(document.createTextNode('School of thought: '));
+      entry.schools.forEach(function(school,i){
+        if(i) schools.appendChild(document.createTextNode(' · '));
+        schools.appendChild(glossaryLink(school.url,school.name));
+      });
+      glossaryPopover.appendChild(schools);
+    }
+    if(entry.related && entry.related.length){
+      var related=document.createElement('span');
+      related.className='glossary-popover-meta';
+      related.appendChild(document.createTextNode('Related: '));
+      entry.related.slice(0,5).forEach(function(rel,i){
+        if(i) related.appendChild(document.createTextNode(' · '));
+        related.appendChild(glossaryLink(rel.url,rel.term));
+      });
+      glossaryPopover.appendChild(related);
+    }
+    glossaryPopover.appendChild(glossaryLink(entry.url,'Full glossary entry →','glossary-popover-link'));
     glossaryPopover.setAttribute('aria-label','Definition: '+entry.term);
     glossaryPopover.hidden=false;
     glossaryFor=button;
     button.setAttribute('aria-expanded','true');
     placeFixed(glossaryPopover,button.getBoundingClientRect(),
-      Math.min(320,window.innerWidth-16));
+      Math.min(340,window.innerWidth-16));
   }
+  // First-mention marking with a first-word index, so hundreds of terms
+  // and aliases stay fast even on the longest articles.
   function markGlossary(entries){
-    var terms=entries.filter(function(e){return e.mark;})
-      .sort(function(a,b){return b.term.length-a.term.length;});
-    if(!terms.length || !content) return 0;
-    var byLower={};
-    terms.forEach(function(e){byLower[e.term.toLowerCase()]=e;});
-    var pattern=new RegExp('(?<![A-Za-z0-9])('+
-      terms.map(function(e){
-        return e.term.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
-      }).join('|')+')(?![A-Za-z0-9])','gi');
-    var marked={}, count=0, CAP=25;
-    var blocks=content.querySelectorAll('p,li');
+    var byFirstWord={};
+    entries.filter(function(e){return e.mark;}).forEach(function(entry){
+      [entry.term].concat(entry.aliases||[]).forEach(function(name){
+        var key=name.toLowerCase().split(/[^a-z0-9]+/).filter(Boolean)[0];
+        if(!key) return;
+        (byFirstWord[key]=byFirstWord[key]||[]).push({name:name,lower:name.toLowerCase(),entry:entry});
+      });
+    });
+    Object.keys(byFirstWord).forEach(function(key){
+      byFirstWord[key].sort(function(a,b){return b.name.length-a.name.length;});
+    });
+    if(!content) return {count:0,found:[]};
+    var marked={}, found=[], count=0, CAP=80;
+    var blocks=content.querySelectorAll('p,li,td,blockquote');
     for(var b=0;b<blocks.length && count<CAP;b++){
       var block=blocks[b];
-      if(block.closest('.figure-caption,.inquiry-router,.domain-map,.continue-reading,table,pre,code')) continue;
+      if(block.closest('.figure-caption,.inquiry-router,.domain-map,.continue-reading,.cross-reference-panel,pre,code')) continue;
       if(block.classList.contains('figure-caption')) continue;
       var walker=document.createTreeWalker(block,NodeFilter.SHOW_TEXT,{
         acceptNode:function(node){
           var parent=node.parentElement;
-          if(!parent || parent.closest('a,button,code,pre,h1,h2,h3,h4,h5,h6,.glossary-term')) {
+          if(!parent || parent.closest('a,button,code,pre,h1,h2,h3,h4,h5,h6,.glossary-term,.cross-reference-panel')) {
             return NodeFilter.FILTER_REJECT;
           }
           return NodeFilter.FILTER_ACCEPT;
@@ -1501,40 +1545,185 @@
       var nodes=[];
       while(walker.nextNode()) nodes.push(walker.currentNode);
       for(var n=0;n<nodes.length && count<CAP;n++){
-        var node=nodes[n], text=node.nodeValue;
-        pattern.lastIndex=0;
-        var match;
-        while(count<CAP && (match=pattern.exec(text))!==null){
-          var key=match[1].toLowerCase();
-          if(marked[key]) continue;
-          var entry=byLower[key];
-          if(!entry) continue;
-          marked[key]=true; count++;
-          var after=node.splitText(match.index);
-          after.nodeValue=after.nodeValue.slice(match[1].length);
+        var node=nodes[n];
+        while(count<CAP){
+          var text=node.nodeValue, lower=text.toLowerCase();
+          var wordPattern=/[a-z0-9]+/g, match, hit=null;
+          while((match=wordPattern.exec(lower))!==null){
+            var candidates=byFirstWord[match[0]];
+            if(!candidates) continue;
+            for(var c=0;c<candidates.length;c++){
+              var cand=candidates[c];
+              if(marked[cand.entry.term.toLowerCase()]) continue;
+              if(lower.substr(match.index,cand.lower.length)!==cand.lower) continue;
+              var afterChar=text.charAt(match.index+cand.lower.length);
+              if(/[A-Za-z0-9]/.test(afterChar)) continue;
+              hit={index:match.index,length:cand.lower.length,entry:cand.entry};
+              break;
+            }
+            if(hit) break;
+          }
+          if(!hit) break;
+          marked[hit.entry.term.toLowerCase()]=true; count++; found.push(hit.entry);
+          var after=node.splitText(hit.index);
+          var label=after.nodeValue.slice(0,hit.length);
+          after.nodeValue=after.nodeValue.slice(hit.length);
           var button=document.createElement('button');
           button.type='button'; button.className='glossary-term';
-          button.textContent=match[1];
+          button.textContent=label;
           button.setAttribute('aria-haspopup','dialog');
           button.setAttribute('aria-expanded','false');
-          button.setAttribute('aria-label','Definition of '+entry.term);
+          button.setAttribute('aria-label','Definition of '+hit.entry.term);
           (function(btn,ent){
             btn.addEventListener('click',function(){showGlossary(btn,ent);});
-          })(button,entry);
+          })(button,hit.entry);
           node.parentNode.insertBefore(button,after);
-          node=after; text=after.nodeValue;
-          pattern.lastIndex=0;
+          node=after;
         }
       }
     }
+    return {count:count,found:found};
+  }
+  // Number cross-links: every section/component/operation reference in
+  // the text (§9.1, §§8.5 and 8.9, bare 1.1.1) links to its target, so
+  // the numbered architecture is interdependent like the glossary.
+  var numberLinks=0;
+  function linkNumbers(sections,operations){
+    if(!content) return 0;
+    var byId={};
+    (sections||[]).forEach(function(sec){byId[sec.id]={title:sec.title,url:sec.url};});
+    (operations||[]).forEach(function(op){byId[op.id]={title:op.title,url:op.url};});
+    var current=(document.title.match(/^(\d+\.\d+(?:\.\d+)?)\b/)||[])[1];
+    var blocks=content.querySelectorAll('p,li,td,blockquote');
+    var count=0;
+    blocks.forEach(function(block){
+      if(block.closest('.figure-caption,.inquiry-router,.domain-map,.continue-reading,.cross-reference-panel,pre,code')) return;
+      var walker=document.createTreeWalker(block,NodeFilter.SHOW_TEXT,{
+        acceptNode:function(node){
+          var parent=node.parentElement;
+          if(!parent || parent.closest('a,button,code,pre,h1,h2,h3,h4,h5,h6,.glossary-term,.cross-reference-panel')) {
+            return NodeFilter.FILTER_REJECT;
+          }
+          return NodeFilter.FILTER_ACCEPT;
+        }
+      });
+      var nodes=[];
+      while(walker.nextNode()) nodes.push(walker.currentNode);
+      nodes.forEach(function(node){
+        while(true){
+          var text=node.nodeValue;
+          var pattern=/(§§?\s*)?(\d{1,2}\.\d{1,2}(?:\.\d{1,2})?)(?![\d.])/g;
+          var match, hit=null;
+          while((match=pattern.exec(text))!==null){
+            var id=match[2];
+            if(!byId[id] || id===current) continue;
+            var before=text.slice(Math.max(0,match.index-14),match.index);
+            var after=text.slice(match.index+match[0].length,match.index+match[0].length+3);
+            if(!match[1]){
+              // Bare numbers: skip versions, figures, decimals, money, percents.
+              if(/(?:^|\s)(?:v|version|figure|fig\.|table|chapter|page|doi:?|\$|€|£)\s*$/i.test(before)) continue;
+              if(/^\s*%/.test(after)) continue;
+              if(/[\d.]$/.test(before)) continue;
+            }
+            hit={index:match.index,length:match[0].length,id:id};
+            break;
+          }
+          if(!hit) break;
+          var afterNode=node.splitText(hit.index);
+          var label=afterNode.nodeValue.slice(0,hit.length);
+          afterNode.nodeValue=afterNode.nodeValue.slice(hit.length);
+          var a=document.createElement('a');
+          a.className='number-link';
+          a.href=search?search.safe(byId[hit.id].url)||byId[hit.id].url:byId[hit.id].url;
+          a.textContent=label;
+          a.setAttribute('aria-label',byId[hit.id].title);
+          node.parentNode.insertBefore(a,afterNode);
+          node=afterNode; count++;
+        }
+      });
+    });
     return count;
+  }
+  // Wikipedia-style hub at the foot of every article: concepts used here,
+  // their schools of thought, and the sections this article cites.
+  function buildCrossReferences(found){
+    if(!content || !found.length) return 0;
+    var panel=document.createElement('section');
+    panel.className='cross-reference-panel';
+    panel.setAttribute('aria-label','Cross-references');
+    var heading=document.createElement('h2');
+    heading.textContent='Cross-references';
+    var intro=document.createElement('p');
+    intro.className='cross-reference-intro';
+    intro.textContent='No term is assumed. Concepts used in this article are defined in the glossary and grouped by school of thought.';
+    panel.append(heading,intro);
+    function chipList(label,links){
+      if(!links.length) return;
+      var row=document.createElement('p');
+      row.className='cross-reference-row';
+      var strong=document.createElement('strong');
+      strong.textContent=label;
+      row.appendChild(strong);
+      links.forEach(function(link){
+        row.appendChild(glossaryLink(link.url,link.text,'cross-reference-chip'));
+      });
+      panel.appendChild(row);
+    }
+    var concepts=found.slice().sort(function(a,b){return a.term.localeCompare(b.term);})
+      .slice(0,48).map(function(e){return {text:e.term,url:e.url};});
+    chipList('Concepts defined',concepts);
+    var schoolMap={};
+    found.forEach(function(e){
+      (e.schools||[]).forEach(function(school){schoolMap[school.name]=school;});
+    });
+    chipList('Schools of thought',Object.keys(schoolMap).sort().map(function(name){
+      return {text:name,url:schoolMap[name].url};
+    }));
+    var sectionMap={};
+    content.querySelectorAll('a[href]').forEach(function(a){
+      var href=a.getAttribute('href')||'';
+      var m=href.match(/^(\d+-\d+-[a-z0-9-]+\.html)(#[a-z0-9-]+)?$/);
+      if(!m || sectionMap[m[1]]) return;
+      var label=(a.textContent||'').replace(/\s+/g,' ').trim();
+      if(label.length>90) label=label.slice(0,90)+'…';
+      sectionMap[m[1]]={text:label||m[1],url:href};
+    });
+    chipList('Sections cited',Object.keys(sectionMap).slice(0,24).map(function(k){return sectionMap[k];}));
+    var opMap={};
+    content.querySelectorAll('a[href*="#"]').forEach(function(a){
+      var href=a.getAttribute('href')||'';
+      var label=(a.textContent||'').replace(/\s+/g,' ').trim();
+      var m=label.match(/^(\d+\.\d+\.\d+)\b/);
+      if(m && !opMap[m[1]]) opMap[m[1]]={text:label.slice(0,80),url:href};
+    });
+    chipList('Operations cited',Object.keys(opMap).sort().slice(0,24).map(function(k){return opMap[k];}));
+    var hub=document.createElement('p');
+    hub.className='cross-reference-hub';
+    hub.appendChild(glossaryLink('appendix-d-cross-referenced-glossary.html','Browse the full glossary →'));
+    hub.appendChild(document.createTextNode('  ·  '));
+    hub.appendChild(glossaryLink('glossary-schools.html','Glossary by school of thought →'));
+    panel.appendChild(hub);
+    content.appendChild(panel);
+    return concepts.length;
+  }
+  if(isArticle || isGlossaryPage){
+    Promise.allSettled([
+      fetch('assets/data/sections.json').then(function(r){return r.ok?r.json():[];}),
+      fetch('assets/data/operation-search.json').then(function(r){return r.ok?r.json():[];})
+    ]).then(function(results){
+      var sections=results[0].status==='fulfilled'?results[0].value:[];
+      var operations=results[1].status==='fulfilled'?results[1].value:[];
+      numberLinks=linkNumbers(sections,operations);
+    }).catch(function(){ /* cross-links are an enhancement */ });
   }
   if(isArticle){
     fetch('assets/data/glossary.json').then(function(r){
       if(!r.ok) throw Error('glossary');
       return r.json();
     }).then(function(entries){
-      glossaryMarked=markGlossary(entries);
+      var result=markGlossary(entries);
+      glossaryMarked=result.count;
+      crossRefCount=buildCrossReferences(result.found);
     }).catch(function(){ /* definitions are an enhancement */ });
     document.addEventListener('keydown',function(e){
       if(e.key==='Escape' && glossaryPopover && !glossaryPopover.hidden){
@@ -1555,6 +1744,8 @@
     openPalette:openPalette,closePalette:closePalette,
     eligibleLink:eligibleLink,hidePreview:hidePreview,
     glossaryMarked:function(){return glossaryMarked;},
+    crossRefCount:function(){return crossRefCount;},
+    numberLinks:function(){return numberLinks;},
     markGlossary:markGlossary
   };
 })();

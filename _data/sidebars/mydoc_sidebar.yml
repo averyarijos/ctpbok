@@ -534,6 +534,9 @@ entries:
     - title: "Appendix D   /   Cross-referenced glossary"
       url: /appendix-d-cross-referenced-glossary.html
       output: web
+    - title: "Glossary by school of thought"
+      url: /glossary-schools.html
+      output: web
     - title: "A      Glossary index"
       url: /a-glossary-index.html
       output: web
@@ -552,11 +555,20 @@ entries:
     - title: "F      Glossary index"
       url: /f-glossary-index.html
       output: web
+    - title: "G      Glossary index"
+      url: /g-glossary-index.html
+      output: web
     - title: "H      Glossary index"
       url: /h-glossary-index.html
       output: web
     - title: "I      Glossary index"
       url: /i-glossary-index.html
+      output: web
+    - title: "J      Glossary index"
+      url: /j-glossary-index.html
+      output: web
+    - title: "K      Glossary index"
+      url: /k-glossary-index.html
       output: web
     - title: "L      Glossary index"
       url: /l-glossary-index.html
@@ -572,6 +584,9 @@ entries:
       output: web
     - title: "P      Glossary index"
       url: /p-glossary-index.html
+      output: web
+    - title: "Q      Glossary index"
+      url: /q-glossary-index.html
       output: web
     - title: "R      Glossary index"
       url: /r-glossary-index.html

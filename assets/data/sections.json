@@ -1,0 +1,482 @@
+[
+ {
+  "id": "1.0",
+  "title": "1.0 Foundations",
+  "url": "1-0-foundations.html#10-foundations"
+ },
+ {
+  "id": "1.1",
+  "title": "1.1 Ontological orientation",
+  "url": "1-1-ontological-orientation.html#11-ontological-orientation"
+ },
+ {
+  "id": "1.2",
+  "title": "1.2 Epistemic fallibilism and realism",
+  "url": "1-2-epistemic-fallibilism-and-realism.html#12-epistemic-fallibilism-and-realism"
+ },
+ {
+  "id": "1.3",
+  "title": "1.3 Material grounding",
+  "url": "1-3-material-grounding.html#13-material-grounding"
+ },
+ {
+  "id": "1.4",
+  "title": "1.4 Pluralism and non-monism",
+  "url": "1-4-pluralism-and-non-monism.html#14-pluralism-and-non-monism"
+ },
+ {
+  "id": "1.5",
+  "title": "1.5 Normative transparency",
+  "url": "1-5-normative-transparency.html#15-normative-transparency"
+ },
+ {
+  "id": "1.6",
+  "title": "1.6 Technical rationality and intellectual autonomy",
+  "url": "1-6-technical-rationality-and-intellectual-autonomy.html#16-technical-rationality-and-intellectual-autonomy"
+ },
+ {
+  "id": "1.7",
+  "title": "1.7 Epistemic warrant",
+  "url": "1-7-epistemic-warrant.html#17-epistemic-warrant"
+ },
+ {
+  "id": "1.8",
+  "title": "1.8 The knowing subject",
+  "url": "1-8-the-knowing-subject.html#18-the-knowing-subject"
+ },
+ {
+  "id": "2.0",
+  "title": "2.0 Constitution of inquiry",
+  "url": "2-0-constitution-of-inquiry.html#20-constitution-of-inquiry"
+ },
+ {
+  "id": "2.1",
+  "title": "2.1 Problematization",
+  "url": "2-1-problematization.html#21-problematization"
+ },
+ {
+  "id": "2.2",
+  "title": "2.2 Conceptual analysis",
+  "url": "2-2-conceptual-analysis.html#22-conceptual-analysis"
+ },
+ {
+  "id": "2.3",
+  "title": "2.3 Boundary determination",
+  "url": "2-3-boundary-determination.html#23-boundary-determination"
+ },
+ {
+  "id": "2.4",
+  "title": "2.4 Abstraction and analytical levels",
+  "url": "2-4-abstraction-and-analytical-levels.html#24-abstraction-and-analytical-levels"
+ },
+ {
+  "id": "2.5",
+  "title": "2.5 Standpoint and interpretive inquiry",
+  "url": "2-5-standpoint-and-interpretive-inquiry.html#25-standpoint-and-interpretive-inquiry"
+ },
+ {
+  "id": "2.6",
+  "title": "2.6 Question classification and analytical purpose",
+  "url": "2-6-question-classification-and-analytical-purpose.html#26-question-classification-and-analytical-purpose"
+ },
+ {
+  "id": "2.7",
+  "title": "2.7 Construction and transfer of abstractions",
+  "url": "2-7-construction-and-transfer-of-abstractions.html#27-construction-and-transfer-of-abstractions"
+ },
+ {
+  "id": "2.8",
+  "title": "2.8 Representation and modeling",
+  "url": "2-8-representation-and-modeling.html#28-representation-and-modeling"
+ },
+ {
+  "id": "3.0",
+  "title": "3.0 Analysis of actuality",
+  "url": "3-0-analysis-of-actuality.html#30-analysis-of-actuality"
+ },
+ {
+  "id": "3.1",
+  "title": "3.1 Structural thinking",
+  "url": "3-1-structural-thinking.html#31-structural-thinking"
+ },
+ {
+  "id": "3.2",
+  "title": "3.2 Functional thinking",
+  "url": "3-2-functional-thinking.html#32-functional-thinking"
+ },
+ {
+  "id": "3.3",
+  "title": "3.3 Technical and mechanism-oriented thinking",
+  "url": "3-3-technical-and-mechanism-oriented-thinking.html#33-technical-and-mechanism-oriented-thinking"
+ },
+ {
+  "id": "3.4",
+  "title": "3.4 Material thinking",
+  "url": "3-4-material-thinking.html#34-material-thinking"
+ },
+ {
+  "id": "3.5",
+  "title": "3.5 Relational and systemic thinking",
+  "url": "3-5-relational-and-systemic-thinking.html#35-relational-and-systemic-thinking"
+ },
+ {
+  "id": "3.6",
+  "title": "3.6 Causal thinking",
+  "url": "3-6-causal-thinking.html#36-causal-thinking"
+ },
+ {
+  "id": "3.7",
+  "title": "3.7 Processual and temporal thinking",
+  "url": "3-7-processual-and-temporal-thinking.html#37-processual-and-temporal-thinking"
+ },
+ {
+  "id": "3.8",
+  "title": "3.8 Historical and contextual thinking",
+  "url": "3-8-historical-and-contextual-thinking.html#38-historical-and-contextual-thinking"
+ },
+ {
+  "id": "3.9",
+  "title": "3.9 Agent, institutional, and interpretive thinking",
+  "url": "3-9-agent-institutional-and-interpretive-thinking.html#39-agent-institutional-and-interpretive-thinking"
+ },
+ {
+  "id": "3.10",
+  "title": "3.10 Meaning, experience and aesthetic judgment",
+  "url": "3-10-meaning-experience-and-aesthetic-judgment.html#310-meaning-experience-and-aesthetic-judgment"
+ },
+ {
+  "id": "4.0",
+  "title": "4.0 Critical interrogation",
+  "url": "4-0-critical-interrogation.html#40-critical-interrogation"
+ },
+ {
+  "id": "4.1",
+  "title": "4.1 Assumption analysis",
+  "url": "4-1-assumption-analysis.html#41-assumption-analysis"
+ },
+ {
+  "id": "4.2",
+  "title": "4.2 Constitutive and parametric critique",
+  "url": "4-2-constitutive-and-parametric-critique.html#42-constitutive-and-parametric-critique"
+ },
+ {
+  "id": "4.3",
+  "title": "4.3 Contradiction, constraint, and failure analysis",
+  "url": "4-3-contradiction-constraint-and-failure-analysis.html#43-contradiction-constraint-and-failure-analysis"
+ },
+ {
+  "id": "4.4",
+  "title": "4.4 Power and dependency critique",
+  "url": "4-4-power-and-dependency-critique.html#44-power-and-dependency-critique"
+ },
+ {
+  "id": "4.5",
+  "title": "4.5 Ideological and normative critique",
+  "url": "4-5-ideological-and-normative-critique.html#45-ideological-and-normative-critique"
+ },
+ {
+  "id": "4.6",
+  "title": "4.6 Epistemological critique and adversarial testing",
+  "url": "4-6-epistemological-critique-and-adversarial-testing.html#46-epistemological-critique-and-adversarial-testing"
+ },
+ {
+  "id": "4.7",
+  "title": "4.7 Formation and revision of objectives",
+  "url": "4-7-formation-and-revision-of-objectives.html#47-formation-and-revision-of-objectives"
+ },
+ {
+  "id": "5.0",
+  "title": "5.0 Analysis of possibility",
+  "url": "5-0-analysis-of-possibility.html#50-analysis-of-possibility"
+ },
+ {
+  "id": "5.1",
+  "title": "5.1 Possibilistic thinking",
+  "url": "5-1-possibilistic-thinking.html#51-possibilistic-thinking"
+ },
+ {
+  "id": "5.2",
+  "title": "5.2 Counterfactual thinking",
+  "url": "5-2-counterfactual-thinking.html#52-counterfactual-thinking"
+ },
+ {
+  "id": "5.3",
+  "title": "5.3 Parametric and configurational thinking",
+  "url": "5-3-parametric-and-configurational-thinking.html#53-parametric-and-configurational-thinking"
+ },
+ {
+  "id": "5.4",
+  "title": "5.4 Functional equivalence and substitution",
+  "url": "5-4-functional-equivalence-and-substitution.html#54-functional-equivalence-and-substitution"
+ },
+ {
+  "id": "5.5",
+  "title": "5.5 Architectural and design thinking",
+  "url": "5-5-architectural-and-design-thinking.html#55-architectural-and-design-thinking"
+ },
+ {
+  "id": "5.6",
+  "title": "5.6 Modal differentiation and possibility frontier",
+  "url": "5-6-modal-differentiation-and-possibility-frontier.html#56-modal-differentiation-and-possibility-frontier"
+ },
+ {
+  "id": "5.7",
+  "title": "5.7 Discovery and intellectual creativity",
+  "url": "5-7-discovery-and-intellectual-creativity.html#57-discovery-and-intellectual-creativity"
+ },
+ {
+  "id": "6.0",
+  "title": "6.0 Evaluation and intellectual judgment",
+  "url": "6-0-evaluation-and-intellectual-judgment.html#60-evaluation-and-intellectual-judgment"
+ },
+ {
+  "id": "6.1",
+  "title": "6.1 Evidential and epistemic judgment",
+  "url": "6-1-evidential-and-epistemic-judgment.html#61-evidential-and-epistemic-judgment"
+ },
+ {
+  "id": "6.2",
+  "title": "6.2 Comparative and contextual judgment",
+  "url": "6-2-comparative-and-contextual-judgment.html#62-comparative-and-contextual-judgment"
+ },
+ {
+  "id": "6.3",
+  "title": "6.3 Normative reasoning and objective constitution",
+  "url": "6-3-normative-reasoning-and-objective-constitution.html#63-normative-reasoning-and-objective-constitution"
+ },
+ {
+  "id": "6.4",
+  "title": "6.4 Objective plurality and multi-agent judgment",
+  "url": "6-4-objective-plurality-and-multi-agent-judgment.html#64-objective-plurality-and-multi-agent-judgment"
+ },
+ {
+  "id": "6.5",
+  "title": "6.5 Feasibility, viability, and robustness reasoning",
+  "url": "6-5-feasibility-viability-and-robustness-reasoning.html#65-feasibility-viability-and-robustness-reasoning"
+ },
+ {
+  "id": "6.6",
+  "title": "6.6 Trade-off and opportunity reasoning",
+  "url": "6-6-trade-off-and-opportunity-reasoning.html#66-trade-off-and-opportunity-reasoning"
+ },
+ {
+  "id": "6.7",
+  "title": "6.7 Distributional and consequence analysis",
+  "url": "6-7-distributional-and-consequence-analysis.html#67-distributional-and-consequence-analysis"
+ },
+ {
+  "id": "6.8",
+  "title": "6.8 Epistemic adjudication",
+  "url": "6-8-epistemic-adjudication.html#68-epistemic-adjudication"
+ },
+ {
+  "id": "6.9",
+  "title": "6.9 Uncertainty, ignorance and adaptive judgment",
+  "url": "6-9-uncertainty-ignorance-and-adaptive-judgment.html#69-uncertainty-ignorance-and-adaptive-judgment"
+ },
+ {
+  "id": "6.10",
+  "title": "6.10 Meta-ethics of evaluation",
+  "url": "6-10-meta-ethics-of-evaluation.html#610-meta-ethics-of-evaluation"
+ },
+ {
+  "id": "7.0",
+  "title": "7.0 Practical and transformative thinking",
+  "url": "7-0-practical-and-transformative-thinking.html#70-practical-and-transformative-thinking"
+ },
+ {
+  "id": "7.1",
+  "title": "7.1 Practical judgment and intervention",
+  "url": "7-1-practical-judgment-and-intervention.html#71-practical-judgment-and-intervention"
+ },
+ {
+  "id": "7.2",
+  "title": "7.2 Capability and enabling-condition analysis",
+  "url": "7-2-capability-and-enabling-condition-analysis.html#72-capability-and-enabling-condition-analysis"
+ },
+ {
+  "id": "7.3",
+  "title": "7.3 Strategic and transition thinking",
+  "url": "7-3-strategic-and-transition-thinking.html#73-strategic-and-transition-thinking"
+ },
+ {
+  "id": "7.4",
+  "title": "7.4 Experimental, adaptive, and reproductive thinking",
+  "url": "7-4-experimental-adaptive-and-reproductive-thinking.html#74-experimental-adaptive-and-reproductive-thinking"
+ },
+ {
+  "id": "7.5",
+  "title": "7.5 Experimental design and iterative learning",
+  "url": "7-5-experimental-design-and-iterative-learning.html#75-experimental-design-and-iterative-learning"
+ },
+ {
+  "id": "8.0",
+  "title": "8.0 Meta-methodological integration",
+  "url": "8-0-meta-methodological-integration.html#80-meta-methodological-integration"
+ },
+ {
+  "id": "8.1",
+  "title": "8.1 Selection of intellectual operations",
+  "url": "8-1-selection-of-intellectual-operations.html#81-selection-of-intellectual-operations"
+ },
+ {
+  "id": "8.2",
+  "title": "8.2 Integration across levels and perspectives",
+  "url": "8-2-integration-across-levels-and-perspectives.html#82-integration-across-levels-and-perspectives"
+ },
+ {
+  "id": "8.3",
+  "title": "8.3 Resolution of methodological conflict",
+  "url": "8-3-resolution-of-methodological-conflict.html#83-resolution-of-methodological-conflict"
+ },
+ {
+  "id": "8.4",
+  "title": "8.4 Synthesis and provisional closure",
+  "url": "8-4-synthesis-and-provisional-closure.html#84-synthesis-and-provisional-closure"
+ },
+ {
+  "id": "8.5",
+  "title": "8.5 Reflexivity and meta-methodological revision",
+  "url": "8-5-reflexivity-and-meta-methodological-revision.html#85-reflexivity-and-meta-methodological-revision"
+ },
+ {
+  "id": "8.6",
+  "title": "8.6 Intersubjective and collective inquiry",
+  "url": "8-6-intersubjective-and-collective-inquiry.html#86-intersubjective-and-collective-inquiry"
+ },
+ {
+  "id": "8.7",
+  "title": "8.7 Methodological interoperability",
+  "url": "8-7-methodological-interoperability.html#87-methodological-interoperability"
+ },
+ {
+  "id": "8.8",
+  "title": "8.8 Methodological economy and closure",
+  "url": "8-8-methodological-economy-and-closure.html#88-methodological-economy-and-closure"
+ },
+ {
+  "id": "8.9",
+  "title": "8.9 Methodological validation",
+  "url": "8-9-methodological-validation.html#89-methodological-validation"
+ },
+ {
+  "id": "9.0",
+  "title": "9.0 Applied synthesis and use of the reference architecture",
+  "url": "9-0-applied-synthesis-and-use-of-the-reference-architecture.html#90-applied-synthesis-and-use-of-the-reference-architecture"
+ },
+ {
+  "id": "9.1",
+  "title": "9.1 Worked inquiry — housing provision",
+  "url": "9-1-worked-inquiry-housing-provision.html#91-worked-inquiry-housing-provision"
+ },
+ {
+  "id": "9.2",
+  "title": "9.2 Navigating the domains during inquiry",
+  "url": "9-2-navigating-the-domains-during-inquiry.html#92-navigating-the-domains-during-inquiry"
+ },
+ {
+  "id": "9.3",
+  "title": "9.3 Intellectual outcomes rather than formal deliverables",
+  "url": "9-3-intellectual-outcomes-rather-than-formal-deliverables.html#93-intellectual-outcomes-rather-than-formal-deliverables"
+ },
+ {
+  "id": "9.4",
+  "title": "9.4 Development and revision of the body of knowledge",
+  "url": "9-4-development-and-revision-of-the-body-of-knowledge.html#94-development-and-revision-of-the-body-of-knowledge"
+ },
+ {
+  "id": "9.5",
+  "title": "9.5 Worked decision — who should control the work schedule?",
+  "url": "9-5-worked-decision-who-should-control-the-work-schedule.html#95-worked-decision-who-should-control-the-work-schedule"
+ },
+ {
+  "id": "9.6",
+  "title": "9.6 Selecting a method when inquiry stalls",
+  "url": "9-6-selecting-a-method-when-inquiry-stalls.html#96-selecting-a-method-when-inquiry-stalls"
+ },
+ {
+  "id": "9.7",
+  "title": "9.7 A reusable form of argument",
+  "url": "9-7-a-reusable-form-of-argument.html#97-a-reusable-form-of-argument"
+ },
+ {
+  "id": "9.8",
+  "title": "9.8 Assessing the quality of an inquiry",
+  "url": "9-8-assessing-the-quality-of-an-inquiry.html#98-assessing-the-quality-of-an-inquiry"
+ },
+ {
+  "id": "9.9",
+  "title": "9.9 Developing and testing CTP",
+  "url": "9-9-developing-and-testing-ctp.html#99-developing-and-testing-ctp"
+ },
+ {
+  "id": "9.10",
+  "title": "9.10 Worked adjudication — what did the cooperative improve?",
+  "url": "9-10-worked-adjudication-what-did-the-cooperative-improve.html#910-worked-adjudication-what-did-the-cooperative-improve"
+ },
+ {
+  "id": "9.11",
+  "title": "9.11 A comparative test of the framework",
+  "url": "9-11-a-comparative-test-of-the-framework.html#911-a-comparative-test-of-the-framework"
+ },
+ {
+  "id": "10.0",
+  "title": "10.0 Tools and techniques for thinking and analysis",
+  "url": "10-0-tools-and-techniques-for-thinking-and-analysis.html#100-tools-and-techniques-for-thinking-and-analysis"
+ },
+ {
+  "id": "10.1",
+  "title": "10.1 Foundations",
+  "url": "10-1-foundations.html#101-foundations"
+ },
+ {
+  "id": "10.2",
+  "title": "10.2 Constitution of inquiry",
+  "url": "10-2-constitution-of-inquiry.html#102-constitution-of-inquiry"
+ },
+ {
+  "id": "10.3",
+  "title": "10.3 Analysis of actuality",
+  "url": "10-3-analysis-of-actuality.html#103-analysis-of-actuality"
+ },
+ {
+  "id": "10.4",
+  "title": "10.4 Critical interrogation",
+  "url": "10-4-critical-interrogation.html#104-critical-interrogation"
+ },
+ {
+  "id": "10.5",
+  "title": "10.5 Analysis of possibility",
+  "url": "10-5-analysis-of-possibility.html#105-analysis-of-possibility"
+ },
+ {
+  "id": "10.6",
+  "title": "10.6 Evaluation and intellectual judgment",
+  "url": "10-6-evaluation-and-intellectual-judgment.html#106-evaluation-and-intellectual-judgment"
+ },
+ {
+  "id": "10.7",
+  "title": "10.7 Practical and transformative thinking",
+  "url": "10-7-practical-and-transformative-thinking.html#107-practical-and-transformative-thinking"
+ },
+ {
+  "id": "10.8",
+  "title": "10.8 Meta-methodological integration",
+  "url": "10-8-meta-methodological-integration.html#108-meta-methodological-integration"
+ },
+ {
+  "id": "10.9",
+  "title": "10.9 Applied synthesis and use of the reference architecture",
+  "url": "10-9-applied-synthesis-and-use-of-the-reference-architecture.html#109-applied-synthesis-and-use-of-the-reference-architecture"
+ },
+ {
+  "id": "10.10",
+  "title": "10.10 Reusable tools and working forms",
+  "url": "10-10-reusable-tools-and-working-forms.html#1010-reusable-tools-and-working-forms"
+ },
+ {
+  "id": "10.11",
+  "title": "10.11 Worked sequence from a record to a decision",
+  "url": "10-11-worked-sequence-from-a-record-to-a-decision.html#1011-worked-sequence-from-a-record-to-a-decision"
+ }
+]

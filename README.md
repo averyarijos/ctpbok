@@ -33,7 +33,9 @@ revise, and share.
   critical, purely managerial — keeps missing part of the problem.
 
 No specialist background is assumed. Technical terms are defined where they
-are used and collected in a cross-referenced glossary.
+are used and collected in a cross-referenced glossary (715 terms, grouped
+by school of thought; expanded in the web edition on December 30, 2026,
+after the Version 3.0 Zenodo deposit, which retains the 171-term glossary).
 
 ## Where should a first-time reader start?
 
@@ -116,8 +118,10 @@ Structure:
   recently-viewed/bookmarks with a homepage "Continue reading" section
 - Signature UX in `assets/js/site.js` + `index.md` — homepage inquiry
   router and clickable domain map, cross-reference hover previews,
-  Ctrl/Cmd+K command palette, and glossary tap-definitions
-  (`assets/data/glossary.json`, generated from Appendix D; per-term
+  Ctrl/Cmd+K command palette, glossary tap-definitions, automatic
+  section/component/operation number links, and per-article
+  Cross-references panels (`assets/data/glossary.json`,
+  `assets/data/schools.json`, `assets/data/sections.json`; per-term
   `{: #glossary-…}` anchors in the letter pages)
 - Anchor IDs follow kramdown GFM rules (dots dropped: `5.6.1 …` →
   `#561-…`); run `node tools/v3/test_anchors.cjs` after editing links,

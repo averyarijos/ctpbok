@@ -1,0 +1,254 @@
+[
+ {
+  "name": "Critical Technical Pluralism",
+  "slug": "critical-technical-pluralism",
+  "summary": "The CTPBOK's own vocabulary: terms coined or given a specific technical meaning by Critical Technical Pluralism itself.",
+  "asks": "Which way of thinking fits this question, what can it establish, and how do different approaches combine without flattening their differences?",
+  "use": "These entries state CTP's own usage. Where a term also belongs to an older school, that school is listed too, and the full section governs interpretation.",
+  "related": [
+   "Philosophy and epistemology",
+   "Systems thinking, cybernetics and complexity",
+   "Logic and argumentation"
+  ],
+  "url": "school-critical-technical-pluralism.html",
+  "term_count": 128
+ },
+ {
+  "name": "General technical vocabulary",
+  "slug": "general-technical-vocabulary",
+  "summary": "Everyday-looking words that carry a precise load in technical writing: system, input, output, process, relation, condition, and their kin.",
+  "asks": "What exactly is being claimed when an ordinary word is used in a technical sense?",
+  "use": "Start here if a sentence looks simple but will not settle. Each entry gives the plain meaning first, then the sharper use in this reference.",
+  "related": [
+   "Critical Technical Pluralism",
+   "Systems thinking, cybernetics and complexity",
+   "Engineering, design and architecture"
+  ],
+  "url": "school-general-technical-vocabulary.html",
+  "term_count": 146
+ },
+ {
+  "name": "Philosophy and epistemology",
+  "slug": "philosophy-and-epistemology",
+  "summary": "The study of what exists, what can be known, and what makes a belief justified rather than merely held.",
+  "asks": "What is there, how could we know, and how strong is the reason for believing it?",
+  "use": "CTP draws on this school for warrant, fallibilism, realism, and the knowing subject, without requiring agreement with any single philosopher.",
+  "related": [
+   "Logic and argumentation",
+   "Philosophy of science and research methods",
+   "Ethics and political philosophy"
+  ],
+  "url": "school-philosophy-and-epistemology.html",
+  "term_count": 162
+ },
+ {
+  "name": "Logic and argumentation",
+  "slug": "logic-and-argumentation",
+  "summary": "The study of how conclusions follow from reasons, and of the moves that strengthen or weaken an argument.",
+  "asks": "Does this conclusion actually follow, and what would count against it?",
+  "use": "CTP uses this school for claims, warrants, rebutters, undercutters, and adjudication between rival accounts.",
+  "related": [
+   "Philosophy and epistemology",
+   "Statistics, measurement and data",
+   "Cognitive science and psychology"
+  ],
+  "url": "school-logic-and-argumentation.html",
+  "term_count": 50
+ },
+ {
+  "name": "Philosophy of science and research methods",
+  "slug": "philosophy-of-science-and-research-methods",
+  "summary": "How inquiry is designed so that evidence can actually distinguish between rival explanations.",
+  "asks": "What observation would change our minds, and was it obtained in a way that can bear that weight?",
+  "use": "CTP uses this school for experimental design, corroboration, representativeness, and the limits of any single study.",
+  "related": [
+   "Statistics, measurement and data",
+   "Philosophy and epistemology",
+   "History, hermeneutics and phenomenology"
+  ],
+  "url": "school-philosophy-of-science-and-research-methods.html",
+  "term_count": 153
+ },
+ {
+  "name": "Systems thinking, cybernetics and complexity",
+  "slug": "systems-thinking-cybernetics-and-complexity",
+  "summary": "Ways of studying wholes made of interacting parts: feedback, boundaries, delays, emergence, and unintended effects.",
+  "asks": "How do the parts affect each other over time, and what happens that no part intended?",
+  "use": "CTP uses this school for structure, dependency, feedback, and possibility, while keeping the boundary of any system open to question.",
+  "related": [
+   "Engineering, design and architecture",
+   "Ecology, material and process thought",
+   "Computation, information and AI"
+  ],
+  "url": "school-systems-thinking-cybernetics-and-complexity.html",
+  "term_count": 90
+ },
+ {
+  "name": "Engineering, design and architecture",
+  "slug": "engineering-design-and-architecture",
+  "summary": "The disciplined making of things that must work under constraints: requirements, interfaces, prototypes, verification, and failure modes.",
+  "asks": "What must this do, under what limits, and how will we know it works?",
+  "use": "CTP borrows this school's respect for constraints and testing, and applies it to intellectual operations as well as physical systems.",
+  "related": [
+   "Systems thinking, cybernetics and complexity",
+   "Management, operations and organizations",
+   "Computation, information and AI"
+  ],
+  "url": "school-engineering-design-and-architecture.html",
+  "term_count": 96
+ },
+ {
+  "name": "Management, operations and organizations",
+  "slug": "management-operations-and-organizations",
+  "summary": "How coordinated work is planned, resourced, monitored, and corrected inside organizations.",
+  "asks": "Who does what, with what resources, by when, and how will drift be noticed?",
+  "use": "CTP uses this school for capacity, handoffs, monitoring, and intervention, while interrogating whose objectives the arrangement serves.",
+  "related": [
+   "Economics and decision theory",
+   "Engineering, design and architecture",
+   "Social theory, institutions and power"
+  ],
+  "url": "school-management-operations-and-organizations.html",
+  "term_count": 163
+ },
+ {
+  "name": "Economics and decision theory",
+  "slug": "economics-and-decision-theory",
+  "summary": "How scarce resources are allocated and how choices are compared when every option costs something.",
+  "asks": "Compared with what, at whose cost, and what is given up by choosing this?",
+  "use": "CTP uses this school for opportunity cost, trade-offs, and feasibility, without treating market prices as the measure of all value.",
+  "related": [
+   "Management, operations and organizations",
+   "Ethics and political philosophy",
+   "Statistics, measurement and data"
+  ],
+  "url": "school-economics-and-decision-theory.html",
+  "term_count": 105
+ },
+ {
+  "name": "Statistics, measurement and data",
+  "slug": "statistics-measurement-and-data",
+  "summary": "How numbers are produced, summarized, and kept honest: samples, denominators, indicators, uncertainty, and error.",
+  "asks": "What was counted, out of what total, and how far could the number be from the truth?",
+  "use": "CTP uses this school wherever a claim rests on a quantity, and insists the counting rules travel with the number.",
+  "related": [
+   "Philosophy of science and research methods",
+   "Logic and argumentation",
+   "Computation, information and AI"
+  ],
+  "url": "school-statistics-measurement-and-data.html",
+  "term_count": 125
+ },
+ {
+  "name": "Critical theory, Marxism and political economy",
+  "slug": "critical-theory-marxism-and-political-economy",
+  "summary": "Traditions that ask how power, ownership, and material interests shape what appears natural or necessary.",
+  "asks": "Who benefits from this arrangement, who bears its costs, and what would have to change for it to be otherwise?",
+  "use": "CTP uses this school for ideology, dependency, reproduction, and objective formation. Listing a term here records its lineage, not agreement with every claim made in its name.",
+  "related": [
+   "Social theory, institutions and power",
+   "Ethics and political philosophy",
+   "History, hermeneutics and phenomenology"
+  ],
+  "url": "school-critical-theory-marxism-and-political-economy.html",
+  "term_count": 84
+ },
+ {
+  "name": "Social theory, institutions and power",
+  "slug": "social-theory-institutions-and-power",
+  "summary": "How rules, roles, organizations, and unequal capacities shape what people can do and what they can know.",
+  "asks": "What arrangement of rules and resources makes this outcome likely, and for whom?",
+  "use": "CTP uses this school for institutions, authority, legitimacy, standpoint, and collective inquiry.",
+  "related": [
+   "Critical theory, Marxism and political economy",
+   "Management, operations and organizations",
+   "Ethics and political philosophy"
+  ],
+  "url": "school-social-theory-institutions-and-power.html",
+  "term_count": 146
+ },
+ {
+  "name": "History, hermeneutics and phenomenology",
+  "slug": "history-hermeneutics-and-phenomenology",
+  "summary": "Ways of understanding meaning in context: how the past constrains the present, how texts and actions are interpreted, and how experience is lived from inside.",
+  "asks": "What did this mean there and then, and what is it like to live it?",
+  "use": "CTP uses this school for historical contingency, interpretation, lived experience, and meaning that resists paraphrase.",
+  "related": [
+   "Philosophy and epistemology",
+   "Social theory, institutions and power",
+   "Critical theory, Marxism and political economy"
+  ],
+  "url": "school-history-hermeneutics-and-phenomenology.html",
+  "term_count": 38
+ },
+ {
+  "name": "Ethics and political philosophy",
+  "slug": "ethics-and-political-philosophy",
+  "summary": "Reasoning about what ought to be done, what is owed to whom, and what makes authority legitimate.",
+  "asks": "What should happen, who decides, and on what grounds that others could accept?",
+  "use": "CTP uses this school for normative judgment, distributional analysis, rights, and the standing to set objectives.",
+  "related": [
+   "Philosophy and epistemology",
+   "Economics and decision theory",
+   "Social theory, institutions and power"
+  ],
+  "url": "school-ethics-and-political-philosophy.html",
+  "term_count": 81
+ },
+ {
+  "name": "Cognitive science and psychology",
+  "slug": "cognitive-science-and-psychology",
+  "summary": "How minds actually perceive, remember, judge, and err, including expertise that people cannot easily put into words.",
+  "asks": "What can this knower actually notice, and where will judgment predictably bend?",
+  "use": "CTP uses this school for tacit expertise, metacognition, bias, and the design of inquiry that fits human limits.",
+  "related": [
+   "Philosophy and epistemology",
+   "Logic and argumentation",
+   "Computation, information and AI"
+  ],
+  "url": "school-cognitive-science-and-psychology.html",
+  "term_count": 44
+ },
+ {
+  "name": "Futures, strategy and foresight",
+  "slug": "futures-strategy-and-foresight",
+  "summary": "Disciplined ways of thinking about what could happen: scenarios, transitions, robustness, and choices that keep options open.",
+  "asks": "What futures are possible, which are reachable, and what move stays wise across several of them?",
+  "use": "CTP uses this school for possibility spaces, reachability, transition thinking, and provisional closure under uncertainty.",
+  "related": [
+   "Economics and decision theory",
+   "Systems thinking, cybernetics and complexity",
+   "Management, operations and organizations"
+  ],
+  "url": "school-futures-strategy-and-foresight.html",
+  "term_count": 38
+ },
+ {
+  "name": "Computation, information and AI",
+  "slug": "computation-information-and-ai",
+  "summary": "How information is represented, processed, and automated, and what changes when a machine performs part of the thinking.",
+  "asks": "What has been encoded, what was left out, and who remains responsible for the judgment?",
+  "use": "CTP uses this school for models, simulation, interoperability, and the computational reference, without treating computation as neutral.",
+  "related": [
+   "Engineering, design and architecture",
+   "Statistics, measurement and data",
+   "Cognitive science and psychology"
+  ],
+  "url": "school-computation-information-and-ai.html",
+  "term_count": 57
+ },
+ {
+  "name": "Ecology, material and process thought",
+  "slug": "ecology-material-and-process-thought",
+  "summary": "Attention to matter, energy, maintenance, and reproduction: nothing continues for free, and everything depends on conditions that must be renewed.",
+  "asks": "What does this arrangement consume, what maintains it, and what happens when the conditions fail?",
+  "use": "CTP uses this school for material grounding, reproduction of capacity, thresholds, and spillovers.",
+  "related": [
+   "Systems thinking, cybernetics and complexity",
+   "Critical theory, Marxism and political economy",
+   "History, hermeneutics and phenomenology"
+  ],
+  "url": "school-ecology-material-and-process-thought.html",
+  "term_count": 49
+ }
+]
