@@ -938,3 +938,26 @@ body.search-dialog-open{overflow:hidden}
 .glossary-search-form button{background:var(--accent);color:var(--on-accent);font-weight:650;min-height:2.75rem;padding:.4rem .85rem}
 .glossary-search-form button:hover{background:var(--accent-strong)}
 @media print{.glossary-search-form,.home-reference-links{display:none!important}}
+
+/* Reflow at the WCAG 320 CSS-pixel viewport: grid and canvas intrinsic
+   widths must never make their enclosing reading column wider. */
+.network-app{grid-template-columns:minmax(0,1fr);min-width:0}
+.network-app>*,
+.network-main>*,
+.network-search,
+.network-filter,
+.diff-body{min-width:0;max-width:100%}
+.network-canvas{display:block;max-width:100%;min-width:0}
+.network-stats-grid{grid-template-columns:repeat(auto-fit,minmax(min(15rem,100%),1fr))}
+.network-detail,.network-stat-card,.network-fallback,.post-content,.post-trust,.site-footer{overflow-wrap:anywhere}
+.diff-lead .diff-list li{grid-template-columns:2.6rem minmax(0,1fr)}
+@media(max-width:599px){
+  .diff-lead .diff-list li{grid-template-columns:2rem minmax(0,1fr)}
+  .topnav-links{flex:0 0 auto}
+  .topnav .brand{margin-right:auto}
+  .home-reference-links a{max-width:100%;overflow-wrap:anywhere}
+  .network-home{padding:.75rem}
+  .network-home .network-toolbar{display:grid;grid-template-columns:minmax(0,1fr)}
+  .network-home .network-toolbar>*{max-width:100%;min-width:0}
+  .network-home .network-search input{width:100%}
+}

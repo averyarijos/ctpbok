@@ -19,7 +19,7 @@ const routes=['index.html','3-1-structural-thinking.html','search.html?q=5.6.1',
      ['event',entries=>{for(const e of entries)if(e.interactionId)window.__ctpbokLab.maxEvent=Math.max(window.__ctpbokLab.maxEvent||0,e.duration);}]
    ]){try{new PerformanceObserver(list=>callback(list.getEntries())).observe({type,buffered:true});}catch(_){}}
  });
- const page=await ctx.newPage(),errors=[],checks=[],audits=[];
+ const page=await ctx.newPage(),errors=[],checks=[],audits=[],layoutFailures=[];
  page.on('pageerror',err=>errors.push(err.message));
  async function go(route){await page.goto(base+route);await page.locator('.topnav').waitFor();await page.evaluate(()=>document.fonts.ready);}
  async function shot(name){if(out){fs.mkdirSync(out,{recursive:true});await page.screenshot({path:path.join(out,name+'.png'),animations:'disabled'});}}
@@ -35,7 +35,10 @@ const routes=['index.html','3-1-structural-thinking.html','search.html?q=5.6.1',
      const m=await page.evaluate(()=>({w:innerWidth,scroll:document.documentElement.scrollWidth,theme:document.documentElement.dataset.theme,
        header:document.querySelector('.topnav').getBoundingClientRect().height, menu:document.querySelector('#nav-explore summary').getBoundingClientRect().width,lab:window.__ctpbokLab}));
      assert.equal(m.theme,theme);
-     assert(m.scroll<=width+1,route+' '+width+' overflow: '+JSON.stringify(m));
+     if(m.scroll>width+1){
+       const offenders=await page.evaluate(()=>Array.from(document.querySelectorAll('body *')).filter(e=>{let r=e.getBoundingClientRect();return r.width&&r.right>innerWidth+1&&getComputedStyle(e).position!=='fixed'&&!e.closest('[hidden]')}).map(e=>({tag:e.tagName,id:e.id,cls:typeof e.className==='string'?e.className:'',right:Math.round(e.getBoundingClientRect().right)})).sort((a,b)=>b.right-a.right).slice(0,10));
+       layoutFailures.push({route,width,theme,...m,offenders});console.error('Viewport overflow:',JSON.stringify(layoutFailures.at(-1)));
+     }
      assert(m.menu>0,'Explore access lost at '+width);
      if(width>=1024)assert(m.header<80,'desktop toolbar wrapped: '+JSON.stringify(m));
      checks.push({route,width,theme,...m});
@@ -95,6 +98,7 @@ const routes=['index.html','3-1-structural-thinking.html','search.html?q=5.6.1',
     }
   }
   assert.deepEqual(errors,[]);
-  console.log(JSON.stringify({fixture,layoutChecks:checks.length,interactionChecks:'passed',checks,audits,errors},null,2));
+  console.log(JSON.stringify({fixture,layoutChecks:checks.length,interactionChecks:'passed',checks,audits,errors,layoutFailures},null,2));
+  assert.deepEqual(layoutFailures,[],'viewport overflow detected');
  }finally{await browser.close();}
 })().catch(e=>{console.error(e);process.exitCode=1;});
