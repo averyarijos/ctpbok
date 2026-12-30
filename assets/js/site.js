@@ -630,15 +630,47 @@
     n.textContent=n.textContent.slice(m[1].length);h.insertBefore(span,n);
   });
 
+  // Bold label paragraphs are the reference's sub-sub sections (Purpose,
+  // Inputs, Procedure, ... under each operation). Classify them before
+  // building the outline so "On this page" can include every level.
+  article.querySelectorAll('p').forEach(function(p){
+    var first=p.firstElementChild;
+    if(first && first.tagName==='STRONG'){
+      var key=first.textContent.trim().replace(/[.:]$/,'');
+      if(/^(In practice|Analytical definition|Failure modes and corrections|Limits and handoffs|Completion check|Applicability, interdependencies, and limitations)$/.test(key)) p.classList.add('semantic-label');
+      else if(/^(Purpose|Key distinctions|When to use it|Inputs|Procedure|Tools and techniques|Outputs and quality criteria|Worked example|Review and closure|Guiding questions|Component synthesis|Overview|Domain overview|Constituent intellectual operations|Illustrative application|Application|Validation and limits)$/.test(key))p.classList.add('operation-label');
+    }
+  });
+
   var panel=document.getElementById('context-panel'), toc=document.getElementById('page-toc');
-  var headings=Array.from(article.querySelectorAll('h1[id],h2[id],h3[id],h4[id],h5[id],h6[id]')).filter(function(h){return !h.classList.contains('duplicate-heading');});
+  // Outline entries: all headings plus label sub-sub sections, in
+  // document order. Labels sit one level below their parent heading.
+  var outline=[], lastHeadingLevel=2, lastHeadingId='';
+  Array.from(article.querySelectorAll('h1[id],h2[id],h3[id],h4[id],h5[id],h6[id],p.operation-label,p.semantic-label')).forEach(function(el){
+    if(el.classList.contains('duplicate-heading')) return;
+    if(/^H[1-6]$/.test(el.tagName)){
+      lastHeadingLevel=Number(el.tagName[1]); lastHeadingId=el.id;
+      outline.push({el:el,level:lastHeadingLevel,label:el.textContent});
+    } else {
+      var strong=el.querySelector('strong');
+      var label=(strong?strong.textContent:el.textContent).trim().replace(/[.:]$/,'');
+      if(!el.id){
+        var slug=label.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+        var base=(lastHeadingId?lastHeadingId+'-':'')+slug, id=base, n=2;
+        while(document.getElementById(id)) id=base+'-'+(n++);
+        el.id=id;
+      }
+      outline.push({el:el,level:lastHeadingLevel+1,label:label,sub:true});
+    }
+  });
+  var headings=outline.map(function(o){return o.el;});
   if(panel && toc && headings.length){
     var ol=document.createElement('ol'), tocLinks=[];
-    var minLevel=Math.min.apply(null,headings.map(function(h){return Number(h.tagName[1]);}));
-    headings.forEach(function(h){
+    var minLevel=Math.min.apply(null,outline.map(function(o){return o.level;}));
+    outline.forEach(function(o){
       var li=document.createElement('li'), a=document.createElement('a');
-      a.href='#'+encodeURIComponent(h.id);a.textContent=h.textContent;
-      if(Number(h.tagName[1])>minLevel) li.className='toc-sub';
+      a.href='#'+encodeURIComponent(o.el.id);a.textContent=o.label;
+      li.className='toc-depth-'+Math.min(3,o.level-minLevel)+(o.sub?' toc-label':'');
       li.appendChild(a);ol.appendChild(li);tocLinks.push(a);
     });
     toc.appendChild(ol);panel.hidden=false;
@@ -653,7 +685,12 @@
       for(var i=0;i<headings.length;i++){
         if(headings[i].getBoundingClientRect().top<=offset) index=i;else break;
       }
-      tocLinks.forEach(function(a,i){if(i===index)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current');});
+      var parent=-1;
+      if(index>=0) for(var j=index-1;j>=0;j--){if(outline[j].level<outline[index].level){parent=j;break;}}
+      tocLinks.forEach(function(a,i){
+        if(i===index)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current');
+        a.classList.toggle('toc-parent',i===parent);
+      });
       if(index>=0 && !compact.matches){
         var a=tocLinks[index], r=a.getBoundingClientRect(), p=panel.getBoundingClientRect();
         if(r.top<p.top || r.bottom>p.bottom) panel.scrollTop+=r.top-p.top-65;
@@ -670,8 +707,6 @@
     var first=p.firstElementChild;
     if(first && first.tagName==='STRONG'){
       var key=first.textContent.trim().replace(/[.:]$/,'');
-      if(/^(In practice|Analytical definition|Failure modes and corrections|Limits and handoffs|Completion check|Applicability, interdependencies, and limitations)$/.test(key)) p.classList.add('semantic-label');
-      else if(/^(Purpose|Key distinctions|When to use it|Inputs|Procedure|Tools and techniques|Outputs and quality criteria|Worked example|Review and closure|Guiding questions|Component synthesis|Overview)$/.test(key))p.classList.add('operation-label');
       if(/^Figure\s/.test(key)) p.classList.add('figure-caption');
     }
     if(first && first.tagName==='EM' && /^Analytical aid:/.test(first.textContent)) p.classList.add('figure-caption');

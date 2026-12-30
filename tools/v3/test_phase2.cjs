@@ -262,6 +262,23 @@ function el(tag, cls, text, attrs) {
   const fragLink = el('a', '', 'fragment', { href: '#561-classify-the-obstacle' });
   p2.append(goodLink, new TextNode(' '), extLink, new TextNode(' '), sameLink, new TextNode(' '), fragLink);
   content.appendChild(p2);
+  // Sub-sub sections: bold label paragraphs under headings (outline test).
+  const labelP = (label, rest) => {
+    const p = el('p');
+    p.append(el('strong', '', label), new TextNode(rest));
+    return p;
+  };
+  content.appendChild(labelP('Purpose.', ' Why this operation exists.'));
+  content.appendChild(el('h3', '', '5.6.1.1 A sub-section', { id: '5611-a-sub-section' }));
+  content.appendChild(labelP('Inputs.', ' What it needs.'));
+  content.appendChild(labelP('Procedure', ''));
+  // Context rail ("On this page")
+  const contextPanel = el('aside', '', null, { id: 'context-panel' });
+  const disclosure = el('details', 'context-disclosure');
+  disclosure.append(el('summary', '', 'On this page'),
+    el('nav', '', null, { id: 'page-toc', 'aria-label': 'On this page' }));
+  contextPanel.appendChild(disclosure);
+  document.body.appendChild(contextPanel);
   // Router (as on the homepage)
   const router = el('div', 'inquiry-router', null, { 'data-router': '' });
   const optA = el('button', 'router-option', 'Understand', { 'data-route': 'understand', 'aria-pressed': 'true' });
@@ -546,7 +563,28 @@ function el(tag, cls, text, attrs) {
   assert.ok(topnav.includes("{{ '/' | relative_url }}#search"),
     'brand/Home links point at the root search landing');
 
+  // "On this page" outline: headings + label sub-sub sections, indented
+  // by depth, generated anchors, deepest scrollspy with parent indicated.
+  const tocLinks = document.getElementById('page-toc').querySelectorAll('a');
+  assert.ok(tocLinks[0].textContent.endsWith('5.6.1 Classify the obstacle'));
+  assert.deepEqual(tocLinks.slice(1).map(a => a.textContent),
+    ['Purpose', '5.6.1.1 A sub-section', 'Inputs', 'Procedure'],
+    'outline includes sub-sub label sections in document order');
+  assert.deepEqual(tocLinks.map(a => a.parentNode.className),
+    ['toc-depth-0', 'toc-depth-1 toc-label', 'toc-depth-1',
+     'toc-depth-2 toc-label', 'toc-depth-2 toc-label'],
+    'outline indented by depth');
+  assert.equal(tocLinks[1].getAttribute('href'), '#561-classify-the-obstacle-purpose');
+  assert.equal(tocLinks[3].getAttribute('href'), '#5611-a-sub-section-inputs');
+  assert.equal(tocLinks[4].getAttribute('aria-current'), 'location',
+    'scrollspy marks deepest passed entry');
+  assert.ok(tocLinks[2].classList.contains('toc-parent'),
+    'scrollspy indicates parent heading');
+  assert.ok(/\.toc-depth-2 a\{padding-left:1\.6rem/.test(css), 'depth-2 indentation');
+  assert.ok(/p\.operation-label\[id\][^{]*\{scroll-margin-top/.test(css),
+    'label anchors clear sticky header');
+
   console.log('PASS: router, glossary marking/popover, preview eligibility/show/Esc, ' +
     'palette open/actions/keyboard/search/navigate/focus-return, hero search ' +
-    'shortcuts/ranking/keyboard/chips, root/#search landing gating, CSS fixes.');
+    'shortcuts/ranking/keyboard/chips, root/#search landing gating, complete outline, CSS fixes.');
 })().catch(err => { console.error(err); process.exitCode = 1; });
