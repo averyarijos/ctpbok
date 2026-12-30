@@ -615,3 +615,41 @@ body.home .home-post>.post-content,body.home .home-post>.post-trust,body.home .h
 .pwa-progress{width:100%;height:.6rem;accent-color:var(--accent)}
 .pwa-meta{font:400 .8rem/1.6 var(--mono);color:var(--faint)}
 @media print{#pwa-install,.pwa-status,.pwa-update,.pwa-dialog{display:none!important}.home-hero::before,.home-hero::after{display:none}}
+
+/* Network Analysis (Section 12 graph; tab page + homepage embed).
+   Sits below the hero in normal flow at z-index 0 so the hero search
+   suggestions dropdown (z-index 40) always paints above it. */
+.network-home{position:relative;z-index:0;margin:0 0 var(--space-5);padding:var(--space-4);border:1px solid var(--border);border-radius:var(--radius-l);background:var(--surface)}
+.network-home h2{margin-top:0}
+.network-app{display:grid;gap:var(--space-3);margin:var(--space-4) 0}
+.network-toolbar{display:flex;flex-wrap:wrap;gap:var(--space-3);align-items:end}
+.network-search,.network-filter{display:grid;gap:.25rem;font-size:.85rem;color:var(--muted)}
+.network-search input,.network-filter select{padding:.45rem .6rem;border:1px solid var(--interactive-border);border-radius:var(--radius-m);background:var(--raised);color:var(--text);font:inherit}
+.network-reset,.network-fallback-node{padding:.45rem .8rem;border:1px solid var(--interactive-border);border-radius:var(--radius-m);background:var(--raised);color:var(--text);cursor:pointer;font:inherit}
+.network-open-full{font-weight:600}
+.network-legend{display:flex;flex-wrap:wrap;gap:.4rem 1rem;font-size:.82rem;color:var(--muted)}
+.network-legend-item{display:inline-flex;align-items:center;gap:.35rem}
+.network-dot{width:.65rem;height:.65rem;border-radius:50%;display:inline-block}
+.network-main{display:grid;grid-template-columns:minmax(0,1fr) 19rem;gap:var(--space-3);align-items:start}
+.network-canvas{width:100%;height:34rem;border:1px solid var(--border);border-radius:var(--radius-l);background:var(--canvas);touch-action:none;cursor:grab}
+.network-canvas:focus-visible{outline:2px solid var(--focus);outline-offset:2px}
+[data-network][data-mode="embed"] .network-canvas{height:22rem}
+.network-detail{border:1px solid var(--border);border-radius:var(--radius-l);background:var(--surface);padding:var(--space-3);max-height:34rem;overflow:auto}
+.network-detail-title{margin:.1rem 0}
+.network-detail-type{color:var(--muted);margin:.1rem 0 var(--space-2)}
+.network-detail-meta{font-size:.88rem;margin:.25rem 0}
+.network-detail-group{margin:var(--space-3) 0 .25rem;font-size:.9rem}
+.network-detail-list{margin:0;padding-left:1.1rem;font-size:.88rem}
+.network-stats-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:var(--space-3)}
+.network-stat-card{border:1px solid var(--border);border-radius:var(--radius-l);background:var(--surface);padding:var(--space-3)}
+.network-stat-card h4{margin-top:0}
+.network-stat-card ul{margin:0;padding-left:1.1rem;font-size:.9rem}
+.network-stats-note,.network-status{color:var(--muted);font-size:.88rem}
+.network-fallback-list{columns:2;font-size:.88rem;padding-left:1.1rem}
+@media (max-width:56rem){
+  .network-main{grid-template-columns:minmax(0,1fr)}
+  .network-canvas{height:24rem}
+  [data-network][data-mode="embed"] .network-canvas{height:18rem}
+  .network-detail{max-height:none}
+  .network-fallback-list{columns:1}
+}
