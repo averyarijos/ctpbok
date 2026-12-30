@@ -107,6 +107,7 @@
   var box=document.getElementById('search-results');
   var pageInput=document.getElementById('search-page-input');
   var headerInput=document.getElementById('search-input');
+  var heroInput=document.getElementById('hero-search-input');
   var indexPromise=null;
   function loadSearchIndex(){
     if(indexPromise) return indexPromise;
@@ -225,10 +226,14 @@
 
     function position(){
       var formRect=form.getBoundingClientRect(), inputRect=input.getBoundingClientRect();
-      var width=Math.min(448,window.innerWidth-16);
-      // Wide (search-page) input: align under it. Narrow header input:
+      // Homepage hero: dropdown spans the full pill. Elsewhere cap at 448px.
+      var width=form.classList.contains('hero-search-form')
+        ? Math.min(formRect.width,window.innerWidth-16)
+        : Math.min(448,window.innerWidth-16);
+      // Wide (search-page/hero) input: align under it. Narrow header input:
       // right-align the wider dropdown to it. Clamp inside the viewport.
-      var desired=inputRect.width>=320?inputRect.left:inputRect.right-width;
+      var desired=form.classList.contains('hero-search-form')?formRect.left
+        :(inputRect.width>=320?inputRect.left:inputRect.right-width);
       var left=Math.max(8,Math.min(desired,window.innerWidth-width-8));
       list.style.width=width+'px';
       list.style.left=(left-formRect.left)+'px';
@@ -392,12 +397,34 @@
   }
   initSuggestions(headerInput);
   initSuggestions(pageInput);
+  initSuggestions(heroInput);
+
+  // Homepage hero affordances: "+" opens the start-here shortcuts by
+  // focusing the pill; example chips fill the pill and run the live
+  // suggestions (without JS they link to the search results page).
+  if(realDOM && heroInput){
+    var plus=document.querySelector('[data-hero-shortcuts]');
+    if(plus) plus.addEventListener('click',function(){
+      var wasFocused=document.activeElement===heroInput;
+      if(wasFocused) heroInput.blur();
+      heroInput.focus();
+    });
+    document.querySelectorAll('[data-hero-query]').forEach(function(chip){
+      chip.addEventListener('click',function(e){
+        e.preventDefault();
+        heroInput.value=chip.dataset.heroQuery||'';
+        heroInput.focus();
+        heroInput.dispatchEvent(new Event('input',{bubbles:true}));
+      });
+    });
+  }
 
   // Shared with the command palette and cross-reference previews (below).
   window.CTPBOK_SEARCH={load:loadSearchIndex,rank:rankSuggestions,safe:safeUrl,
     kind:kindLabel,snippet:snippetFor,shortcuts:SHORTCUTS};
 
-  // "/" focuses the header search from anywhere outside a text field.
+  // "/" focuses search from anywhere outside a text field: the hero pill
+  // on the homepage, the header search everywhere else.
   if(realDOM && headerInput && headerInput.closest('form')){
     var chip=document.createElement('kbd');
     chip.className='search-kbd'; chip.textContent='/'; chip.setAttribute('aria-hidden','true');
@@ -407,7 +434,8 @@
       var el=document.activeElement;
       if(el && (el.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(el.tagName))) return;
       e.preventDefault();
-      headerInput.focus(); headerInput.select();
+      var target=heroInput||headerInput;
+      target.focus(); target.select();
     });
   }
 

@@ -218,8 +218,6 @@ details[open]>.folder-title::before,.context-disclosure[open]>summary::before{tr
 .editme:hover,.tool-button:hover{color:var(--accent-strong);background:var(--accent-soft)}
 .bookmark-button[aria-pressed="true"]{color:var(--accent-strong);background:var(--accent-soft);font-weight:650}
 .post-meta{font:400 .75rem/1.5 var(--mono);color:var(--faint);margin:-1.05rem 0 1.7rem}
-.home .post-header{padding:1.6rem 0 1.4rem}
-.home .post-title{font-size:clamp(2.05rem,3.4vw,2.95rem);max-width:21ch}
 .home .post-content>p:first-child{font-size:1.09rem;line-height:1.72;color:var(--muted);max-width:66ch}
 
 .post-content{overflow-wrap:break-word;min-width:0;font-size:1.02rem;line-height:1.74}
@@ -315,7 +313,47 @@ html:not(.js) table{display:block;overflow-x:auto}
 #search-results li a:hover{text-decoration:underline}
 #search-results small{color:var(--faint)}
 
-/* ---- 7. Homepage: inquiry router + domain map -------------------------- */
+/* ---- 7. Homepage: calm search hero, inquiry router, domain map --------- */
+/* First screen is one question and one pill; the full reference (intro,
+   Version 3.0 framing, router, domain map, figure) follows below. The
+   sidebar/context rail step aside on the homepage only — header nav, the
+   mobile drawer, and the browse cue keep every path open. */
+body.home .container{display:block;max-width:none;min-height:0}
+body.home #content{background:transparent;border:0;padding:0;min-height:0}
+body.home .post{max-width:none}
+body.home #context-panel{display:none}
+body.home .search-form{display:none}
+@media(min-width:881px){body.home #sidebar{display:none}}
+.home-hero{position:relative;min-height:calc(100dvh - var(--header-height));display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:clamp(2rem,6vh,4rem) 1.25rem 4.5rem;animation:ctpbok-rise 420ms var(--ease)}
+@keyframes ctpbok-rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.home-eyebrow{margin:0 0 1.1rem;font:400 .72rem/1.6 var(--mono);letter-spacing:.09em;text-transform:uppercase;color:var(--faint)}
+.home-hero-title{margin:0;font-family:var(--display);font-size:clamp(1.75rem,4vw,2.35rem);font-weight:550;letter-spacing:-.03em;line-height:1.22;text-wrap:balance;color:var(--text)}
+.hero-search-form{position:relative;width:min(42rem,100%);margin-top:1.9rem;display:flex;align-items:center;gap:.3rem;padding:.35rem .35rem .35rem .45rem;background:var(--raised);border:1px solid var(--border);border-radius:999px;box-shadow:var(--shadow-sm);transition:border-color var(--duration) var(--ease),box-shadow var(--duration-slow) var(--ease),transform var(--duration-slow) var(--ease)}
+.hero-search-form:hover{border-color:var(--interactive-border)}
+.hero-search-form:focus-within{border-color:var(--accent);box-shadow:var(--ring),var(--shadow);transform:translateY(-1px)}
+.hero-search-form input[type="search"]{flex:1;min-width:0;min-height:2.75rem;border:0;background:transparent;padding:.6rem .3rem;font-size:1rem;color:var(--text)}
+.hero-search-form input[type="search"]:focus{outline:none;border:0;background:transparent;box-shadow:none}
+.hero-search-form input[type="search"]::-webkit-search-cancel-button{display:none}
+.hero-search-plus{display:none;flex:none;width:2.5rem;height:2.5rem;min-height:2.5rem;place-items:center;border:0;border-radius:50%;background:transparent;color:var(--muted);font-size:1.3rem;font-weight:400;line-height:1;padding:0}
+.js .hero-search-plus{display:grid}
+.hero-search-plus:hover{background:var(--inset);color:var(--accent-strong)}
+.hero-search-meta{flex:none;display:flex;align-items:center;gap:.55rem;padding:0 .35rem;font:400 .72rem/1.5 var(--mono);color:var(--faint)}
+.hero-search-meta kbd{border:1px solid var(--border);border-bottom-width:2px;border-radius:4px;padding:0 .36rem;background:var(--surface);font:inherit}
+.hero-search-form.has-query .hero-search-meta,.hero-search-form:focus-within .hero-search-meta{display:none}
+.hero-search-submit{flex:none;width:2.75rem;height:2.75rem;min-height:2.75rem;display:grid;place-items:center;border:0;border-radius:50%;background:var(--accent);color:var(--on-accent);font-size:1.05rem;font-weight:650;line-height:1;padding:0}
+.hero-search-submit:hover{background:var(--accent-strong);color:var(--on-accent)}
+.hero-search-form .search-suggestions{top:calc(100% + .6rem);border-radius:1.1rem;text-align:left}
+.hero-chips{margin-top:1.15rem;display:flex;flex-wrap:wrap;justify-content:center;gap:.45rem;max-width:42rem}
+.hero-chip{border:1px solid var(--hairline-soft);border-radius:999px;padding:.38rem .8rem;font-size:.84rem;line-height:1.45;color:var(--muted);text-decoration:none;background:transparent;transition:background var(--duration) var(--ease),color var(--duration) var(--ease),border-color var(--duration) var(--ease)}
+.hero-chip:hover{background:var(--accent-soft);border-color:transparent;color:var(--accent-strong)}
+.home-scroll-cue{position:absolute;left:50%;bottom:1.5rem;transform:translateX(-50%);white-space:nowrap;font-size:.84rem;color:var(--faint);text-decoration:none;padding:.5rem .75rem;border-radius:999px;transition:color var(--duration) var(--ease),background var(--duration) var(--ease)}
+.home-scroll-cue:hover{color:var(--accent-strong);background:var(--inset)}
+.home-content{background:var(--surface);border-top:1px solid var(--hairline-soft);padding:2.6rem clamp(1.25rem,4vw,3rem) 4rem;scroll-margin-top:var(--header-height)}
+.home-content-inner{max-width:56rem;margin:0 auto;min-width:0}
+.home-content-bar{display:flex;flex-wrap:wrap;align-items:start;justify-content:space-between;gap:.6rem 1.25rem;margin-bottom:1.4rem}
+.home-content-bar .breadcrumbs{margin-bottom:0;padding-top:.45rem}
+.home-content-bar .post-tools{padding-top:0}
+
 .inquiry-router{background:var(--inset);border-radius:var(--radius-l);padding:1.15rem 1.25rem 1.25rem;margin:1.3rem 0 1.6rem}
 .router-options{display:flex;flex-wrap:wrap;gap:.45rem}
 .router-option{border:1px solid transparent;border-radius:var(--radius-m);background:var(--surface);color:var(--text);font-size:.85rem;font-weight:550;line-height:1.4;padding:.52rem .85rem;min-height:2.5rem;text-align:left;box-shadow:var(--shadow-sm);transition:background var(--duration) var(--ease),color var(--duration) var(--ease),transform var(--duration) var(--ease),box-shadow var(--duration) var(--ease)}
@@ -396,7 +434,10 @@ html:not(.js) table{display:block;overflow-x:auto}
   .topnav-links{order:5}
   .search-form{order:4;flex-basis:100%}
   .post-title{flex-basis:100%;font-size:1.78rem}
-  .home .post-title{font-size:2rem}
+  .home-hero{padding-left:1rem;padding-right:1rem}
+  .home-hero-title{font-size:1.65rem}
+  .hero-search-meta{display:none}
+  .hero-chip{font-size:.8rem;padding:.34rem .68rem}
   .post-content{font-size:1rem}
   .pagination{grid-template-columns:1fr}
   .pagination .next{grid-column:1}
@@ -409,7 +450,9 @@ html:not(.js) table{display:block;overflow-x:auto}
 @media print{
   :root,:root[data-theme="dark"]{color-scheme:light;--text:#000;--muted:#333;--faint:#444;--accent:#000;--accent-strong:#000;--secondary:#000;--canvas:#fff;--surface:#fff;--raised:#fff;--overlay:#fff;--inset:#fff;--accent-soft:#fff;--secondary-soft:#fff;--border:#aaa;--hairline-soft:#ccc}
   body{font-size:11pt;line-height:1.45;background:#fff}
-  .topnav,#sidebar,#context-panel,.breadcrumbs,.editme,.pagination,.skip-link,.figure-actions,.figure-dialog,#nav-scrim,.search-suggestions,.search-kbd,.post-tools,.post-meta,.heading-anchor,.reading-progress,.continue-reading,.copy-dialog,.post-trust .report-error,.xref-preview,.palette-overlay,.glossary-popover,.router-options{display:none!important}
+  .topnav,#sidebar,#context-panel,.breadcrumbs,.editme,.pagination,.skip-link,.figure-actions,.figure-dialog,#nav-scrim,.search-suggestions,.search-kbd,.post-tools,.post-meta,.heading-anchor,.reading-progress,.continue-reading,.copy-dialog,.post-trust .report-error,.xref-preview,.palette-overlay,.glossary-popover,.router-options,.home-hero{display:none!important}
+  .home-content{background:#fff;border:0;padding:0}
+  .home-content-inner{max-width:none}
   [data-tooltip]::after{display:none!important}
   .glossary-term{text-decoration:none;color:#000;background:none}
   .inquiry-router,.domain-map a,.post-content p.semantic-label,.post-content p.operation-label{background:#fff;box-shadow:none}

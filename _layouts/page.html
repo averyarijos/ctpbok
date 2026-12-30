@@ -1,7 +1,40 @@
 ---
 layout: default
 ---
-<article class="post" data-page-title="{{ page.title | escape }}" data-page-url="{{ page.url | absolute_url }}">
+{% assign is_home = false %}
+{% if page.url == '/index.html' or page.url == '/' %}{% assign is_home = true %}{% endif %}
+<article class="post{% if is_home %} home-post{% endif %}" data-page-title="{{ page.title | escape }}" data-page-url="{{ page.url | absolute_url }}">
+  {% if is_home %}
+  <section class="home-hero" aria-labelledby="home-hero-title">
+    <p class="home-eyebrow">Critical Technical Pluralism Body of Knowledge · v3.0</p>
+    <h1 class="home-hero-title" id="home-hero-title">What are you trying to think through?</h1>
+    <form class="hero-search-form" action="{{ '/search.html' | relative_url }}" method="get" role="search">
+      <button class="hero-search-plus" type="button" data-hero-shortcuts aria-label="Show search shortcuts" data-tooltip="Start here"><span aria-hidden="true">+</span></button>
+      <label class="visually-hidden" for="hero-search-input">Search the CTPBOK</label>
+      <input type="search" name="q" id="hero-search-input" placeholder="Search 143 operations, 64 components, glossary…" aria-label="Search the CTPBOK" enterkeyhint="search">
+      <span class="hero-search-meta" aria-hidden="true"><span>v3.0</span><kbd>/</kbd></span>
+      <button class="hero-search-submit" type="submit" aria-label="Search" data-tooltip="Search"><span aria-hidden="true">↑</span></button>
+    </form>
+    <div class="hero-chips" aria-label="Example searches">
+      <a class="hero-chip" href="{{ '/search.html' | relative_url }}?q=5.6.1" data-hero-query="5.6.1">5.6.1 Classify the obstacle</a>
+      <a class="hero-chip" href="{{ '/search.html' | relative_url }}?q=epistemic+warrant" data-hero-query="epistemic warrant">Epistemic warrant</a>
+      <a class="hero-chip" href="{{ '/search.html' | relative_url }}?q=dependency" data-hero-query="dependency">Dependency</a>
+      <a class="hero-chip" href="{{ '/search.html' | relative_url }}?q=trade-off" data-hero-query="trade-off">Trade-off</a>
+    </div>
+    <a class="home-scroll-cue" href="#reference">Browse the reference <span aria-hidden="true">↓</span></a>
+  </section>
+  <div class="home-content" id="reference">
+    <div class="home-content-inner">
+      <div class="home-content-bar">
+        {% include page-navigation.html kind="breadcrumbs" %}
+        <div class="post-tools">
+          <a class="editme" data-tooltip="Edit this page on GitHub" href="https://github.com/{{ site.github_editme_path }}{{ page.path }}">Edit me</a>
+        </div>
+      </div>
+      <div class="post-content">
+        {{ content }}
+      </div>
+  {% else %}
   {% include page-navigation.html kind="breadcrumbs" %}
   <header class="post-header">
     <h1 class="post-title">{{ page.title }}</h1>
@@ -12,6 +45,7 @@ layout: default
   <div class="post-content">
     {{ content }}
   </div>
+  {% endif %}
   {% unless page.url == '/search.html' %}
   {% assign page_abs_url = page.url | absolute_url %}
   {% assign report_title = 'Error report: ' | append: page.title | url_encode %}
@@ -22,4 +56,8 @@ layout: default
   </footer>
   {% endunless %}
   {% include page-navigation.html kind="pagination" %}
+  {% if is_home %}
+    </div>
+  </div>
+  {% endif %}
 </article>

@@ -150,7 +150,9 @@ class El {
   }
   querySelector(sel) { return this.querySelectorAll(sel)[0] || null; }
   addEventListener(type, fn) { (this._listeners[type] ||= []).push(fn); }
-  focus() { documentRef.activeElement = this; fire(this, 'focusin', {}); }
+  focus() { documentRef.activeElement = this; fire(this, 'focus', {}); fire(this, 'focusin', {}); }
+  blur() { if (documentRef.activeElement === this) documentRef.activeElement = documentRef.body; }
+  dispatchEvent(ev) { fire(this, ev.type, {}); return true; }
   select() {}
   scrollIntoView() {}
   getBoundingClientRect() {
@@ -163,7 +165,7 @@ class El {
 function fire(target, type, props) {
   const event = Object.assign({
     type, target, relatedTarget: null, key: '',
-    preventDefault() {}, stopPropagation() {}
+    preventDefault() { this.defaultPrevented = true; }, stopPropagation() {}
   }, props);
   const seen = new Set();
   for (let n = target; n; n = n.parentNode) {
@@ -229,6 +231,16 @@ function el(tag, cls, text, attrs) {
   const themeSelect = el('select', '', null, { id: 'theme-select' });
   themeSelect.value = 'system'; header.appendChild(themeSelect);
   document.body.appendChild(header);
+  // Homepage hero search (pill form, "+" shortcuts button, example chip)
+  const heroForm = el('form', 'hero-search-form', null, { action: 'search.html' });
+  heroForm._rect = { top: 300, bottom: 356, left: 16, right: 688, width: 672, height: 56 };
+  const heroPlus = el('button', 'hero-search-plus', '+', { 'data-hero-shortcuts': '', type: 'button' });
+  const heroInput = el('input', '', null, { id: 'hero-search-input', type: 'search', name: 'q' });
+  heroInput._rect = { top: 308, bottom: 348, left: 64, right: 564, width: 500, height: 40 };
+  const heroChip = el('a', 'hero-chip', '5.6.1 Classify the obstacle',
+    { href: 'search.html?q=5.6.1', 'data-hero-query': '5.6.1' });
+  heroForm.append(heroPlus, heroInput);
+  document.body.append(heroForm, heroChip);
   // Article
   const post = el('article', 'post', null, {
     'data-page-title': '5.6 Modal differentiation and possibility frontier',
@@ -299,6 +311,7 @@ function el(tag, cls, text, attrs) {
     requestAnimationFrame: cb => cb(),
     setTimeout, clearTimeout,
     NodeFilter: { SHOW_TEXT: 4, FILTER_ACCEPT: 1, FILTER_REJECT: 2 },
+    Event: class { constructor(type) { this.type = type; } },
     innerWidth: 390, innerHeight: 800, scrollY: 0,
     addEventListener: (t, fn) => { (windowListeners[t] ||= []).push(fn); },
     scrollTo() {}
@@ -404,6 +417,56 @@ function el(tag, cls, text, attrs) {
   assert.ok(/\.domain-map ol\{[^}]*minmax\(min\(15rem,100%\),1fr\)/.test(css), 'map stacks at 390px');
   assert.ok(/\.xref-preview,\.palette-overlay,\.glossary-popover/.test(css), 'chrome print-hidden');
 
+  // Homepage hero search: shortcuts on empty focus, ranking, keyboard,
+  // Escape, chip fill, "+" reopen, "/" focus, native submit path.
+  heroInput.value = '';
+  heroInput.focus();
+  await sleep(20);
+  const heroList = document.getElementById('hero-search-input-suggestions');
+  assert.ok(heroList && !heroList.hidden, 'hero shortcuts open on empty focus');
+  assert.equal(heroInput.getAttribute('role'), 'combobox', 'hero combobox semantics');
+  let heroOptions = heroList.querySelectorAll('.search-suggestion');
+  assert.equal(heroOptions.length, 4, 'four start-here shortcuts');
+  assert.ok(heroOptions[0].textContent.includes('How to use this reference'));
+  assert.equal(heroList.style.width, '374px', 'hero dropdown clamps to viewport');
+  heroInput.value = '5.6.1';
+  fire(heroInput, 'input', {});
+  await sleep(200);
+  heroOptions = heroList.querySelectorAll('.search-suggestion');
+  assert.ok(heroOptions[0].textContent.includes('5.6.1 Classify the obstacle'),
+    '5.6.1 ranked first in hero: ' + heroOptions[0].textContent);
+  assert.ok(heroOptions[heroOptions.length - 1].textContent.includes('See all results'),
+    'pinned see-all row in hero dropdown');
+  fire(heroInput, 'keydown', { key: 'ArrowDown' });
+  assert.ok(heroOptions[0].classList.contains('active'), 'ArrowDown activates first hero option');
+  assert.equal(heroInput.getAttribute('aria-activedescendant'), heroOptions[0].id);
+  fire(heroInput, 'keydown', { key: 'Escape' });
+  assert.ok(heroList.hidden, 'Esc closes hero dropdown');
+  assert.equal(heroInput.getAttribute('aria-expanded'), 'false');
+  const enterEvent = fire(heroInput, 'keydown', { key: 'Enter' });
+  assert.ok(!enterEvent.defaultPrevented, 'Enter with no highlight submits the form natively');
+  assert.equal(heroForm.getAttribute('action'), 'search.html', 'hero submits to search page');
+  heroInput.value = '';
+  fire(heroPlus, 'click', {});
+  assert.equal(document.activeElement, heroInput, '"+" focuses the hero pill');
+  assert.ok(!heroList.hidden, '"+" reopens shortcuts');
+  assert.ok(heroList.querySelectorAll('.search-suggestion')[0].textContent
+    .includes('How to use this reference'), 'shortcuts shown after "+"');
+  fire(heroChip, 'click', {});
+  assert.equal(heroInput.value, '5.6.1', 'chip fills the hero pill');
+  await sleep(200);
+  assert.ok(heroList.querySelectorAll('.search-suggestion')[0].textContent
+    .includes('5.6.1 Classify the obstacle'), 'chip runs live suggestions');
+  document.activeElement = document.body;
+  fire(document.body, 'keydown', { key: '/' });
+  assert.equal(document.activeElement, heroInput, '"/" focuses hero search on homepage');
+  assert.ok(/\.hero-search-form\{[^}]*border-radius:999px/.test(css), 'hero pill fully rounded');
+  assert.ok(/body\.home \.search-form\{display:none\}/.test(css), 'header search steps aside on homepage');
+  assert.ok(/@media\(min-width:881px\)\{body\.home #sidebar\{display:none\}\}/.test(css),
+    'sidebar hidden on homepage desktop, drawer kept on mobile');
+  assert.ok(/\.home-hero\{display:none!important\}/.test(css), 'hero print-hidden');
+
   console.log('PASS: router, glossary marking/popover, preview eligibility/show/Esc, ' +
-    'palette open/actions/keyboard/search/navigate/focus-return, CSS fixes.');
+    'palette open/actions/keyboard/search/navigate/focus-return, hero search ' +
+    'shortcuts/ranking/keyboard/chips, CSS fixes.');
 })().catch(err => { console.error(err); process.exitCode = 1; });
