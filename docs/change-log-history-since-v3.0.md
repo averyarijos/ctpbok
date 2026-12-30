@@ -327,6 +327,36 @@ is approved, merged, and deposited.
   Asset/service-worker version bumped to `3.1.17`.
   *(Web interface only.)*
 
+## Section 13 (web edition, December 30, 2026)
+
+- **Section 13.0 Intellectual Positioning, Historical Differentiation, and
+  Architectural Contribution** added after Section 12, before the
+  Conclusion: 13 pages, about 36,000 words. Three-movement genealogy
+  (§§13.1–13.3), differentiation of intellectual objects (§13.4),
+  architectural differentiation (§13.5), steelmanned case against
+  distinctiveness from critical systems thinking / Critical Systems
+  Practice / Total Systems Intervention / multimethodology with bounded
+  counterargument (§13.6), constitutive-revisability audit (§13.7),
+  inquiry as architectural object (§13.8), computational implications
+  (§13.9), comparative evaluation (§13.10), validation program (§13.11),
+  positioning statement and controlled vocabulary (§13.12). Five inline
+  SVG figures (13.1–13.5). *(Substantive: carry into PDF/EPUB/Obsidian
+  in a future versioned deposit.)*
+- Apparatus: sidebar Section 13 block before Conclusion,
+  Contents entry, List of Figures entries, Appendix C row,
+  `assets/data/sections.json` 13.x entries (MCP `list_sections` /
+  search inclusion; `search.json` auto-includes pages),
+  one-paragraph cross-references in Introduction §10, 11.11,
+  11.12, 12.14, and the Conclusion, and one homepage sentence.
+  *(Apparatus/web; adapt for print.)*
+- Deferred, recorded in §13.12 and `docs/section-13-qa-report.md`:
+  adding CST/CSP/TSI/multimethodology/Interactive Planning as Section 11
+  traditions (73 → 77, with adjudication/sidebar/network/glossary
+  ripple), four glossary additions (orchestration, architectural
+  synthesis, functional underdetermination, methodological pluralism),
+  Section 13 nodes in `network.json` (generator is Section 12-specific),
+  and any Zenodo deposit. Zenodo Version 3.0 remains authoritative.
+
 ## Divergence summary for the next deposit
 
 | Layer | Zenodo v3.0 deposit | Live site | v3.1 branch |

@@ -1032,6 +1032,48 @@ entries:
     - title: "12.4.10.8 Adjudication: Ecological and resilience thought"
       url: /adjudication-ecological-and-resilience-thought.html
       output: web
+  - title: "13.0 Intellectual Positioning, Historical Differentiation, and Architectural Contribution"
+    output: web
+    folderitems:
+    - title: "13.0 Intellectual Positioning, Historical Differentiation, and Architectural Contribution"
+      url: /13-0-intellectual-positioning-historical-differentiation-and-architectural-contribution.html
+      output: web
+    - title: "13.1 Genealogy I: Systems, Cybernetics, and Engineering"
+      url: /13-1-genealogy-i-systems-cybernetics-and-engineering.html
+      output: web
+    - title: "13.2 Genealogy II: Soft, Critical, and Multimethodological Systems Thinking"
+      url: /13-2-genealogy-ii-soft-critical-and-multimethodological-systems-thinking.html
+      output: web
+    - title: "13.3 Genealogy III: Design, Pluralism, and Cognition"
+      url: /13-3-genealogy-iii-design-pluralism-and-cognition.html
+      output: web
+    - title: "13.4 Differentiation of Intellectual Objects"
+      url: /13-4-differentiation-of-intellectual-objects.html
+      output: web
+    - title: "13.5 Architectural differentiation"
+      url: /13-5-architectural-differentiation.html
+      output: web
+    - title: "13.6 Critical systems thinking, multimethodology, and the case against distinctiveness"
+      url: /13-6-critical-systems-thinking-multimethodology-and-the-case-against-distinctiveness.html
+      output: web
+    - title: "13.7 Constitutive revisability and recursive critique"
+      url: /13-7-constitutive-revisability-and-recursive-critique.html
+      output: web
+    - title: "13.8 Intellectual inquiry as an architectural object"
+      url: /13-8-intellectual-inquiry-as-an-architectural-object.html
+      output: web
+    - title: "13.9 Computational implications"
+      url: /13-9-computational-implications.html
+      output: web
+    - title: "13.10 Comparative evaluation"
+      url: /13-10-comparative-evaluation.html
+      output: web
+    - title: "13.11 Validation research program"
+      url: /13-11-validation-research-program.html
+      output: web
+    - title: "13.12 Positioning statement, unresolved questions, and controlled vocabulary"
+      url: /13-12-positioning-statement-unresolved-questions-and-controlled-vocabulary.html
+      output: web
   - title: "Conclusion"
     output: web
     folderitems:
