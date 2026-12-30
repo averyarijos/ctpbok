@@ -1,37 +1,110 @@
-# CTPBOK v2.0 — documentation site
+# Welcome to the CTPBOK
 
-A Jekyll documentation-theme website presenting the
-**Critical Technical Pluralism Body of Knowledge (CTPBOK), Reference Edition
-Version 2.0** by Avery Rijos, complete and 1:1 with the published edition:
-eight domains, 64 components, 143 operations, 175 tables, 67 figures.
+**The Critical Technical Pluralism Body of Knowledge (CTPBOK), Reference
+Edition Version 2.0**, by Avery Rijos.
 
-- Authoritative edition: Word/PDF Reference Edition v2.0,
-  [doi:10.5281/zenodo.25736733](https://doi.org/10.5281/zenodo.25736733)
-  (all versions: doi:10.5281/zenodo.25640933), CC BY 4.0.
-- This site is a checked derivative. See `BUILD-REPORT.md` for the
-  completeness verification against the source DOCX.
-- **Status: published December 29, 2026**, replacing the previous site in
-  this repository (`averyarijos/ctpbok`), at
-  https://averyarijos.github.io/ctpbok/ . The previous v1.4.2 digital
-  platform and Obsidian vault are preserved exactly on the
-  `archive/v1.4.2-platform-2026-12-29` branch. The `obsidian/` vault and
-  the old platform files (`data/`, `build.py`, `requirements.txt`,
-  `CTPBOK-Digital-Reference-Platform-Plan.md`, `assets/app.js`,
-  `assets/style.css`) also remain on `main` but are excluded from this
-  site in `_config.yml`.
+👉 **Read it online: https://averyarijos.github.io/ctpbok/**
 
-## Structure
+## What is this?
 
-- `index.md` — homepage (what it is / who it's for / what's in this site /
-  overview / roadmap / committers & editors / editing guidelines)
+The CTPBOK is a reference for thinking well about hard problems. It does not
+give you one method to apply to everything. Instead, it helps you notice
+*what kind of uncertainty is blocking your judgment* — a missing fact, a
+hidden assumption, a contested value, an unexamined alternative — and choose
+the analytical operations that actually address that uncertainty.
+
+It is organized as **eight domains, 64 components, and 143 operations**,
+with 175 tables and 67 figures. Think of it the way engineers use a body of
+knowledge: you do not read it cover to cover before starting work; you look
+up the part that matches the difficulty in front of you.
+
+The CTPBOK is a *standardized methodological reference system*. It is
+explicitly **not** a universal methodology, a mandatory sequence of steps,
+or an algorithm that produces answers for you. Judgment remains yours; this
+reference exists to make that judgment better informed and easier to defend,
+revise, and share.
+
+## Who is it for?
+
+- Analysts, researchers, and practitioners whose work involves contested
+  evidence, complex systems, or decisions that are hard to reverse.
+- Students and teachers of critical thinking, systems analysis, management,
+  and the philosophy and methodology of inquiry.
+- Anyone who has felt that a single framework — purely statistical, purely
+  critical, purely managerial — keeps missing part of the problem.
+
+No specialist background is assumed. Technical terms are defined where they
+are used and collected in a cross-referenced glossary.
+
+## Where should a first-time reader start?
+
+1. **[Introduction](https://averyarijos.github.io/ctpbok/introduction-to-the-critical-technical-pluralism-body-of-knowledge-ctpbok.html)**
+   — what the CTPBOK is, why it was built, and how it is structured.
+2. **[How to use this reference](https://averyarijos.github.io/ctpbok/how-to-use-this-reference.html)**
+   — how to find the operation that matches your problem instead of reading
+   linearly.
+3. **[1.0 Foundations](https://averyarijos.github.io/ctpbok/1-0-foundations.html)**
+   — the ground concepts (evidence, warrant, actuality, dependency) the
+   rest of the reference builds on.
+4. **[9.0 Applied synthesis](https://averyarijos.github.io/ctpbok/9-0-applied-synthesis-and-use-of-the-reference-architecture.html)**
+   — worked applications showing the reference in use.
+5. **[10.0 Tools and techniques](https://averyarijos.github.io/ctpbok/10-0-tools-and-techniques-for-thinking-and-analysis.html)**
+   — for each operation: its input, a suggested tool or technique, the
+   process, and the output it should produce.
+
+Use the site's search and sidebar to jump straight to a component by name
+or number (for example, "4.1 Assumption analysis").
+
+## The authoritative edition
+
+This website presents the complete Reference Edition Version 2.0, checked
+1:1 against the published edition. The authoritative text is the Word/PDF
+Reference Edition, published open access on Zenodo:
+
+- **Version 2.0:** [doi:10.5281/zenodo.25736733](https://doi.org/10.5281/zenodo.25736733)
+- **All versions:** doi:10.5281/zenodo.25640933
+
+If this site and the published edition ever appear to differ, the published
+edition governs. `BUILD-REPORT.md` in this repository records the
+completeness verification of this site against the source document.
+
+## License and reuse
+
+The CTPBOK content is licensed **CC BY 4.0**: you may copy, redistribute,
+adapt, and build on it, including commercially, with attribution to Avery
+Rijos. The site code (layouts, CSS, JS, build scripts) is MIT-licensed.
+See `LICENSE` for details. Elaboration in the reference edition is
+AI-assisted and subordinate to the core definitions where they appear to
+conflict; this is disclosed in the edition itself.
+
+## Contribute
+
+Corrections, clarifications, and improvements are welcome. Use the
+"Edit me" link on any article on the website, edit the Markdown, and open
+a pull request. See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines.
+
+---
+
+## For maintainers: how this repository works
+
+This repository is the Jekyll documentation site behind
+https://averyarijos.github.io/ctpbok/ , published December 29, 2026,
+replacing the previous site. The earlier v1.4.2 digital platform and
+Obsidian vault are preserved exactly on the
+`archive/v1.4.2-platform-2026-12-29` branch; the old `obsidian/` vault and
+platform files also remain on `main` but are excluded from the site in
+`_config.yml`.
+
+Structure:
+
+- `index.md` — site homepage
 - `pages/` — one Markdown article per unit, with `title` / `sidebar` /
-  `permalink` / `folder` front matter; concatenating the articles in sidebar
-  order reproduces the full v2.0 text
+  `permalink` / `folder` front matter; concatenating the articles in
+  sidebar order reproduces the full v2.0 text
 - `_data/sidebars/mydoc_sidebar.yml` — left sidebar table of contents
 - `_data/topnav.yml` — top navigation bar
-- `_layouts/`, `_includes/`, `assets/` — original layouts/CSS/JS written for
-  this build, replicating the documentation-theme layout pattern (no third-party
-  code, content, or branding copied)
+- `_layouts/`, `_includes/`, `assets/` — original layouts/CSS/JS written
+  for this build (no third-party code, content, or branding copied)
 - `images/` — all 67 figures extracted from the source DOCX, stored as
   base64 text (`images/*.png.b64`) and decoded to PNG by GitHub Actions
   before the Jekyll build; decode locally with
@@ -40,13 +113,13 @@ eight domains, 64 components, 143 operations, 175 tables, 67 figures.
 - `search.json` + `pages/site/search.md` — client-side search
 - `tools/` — converter, preview renderer, and verification scripts
 
-## Build and publish (GitHub Pages)
-
 Deployment is automatic: every push to `main` runs
 `.github/workflows/pages.yml`, which decodes the figures, builds the site
 with Jekyll (`bundle exec jekyll build`, baseurl `/ctpbok`), and deploys
 it to GitHub Pages. The repository must have **Settings → Pages → Build
-and deployment → Source: GitHub Actions**.
+and deployment → Source: GitHub Actions**, and `_config.yml` must keep
+`vendor`/`.bundle` excluded so CI-installed gems are not read as site
+content.
 
 Local preview:
 
@@ -59,14 +132,3 @@ bundle exec jekyll serve --baseurl /ctpbok
 
 "Edit me" links point at `github_editme_path` in `_config.yml`
 (`averyarijos/ctpbok/blob/main/`).
-
-## Contribute
-
-See [CONTRIBUTING.md](CONTRIBUTING.md). In short: use the "Edit me" link on
-any article, edit the Markdown, and open a pull request.
-
-## License
-
-CTPBOK content: CC BY 4.0 (see LICENSE). Site code (layouts, CSS, JS, build
-scripts): MIT. The CTPBOK is a standardized methodological reference system,
-not a universal methodology, mandatory sequence, or algorithm.
