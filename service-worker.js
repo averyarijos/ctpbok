@@ -29,7 +29,7 @@
 
 /* Bump on every release that changes the shell (HTML/CSS/JS/icons).
  * Keep in step with the ?v= asset query in _layouts/default.html. */
-var VERSION = '3.1.3';
+var VERSION = '3.1.4';
 var SHELL_CACHE = 'ctpbok-shell-v' + VERSION;
 var PAGES_CACHE = 'ctpbok-pages-v1';
 var ASSETS_CACHE = 'ctpbok-assets-v1';

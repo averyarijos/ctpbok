@@ -184,6 +184,13 @@ is approved, merged, and deposited.
   *(Web interface only: no body text, numbering, or apparatus changed;
   the two new pages are site apparatus, not corpus content.)*
 
+- Homepage hero search fix (Dec. 30, screenshot-flagged): the example
+  chips painted over the open suggestions dropdown (their backdrop
+  blur created a stacking context above it), covering the first
+  result. The search pill now stacks above the chips, and the chips
+  and scroll cue fade out while suggestions are open. Asset version
+  bumped to `?v=3.1.4`. *(Web interface only.)*
+
 ## Divergence summary for the next deposit
 
 | Layer | Zenodo v3.0 deposit | Live site | v3.1 branch |

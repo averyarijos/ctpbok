@@ -371,7 +371,13 @@ body.home #sidebar.open{display:block}
 .hero-search-submit{flex:none;width:2.75rem;height:2.75rem;min-height:2.75rem;display:grid;place-items:center;border:0;border-radius:50%;background:var(--accent);color:var(--on-accent);font-size:1.05rem;font-weight:650;line-height:1;padding:0}
 .hero-search-submit:hover{background:var(--accent-strong);color:var(--on-accent)}
 .hero-search-form .search-suggestions{top:calc(100% + .6rem);border-radius:1.1rem;text-align:left}
-.hero-chips{margin-top:1.15rem;display:flex;flex-wrap:wrap;justify-content:center;gap:.45rem;max-width:42rem}
+.hero-search-form{z-index:5}
+.hero-chips{margin-top:1.15rem;display:flex;flex-wrap:wrap;justify-content:center;gap:.45rem;max-width:42rem;transition:opacity var(--duration) var(--ease),visibility var(--duration)}
+/* While suggestions are open they own the space below the pill: the
+   example chips (whose backdrop blur would otherwise paint them over
+   the dropdown) and the scroll cue step aside until it closes. */
+.home-hero:has(.search-suggestions:not([hidden])) .hero-chips,
+.home-hero:has(.search-suggestions:not([hidden])) .home-scroll-cue{opacity:0;visibility:hidden;pointer-events:none}
 .hero-chip{border:1px solid var(--hairline-soft);border-radius:999px;padding:.38rem .8rem;font-size:.84rem;line-height:1.45;color:var(--muted);text-decoration:none;background:transparent;transition:background var(--duration) var(--ease),color var(--duration) var(--ease),border-color var(--duration) var(--ease)}
 .hero-chip:hover{background:var(--accent-soft);border-color:transparent;color:var(--accent-strong)}
 .home-scroll-cue{position:absolute;left:50%;bottom:1.5rem;transform:translateX(-50%);white-space:nowrap;font-size:.84rem;color:var(--faint);text-decoration:none;padding:.5rem .75rem;border-radius:999px;transition:color var(--duration) var(--ease),background var(--duration) var(--ease)}
@@ -562,7 +568,7 @@ body.home .home-post>.post-content,body.home .home-post>.post-trust,body.home .h
 @media(prefers-color-scheme:dark){:root:not([data-theme]) .home-hero::before{background-image:url("../images/hero-abstract-blur-dark.jpg")}}
 .home-hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(to bottom,transparent 62%,var(--canvas) 100%)}
 .hero-chip{background:color-mix(in srgb,var(--surface) 68%,transparent);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
-.home-scroll-cue{background:color-mix(in srgb,var(--surface) 55%,transparent);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.home-scroll-cue{background:color-mix(in srgb,var(--surface) 55%,transparent);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);transition:opacity var(--duration) var(--ease),visibility var(--duration),color var(--duration) var(--ease),background var(--duration) var(--ease)}
 
 /* Quiet Install control in the utility toolbar; hidden by pwa.js once
    installed or when running standalone. */
