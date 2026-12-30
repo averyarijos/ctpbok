@@ -10,8 +10,8 @@ folder: site
 <h2 id="network-home-title">Network Analysis: how criticism reaches the architecture</h2>
 <p><strong>In plain terms:</strong> 73 schools of thought were given their say on what is wrong with Critical Technical Pluralism. Section 12 answers every one of those criticisms, one by one. This diagram shows the whole exchange at a glance — which fields raised which problems, what fix was proposed, and whether the recommendation is to keep the current approach, change it, or replace it. Select any item to see its strongest connections, or open the full diagram to follow a single tradition's criticism from start to finish. Nothing here has been changed behind the scenes: every proposal is on record, waiting for the author's decision.</p>
 <p>Section 12 adjudicates the reciprocal criticisms of all 73 intellectual traditions in Section 11. This live diagram maps that traceability structure — traditions, the constitutive parameters they criticize, register entries, and alternative architectures — computed from the corpus itself. Select a tradition to trace its path: criticism → parameter → register entry → alternative architecture. Outcomes may be retention, revision, or supersession; every proposal is recorded for authorial review, none is silently implemented.</p>
-<div data-network data-mode="embed" data-src="assets/data/network.json?v=3.1.7"></div>
-<script src="assets/js/network.js?v=3.1.7" defer></script>
+<div data-network data-mode="embed" data-src="assets/data/network.json?v=3.1.8"></div>
+<script src="assets/js/network.js?v=3.1.8" defer></script>
 </section>
 
 <a class="mcp-banner" href="connect-via-mcp.html">
