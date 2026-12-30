@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Verify 1:1 fidelity: CTPBOK v2.0 DOCX vs BTABoK-style site articles."""
+"""Verify 1:1 fidelity: CTPBOK v2.0 DOCX vs documentation site articles."""
 import json, re
 from pathlib import Path
 from docx import Document
@@ -7,8 +7,8 @@ from docx import Document
 HOME=Path.home()
 BASE=HOME/"workspace/goals/professionalizing-thinking-with-the-ctpbok/files"
 SRC=BASE/"ctpbok-reference-edition-v2-0/CTPBOK-Reference-Edition-v2.0.docx"
-SITE=BASE/"ctpbok-btabok-style-v2-0"
-PREVIEW=BASE/"ctpbok-btabok-style-v2-0-preview"
+SITE=BASE/"ctpbok-site-v2-0"
+PREVIEW=BASE/"ctpbok-site-v2-0-preview"
 man=json.loads((SITE/"tools"/"manifest.json").read_text())
 doc=Document(str(SRC))
 

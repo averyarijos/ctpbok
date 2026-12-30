@@ -1,4 +1,4 @@
-# Build report — CTPBOK v2.0, BTABoK-style site
+# Build report — CTPBOK v2.0, documentation site
 
 **Status: published December 29, 2026.** Avery chose to replace the
 existing site in `averyarijos/ctpbok` with this edition. The previous
@@ -15,19 +15,19 @@ unchanged.
 
 ## What was built
 
-A BTABoK-style website (Jekyll documentation-theme pattern: dark top
+A documentation website (Jekyll documentation-theme pattern: dark top
 navigation bar, left sidebar table of contents from
 `_data/sidebars/mydoc_sidebar.yml`, Markdown articles with
 `title`/`sidebar`/`permalink`/`folder` front matter, per-page "Edit me"
-link, client-side search, homepage in the BTABoK pattern — what it is / who
+link, client-side search, homepage in the body-of-knowledge pattern — what it is / who
 it's for / what's in this site / overview / roadmap / committers & editors /
 editing guidelines — and a contributing-by-pull-request model), containing
 the complete CTPBOK Reference Edition v2.0, 1:1.
 
-- Site source: `ctpbok-btabok-style-v2-0/` (this folder)
-- Rendered preview: `../ctpbok-btabok-style-v2-0-preview/index.html`
+- Site source: `ctpbok-site-v2-0/` (this folder)
+- Rendered preview: `../ctpbok-site-v2-0-preview/index.html`
   (open in a browser; generated from the same source files)
-- ZIP of site source: `../ctpbok-btabok-style-v2-0.zip`
+- ZIP of site source: `../ctpbok-site-v2-0.zip`
 
 ## Source of truth
 
@@ -119,11 +119,9 @@ Run `tools/verify_site.py`; raw output is saved in
 
 ### Known non-1:1 points (presentation only, not content)
 
-- Layouts/CSS/JS are original code replicating the BTABoK/Jekyll
-  documentation-theme layout pattern; they are not the BTABoK theme itself,
-  so pixels will differ slightly from iasa-global.github.io/btabok. No
-  BTABoK content, branding, logos, text, or code was copied, so no BTABoK
-  license terms apply. Site code is licensed MIT in `LICENSE` (Avery can
+- Layouts/CSS/JS are original code replicating the Jekyll documentation-theme layout pattern; they are not a third-party theme itself.
+  No third-party content, branding, logos, text, or code was copied, so no
+  third-party license terms apply. Site code is licensed MIT in `LICENSE` (Avery can
   change this before publishing); CTPBOK content is CC BY 4.0.
 - Ruby/Jekyll is not installed in this VM, so the Jekyll build itself was
   not executed here. The preview was rendered from the same Markdown/layout

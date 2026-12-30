@@ -6,8 +6,8 @@ import json, re, shutil, html
 from pathlib import Path
 
 HOME=Path.home()
-SITE=HOME/"workspace/goals/professionalizing-thinking-with-the-ctpbok/files/ctpbok-btabok-style-v2-0"
-PREVIEW=HOME/"workspace/goals/professionalizing-thinking-with-the-ctpbok/files/ctpbok-btabok-style-v2-0-preview"
+SITE=HOME/"workspace/goals/professionalizing-thinking-with-the-ctpbok/files/ctpbok-site-v2-0"
+PREVIEW=HOME/"workspace/goals/professionalizing-thinking-with-the-ctpbok/files/ctpbok-site-v2-0-preview"
 man=json.loads((SITE/"tools"/"manifest.json").read_text())
 
 def slugify(s):

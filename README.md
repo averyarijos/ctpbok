@@ -1,6 +1,6 @@
-# CTPBOK v2.0 — BTABoK-style site
+# CTPBOK v2.0 — documentation site
 
-A BTABoK-style (Jekyll documentation-theme pattern) website presenting the
+A Jekyll documentation-theme website presenting the
 **Critical Technical Pluralism Body of Knowledge (CTPBOK), Reference Edition
 Version 2.0** by Avery Rijos, complete and 1:1 with the published edition:
 eight domains, 64 components, 143 operations, 175 tables, 67 figures.
@@ -30,7 +30,7 @@ eight domains, 64 components, 143 operations, 175 tables, 67 figures.
 - `_data/sidebars/mydoc_sidebar.yml` — left sidebar table of contents
 - `_data/topnav.yml` — top navigation bar
 - `_layouts/`, `_includes/`, `assets/` — original layouts/CSS/JS written for
-  this build, replicating the documentation-theme layout pattern (no BTABoK
+  this build, replicating the documentation-theme layout pattern (no third-party
   code, content, or branding copied)
 - `images/` — all 67 figures extracted from the source DOCX, stored as
   base64 text (`images/*.png.b64`) and decoded to PNG by GitHub Actions

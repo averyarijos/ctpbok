@@ -2,13 +2,13 @@
 import json, re
 from pathlib import Path
 HOME=Path.home()
-OUT=HOME/"workspace/goals/professionalizing-thinking-with-the-ctpbok/files/ctpbok-btabok-style-v2-0"
+OUT=HOME/"workspace/goals/professionalizing-thinking-with-the-ctpbok/files/ctpbok-site-v2-0"
 man=json.loads((OUT/"tools"/"manifest.json").read_text())
 def yamlq(s): return '"'+s.replace("\\","\\\\").replace('"','\\"')+'"'
 def w(p,t):
     f=OUT/p; f.parent.mkdir(parents=True,exist_ok=True); f.write_text(t,encoding="utf-8")
 
-w("_config.yml","""# CTPBOK v2.0 — BTABoK-style Jekyll site (original layouts; no BTABoK code copied)
+w("_config.yml","""# CTPBOK v2.0 — documentation Jekyll site (original layouts; no third-party theme code copied)
 title: Critical Technical Pluralism Body of Knowledge
 site_title: CTPBOK
 description: "The Critical Technical Pluralism Body of Knowledge (CTPBOK), Reference Edition Version 2.0 — a standardized methodological reference system for thinking and analysis."
@@ -334,9 +334,9 @@ The CTPBOK is an open body of knowledge. Anyone can propose a correction, clarif
 Accuracy, consistency with the reference architecture, and clear writing. Proposals that would turn the CTPBOK into a mandatory sequence or a single prescribed method will not be merged: it is a standardized methodological reference system, not a universal methodology or an algorithm.
 """)
 
-w("README.md","""# CTPBOK v2.0 — BTABoK-style site
+w("README.md","""# CTPBOK v2.0 — documentation site
 
-A BTABoK-style (Jekyll documentation-theme pattern) website presenting the
+A documentation (Jekyll documentation-theme pattern) website presenting the
 **Critical Technical Pluralism Body of Knowledge (CTPBOK), Reference Edition
 Version 2.0** by Avery Rijos, complete and 1:1 with the published edition:
 eight domains, 64 components, 143 operations, 175 tables, 67 figures.
@@ -359,7 +359,7 @@ eight domains, 64 components, 143 operations, 175 tables, 67 figures.
 - `_data/sidebars/mydoc_sidebar.yml` — left sidebar table of contents
 - `_data/topnav.yml` — top navigation bar
 - `_layouts/`, `_includes/`, `assets/` — original layouts/CSS/JS written for
-  this build, replicating the documentation-theme layout pattern (no BTABoK
+  this build, replicating the documentation-theme layout pattern (no third-party
   code, content, or branding copied)
 - `images/` — all 67 figures extracted from the source DOCX
 - `search.json` + `pages/site/search.md` — client-side search

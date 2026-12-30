@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""Convert CTPBOK v2.0 DOCX -> BTABoK-style Jekyll site, 1:1 content.
-Original layouts/CSS written for this build; no BTABoK code or content copied.
+"""Convert CTPBOK v2.0 DOCX -> documentation Jekyll site, 1:1 content.
+Original layouts/CSS written for this build; no third-party theme code or content copied.
 """
 import re, shutil, zipfile, json, html
 from pathlib import Path
@@ -9,8 +9,8 @@ from docx.oxml.ns import qn
 
 HOME = Path.home()
 SRC = HOME/"workspace/goals/professionalizing-thinking-with-the-ctpbok/files/ctpbok-reference-edition-v2-0/CTPBOK-Reference-Edition-v2.0.docx"
-OUT = HOME/"workspace/goals/professionalizing-thinking-with-the-ctpbok/files/ctpbok-btabok-style-v2-0"
-PREVIEW = HOME/"workspace/goals/professionalizing-thinking-with-the-ctpbok/files/ctpbok-btabok-style-v2-0-preview"
+OUT = HOME/"workspace/goals/professionalizing-thinking-with-the-ctpbok/files/ctpbok-site-v2-0"
+PREVIEW = HOME/"workspace/goals/professionalizing-thinking-with-the-ctpbok/files/ctpbok-site-v2-0-preview"
 
 def slugify(s, maxlen=80):
     s = s.lower().replace("’","").replace("'","")
