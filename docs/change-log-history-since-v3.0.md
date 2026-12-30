@@ -304,6 +304,15 @@ is approved, merged, and deposited.
   row at all widths, replacing reliance on a reserved two-line
   name height (kept as the no-subgrid fallback). Asset version
   bumped to `?v=3.1.12`. *(Web interface only.)*
+- Network Analysis architecture pinning (Dec. 30, live-verification
+  follow-up): the strong row anchor still let edge springs pull B onto
+  A's row, so architecture nodes A–G on the full diagram are now pinned
+  at deterministic coordinates (x=305; y=-360,-240,-120,0,120,240,360)
+  that the force simulation cannot move; dragging one releases it
+  temporarily and it returns to its row on release. Row spacing (120
+  world units) vs 11px screen labels makes label overlap impossible at
+  any reachable zoom. Asset version bumped to `?v=3.1.13`.
+  *(Web interface only.)*
 
 ## Divergence summary for the next deposit
 

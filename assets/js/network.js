@@ -177,18 +177,29 @@
         var list = byType[type].slice().sort(function (a, b) {
           return (b.degree || 0) - (a.degree || 0);
         });
-        /* Architectures A–G keep label order on fixed, evenly spaced rows:
-         * edge springs otherwise pull A and G to the same height and their
-         * labels collide deterministically at the default view. */
+        /* Architectures A–G are PINNED, not spring-anchored: a soft anchor
+         * still loses to edge springs (B was pulled onto A's row), so their
+         * positions are deterministic constants the simulation cannot move.
+         * Rows are 120 world units apart; labels render 11px tall on screen
+         * regardless of zoom (font 11/view.k), i.e. 11/view.k world units,
+         * so vertical overlap would require view.k <= 11/120 = 0.092 — far
+         * below the fitted default (~0.2–0.65) or the zoom floor (0.25).
+         * No two architecture labels can overlap, at any tick,
+         * under any spring forces. Dragging an architecture releases its
+         * pin temporarily; on release it returns to its pinned row. */
         if (type === 'architecture') {
           list.sort(function (a, b) { return a.label < b.label ? -1 : 1; });
         }
         list.forEach(function (n, i) {
           var frac = list.length === 1 ? 0.5 : i / (list.length - 1);
           n.anchorX = COLUMN_X[type] || 0;
-          n.anchorY = type === 'architecture' ? -360 + frac * 720 : null;
-          n.x = n.anchorX + (type === 'architecture' ? 0 : ((i % 3) - 1) * 26);
-          n.y = n.anchorY !== null ? n.anchorY : -430 + frac * 860;
+          n.anchorY = null;
+          n.pinned = type === 'architecture';
+          n.pinX = n.pinned ? COLUMN_X.architecture : null;
+          n.pinY = n.pinned ? -360 + i * 120 : null;
+          n.returning = false;
+          n.x = n.pinned ? n.pinX : n.anchorX + ((i % 3) - 1) * 26;
+          n.y = n.pinned ? n.pinY : -430 + frac * 860;
           n.vx = 0; n.vy = 0;
           n.r = n.type === 'field' ? 9 : n.type === 'parameter' ? 7 :
                 n.type === 'architecture' ? 8 : n.type === 'tradition' ? 5 : 4;
@@ -230,12 +241,7 @@
             a.vx += dx / d * f; a.vy += dy / d * f;
             b.vx -= dx / d * f; b.vy -= dy / d * f;
           }
-          if (a.anchorY !== null && a.anchorY !== undefined &&
-              !(drag && drag.node === a)) {
-            /* Strong row anchor: architecture labels cannot collide. */
-            a.vx += ((a.anchorX || 0) - a.x) * 0.09;
-            a.vy += (a.anchorY - a.y) * 0.09;
-          } else {
+          if (!a.pinned) {
             a.vx += ((a.anchorX || 0) - a.x) * 0.03; a.vy -= a.y * 0.0016;
           }
         }
@@ -251,6 +257,21 @@
         });
         vis.forEach(function (node) {
           if (drag && drag.node === node) return;
+          if (node.pinned) {
+            /* Pinned architectures ignore all forces. After a drag they
+             * glide back to their row, then hold it exactly. */
+            node.vx = 0; node.vy = 0;
+            if (node.returning) {
+              node.x += (node.pinX - node.x) * 0.18;
+              node.y += (node.pinY - node.y) * 0.18;
+              if (Math.hypot(node.pinX - node.x, node.pinY - node.y) < 0.5) {
+                node.x = node.pinX; node.y = node.pinY; node.returning = false;
+              }
+            } else {
+              node.x = node.pinX; node.y = node.pinY;
+            }
+            return;
+          }
           node.vx *= 0.82; node.vy *= 0.82;
           node.x += node.vx; node.y += node.vy;
         });
@@ -842,6 +863,12 @@
       if (mode === 'embed') { ovSelect(ovPick(ev)); return; }
       if (drag && !drag.moved) select(drag.node, false);
       else if (pan && !pan.moved) select(null, false);
+      if (drag && drag.node.pinned && drag.moved) {
+        /* Re-pin: glide back to the deterministic row. */
+        drag.node.returning = true;
+        ticks = 0;
+        if (!reduced) animate(); else { step(60); draw(); }
+      }
       drag = null; pan = null;
     });
     canvas.addEventListener('wheel', function (ev) {
