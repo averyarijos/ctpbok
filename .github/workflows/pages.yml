@@ -1,4 +1,4 @@
-name: Deploy CTPBOK platform to GitHub Pages
+name: Deploy CTPBOK v2.0 site to GitHub Pages
 on:
   push:
     branches: [main]
@@ -15,15 +15,21 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
-      - run: pip install -r requirements.txt
-      - run: python build.py
       - uses: actions/configure-pages@v5
+        id: pages
+      - name: Decode figures (stored as base64 text)
+        run: python3 tools/decode_images.py
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: "3.3"
+          bundler-cache: true
+      - name: Build with Jekyll
+        run: bundle exec jekyll build --baseurl "${{ steps.pages.outputs.base_path }}"
+        env:
+          JEKYLL_ENV: production
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: dist
+          path: _site
   deploy:
     needs: build
     runs-on: ubuntu-latest
