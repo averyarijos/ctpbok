@@ -16,7 +16,7 @@ folder: 1-0-foundations
 
 **Can the proposed means achieve the stated end?**
 
-[**Quick reference   /   Table 10.1.6**](10-1-foundations.html#table-10-1-6-technical-rationality-and-intellectual-autonomy-1-6)     /     [**Technical rationality**](t-glossary-index.html#t-glossary-index)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference   /   Table 10.1.6**](10-1-foundations.html#table-1016--technical-rationality-and-intellectual-autonomy-16)     /     [**Technical rationality**](t-glossary-index.html#glossary-technical-rationality)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Cultivate competence in investigating how things function, how alternatives might be realized, and how constraints shape action. Technical knowledge can exceed the purpose for which it was developed, even though its institutional deployment may embody unequal power and contested objectives.
 
@@ -42,7 +42,7 @@ Its forward links are to 3.2 and 3.3 on mechanisms and dependencies, 5.4 on real
 
 *Analytical aid: Consider Technical capability in relation to Particular proposed purpose; outcome: Fit, possible alternative uses and limits.*
 
-[**Quick reference  1.6.1**](10-1-foundations.html#table-10-1-6-technical-rationality-and-intellectual-autonomy-1-6)      /      [**Review questions**](1-6-technical-rationality-and-intellectual-autonomy.html#1-6-1-purpose-and-capability)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  1.6.1**](10-1-foundations.html#table-1016--technical-rationality-and-intellectual-autonomy-16)      /      [**Review questions**](1-6-technical-rationality-and-intellectual-autonomy.html#161-purpose-and-capability)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Describe what a technique lets someone do before assessing the use proposed for it. A shared calendar, for instance, makes availability visible; whether that visibility enables mutual adjustment or unilateral control depends partly on who can change entries and refuse assignments.
 
@@ -110,7 +110,7 @@ What does it let someone do, without its purpose? Which links are untested? Who 
 
 *Analytical aid: Consider Given ends and constraints in relation to Consequences of available means; outcome: Retain or reopen ends and means.*
 
-[**Quick reference  1.6.2**](10-1-foundations.html#table-10-1-6-technical-rationality-and-intellectual-autonomy-1-6)      /      [**Review questions**](1-6-technical-rationality-and-intellectual-autonomy.html#1-6-2-independence-of-judgment)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  1.6.2**](10-1-foundations.html#table-1016--technical-rationality-and-intellectual-autonomy-16)      /      [**Review questions**](1-6-technical-rationality-and-intellectual-autonomy.html#162-independence-of-judgment)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Examine the preferred ends as critically as the proposed means. If the only way to meet a speed target destroys the time needed for careful work, reopen the target, the work design, and the authority that set it, rather than simply working more ingeniously within them.
 

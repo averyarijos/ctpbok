@@ -16,7 +16,7 @@ folder: 4-0-critical-interrogation
 
 **Which premise would change the conclusion if it failed?**
 
-[**Quick reference   /   Table 10.4.1**](10-4-critical-interrogation.html#table-10-4-1-assumption-analysis-4-1)     /     [**Assumption**](a-glossary-index.html#a-glossary-index)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference   /   Table 10.4.1**](10-4-critical-interrogation.html#table-1041--assumption-analysis-41)     /     [**Assumption**](a-glossary-index.html#glossary-assumption)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Identify explicitly stated and tacit assumptions in a claim, model, institution, or design. Assess which are necessary, simplifying, empirically warranted, normative, or open to revision.
 
@@ -44,7 +44,7 @@ It draws on conceptual analysis (2.2), since premises hide inside undefined term
 
 *Analytical aid: Conclusion or proposal; Unstated assumption connecting premises; Hidden load-bearing premise.*
 
-[**Quick reference  4.1.1**](10-4-critical-interrogation.html#table-10-4-1-assumption-analysis-4-1)      /      [**Review questions**](4-1-assumption-analysis.html#4-1-1-recover-the-hidden-premise)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  4.1.1**](10-4-critical-interrogation.html#table-1041--assumption-analysis-41)      /      [**Review questions**](4-1-assumption-analysis.html#411-recover-the-hidden-premise)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Use the conclusion to work backward. "Publishing the agenda democratizes the meeting" assumes that people can read it in time, influence what appears on it, and challenge a decision. Which of those assumptions carries the most weight?
 
@@ -110,7 +110,7 @@ What must be true for this claim to hold? Where do reasons hold but the conclusi
 
 *Analytical aid: Consider Original premise in relation to Relaxed or varied premise; outcome: Consequences contingent on assumption.*
 
-[**Quick reference  4.1.2**](10-4-critical-interrogation.html#table-10-4-1-assumption-analysis-4-1)      /      [**Review questions**](4-1-assumption-analysis.html#4-1-2-vary-the-premise)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  4.1.2**](10-4-critical-interrogation.html#table-1041--assumption-analysis-41)      /      [**Review questions**](4-1-assumption-analysis.html#412-vary-the-premise)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Relax one assumption and follow the consequences. If members can read an agenda but cannot propose amendments, publication may still improve visibility, even though it no longer democratizes the meeting. Narrow the original claim to the benefit that survives.
 

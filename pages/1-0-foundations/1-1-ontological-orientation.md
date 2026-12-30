@@ -16,7 +16,7 @@ folder: 1-0-foundations
 
 **What depends on people recognizing it?**
 
-[**Quick reference   /   Table 10.1.1**](10-1-foundations.html#table-10-1-1-ontological-orientation-1-1)     /     [**Ontology**](o-glossary-index.html#o-glossary-index)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference   /   Table 10.1.1**](10-1-foundations.html#table-1011--ontological-orientation-11)     /     [**Ontology**](o-glossary-index.html#glossary-ontology)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Investigate reality as an open field of phenomena, relations, processes, and possibilities that exceeds any particular conceptual representation. That means distinguishing the existence of an object from its description, and the attributes of a phenomenon from the analytical categories used to apprehend it.
 
@@ -42,7 +42,7 @@ Its place in Domain 1 is foundational but not imperial: it governs how objects e
 
 *Analytical aid: Consider Object and its properties in relation to Descriptions and categories; outcome: What persists independently of classification?.*
 
-[**Quick reference  1.1.1**](10-1-foundations.html#table-10-1-1-ontological-orientation-1-1)      /      [**Review questions**](1-1-ontological-orientation.html#1-1-1-object-and-description)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  1.1.1**](10-1-foundations.html#table-1011--ontological-orientation-11)      /      [**Review questions**](1-1-ontological-orientation.html#111-object-and-description)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Ask what would remain if everyone stopped using the category. A department might lose its official name while its staff continue to divide work in the same way, because that division does not depend on the name. A voting office is different: it depends partly on collective recognition of the authority it confers, so withdrawing that recognition would remove part of what the office is.
 
@@ -104,7 +104,7 @@ If people stopped using this category, what would remain? For each feature that 
 
 *Analytical aid: Initial entity and continuity criterion; Change in attributes, relations or function; Judgment of identity within stated criterion.*
 
-[**Quick reference  1.1.2**](10-1-foundations.html#table-10-1-1-ontological-orientation-1-1)      /      [**Review questions**](1-1-ontological-orientation.html#1-1-2-identity-through-change)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  1.1.2**](10-1-foundations.html#table-1011--ontological-orientation-11)      /      [**Review questions**](1-1-ontological-orientation.html#112-identity-through-change)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Specify which continuity matters. A firm can survive a complete turnover of employees as a legal entity while losing the practical knowledge that made it a capable producer, so an answer about survival must identify what, exactly, survived.
 

@@ -16,7 +16,7 @@ folder: 8-0-meta-methodological-integration
 
 **Can the next method use this result without changing its meaning?**
 
-[**Quick reference   /   Table 10.8.7**](10-8-meta-methodological-integration.html#table-10-8-7-methodological-interoperability-8-7)     /     [**Interoperability**](i-glossary-index.html#i-glossary-index)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference   /   Table 10.8.7**](10-8-meta-methodological-integration.html#table-1087--methodological-interoperability-87)     /     [**Interoperability**](i-glossary-index.html#glossary-interoperability)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Methodological interoperability is the capacity to relate the findings of different inquiries while preserving the conditions that make each finding meaningful. Identify the object, unit, period, intended inference and standard of adequacy on both sides before transferring a result.
 
@@ -42,7 +42,7 @@ Its governing caution is that counting methods settles nothing. What settles —
 
 *Analytical aid: Consider Different questions or levels in relation to Independent routes to a shared claim; outcome: Complementarity, nesting or triangulation.*
 
-[**Quick reference  8.7.1**](10-8-meta-methodological-integration.html#table-10-8-7-methodological-interoperability-8-7)      /      [**Review questions**](8-7-methodological-interoperability.html#8-7-1-combine-contributions)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  8.7.1**](10-8-meta-methodological-integration.html#table-1087--methodological-interoperability-87)      /      [**Review questions**](8-7-methodological-interoperability.html#871-combine-contributions)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Complementarity joins different questions about one problem. Triangulation checks a shared claim through routes with different vulnerabilities. Nesting places one inquiry inside another, as when observation of selected cases investigates a pattern found in a larger survey. Explain how selection affects what the smaller study can establish.
 
@@ -114,7 +114,7 @@ Are these methods answering the same question or different ones? If both are wro
 
 *Analytical aid: Consider Source method and distinctions in relation to Target method and lost distinctions; outcome: Qualified translation or substitution.*
 
-[**Quick reference  8.7.2**](10-8-meta-methodological-integration.html#table-10-8-7-methodological-interoperability-8-7)      /      [**Review questions**](8-7-methodological-interoperability.html#8-7-2-transfer-or-replace)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  8.7.2**](10-8-meta-methodological-integration.html#table-1087--methodological-interoperability-87)      /      [**Review questions**](8-7-methodological-interoperability.html#872-transfer-or-replace)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Translation maps concepts between representations and records lost distinctions. Substitution permits one method to stand in for another for a particular purpose after checking agreement on consequential cases. A substitute that works for routine cases may fail exactly where judgment matters most.
 
@@ -188,7 +188,7 @@ What changes meaning at this interface? Which distinction disappears in the roun
 
 *Analytical aid: Consider Competing results with a common basis in relation to Results with no justified common measure; outcome: Adjudicate, preserve or integrate.*
 
-[**Quick reference  8.7.3**](10-8-meta-methodological-integration.html#table-10-8-7-methodological-interoperability-8-7)      /      [**Review questions**](8-7-methodological-interoperability.html#8-7-3-manage-conflict)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  8.7.3**](10-8-meta-methodological-integration.html#table-1087--methodological-interoperability-87)      /      [**Review questions**](8-7-methodological-interoperability.html#873-manage-conflict)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Competition arises when answers to the same question are incompatible. Incommensurability marks the absence of a defensible common basis for a particular comparison. Synthesis states what the combined account explains, which findings remain separate and what new inference requires its own warrant.
 

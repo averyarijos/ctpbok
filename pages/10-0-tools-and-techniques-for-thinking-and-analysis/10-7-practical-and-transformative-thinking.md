@@ -18,7 +18,7 @@ Review.  Can the responsible party act in time and undo foreseeable harm? Return
 
 ### Table 10.7.1 — Practical judgment and intervention (7.1)
 
-[**7.1.1 Match commitment to evidence**](7-1-practical-judgment-and-intervention.html#7-1-1-match-commitment-to-evidence)
+[**7.1.1 Match commitment to evidence**](7-1-practical-judgment-and-intervention.html#711-match-commitment-to-evidence)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -27,7 +27,7 @@ Review.  Can the responsible party act in time and undo foreseeable harm? Return
 | **Process** | Compare observation, pilot, partial and full adoption against evidence strength, practical reversibility, and priced delay. Name who can reverse each scale and choose the smallest commitment meeting the need without unacceptable exposure. |
 | **Output** | A chosen commitment with stated scale, limit or review point, named reversal authority, and criteria for enlargement — proportionate to evidence rather than to enthusiasm or caution alone. |
 
-[**7.1.2 Include the consequences of waiting**](7-1-practical-judgment-and-intervention.html#7-1-2-include-the-consequences-of-waiting)
+[**7.1.2 Include the consequences of waiting**](7-1-practical-judgment-and-intervention.html#712-include-the-consequences-of-waiting)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -38,7 +38,7 @@ Review.  Can the responsible party act in time and undo foreseeable harm? Return
 
 ### Table 10.7.2 — Capability and enabling-condition analysis (7.2)
 
-[**7.2.1 Distinguish possession from mobilization**](7-2-capability-and-enabling-condition-analysis.html#7-2-1-distinguish-possession-from-mobilization)
+[**7.2.1 Distinguish possession from mobilization**](7-2-capability-and-enabling-condition-analysis.html#721-distinguish-possession-from-mobilization)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -47,7 +47,7 @@ Review.  Can the responsible party act in time and undo foreseeable harm? Return
 | **Process** | For each requirement, locate who can commit it, test access conditions and timing against competing claims, demonstrate mobilization where stakes warrant, and observe the first failure under realistic competing demands on holders. |
 | **Output** | Demonstrated readiness with every requirement classified mobilizable now, buildable, or not presently obtainable — gaps named with committers or admitted as design problems. |
 
-[**7.2.2 Build missing capacity**](7-2-capability-and-enabling-condition-analysis.html#7-2-2-build-missing-capacity)
+[**7.2.2 Build missing capacity**](7-2-capability-and-enabling-condition-analysis.html#722-build-missing-capacity)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -58,7 +58,7 @@ Review.  Can the responsible party act in time and undo foreseeable harm? Return
 
 ### Table 10.7.3 — Strategic and transition thinking (7.3)
 
-[**7.3.1 Reason backward from the destination**](7-3-strategic-and-transition-thinking.html#7-3-1-reason-backward-from-the-destination)
+[**7.3.1 Reason backward from the destination**](7-3-strategic-and-transition-thinking.html#731-reason-backward-from-the-destination)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -67,7 +67,7 @@ Review.  Can the responsible party act in time and undo foreseeable harm? Return
 | **Process** | Specify what must already operate on the first ordinary day, trace each dependency backward to a present action or mark the break, and check chains against shared people, funds and attention, since the longest chain sets the earliest honest date. |
 | **Output** | Milestones as verifiable operating states, dependency chains with lead times, continuity requirements, and reachability gaps explicitly marked as problems to solve, resequence, or concede. |
 
-[**7.3.2 Reason forward from present agency**](7-3-strategic-and-transition-thinking.html#7-3-2-reason-forward-from-present-agency)
+[**7.3.2 Reason forward from present agency**](7-3-strategic-and-transition-thinking.html#732-reason-forward-from-present-agency)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -78,7 +78,7 @@ Review.  Can the responsible party act in time and undo foreseeable harm? Return
 
 ### Table 10.7.4 — Experimental, adaptive, and reproductive thinking (7.4)
 
-[**7.4.1 Distinguish implementation from theory**](7-4-experimental-adaptive-and-reproductive-thinking.html#7-4-1-distinguish-implementation-from-theory)
+[**7.4.1 Distinguish implementation from theory**](7-4-experimental-adaptive-and-reproductive-thinking.html#741-distinguish-implementation-from-theory)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -87,7 +87,7 @@ Review.  Can the responsible party act in time and undo foreseeable harm? Return
 | **Process** | Verify delivery, then exposure, then mechanism, then outcome against rival causes. Locate the first break in the expected sequence before pronouncing any verdict on the underlying idea or its advocates' claims. |
 | **Output** | Classification as delivery failure, mechanism failure, outcome failure despite mechanism, or inconclusive test — each with evidence and its implied next step. |
 
-[**7.4.2 Test reproduction after support ends**](7-4-experimental-adaptive-and-reproductive-thinking.html#7-4-2-test-reproduction-after-support-ends)
+[**7.4.2 Test reproduction after support ends**](7-4-experimental-adaptive-and-reproductive-thinking.html#742-test-reproduction-after-support-ends)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -98,7 +98,7 @@ Review.  Can the responsible party act in time and undo foreseeable harm? Return
 
 ### Table 10.7.5 — Experimental design and iterative learning (7.5)
 
-[**7.5.1 Specify the conjecture**](7-5-experimental-design-and-iterative-learning.html#7-5-1-specify-the-conjecture)
+[**7.5.1 Specify the conjecture**](7-5-experimental-design-and-iterative-learning.html#751-specify-the-conjecture)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -107,7 +107,7 @@ Review.  Can the responsible party act in time and undo foreseeable harm? Return
 | **Process** | Name the exposed unit, comparison and observation period; set the smallest consequential improvement; specify a defeating adverse effect and threshold; agree in advance what success, failure and inconclusive results would each imply for the decision the exercise informs. |
 | **Output** | Testable prediction with stop condition that advocate and skeptic would read alike — success, failure and inconclusive each defined before results exist. |
 
-[**7.5.2 Choose a learning design**](7-5-experimental-design-and-iterative-learning.html#7-5-2-choose-a-learning-design)
+[**7.5.2 Choose a learning design**](7-5-experimental-design-and-iterative-learning.html#752-choose-a-learning-design)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -116,7 +116,7 @@ Review.  Can the responsible party act in time and undo foreseeable harm? Return
 | **Process** | Sequence cheap before expensive, randomize where acceptable at a level limiting spillovers, otherwise justify the comparison and name confounders, record delivery and exposure from the start so implementation can later be distinguished from theory, and assign halt authority. |
 | **Output** | Justified design matched to the learning question, with halt authority assigned and an explicit statement of claims the design cannot support. |
 
-[**7.5.3 Interpret before expanding**](7-5-experimental-design-and-iterative-learning.html#7-5-3-interpret-before-expanding)
+[**7.5.3 Interpret before expanding**](7-5-experimental-design-and-iterative-learning.html#753-interpret-before-expanding)
 
 | **Element** | **Guidance** |
 | --- | --- |

@@ -16,7 +16,7 @@ folder: 2-0-constitution-of-inquiry
 
 **What would an adequate answer let us do?**
 
-[**Quick reference   /   Table 10.2.6**](10-2-constitution-of-inquiry.html#table-10-2-6-question-classification-and-analytical-purpose-2-6)     /     [**Analytical purpose**](a-glossary-index.html#a-glossary-index)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference   /   Table 10.2.6**](10-2-constitution-of-inquiry.html#table-1026--question-classification-and-analytical-purpose-26)     /     [**Analytical purpose**](a-glossary-index.html#glossary-analytical-purpose)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Distinguish questions of existence, description, causation, interpretation, possibility, evaluation, and action. Match the expected type of answer to the inquiry, rather than seeking a single explanation for fundamentally different questions.
 
@@ -46,7 +46,7 @@ It also protects neighboring components — standpoint (2.5) supplies accounts w
 
 *Analytical aid: Consider Descriptive or causal question in relation to Normative or practical question; outcome: Separate questions and required evidence.*
 
-[**Quick reference  2.6.1**](10-2-constitution-of-inquiry.html#table-10-2-6-question-classification-and-analytical-purpose-2-6)      /      [**Review questions**](2-6-question-classification-and-analytical-purpose.html#2-6-1-separate-the-questions)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  2.6.1**](10-2-constitution-of-inquiry.html#table-1026--question-classification-and-analytical-purpose-26)      /      [**Review questions**](2-6-question-classification-and-analytical-purpose.html#261-separate-the-questions)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  'Does participation work?' may ask whether people attend, whether attendance changes decisions, or whether affected people deserve a voice. Each of those questions requires a different form of justification.
 
@@ -118,7 +118,7 @@ What is, why, what it means, what could be, what ought to be, or what can be don
 
 *Analytical aid: Intended use of inquiry; Warrant and resolution criteria; Adequate answer specification.*
 
-[**Quick reference  2.6.2**](10-2-constitution-of-inquiry.html#table-10-2-6-question-classification-and-analytical-purpose-2-6)      /      [**Review questions**](2-6-question-classification-and-analytical-purpose.html#2-6-2-specify-an-adequate-answer)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  2.6.2**](10-2-constitution-of-inquiry.html#table-1026--question-classification-and-analytical-purpose-26)      /      [**Review questions**](2-6-question-classification-and-analytical-purpose.html#262-specify-an-adequate-answer)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  State what would settle this inquiry for its intended use. A descriptive account may identify a disparity, but a decision to change the procedure also requires a plausible account of how the change would affect it.
 

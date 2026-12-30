@@ -16,7 +16,7 @@ folder: 6-0-evaluation-and-intellectual-judgment
 
 **Where do participants’ goals conflict or overlap?**
 
-[**Quick reference   /   Table 10.6.4**](10-6-evaluation-and-intellectual-judgment.html#table-10-6-4-objective-plurality-and-multi-agent-judgment-6-4)     /     [**Objective plurality**](o-glossary-index.html#o-glossary-index)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference   /   Table 10.6.4**](10-6-evaluation-and-intellectual-judgment.html#table-1064--objective-plurality-and-multi-agent-judgment-64)     /     [**Objective plurality**](o-glossary-index.html#glossary-objective-plurality)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Recognize that agents possess heterogeneous, sometimes conflicting aims, and that aggregate outcomes are not necessarily shared objectives. Examine compatibility, conflict, negotiation, and institutional resolution among those aims.
 
@@ -46,7 +46,7 @@ Pluralism here is disciplined, not relativist: objectives are mapped accurately,
 
 *Analytical aid: Consider Actor's expressed preferences in relation to Dependence, standing and decision rights; outcome: Objectives and authority by actor.*
 
-[**Quick reference  6.4.1**](10-6-evaluation-and-intellectual-judgment.html#table-10-6-4-objective-plurality-and-multi-agent-judgment-6-4)      /      [**Review questions**](6-4-objective-plurality-and-multi-agent-judgment.html#6-4-1-map-objectives-by-actor)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  6.4.1**](10-6-evaluation-and-intellectual-judgment.html#table-1064--objective-plurality-and-multi-agent-judgment-64)      /      [**Review questions**](6-4-objective-plurality-and-multi-agent-judgment.html#641-map-objectives-by-actor)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Separate a person's stated preference, practical dependence, and authority to decide, because the three routinely diverge. Current residents may favor low charges, future residents need maintained buildings, and staff need workable schedules, and no single average expresses these positions.
 
@@ -114,7 +114,7 @@ Whose objectives are these, expressed or attributed? Where do preference, depend
 
 *Analytical aid: Consider Shared conflict under one choice rule in relation to Same conflict under alternative rule; outcome: Rule-dependent collective outcome.*
 
-[**Quick reference  6.4.2**](10-6-evaluation-and-intellectual-judgment.html#table-10-6-4-objective-plurality-and-multi-agent-judgment-6-4)      /      [**Review questions**](6-4-objective-plurality-and-multi-agent-judgment.html#6-4-2-examine-collective-choice)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  6.4.2**](10-6-evaluation-and-intellectual-judgment.html#table-1064--objective-plurality-and-multi-agent-judgment-64)      /      [**Review questions**](6-4-objective-plurality-and-multi-agent-judgment.html#642-examine-collective-choice)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Compare how voting, bargaining, delegation, and veto rights handle the same disagreement, because identical parties reach different outcomes under each. Ask who sets the agenda, who is absent, and what remedy remains for a group that repeatedly loses.
 

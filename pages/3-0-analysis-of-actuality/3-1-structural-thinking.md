@@ -16,7 +16,7 @@ folder: 3-0-analysis-of-actuality
 
 **How are roles, resources and authority arranged?**
 
-[**Quick reference   /   Table 10.3.1**](10-3-analysis-of-actuality.html#table-10-3-1-structural-thinking-3-1)     /     [**Structure**](s-glossary-index.html#s-glossary-index)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference   /   Table 10.3.1**](10-3-analysis-of-actuality.html#table-1031--structural-thinking-31)     /     [**Structure**](s-glossary-index.html#glossary-structure)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Identify how constituent elements are organized and how their arrangement generates capacities, constraints, or effects. Decomposition comes first, and it is followed by reconstruction of the relations that make the parts an organized whole.
 
@@ -42,7 +42,7 @@ Within Domain 3 it is the opening move: it establishes what is arranged before 3
 
 *Analytical aid: Whole and outcome of interest; Decompose by relevant relations; Relation-specific structure map.*
 
-[**Quick reference  3.1.1**](10-3-analysis-of-actuality.html#table-10-3-1-structural-thinking-3-1)      /      [**Review questions**](3-1-structural-thinking.html#3-1-1-decompose-by-relation)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  3.1.1**](10-3-analysis-of-actuality.html#table-1031--structural-thinking-31)      /      [**Review questions**](3-1-structural-thinking.html#311-decompose-by-relation)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Choose a relation relevant to the outcome. Reporting lines reveal authority, while handoffs reveal how work moves. Compare the two when a person carries responsibility for an outcome but cannot direct the work on which it depends.
 
@@ -108,7 +108,7 @@ Which relation, if changed, would change the outcome? Where do responsibility an
 
 *Analytical aid: Consider Existing arrangement of parts in relation to Reconfigured connections; outcome: System effect of arrangement.*
 
-[**Quick reference  3.1.2**](10-3-analysis-of-actuality.html#table-10-3-1-structural-thinking-3-1)      /      [**Review questions**](3-1-structural-thinking.html#3-1-2-reconstruct-the-whole)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  3.1.2**](10-3-analysis-of-actuality.html#table-1031--structural-thinking-31)      /      [**Review questions**](3-1-structural-thinking.html#312-reconstruct-the-whole)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Keep the people and resources constant and rearrange a connection. If parallel review shortens delay only when reviewers can reconcile conflicting decisions, then reconciliation is part of the structure that makes the improvement possible.
 

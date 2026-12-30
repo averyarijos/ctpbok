@@ -16,7 +16,7 @@ folder: 2-0-constitution-of-inquiry
 
 **Which excluded costs or people could change the result?**
 
-[**Quick reference   /   Table 10.2.3**](10-2-constitution-of-inquiry.html#table-10-2-3-boundary-determination-2-3)     /     [**Boundary**](b-glossary-index.html#b-glossary-index)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference   /   Table 10.2.3**](10-2-constitution-of-inquiry.html#table-1023--boundary-determination-23)     /     [**Boundary**](b-glossary-index.html#glossary-boundary)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Select the spatial, temporal, organizational, and conceptual limits of an inquiry while recognizing their effects on conclusions. Boundaries help make a problem tractable, but they may also hide externalities or dependencies.
 
@@ -48,7 +48,7 @@ It becomes central whenever an intervention can shift burdens rather than remove
 
 *Analytical aid: Proposed system boundary; Flows crossing boundary; Material exclusions and scope correction.*
 
-[**Quick reference  2.3.1**](10-2-constitution-of-inquiry.html#table-10-2-3-boundary-determination-2-3)      /      [**Review questions**](2-3-boundary-determination.html#2-3-1-locate-exclusions)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  2.3.1**](10-2-constitution-of-inquiry.html#table-1023--boundary-determination-23)      /      [**Review questions**](2-3-boundary-determination.html#231-locate-exclusions)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Follow one important flow across the proposed boundary. A shorter intake interview, for example, may transfer documentation work to applicants, and that work should be included when judging total effort even if the agency cannot measure it directly.
 
@@ -106,7 +106,7 @@ What crosses this boundary, in each direction, and who receives it? Who is just 
 
 *Analytical aid: Consider Original scope in relation to Wider time, population or system scope; outcome: Stable or boundary-sensitive finding.*
 
-[**Quick reference  2.3.2**](10-2-constitution-of-inquiry.html#table-10-2-3-boundary-determination-2-3)      /      [**Review questions**](2-3-boundary-determination.html#2-3-2-check-sensitivity-to-scope)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  2.3.2**](10-2-constitution-of-inquiry.html#table-1023--boundary-determination-23)      /      [**Review questions**](2-3-boundary-determination.html#232-check-sensitivity-to-scope)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Widen the time horizon or include an excluded group. If the ranking changes, present the narrower finding with its boundary intact and explain why the wider result differs.
 

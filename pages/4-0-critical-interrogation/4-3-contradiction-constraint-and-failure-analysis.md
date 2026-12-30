@@ -16,7 +16,7 @@ folder: 4-0-critical-interrogation
 
 **Which requirements undermine one another in practice?**
 
-[**Quick reference   /   Table 10.4.3**](10-4-critical-interrogation.html#table-10-4-3-contradiction-constraint-and-failure-analysis-4-3)     /     [**Contradiction**](c-glossary-index.html#c-glossary-index)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference   /   Table 10.4.3**](10-4-critical-interrogation.html#table-1043--contradiction-constraint-and-failure-analysis-43)     /     [**Contradiction**](c-glossary-index.html#glossary-contradiction)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Investigate tensions between requirements, reciprocal tendencies, and limitations that inhibit functioning. Distinguish direct logical contradiction from practical incompatibility, competing objectives, capacity shortages, and context-dependent dysfunction.
 
@@ -40,7 +40,7 @@ Earlier domains supply its tools: mechanism tracing in 3.5 and 3.6, and 6.6's di
 
 *Analytical aid: Consider Requirement A and conditions in relation to Requirement B and conditions; outcome: Specific incompatibility or reconciliation.*
 
-[**Quick reference  4.3.1**](10-4-critical-interrogation.html#table-10-4-3-contradiction-constraint-and-failure-analysis-4-3)      /      [**Review questions**](4-3-contradiction-constraint-and-failure-analysis.html#4-3-1-diagnose-the-tension)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  4.3.1**](10-4-critical-interrogation.html#table-1043--contradiction-constraint-and-failure-analysis-43)      /      [**Review questions**](4-3-contradiction-constraint-and-failure-analysis.html#431-diagnose-the-tension)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Write down both requirements and the conditions under which they conflict. Immediate response and uninterrupted concentration can coexist across a team with rotating coverage, because different people carry the two duties. They collide when both duties fall on the same person at the same time.
 
@@ -104,7 +104,7 @@ Which requirements conflict, operationally, and under what conditions? What shar
 
 *Analytical aid: Mechanism producing a gain; Erosion of its enabling condition; Self-undermining tendency and timescale.*
 
-[**Quick reference  4.3.2**](10-4-critical-interrogation.html#table-10-4-3-contradiction-constraint-and-failure-analysis-4-3)      /      [**Review questions**](4-3-contradiction-constraint-and-failure-analysis.html#4-3-2-identify-a-self-undermining-tendency)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  4.3.2**](10-4-critical-interrogation.html#table-1043--contradiction-constraint-and-failure-analysis-43)      /      [**Review questions**](4-3-contradiction-constraint-and-failure-analysis.html#432-identify-a-self-undermining-tendency)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Ask whether the mechanism that produces a gain also erodes a condition of its continuation. Repeated overtime may clear a backlog while reducing future availability. Establish the intervening process before calling this a structural contradiction.
 

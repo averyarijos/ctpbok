@@ -16,7 +16,7 @@ folder: 3-0-analysis-of-actuality
 
 **What can each participant actually choose to do?**
 
-[**Quick reference   /   Table 10.3.9**](10-3-analysis-of-actuality.html#table-10-3-9-agent-institutional-and-interpretive-thinking-3-9)     /     [**Agency**](a-glossary-index.html#a-glossary-index)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference   /   Table 10.3.9**](10-3-analysis-of-actuality.html#table-1039--agent-institutional-and-interpretive-thinking-39)     /     [**Agency**](a-glossary-index.html#glossary-agency)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Examine actors, their capacities, incentives, expectations, objectives, meanings, and interactions under institutional rules. Collective outcomes may emerge without any participant intending them.
 
@@ -46,7 +46,7 @@ Within Domain 3 it sits between historical explanation (3.8), which asks how an 
 
 *Analytical aid: Consider Formal rule in relation to Actual interpretation and exception; outcome: Operative institutional rule.*
 
-[**Quick reference  3.9.1**](10-3-analysis-of-actuality.html#table-10-3-9-agent-institutional-and-interpretive-thinking-3-9)      /      [**Review questions**](3-9-agent-institutional-and-interpretive-thinking.html#3-9-1-rules-in-use)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  3.9.1**](10-3-analysis-of-actuality.html#table-1039--agent-institutional-and-interpretive-thinking-39)      /      [**Review questions**](3-9-agent-institutional-and-interpretive-thinking.html#391-rules-in-use)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Compare written authority with a difficult decision. Who interpreted the rule, granted an exception and enforced the result? A recurring exception can reveal where operational authority resides.
 
@@ -118,7 +118,7 @@ Who interpreted the rule, and whose reading would be final? Who can grant an exc
 
 *Analytical aid: One actor's choice; Changed incentives of other actors; Strategic response and collective outcome.*
 
-[**Quick reference  3.9.2**](10-3-analysis-of-actuality.html#table-10-3-9-agent-institutional-and-interpretive-thinking-3-9)      /      [**Review questions**](3-9-agent-institutional-and-interpretive-thinking.html#3-9-2-strategic-interaction)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  3.9.2**](10-3-analysis-of-actuality.html#table-1039--agent-institutional-and-interpretive-thinking-39)      /      [**Review questions**](3-9-agent-institutional-and-interpretive-thinking.html#392-strategic-interaction)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Ask how one actor's choice changes another's incentives. If departments expect unused funds to reduce their next allocation, each may accelerate purchases, so a collective spending pattern can arise even if every manager would prefer a different rule.
 

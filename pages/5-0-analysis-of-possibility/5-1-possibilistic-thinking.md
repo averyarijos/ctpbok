@@ -16,7 +16,7 @@ folder: 5-0-analysis-of-possibility
 
 **Which options disappear when we accept the initial framing?**
 
-[**Quick reference   /   Table 10.5.1**](10-5-analysis-of-possibility.html#table-10-5-1-possibilistic-thinking-5-1)     /     [**Possibility space**](p-glossary-index.html#p-glossary-index)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference   /   Table 10.5.1**](10-5-analysis-of-possibility.html#table-1051--possibilistic-thinking-51)     /     [**Possibility space**](p-glossary-index.html#glossary-possibility-space)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Interrogate the space of conceivable configurations and outcomes rather than taking the options currently offered as exhaustive. In doing so, identify neglected combinations, substitutions, and hybrid arrangements, together with potential changes to the conditions defining the space itself.
 
@@ -46,7 +46,7 @@ Use it lightly when a deadline, safety constraint, or settled mandate genuinely 
 
 *Analytical aid: Bundled design or arrangement; Separate independent design decisions; Recombined alternative configurations.*
 
-[**Quick reference  5.1.1**](10-5-analysis-of-possibility.html#table-10-5-1-possibilistic-thinking-5-1)      /      [**Review questions**](5-1-possibilistic-thinking.html#5-1-1-generate-alternatives-by-separation)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  5.1.1**](10-5-analysis-of-possibility.html#table-1051--possibilistic-thinking-51)      /      [**Review questions**](5-1-possibilistic-thinking.html#511-generate-alternatives-by-separation)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  List the decisions usually bundled under one label. Land tenure, construction, finance, occupancy, and maintenance, for example, can be assigned separately; recombine them, and identify the obligation each actor would accept.
 
@@ -114,7 +114,7 @@ Which decisions does this label bundle? Which assignment is customary rather tha
 
 *Analytical aid: Current feasible options; Change skills, resources, rules or authority; Newly enabled alternatives.*
 
-[**Quick reference  5.1.2**](10-5-analysis-of-possibility.html#table-10-5-1-possibilistic-thinking-5-1)      /      [**Review questions**](5-1-possibilistic-thinking.html#5-1-2-change-the-conditions-of-choice)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  5.1.2**](10-5-analysis-of-possibility.html#table-1051--possibilistic-thinking-51)      /      [**Review questions**](5-1-possibilistic-thinking.html#512-change-the-conditions-of-choice)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Distinguish selecting among available options from creating an option. A federation that pools maintenance expertise, for example, may make local ownership practical where each small organization could never retain a specialist alone.
 

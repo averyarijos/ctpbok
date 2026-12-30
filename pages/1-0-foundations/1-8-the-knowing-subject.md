@@ -16,7 +16,7 @@ folder: 1-0-foundations
 
 **What does the observer’s position reveal or obscure?**
 
-[**Quick reference   /   Table 10.1.8**](10-1-foundations.html#table-10-1-8-the-knowing-subject-1-8)     /     [**Standpoint**](s-glossary-index.html#s-glossary-index)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference   /   Table 10.1.8**](10-1-foundations.html#table-1018--the-knowing-subject-18)     /     [**Standpoint**](s-glossary-index.html#glossary-standpoint)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  The knowing subject is the embodied, socially situated person who selects, notices, remembers, and judges. Bounded rationality describes reasoning under limits of attention, time, knowledge, and computational capacity, and the arrangement of work helps determine which facts reach awareness in the first place.
 
@@ -42,7 +42,7 @@ Reach for it when disagreement might be a difference in access rather than hones
 
 *Analytical aid: Decision and situation; Information and constraints at the time; Situated account of access and blind spots.*
 
-[**Quick reference  1.8.1**](10-1-foundations.html#table-10-1-8-the-knowing-subject-1-8)      /      [**Review questions**](1-8-the-knowing-subject.html#1-8-1-locate-access)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  1.8.1**](10-1-foundations.html#table-1018--the-knowing-subject-18)      /      [**Review questions**](1-8-the-knowing-subject.html#181-locate-access)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Reconstruct a decision from the information available in the moment. Include what the person could see, what they had reason to fear, and which alternatives they had time to consider, and set later discoveries aside.
 
@@ -110,7 +110,7 @@ What could this person see, from where they stood, at the moment of decision? Wh
 
 *Analytical aid: Consider Expert discrimination in relation to Novice comparison and varied case; outcome: Tacit cues and conditions of expertise.*
 
-[**Quick reference  1.8.2**](10-1-foundations.html#table-10-1-8-the-knowing-subject-1-8)      /      [**Review questions**](1-8-the-knowing-subject.html#1-8-2-elicit-tacit-expertise)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  1.8.2**](10-1-foundations.html#table-1018--the-knowing-subject-18)      /      [**Review questions**](1-8-the-knowing-subject.html#182-elicit-tacit-expertise)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Ask a practitioner to demonstrate a difficult distinction, then vary one feature at a time. Compare what they attend to with what a novice notices, because some know-how survives demonstration better than verbal explanation.
 
@@ -180,7 +180,7 @@ What has training made easy for this practitioner to see, and easy to dismiss? W
 
 *Analytical aid: Consider Prior expectation and cue in relation to Observed outcome; outcome: Calibrate judgment and identify overlooked cues.*
 
-[**Quick reference  1.8.3**](10-1-foundations.html#table-10-1-8-the-knowing-subject-1-8)      /      [**Review questions**](1-8-the-knowing-subject.html#1-8-3-practice-metacognition)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  1.8.3**](10-1-foundations.html#table-1018--the-knowing-subject-18)      /      [**Review questions**](1-8-the-knowing-subject.html#183-practice-metacognition)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Record an expectation and the cue behind it before learning the outcome. Afterward, distinguish an overlooked cue from an unforeseeable event, and look for occasions on which familiarity produced excessive confidence.
 

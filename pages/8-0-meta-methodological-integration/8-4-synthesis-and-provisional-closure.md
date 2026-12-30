@@ -16,7 +16,7 @@ folder: 8-0-meta-methodological-integration
 
 **What can we conclude now, and what would reopen the question?**
 
-[**Quick reference   /   Table 10.8.4**](10-8-meta-methodological-integration.html#table-10-8-4-synthesis-and-provisional-closure-8-4)     /     [**Provisional closure**](p-glossary-index.html#p-glossary-index)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference   /   Table 10.8.4**](10-8-meta-methodological-integration.html#table-1084--synthesis-and-provisional-closure-84)     /     [**Provisional closure**](p-glossary-index.html#glossary-provisional-closure)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Construct a coherent, purpose-adequate judgment that preserves important conditions, qualifications, conflicting aims, and unresolved questions. Closure is warranted when further inquiry is unlikely to materially alter the immediate conclusion relative to its cost.
 
@@ -42,7 +42,7 @@ Within Domain 8.0 it receives the located conflicts of 8.3 and the integrated ac
 
 *Analytical aid: Consider Established findings in relation to Permissible extensions and unknowns; outcome: Narrow warranted synthesis.*
 
-[**Quick reference  8.4.1**](10-8-meta-methodological-integration.html#table-10-8-4-synthesis-and-provisional-closure-8-4)      /      [**Review questions**](8-4-synthesis-and-provisional-closure.html#8-4-1-state-the-narrowest-warranted-conclusion)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  8.4.1**](10-8-meta-methodological-integration.html#table-1084--synthesis-and-provisional-closure-84)      /      [**Review questions**](8-4-synthesis-and-provisional-closure.html#841-state-the-narrowest-warranted-conclusion)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Separate what the inquiry establishes from what it merely permits. Evidence that a proposal works at one site supports a claim about that site; extending the claim elsewhere requires reasons to expect the enabling conditions to be present there as well.
 
@@ -102,7 +102,7 @@ What can reasonably be concluded? What does the inquiry merely permit? Which ena
 
 *Analytical aid: Provisional conclusion; Relevant observable trigger and owner; Reopening condition and next inquiry.*
 
-[**Quick reference  8.4.2**](10-8-meta-methodological-integration.html#table-10-8-4-synthesis-and-provisional-closure-8-4)      /      [**Review questions**](8-4-synthesis-and-provisional-closure.html#8-4-2-set-a-reopening-condition)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  8.4.2**](10-8-meta-methodological-integration.html#table-1084--synthesis-and-provisional-closure-84)      /      [**Review questions**](8-4-synthesis-and-provisional-closure.html#842-set-a-reopening-condition)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Identify a finding, event, or objection that would change the judgment. Assign someone able to notice it, and explain which part of the inquiry should resume if it occurs. Closure without a practical route back can conceal deteriorating conditions, because nothing is arranged to notice them.
 

@@ -16,7 +16,7 @@ folder: 3-0-analysis-of-actuality
 
 **Who relies on whom, for what, and by when?**
 
-[**Quick reference   /   Table 10.3.5**](10-3-analysis-of-actuality.html#table-10-3-5-relational-and-systemic-thinking-3-5)     /     [**Dependency**](d-glossary-index.html#d-glossary-index)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference   /   Table 10.3.5**](10-3-analysis-of-actuality.html#table-1035--relational-and-systemic-thinking-35)     /     [**Dependency**](d-glossary-index.html#glossary-dependency)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Examine interactions, dependencies, feedback, emergent properties, and reciprocal effects across a configuration. Relations may generate collective behavior that cannot be inferred from the isolated attributes of components.
 
@@ -40,7 +40,7 @@ And asymmetry in reliance is not automatic domination, because alternatives and 
 
 *Analytical aid: Dependent actor and required capability; Provider, conditions and substitutes; Specified dependency relation and reverse reliance.*
 
-[**Quick reference  3.5.1**](10-3-analysis-of-actuality.html#table-10-3-5-relational-and-systemic-thinking-3-5)      /      [**Review questions**](3-5-relational-and-systemic-thinking.html#3-5-1-dependency-as-an-elementary-relation)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  3.5.1**](10-3-analysis-of-actuality.html#table-1035--relational-and-systemic-thinking-35)      /      [**Review questions**](3-5-relational-and-systemic-thinking.html#351-dependency-as-an-elementary-relation)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Dependency is reliance. A dependency relation specifies who relies on whom or what, for which capability, under which conditions, and with what alternatives. Map the reverse reliance separately. Reciprocal reliance can coexist with sharply unequal power.
 
@@ -112,7 +112,7 @@ Which capabilities stop if each provider stops? What does each provider rely on 
 
 *Analytical aid: Initial condition and effect; Feedback to producing condition; Emergent pattern and counteracting loop.*
 
-[**Quick reference  3.5.2**](10-3-analysis-of-actuality.html#table-10-3-5-relational-and-systemic-thinking-3-5)      /      [**Review questions**](3-5-relational-and-systemic-thinking.html#3-5-2-feedback-and-emergence)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  3.5.2**](10-3-analysis-of-actuality.html#table-1035--relational-and-systemic-thinking-35)      /      [**Review questions**](3-5-relational-and-systemic-thinking.html#352-feedback-and-emergence)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Trace a consequence back to a condition that helped produce it. Delays prompt status inquiries, which consume processing time and lengthen delays. Look for a counteracting response, such as automatic updates, and check whether it arrives soon enough to matter.
 

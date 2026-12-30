@@ -2,1001 +2,1001 @@
   {
     "id": "1.1.1",
     "title": "1.1.1 Object and description",
-    "url": "1-1-ontological-orientation.html#1-1-1-object-and-description",
+    "url": "1-1-ontological-orientation.html#111-object-and-description",
     "content": "Ask what would remain if everyone stopped using the category. A department might lose its official name while its staff continue to divide work in the same way, because that division does not depend on the name. A voting office is different: it depends partly on collective recognition of the authority it confers, so withdrawing that recognition would remove part of what the office is. Object-and-description analysis distinguishes features that depend on recognition from those that would persist if people stopped using a category. Specify the object and the scope of the comparison. For each feature that would change or disappear, identify whose recognition sustains it. Identify the reference configuration in which the object is a particular, and the relations constituting it as a whole where relevant.",
     "kind": "operation"
   },
   {
     "id": "1.1.2",
     "title": "1.1.2 Identity through change",
-    "url": "1-1-ontological-orientation.html#1-1-2-identity-through-change",
+    "url": "1-1-ontological-orientation.html#112-identity-through-change",
     "content": "Specify which continuity matters. A firm can survive a complete turnover of employees as a legal entity while losing the practical knowledge that made it a capable producer, so an answer about survival must identify what, exactly, survived. Identity-through-change analysis is the operation that, for an object described before and after a change and for a stated purpose, tests sameness thread by thread — legal personality, personnel, obligations, assets, routines, knowledge, purpose, and recognition — against an explicit criterion of which threads must hold and how much loss would break it. Its output is a purpose-relative finding, with a case where the criterion fails, rather than a single verdict carried by a continuing name. Test continuity at both relevant levels: a constituent may persist while the configuration changes, or the configuration may persist through constituent substitution.",
     "kind": "operation"
   },
   {
     "id": "1.2.1",
     "title": "1.2.1 Degrees of warrant",
-    "url": "1-2-epistemic-fallibilism-and-realism.html#1-2-1-degrees-of-warrant",
+    "url": "1-2-epistemic-fallibilism-and-realism.html#121-degrees-of-warrant",
     "content": "Separate confidence in the observation from confidence in its explanation. A reliable record of missed deadlines, for example, can support a firm conclusion about timing while leaving the cause of the delay unresolved. Degrees-of-warrant analysis decomposes a claim into observation, inference, explanation, and conjecture, grades each layer by the traces supporting it and how those traces were produced, and restates the claim as a qualified assertion no stronger than its weakest load-bearing premise. It accounts for the evidence in hand; it does not by itself gather better evidence or improve warrant.",
     "kind": "operation"
   },
   {
     "id": "1.2.2",
     "title": "1.2.2 Revision conditions",
-    "url": "1-2-epistemic-fallibilism-and-realism.html#1-2-2-revision-conditions",
+    "url": "1-2-epistemic-fallibilism-and-realism.html#122-revision-conditions",
     "content": "Name a finding that would lower confidence, and say which part of the claim it would affect. If delayed projects received their inputs on time, for instance, reconsider the supply explanation while retaining the finding about lateness itself. Revision-conditions analysis specifies in advance, for a graded claim and a formulated rival, a recognizable finding on which the two diverge and the consequence that finding would have for a named part of the claim — narrowing, revising, or withdrawing it, and what would be retained. It makes corrigibility testable before the finding arrives, rather than leaving confidence to be renegotiated afterward.",
     "kind": "operation"
   },
   {
     "id": "1.3.1",
     "title": "1.3.1 Conditions of exercise",
-    "url": "1-3-material-grounding.html#1-3-1-conditions-of-exercise",
+    "url": "1-3-material-grounding.html#131-conditions-of-exercise",
     "content": "Follow a formal entitlement into an ordinary day. Can a night worker learn of a meeting, travel to it, speak without retaliation, and act on the outcome? Each missing condition along that path changes the practical meaning of participation. Conditions-of-exercise analysis traces one specified person's attempted use of a formal entitlement, in sequence through an ordinary day, marking each enabling condition met, burdened, or missing and locating the first unmet dependency where the attempt stops. Its output is a qualified restatement of what the entitlement practically amounts to, for whom, and at what cost, rather than a judgment of whether it is worth exercising or can endure.",
     "kind": "operation"
   },
   {
     "id": "1.3.2",
     "title": "1.3.2 Reproduction of capacity",
-    "url": "1-3-material-grounding.html#1-3-2-reproduction-of-capacity",
+    "url": "1-3-material-grounding.html#132-reproduction-of-capacity",
     "content": "Ask who renews the resources consumed in exercising the entitlement. A meeting sustained by unpaid preparation, for example, may give participants a voice while gradually exhausting the people who make participation possible. Reproduction-of-capacity analysis is the operation that, over a stated horizon, compares what each use of a practice consumes or wears down against the rate, mechanism, lead time, and bearer by which each input is renewed, in order to locate the earliest capacity gap and any unpaid subsidy bridging it. Its output is a renewal requirement concrete enough to budget, schedule, or refuse, not a verdict on whether the practice deserves to continue.",
     "kind": "operation"
   },
   {
     "id": "1.4.1",
     "title": "1.4.1 Admission of perspectives",
-    "url": "1-4-pluralism-and-non-monism.html#1-4-1-admission-of-perspectives",
+    "url": "1-4-pluralism-and-non-monism.html#141-admission-of-perspectives",
     "content": "Include a perspective when it can change the question, expose neglected evidence, supply a rival mechanism, or identify an affected interest. Ask its strongest advocate, in particular, what the existing account gets wrong. Admission of perspectives is the gatekeeping operation that, relative to an existing account, admits a candidate perspective only when it can change the question, expose neglected evidence, supply a rival mechanism, or identify an affected interest, recording the ground and what the admission would change. Admission grants a hearing and a test in the perspective's strongest form; it is neither endorsement nor a judgment of equal validity, which belongs to 1.4.2 and 6.8.",
     "kind": "operation"
   },
   {
     "id": "1.4.2",
     "title": "1.4.2 Discrimination among claims",
-    "url": "1-4-pluralism-and-non-monism.html#1-4-2-discrimination-among-claims",
+    "url": "1-4-pluralism-and-non-monism.html#142-discrimination-among-claims",
     "content": "Two accounts can illuminate different aspects of an event, and both may stand. When they predict incompatible outcomes for the same population under the same conditions, however, identify evidence that could distinguish them, and preserve a tie where that evidence is unavailable. Discrimination among claims is the operation that, after aligning admitted claims by population, conditions, outcome, timeframe, and purpose, sorts them as complementary, genuinely competing, or incomparable, and identifies evidence that would be expected under one competing claim and not the other. Where no such discriminating evidence is available, its output preserves the tie with the observation that would break it, rather than forcing a winner or declaring equivalence.",
     "kind": "operation"
   },
   {
     "id": "1.5.1",
     "title": "1.5.1 The evaluative premise",
-    "url": "1-5-normative-transparency.html#1-5-1-the-evaluative-premise",
+    "url": "1-5-normative-transparency.html#151-the-evaluative-premise",
     "content": "Complete the sentence \"This change counts as an improvement because...\" A shorter queue counts as progress if speed matters and the reduction reflects service actually delivered, whereas removing unresolved requests from the count challenges the factual premise underneath the verdict. Evaluative-premise analysis reconstructs the standard converting a measured change into a verdict of improvement or deterioration, separating criterion from metric and stating the factual premise, the priority among conflicting goods, and a choice the premise excludes. It makes the premise visible and arguable; it does not adjudicate between rival premises.",
     "kind": "operation"
   },
   {
     "id": "1.5.2",
     "title": "1.5.2 Standing and justification",
-    "url": "1-5-normative-transparency.html#1-5-2-standing-and-justification",
+    "url": "1-5-normative-transparency.html#152-standing-and-justification",
     "content": "Ask who may challenge the standard and what reasons they could reasonably demand. A manager, for example, can authorize a target within an organization while still owing an account of the burdens that target imposes on others. Standing-and-justification analysis maps, for a stated standard, the affected parties' burdens, benefits, and decision rights in order to determine who may challenge the standard itself and what account is owed to burden-bearers who lack decision rights, including any non-tradable constraint aggregate benefit cannot answer. It establishes who is owed justification, not what the standard should be, and standing entitles a party to an answer rather than to prevail.",
     "kind": "operation"
   },
   {
     "id": "1.6.1",
     "title": "1.6.1 Purpose and capability",
-    "url": "1-6-technical-rationality-and-intellectual-autonomy.html#1-6-1-purpose-and-capability",
+    "url": "1-6-technical-rationality-and-intellectual-autonomy.html#161-purpose-and-capability",
     "content": "Describe what a technique lets someone do before assessing the use proposed for it. A shared calendar, for instance, makes availability visible; whether that visibility enables mutual adjustment or unilateral control depends partly on who can change entries and refuse assignments. Purpose-and-capability analysis describes what a technique makes possible — its capability, causal mechanism, and control points over access, change, override, and refusal — independently of the deployment proposed for it, marking which links in the means-ends chain are tested, plausible, or assumed. Its output is a conditional account of production and of alternative deployments the same capability could serve, not a prediction that the proposed use will succeed or a judgment that its end is worthwhile.",
     "kind": "operation"
   },
   {
     "id": "1.6.2",
     "title": "1.6.2 Independence of judgment",
-    "url": "1-6-technical-rationality-and-intellectual-autonomy.html#1-6-2-independence-of-judgment",
+    "url": "1-6-technical-rationality-and-intellectual-autonomy.html#162-independence-of-judgment",
     "content": "Examine the preferred ends as critically as the proposed means. If the only way to meet a speed target destroys the time needed for careful work, reopen the target, the work design, and the authority that set it, rather than simply working more ingeniously within them. Independence-of-judgment analysis forms a judgment from evidence and stated standards before engaging a sponsor's or one's own preferred end, then subjects that end, the authority that set it, and the pressures surrounding the inquiry to the same scrutiny applied to the means, stating grounds for reopening the end and a condition for reinstating it. It licenses examination and honest reporting, not authority to override ends that were legitimately set.",
     "kind": "operation"
   },
   {
     "id": "1.7.1",
     "title": "1.7.1 Recover the observation",
-    "url": "1-7-epistemic-warrant.html#1-7-1-recover-the-observation",
+    "url": "1-7-epistemic-warrant.html#171-recover-the-observation",
     "content": "Separate the event, the observer's access to it, and the surviving record. Name the instrument or witness, the occasion, and any rule that determined which events could leave a trace. Recovering the observation reconstructs a record's provenance by separating the event, the observer's or instrument's access to it on a particular occasion, and the trace that survived, including the inclusion rule that decided which events could leave a trace at all. Its output is a bounded statement of what was registered, by whom or what, under which rule and with which exclusions — including events that could not have appeared — before any question of meaning (1.7.2) is settled.",
     "kind": "operation"
   },
   {
     "id": "1.7.2",
     "title": "1.7.2 Expose the interpretation",
-    "url": "1-7-epistemic-warrant.html#1-7-2-expose-the-interpretation",
+    "url": "1-7-epistemic-warrant.html#172-expose-the-interpretation",
     "content": "Say how a trace acquires meaning. A timestamp becomes evidence of arrival only if the person who created it did so at the destination, so identify the convention at work and the circumstances in which it breaks down. Exposing the interpretation identifies the convention by which a trace counts as evidence of a state of affairs, tests that convention against how the record was actually produced and against a rival reading, and states the breakdown conditions under which the mark remains genuine while its assigned meaning fails. Its output is an interpretation handed on with its convention and conditions attached, rather than a bare meaning.",
     "kind": "operation"
   },
   {
     "id": "1.7.3",
     "title": "1.7.3 Justify the inference",
-    "url": "1-7-epistemic-warrant.html#1-7-3-justify-the-inference",
+    "url": "1-7-epistemic-warrant.html#173-justify-the-inference",
     "content": "Supply the premise connecting the interpreted evidence to the conclusion. Look for a rebutter, which supports a contrary conclusion, and an undercutter, which weakens the connection itself; then narrow the assertion until the remaining reasons suffice to support it. Justifying the inference states the connecting premise licensing the move from interpreted evidence to a conclusion, tests it against a rebutter supporting a contrary conclusion and an undercutter weakening the evidence-conclusion connection itself, and narrows the assertion in scope, population, timeframe, or certainty until the surviving reasons suffice. Its output is the narrowest supported inference, recorded with its premise and strongest surviving challenge.",
     "kind": "operation"
   },
   {
     "id": "1.8.1",
     "title": "1.8.1 Locate access",
-    "url": "1-8-the-knowing-subject.html#1-8-1-locate-access",
+    "url": "1-8-the-knowing-subject.html#181-locate-access",
     "content": "Reconstruct a decision from the information available in the moment. Include what the person could see, what they had reason to fear, and which alternatives they had time to consider, and set later discoveries aside. Locating access reconstructs a past decision from the decision-maker's contemporaneous position — the information that could actually reach them through channels they had, what they had reason to fear, and which alternatives were recognizable within the time, attention, and authority available — while bracketing later discoveries. It establishes whether the decision was intelligible from that position, which is distinct from whether it was right.",
     "kind": "operation"
   },
   {
     "id": "1.8.2",
     "title": "1.8.2 Elicit tacit expertise",
-    "url": "1-8-the-knowing-subject.html#1-8-2-elicit-tacit-expertise",
+    "url": "1-8-the-knowing-subject.html#182-elicit-tacit-expertise",
     "content": "Ask a practitioner to demonstrate a difficult distinction, then vary one feature at a time. Compare what they attend to with what a novice notices, because some know-how survives demonstration better than verbal explanation. Eliciting tacit expertise tests a practitioner's reliable but incompletely statable discrimination through demonstration on matched cases with outcomes concealed, varying one feature at a time and contrasting a novice's attention, in order to identify candidate cues and check whether they transfer to fresh cases in other hands. Its output is a teachable, testable cue with known limits, or a finding that no cue transfers or that the supposed expertise does not survive concealed outcomes.",
     "kind": "operation"
   },
   {
     "id": "1.8.3",
     "title": "1.8.3 Practice metacognition",
-    "url": "1-8-the-knowing-subject.html#1-8-3-practice-metacognition",
+    "url": "1-8-the-knowing-subject.html#183-practice-metacognition",
     "content": "Record an expectation and the cue behind it before learning the outcome. Afterward, distinguish an overlooked cue from an unforeseeable event, and look for occasions on which familiarity produced excessive confidence. Practicing metacognition records one's own expectation, the cue it rests on, and stated confidence before the outcome is known, across a run of comparable judgments, and then scores the outcomes unrevised to diagnose misses as overlooked cues or unforeseeable events. Its output is a calibration pattern — where confidence is earned and where familiarity inflates it — together with a specific revision to practice, rather than a verdict on a single judgment.",
     "kind": "operation"
   },
   {
     "id": "2.1.1",
     "title": "2.1.1 Recover the discrepancy",
-    "url": "2-1-problematization.html#2-1-1-recover-the-discrepancy",
+    "url": "2-1-problematization.html#211-recover-the-discrepancy",
     "content": "Replace a proposed remedy with the condition that prompted it, so that 'We need a new platform' becomes 'Requests wait between intake and assignment.' Then establish who waits, for how long, and against what expectation. Recovering the discrepancy converts a remedy-first presenting statement into a discrepancy statement: an observed condition, attached to a named affected party over a stated period, measured against an explicit baseline expectation. Its discriminating move is to separate that condition from both the proposed remedy and any causal claim, so that evidence could disconfirm it; unlike competing formulations (2.1.2), it produces one precise statement whose plurality is tested next.",
     "kind": "operation"
   },
   {
     "id": "2.1.2",
     "title": "2.1.2 Competing formulations",
-    "url": "2-1-problematization.html#2-1-2-competing-formulations",
+    "url": "2-1-problematization.html#212-competing-formulations",
     "content": "State the concern from at least two affected positions when interests diverge: a supervisor, for example, sees idle time while a worker sees necessary preparation. Then identify the observation that would reveal how the time is actually used. Competing formulations is the comparative operation that states the same concern from at least two affected positions where interests, experience, or visibility diverge, making each formulation's implied cause, baseline, responsible party, and remedy explicit. It sorts the differences as factual, conceptual, or conflicts of interest or value, and specifies discriminating observations for the factual ones; its output is a set of recognizable rival problem statements, not a decision among conflicting ends.",
     "kind": "operation"
   },
   {
     "id": "2.2.1",
     "title": "2.2.1 Boundary cases",
-    "url": "2-2-conceptual-analysis.html#2-2-1-boundary-cases",
+    "url": "2-2-conceptual-analysis.html#221-boundary-cases",
     "content": "Test a concept on a clear instance, a clear exclusion, and a difficult case. A cooperative whose members elect a board but cannot amend the budget, for example, tests whether election alone satisfies the proposed meaning of control. Boundary-case analysis is the concept-testing operation that sorts a clear instance, a clear exclusion, and a difficult case under a working definition, varying one property at a time to discover which properties are criteria of membership and which are merely typical. Its characteristic output is an explicit statement of necessary, jointly sufficient, or graded criteria with the borderline case and its resolution recorded; unlike consequences of definition (2.2.2), it clarifies one definition from its edges rather than rerunning an argument under a rival.",
     "kind": "operation"
   },
   {
     "id": "2.2.2",
     "title": "2.2.2 Consequences of definition",
-    "url": "2-2-conceptual-analysis.html#2-2-2-consequences-of-definition",
+    "url": "2-2-conceptual-analysis.html#222-consequences-of-definition",
     "content": "Repeat the argument with a defensible rival definition. If the conclusion reverses, identify the substantive dispute hidden in the terminology and explain which definition suits the inquiry. Consequences-of-definition analysis is the sensitivity operation that reruns the same argument or reclassifies the same records under a defensible rival definition, changing nothing else, and classifies each conclusion as robust, weakened, or reversed. By tracing who gains or loses eligibility, standing, or resources under each definition, it identifies the substantive dispute the terminology encodes and argues which definition is fit for this inquiry's purpose, without settling which purpose the inquiry should serve.",
     "kind": "operation"
   },
   {
     "id": "2.3.1",
     "title": "2.3.1 Locate exclusions",
-    "url": "2-3-boundary-determination.html#2-3-1-locate-exclusions",
+    "url": "2-3-boundary-determination.html#231-locate-exclusions",
     "content": "Follow one important flow across the proposed boundary. A shorter intake interview, for example, may transfer documentation work to applicants, and that work should be included when judging total effort even if the agency cannot measure it directly. Locating exclusions is the prospective boundary audit that traces important flows of work, cost, risk, waiting, information, or care across a proposed boundary and inventories the groups, activities, dependencies, and delayed effects placed outside it. Each exclusion is classified as deliberately out of scope, relevant but unmeasured, or wrongly excluded, with a disposition to include, note, or monitor it; unlike checking sensitivity to scope (2.3.2), it names what crosses the line before a conclusion is tested against a wider boundary.",
     "kind": "operation"
   },
   {
     "id": "2.3.2",
     "title": "2.3.2 Check sensitivity to scope",
-    "url": "2-3-boundary-determination.html#2-3-2-check-sensitivity-to-scope",
+    "url": "2-3-boundary-determination.html#232-check-sensitivity-to-scope",
     "content": "Widen the time horizon or include an excluded group. If the ranking changes, present the narrower finding with its boundary intact and explain why the wider result differs. Checking sensitivity to scope is the adversarial test that takes a conclusion already reached within a stated boundary and reassesses it after widening one dimension — time, population, place, or organization — or, where wider data do not exist, bounds how large the excluded effect would have to be to reverse it. Judged against a materiality criterion set in advance, it classifies the finding as robust, scope-dependent, or boundary-bound and explains any difference; it does not by itself choose the correct boundary.",
     "kind": "operation"
   },
   {
     "id": "2.4.1",
     "title": "2.4.1 Choose the unit",
-    "url": "2-4-abstraction-and-analytical-levels.html#2-4-1-choose-the-unit",
+    "url": "2-4-abstraction-and-analytical-levels.html#241-choose-the-unit",
     "content": "Name the entity about which the claim is made and the unit actually observed. A survey of meetings, for example, may show frequent opportunities to speak while saying little about how many distinct people exercised them. Choosing the unit is the alignment audit that compares the entity a claim is about with the unit actually observed or counted, together with the denominator that turns counts into rates and the treatment of repeats and missing units. Where the two diverge, it requires the claim, the evidence, or an explicit bridge with stated assumptions to change, and its output is a defensible claim at the level the evidence supports; explaining a transition between levels (2.4.2) begins only once those levels are named. Record a unit’s relative role (whole, constituent, or both in different relations) and the level of the asserted property.",
     "kind": "operation"
   },
   {
     "id": "2.4.2",
     "title": "2.4.2 Explain the transition between levels",
-    "url": "2-4-abstraction-and-analytical-levels.html#2-4-2-explain-the-transition-between-levels",
+    "url": "2-4-abstraction-and-analytical-levels.html#242-explain-the-transition-between-levels",
     "content": "Supply the connecting process. Individual teams, for example, can each protect their schedules by reserving scarce equipment early, and overlapping reservations can then leave the organization unable to reassign unused capacity. Explaining the transition between levels is the mechanism-specifying operation that, for a claim crossing from local action to aggregate pattern or the reverse, supplies the observable sequence by which actions combine through a shared constraint and the feedback by which the resulting pattern alters later action. Record the mediating relation, causal mechanism or warranted aggregation linking levels; state the rival explanation and resulting scope limit.\n\nIt tests that sequence against a rival aggregation path that would produce the same aggregate, and its output is a cross-level mechanism held as a hypothesis for testing, not as proof; its emphasis on shared constraint and feedback distinguishes it from connect levels (2.7.3), where upward and downward claims are separately evidenced to audit an abstraction in transfer.",
     "kind": "operation"
   },
   {
     "id": "2.5.1",
     "title": "2.5.1 Access and blind spots",
-    "url": "2-5-standpoint-and-interpretive-inquiry.html#2-5-1-access-and-blind-spots",
+    "url": "2-5-standpoint-and-interpretive-inquiry.html#251-access-and-blind-spots",
     "content": "Ask what each position makes observable. Applicants know the work required to submit a request, while staff see the internal queue, and neither account alone establishes how many people abandoned the attempt before registration. Access-and-blind-spots analysis is the epistemic mapping operation that, for each position in an arrangement, specifies what that position routinely makes observable directly or through records, what it systematically hides, and what it makes risky to report. By aligning accounts to the sub-questions each position is well placed to answer and naming missing vantage points, it establishes an evidential division of labor; it does not establish frequencies, causes, or the correctness of any account.",
     "kind": "operation"
   },
   {
     "id": "2.5.2",
     "title": "2.5.2 Interpretation as a cause",
-    "url": "2-5-standpoint-and-interpretive-inquiry.html#2-5-2-interpretation-as-a-cause",
+    "url": "2-5-standpoint-and-interpretive-inquiry.html#252-interpretation-as-a-cause",
     "content": "Find out what a rule means to the people who must act under it. If staff interpret a recommendation as mandatory, for example, that belief may organize conduct even when the written policy permits discretion. Interpretation-as-a-cause analysis is the explanatory operation that traces the operative meaning actors assigned to a rule, metric, or signal — what it required, permitted, threatened, or promised — from its formation before action through the decision points where it selected among real alternatives. It distinguishes that prior interpretation from formal meaning and later rationalization, tests it against rivals such as incentives, workload, and direct orders, and outputs a bounded, plausible mechanism rather than a verdict on motive or legitimacy.",
     "kind": "operation"
   },
   {
     "id": "2.6.1",
     "title": "2.6.1 Separate the questions",
-    "url": "2-6-question-classification-and-analytical-purpose.html#2-6-1-separate-the-questions",
+    "url": "2-6-question-classification-and-analytical-purpose.html#261-separate-the-questions",
     "content": "'Does participation work?' may ask whether people attend, whether attendance changes decisions, or whether affected people deserve a voice. Each of those questions requires a different form of justification. Separating the questions is the decomposition operation that resolves a compound request into descriptive, causal, interpretive, modal, normative, and practical components, each classified by the form of justification that could sustain or defeat it. It maps dependencies among the components, converts presuppositions embedded in the wording into questions, and identifies the decisive component blocking the intended use; unlike specifying an adequate answer (2.6.2), it establishes what kinds of answers are owed, not yet what would settle any one of them.",
     "kind": "operation"
   },
   {
     "id": "2.6.2",
     "title": "2.6.2 Specify an adequate answer",
-    "url": "2-6-question-classification-and-analytical-purpose.html#2-6-2-specify-an-adequate-answer",
+    "url": "2-6-question-classification-and-analytical-purpose.html#262-specify-an-adequate-answer",
     "content": "State what would settle this inquiry for its intended use. A descriptive account may identify a disparity, but a decision to change the procedure also requires a plausible account of how the change would affect it. Specifying an adequate answer is the standard-setting operation that, for a typed question and a stated intended use, fixes in advance the form a settling answer would take, the evidence or reasons that could sustain or defeat it, the uncertainty the decision can tolerate given error costs and reversibility, and what even success would leave open. Its output is a specimen answer with sustaining conditions, known limits, and a revision condition; meeting that standard establishes the agreed kind and amount of justification, not a guaranteed right decision.",
     "kind": "operation"
   },
   {
     "id": "2.7.1",
     "title": "2.7.1 Construct by contrast",
-    "url": "2-7-construction-and-transfer-of-abstractions.html#2-7-1-construct-by-contrast",
+    "url": "2-7-construction-and-transfer-of-abstractions.html#271-construct-by-contrast",
     "content": "Select two materially different cases that should count as alike and one near neighbor that should fall outside the category, then identify the relation that does the explanatory work. Revise the category if only its familiar name survives that test. Constructing by contrast is the category-building operation that, relative to a stated inference, compares two materially different cases that should count as alike with a near neighbor that should fall outside, in order to isolate the explanatory relation present in the positives and absent, weaker, or differently configured in the neighbor. The relation must be statable without the category label, and the output is a candidate abstraction stated as that relation plus scope conditions and deliberate exclusions, not yet a validated causal claim.",
     "kind": "operation"
   },
   {
     "id": "2.7.2",
     "title": "2.7.2 Restore an exclusion",
-    "url": "2-7-construction-and-transfer-of-abstractions.html#2-7-2-restore-an-exclusion",
+    "url": "2-7-construction-and-transfer-of-abstractions.html#272-restore-an-exclusion",
     "content": "Put back a feature previously set aside. If doing so changes only magnitude, narrow the estimate; if it reverses the conclusion or changes the mechanism, revise the abstraction or restrict its domain. Restoring an exclusion is the abstraction audit that reintroduces a feature previously set aside, or relaxes an idealization toward reality, one feature at a time at a realistic level for the destination setting, and then checks interactions among features that looked harmless alone.\n\nIt grades the damage as a change in magnitude, a reversal of conclusion or ranking, or a change of mechanism, and applies the matching repair — narrowing the estimate, revising the abstraction, restricting its domain, or rebuilding the account; it tests named exclusions only and cannot enumerate unknown ones.",
     "kind": "operation"
   },
   {
     "id": "2.7.3",
     "title": "2.7.3 Connect levels",
-    "url": "2-7-construction-and-transfer-of-abstractions.html#2-7-3-connect-levels",
+    "url": "2-7-construction-and-transfer-of-abstractions.html#273-connect-levels",
     "content": "Explain how local actions combine, how the resulting arrangement constrains subsequent action, and what evidence would show each connection. Then test whether the same aggregate could arise from different local processes. Connecting levels is the two-direction test of a level-crossing abstraction that states separately how local actions aggregate into an arrangement, by a named mode such as addition, threshold, feedback, imitation, queuing, or selection, and how that arrangement then constrains subsequent action by altering options, costs, or information.\n\nBecause the same aggregate may arise from different local processes, it requires a rival process and a discriminating observation for each direction; unlike explaining the transition between levels (2.4.2), its purpose is to audit whether the abstraction survives movement between levels, with each arrow evidenced independently.",
     "kind": "operation"
   },
   {
     "id": "2.8.1",
     "title": "2.8.1 Choose the form",
-    "url": "2-8-representation-and-modeling.html#2-8-1-choose-the-form",
+    "url": "2-8-representation-and-modeling.html#281-choose-the-form",
     "content": "A sequence can reveal a missed handoff, a network can show who depends on it, and a queue model can estimate delays under assumptions about arrivals and service. Whatever form is chosen, specify what it cannot express and whose experience disappears from it. Choosing the form is the representation-selection operation that matches a candidate form's expressive capacity — the relationships it can state about order, dependency, magnitude, distribution, or meaning — against the intended inference and the decision it informs.\n\nIt discriminates structural suppression, which more data in the same form cannot fix, from mere omission, names whose experience disappears from the form, and records prohibited inferences the representation must not be asked to support; it precedes verification (2.8.2) and validation (2.8.3), since neither can rescue a form that cannot express the decisive relationship.",
     "kind": "operation"
   },
   {
     "id": "2.8.2",
     "title": "2.8.2 Verify the construction",
-    "url": "2-8-representation-and-modeling.html#2-8-2-verify-the-construction",
+    "url": "2-8-representation-and-modeling.html#282-verify-the-construction",
     "content": "Trace one case by hand, inspect units and boundary rules, and check extreme cases against the specification. A model that assigns the same crew to simultaneous visits, for example, violates its own capacity assumption even if its average looks plausible. Verifying the construction is the fidelity-to-specification check that determines whether a representation behaves as its own specification requires on cases whose correct handling is known independently, by tracing a case by hand and inspecting units, boundary rules, capacity and conservation constraints, and extreme cases.\n\nIt distinguishes a demonstrated defect from a limitation of the specification itself, and its output is a scoped record of cases tested, defects found and fixed, and regions untested; passing verification says nothing about fidelity to the world, which is validation's question (2.8.3).",
     "kind": "operation"
   },
   {
     "id": "2.8.3",
     "title": "2.8.3 Validate and stress the inference",
-    "url": "2-8-representation-and-modeling.html#2-8-3-validate-and-stress-the-inference",
+    "url": "2-8-representation-and-modeling.html#283-validate-and-stress-the-inference",
     "content": "Compare behavior with evidence withheld from construction, vary inputs separately and jointly, and then change a structural assumption. Report where the decision reverses, distinguishing uncertainty about a parameter from uncertainty about the model form. Validating and stressing the inference is the fidelity-to-world-and-decision test that compares a verified representation's behavior with evidence withheld from its construction, examines where errors concentrate, and varies inputs separately and jointly before changing a structural assumption.\n\nIt distinguishes parameter uncertainty within a structure from structural uncertainty about the form itself, locates the points at which the preferred decision reverses, and outputs a range of credible use with untested conditions stated; it cannot certify performance under conditions absent from every dataset.",
     "kind": "operation"
   },
   {
     "id": "3.1.1",
     "title": "3.1.1 Decompose by relation",
-    "url": "3-1-structural-thinking.html#3-1-1-decompose-by-relation",
+    "url": "3-1-structural-thinking.html#311-decompose-by-relation",
     "content": "Choose a relation relevant to the outcome. Reporting lines reveal authority, while handoffs reveal how work moves. Compare the two when a person carries responsibility for an outcome but cannot direct the work on which it depends. Decompose by relation is the structural operation that, for a bounded outcome, maps elements at a fixed grain through one typed relation at a time — authority, handoff, information, funding, or another specified connection — using traced instances to distinguish the practiced arrangement from the formal one. Its characteristic output is one or more single-relation maps, the mismatches between them, and a narrow claim about which relation generates which capacity or constraint; varying a connection to test that claim belongs to reconstruction (3.1.2). Specify the reference totality, grain, boundary and relation type; allow overlapping participation and relevant external links.",
     "kind": "operation"
   },
   {
     "id": "3.1.2",
     "title": "3.1.2 Reconstruct the whole",
-    "url": "3-1-structural-thinking.html#3-1-2-reconstruct-the-whole",
+    "url": "3-1-structural-thinking.html#312-reconstruct-the-whole",
     "content": "Keep the people and resources constant and rearrange a connection. If parallel review shortens delay only when reviewers can reconcile conflicting decisions, then reconciliation is part of the structure that makes the improvement possible. Reconstruct the whole is the counterfactual operation that tests a structural claim by holding people and resources constant, varying one specified connection, and tracing typical and difficult cases across every interface of the rearranged whole. It discriminates between effects of arrangement and effects of endowment, and its output is the traced behavior of the rearranged whole together with its enabling conditions and any unclaimed work; it does not by itself show that people will inhabit the arrangement as traced. Test whether the reconstructed configuration supports a property not established by the constituent inventory alone; trace the relations that produce or sustain it.",
     "kind": "operation"
   },
   {
     "id": "3.2.1",
     "title": "3.2.1 Purpose, contribution and beneficiary",
-    "url": "3-2-functional-thinking.html#3-2-1-purpose-contribution-and-beneficiary",
+    "url": "3-2-functional-thinking.html#321-purpose-contribution-and-beneficiary",
     "content": "Distinguish what designers intended, what the activity actually does, and whom it serves. A second approval may detect errors, distribute blame, and protect a departmental budget. Evidence for one contribution cannot establish the others. Purpose, contribution and beneficiary is the analytic operation that separates, for a precisely stated activity, what its designers or authorizers intended, what recurrent effects it actually produces, and which named parties benefit from or bear the burdens of each effect. Each claimed contribution must rest on its own evidence, so that evidence for one establishes none of the others. The operation establishes neither that a contribution is necessary (3.2.2) nor that it is desirable (6.0).",
     "kind": "operation"
   },
   {
     "id": "3.2.2",
     "title": "3.2.2 Test necessity by removal",
-    "url": "3-2-functional-thinking.html#3-2-2-test-necessity-by-removal",
+    "url": "3-2-functional-thinking.html#322-test-necessity-by-removal",
     "content": "Imagine the activity suspended while the relevant requirement remains. What fails, after what delay, and for whom? Look for informal substitutes before concluding that an apparently dispensable activity served no function. Test necessity by removal is the counterfactual operation that suspends an activity in imagination, or in a bounded reversible trial, while holding the independently stated requirement it serves fixed, and traces what fails, after what delay, and for whom, including the informal substitutes that might absorb the function. Its output is a verdict for each contribution: the function is unnecessary, the function is necessary but its present form is contingent, or the function is necessary in this form, for stated reasons, for now.",
     "kind": "operation"
   },
   {
     "id": "3.3.1",
     "title": "3.3.1 Trace an operation",
-    "url": "3-3-technical-and-mechanism-oriented-thinking.html#3-3-1-trace-an-operation",
+    "url": "3-3-technical-and-mechanism-oriented-thinking.html#331-trace-an-operation",
     "content": "Start with a concrete instance. A request arrives, someone classifies it, a rule directs it to a queue, and an authorized person acts. Identify the information and discretion required at each transition. Trace an operation is the mechanism operation that follows one concrete, identifiable instance from trigger to outcome through its ordered transitions of state, recording at each transition who acted, what information was used, what discretion, authority, and access were required, how long the case waited, and how each link is known. Its output is a candidate mechanism chain for the instances traced, with divergences from the formal procedure made explicit; typicality and causal proof require further comparison (3.6).",
     "kind": "operation"
   },
   {
     "id": "3.3.2",
     "title": "3.3.2 Look for a missing link",
-    "url": "3-3-technical-and-mechanism-oriented-thinking.html#3-3-2-look-for-a-missing-link",
+    "url": "3-3-technical-and-mechanism-oriented-thinking.html#332-look-for-a-missing-link",
     "content": "If detection improves while correction does not, examine the passage from notice to action. An alert cannot repair a fault when its recipient lacks access, time, or authority. Look for acknowledged alerts followed by stalled work. Look for a missing link is the diagnostic operation that compares an expected chain of observable intermediate events with a failed instance and locates the first expected event that did not occur. It discriminates between a missing link, a weak link that occurs slowly or unreliably, and an observation gap in which the event may have occurred unrecorded, and it names the capacity to act — access, time, authority, information, or means — that was absent at the breakpoint.",
     "kind": "operation"
   },
   {
     "id": "3.4.1",
     "title": "3.4.1 Distinguish stock from usable capacity",
-    "url": "3-4-material-thinking.html#3-4-1-distinguish-stock-from-usable-capacity",
+    "url": "3-4-material-thinking.html#341-distinguish-stock-from-usable-capacity",
     "content": "An inventory counts equipment. A capacity judgment also requires availability, trained operators, compatible inputs, and time. Establish which condition limits output during the period that matters. Distinguish stock from usable capacity is the period-bound judgment that converts an inventory of stock into the output actually achievable in a stated period, by aligning the complementary inputs each unit of output requires — availability, trained operators, compatible inputs, time, place, and authorization — and taking the smallest quantity those complements permit. Its output is usable capacity for that period together with the binding condition that limits it, checked by asking which single relief would raise output.",
     "kind": "operation"
   },
   {
     "id": "3.4.2",
     "title": "3.4.2 Account for renewal",
-    "url": "3-4-material-thinking.html#3-4-2-account-for-renewal",
+    "url": "3-4-material-thinking.html#342-account-for-renewal",
     "content": "Trace what operation consumes or degrades and how quickly it is restored. A service may sustain throughput by postponing training, drawing down supplies, or deferring repairs. Identify when the resulting obligation comes due. Account for renewal is the temporal accounting operation that compares what operation consumes or degrades in each period with the rate and lead time at which each item is restored, across the interval over which the two must balance for capacity to persist. It inventories deferred obligations with their ages, identifies which obligation comes due first and in what form, and determines whether current throughput is being sustained by drawing down stocks rather than by renewal.",
     "kind": "operation"
   },
   {
     "id": "3.5.1",
     "title": "3.5.1 Dependency as an elementary relation",
-    "url": "3-5-relational-and-systemic-thinking.html#3-5-1-dependency-as-an-elementary-relation",
+    "url": "3-5-relational-and-systemic-thinking.html#351-dependency-as-an-elementary-relation",
     "content": "Dependency is reliance. A dependency relation specifies who relies on whom or what, for which capability, under which conditions, and with what alternatives. Map the reverse reliance separately. Reciprocal reliance can coexist with sharply unequal power. Dependency as an elementary relation is the mapping operation that specifies each directed reliance in a configuration: who relies on whom or what, for which capability, under which conditions, and with what alternatives and exit costs, with reverse reliance mapped as its own relation and never netted against the forward one. Tested by provider failure, its output is a dependency register and an exposure statement in which any claim about asymmetry is mediated by alternatives and exit costs; it establishes exposure and terms, not domination or exploitation. Identify the dependency bearer, provider, object, direction, and level at which the dependency matters.",
     "kind": "operation"
   },
   {
     "id": "3.5.2",
     "title": "3.5.2 Feedback and emergence",
-    "url": "3-5-relational-and-systemic-thinking.html#3-5-2-feedback-and-emergence",
+    "url": "3-5-relational-and-systemic-thinking.html#352-feedback-and-emergence",
     "content": "Trace a consequence back to a condition that helped produce it. Delays prompt status inquiries, which consume processing time and lengthen delays. Look for a counteracting response, such as automatic updates, and check whether it arrives soon enough to matter. Feedback and emergence is the dynamic tracing operation that follows a consequence through dependency relations back to a condition that helped produce it, classifying each loop as amplifying or counteracting, inserting the delays before effects and corrections become operative, and deriving the pattern of behavior over time that the loops predict. Its output is a candidate mechanism, not a demonstrated cause (3.6.2); an effect that merely propagates outward and stops is not feedback. Track upward, downward and lateral consequences through identifiable feedback, emergence or other mediation; do not presume reciprocity.",
     "kind": "operation"
   },
   {
     "id": "3.6.1",
     "title": "3.6.1 Causal roles",
-    "url": "3-6-causal-thinking.html#3-6-1-causal-roles",
+    "url": "3-6-causal-thinking.html#361-causal-roles",
     "content": "Distinguish a background condition, a trigger and the process carrying the effect. A staffing shortage may leave no spare capacity, a surge may initiate a backlog, and repeated interruptions may sustain it after arrivals return to normal. Causal-role analysis is the operation that, for a specified outcome, assigns each candidate factor to the role it played - background condition, trigger, transmission process, sustaining process, or countervailing force - and qualifies whether it was necessary, sufficient, or contributory, so that onset, magnitude, and persistence receive separate explanations. Its output is a role-differentiated account for rival testing in 3.6.2, not proof of that account or a judgment of blame.",
     "kind": "operation"
   },
   {
     "id": "3.6.2",
     "title": "3.6.2 Rival explanations",
-    "url": "3-6-causal-thinking.html#3-6-2-rival-explanations",
+    "url": "3-6-causal-thinking.html#362-rival-explanations",
     "content": "Ask what else could generate the same pattern. Harder cases may both attract more reviewers and take longer, so compare similar cases and reconstruct the timing before attributing delay to the number of reviewers. Rival-explanation analysis tests a specified causal account by constructing alternative mechanisms - including confounding, selection, and reverse causation - that could generate the same pattern, deriving observations on which they predict differently, and seeking independent variation or timing evidence to discriminate among them. Its output is a bounded judgment or an explicit statement of unresolved confounding, not proof that the surviving account is true.",
     "kind": "operation"
   },
   {
     "id": "3.7.1",
     "title": "3.7.1 Order and delay",
-    "url": "3-7-processual-and-temporal-thinking.html#3-7-1-order-and-delay",
+    "url": "3-7-processual-and-temporal-thinking.html#371-order-and-delay",
     "content": "Reconstruct when a condition changed, when actors could observe it and when effects could reasonably appear. A training program can temporarily reduce output, for example, because experienced workers spend time teaching before new staff work independently. Order-and-delay analysis reconstructs, for a specified change and attributed effect, when the condition changed, when actors could observe it, when it was recorded, and how long the intervening mechanism would need before an effect could reasonably appear. By separating decision, implementation, and exposure and marking uncertain orderings, it yields the earliest defensible evaluation date and constrains, but does not establish, causal attribution in 3.6.",
     "kind": "operation"
   },
   {
     "id": "3.7.2",
     "title": "3.7.2 Recurrence and accumulation",
-    "url": "3-7-processual-and-temporal-thinking.html#3-7-2-recurrence-and-accumulation",
+    "url": "3-7-processual-and-temporal-thinking.html#372-recurrence-and-accumulation",
     "content": "Distinguish what arrives during a period from what remains at its end. A queue can keep growing while completions rise if arrivals rise faster, so look separately at new work, completed work and inherited obligations. Recurrence-and-accumulation analysis is the accounting operation that separates, over successive periods, an inherited stock from arrivals, completions, other exits, and rework, in order to identify which term drives the closing balance and what sustained rates recovery would require. It explains the trajectory of what accumulates, not why arrivals or completions changed, which belongs to causal and relational analysis (3.6, 3.5).",
     "kind": "operation"
   },
   {
     "id": "3.8.1",
     "title": "3.8.1 Recover the branch point",
-    "url": "3-8-historical-and-contextual-thinking.html#3-8-1-recover-the-branch-point",
+    "url": "3-8-historical-and-contextual-thinking.html#381-recover-the-branch-point",
     "content": "Locate a period when more than one arrangement was available. Identify which actors could choose, which options they knew and which constraints they faced, and separate evidence of a rejected alternative from a possibility imagined in retrospect. Branch-point recovery is the historical operation that identifies a period when more than one arrangement was practically available to actors with the knowledge, authority, and resources to choose it, and separates contemporaneously evidenced rejected alternatives from possibilities imagined only in retrospect. Its output establishes credible availability under period constraints, not that the rejected path was better or is available now.",
     "kind": "operation"
   },
   {
     "id": "3.8.2",
     "title": "3.8.2 Explain persistence",
-    "url": "3-8-historical-and-contextual-thinking.html#3-8-2-explain-persistence",
+    "url": "3-8-historical-and-contextual-thinking.html#382-explain-persistence",
     "content": "Investigate why a form continues after the conditions of its origin change. Training investments, compatible equipment and expectations can make switching costly even when the original reason for adoption has disappeared. Persistence explanation accounts for a form's continuation after its originating conditions have changed by tracing tied investments, compatibilities, coordinated expectations, and benefits, and by pricing prospective switching costs and their bearers against current merit. It yields exit conditions for possibility and intervention design (5.3, 7.3), but it does not decide whether switching is worth its distributional costs.",
     "kind": "operation"
   },
   {
     "id": "3.9.1",
     "title": "3.9.1 Rules in use",
-    "url": "3-9-agent-institutional-and-interpretive-thinking.html#3-9-1-rules-in-use",
+    "url": "3-9-agent-institutional-and-interpretive-thinking.html#391-rules-in-use",
     "content": "Compare written authority with a difficult decision. Who interpreted the rule, granted an exception and enforced the result? A recurring exception can reveal where operational authority resides. Rules-in-use analysis is the diagnostic operation that compares written authority with difficult and routine decisions to locate where interpretation, exception, and enforcement actually place discretion, and states the operative rule that predicts how cases will be handled. It identifies who can initiate, interpret, approve, veto, waive, appeal, and enforce, without by itself establishing that the arrangement is unjust or what should replace it.",
     "kind": "operation"
   },
   {
     "id": "3.9.2",
     "title": "3.9.2 Strategic interaction",
-    "url": "3-9-agent-institutional-and-interpretive-thinking.html#3-9-2-strategic-interaction",
+    "url": "3-9-agent-institutional-and-interpretive-thinking.html#392-strategic-interaction",
     "content": "Ask how one actor's choice changes another's incentives. If departments expect unused funds to reduce their next allocation, each may accelerate purchases, so a collective spending pattern can arise even if every manager would prefer a different rule. Strategic-interaction analysis is the relational operation that traces, over at least two rounds, how one actor's choice changes other actors' incentives, information, feasible options, and expectations, and how their anticipated responses alter the first actor's subsequent options. Its output is a set of conditional response paths under stated assumptions about objectives and beliefs, not a prediction about a named person or proof that the collective pattern was intended.",
     "kind": "operation"
   },
   {
     "id": "3.10.1",
     "title": "3.10.1 Describe before explaining",
-    "url": "3-10-meaning-experience-and-aesthetic-judgment.html#3-10-1-describe-before-explaining",
+    "url": "3-10-meaning-experience-and-aesthetic-judgment.html#3101-describe-before-explaining",
     "content": "Invite an account of a particular occasion in the person's own terms. Follow changes in bodily orientation, expectation, time and attention, and distinguish what the person said from what the interpreter supplied. Describe-before-explaining is the phenomenological operation that secures an account of one particular occasion in the narrator's own terms, following changes in bodily orientation, expectation, time, and attention while marking every category the interpreter supplied. It establishes how that occasion felt to that person, within the limits of memory and language; explaining others' motives or estimating prevalence requires further evidence.",
     "kind": "operation"
   },
   {
     "id": "3.10.2",
     "title": "3.10.2 Move between part and whole",
-    "url": "3-10-meaning-experience-and-aesthetic-judgment.html#3-10-2-move-between-part-and-whole",
+    "url": "3-10-meaning-experience-and-aesthetic-judgment.html#3102-move-between-part-and-whole",
     "content": "Read a phrase against the surrounding account, then ask whether the phrase changes the meaning of the whole. Seek another use of the same expression and a dissenting interpretation within the same community. Part-and-whole reading is the hermeneutic operation that interprets a phrase, image, or detail against its surrounding account, setting, and community, then asks how that part revises the meaning of the whole, testing the result against another use of the expression and a dissenting interpretation from within the same community. Its output is a contextual reading with unresolved ambiguity named, not a single meaning imposed on everyone who uses the expression. Preserve particular meanings while testing how the wider interpretive configuration is constituted and how it conditions experience.",
     "kind": "operation"
   },
   {
     "id": "3.10.3",
     "title": "3.10.3 Attend to form",
-    "url": "3-10-meaning-experience-and-aesthetic-judgment.html#3-10-3-attend-to-form",
+    "url": "3-10-meaning-experience-and-aesthetic-judgment.html#3103-attend-to-form",
     "content": "Compare two presentations of similar content. Describe what a pause, a line break, the arrangement of seats or the sound of a door makes perceptible, and leave room for delight, estrangement or ambiguity even where no useful function follows. Attend-to-form is the aesthetic operation that compares presentations whose content is held similar enough to attribute differences in attention, feeling, perceptibility, and standing to features such as pace, pause, sequence, layout, and sound, with responses attributed to specified people in a stated setting. It can find delight, estrangement, or ambiguity with no useful function, and it does not by itself decide whether a form should change.",
     "kind": "operation"
   },
   {
     "id": "4.1.1",
     "title": "4.1.1 Recover the hidden premise",
-    "url": "4-1-assumption-analysis.html#4-1-1-recover-the-hidden-premise",
+    "url": "4-1-assumption-analysis.html#411-recover-the-hidden-premise",
     "content": "Use the conclusion to work backward. \"Publishing the agenda democratizes the meeting\" assumes that people can read it in time, influence what appears on it, and challenge a decision. Which of those assumptions carries the most weight? Hidden-premise recovery is the backward-inference operation that, from a scoped conclusion and its stated reasons, constructs plausible cases in which the reasons hold but the conclusion fails, and names the unstated propositions needed to exclude those cases. Its characteristic output is a ranked, classified list of testable premises; it establishes dependence, not the truth or falsity of any premise recovered.",
     "kind": "operation"
   },
   {
     "id": "4.1.2",
     "title": "4.1.2 Vary the premise",
-    "url": "4-1-assumption-analysis.html#4-1-2-vary-the-premise",
+    "url": "4-1-assumption-analysis.html#412-vary-the-premise",
     "content": "Relax one assumption and follow the consequences. If members can read an agenda but cannot propose amendments, publication may still improve visibility, even though it no longer democratizes the meeting. Narrow the original claim to the benefit that survives. Premise variation is the sensitivity operation that substitutes credible weaker, denied, or replacement versions of a recovered premise and tracks, through the stated mechanism, how much of the conclusion survives, for whom, and at what point it fails. Unlike recovery (4.1.1), which identifies what a claim needs, variation measures dependence and yields a narrowed claim with its conditions attached.",
     "kind": "operation"
   },
   {
     "id": "4.2.1",
     "title": "4.2.1 Identify the defining relation",
-    "url": "4-2-constitutive-and-parametric-critique.html#4-2-1-identify-the-defining-relation",
+    "url": "4-2-constitutive-and-parametric-critique.html#421-identify-the-defining-relation",
     "content": "Say which object is being classified. Changing the quorum may preserve a member assembly, because the members' power to decide remains. Removing members' power to decide, by contrast, may preserve the meeting while changing the institution of self-government. Defining-relation identification is the classification operation that states, for a specified object, who holds which rights over what and answerable to whom, then varies scale, rights-holders, and substitutes to sort features as constitutive, parametric, or contingent. Its output classifies a proposed modification and its consent and reversibility consequences; it settles what kind of decision is being taken, not whether the decision should be taken. Specify which rules are constitutive at the selected level and which are variable parameters; repeat at an adjacent relevant level if needed.",
     "kind": "operation"
   },
   {
     "id": "4.2.2",
     "title": "4.2.2 Test for thresholds",
-    "url": "4-2-constitutive-and-parametric-critique.html#4-2-2-test-for-thresholds",
+    "url": "4-2-constitutive-and-parametric-critique.html#422-test-for-thresholds",
     "content": "A rule can remain formally intact while a change in degree defeats its operation. A quorum set above the attendance members can sustain, for example, effectively transfers power to whoever acts when the assembly fails to meet. Threshold testing is the comparative operation that varies a control variable across adjacent settings and checks the operating response against the defining relation (4.2.1), in order to locate the interval or zone where a formally intact rule stops operating. It also identifies who acts in the rule's place and whether reversal would restore prior behavior, so its output is a threshold statement with uncertainty and a monitoring tripwire, not a precise tipping point. Identify what can change without replacing the reference configuration, what would reconstitute it, and whose revision authority matters.",
     "kind": "operation"
   },
   {
     "id": "4.3.1",
     "title": "4.3.1 Diagnose the tension",
-    "url": "4-3-contradiction-constraint-and-failure-analysis.html#4-3-1-diagnose-the-tension",
+    "url": "4-3-contradiction-constraint-and-failure-analysis.html#431-diagnose-the-tension",
     "content": "Write down both requirements and the conditions under which they conflict. Immediate response and uninterrupted concentration can coexist across a team with rotating coverage, because different people carry the two duties. They collide when both duties fall on the same person at the same time. Tension diagnosis is the synchronic joint-satisfiability operation that states two or more requirements operationally, identifies the shared resource they draw on, and tests whether they can be met together under specified, including peak, conditions, relaxing each constraint separately. Its output is a specific conflict statement, or a negative result reducing the apparent conflict to clarification or capacity shortage; it does not decide which requirement should yield.",
     "kind": "operation"
   },
   {
     "id": "4.3.2",
     "title": "4.3.2 Identify a self-undermining tendency",
-    "url": "4-3-contradiction-constraint-and-failure-analysis.html#4-3-2-identify-a-self-undermining-tendency",
+    "url": "4-3-contradiction-constraint-and-failure-analysis.html#432-identify-a-self-undermining-tendency",
     "content": "Ask whether the mechanism that produces a gain also erodes a condition of its continuation. Repeated overtime may clear a backlog while reducing future availability. Establish the intervening process before calling this a structural contradiction. Self-undermining-tendency analysis is the diachronic mechanism-tracing operation that tests whether the method producing a repeated gain draws down a stock condition of its own continuation faster than replenishment or adaptation restores it. Its output is a bounded, conditional tendency claim with mechanism, rate, horizon, threshold, and confirming or refuting indicators, distinguished from a within-period trade-off, diminishing returns, and costs externalized onto others (4.4).",
     "kind": "operation"
   },
   {
     "id": "4.4.1",
     "title": "4.4.1 Locate leverage",
-    "url": "4-4-power-and-dependency-critique.html#4-4-1-locate-leverage",
+    "url": "4-4-power-and-dependency-critique.html#441-locate-leverage",
     "content": "Compare the cost and timing of refusal on each side. A buyer with several suppliers and a supplier with one buyer depend on each other today, but their ability to withstand a broken agreement tomorrow may differ substantially. Locating leverage is the comparative structural operation that inventories what each party depends on the other for, verifies each side's credible alternatives, including collective ones, and compares the cost and timing of refusal or breakdown on each side. Its output is a scoped statement of capacity and asymmetry; it does not establish that leverage was used, intended, or illegitimate, which require the episode evidence of 4.4.2 and later judgment.",
     "kind": "operation"
   },
   {
     "id": "4.4.2",
     "title": "4.4.2 Trace the exercise of power",
-    "url": "4-4-power-and-dependency-critique.html#4-4-2-trace-the-exercise-of-power",
+    "url": "4-4-power-and-dependency-critique.html#442-trace-the-exercise-of-power",
     "content": "Distinguish possession of leverage from evidence of its use. Review withdrawn proposals, anticipated sanctions, and the issues excluded from discussion. A unanimous vote may reflect agreement, or it may reflect the prior removal of contested options. Tracing the exercise of power is the episode-level attribution operation that reconstructs how option sets moved before decision and links a specific outcome to located leverage through an overt, anticipated, agenda-setting, or information-control mechanism, tested against rival accounts of agreement, competence, and shared constraint. Its output grades attribution episode by episode, distinguishing power through dependence from influence through persuasion or expertise.",
     "kind": "operation"
   },
   {
     "id": "4.5.1",
     "title": "4.5.1 Reconstruct the standpoint",
-    "url": "4-5-ideological-and-normative-critique.html#4-5-1-reconstruct-the-standpoint",
+    "url": "4-5-ideological-and-normative-critique.html#451-reconstruct-the-standpoint",
     "content": "Give the strongest account of the problem as the standpoint sees it. What injury becomes visible, which standard makes it an injury, and which features of the existing order appear necessary within that account? Standpoint reconstruction is the charitable-reconstruction operation that states a framework in the strongest form its competent adherents could recognize, separating the injury it makes visible, the standard by which that counts as an injury, the features of the existing order it treats as necessary, and the parties or costs it omits. Its output is a map of valid insight, contested premises, and exclusions; reconstruction is neither endorsement nor refutation by origin.",
     "kind": "operation"
   },
   {
     "id": "4.5.2",
     "title": "4.5.2 Technical underdetermination",
-    "url": "4-5-ideological-and-normative-critique.html#4-5-2-technical-underdetermination",
+    "url": "4-5-ideological-and-normative-critique.html#452-technical-underdetermination",
     "content": "A critique of arbitrary supervision gives reasons to constrain discretion. It leaves open whether review boards, transparent rules, worker election, or shared control would do so. Derive the requirement, and investigate each mechanism separately. Technical-underdetermination analysis derives, from a reconstructed critique, the institution-free requirement any acceptable arrangement must satisfy, then compares structurally different mechanisms for satisfying it and names the additional empirical, normative, or habitual assumptions that would select among them. It establishes what the normative commitment leaves open, including where discretion reappears in each mechanism; it does not imply that all mechanisms are equally good or finally rank them.",
     "kind": "operation"
   },
   {
     "id": "4.6.1",
     "title": "4.6.1 Seek the hardest case",
-    "url": "4-6-epistemological-critique-and-adversarial-testing.html#4-6-1-seek-the-hardest-case",
+    "url": "4-6-epistemological-critique-and-adversarial-testing.html#461-seek-the-hardest-case",
     "content": "Choose a case where the favored account should perform well, and look for failure there. If greater discretion is expected to improve response under stable conditions, investigate a well-resourced team where discretion increased and response deteriorated. Seeking the hardest case is the adversarial negative-case operation that tests a favored account where its own stated success conditions are best satisfied, with failure specified in advance, and investigates whether the claimed mechanism operated, was blocked, or was reversed. Its bounded output is refutation as stated, a mechanism-derived scope restriction, or an unresolved anomaly; a single case does not establish base rates or defeat a probabilistic claim.",
     "kind": "operation"
   },
   {
     "id": "4.6.2",
     "title": "4.6.2 Apply symmetry",
-    "url": "4-6-epistemological-critique-and-adversarial-testing.html#4-6-2-apply-symmetry",
+    "url": "4-6-epistemological-critique-and-adversarial-testing.html#462-apply-symmetry",
     "content": "Exchange the labels of the preferred and rival proposals. Would testimony, missing records, or implementation difficulties then receive the same weight? Justify any difference by the character of the evidence or by the stakes. Applying symmetry is the audit operation that makes the operative evidence rules for favored and rival accounts explicit and exchanges their labels, concealing affiliations where feasible, to test whether testimony, missing records, and implementation difficulties receive comparable weight. Differences may be retained only when justified, as a general rule, by the character of the evidence or the stakes; the output is a consistent standard and a re-weighted judgment, not equal credence.",
     "kind": "operation"
   },
   {
     "id": "4.7.1",
     "title": "4.7.1 Trace the history of the end",
-    "url": "4-7-formation-and-revision-of-objectives.html#4-7-1-trace-the-history-of-the-end",
+    "url": "4-7-formation-and-revision-of-objectives.html#471-trace-the-history-of-the-end",
     "content": "Follow who first named the problem, what alternatives were visible, and how budgets, incentives, habits, and sanctions shaped the choices people learned to make. Distinguish personal aims from the institution's rule for aggregating them. Tracing the history of the end is the genealogical operation that reconstructs, with dated evidence, who first named the problem, which alternatives were visible or disappeared, how budgets, incentives, habits, and sanctions shaped learned choice, and what aggregation rule converted personal aims into one target. Its output identifies divergence points for 4.7.2 and 4.7.3; provenance explains an objective's authority in practice without by itself refuting or vindicating it.",
     "kind": "operation"
   },
   {
     "id": "4.7.2",
     "title": "4.7.2 Vary the choice conditions",
-    "url": "4-7-formation-and-revision-of-objectives.html#4-7-2-vary-the-choice-conditions",
+    "url": "4-7-formation-and-revision-of-objectives.html#472-vary-the-choice-conditions",
     "content": "Ask how preferences change when an option becomes credible, a penalty disappears, or people gain experience with an alternative. Distinguish a changed belief about means from a revision of the end itself. Varying the choice conditions is the comparative operation that changes, in fact or in a specified reversible trial, an option's credibility, access cost, attached penalties, or people's experience of an alternative, and compares choices and privately reported accounts across those conditions. It bounds the inference from observed choice by discriminating accommodation to constraint from endorsement, and a changed belief about means from revision of the end itself; it does not uncover a condition-free authentic want.",
     "kind": "operation"
   },
   {
     "id": "4.7.3",
     "title": "4.7.3 Return the objective to those affected",
-    "url": "4-7-formation-and-revision-of-objectives.html#4-7-3-return-the-objective-to-those-affected",
+    "url": "4-7-formation-and-revision-of-objectives.html#473-return-the-objective-to-those-affected",
     "content": "Provide a way to challenge the interpretation without penalty. Record who may amend the goal, who controls the performance indicator, and what happens when achievement of the indicator undermines the purpose. Returning the objective is the authority-establishing operation that gives those affected a penalty-free route, with a feasible alternative available, to challenge an objective's purpose, interpretation of their interests, and performance indicator, and records who may amend the goal and control the indicator. Its output is an endorsed, revised, divided, or contested objective with dissent and a divergence procedure on record; it establishes standing, not that the resulting objective is just or feasible.",
     "kind": "operation"
   },
   {
     "id": "5.1.1",
     "title": "5.1.1 Generate alternatives by separation",
-    "url": "5-1-possibilistic-thinking.html#5-1-1-generate-alternatives-by-separation",
+    "url": "5-1-possibilistic-thinking.html#511-generate-alternatives-by-separation",
     "content": "List the decisions usually bundled under one label. Land tenure, construction, finance, occupancy, and maintenance, for example, can be assigned separately; recombine them, and identify the obligation each actor would accept. Generating alternatives by separation inventories the decisions, functions, and decision rights bundled under one label, reassigns them to different actors, and recombines those reassignments into distinct configurations stated by who decides, pays, acts, maintains, and can exit. Unlike substitution (5.4), it rearranges assignments rather than finding a different mechanism for the same function, and it establishes distinctness and coherence only, not feasibility or desirability.",
     "kind": "operation"
   },
   {
     "id": "5.1.2",
     "title": "5.1.2 Change the conditions of choice",
-    "url": "5-1-possibilistic-thinking.html#5-1-2-change-the-conditions-of-choice",
+    "url": "5-1-possibilistic-thinking.html#512-change-the-conditions-of-choice",
     "content": "Distinguish selecting among available options from creating an option. A federation that pools maintenance expertise, for example, may make local ownership practical where each small organization could never retain a specialist alone. Changing the conditions of choice is the operation that, for an option unavailable under present conditions, identifies the specific blocking condition and the enabling change in capacity, permission, coordination, or resources that would make it practical, together with that change's supplier and sustaining cost. Unlike 5.1.1, which recombines within present conditions, its output is a conditional possibility that must keep its enabling condition attached.",
     "kind": "operation"
   },
   {
     "id": "5.2.1",
     "title": "5.2.1 Construct a credible alternative history",
-    "url": "5-2-counterfactual-thinking.html#5-2-1-construct-a-credible-alternative-history",
+    "url": "5-2-counterfactual-thinking.html#521-construct-a-credible-alternative-history",
     "content": "Choose a point of departure and change one condition, and let the consequences of that change vary. Removing an approval step, for example, may also affect error detection, staff behavior, and the number of cases returned for correction. Constructing a credible alternative history is the operation that, from a plausible point of departure, alters one condition and traces the propagated consequences through stated causal mechanisms to a comparable outcome, marking speculative links and justifying any background conditions held fixed. It produces a trajectory for checking in 5.2.2, not a claim that the alternative would in fact have occurred.",
     "kind": "operation"
   },
   {
     "id": "5.2.2",
     "title": "5.2.2 Check the comparison",
-    "url": "5-2-counterfactual-thinking.html#5-2-2-check-the-comparison",
+    "url": "5-2-counterfactual-thinking.html#522-check-the-comparison",
     "content": "Explain why the proposed alternative is credible. Use a comparable site, a temporary interruption, or a documented earlier procedure where possible, and state the differences that could defeat the analogy. Checking the comparison tests a counterfactual trajectory's load-bearing links against observed anchors — a comparable site, a temporary interruption, or a documented earlier procedure — after purging consequences retained from the original event. Its output is a contrast with a graded credibility and named defeaters, which distinguishes it from constructing the trajectory in 5.2.1 and from weighing rivals in 6.2 and 6.8.",
     "kind": "operation"
   },
   {
     "id": "5.3.1",
     "title": "5.3.1 Vary a dimension",
-    "url": "5-3-parametric-and-configurational-thinking.html#5-3-1-vary-a-dimension",
+    "url": "5-3-parametric-and-configurational-thinking.html#531-vary-a-dimension",
     "content": "Identify what changes by degree and what changes by kind. Extending a lease changes its duration, whereas giving residents the right to renew changes who controls continuation; examine each change independently. Varying a dimension sweeps one feature across its meaningful settings while recording the background conditions held steady, in order to trace the response pattern and locate thresholds where effects reverse, constraints bind, or degree becomes kind. It yields a promising range conditional on that background, not a finding that a setting is attainable or desirable. State which level and constitutive relation are fixed while a parameter is varied, and identify cross-level effects.",
     "kind": "operation"
   },
   {
     "id": "5.3.2",
     "title": "5.3.2 Test combinations",
-    "url": "5-3-parametric-and-configurational-thinking.html#5-3-2-test-combinations",
+    "url": "5-3-parametric-and-configurational-thinking.html#532-test-combinations",
     "content": "Compare the effect of one change under two settings of another. A longer lease may protect occupancy while leaving costs exposed if rent can reset freely, because the value of duration depends partly on the price rule. Testing combinations compares the effect of one change under two settings of another dimension and extends that comparison across candidate configurations, eliminating incompatible pairings for stated reasons. Its discriminating object is the interaction effect, so its output — surviving configurations with interaction notes and incompatibility rules — cannot be obtained by summing the single-dimension results of 5.3.1. Vary links, composition, boundaries or allocation of functions and authority; assess compatibility and collective effects in addition to individual options.",
     "kind": "operation"
   },
   {
     "id": "5.4.1",
     "title": "5.4.1 Specify the performance requirement",
-    "url": "5-4-functional-equivalence-and-substitution.html#5-4-1-specify-the-performance-requirement",
+    "url": "5-4-functional-equivalence-and-substitution.html#541-specify-the-performance-requirement",
     "content": "Define the operation, users, conditions, duration, and acceptable failure. Two channels may both receive maintenance requests during business hours, but that limited equivalence says little about urgent requests or people who cannot use either channel. Specifying the performance requirement states a function without naming its current mechanism, together with its users, conditions, duration, checkable thresholds, and acceptable failure, marking which elements are constitutive and which operational. It produces the candidate-independent yardstick that 5.4.2 applies, and it neither generates candidates nor decides whether the function should exist.",
     "kind": "operation"
   },
   {
     "id": "5.4.2",
     "title": "5.4.2 Identify residual differences",
-    "url": "5-4-functional-equivalence-and-substitution.html#5-4-2-identify-residual-differences",
+    "url": "5-4-functional-equivalence-and-substitution.html#542-identify-residual-differences",
     "content": "Ask what the original arrangement supplied incidentally. A staffed desk may detect confusion, explain eligibility, and help someone complete a request, so decide which secondary functions must survive substitution and who will perform them. Identifying residual differences is the operation that, for a candidate meeting or nearly meeting the 5.4.1 specification, inventories the consequential differences the specification does not capture — incidental functions, latent burdens, distributional and control differences, and divergence in exception and recovery — and classifies each as dispensable, compensable, constitutive, or disqualifying. Its output is a residual register and a bounded equivalence statement, not a weighing of whether the differences are worth accepting.",
     "kind": "operation"
   },
   {
     "id": "5.5.1",
     "title": "5.5.1 Design the handoff",
-    "url": "5-5-architectural-and-design-thinking.html#5-5-1-design-the-handoff",
+    "url": "5-5-architectural-and-design-thinking.html#551-design-the-handoff",
     "content": "At each boundary, specify what passes between parties, who verifies it, who can reject it, and who absorbs error. A builder, for example, can complete a dwelling while leaving the cooperative without the records required to maintain it. Designing the handoff specifies, for each consequential transfer across a boundary, its trigger, content, format, timing, verification, rejection rights, fallback, and error absorber, together with each interface's consent status. It makes an architecture inspectable end to end, which distinguishes it from assessing components individually in 5.4 and from testing exception paths in 5.5.2. Describe which common interfaces enable local variations, who controls them, and the cost of standardization and incompatibility.",
     "kind": "operation"
   },
   {
     "id": "5.5.2",
     "title": "5.5.2 Walk through an exception",
-    "url": "5-5-architectural-and-design-thinking.html#5-5-2-walk-through-an-exception",
+    "url": "5-5-architectural-and-design-thinking.html#552-walk-through-an-exception",
     "content": "Follow a disputed defect from discovery to repair. If the builder disputes responsibility, who can authorize urgent work, advance funds, and seek reimbursement? An unresolved exception exposes a gap in the design. Walking through an exception follows a credible disruption — a dispute, refusal, breakdown, absence, overload, or insolvency — step by step through a design's stated rules, authorities, and resources, from detection to recovery or dead end. It distinguishes interim holding from final liability and yields amendments or accepted risks with owners, testing under strain the intended paths that 5.5.1 specifies. Test how exceptions travel through the configuration, which particulars retain discretion, and how the interface or rule can be revised.",
     "kind": "operation"
   },
   {
     "id": "5.6.1",
     "title": "5.6.1 Classify the obstacle",
-    "url": "5-6-modal-differentiation-and-possibility-frontier.html#5-6-1-classify-the-obstacle",
+    "url": "5-6-modal-differentiation-and-possibility-frontier.html#561-classify-the-obstacle",
     "content": "An internally coherent arrangement can lack a proven mechanism, a working mechanism can lack local resources, and a viable destination can lack a transition path. Identify the exact gap and the evidence needed to close it. Classifying the obstacle assigns a proposal a verdict — established, blocked, or unexamined — at each of six levels, logical coherence, technical realizability, material feasibility, historical reachability, sustainable viability, and desirability, and records the decisive barrier's condition, evidence, and removal condition. No verdict at one level may be inferred from another, which is what separates classification from generation in 5.1 and 5.7 and from ranking in 6.0.",
     "kind": "operation"
   },
   {
     "id": "5.6.2",
     "title": "5.6.2 Interrogate the frontier",
-    "url": "5-6-modal-differentiation-and-possibility-frontier.html#5-6-2-interrogate-the-frontier",
+    "url": "5-6-modal-differentiation-and-possibility-frontier.html#562-interrogate-the-frontier",
     "content": "A frontier is conditional on objectives, resources, knowledge, and rules. Distinguish an option nobody has examined from one shown to be unavailable, and ask which investment or institutional change could alter the limit and what it would consume. Interrogating the frontier examines the boundary of attainable outcome combinations under stated objectives, resources, knowledge, and rules, distinguishing the examined set, the attainable set, and the larger conceivable set, and pricing the investment or institutional change that could shift a boundary segment. Unlike 5.6.1, which classifies one proposal's barrier, it maps the conditional space containing all considered options and removes dominated options only under stated conditions.",
     "kind": "operation"
   },
   {
     "id": "5.7.1",
     "title": "5.7.1 Work from surprise",
-    "url": "5-7-discovery-and-intellectual-creativity.html#5-7-1-work-from-surprise",
+    "url": "5-7-discovery-and-intellectual-creativity.html#571-work-from-surprise",
     "content": "Specify what the existing account led you to expect and locate the discrepancy. Generate one explanation within the prevailing frame and one that changes the unit, relation, or purpose assumed by the frame. Working from surprise reconstructs the expectation an existing account implied, locates the discrepancy an observation presents, and generates paired explanations — one within the prevailing frame and one changing its unit, relation, or purpose — each with a differing prediction. Its output is two live hypotheses and a distinguishing observation, not a discovery announced.",
     "kind": "operation"
   },
   {
     "id": "5.7.2",
     "title": "5.7.2 Transfer by analogy",
-    "url": "5-7-discovery-and-intellectual-creativity.html#5-7-2-transfer-by-analogy",
+    "url": "5-7-discovery-and-intellectual-creativity.html#572-transfer-by-analogy",
     "content": "Map roles, dependencies, and failure conditions between settings, and find the point where the analogy breaks. Recombine one transferable mechanism with a local capability and examine the new interface it creates. Transfer by analogy maps roles, dependencies, and failure conditions between a source setting where a mechanism works and a target setting where it is proposed, names the breaking point where the correspondence fails, and recombines one transferable mechanism with a local capability. Unlike 5.4, which tests whether mechanisms perform the same function under specified conditions, analogy proposes a mechanism whose target function is still conjectural, so its output is a structured conjecture with a test.",
     "kind": "operation"
   },
   {
     "id": "5.7.3",
     "title": "5.7.3 Create a dimension of choice",
-    "url": "5-7-discovery-and-intellectual-creativity.html#5-7-3-create-a-dimension-of-choice",
+    "url": "5-7-discovery-and-intellectual-creativity.html#573-create-a-dimension-of-choice",
     "content": "Ask which feature every existing proposal holds constant. Split a bundled right, change the timing of a commitment, or make a fixed boundary negotiable, and sketch an experiment that could expose a previously invisible option. Creating a dimension of choice identifies a feature every existing proposal, the status quo included, holds constant, establishes whether that constant is a constraint, an endorsed commitment, or a habit, and converts it into a dimension with at least two settings differing in feasible action, cost, or distribution. Unlike 5.3, which varies recognized dimensions, it creates a dimension where none was recognized, and it hands that dimension to 5.3 and 5.6 with a sketched exposing experiment.",
     "kind": "operation"
   },
   {
     "id": "6.1.1",
     "title": "6.1.1 Trace the evidence",
-    "url": "6-1-evidential-and-epistemic-judgment.html#6-1-1-trace-the-evidence",
+    "url": "6-1-evidential-and-epistemic-judgment.html#611-trace-the-evidence",
     "content": "For each decisive claim, reconstruct how the information came into being. A complaint log, for example, records only the complaints that reached the system, so its silence about a group could reflect satisfaction, exclusion, or fear of reporting. Tracing evidence reconstructs how an event became a recorded observation and how that record became a claim. At each stage, identify what the source included, changed or omitted. Restate the claim as precisely as the surviving evidence allows, and identify what remains unknown. Use §6.1.2 to compare the origins of separate accounts.",
     "kind": "operation"
   },
   {
     "id": "6.1.2",
     "title": "6.1.2 Judge independence",
-    "url": "6-1-evidential-and-epistemic-judgment.html#6-1-2-judge-independence",
+    "url": "6-1-evidential-and-epistemic-judgment.html#612-judge-independence",
     "content": "Three reports based on the same file share that file's omissions, so their agreement adds little. Seek instead a source with a different route to the phenomenon, and compare the records with direct observation and with accounts from people who left before a record was created. Judging independence is the source-comparison operation that groups apparently separate supports for a claim by their shared failure points — a common file, witness, instrument, or selection process — in order to count distinct evidence streams rather than documents. Its characteristic output is confidence restated per stream, with each stream's omissions named and a different-kind route sought; unlike tracing (6.1.1), it works horizontally across sources rather than down a single chain.",
     "kind": "operation"
   },
   {
     "id": "6.2.1",
     "title": "6.2.1 Establish a fair baseline",
-    "url": "6-2-comparative-and-contextual-judgment.html#6-2-1-establish-a-fair-baseline",
+    "url": "6-2-comparative-and-contextual-judgment.html#621-establish-a-fair-baseline",
     "content": "Compare alternatives at similar levels of maturity and under explicit resource assumptions, so that neither side is granted advantages the other is denied. Include a credible improvement to the incumbent arrangement, so that basic repairs receive the same consideration as redesign. Establishing a fair baseline is the alignment operation that places competing alternatives on comparable terms of period, population, workload, resources, maturity, and outcome definition, and includes a credible improvement of the incumbent among the options. Its characteristic output is a ranking conditional on stated criteria and assumptions, with residual imbalances and reversal points named; unlike assessing transferability (6.2.2), it works within one comparison rather than across settings.",
     "kind": "operation"
   },
   {
     "id": "6.2.2",
     "title": "6.2.2 Assess transferability",
-    "url": "6-2-comparative-and-contextual-judgment.html#6-2-2-assess-transferability",
+    "url": "6-2-comparative-and-contextual-judgment.html#622-assess-transferability",
     "content": "Identify what must travel with a successful practice if it is to work elsewhere. A local team may reproduce another team's meeting format without inheriting its authority to settle disputes, so explain why the mechanism should survive the move. Assessing transferability is the cross-setting operation that, for a practice that succeeded somewhere, identifies the mechanism that produced the effect and the enabling conditions it requires, then compares their presence in the source and target settings. Its characteristic output is a conditional judgment — adopt, adapt, build the missing conditions first, or do not transfer — with gaps costed and an early failure signal set; unlike establishing a fair baseline (6.2.1), it asks whether a result travels, not whether rivals here were compared fairly.",
     "kind": "operation"
   },
   {
     "id": "6.3.1",
     "title": "6.3.1 Distinguish ends from indicators",
-    "url": "6-3-normative-reasoning-and-objective-constitution.html#6-3-1-distinguish-ends-from-indicators",
+    "url": "6-3-normative-reasoning-and-objective-constitution.html#631-distinguish-ends-from-indicators",
     "content": "Ask why the indicator matters, and what end it is meant to serve. A shorter wait may serve access, yet a service can shorten recorded waits by turning away complex requests, so preserve the end explicitly when revising the measure. Distinguishing ends from indicators separates a valued end, stated independently, from the observable trace taken to evidence it, and tests how far the two can diverge under the incentives attached to the measure. Its characteristic output is a qualified indicator — with the proxy gap named, a balancing measure or scope restriction attached, and a revalidation trigger set; unlike setting limits on compensation (6.3.2), it asks whether the measure tracks the good before asking what may be traded against what.",
     "kind": "operation"
   },
   {
     "id": "6.3.2",
     "title": "6.3.2 Set limits on compensation",
-    "url": "6-3-normative-reasoning-and-objective-constitution.html#6-3-2-set-limits-on-compensation",
+    "url": "6-3-normative-reasoning-and-objective-constitution.html#632-set-limits-on-compensation",
     "content": "Some losses may be acceptable in return for other gains, but others may violate a commitment that the decision makers treat as binding. For each such limit, state who established it, how it can be contested, and which alternatives it excludes. Setting limits on compensation is the criteria-partitioning operation that classifies each criterion, in light of who gains and who bears loss, as tradeable, compensable or consent-required, or a binding limit that no gain elsewhere offsets. Its characteristic output is that partition, with each limit's source, contest route, excluded alternatives, and recorded dissent; unlike distinguishing ends from indicators (6.3.1), it governs what may legitimately be exchanged, and it precedes the pricing of trade-offs among the tradeable criteria in 6.6.",
     "kind": "operation"
   },
   {
     "id": "6.4.1",
     "title": "6.4.1 Map objectives by actor",
-    "url": "6-4-objective-plurality-and-multi-agent-judgment.html#6-4-1-map-objectives-by-actor",
+    "url": "6-4-objective-plurality-and-multi-agent-judgment.html#641-map-objectives-by-actor",
     "content": "Separate a person's stated preference, practical dependence, and authority to decide, because the three routinely diverge. Current residents may favor low charges, future residents need maintained buildings, and staff need workable schedules, and no single average expresses these positions. Mapping objectives by actor records, for each affected, deciding, implementing, or blocking party, its stated preference, practical dependence, authority to decide, and minimum acceptable result as separate facts, marking objectives as expressed or attributed. Its characteristic output is a sourced map of shared, complementary, and conflicting objectives with absences named; unlike examining collective choice (6.4.2), it establishes what is wanted and by whom before any procedure resolves the disagreement.",
     "kind": "operation"
   },
   {
     "id": "6.4.2",
     "title": "6.4.2 Examine collective choice",
-    "url": "6-4-objective-plurality-and-multi-agent-judgment.html#6-4-2-examine-collective-choice",
+    "url": "6-4-objective-plurality-and-multi-agent-judgment.html#642-examine-collective-choice",
     "content": "Compare how voting, bargaining, delegation, and veto rights handle the same disagreement, because identical parties reach different outcomes under each. Ask who sets the agenda, who is absent, and what remedy remains for a group that repeatedly loses. Examining collective choice is the procedure-comparison operation that runs the same mapped disagreement through alternative decision rules — voting, bargaining, delegation, consent, and veto — and traces how each distributes standing, loss, and remedy. Its characteristic output is a defended choice of rule, or an explicit suspension, with absences, agenda control, and the position of persistent losers stated; unlike mapping objectives (6.4.1), it asks not what is wanted but by what right a resolution binds those who did not want it.",
     "kind": "operation"
   },
   {
     "id": "6.5.1",
     "title": "6.5.1 Distinguish launch from continuity",
-    "url": "6-5-feasibility-viability-and-robustness-reasoning.html#6-5-1-distinguish-launch-from-continuity",
+    "url": "6-5-feasibility-viability-and-robustness-reasoning.html#651-distinguish-launch-from-continuity",
     "content": "Separate startup resources from recurring commitments, because they are financed and sustained differently. A grant may cover equipment and initial training, but continued operation depends on replacement, staff retention, supervision, and the ability to finance these after the grant ends. Distinguishing launch from continuity is the temporal resource operation that separates one-time startup resources from the recurring commitments of each operating cycle, dates the expiry of every temporary input, and matches each commitment to a covering flow.\n\nIts characteristic output is two separate judgments — launch feasibility and continuity viability, each with conditions — plus a gap register with a bridge or wind-down for every uncovered commitment; unlike stressing the arrangement (6.5.2), it examines ordinary operation over time rather than performance under disruption.",
     "kind": "operation"
   },
   {
     "id": "6.5.2",
     "title": "6.5.2 Stress the arrangement",
-    "url": "6-5-feasibility-viability-and-robustness-reasoning.html#6-5-2-stress-the-arrangement",
+    "url": "6-5-feasibility-viability-and-robustness-reasoning.html#652-stress-the-arrangement",
     "content": "Remove a critical contributor or introduce a plausible disruption, and identify what continues, what degrades, how long recovery takes, and who bears the interruption. Compare performance during ordinary operation with performance during recovery, because the two are rarely alike. Stressing the arrangement is the scenario operation that removes a load-bearing contributor or introduces another plausible disruption and traces the cascade through the arrangement's promised functions. Its characteristic output is a failure-condition statement: what continues, degrades, or stops, where the first breach occurs and with what margin, how long recovery takes, who bears the interruption, and what fallbacks exist; unlike distinguishing launch from continuity (6.5.1), it tests degraded operation rather than ordinary reproduction.",
     "kind": "operation"
   },
   {
     "id": "6.6.1",
     "title": "6.6.1 Name the displaced alternative",
-    "url": "6-6-trade-off-and-opportunity-reasoning.html#6-6-1-name-the-displaced-alternative",
+    "url": "6-6-trade-off-and-opportunity-reasoning.html#661-name-the-displaced-alternative",
     "content": "Identify the best credible use of the same scarce capacity, because that is the real rival to any proposal. Two initiatives may have separate budgets yet compete for the same experienced organizer, and the opportunity cost lies in what that organizer could otherwise accomplish. Naming the displaced alternative is the opportunity-cost operation that identifies the capacity a decision actually binds and the best credible alternative use of that same capacity, over the same period, that choosing would foreclose. Its characteristic output states the decision as this over that, with the rival's beneficiaries and the losers named; unlike testing whether the conflict persists (6.6.2), it establishes what the conflict is before asking whether redesign can dissolve it.",
     "kind": "operation"
   },
   {
     "id": "6.6.2",
     "title": "6.6.2 Test whether the conflict persists",
-    "url": "6-6-trade-off-and-opportunity-reasoning.html#6-6-2-test-whether-the-conflict-persists",
+    "url": "6-6-trade-off-and-opportunity-reasoning.html#662-test-whether-the-conflict-persists",
     "content": "Try changing timing, scope, or decision rights before accepting a sacrifice, because many presented trade-offs are artifacts of unchosen defaults. If a conflict remains after those variations, state what would be surrendered, by whom, and under which priority the sacrifice could be justified. Testing whether the conflict persists is the redesign-sensitivity operation that varies the parameters fixing an apparent trade-off — timing, sequencing, scope, scale, and decision rights — to determine whether the sacrifice is intrinsic or contingent on present arrangements.\n\nIts characteristic output is either a redesign that dissolves or shrinks the conflict, with a boundary check for displaced costs, or a residual trade-off stated with its bearer, magnitude, and justifying priority; unlike naming the displaced alternative (6.6.1), it asks whether the conflict must exist at all.",
     "kind": "operation"
   },
   {
     "id": "6.7.1",
     "title": "6.7.1 Follow incidence",
-    "url": "6-7-distributional-and-consequence-analysis.html#6-7-1-follow-incidence",
+    "url": "6-7-distributional-and-consequence-analysis.html#671-follow-incidence",
     "content": "Trace cost beyond the party that first pays it. A service can reduce its payroll, for example, by moving administrative work into households. The task is then to identify who supplies the additional time and whose access deteriorates as a result. Following incidence is the tracing operation that, for a proposal compared with a stated baseline, follows each claimed gain and cost from the party nominally charged or credited through pass-through channels — prices, wages, workloads, waiting, quality, unpaid effort, and access — until it settles on a party unable to pass it further or dissipates. Disaggregate configuration-level gains and losses by affected constituent, including those outside the measured boundary.\n\nIts characteristic output is gains and losses by group, currency, and time, with any headline total decomposed into genuine reduction, transfer, and boundary artifact; how severe the resulting burdens are, and whether they can be remedied, is the separate question for 6.7.2.",
     "kind": "operation"
   },
   {
     "id": "6.7.2",
     "title": "6.7.2 Examine exposure and remedy",
-    "url": "6-7-distributional-and-consequence-analysis.html#6-7-2-examine-exposure-and-remedy",
+    "url": "6-7-distributional-and-consequence-analysis.html#672-examine-exposure-and-remedy",
     "content": "Distinguish ordinary burdens from the risk of a severe loss. For each exposed group, ask whether it can detect the harm, contest the decision, obtain correction, and recover what was lost. Examining exposure and remedy is the operation that, for each group identified by the incidence map, separates its ordinary, predictable burden from its worst credible loss relative to its capacity to absorb it, and tests whether a harmed member could in practice detect the harm, contest the decision safely, obtain timely correction, and recover interim losses. Its characteristic output is the unremedied exposure that remains after realistic remedy; whether that remainder is acceptable requires evaluative premises the operation itself does not supply.",
     "kind": "operation"
   },
   {
     "id": "6.8.1",
     "title": "6.8.1 Align the claims",
-    "url": "6-8-epistemic-adjudication.html#6-8-1-align-the-claims",
+    "url": "6-8-epistemic-adjudication.html#681-align-the-claims",
     "content": "Restate each account in terms its advocate accepts. Fix the outcome, population, period, and comparison. If one account explains the occurrence of delay and another explains its unequal burden, identify the separate questions before testing for rivalry. Aligning the claims is the preparatory operation that restates each competing account faithfully — claim, mechanism, scope conditions, and implied predictions — fixes a common outcome, population, period, baseline, and criterion where that can be done without loss of meaning, and classifies the relation between the accounts as rivalry, divided scope, compatible mechanisms, or distinct questions.\n\nIts characteristic output is either certified rivals with discriminating predictions stated in advance or a reasoned finding of non-rivalry; it establishes comparability, not credence, which is left to 6.8.2.",
     "kind": "operation"
   },
   {
     "id": "6.8.2",
     "title": "6.8.2 Weigh discriminating evidence",
-    "url": "6-8-epistemic-adjudication.html#6-8-2-weigh-discriminating-evidence",
+    "url": "6-8-epistemic-adjudication.html#682-weigh-discriminating-evidence",
     "content": "Ask how expected each observation would be under each account. Consider the reliability of its production, selection into the record, independence, and relevance. A fact both rivals strongly expect can be secure yet contribute little to choosing between them. Weighing discriminating evidence assesses each observation by how much more expected it would be if one aligned rival, rather than the other, were right, after discounting for reliability of production, selection into the record, dependence among sources, and relevance to the aligned frame. Its characteristic output is a sorted, discounted balance — what favors each account, how strongly, and what does not discriminate — together with the highest-value missing observation; it establishes relative support, not truth and not yet action.",
     "kind": "operation"
   },
   {
     "id": "6.8.3",
     "title": "6.8.3 Issue a bounded judgment",
-    "url": "6-8-epistemic-adjudication.html#6-8-3-issue-a-bounded-judgment",
+    "url": "6-8-epistemic-adjudication.html#683-issue-a-bounded-judgment",
     "content": "Prefer an account, divide their scope, combine compatible mechanisms, or suspend judgment. Identify the strongest surviving objection, the evidence that could reverse the ranking, and the practical consequence of remaining undecided. Issuing a bounded judgment is the closing operation of adjudication that converts an aligned comparison and a discounted evidence balance into one of four verdict forms — prefer one account, divide their scope, combine compatible mechanisms, or suspend judgment — within a stated scope and criterion. It is distinguished by what must travel with the verdict: the strongest surviving objection, recognizable reversal conditions, the priced consequence of remaining undecided, and preserved dissent; it settles relative support, not truth or the action to take.",
     "kind": "operation"
   },
   {
     "id": "6.9.1",
     "title": "6.9.1 Diagnose the source",
-    "url": "6-9-uncertainty-ignorance-and-adaptive-judgment.html#6-9-1-diagnose-the-source",
+    "url": "6-9-uncertainty-ignorance-and-adaptive-judgment.html#691-diagnose-the-source",
     "content": "Distinguish fluctuating demand from missing records, imprecise measurement, disputed categories, and doubt about causal structure. More observations may refine a demand estimate while leaving a contested definition of adequate service untouched. Diagnosing the source is the classification operation that, relative to a stated decision and commitment point, inventories each material unsettled element separately and assigns it a source — variability, missingness, measurement imprecision, disputed category, causal-structure doubt, or unformulated possibility — together with a judgment of whether inquiry could reduce it in time.\n\nIts characteristic output is an inventory in which each row states what would reduce the uncertainty, whether that can happen before commitment, and what follows if it does not; it neither supplies the response, which is 6.9.2's work, nor settles disputed definitions or probabilities.",
     "kind": "operation"
   },
   {
     "id": "6.9.2",
     "title": "6.9.2 Match the response",
-    "url": "6-9-uncertainty-ignorance-and-adaptive-judgment.html#6-9-2-match-the-response",
+    "url": "6-9-uncertainty-ignorance-and-adaptive-judgment.html#692-match-the-response",
     "content": "Improve measurement where the uncertainty is reducible in time. Provide slack for persistent variation. Compare actions across plausible futures when probabilities lack support. Use ranges only when their endpoints have reasons behind them. Matching the response assigns each material uncertainty in the 6.9.1 inventory a primary response whose mechanism engages that source — measurement for what is reducible in time, slack for persistent variation, comparison across plausible futures where probabilities lack support, deliberation where criteria are disputed, or explicit acceptance and monitoring — with costs, deadlines, and decision triggers stated.\n\nIts characteristic output is a defensible portfolio of matched responses plus the residual exposure handed to 6.9.3; a range or probability belongs in it only where its endpoints or weights have stated reasons.",
     "kind": "operation"
   },
   {
     "id": "6.9.3",
     "title": "6.9.3 Prepare for surprise",
-    "url": "6-9-uncertainty-ignorance-and-adaptive-judgment.html#6-9-3-prepare-for-surprise",
+    "url": "6-9-uncertainty-ignorance-and-adaptive-judgment.html#693-prepare-for-surprise",
     "content": "Preserve spare capacity, dissent channels, and reversible commitments. Name an observable signal, who interprets it, and how much time remains to act. Allow people to report an event that fits none of the anticipated categories. Preparing for surprise is the readiness operation that, for the residual exposure left by diagnosis and matched response, preserves spare capacity, protected dissent and category-free reporting channels, and reversible commitments, and pairs each early observable signal with an interpreter authorized to act within the response window before harm becomes irreversible.\n\nIt is distinguished from 6.9.2's slack for known variation by its object — events outside the anticipated categories — and it preserves the means to respond rather than predicting what will occur or excusing known defects left unrepaired.",
     "kind": "operation"
   },
   {
     "id": "6.10.1",
     "title": "6.10.1 Identify the grounds",
-    "url": "6-10-meta-ethics-of-evaluation.html#6-10-1-identify-the-grounds",
+    "url": "6-10-meta-ethics-of-evaluation.html#6101-identify-the-grounds",
     "content": "Ask whether a speaker appeals to a moral fact they take to hold independently of agreement, to terms people could justify to each other, or to a commitment they seek to express and defend. Identify what criticism could count within each account. Identifying the grounds classifies the kind of reason offered for an evaluative claim — appeal to a moral fact taken to hold independently of agreement, to terms people could justify to each other, or to a commitment the speaker expresses and defends, with mixtures separated — and specifies, for each strand, the criticism that could count within that account.\n\nIts characteristic output is the evaluative premises stated explicitly enough to be contested and the locus of disagreement located in facts, principle, application, or claim type; it does not decide which account of moral truth is correct, nor the claim's force (6.10.2) or authority (6.10.3).",
     "kind": "operation"
   },
   {
     "id": "6.10.2",
     "title": "6.10.2 Specify the force of the claim",
-    "url": "6-10-meta-ethics-of-evaluation.html#6-10-2-specify-the-force-of-the-claim",
+    "url": "6-10-meta-ethics-of-evaluation.html#6102-specify-the-force-of-the-claim",
     "content": "For a right, name its holder, the corresponding duty, its bearer, and the available remedy. For a consequence, name whose welfare counts and how burdens are compared. For an obligation arising from a relationship, explain what created it and when it ends. Specifying the force of a claim translates an evaluative claim, with its grounds already identified, into an assessable structure: for a right, its holder, corresponding duty, duty-bearer, and remedy on breach; for a consequence claim, whose welfare counts, how burdens are compared, and whether the claim operates as a threshold or a tradeable quantity; and for a relational obligation, what created it, what it requires, and when it ends — with exceptions and distribution traced in each case. Its characteristic output is specific obligations and disputed limits; it makes force assessable without proving the claim exists or that imposing it is legitimate.",
     "kind": "operation"
   },
   {
     "id": "6.10.3",
     "title": "6.10.3 Interrogate authority",
-    "url": "6-10-meta-ethics-of-evaluation.html#6-10-3-interrogate-authority",
+    "url": "6-10-meta-ethics-of-evaluation.html#6103-interrogate-authority",
     "content": "Separate agreement on an outcome from authorization to impose it. Test the rule with roles reversed. Examine representation, meaningful refusal, appeal, and the standing of absent parties. Name any disputed premise that survives deliberation. Interrogating authority is the legitimacy-examining operation that tests whether an evaluative claim whose grounds and force have been specified may be imposed on those it binds, by separating agreement on an outcome from authorization to impose it and examining representation, meaningful refusal under dependency, independent appeal, the standing of absent parties, exception powers, and the rule under role reversal.\n\nIts characteristic output is the defensible reach of the authority claimed, together with any disputed premise surviving deliberation; it judges warranted authority, not the outcome's merits, and it does not demand unanimity as the price of collective action.",
     "kind": "operation"
   },
   {
     "id": "7.1.1",
     "title": "7.1.1 Match commitment to evidence",
-    "url": "7-1-practical-judgment-and-intervention.html#7-1-1-match-commitment-to-evidence",
+    "url": "7-1-practical-judgment-and-intervention.html#711-match-commitment-to-evidence",
     "content": "Compare the cost of delay with the consequences of being wrong. A reversible scheduling trial can proceed with more uncertainty than a permanent transfer of decision rights, because the former can be undone if the evidence turns. Identify who can reverse the action in practice. Matching commitment to evidence is the proportionality operation that sizes a proposed step — from observation through trial to full adoption — by comparing its evidence and warrant with its practical reversibility, the cost and bearer of being wrong, and the cost of delay. Its characteristic output is the smallest need-meeting commitment, with its limit, reverser, and criteria for enlargement or reversal, rather than a verdict that the underlying claim is established.",
     "kind": "operation"
   },
   {
     "id": "7.1.2",
     "title": "7.1.2 Include the consequences of waiting",
-    "url": "7-1-practical-judgment-and-intervention.html#7-1-2-include-the-consequences-of-waiting",
+    "url": "7-1-practical-judgment-and-intervention.html#712-include-the-consequences-of-waiting",
     "content": "Describe the likely course of events if nobody acts. Delay may preserve useful options, or it may allow a critical capability to disappear. Explain which uncertainty additional time could realistically resolve. Including the consequences of waiting prices delay as a course of action in its own right. It forecasts the status quo trajectory over the proposed interval, inventories the options waiting preserves or destroys, and tests each uncertainty invoked to justify delay against a named resolving mechanism and date, yielding a latest defensible decision point with interim protection or a finding that delay costs more than acting.",
     "kind": "operation"
   },
   {
     "id": "7.2.1",
     "title": "7.2.1 Distinguish possession from mobilization",
-    "url": "7-2-capability-and-enabling-condition-analysis.html#7-2-1-distinguish-possession-from-mobilization",
+    "url": "7-2-capability-and-enabling-condition-analysis.html#721-distinguish-possession-from-mobilization",
     "content": "Locate the person or institution able to commit each resource. Available expertise may be inaccessible because its holder has no protected time, mandate, or relationship with the implementing group. Distinguishing possession from mobilization is the audit operation that tests each required resource, skill, authority, or relationship for an identifiable party who can commit it to this task in time and under ordinary conditions. It classifies requirements as mobilizable now, buildable, or not presently obtainable, which separates it from 7.2.2, where the missing capacity is then built.",
     "kind": "operation"
   },
   {
     "id": "7.2.2",
     "title": "7.2.2 Build missing capacity",
-    "url": "7-2-capability-and-enabling-condition-analysis.html#7-2-2-build-missing-capacity",
+    "url": "7-2-capability-and-enabling-condition-analysis.html#722-build-missing-capacity",
     "content": "Identify how a novice becomes able to perform the task independently. Name the source of instruction, the opportunities for practice and feedback, and the condition under which responsibility can transfer without interrupting service. Building missing capacity is the developmental operation that specifies how a novice or new holder becomes able to perform a task independently to a stated standard under ordinary conditions. It sequences instruction, graded practice, diagnostic feedback, protected learning time, and staged responsibility transfer, and it counts capability as built only on demonstrated independent performance, not on appointment, attendance, or credential.",
     "kind": "operation"
   },
   {
     "id": "7.3.1",
     "title": "7.3.1 Reason backward from the destination",
-    "url": "7-3-strategic-and-transition-thinking.html#7-3-1-reason-backward-from-the-destination",
+    "url": "7-3-strategic-and-transition-thinking.html#731-reason-backward-from-the-destination",
     "content": "Identify what must already be operating on the first day of the new arrangement. Trace each dependency back to an action available today. An unsupported step marks a gap in reachability. Reasoning backward from the destination is the reachability operation that starts from what must already be operating on the first ordinary day of a new arrangement and traces each dependency backward, with lead times and continuity requirements, to an action available today. Where a chain cannot be supported, it marks a named reachability gap; it states necessary conditions rather than predicting that actors will take the steps, which is the work of 7.3.2.",
     "kind": "operation"
   },
   {
     "id": "7.3.2",
     "title": "7.3.2 Reason forward from present agency",
-    "url": "7-3-strategic-and-transition-thinking.html#7-3-2-reason-forward-from-present-agency",
+    "url": "7-3-strategic-and-transition-thinking.html#732-reason-forward-from-present-agency",
     "content": "Ask what the first action changes about the next. A temporary administrator may preserve continuity while gaining an interest in delaying transfer. Specify who controls the handover and what happens if it stalls. Reasoning forward from present agency is the transition operation that starts from what identifiable actors can do now and traces how each candidate first move changes options, constituencies, dependencies, and incentives for the next step. It specifies handover control and stall provisions for intermediate states, distinguishing a step that advances a reachable pathway from one that merely produces immediate output or creates lock-in.",
     "kind": "operation"
   },
   {
     "id": "7.4.1",
     "title": "7.4.1 Distinguish implementation from theory",
-    "url": "7-4-experimental-adaptive-and-reproductive-thinking.html#7-4-1-distinguish-implementation-from-theory",
+    "url": "7-4-experimental-adaptive-and-reproductive-thinking.html#741-distinguish-implementation-from-theory",
     "content": "Establish whether participants actually experienced the intended change. A failed trial of delegated authority means little about delegation if every consequential decision still required managerial approval. Distinguishing implementation from theory is the interpretive operation that checks an intervention link by link — delivery, exposure, mechanism, and outcome — to locate the first break in its expected sequence. It classifies a result as delivery failure, mechanism failure, outcome failure despite the mechanism, or inconclusive, so that only a genuinely experienced change counts as evidence about the underlying theory.",
     "kind": "operation"
   },
   {
     "id": "7.4.2",
     "title": "7.4.2 Test reproduction after support ends",
-    "url": "7-4-experimental-adaptive-and-reproductive-thinking.html#7-4-2-test-reproduction-after-support-ends",
+    "url": "7-4-experimental-adaptive-and-reproductive-thinking.html#742-test-reproduction-after-support-ends",
     "content": "Revisit the arrangement when the founding team leaves, exceptional resources expire, or routine pressures return. Decide which supports belong permanently in the design and which can safely be withdrawn. Testing reproduction after support ends assesses whether an arrangement can regenerate its skills, resources, legitimacy, and coordination under ordinary conditions once founding teams, exceptional resources, and unusual scrutiny are withdrawn or normalized. It classifies each support as withdrawable, replaceable, or a permanent requirement to be priced into the design, rather than treating supported performance as proof of persistence.",
     "kind": "operation"
   },
   {
     "id": "7.5.1",
     "title": "7.5.1 Specify the conjecture",
-    "url": "7-5-experimental-design-and-iterative-learning.html#7-5-1-specify-the-conjecture",
+    "url": "7-5-experimental-design-and-iterative-learning.html#751-specify-the-conjecture",
     "content": "Connect an intervention to an intermediate change and an outcome. Name the unit exposed, the comparison, the observation period, the smallest consequential improvement, and an adverse effect that could defeat the proposal. Specifying the conjecture converts a proposed intervention into a testable prediction before exposure begins. It connects intervention, intermediate change, and outcome for a named unit against a stated comparison over an observation period, and fixes in advance the smallest consequential improvement and a defeating adverse effect, so that success, failure, and inconclusive results have agreed meanings.",
     "kind": "operation"
   },
   {
     "id": "7.5.2",
     "title": "7.5.2 Choose a learning design",
-    "url": "7-5-experimental-design-and-iterative-learning.html#7-5-2-choose-a-learning-design",
+    "url": "7-5-experimental-design-and-iterative-learning.html#752-choose-a-learning-design",
     "content": "Rehearse an unfamiliar handoff with a prototype. Simulate rare combinations. Pilot with ordinary staffing. Where acceptable and feasible, randomize assignment at a level that limits spillovers. Otherwise, justify the comparison and identify what could still confound it. Choosing a learning design matches a learning exercise to the question it must answer — feature, implication, operation, or cause — by selecting among prototype, simulation, pilot, and causal test under constraints of cost, burden, consent, spillover, and selection. Its characteristic output is a justified design together with the claims that design cannot support.",
     "kind": "operation"
   },
   {
     "id": "7.5.3",
     "title": "7.5.3 Interpret before expanding",
-    "url": "7-5-experimental-design-and-iterative-learning.html#7-5-3-interpret-before-expanding",
+    "url": "7-5-experimental-design-and-iterative-learning.html#753-interpret-before-expanding",
     "content": "Check whether the intervention arrived, the mechanism operated, and the outcome changed. Distinguish inconclusive evidence from evidence against a meaningful effect. Preserve failed versions and test revisions on new cases. Give someone authority to halt and repair harm. Interpreting before expanding reads a completed exercise in its prepared sequence — arrival, mechanism, outcome against prior criteria, harms, and rival causes — and classifies the evidence as supporting expansion, revision, repetition, or stopping. It discriminates inconclusive evidence from evidence against a meaningful effect and preserves failed versions so that revisions are tested on new cases.",
     "kind": "operation"
   },
   {
     "id": "8.1.1",
     "title": "8.1.1 Identify the decisive uncertainty",
-    "url": "8-1-selection-of-intellectual-operations.html#8-1-1-identify-the-decisive-uncertainty",
+    "url": "8-1-selection-of-intellectual-operations.html#811-identify-the-decisive-uncertainty",
     "content": "Ask which unanswered question could change the judgment. If parties agree that a procedure reduces delay but dispute the right to impose it, another timing study has little power to settle their disagreement, because the blocking uncertainty concerns legitimacy rather than timing. Identifying the decisive uncertainty is the selection operation that tests each unresolved premise counterfactually — varying it across its plausible range to see whether any answer would change the explanation, preferred option, or action — and ranks the survivors by consequence, reducibility, and time to resolve. Its output is a priority question, classified by kind and matched to an operation; it does not itself answer that question.",
     "kind": "operation"
   },
   {
     "id": "8.1.2",
     "title": "8.1.2 Know when to switch",
-    "url": "8-1-selection-of-intellectual-operations.html#8-1-2-know-when-to-switch",
+    "url": "8-1-selection-of-intellectual-operations.html#812-know-when-to-switch",
     "content": "Change the mode of inquiry when it stops addressing the obstacle. A dispute over the meaning of access, for example, may become empirical once the parties distinguish eligibility, successful entry, and continued use, at which point counting can take over from clarification. Knowing when to switch is the monitoring operation that re-tests, at milestones, whether the incumbent mode of inquiry still addresses the obstacle that now blocks judgment, by naming the question that mode cannot answer and comparing continuing against switching, supplementing, or stopping. It is distinguished from deepening, which pursues the same question with better evidence, and from evasion, which leaves a mode because its answer is turning unwelcome.",
     "kind": "operation"
   },
   {
     "id": "8.2.1",
     "title": "8.2.1 Build a connecting explanation",
-    "url": "8-2-integration-across-levels-and-perspectives.html#8-2-1-build-a-connecting-explanation",
+    "url": "8-2-integration-across-levels-and-perspectives.html#821-build-a-connecting-explanation",
     "content": "State the intermediate action linking two accounts. A funding rule changes which activities earn reimbursement; supervisors alter schedules in response; workers then have less time for unrecorded tasks. Each link needs its own support. Building a connecting explanation is the integrative operation that states, link by link, the intermediate actions by which a condition at one level alters conduct or experience at another, with each link naming an actor, an action, and its prompting conditions and carrying its own evidential support. It differs from correlation across levels, which states no passage, and from reduction, which declares one level the real story; its characteristic output is located uncertainty — a chain whose weak or missing links are marked. Name each claim’s scope, modal status, level of mechanism and locus of effect; warrant the bridging relation before combining explanations.",
     "kind": "operation"
   },
   {
     "id": "8.2.2",
     "title": "8.2.2 Preserve differences in scope",
-    "url": "8-2-integration-across-levels-and-perspectives.html#8-2-2-preserve-differences-in-scope",
+    "url": "8-2-integration-across-levels-and-perspectives.html#822-preserve-differences-in-scope",
     "content": "A first-person account can establish what a rule meant to someone without estimating prevalence, and an aggregate estimate can establish a pattern without explaining its meaning. Preserve both contributions at their actual size, and identify what remains unknown between them. Preserving differences in scope is the boundary-keeping operation that tags each finding with the population, place, period, and claim type its support actually covers, aligns findings only where meaning survives alignment, and names the residue that no included account establishes. It differs from 8.2.1, which builds passages between levels: this operation ensures that claims are not resized to ease that passage, and it leaves genuinely incompatible claims in the same scope to 8.3. Preserve the originating scope of each claim; note which implications are cross-level hypotheses rather than established findings.",
     "kind": "operation"
   },
   {
     "id": "8.3.1",
     "title": "8.3.1 Find the exact point of conflict",
-    "url": "8-3-resolution-of-methodological-conflict.html#8-3-1-find-the-exact-point-of-conflict",
+    "url": "8-3-resolution-of-methodological-conflict.html#831-find-the-exact-point-of-conflict",
     "content": "Restate each claim using the same population, period, definition, and outcome. Rising output per staff hour and growing total waiting time can coexist when arrivals increase faster than completions. Finding the exact point of conflict is the diagnostic operation that restates rival claims on shared population, period, definition, and outcome, and traces each reasoning chain back to its earliest divergence, in order to discriminate apparent conflict, which dissolves under alignment, from genuine conflict, which survives it. It locates and classifies the disputed proposition; settling it belongs to 8.3.2, and a dissolved conflict shows compatibility, not that either claim is true.",
     "kind": "operation"
   },
   {
     "id": "8.3.2",
     "title": "8.3.2 Choose a way to adjudicate",
-    "url": "8-3-resolution-of-methodological-conflict.html#8-3-2-choose-a-way-to-adjudicate",
+    "url": "8-3-resolution-of-methodological-conflict.html#832-choose-a-way-to-adjudicate",
     "content": "Use a discriminating observation for rival predictions, conceptual clarification for ambiguous terms, and deliberation for conflicting priorities. Where the disagreement survives, state how each position changes the decision. Choosing a way to adjudicate matches a resolution route to a typed point of conflict — a discriminating observation for rival factual or causal predictions, clarification for ambiguous terms, qualification for boundary and temporal divergence, deliberation for conflicting priorities — and specifies in advance what result would settle, qualify, or leave the disagreement standing. Where disagreement survives, its output is not agreement but stated decision consequences: what would be chosen, risked, or monitored differently if each side is right.",
     "kind": "operation"
   },
   {
     "id": "8.4.1",
     "title": "8.4.1 State the narrowest warranted conclusion",
-    "url": "8-4-synthesis-and-provisional-closure.html#8-4-1-state-the-narrowest-warranted-conclusion",
+    "url": "8-4-synthesis-and-provisional-closure.html#841-state-the-narrowest-warranted-conclusion",
     "content": "Separate what the inquiry establishes from what it merely permits. Evidence that a proposal works at one site supports a claim about that site; extending the claim elsewhere requires reasons to expect the enabling conditions to be present there as well. Stating the narrowest warranted conclusion is the compression operation that tests each element of a draft conclusion — its population, certainty, and causal force — against the evidence and enabling conditions that support it, retaining extensions only where reasons are stated and separating what the inquiry establishes from what it merely permits. The result is not the weakest possible statement but the strongest the evidence will carry; it creates no warrant the inquiry did not earn.",
     "kind": "operation"
   },
   {
     "id": "8.4.2",
     "title": "8.4.2 Set a reopening condition",
-    "url": "8-4-synthesis-and-provisional-closure.html#8-4-2-set-a-reopening-condition",
+    "url": "8-4-synthesis-and-provisional-closure.html#842-set-a-reopening-condition",
     "content": "Identify a finding, event, or objection that would change the judgment. Assign someone able to notice it, and explain which part of the inquiry should resume if it occurs. Closure without a practical route back can conceal deteriorating conditions, because nothing is arranged to notice them. Setting a reopening condition is the closure operation that converts provisionality into an arrangement: for each material vulnerable assumption it specifies in advance an observable trigger — a finding, event, or objection that would change the judgment — assigns a watcher with access and standing to notice it, and names the part of the inquiry that resumes if it fires. It differs from a general willingness to reconsider, which specifies nothing and triggers nothing, and a watched trigger reduces late detection without making the conclusion likelier to be true.",
     "kind": "operation"
   },
   {
     "id": "8.5.1",
     "title": "8.5.1 Examine the analyst’s influence",
-    "url": "8-5-reflexivity-and-meta-methodological-revision.html#8-5-1-examine-the-analysts-influence",
+    "url": "8-5-reflexivity-and-meta-methodological-revision.html#851-examine-the-analysts-influence",
     "content": "Ask how the investigator's access, vocabulary, and audience shaped the evidence. A study commissioned by management may hear little about retaliation if participants expect their testimony to reach supervisors. Examining the analyst's influence is the reflexive operation that predicts, from an inquiry's commissioning, access path, imposed vocabulary, and expected audience, which topics, groups, and experiences its evidence will systematically miss or bend, then tests the obtained record against those predictions and attaches a corrective check to each located distortion. It claims only a located possible distortion, not the undistorted truth, and it does not refute a finding merely because of who produced it.",
     "kind": "operation"
   },
   {
     "id": "8.5.2",
     "title": "8.5.2 Test the contribution of CTP",
-    "url": "8-5-reflexivity-and-meta-methodological-revision.html#8-5-2-test-the-contribution-of-ctp",
+    "url": "8-5-reflexivity-and-meta-methodological-revision.html#852-test-the-contribution-of-ctp",
     "content": "Compare the inquiry with a simpler approach. Identify a conclusion that changed, a previously excluded group, a rival explanation, or an avoidable error. If the additional distinctions altered nothing of consequence, consider omitting them next time. Testing the contribution of CTP is the comparative operation that reconstructs an inquiry as a credible simpler approach — or the same inquiry with one operation removed — would have conducted it, and counts as contribution only consequential differences: a changed conclusion, an included group, a surfaced rival, or an avoided error, set against costs and false alarms. A single case shows contribution here, not in general, and favorable examples do not establish validated superiority, which belongs to 8.9.",
     "kind": "operation"
   },
   {
     "id": "8.6.1",
     "title": "8.6.1 Distribute the intellectual work",
-    "url": "8-6-intersubjective-and-collective-inquiry.html#8-6-1-distribute-the-intellectual-work",
+    "url": "8-6-intersubjective-and-collective-inquiry.html#861-distribute-the-intellectual-work",
     "content": "Identify who experiences the effect, who understands the process, who maintains the records and who can challenge the decision. Specify what each person can establish and what another must independently check. Provide time, access and protection for participation. Distributing the intellectual work is the preparatory operation that assigns each sub-question of an inquiry to the positions able to establish it, specifies what each position cannot establish and which independent check could refute it, and resources participation accordingly. Its output is a division of epistemic labor with protections, decision and challenge rights, and any unfilled positions named; it establishes who could know what, not that eventual agreement is correct.",
     "kind": "operation"
   },
   {
     "id": "8.6.2",
     "title": "8.6.2 Protect independent observation",
-    "url": "8-6-intersubjective-and-collective-inquiry.html#8-6-2-protect-independent-observation",
+    "url": "8-6-intersubjective-and-collective-inquiry.html#862-protect-independent-observation",
     "content": "Collect initial accounts before circulating a preferred explanation. Invite people with less authority to contribute privately. During deliberation, ask each party to restate a rival account and let its proponent correct the restatement. Protecting independent observation is the elicitation operation that captures participants' first accounts before a preferred explanation circulates, through private routes where authority differences would otherwise shape what is said, and then disciplines deliberation by proponent-corrected restatement. Its characteristic output is a set of attributable first accounts with a circulation history, so that later agreement can be weighed as convergence rather than assumed to be corroboration.",
     "kind": "operation"
   },
   {
     "id": "8.6.3",
     "title": "8.6.3 Validate across boundaries",
-    "url": "8-6-intersubjective-and-collective-inquiry.html#8-6-3-validate-across-boundaries",
+    "url": "8-6-intersubjective-and-collective-inquiry.html#863-validate-across-boundaries",
     "content": "Trace a disputed claim from its source through each handoff. Return the synthesis for correction. Record minority conclusions, their evidence and what would reopen them. Distinguish the person accountable for a decision from those entitled to question its grounds. Validating across boundaries is the audit operation that traces a synthesis's disputed claims from source through each handoff, returns the synthesis to contributors for correction of how their positions are represented, and preserves minority conclusions with their evidence and reopening conditions. It establishes fidelity to sources and dissent, and separates decision accountability from standing to question, without itself settling whether the faithfully carried claims are true (6.8).",
     "kind": "operation"
   },
   {
     "id": "8.7.1",
     "title": "8.7.1 Combine contributions",
-    "url": "8-7-methodological-interoperability.html#8-7-1-combine-contributions",
+    "url": "8-7-methodological-interoperability.html#871-combine-contributions",
     "content": "Complementarity joins different questions about one problem. Triangulation checks a shared claim through routes with different vulnerabilities. Nesting places one inquiry inside another, as when observation of selected cases investigates a pattern found in a larger survey. Explain how selection affects what the smaller study can establish. Combining contributions classifies the relation between methods before any joint claim is made: complementarity where they answer different questions about one problem, triangulation where independent routes check a shared claim, and nesting where a smaller inquiry sits inside a larger frame under a declared selection rule. Its output is a joint inference limited to what that stated relation licenses, with dependencies and selection effects explicit.",
     "kind": "operation"
   },
   {
     "id": "8.7.2",
     "title": "8.7.2 Transfer or replace",
-    "url": "8-7-methodological-interoperability.html#8-7-2-transfer-or-replace",
+    "url": "8-7-methodological-interoperability.html#872-transfer-or-replace",
     "content": "Translation maps concepts between representations and records lost distinctions. Substitution permits one method to stand in for another for a particular purpose after checking agreement on consequential cases. A substitute that works for routine cases may fail exactly where judgment matters most. Transfer or replace tests whether a concept, measure, or method may be carried into another representation or stand in for another for a stated purpose, by checking agreement on consequential cases and recording the distinctions the target cannot hold. Its output is a scoped license, with permitted and prohibited uses and monitoring, rather than a claim of equivalence; where losses make comparison indefensible, it hands over to 8.7.3.",
     "kind": "operation"
   },
   {
     "id": "8.7.3",
     "title": "8.7.3 Manage conflict",
-    "url": "8-7-methodological-interoperability.html#8-7-3-manage-conflict",
+    "url": "8-7-methodological-interoperability.html#873-manage-conflict",
     "content": "Competition arises when answers to the same question are incompatible. Incommensurability marks the absence of a defensible common basis for a particular comparison. Synthesis states what the combined account explains, which findings remain separate and what new inference requires its own warrant. Managing conflict classifies incompatible-looking findings before responding to them — as competition between answers to the same question, apparent conflict between different questions, or incommensurability where no defensible common basis exists for a particular comparison — and assigns each type its warranted response. Its output is a joint account with visible joints: what is explained together, what remains separate, and what new inference still needs its own warrant.",
     "kind": "operation"
   },
   {
     "id": "8.8.1",
     "title": "8.8.1 Locate the decision boundary",
-    "url": "8-8-methodological-economy-and-closure.html#8-8-1-locate-the-decision-boundary",
+    "url": "8-8-methodological-economy-and-closure.html#881-locate-the-decision-boundary",
     "content": "Name the current choice, the nearest credible alternative and the unresolved premise that separates them. For explanatory work, identify the finding that would change the account's scope or central mechanism. Locating the decision boundary identifies, between a current choice and its nearest credible alternative, the unresolved premise whose plausible resolutions fall on both sides of the point where preference switches — or, for explanatory work, the finding that would force revision of the account's scope or central mechanism. Its output is a boundary statement naming the pivotal unknown in observable terms, together with obligations that stand outside the boundary; it shows what could matter, not which option is right.",
     "kind": "operation"
   },
   {
     "id": "8.8.2",
     "title": "8.8.2 Compare the next inquiries",
-    "url": "8-8-methodological-economy-and-closure.html#8-8-2-compare-the-next-inquiries",
+    "url": "8-8-methodological-economy-and-closure.html#882-compare-the-next-inquiries",
     "content": "For each possible result, ask what action would follow, how much harm or waste it might avert and whether it arrives in time. Include delay, participation burden and displaced work. Use numerical expectations only when the probabilities and comparisons are defensible. Comparing the next inquiries is the allocative operation that ranks candidate inquiries, including acting now, by mapping each plausible result to the action it would trigger, the harm or waste that action could avert, and whether it would arrive in time, set against delay, participation burden, displaced work, and false-alarm costs. Numerical expectation is used only where probabilities and comparisons are defensible; otherwise the output is the candidate preferable across the widest range of scenarios, or a reasoned decision that none is worth its cost.",
     "kind": "operation"
   },
   {
     "id": "8.8.3",
     "title": "8.8.3 Close proportionately",
-    "url": "8-8-methodological-economy-and-closure.html#8-8-3-close-proportionately",
+    "url": "8-8-methodological-economy-and-closure.html#883-close-proportionately",
     "content": "For a reversible step, specify a monitoring signal and a way back. For a lasting commitment, seek stronger independent challenge. End the current inquiry when further accessible evidence would make no material difference within the decision horizon and minimum obligations are met. Name a condition for reopening. Closing proportionately ends a current inquiry when further accessible evidence would make no material difference within the decision horizon and minimum obligations are met, matching safeguards to reversibility as experienced by those affected: a monitored signal and resourced way back for reversible steps, stronger independent challenge for lasting commitments. Its output is a closure rationale with an owned, observable reopening condition; it establishes that stopping was warranted now, never that the conclusion is correct.",
     "kind": "operation"
   },
   {
     "id": "8.9.1",
     "title": "8.9.1 Make a limited claim",
-    "url": "8-9-methodological-validation.html#8-9-1-make-a-limited-claim",
+    "url": "8-9-methodological-validation.html#891-make-a-limited-claim",
     "content": "Specify users, task, comparator, available time and expected gain. Identify a failure that should count against the claim. Choose an alternative a skilled practitioner would actually use and give it comparable training and resources. Making a limited claim binds a claim of methodological improvement to specified users, task, comparator, available time, and expected gain, with a failure criterion stated in advance and outcome criteria independent of the method's own vocabulary. The comparator must be an alternative a skilled practitioner would actually use, given comparable training and resources, so that the resulting claim can be disappointed by evidence rather than protected by vagueness.",
     "kind": "operation"
   },
   {
     "id": "8.9.2",
     "title": "8.9.2 Separate method from practitioner",
-    "url": "8-9-methodological-validation.html#8-9-2-separate-method-from-practitioner",
+    "url": "8-9-methodological-validation.html#892-separate-method-from-practitioner",
     "content": "Vary analysts and cases, counterbalance order and use fresh problems to limit carryover. Record which operations participants actually used. Have reviewers assess anonymized arguments against criteria defined independently of CTP vocabulary. Separating method from practitioner is the design operation that makes a comparative test believable by varying analysts and cases, counterbalancing order, using fresh problems to limit carryover, recording which operations participants actually used, and having reviewers assess anonymized arguments against vocabulary-independent criteria. Its output is a comparison in which practitioner, case, order, and reputation effects are controlled or named as confounds; it claims no more attribution than those controls achieved.",
     "kind": "operation"
   },
   {
     "id": "8.9.3",
     "title": "8.9.3 Test contribution and cost",
-    "url": "8-9-methodological-validation.html#8-9-3-test-contribution-and-cost",
+    "url": "8-9-methodological-validation.html#893-test-contribution-and-cost",
     "content": "Compare the full approach with a version omitting the component thought to matter. Examine errors introduced, effort displaced, burdens on participants and effects on the decision. Follow outcomes where possible. Document null, mixed and adverse results alongside favorable ones. Testing contribution and cost isolates what a component adds by comparing the full approach with a version omitting the component thought to matter and with simpler versions, while examining errors introduced, effort displaced, participant burdens, and decision effects. Its output is a retain, narrow, change, or retire decision grounded in the complete record, in which null, mixed, and adverse results stand alongside favorable ones.",
     "kind": "operation"
   }

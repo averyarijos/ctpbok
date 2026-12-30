@@ -16,7 +16,7 @@ folder: 5-0-analysis-of-possibility
 
 **How would a different arrangement of roles change coordination?**
 
-[**Quick reference   /   Table 10.5.5**](10-5-analysis-of-possibility.html#table-10-5-5-architectural-and-design-thinking-5-5)     /     [**Architecture**](a-glossary-index.html#a-glossary-index)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference   /   Table 10.5.5**](10-5-analysis-of-possibility.html#table-1055--architectural-and-design-thinking-55)     /     [**Architecture**](a-glossary-index.html#glossary-architecture)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Investigate how components, relationships, rules, and mechanisms could be arranged into alternative configurations that satisfy requirements. Test coherence, dependencies, interfaces, and institutional compatibility.
 
@@ -42,7 +42,7 @@ Its characteristic temptation is blueprint confidence: a coherent diagram is log
 
 *Analytical aid: Producing party's output; Interface, acceptance, verification and error; Receiving party's usable input.*
 
-[**Quick reference  5.5.1**](10-5-analysis-of-possibility.html#table-10-5-5-architectural-and-design-thinking-5-5)      /      [**Review questions**](5-5-architectural-and-design-thinking.html#5-5-1-design-the-handoff)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  5.5.1**](10-5-analysis-of-possibility.html#table-1055--architectural-and-design-thinking-55)      /      [**Review questions**](5-5-architectural-and-design-thinking.html#551-design-the-handoff)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  At each boundary, specify what passes between parties, who verifies it, who can reject it, and who absorbs error. A builder, for example, can complete a dwelling while leaving the cooperative without the records required to maintain it.
 
@@ -110,7 +110,7 @@ What fallback applies, authorized by whom? Which interfaces are consented, and w
 
 *Analytical aid: Exception or rejected output; Authority, financing, remedy and escalation; Resolvable exception path.*
 
-[**Quick reference  5.5.2**](10-5-analysis-of-possibility.html#table-10-5-5-architectural-and-design-thinking-5-5)      /      [**Review questions**](5-5-architectural-and-design-thinking.html#5-5-2-walk-through-an-exception)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  5.5.2**](10-5-analysis-of-possibility.html#table-1055--architectural-and-design-thinking-55)      /      [**Review questions**](5-5-architectural-and-design-thinking.html#552-walk-through-an-exception)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Follow a disputed defect from discovery to repair. If the builder disputes responsibility, who can authorize urgent work, advance funds, and seek reimbursement? An unresolved exception exposes a gap in the design.
 

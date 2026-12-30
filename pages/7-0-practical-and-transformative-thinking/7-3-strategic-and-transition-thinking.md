@@ -16,7 +16,7 @@ folder: 7-0-practical-and-transformative-thinking
 
 **Can we reach the proposed arrangement from where we are?**
 
-[**Quick reference   /   Table 10.7.3**](10-7-practical-and-transformative-thinking.html#table-10-7-3-strategic-and-transition-thinking-7-3)     /     [**Transition**](t-glossary-index.html#t-glossary-index)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference   /   Table 10.7.3**](10-7-practical-and-transformative-thinking.html#table-1073--strategic-and-transition-thinking-73)     /     [**Transition**](t-glossary-index.html#glossary-transition)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Investigate pathways between configurations, including sequencing, dependencies, obstacles, incentives, agency, timing, and feedback. An intervention can alter the conditions governing later choices and thereby change the space of possibility.
 
@@ -38,7 +38,7 @@ The component becomes central in institutional reform, ownership transitions, te
 
 *Analytical aid: Desired operating destination; Trace required dependencies backward; Present actions and unbridged gaps.*
 
-[**Quick reference  7.3.1**](10-7-practical-and-transformative-thinking.html#table-10-7-3-strategic-and-transition-thinking-7-3)      /      [**Review questions**](7-3-strategic-and-transition-thinking.html#7-3-1-reason-backward-from-the-destination)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  7.3.1**](10-7-practical-and-transformative-thinking.html#table-1073--strategic-and-transition-thinking-73)      /      [**Review questions**](7-3-strategic-and-transition-thinking.html#731-reason-backward-from-the-destination)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Identify what must already be operating on the first day of the new arrangement. Trace each dependency back to an action available today. An unsupported step marks a gap in reachability.
 
@@ -110,7 +110,7 @@ What must already be operating on the first day? Does every dependency trace to 
 
 *Analytical aid: Present agency and constraints; First action changes later options; Forward transition and path risks.*
 
-[**Quick reference  7.3.2**](10-7-practical-and-transformative-thinking.html#table-10-7-3-strategic-and-transition-thinking-7-3)      /      [**Review questions**](7-3-strategic-and-transition-thinking.html#7-3-2-reason-forward-from-present-agency)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  7.3.2**](10-7-practical-and-transformative-thinking.html#table-1073--strategic-and-transition-thinking-73)      /      [**Review questions**](7-3-strategic-and-transition-thinking.html#732-reason-forward-from-present-agency)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Ask what the first action changes about the next. A temporary administrator may preserve continuity while gaining an interest in delaying transfer. Specify who controls the handover and what happens if it stalls.
 

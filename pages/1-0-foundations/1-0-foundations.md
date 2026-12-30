@@ -8,23 +8,23 @@ folder: 1-0-foundations
 
 # 1.0 Foundations
 
-[**1.1 Ontological orientation**](1-1-ontological-orientation.html#1-1-ontological-orientation)	34
+[**1.1 Ontological orientation**](1-1-ontological-orientation.html#11-ontological-orientation)	34
 
-[**1.2 Epistemic fallibilism and realism**](1-2-epistemic-fallibilism-and-realism.html#1-2-epistemic-fallibilism-and-realism)	41
+[**1.2 Epistemic fallibilism and realism**](1-2-epistemic-fallibilism-and-realism.html#12-epistemic-fallibilism-and-realism)	41
 
-[**1.3 Material grounding**](1-3-material-grounding.html#1-3-material-grounding)	48
+[**1.3 Material grounding**](1-3-material-grounding.html#13-material-grounding)	48
 
-[**1.4 Pluralism and non-monism**](1-4-pluralism-and-non-monism.html#1-4-pluralism-and-non-monism)	55
+[**1.4 Pluralism and non-monism**](1-4-pluralism-and-non-monism.html#14-pluralism-and-non-monism)	55
 
-[**1.5 Normative transparency**](1-5-normative-transparency.html#1-5-normative-transparency)	62
+[**1.5 Normative transparency**](1-5-normative-transparency.html#15-normative-transparency)	62
 
-[**1.6 Technical rationality and intellectual autonomy**](1-6-technical-rationality-and-intellectual-autonomy.html#1-6-technical-rationality-and-intellectual-autonomy)	69
+[**1.6 Technical rationality and intellectual autonomy**](1-6-technical-rationality-and-intellectual-autonomy.html#16-technical-rationality-and-intellectual-autonomy)	69
 
-[**1.7 Epistemic warrant**](1-7-epistemic-warrant.html#1-7-epistemic-warrant)	76
+[**1.7 Epistemic warrant**](1-7-epistemic-warrant.html#17-epistemic-warrant)	76
 
-[**1.8 The knowing subject**](1-8-the-knowing-subject.html#1-8-the-knowing-subject)	86
+[**1.8 The knowing subject**](1-8-the-knowing-subject.html#18-the-knowing-subject)	86
 
-[**1.X Integrative exposition**](1-x-integrative-exposition.html#1-x-integrative-exposition)	96
+[**1.X Integrative exposition**](1-x-integrative-exposition.html#1x-integrative-exposition)	96
 
 Establishes the intellectual commitments that govern every other domain. These are revisable commitments, not propositions immune to critique.
 

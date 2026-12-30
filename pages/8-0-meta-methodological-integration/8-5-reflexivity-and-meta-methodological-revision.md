@@ -16,7 +16,7 @@ folder: 8-0-meta-methodological-integration
 
 **How did our own choices shape the result?**
 
-[**Quick reference   /   Table 10.8.5**](10-8-meta-methodological-integration.html#table-10-8-5-reflexivity-and-meta-methodological-revision-8-5)     /     [**Reflexivity**](r-glossary-index.html#r-glossary-index)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference   /   Table 10.8.5**](10-8-meta-methodological-integration.html#table-1085--reflexivity-and-meta-methodological-revision-85)     /     [**Reflexivity**](r-glossary-index.html#glossary-reflexivity)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Apply critical inquiry to the analyst's own assumptions, preferences, and tools, and to the architecture of CTP. Revise categories or modes of inquiry when their limitations impede understanding.
 
@@ -42,7 +42,7 @@ Those costs are not arguments against the elaboration; they are the terms on whi
 
 *Analytical aid: Consider Investigator access, framing and audience in relation to Evidence obscured or newly elicited; outcome: Reflexive limits and correction.*
 
-[**Quick reference  8.5.1**](10-8-meta-methodological-integration.html#table-10-8-5-reflexivity-and-meta-methodological-revision-8-5)      /      [**Review questions**](8-5-reflexivity-and-meta-methodological-revision.html#8-5-1-examine-the-analysts-influence)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  8.5.1**](10-8-meta-methodological-integration.html#table-1085--reflexivity-and-meta-methodological-revision-85)      /      [**Review questions**](8-5-reflexivity-and-meta-methodological-revision.html#851-examine-the-analysts-influence)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Ask how the investigator's access, vocabulary, and audience shaped the evidence. A study commissioned by management may hear little about retaliation if participants expect their testimony to reach supervisors.
 
@@ -102,7 +102,7 @@ What has my framework made difficult to see? Who could not speak safely here, an
 
 *Analytical aid: Consider CTP-assisted inquiry in relation to Credible simpler approach; outcome: Incremental contribution and burden.*
 
-[**Quick reference  8.5.2**](10-8-meta-methodological-integration.html#table-10-8-5-reflexivity-and-meta-methodological-revision-8-5)      /      [**Review questions**](8-5-reflexivity-and-meta-methodological-revision.html#8-5-2-test-the-contribution-of-ctp)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  8.5.2**](10-8-meta-methodological-integration.html#table-1085--reflexivity-and-meta-methodological-revision-85)      /      [**Review questions**](8-5-reflexivity-and-meta-methodological-revision.html#852-test-the-contribution-of-ctp)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Compare the inquiry with a simpler approach. Identify a conclusion that changed, a previously excluded group, a rival explanation, or an avoidable error. If the additional distinctions altered nothing of consequence, consider omitting them next time.
 

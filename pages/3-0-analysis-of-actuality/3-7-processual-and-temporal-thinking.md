@@ -16,7 +16,7 @@ folder: 3-0-analysis-of-actuality
 
 **Would changing the timing alter the outcome?**
 
-[**Quick reference   /   Table 10.3.7**](10-3-analysis-of-actuality.html#table-10-3-7-processual-and-temporal-thinking-3-7)     /     [**Temporal sequence**](t-glossary-index.html#t-glossary-index)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference   /   Table 10.3.7**](10-3-analysis-of-actuality.html#table-1037--processual-and-temporal-thinking-37)     /     [**Temporal sequence**](t-glossary-index.html#glossary-temporal-sequence)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Investigate becoming, operation, recurrence, and transformation rather than treating phenomena as static. That means identifying stages, rates, sequencing, delays, critical dependencies, and reproductive cycles.
 
@@ -42,7 +42,7 @@ It supports dependency and feedback analysis (3.5), because a delay inside a fee
 
 *Analytical aid: Change in condition; Visibility, lag and action; Timed consequences and uncertainty.*
 
-[**Quick reference  3.7.1**](10-3-analysis-of-actuality.html#table-10-3-7-processual-and-temporal-thinking-3-7)      /      [**Review questions**](3-7-processual-and-temporal-thinking.html#3-7-1-order-and-delay)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  3.7.1**](10-3-analysis-of-actuality.html#table-1037--processual-and-temporal-thinking-37)      /      [**Review questions**](3-7-processual-and-temporal-thinking.html#371-order-and-delay)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Reconstruct when a condition changed, when actors could observe it and when effects could reasonably appear. A training program can temporarily reduce output, for example, because experienced workers spend time teaching before new staff work independently.
 
@@ -110,7 +110,7 @@ When did the condition change, and when could each actor observe it? What must h
 
 *Analytical aid: Consider Arrivals or additions per period in relation to Completions or losses per period; outcome: Accumulating or declining stock.*
 
-[**Quick reference  3.7.2**](10-3-analysis-of-actuality.html#table-10-3-7-processual-and-temporal-thinking-3-7)      /      [**Review questions**](3-7-processual-and-temporal-thinking.html#3-7-2-recurrence-and-accumulation)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  3.7.2**](10-3-analysis-of-actuality.html#table-1037--processual-and-temporal-thinking-37)      /      [**Review questions**](3-7-processual-and-temporal-thinking.html#372-recurrence-and-accumulation)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Distinguish what arrives during a period from what remains at its end. A queue can keep growing while completions rise if arrivals rise faster, so look separately at new work, completed work and inherited obligations.
 

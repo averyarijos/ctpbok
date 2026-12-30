@@ -18,7 +18,7 @@ Review.  Identify the evidence that would defeat the critique. Then carry a chan
 
 ### Table 10.4.1 — Assumption analysis (4.1)
 
-[**4.1.1 Recover the hidden premise**](4-1-assumption-analysis.html#4-1-1-recover-the-hidden-premise)
+[**4.1.1 Recover the hidden premise**](4-1-assumption-analysis.html#411-recover-the-hidden-premise)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -27,7 +27,7 @@ Review.  Identify the evidence that would defeat the critique. Then carry a chan
 | **Process** | State the conclusion in one sentence. Imagine the reasons true and the conclusion false, and describe that case concretely. Name the extra premise that would exclude it. Classify the premise as necessary, simplifying, empirical, or normative, and rank assumptions by how much weight each carries. |
 | **Output** | The recovered implicit premise stated as a checkable claim, the counterexample that exposes it, and a ranking of which assumptions are load-bearing; complete when the premise, not the conclusion, can be investigated directly. |
 
-[**4.1.2 Vary the premise**](4-1-assumption-analysis.html#4-1-2-vary-the-premise)
+[**4.1.2 Vary the premise**](4-1-assumption-analysis.html#412-vary-the-premise)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -38,7 +38,7 @@ Review.  Identify the evidence that would defeat the critique. Then carry a chan
 
 ### Table 10.4.2 — Constitutive and parametric critique (4.2)
 
-[**4.2.1 Identify the defining relation**](4-2-constitutive-and-parametric-critique.html#4-2-1-identify-the-defining-relation)
+[**4.2.1 Identify the defining relation**](4-2-constitutive-and-parametric-critique.html#421-identify-the-defining-relation)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -47,7 +47,7 @@ Review.  Identify the evidence that would defeat the critique. Then carry a chan
 | **Process** | Name the object whose identity is at stake. List its candidate defining relations. Change adjustable conditions and ask whether it remains the same kind of thing. Then remove or transfer a defining right and ask again. Record where informed participants disagree about identity. |
 | **Output** | A defended distinction between parameter change and structural change for this arrangement, naming the defining relation and the disagreement, if any, about what the arrangement essentially is. Relative classification and conditions for reconstitution. |
 
-[**4.2.2 Test for thresholds**](4-2-constitutive-and-parametric-critique.html#4-2-2-test-for-thresholds)
+[**4.2.2 Test for thresholds**](4-2-constitutive-and-parametric-critique.html#422-test-for-thresholds)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -58,7 +58,7 @@ Review.  Identify the evidence that would defeat the critique. Then carry a chan
 
 ### Table 10.4.3 — Contradiction, constraint, and failure analysis (4.3)
 
-[**4.3.1 Diagnose the tension**](4-3-contradiction-constraint-and-failure-analysis.html#4-3-1-diagnose-the-tension)
+[**4.3.1 Diagnose the tension**](4-3-contradiction-constraint-and-failure-analysis.html#431-diagnose-the-tension)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -67,7 +67,7 @@ Review.  Identify the evidence that would defeat the critique. Then carry a chan
 | **Process** | Write both requirements and the conditions of conflict. Attempt a concrete arrangement satisfying both. Relax each limit separately — people, time, sequence, standard — and see which relaxation dissolves the conflict. Classify what remains: logical contradiction, practical incompatibility, competing objectives, or capacity shortage. |
 | **Output** | The specific conflict, the conditions under which it persists, and its correct classification; complete when a reader can tell whether redesign, resources, or a value choice is what the tension actually requires. |
 
-[**4.3.2 Identify a self-undermining tendency**](4-3-contradiction-constraint-and-failure-analysis.html#4-3-2-identify-a-self-undermining-tendency)
+[**4.3.2 Identify a self-undermining tendency**](4-3-contradiction-constraint-and-failure-analysis.html#432-identify-a-self-undermining-tendency)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -78,7 +78,7 @@ Review.  Identify the evidence that would defeat the critique. Then carry a chan
 
 ### Table 10.4.4 — Power and dependency critique (4.4)
 
-[**4.4.1 Locate leverage**](4-4-power-and-dependency-critique.html#4-4-1-locate-leverage)
+[**4.4.1 Locate leverage**](4-4-power-and-dependency-critique.html#441-locate-leverage)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -87,7 +87,7 @@ Review.  Identify the evidence that would defeat the critique. Then carry a chan
 | **Process** | Map who depends on whom, for what capability, and under what conditions. For each side, price exit: money, time, lost capability, and risk during transition. Compare ability to withstand a broken agreement, not just present mutual dependence. Check collective options that change individual fallback positions. |
 | **Output** | An asymmetry-of-leverage account naming each side's credible alternatives and refusal costs, with uncertainty marked where fallback options are assumed rather than tested. |
 
-[**4.4.2 Trace the exercise of power**](4-4-power-and-dependency-critique.html#4-4-2-trace-the-exercise-of-power)
+[**4.4.2 Trace the exercise of power**](4-4-power-and-dependency-critique.html#442-trace-the-exercise-of-power)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -98,7 +98,7 @@ Review.  Identify the evidence that would defeat the critique. Then carry a chan
 
 ### Table 10.4.5 — Ideological and normative critique (4.5)
 
-[**4.5.1 Reconstruct the standpoint**](4-5-ideological-and-normative-critique.html#4-5-1-reconstruct-the-standpoint)
+[**4.5.1 Reconstruct the standpoint**](4-5-ideological-and-normative-critique.html#451-reconstruct-the-standpoint)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -107,7 +107,7 @@ Review.  Identify the evidence that would defeat the critique. Then carry a chan
 | **Process** | Reconstruct the problem as the standpoint sees it: the injury, the standard making it an injury, and what appears necessary within the account. Compare its universal language with whose experience it represents. Identify what it foregrounds, neglects, and naturalizes. Steelman before evaluating. |
 | **Output** | The reconstructed standpoint in a form its holders could recognize, its valid insight preserved, and the omitted interests and naturalized arrangements named for separate examination. |
 
-[**4.5.2 Technical underdetermination**](4-5-ideological-and-normative-critique.html#4-5-2-technical-underdetermination)
+[**4.5.2 Technical underdetermination**](4-5-ideological-and-normative-critique.html#452-technical-underdetermination)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -118,7 +118,7 @@ Review.  Identify the evidence that would defeat the critique. Then carry a chan
 
 ### Table 10.4.6 — Epistemological critique and adversarial testing (4.6)
 
-[**4.6.1 Seek the hardest case**](4-6-epistemological-critique-and-adversarial-testing.html#4-6-1-seek-the-hardest-case)
+[**4.6.1 Seek the hardest case**](4-6-epistemological-critique-and-adversarial-testing.html#461-seek-the-hardest-case)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -127,7 +127,7 @@ Review.  Identify the evidence that would defeat the critique. Then carry a chan
 | **Process** | State where the account should succeed most clearly. Choose such a case and examine it for failure. Formulate the strongest objection the case supports. Decide whether it refutes the account, restricts its scope justifiably, or remains an unresolved anomaly requiring more evidence. |
 | **Output** | A refutation, a justified scope restriction, or an unresolved anomaly — each with the evidence that produced it; a scope restriction adopted only to escape the case is flagged as such. |
 
-[**4.6.2 Apply symmetry**](4-6-epistemological-critique-and-adversarial-testing.html#4-6-2-apply-symmetry)
+[**4.6.2 Apply symmetry**](4-6-epistemological-critique-and-adversarial-testing.html#462-apply-symmetry)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -138,7 +138,7 @@ Review.  Identify the evidence that would defeat the critique. Then carry a chan
 
 ### Table 10.4.7 — Formation and revision of objectives (4.7)
 
-[**4.7.1 Trace the history of the end**](4-7-formation-and-revision-of-objectives.html#4-7-1-trace-the-history-of-the-end)
+[**4.7.1 Trace the history of the end**](4-7-formation-and-revision-of-objectives.html#471-trace-the-history-of-the-end)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -147,7 +147,7 @@ Review.  Identify the evidence that would defeat the critique. Then carry a chan
 | **Process** | Follow the target backward through decisions and documents. Record which alternatives were visible at each point and why they vanished. Distinguish personal aims from the institution's rule for aggregating them. Note how incentives taught people which choices to make. |
 | **Output** | A history of the objective naming whose needs and interests it represents, which alternatives were foreclosed, and where its authority comes from — endorsement, habit, or constraint. |
 
-[**4.7.2 Vary the choice conditions**](4-7-formation-and-revision-of-objectives.html#4-7-2-vary-the-choice-conditions)
+[**4.7.2 Vary the choice conditions**](4-7-formation-and-revision-of-objectives.html#472-vary-the-choice-conditions)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -156,7 +156,7 @@ Review.  Identify the evidence that would defeat the critique. Then carry a chan
 | **Process** | Identify what made some options costly, invisible, or incredible. Compare choices before and after an option becomes accessible, a penalty lifts, or people gain experience with an alternative. Check whether information or penalties also changed. Separate changed beliefs about means from revision of the end. |
 | **Output** | Evidence about how far observed choices were constrained, what people choose under freer conditions, and the ambiguity that remains between changed means, changed ends, and accommodation. |
 
-[**4.7.3 Return the objective to those affected**](4-7-formation-and-revision-of-objectives.html#4-7-3-return-the-objective-to-those-affected)
+[**4.7.3 Return the objective to those affected**](4-7-formation-and-revision-of-objectives.html#473-return-the-objective-to-those-affected)
 
 | **Element** | **Guidance** |
 | --- | --- |

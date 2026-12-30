@@ -16,7 +16,7 @@ folder: 1-0-foundations
 
 **What evidence could change the finding?**
 
-[**Quick reference   /   Table 10.1.2**](10-1-foundations.html#table-10-1-2-epistemic-fallibilism-and-realism-1-2)     /     [**Fallibilism**](f-glossary-index.html#f-glossary-index)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference   /   Table 10.1.2**](10-1-foundations.html#table-1012--epistemic-fallibilism-and-realism-12)     /     [**Fallibilism**](f-glossary-index.html#glossary-fallibilism)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Treat knowledge as corrigible while acknowledging that claims confront a reality that cannot be altered merely by believing differently. A judgment can therefore be adequately justified without being infallible. Likewise, different representations may disclose complementary dimensions of a phenomenon without being equally valid.
 
@@ -42,7 +42,7 @@ Its place in Domain 1 is alongside 1.1: that component disciplines what the obje
 
 *Analytical aid: Consider Observation confidence in relation to Explanation confidence; outcome: Separate warranted confidence levels.*
 
-[**Quick reference  1.2.1**](10-1-foundations.html#table-10-1-2-epistemic-fallibilism-and-realism-1-2)      /      [**Review questions**](1-2-epistemic-fallibilism-and-realism.html#1-2-1-degrees-of-warrant)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  1.2.1**](10-1-foundations.html#table-1012--epistemic-fallibilism-and-realism-12)      /      [**Review questions**](1-2-epistemic-fallibilism-and-realism.html#121-degrees-of-warrant)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Separate confidence in the observation from confidence in its explanation. A reliable record of missed deadlines, for example, can support a firm conclusion about timing while leaving the cause of the delay unresolved.
 
@@ -106,7 +106,7 @@ Which part is observation, which explanation? What trace supports each, and how 
 
 *Analytical aid: Current claim and support; Contrary finding and affected premise; Specific revision or reopening condition.*
 
-[**Quick reference  1.2.2**](10-1-foundations.html#table-10-1-2-epistemic-fallibilism-and-realism-1-2)      /      [**Review questions**](1-2-epistemic-fallibilism-and-realism.html#1-2-2-revision-conditions)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  1.2.2**](10-1-foundations.html#table-1012--epistemic-fallibilism-and-realism-12)      /      [**Review questions**](1-2-epistemic-fallibilism-and-realism.html#122-revision-conditions)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Name a finding that would lower confidence, and say which part of the claim it would affect. If delayed projects received their inputs on time, for instance, reconsider the supply explanation while retaining the finding about lateness itself.
 

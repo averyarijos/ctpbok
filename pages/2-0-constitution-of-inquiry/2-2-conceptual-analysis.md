@@ -16,7 +16,7 @@ folder: 2-0-constitution-of-inquiry
 
 **Would two readers classify the same case alike?**
 
-[**Quick reference   /   Table 10.2.2**](10-2-constitution-of-inquiry.html#table-10-2-2-conceptual-analysis-2-2)     /     [**Conceptual analysis**](c-glossary-index.html#c-glossary-index)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference   /   Table 10.2.2**](10-2-constitution-of-inquiry.html#table-1022--conceptual-analysis-22)     /     [**Conceptual analysis**](c-glossary-index.html#glossary-conceptual-analysis)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Clarify distinctions and definitions so that their application reveals rather than obscures the phenomenon. Investigate ambiguity, scope, criteria of membership, and entailments, without assuming that every concept must have a rigid definition.
 
@@ -48,7 +48,7 @@ It especially supports the examination of categories and assumptions in 4.2 and 
 
 *Analytical aid: Consider Clear instances and exclusions in relation to Ambiguous near-neighbor; outcome: Explicit category boundary.*
 
-[**Quick reference  2.2.1**](10-2-constitution-of-inquiry.html#table-10-2-2-conceptual-analysis-2-2)      /      [**Review questions**](2-2-conceptual-analysis.html#2-2-1-boundary-cases)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  2.2.1**](10-2-constitution-of-inquiry.html#table-1022--conceptual-analysis-22)      /      [**Review questions**](2-2-conceptual-analysis.html#221-boundary-cases)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Test a concept on a clear instance, a clear exclusion, and a difficult case. A cooperative whose members elect a board but cannot amend the budget, for example, tests whether election alone satisfies the proposed meaning of control.
 
@@ -114,7 +114,7 @@ What are the clear instance, clear exclusion, and difficult case? Which property
 
 *Analytical aid: Consider Argument under definition A in relation to Argument under definition B; outcome: Substantive effect of definitional choice.*
 
-[**Quick reference  2.2.2**](10-2-constitution-of-inquiry.html#table-10-2-2-conceptual-analysis-2-2)      /      [**Review questions**](2-2-conceptual-analysis.html#2-2-2-consequences-of-definition)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  2.2.2**](10-2-constitution-of-inquiry.html#table-1022--conceptual-analysis-22)      /      [**Review questions**](2-2-conceptual-analysis.html#222-consequences-of-definition)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Repeat the argument with a defensible rival definition. If the conclusion reverses, identify the substantive dispute hidden in the terminology and explain which definition suits the inquiry.
 

@@ -18,7 +18,7 @@ folder: 10-0-tools-and-techniques-for-thinking-and-analysis
 
 ### Table 10.5.1 — Possibilistic thinking (5.1)
 
-[**5.1.1 Generate alternatives by separation**](5-1-possibilistic-thinking.html#5-1-1-generate-alternatives-by-separation)
+[**5.1.1 Generate alternatives by separation**](5-1-possibilistic-thinking.html#511-generate-alternatives-by-separation)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -27,7 +27,7 @@ folder: 10-0-tools-and-techniques-for-thinking-and-analysis
 | **Process** | Separate ownership, financing, operation, allocation, and maintenance. Reassign one function at a time while holding the others constant, then recombine. For each candidate arrangement, name the obligation each actor accepts and the new interfaces the separation creates. |
 | **Output** | Distinct arrangements differing in mechanism or authority, each with obligations and interfaces named; see the full entry at 5.1.1 for quality tests. |
 
-[**5.1.2 Change the conditions of choice**](5-1-possibilistic-thinking.html#5-1-2-change-the-conditions-of-choice)
+[**5.1.2 Change the conditions of choice**](5-1-possibilistic-thinking.html#512-change-the-conditions-of-choice)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -38,7 +38,7 @@ folder: 10-0-tools-and-techniques-for-thinking-and-analysis
 
 ### Table 10.5.2 — Counterfactual thinking (5.2)
 
-[**5.2.1 Construct a credible alternative history**](5-2-counterfactual-thinking.html#5-2-1-construct-a-credible-alternative-history)
+[**5.2.1 Construct a credible alternative history**](5-2-counterfactual-thinking.html#521-construct-a-credible-alternative-history)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -47,7 +47,7 @@ folder: 10-0-tools-and-techniques-for-thinking-and-analysis
 | **Process** | Fix the point of departure and change one condition. Propagate consequences through subsequent decisions, letting behavior, error detection, and workload vary rather than holding them constant. Mark each link as documented, inferred, or speculative. |
 | **Output** | An alternative trajectory with explicit dependencies and marked speculative links, not a prediction; see the full entry at 5.2.1 for quality tests. |
 
-[**5.2.2 Check the comparison**](5-2-counterfactual-thinking.html#5-2-2-check-the-comparison)
+[**5.2.2 Check the comparison**](5-2-counterfactual-thinking.html#522-check-the-comparison)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -58,7 +58,7 @@ folder: 10-0-tools-and-techniques-for-thinking-and-analysis
 
 ### Table 10.5.3 — Parametric and configurational thinking (5.3)
 
-[**5.3.1 Vary a dimension**](5-3-parametric-and-configurational-thinking.html#5-3-1-vary-a-dimension)
+[**5.3.1 Vary a dimension**](5-3-parametric-and-configurational-thinking.html#531-vary-a-dimension)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -67,7 +67,7 @@ folder: 10-0-tools-and-techniques-for-thinking-and-analysis
 | **Process** | Vary one dimension at a time across its range. Record where performance changes direction, where constraints begin to bind, and where a change of degree becomes a change of kind. Examine each change independently before combining. |
 | **Output** | A response pattern with thresholds and a promising range identified for each dimension; see the full entry at 5.3.1 for quality tests. Local variants and cross-level impacts. |
 
-[**5.3.2 Test combinations**](5-3-parametric-and-configurational-thinking.html#5-3-2-test-combinations)
+[**5.3.2 Test combinations**](5-3-parametric-and-configurational-thinking.html#532-test-combinations)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -78,7 +78,7 @@ folder: 10-0-tools-and-techniques-for-thinking-and-analysis
 
 ### Table 10.5.4 — Functional equivalence and substitution (5.4)
 
-[**5.4.1 Specify the performance requirement**](5-4-functional-equivalence-and-substitution.html#5-4-1-specify-the-performance-requirement)
+[**5.4.1 Specify the performance requirement**](5-4-functional-equivalence-and-substitution.html#541-specify-the-performance-requirement)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -87,7 +87,7 @@ folder: 10-0-tools-and-techniques-for-thinking-and-analysis
 | **Process** | State the operation, users, conditions, and failure tolerance. Test the specification against routine, urgent, and excluded-user cases. Remove requirements that merely describe the incumbent mechanism rather than the function it performs. |
 | **Output** | Criteria for judging substitutes, stated independently of the current mechanism and tested against exceptional cases; see the full entry at 5.4.1 for quality tests. |
 
-[**5.4.2 Identify residual differences**](5-4-functional-equivalence-and-substitution.html#5-4-2-identify-residual-differences)
+[**5.4.2 Identify residual differences**](5-4-functional-equivalence-and-substitution.html#542-identify-residual-differences)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -98,7 +98,7 @@ folder: 10-0-tools-and-techniques-for-thinking-and-analysis
 
 ### Table 10.5.5 — Architectural and design thinking (5.5)
 
-[**5.5.1 Design the handoff**](5-5-architectural-and-design-thinking.html#5-5-1-design-the-handoff)
+[**5.5.1 Design the handoff**](5-5-architectural-and-design-thinking.html#551-design-the-handoff)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -107,7 +107,7 @@ folder: 10-0-tools-and-techniques-for-thinking-and-analysis
 | **Process** | At each boundary specify what passes, who verifies it, who can reject it, and who absorbs error. Check that the receiver gets the records and authority needed to maintain, repair, or contest what was handed over. |
 | **Output** | A handoff agreement with accountable roles, verification, and error absorption assigned; see the full entry at 5.5.1 for quality tests. Alternative coordination and autonomy arrangements. |
 
-[**5.5.2 Walk through an exception**](5-5-architectural-and-design-thinking.html#5-5-2-walk-through-an-exception)
+[**5.5.2 Walk through an exception**](5-5-architectural-and-design-thinking.html#552-walk-through-an-exception)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -118,7 +118,7 @@ folder: 10-0-tools-and-techniques-for-thinking-and-analysis
 
 ### Table 10.5.6 — Modal differentiation and possibility frontier (5.6)
 
-[**5.6.1 Classify the obstacle**](5-6-modal-differentiation-and-possibility-frontier.html#5-6-1-classify-the-obstacle)
+[**5.6.1 Classify the obstacle**](5-6-modal-differentiation-and-possibility-frontier.html#561-classify-the-obstacle)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -127,7 +127,7 @@ folder: 10-0-tools-and-techniques-for-thinking-and-analysis
 | **Process** | Test for logical conflict, physical limit, technical gap, missing resources, institutional bar, absent transition path, and political opposition separately. Identify the exact gap at the binding level and the evidence needed to close it. |
 | **Output** | The type of barrier with reasons, its level, and conditions for removal; see the full entry at 5.6.1 for quality tests. |
 
-[**5.6.2 Interrogate the frontier**](5-6-modal-differentiation-and-possibility-frontier.html#5-6-2-interrogate-the-frontier)
+[**5.6.2 Interrogate the frontier**](5-6-modal-differentiation-and-possibility-frontier.html#562-interrogate-the-frontier)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -138,7 +138,7 @@ folder: 10-0-tools-and-techniques-for-thinking-and-analysis
 
 ### Table 10.5.7 — Discovery and intellectual creativity (5.7)
 
-[**5.7.1 Work from surprise**](5-7-discovery-and-intellectual-creativity.html#5-7-1-work-from-surprise)
+[**5.7.1 Work from surprise**](5-7-discovery-and-intellectual-creativity.html#571-work-from-surprise)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -147,7 +147,7 @@ folder: 10-0-tools-and-techniques-for-thinking-and-analysis
 | **Process** | Specify what was expected and where reality departed. Generate one explanation within the prevailing frame and one that changes the unit, relation, or purpose the frame assumes. Derive a prediction on which they differ. |
 | **Output** | New hypotheses with a distinguishing observation named; a hypothesis earns inquiry, not belief — see the full entry at 5.7.1. |
 
-[**5.7.2 Transfer by analogy**](5-7-discovery-and-intellectual-creativity.html#5-7-2-transfer-by-analogy)
+[**5.7.2 Transfer by analogy**](5-7-discovery-and-intellectual-creativity.html#572-transfer-by-analogy)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -156,7 +156,7 @@ folder: 10-0-tools-and-techniques-for-thinking-and-analysis
 | **Process** | Map roles, dependencies, and failure conditions between settings, relation by relation. Find where the analogy breaks and why. Recombine one transferable mechanism with a local capability and examine the new interface the recombination creates. |
 | **Output** | A transferable idea with its specific limit and new interface identified; see the full entry at 5.7.2 for quality tests. |
 
-[**5.7.3 Create a dimension of choice**](5-7-discovery-and-intellectual-creativity.html#5-7-3-create-a-dimension-of-choice)
+[**5.7.3 Create a dimension of choice**](5-7-discovery-and-intellectual-creativity.html#573-create-a-dimension-of-choice)
 
 | **Element** | **Guidance** |
 | --- | --- |

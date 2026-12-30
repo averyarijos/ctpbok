@@ -16,7 +16,7 @@ folder: 6-0-evaluation-and-intellectual-judgment
 
 **Are the alternatives being judged on the same basis?**
 
-[**Quick reference   /   Table 10.6.2**](10-6-evaluation-and-intellectual-judgment.html#table-10-6-2-comparative-and-contextual-judgment-6-2)     /     [**Comparability**](c-glossary-index.html#c-glossary-index)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference   /   Table 10.6.2**](10-6-evaluation-and-intellectual-judgment.html#table-1062--comparative-and-contextual-judgment-62)     /     [**Comparability**](c-glossary-index.html#glossary-comparability)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Evaluate competing explanations or arrangements against a meaningful shared basis, while retaining the contextual differences that remain relevant. Compare both benefits and limitations, together with the conditions under which each appears.
 
@@ -44,7 +44,7 @@ Within Domain 6, this component consumes the traced, independence-checked eviden
 
 *Analytical aid: Consider Alternative A under stated conditions in relation to Alternative B under matched conditions; outcome: Fair comparator and qualified differences.*
 
-[**Quick reference  6.2.1**](10-6-evaluation-and-intellectual-judgment.html#table-10-6-2-comparative-and-contextual-judgment-6-2)      /      [**Review questions**](6-2-comparative-and-contextual-judgment.html#6-2-1-establish-a-fair-baseline)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  6.2.1**](10-6-evaluation-and-intellectual-judgment.html#table-1062--comparative-and-contextual-judgment-62)      /      [**Review questions**](6-2-comparative-and-contextual-judgment.html#621-establish-a-fair-baseline)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Compare alternatives at similar levels of maturity and under explicit resource assumptions, so that neither side is granted advantages the other is denied. Include a credible improvement to the incumbent arrangement, so that basic repairs receive the same consideration as redesign.
 
@@ -112,7 +112,7 @@ Are the cases genuinely comparable? Is an actual arrangement being compared with
 
 *Analytical aid: Consider Origin context and mechanism in relation to Target context and enabling conditions; outcome: Transfer limits and adaptation.*
 
-[**Quick reference  6.2.2**](10-6-evaluation-and-intellectual-judgment.html#table-10-6-2-comparative-and-contextual-judgment-6-2)      /      [**Review questions**](6-2-comparative-and-contextual-judgment.html#6-2-2-assess-transferability)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  6.2.2**](10-6-evaluation-and-intellectual-judgment.html#table-1062--comparative-and-contextual-judgment-62)      /      [**Review questions**](6-2-comparative-and-contextual-judgment.html#622-assess-transferability)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Identify what must travel with a successful practice if it is to work elsewhere. A local team may reproduce another team's meeting format without inheriting its authority to settle disputes, so explain why the mechanism should survive the move.
 

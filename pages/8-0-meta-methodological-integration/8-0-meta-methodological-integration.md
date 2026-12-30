@@ -8,25 +8,25 @@ folder: 8-0-meta-methodological-integration
 
 # 8.0 Meta-methodological integration
 
-[**8.1 Selection of intellectual operations**](8-1-selection-of-intellectual-operations.html#8-1-selection-of-intellectual-operations)	481
+[**8.1 Selection of intellectual operations**](8-1-selection-of-intellectual-operations.html#81-selection-of-intellectual-operations)	481
 
-[**8.2 Integration across levels and perspectives**](8-2-integration-across-levels-and-perspectives.html#8-2-integration-across-levels-and-perspectives)	489
+[**8.2 Integration across levels and perspectives**](8-2-integration-across-levels-and-perspectives.html#82-integration-across-levels-and-perspectives)	489
 
-[**8.3 Resolution of methodological conflict**](8-3-resolution-of-methodological-conflict.html#8-3-resolution-of-methodological-conflict)	496
+[**8.3 Resolution of methodological conflict**](8-3-resolution-of-methodological-conflict.html#83-resolution-of-methodological-conflict)	496
 
-[**8.4 Synthesis and provisional closure**](8-4-synthesis-and-provisional-closure.html#8-4-synthesis-and-provisional-closure)	503
+[**8.4 Synthesis and provisional closure**](8-4-synthesis-and-provisional-closure.html#84-synthesis-and-provisional-closure)	503
 
-[**8.5 Reflexivity and meta-methodological revision**](8-5-reflexivity-and-meta-methodological-revision.html#8-5-reflexivity-and-meta-methodological-revision)	510
+[**8.5 Reflexivity and meta-methodological revision**](8-5-reflexivity-and-meta-methodological-revision.html#85-reflexivity-and-meta-methodological-revision)	510
 
-[**8.6 Intersubjective and collective inquiry**](8-6-intersubjective-and-collective-inquiry.html#8-6-intersubjective-and-collective-inquiry)	517
+[**8.6 Intersubjective and collective inquiry**](8-6-intersubjective-and-collective-inquiry.html#86-intersubjective-and-collective-inquiry)	517
 
-[**8.7 Methodological interoperability**](8-7-methodological-interoperability.html#8-7-methodological-interoperability)	527
+[**8.7 Methodological interoperability**](8-7-methodological-interoperability.html#87-methodological-interoperability)	527
 
-[**8.8 Methodological economy and closure**](8-8-methodological-economy-and-closure.html#8-8-methodological-economy-and-closure)	536
+[**8.8 Methodological economy and closure**](8-8-methodological-economy-and-closure.html#88-methodological-economy-and-closure)	536
 
-[**8.9 Methodological validation**](8-9-methodological-validation.html#8-9-methodological-validation)	545
+[**8.9 Methodological validation**](8-9-methodological-validation.html#89-methodological-validation)	545
 
-[**8.X Integrative exposition**](8-x-integrative-exposition.html#8-x-integrative-exposition)	555
+[**8.X Integrative exposition**](8-x-integrative-exposition.html#8x-integrative-exposition)	555
 
 Meta-methodological integration governs how the other domains are selected, combined, evaluated, and revised — which operations an inquiry needs, how their findings connect, when it may stop, and whether its methods improve judgment. It turns the body of knowledge from a catalogue into a discipline of judgment.
 

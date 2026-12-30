@@ -16,7 +16,7 @@ folder: 4-0-critical-interrogation
 
 **Who can withhold a resource or refuse a proposed change?**
 
-[**Quick reference   /   Table 10.4.4**](10-4-critical-interrogation.html#table-10-4-4-power-and-dependency-critique-4-4)     /     [**Power**](p-glossary-index.html#p-glossary-index)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference   /   Table 10.4.4**](10-4-critical-interrogation.html#table-1044--power-and-dependency-critique-44)     /     [**Power**](p-glossary-index.html#glossary-power)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Examine differential capacity to determine outcomes or the conditions of other agents' action. Attend to material control, decision authority, information asymmetries, dependence, alternatives, and exit.
 
@@ -42,7 +42,7 @@ It becomes central in bargaining, employment, supply relationships, gatekeeping,
 
 *Analytical aid: Consider Actor A's refusal cost and alternatives in relation to Actor B's refusal cost and alternatives; outcome: Asymmetry of leverage.*
 
-[**Quick reference  4.4.1**](10-4-critical-interrogation.html#table-10-4-4-power-and-dependency-critique-4-4)      /      [**Review questions**](4-4-power-and-dependency-critique.html#4-4-1-locate-leverage)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  4.4.1**](10-4-critical-interrogation.html#table-1044--power-and-dependency-critique-44)      /      [**Review questions**](4-4-power-and-dependency-critique.html#441-locate-leverage)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Compare the cost and timing of refusal on each side. A buyer with several suppliers and a supplier with one buyer depend on each other today, but their ability to withstand a broken agreement tomorrow may differ substantially.
 
@@ -102,7 +102,7 @@ Who depends on whom, for what, and how critically? What would refusal cost each 
 
 *Analytical aid: Consider Capacity to exercise leverage in relation to Evidence of sanctions or excluded options; outcome: Bounded finding about exercised power.*
 
-[**Quick reference  4.4.2**](10-4-critical-interrogation.html#table-10-4-4-power-and-dependency-critique-4-4)      /      [**Review questions**](4-4-power-and-dependency-critique.html#4-4-2-trace-the-exercise-of-power)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  4.4.2**](10-4-critical-interrogation.html#table-1044--power-and-dependency-critique-44)      /      [**Review questions**](4-4-power-and-dependency-critique.html#442-trace-the-exercise-of-power)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Distinguish possession of leverage from evidence of its use. Review withdrawn proposals, anticipated sanctions, and the issues excluded from discussion. A unanimous vote may reflect agreement, or it may reflect the prior removal of contested options.
 

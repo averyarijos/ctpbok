@@ -16,7 +16,7 @@ folder: 6-0-evaluation-and-intellectual-judgment
 
 **Who gains, who loses and who carries the risk?**
 
-[**Quick reference   /   Table 10.6.7**](10-6-evaluation-and-intellectual-judgment.html#table-10-6-7-distributional-and-consequence-analysis-6-7)     /     [**Distributional analysis**](d-glossary-index.html#d-glossary-index)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference   /   Table 10.6.7**](10-6-evaluation-and-intellectual-judgment.html#table-1067--distributional-and-consequence-analysis-67)     /     [**Distributional analysis**](d-glossary-index.html#glossary-distributional-analysis)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Examine how benefits, burdens, risks, opportunities, and authority are distributed among agents, and also across boundaries and temporal horizons. Include both intended and unintended effects, and investigate who can challenge the decisions that produce them.
 
@@ -44,7 +44,7 @@ The component becomes central whenever justification is stated in totals — sav
 
 *Analytical aid: Initial cost or benefit; Transmission through relationships; Ultimate incidence by group and time.*
 
-[**Quick reference  6.7.1**](10-6-evaluation-and-intellectual-judgment.html#table-10-6-7-distributional-and-consequence-analysis-6-7)      /      [**Review questions**](6-7-distributional-and-consequence-analysis.html#6-7-1-follow-incidence)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  6.7.1**](10-6-evaluation-and-intellectual-judgment.html#table-1067--distributional-and-consequence-analysis-67)      /      [**Review questions**](6-7-distributional-and-consequence-analysis.html#671-follow-incidence)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Trace cost beyond the party that first pays it. A service can reduce its payroll, for example, by moving administrative work into households. The task is then to identify who supplies the additional time and whose access deteriorates as a result.
 
@@ -118,7 +118,7 @@ Who benefits, who pays, and when? Are costs displaced outside the boundary? Whos
 
 *Analytical aid: Consider Exposure and severity in relation to Ability to detect, contest and recover; outcome: Risk with remedy assessment.*
 
-[**Quick reference  6.7.2**](10-6-evaluation-and-intellectual-judgment.html#table-10-6-7-distributional-and-consequence-analysis-6-7)      /      [**Review questions**](6-7-distributional-and-consequence-analysis.html#6-7-2-examine-exposure-and-remedy)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  6.7.2**](10-6-evaluation-and-intellectual-judgment.html#table-1067--distributional-and-consequence-analysis-67)      /      [**Review questions**](6-7-distributional-and-consequence-analysis.html#672-examine-exposure-and-remedy)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Distinguish ordinary burdens from the risk of a severe loss. For each exposed group, ask whether it can detect the harm, contest the decision, obtain correction, and recover what was lost.
 

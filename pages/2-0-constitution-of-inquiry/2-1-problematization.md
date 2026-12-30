@@ -16,7 +16,7 @@ folder: 2-0-constitution-of-inquiry
 
 **Has the question already assumed a remedy?**
 
-[**Quick reference   /   Table 10.2.1**](10-2-constitution-of-inquiry.html#table-10-2-1-problematization-2-1)     /     [**Problematization**](p-glossary-index.html#p-glossary-index)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference   /   Table 10.2.1**](10-2-constitution-of-inquiry.html#table-1021--problematization-21)     /     [**Problematization**](p-glossary-index.html#glossary-problematization)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Transform an initially presented concern into a sufficiently precise question. In doing so, recognize that a problem definition can already contain a preferred solution, misidentify a symptom as a cause, or privilege one agent's objective over another's.
 
@@ -46,7 +46,7 @@ It is the opening move of Domain 2, Constitution of inquiry, and it feeds everyt
 
 *Analytical aid: Proposed solution; Recover condition, baseline and affected parties; Problem discrepancy without presumed remedy.*
 
-[**Quick reference  2.1.1**](10-2-constitution-of-inquiry.html#table-10-2-1-problematization-2-1)      /      [**Review questions**](2-1-problematization.html#2-1-1-recover-the-discrepancy)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  2.1.1**](10-2-constitution-of-inquiry.html#table-1021--problematization-21)      /      [**Review questions**](2-1-problematization.html#211-recover-the-discrepancy)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Replace a proposed remedy with the condition that prompted it, so that 'We need a new platform' becomes 'Requests wait between intake and assignment.' Then establish who waits, for how long, and against what expectation.
 
@@ -114,7 +114,7 @@ What condition prompted this remedy? Who experiences it, how often, against whos
 
 *Analytical aid: Consider Formulation from one standpoint in relation to Formulation from another standpoint; outcome: Common issue and contested framing.*
 
-[**Quick reference  2.1.2**](10-2-constitution-of-inquiry.html#table-10-2-1-problematization-2-1)      /      [**Review questions**](2-1-problematization.html#2-1-2-competing-formulations)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  2.1.2**](10-2-constitution-of-inquiry.html#table-1021--problematization-21)      /      [**Review questions**](2-1-problematization.html#212-competing-formulations)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  State the concern from at least two affected positions when interests diverge: a supervisor, for example, sees idle time while a worker sees necessary preparation. Then identify the observation that would reveal how the time is actually used.
 

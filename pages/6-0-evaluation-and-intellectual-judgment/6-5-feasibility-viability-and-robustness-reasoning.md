@@ -16,7 +16,7 @@ folder: 6-0-evaluation-and-intellectual-judgment
 
 **Do we have the resources and authority to deliver this now?**
 
-[**Quick reference   /   Table 10.6.5**](10-6-evaluation-and-intellectual-judgment.html#table-10-6-5-feasibility-viability-and-robustness-reasoning-6-5)     /     [**Feasibility**](f-glossary-index.html#f-glossary-index)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference   /   Table 10.6.5**](10-6-evaluation-and-intellectual-judgment.html#table-1065--feasibility-viability-and-robustness-reasoning-65)     /     [**Feasibility**](f-glossary-index.html#glossary-feasibility)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Evaluate whether a configuration can operate under given conditions, reproduce over time, respond to disruptions, and sustain required capacities. Distinguish a one-time realization from continued operation.
 
@@ -38,7 +38,7 @@ It becomes central whenever something is meant to persist: a service, cooperativ
 
 *Analytical aid: Consider Startup resources in relation to Recurring resources and renewal; outcome: Launch feasibility vs enduring viability.*
 
-[**Quick reference  6.5.1**](10-6-evaluation-and-intellectual-judgment.html#table-10-6-5-feasibility-viability-and-robustness-reasoning-6-5)      /      [**Review questions**](6-5-feasibility-viability-and-robustness-reasoning.html#6-5-1-distinguish-launch-from-continuity)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  6.5.1**](10-6-evaluation-and-intellectual-judgment.html#table-1065--feasibility-viability-and-robustness-reasoning-65)      /      [**Review questions**](6-5-feasibility-viability-and-robustness-reasoning.html#651-distinguish-launch-from-continuity)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Separate startup resources from recurring commitments, because they are financed and sustained differently. A grant may cover equipment and initial training, but continued operation depends on replacement, staff retention, supervision, and the ability to finance these after the grant ends.
 
@@ -108,7 +108,7 @@ What expires, and when? What repeats, and what flow covers it? What wears out, w
 
 *Analytical aid: Arrangement under disruption; Degradation, response and recovery; Robustness and borne burdens.*
 
-[**Quick reference  6.5.2**](10-6-evaluation-and-intellectual-judgment.html#table-10-6-5-feasibility-viability-and-robustness-reasoning-6-5)      /      [**Review questions**](6-5-feasibility-viability-and-robustness-reasoning.html#6-5-2-stress-the-arrangement)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  6.5.2**](10-6-evaluation-and-intellectual-judgment.html#table-1065--feasibility-viability-and-robustness-reasoning-65)      /      [**Review questions**](6-5-feasibility-viability-and-robustness-reasoning.html#652-stress-the-arrangement)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Remove a critical contributor or introduce a plausible disruption, and identify what continues, what degrades, how long recovery takes, and who bears the interruption. Compare performance during ordinary operation with performance during recovery, because the two are rarely alike.
 

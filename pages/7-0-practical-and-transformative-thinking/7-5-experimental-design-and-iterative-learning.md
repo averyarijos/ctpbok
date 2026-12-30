@@ -16,7 +16,7 @@ folder: 7-0-practical-and-transformative-thinking
 
 **What comparison would show whether the change worked?**
 
-[**Quick reference   /   Table 10.7.5**](10-7-practical-and-transformative-thinking.html#table-10-7-5-experimental-design-and-iterative-learning-7-5)     /     [**Experimental design**](e-glossary-index.html#e-glossary-index)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference   /   Table 10.7.5**](10-7-practical-and-transformative-thinking.html#table-1075--experimental-design-and-iterative-learning-75)     /     [**Experimental design**](e-glossary-index.html#glossary-experimental-design)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Experimentation deliberately varies conditions to learn from their consequences. A prototype tests a feature or interaction. A simulation explores the implications of assumptions. A pilot tests operation in a bounded setting. A causal test requires a credible account of what would otherwise have happened. One exercise can answer several of these questions, but with different degrees of confidence.
 
@@ -40,7 +40,7 @@ The component becomes central wherever action is justified by claimed learning â
 
 *Analytical aid: Intervention and comparator; Expected intermediate mechanism and outcome; Testable conjecture and threshold.*
 
-[**Quick reference  7.5.1**](10-7-practical-and-transformative-thinking.html#table-10-7-5-experimental-design-and-iterative-learning-7-5)      /      [**Review questions**](7-5-experimental-design-and-iterative-learning.html#7-5-1-specify-the-conjecture)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  7.5.1**](10-7-practical-and-transformative-thinking.html#table-1075--experimental-design-and-iterative-learning-75)      /      [**Review questions**](7-5-experimental-design-and-iterative-learning.html#751-specify-the-conjecture)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Connect an intervention to an intermediate change and an outcome. Name the unit exposed, the comparison, the observation period, the smallest consequential improvement, and an adverse effect that could defeat the proposal.
 
@@ -112,7 +112,7 @@ What exactly would count as success, failure, and inconclusive â€” agreed in adv
 
 *Analytical aid: Consider Learning question and constraints in relation to Prototype, simulation, pilot or experiment; outcome: Appropriate learning design.*
 
-[**Quick reference  7.5.2**](10-7-practical-and-transformative-thinking.html#table-10-7-5-experimental-design-and-iterative-learning-7-5)      /      [**Review questions**](7-5-experimental-design-and-iterative-learning.html#7-5-2-choose-a-learning-design)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  7.5.2**](10-7-practical-and-transformative-thinking.html#table-1075--experimental-design-and-iterative-learning-75)      /      [**Review questions**](7-5-experimental-design-and-iterative-learning.html#752-choose-a-learning-design)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Rehearse an unfamiliar handoff with a prototype. Simulate rare combinations. Pilot with ordinary staffing. Where acceptable and feasible, randomize assignment at a level that limits spillovers. Otherwise, justify the comparison and identify what could still confound it.
 
@@ -188,7 +188,7 @@ What exactly can this exercise teach, and what can it not? Who bears the cost of
 
 *Analytical aid: Consider Fidelity and mechanism evidence in relation to Outcome and uncertainty evidence; outcome: Interpret, revise or expand.*
 
-[**Quick reference  7.5.3**](10-7-practical-and-transformative-thinking.html#table-10-7-5-experimental-design-and-iterative-learning-7-5)      /      [**Review questions**](7-5-experimental-design-and-iterative-learning.html#7-5-3-interpret-before-expanding)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  7.5.3**](10-7-practical-and-transformative-thinking.html#table-1075--experimental-design-and-iterative-learning-75)      /      [**Review questions**](7-5-experimental-design-and-iterative-learning.html#753-interpret-before-expanding)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Check whether the intervention arrived, the mechanism operated, and the outcome changed. Distinguish inconclusive evidence from evidence against a meaningful effect. Preserve failed versions and test revisions on new cases. Give someone authority to halt and repair harm.
 

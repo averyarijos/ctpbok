@@ -18,7 +18,7 @@ folder: 10-0-tools-and-techniques-for-thinking-and-analysis
 
 ### Table 10.1.1 — Ontological orientation (1.1)
 
-[**1.1.1 Object and description**](1-1-ontological-orientation.html#1-1-1-object-and-description)
+[**1.1.1 Object and description**](1-1-ontological-orientation.html#111-object-and-description)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -27,7 +27,7 @@ folder: 10-0-tools-and-techniques-for-thinking-and-analysis
 | **Process** | Remove the label in thought while holding people, materials, and routines fixed. Ask which practices or rights would cease if recognition ended, which would continue informally, and which exist only because an authority enforces the category. Record each feature's basis. |
 | **Output** | A feature-by-feature distinction between what is observed directly and what is constituted by recognition, with the recognising authority named and contested features flagged for 2.2. |
 
-[**1.1.2 Identity through change**](1-1-ontological-orientation.html#1-1-2-identity-through-change)
+[**1.1.2 Identity through change**](1-1-ontological-orientation.html#112-identity-through-change)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -38,7 +38,7 @@ folder: 10-0-tools-and-techniques-for-thinking-and-analysis
 
 ### Table 10.1.2 — Epistemic fallibilism and realism (1.2)
 
-[**1.2.1 Degrees of warrant**](1-2-epistemic-fallibilism-and-realism.html#1-2-1-degrees-of-warrant)
+[**1.2.1 Degrees of warrant**](1-2-epistemic-fallibilism-and-realism.html#121-degrees-of-warrant)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -47,7 +47,7 @@ folder: 10-0-tools-and-techniques-for-thinking-and-analysis
 | **Process** | Separate direct reports, supported inferences, and conjectures within the claim. Give the reason for each placement, identify the inference carrying the most weight on the least evidence, and restate the claim at the level its weakest necessary premise supports. |
 | **Output** | A qualified assertion whose confidence is stated part by part, naming its weakest premise and the observation that would raise or lower each part's standing. |
 
-[**1.2.2 Revision conditions**](1-2-epistemic-fallibilism-and-realism.html#1-2-2-revision-conditions)
+[**1.2.2 Revision conditions**](1-2-epistemic-fallibilism-and-realism.html#122-revision-conditions)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -58,7 +58,7 @@ folder: 10-0-tools-and-techniques-for-thinking-and-analysis
 
 ### Table 10.1.3 — Material grounding (1.3)
 
-[**1.3.1 Conditions of exercise**](1-3-material-grounding.html#1-3-1-conditions-of-exercise)
+[**1.3.1 Conditions of exercise**](1-3-material-grounding.html#131-conditions-of-exercise)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -67,7 +67,7 @@ folder: 10-0-tools-and-techniques-for-thinking-and-analysis
 | **Process** | Trace a single use from first awareness through access, skill, time, equipment, and permission to acting on the outcome. At each step ask what the person must already have, who controls it, and what happens when it is missing. |
 | **Output** | The enabling conditions in sequence, with the first unmet dependency identified, its controller named, and the practical meaning of the entitlement restated in light of the gap. |
 
-[**1.3.2 Reproduction of capacity**](1-3-material-grounding.html#1-3-2-reproduction-of-capacity)
+[**1.3.2 Reproduction of capacity**](1-3-material-grounding.html#132-reproduction-of-capacity)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -78,7 +78,7 @@ folder: 10-0-tools-and-techniques-for-thinking-and-analysis
 
 ### Table 10.1.4 — Pluralism and non-monism (1.4)
 
-[**1.4.1 Admission of perspectives**](1-4-pluralism-and-non-monism.html#1-4-1-admission-of-perspectives)
+[**1.4.1 Admission of perspectives**](1-4-pluralism-and-non-monism.html#141-admission-of-perspectives)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -87,7 +87,7 @@ folder: 10-0-tools-and-techniques-for-thinking-and-analysis
 | **Process** | Give each perspective a chance to expose a missing fact, distinction, mechanism, or affected interest the current account cannot see. Ask its strongest advocate what the existing account gets wrong, then admit, defer, or set aside with reasons recorded. |
 | **Output** | A reasoned admission list: why each perspective is included or set aside, what each admitted perspective is expected to contribute, and what would reopen an exclusion. |
 
-[**1.4.2 Discrimination among claims**](1-4-pluralism-and-non-monism.html#1-4-2-discrimination-among-claims)
+[**1.4.2 Discrimination among claims**](1-4-pluralism-and-non-monism.html#142-discrimination-among-claims)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -98,7 +98,7 @@ folder: 10-0-tools-and-techniques-for-thinking-and-analysis
 
 ### Table 10.1.5 — Normative transparency (1.5)
 
-[**1.5.1 The evaluative premise**](1-5-normative-transparency.html#1-5-1-the-evaluative-premise)
+[**1.5.1 The evaluative premise**](1-5-normative-transparency.html#151-the-evaluative-premise)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -107,7 +107,7 @@ folder: 10-0-tools-and-techniques-for-thinking-and-analysis
 | **Process** | Complete the sentence "This benefit warrants the choice because…" and vary the implied priority to see which rankings change. Check whether the measure itself was altered, then state the premise in a form an opponent could contest directly. |
 | **Output** | The explicit value premise behind the recommendation, the factual assumptions it depends on, and at least one defensible choice the premise excludes. |
 
-[**1.5.2 Standing and justification**](1-5-normative-transparency.html#1-5-2-standing-and-justification)
+[**1.5.2 Standing and justification**](1-5-normative-transparency.html#152-standing-and-justification)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -118,7 +118,7 @@ folder: 10-0-tools-and-techniques-for-thinking-and-analysis
 
 ### Table 10.1.6 — Technical rationality and intellectual autonomy (1.6)
 
-[**1.6.1 Purpose and capability**](1-6-technical-rationality-and-intellectual-autonomy.html#1-6-1-purpose-and-capability)
+[**1.6.1 Purpose and capability**](1-6-technical-rationality-and-intellectual-autonomy.html#161-purpose-and-capability)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -127,7 +127,7 @@ folder: 10-0-tools-and-techniques-for-thinking-and-analysis
 | **Process** | Work backward from success to the operations, inputs, and permissions each step requires. Mark each untested link, note who can change or refuse each step, and describe the capability itself before judging the use proposed for it. |
 | **Output** | A conditional account of how the result could be produced, link by link, with untested links, control points, and alternative uses of the same capability identified. |
 
-[**1.6.2 Independence of judgment**](1-6-technical-rationality-and-intellectual-autonomy.html#1-6-2-independence-of-judgment)
+[**1.6.2 Independence of judgment**](1-6-technical-rationality-and-intellectual-autonomy.html#162-independence-of-judgment)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -138,7 +138,7 @@ folder: 10-0-tools-and-techniques-for-thinking-and-analysis
 
 ### Table 10.1.7 — Epistemic warrant (1.7)
 
-[**1.7.1 Recover the observation**](1-7-epistemic-warrant.html#1-7-1-recover-the-observation)
+[**1.7.1 Recover the observation**](1-7-epistemic-warrant.html#171-recover-the-observation)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -147,7 +147,7 @@ folder: 10-0-tools-and-techniques-for-thinking-and-analysis
 | **Process** | Reconstruct who recorded what, when, and under which inclusion rule, separating the event from the observer's access to it and from the surviving record. Note what the instrument or witness could not register and which events left no trace. |
 | **Output** | The observation restated with its provenance, the limits of the observer's access, and the class of events the record systematically cannot show. |
 
-[**1.7.2 Expose the interpretation**](1-7-epistemic-warrant.html#1-7-2-expose-the-interpretation)
+[**1.7.2 Expose the interpretation**](1-7-epistemic-warrant.html#172-expose-the-interpretation)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -156,7 +156,7 @@ folder: 10-0-tools-and-techniques-for-thinking-and-analysis
 | **Process** | Apply two plausible meanings to the same trace and see which conclusions each supports. Ask a participant how the record was actually produced, identify the convention doing the work, and specify the circumstances under which it breaks down. |
 | **Output** | The interpretation made explicit, the convention it rests on, a rival reading of the same trace, and the conditions under which the preferred reading fails. |
 
-[**1.7.3 Justify the inference**](1-7-epistemic-warrant.html#1-7-3-justify-the-inference)
+[**1.7.3 Justify the inference**](1-7-epistemic-warrant.html#173-justify-the-inference)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -167,7 +167,7 @@ folder: 10-0-tools-and-techniques-for-thinking-and-analysis
 
 ### Table 10.1.8 — The knowing subject (1.8)
 
-[**1.8.1 Locate access**](1-8-the-knowing-subject.html#1-8-1-locate-access)
+[**1.8.1 Locate access**](1-8-the-knowing-subject.html#181-locate-access)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -176,7 +176,7 @@ folder: 10-0-tools-and-techniques-for-thinking-and-analysis
 | **Process** | Rebuild what was visible at the decision time, in the order it arrived, and hide facts learned later. Include what the person could see, which alternatives they had time to consider, and which consequences reached them as feedback. |
 | **Output** | An account of the options the person could actually recognise at the time, separated from options visible only in retrospect, with the access gap named. |
 
-[**1.8.2 Elicit tacit expertise**](1-8-the-knowing-subject.html#1-8-2-elicit-tacit-expertise)
+[**1.8.2 Elicit tacit expertise**](1-8-the-knowing-subject.html#182-elicit-tacit-expertise)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -185,7 +185,7 @@ folder: 10-0-tools-and-techniques-for-thinking-and-analysis
 | **Process** | Ask for a demonstration on a difficult case, then change one cue at a time and observe whether the judgment changes. Compare what the practitioner attends to with what a novice notices, and test the candidate cue on a fresh case. |
 | **Output** | The candidate cue stated testably, the cases that revealed it, a fresh case for checking it, and what part of the skill still resists verbal explanation. |
 
-[**1.8.3 Practice metacognition**](1-8-the-knowing-subject.html#1-8-3-practice-metacognition)
+[**1.8.3 Practice metacognition**](1-8-the-knowing-subject.html#183-practice-metacognition)
 
 | **Element** | **Guidance** |
 | --- | --- |

@@ -16,7 +16,7 @@ folder: 4-0-critical-interrogation
 
 **Would a different rule change what counts as success?**
 
-[**Quick reference   /   Table 10.4.2**](10-4-critical-interrogation.html#table-10-4-2-constitutive-and-parametric-critique-4-2)     /     [**Constitutive critique**](c-glossary-index.html#c-glossary-index)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference   /   Table 10.4.2**](10-4-critical-interrogation.html#table-1042--constitutive-and-parametric-critique-42)     /     [**Constitutive critique**](c-glossary-index.html#glossary-constitutive-critique)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Investigate the rules, architecture, definitions, and parameters that make an arrangement what it is. Differentiate its constitutive properties from adjustable operating conditions and from contingent historical features.
 
@@ -42,7 +42,7 @@ It becomes central at constitutional moments of any scale — mergers, platform 
 
 *Analytical aid: Consider Change that preserves identity in relation to Change that removes defining relation; outcome: Constitutive boundary.*
 
-[**Quick reference  4.2.1**](10-4-critical-interrogation.html#table-10-4-2-constitutive-and-parametric-critique-4-2)      /      [**Review questions**](4-2-constitutive-and-parametric-critique.html#4-2-1-identify-the-defining-relation)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  4.2.1**](10-4-critical-interrogation.html#table-1042--constitutive-and-parametric-critique-42)      /      [**Review questions**](4-2-constitutive-and-parametric-critique.html#421-identify-the-defining-relation)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Say which object is being classified. Changing the quorum may preserve a member assembly, because the members' power to decide remains. Removing members' power to decide, by contrast, may preserve the meeting while changing the institution of self-government.
 
@@ -110,7 +110,7 @@ Which conditions define the system? Which may vary without changing identity? Wh
 
 *Analytical aid: Vary parameter within current rule; Locate functional threshold; Change in operation despite formal continuity.*
 
-[**Quick reference  4.2.2**](10-4-critical-interrogation.html#table-10-4-2-constitutive-and-parametric-critique-4-2)      /      [**Review questions**](4-2-constitutive-and-parametric-critique.html#4-2-2-test-for-thresholds)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  4.2.2**](10-4-critical-interrogation.html#table-1042--constitutive-and-parametric-critique-42)      /      [**Review questions**](4-2-constitutive-and-parametric-critique.html#422-test-for-thresholds)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  A rule can remain formally intact while a change in degree defeats its operation. A quorum set above the attendance members can sustain, for example, effectively transfers power to whoever acts when the assembly fails to meet.
 

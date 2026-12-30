@@ -53,7 +53,9 @@ are used and collected in a cross-referenced glossary.
 
 Use the site's search and sidebar to jump straight to a component by name
 or number (for example, "4.1 Assumption analysis"): start typing in the
-search box for live suggestions, or press `/` anywhere to focus it.
+search box for live suggestions, press `/` anywhere to focus it, or press
+Ctrl/Cmd+K for the command palette. The homepage "What are you trying to
+do?" router suggests entry points by situation.
 
 ## The authoritative edition
 
@@ -112,6 +114,14 @@ Structure:
 - Reader tools in `assets/js/site.js` — copy-citation (Version 3.0 DOI),
   heading copy-links, reading progress/read time, and local-only
   recently-viewed/bookmarks with a homepage "Continue reading" section
+- Signature UX in `assets/js/site.js` + `index.md` — homepage inquiry
+  router and clickable domain map, cross-reference hover previews,
+  Ctrl/Cmd+K command palette, and glossary tap-definitions
+  (`assets/data/glossary.json`, generated from Appendix D; per-term
+  `{: #glossary-…}` anchors in the letter pages)
+- Anchor IDs follow kramdown GFM rules (dots dropped: `5.6.1 …` →
+  `#561-…`); run `node tools/v3/test_anchors.cjs` after editing links,
+  headings, `assets/data/operation-search.json`, or the glossary
 - `tools/` — converter, preview renderer, and verification scripts
 
 Deployment is automatic: every push to `main` runs

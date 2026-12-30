@@ -16,7 +16,7 @@ folder: 3-0-analysis-of-actuality
 
 **What effect does this arrangement produce, and for whom?**
 
-[**Quick reference   /   Table 10.3.2**](10-3-analysis-of-actuality.html#table-10-3-2-functional-thinking-3-2)     /     [**Function**](f-glossary-index.html#f-glossary-index)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference   /   Table 10.3.2**](10-3-analysis-of-actuality.html#table-1032--functional-thinking-32)     /     [**Function**](f-glossary-index.html#glossary-function)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Investigate the operations performed by a phenomenon, their purposes or effects, and the conditions they satisfy. Separate the necessity of a function from the contingent form through which it is performed, and distinguish intended purpose from actual or emergent effect.
 
@@ -42,7 +42,7 @@ In Domain 3 it follows structural thinking: 3.1 establishes how elements are arr
 
 *Analytical aid: Consider Intended purpose in relation to Actual contribution and beneficiary; outcome: Distinct functional account.*
 
-[**Quick reference  3.2.1**](10-3-analysis-of-actuality.html#table-10-3-2-functional-thinking-3-2)      /      [**Review questions**](3-2-functional-thinking.html#3-2-1-purpose-contribution-and-beneficiary)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  3.2.1**](10-3-analysis-of-actuality.html#table-1032--functional-thinking-32)      /      [**Review questions**](3-2-functional-thinking.html#321-purpose-contribution-and-beneficiary)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Distinguish what designers intended, what the activity actually does, and whom it serves. A second approval may detect errors, distribute blame, and protect a departmental budget. Evidence for one contribution cannot establish the others.
 
@@ -110,7 +110,7 @@ What was this meant to do, what does it recurrently do, and for whom — separat
 
 *Analytical aid: Consider Activity present in relation to Activity removed with requirement retained; outcome: Necessary function and substitutes.*
 
-[**Quick reference  3.2.2**](10-3-analysis-of-actuality.html#table-10-3-2-functional-thinking-3-2)      /      [**Review questions**](3-2-functional-thinking.html#3-2-2-test-necessity-by-removal)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  3.2.2**](10-3-analysis-of-actuality.html#table-1032--functional-thinking-32)      /      [**Review questions**](3-2-functional-thinking.html#322-test-necessity-by-removal)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Imagine the activity suspended while the relevant requirement remains. What fails, after what delay, and for whom? Look for informal substitutes before concluding that an apparently dispensable activity served no function.
 

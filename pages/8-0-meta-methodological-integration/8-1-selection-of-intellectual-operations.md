@@ -16,7 +16,7 @@ folder: 8-0-meta-methodological-integration
 
 **Which unanswered question could change the next decision?**
 
-[**Quick reference   /   Table 10.8.1**](10-8-meta-methodological-integration.html#table-10-8-1-selection-of-intellectual-operations-8-1)     /     [**Method selection**](m-glossary-index.html#m-glossary-index)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference   /   Table 10.8.1**](10-8-meta-methodological-integration.html#table-1081--selection-of-intellectual-operations-81)     /     [**Method selection**](m-glossary-index.html#glossary-method-selection)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Choose the mode of thought according to the kind of uncertainty blocking understanding and the explanatory requirements of the phenomenon. An unclear concept requires conceptual inquiry; unknown mechanisms require causal thinking; contested criteria require normative reasoning; and inaccessible alternatives require material and strategic thinking.
 
@@ -44,7 +44,7 @@ Selection becomes central whenever capable people disagree despite sharing much 
 
 *Analytical aid: Consider Current possible judgments in relation to Uncertainty capable of changing judgment; outcome: Decisive question and suitable operation.*
 
-[**Quick reference  8.1.1**](10-8-meta-methodological-integration.html#table-10-8-1-selection-of-intellectual-operations-8-1)      /      [**Review questions**](8-1-selection-of-intellectual-operations.html#8-1-1-identify-the-decisive-uncertainty)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  8.1.1**](10-8-meta-methodological-integration.html#table-1081--selection-of-intellectual-operations-81)      /      [**Review questions**](8-1-selection-of-intellectual-operations.html#811-identify-the-decisive-uncertainty)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Ask which unanswered question could change the judgment. If parties agree that a procedure reduces delay but dispute the right to impose it, another timing study has little power to settle their disagreement, because the blocking uncertainty concerns legitimacy rather than timing.
 
@@ -106,7 +106,7 @@ What finding would change our minds, and what would we then do? Which premise, i
 
 *Analytical aid: Consider Current operation's contribution in relation to Changed obstacle or question; outcome: Continue, switch or stop.*
 
-[**Quick reference  8.1.2**](10-8-meta-methodological-integration.html#table-10-8-1-selection-of-intellectual-operations-8-1)      /      [**Review questions**](8-1-selection-of-intellectual-operations.html#8-1-2-know-when-to-switch)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  8.1.2**](10-8-meta-methodological-integration.html#table-1081--selection-of-intellectual-operations-81)      /      [**Review questions**](8-1-selection-of-intellectual-operations.html#812-know-when-to-switch)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Change the mode of inquiry when it stops addressing the obstacle. A dispute over the meaning of access, for example, may become empirical once the parties distinguish eligibility, successful entry, and continued use, at which point counting can take over from clarification.
 

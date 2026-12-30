@@ -8,27 +8,27 @@ folder: 3-0-analysis-of-actuality
 
 # 3.0 Analysis of actuality
 
-[**3.1 Structural thinking**](3-1-structural-thinking.html#3-1-structural-thinking)	166
+[**3.1 Structural thinking**](3-1-structural-thinking.html#31-structural-thinking)	166
 
-[**3.2 Functional thinking**](3-2-functional-thinking.html#3-2-functional-thinking)	173
+[**3.2 Functional thinking**](3-2-functional-thinking.html#32-functional-thinking)	173
 
-[**3.3 Technical and mechanism-oriented thinking**](3-3-technical-and-mechanism-oriented-thinking.html#3-3-technical-and-mechanism-oriented-thinking)	180
+[**3.3 Technical and mechanism-oriented thinking**](3-3-technical-and-mechanism-oriented-thinking.html#33-technical-and-mechanism-oriented-thinking)	180
 
-[**3.4 Material thinking**](3-4-material-thinking.html#3-4-material-thinking)	187
+[**3.4 Material thinking**](3-4-material-thinking.html#34-material-thinking)	187
 
-[**3.5 Relational and systemic thinking**](3-5-relational-and-systemic-thinking.html#3-5-relational-and-systemic-thinking)	194
+[**3.5 Relational and systemic thinking**](3-5-relational-and-systemic-thinking.html#35-relational-and-systemic-thinking)	194
 
-[**3.6 Causal thinking**](3-6-causal-thinking.html#3-6-causal-thinking)	201
+[**3.6 Causal thinking**](3-6-causal-thinking.html#36-causal-thinking)	201
 
-[**3.7 Processual and temporal thinking**](3-7-processual-and-temporal-thinking.html#3-7-processual-and-temporal-thinking)	208
+[**3.7 Processual and temporal thinking**](3-7-processual-and-temporal-thinking.html#37-processual-and-temporal-thinking)	208
 
-[**3.8 Historical and contextual thinking**](3-8-historical-and-contextual-thinking.html#3-8-historical-and-contextual-thinking)	215
+[**3.8 Historical and contextual thinking**](3-8-historical-and-contextual-thinking.html#38-historical-and-contextual-thinking)	215
 
-[**3.9 Agent, institutional, and interpretive thinking**](3-9-agent-institutional-and-interpretive-thinking.html#3-9-agent-institutional-and-interpretive-thinking)	222
+[**3.9 Agent, institutional, and interpretive thinking**](3-9-agent-institutional-and-interpretive-thinking.html#39-agent-institutional-and-interpretive-thinking)	222
 
-[**3.10 Meaning, experience and aesthetic judgment**](3-10-meaning-experience-and-aesthetic-judgment.html#3-10-meaning-experience-and-aesthetic-judgment)	229
+[**3.10 Meaning, experience and aesthetic judgment**](3-10-meaning-experience-and-aesthetic-judgment.html#310-meaning-experience-and-aesthetic-judgment)	229
 
-[**3.X Integrative exposition**](3-x-integrative-exposition.html#3-x-integrative-exposition)	239
+[**3.X Integrative exposition**](3-x-integrative-exposition.html#3x-integrative-exposition)	239
 
 Investigates the existent configuration and the mechanisms, relations, processes, and conditions that sustain it. The aim is to explain actuality rather than naturalize it.
 

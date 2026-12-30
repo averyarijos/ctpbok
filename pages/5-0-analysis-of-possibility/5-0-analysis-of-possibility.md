@@ -8,21 +8,21 @@ folder: 5-0-analysis-of-possibility
 
 # 5.0 Analysis of possibility
 
-[**5.1 Possibilistic thinking**](5-1-possibilistic-thinking.html#5-1-possibilistic-thinking)	300
+[**5.1 Possibilistic thinking**](5-1-possibilistic-thinking.html#51-possibilistic-thinking)	300
 
-[**5.2 Counterfactual thinking**](5-2-counterfactual-thinking.html#5-2-counterfactual-thinking)	307
+[**5.2 Counterfactual thinking**](5-2-counterfactual-thinking.html#52-counterfactual-thinking)	307
 
-[**5.3 Parametric and configurational thinking**](5-3-parametric-and-configurational-thinking.html#5-3-parametric-and-configurational-thinking)	314
+[**5.3 Parametric and configurational thinking**](5-3-parametric-and-configurational-thinking.html#53-parametric-and-configurational-thinking)	314
 
-[**5.4 Functional equivalence and substitution**](5-4-functional-equivalence-and-substitution.html#5-4-functional-equivalence-and-substitution)	321
+[**5.4 Functional equivalence and substitution**](5-4-functional-equivalence-and-substitution.html#54-functional-equivalence-and-substitution)	321
 
-[**5.5 Architectural and design thinking**](5-5-architectural-and-design-thinking.html#5-5-architectural-and-design-thinking)	328
+[**5.5 Architectural and design thinking**](5-5-architectural-and-design-thinking.html#55-architectural-and-design-thinking)	328
 
-[**5.6 Modal differentiation and possibility frontier**](5-6-modal-differentiation-and-possibility-frontier.html#5-6-modal-differentiation-and-possibility-frontier)	335
+[**5.6 Modal differentiation and possibility frontier**](5-6-modal-differentiation-and-possibility-frontier.html#56-modal-differentiation-and-possibility-frontier)	335
 
-[**5.7 Discovery and intellectual creativity**](5-7-discovery-and-intellectual-creativity.html#5-7-discovery-and-intellectual-creativity)	342
+[**5.7 Discovery and intellectual creativity**](5-7-discovery-and-intellectual-creativity.html#57-discovery-and-intellectual-creativity)	342
 
-[**5.X Integrative exposition**](5-x-integrative-exposition.html#5-x-integrative-exposition)	351
+[**5.X Integrative exposition**](5-x-integrative-exposition.html#5x-integrative-exposition)	351
 
 Analysis of possibility governs what might exist, not only what currently exists. It expands inquiry without erasing the distinction between imagination, material realization, and practical reachability: what else could perform a function, under what conditions, arranged how, and blocked where?
 

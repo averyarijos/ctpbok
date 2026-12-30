@@ -16,7 +16,7 @@ folder: 6-0-evaluation-and-intellectual-judgment
 
 **How far does the evidence resolve the disagreement?**
 
-[**Quick reference   /   Table 10.6.8**](10-6-evaluation-and-intellectual-judgment.html#table-10-6-8-epistemic-adjudication-6-8)     /     [**Adjudication**](a-glossary-index.html#a-glossary-index)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference   /   Table 10.6.8**](10-6-evaluation-and-intellectual-judgment.html#table-1068--epistemic-adjudication-68)     /     [**Adjudication**](a-glossary-index.html#glossary-adjudication)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Adjudication determines what support competing accounts deserve, on which questions, and within what limits. Two accounts are commensurable for a given comparison when their claims can be assessed against a defensible common criterion without losing the relevant meaning.
 
@@ -46,7 +46,7 @@ Within Domain 6, adjudication follows warrant-tracing in 1.7 and conflict locati
 
 *Analytical aid: Consider Claim A restated fairly in relation to Claim B under matched definitions; outcome: Exact disagreement or scope distinction.*
 
-[**Quick reference  6.8.1**](10-6-evaluation-and-intellectual-judgment.html#table-10-6-8-epistemic-adjudication-6-8)      /      [**Review questions**](6-8-epistemic-adjudication.html#6-8-1-align-the-claims)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  6.8.1**](10-6-evaluation-and-intellectual-judgment.html#table-1068--epistemic-adjudication-68)      /      [**Review questions**](6-8-epistemic-adjudication.html#681-align-the-claims)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Restate each account in terms its advocate accepts. Fix the outcome, population, period, and comparison. If one account explains the occurrence of delay and another explains its unequal burden, identify the separate questions before testing for rivalry.
 
@@ -126,7 +126,7 @@ Would advocates accept these restatements? Are outcome, population, period, comp
 
 *Analytical aid: Consider Evidence expected under account A in relation to Evidence expected under account B; outcome: Discriminating support and residual doubt.*
 
-[**Quick reference  6.8.2**](10-6-evaluation-and-intellectual-judgment.html#table-10-6-8-epistemic-adjudication-6-8)      /      [**Review questions**](6-8-epistemic-adjudication.html#6-8-2-weigh-discriminating-evidence)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  6.8.2**](10-6-evaluation-and-intellectual-judgment.html#table-1068--epistemic-adjudication-68)      /      [**Review questions**](6-8-epistemic-adjudication.html#682-weigh-discriminating-evidence)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Ask how expected each observation would be under each account. Consider the reliability of its production, selection into the record, independence, and relevance. A fact both rivals strongly expect can be secure yet contribute little to choosing between them.
 
@@ -202,7 +202,7 @@ What does each rival predict that the other struggles to explain? Are confirmati
 
 *Analytical aid: Consider Relative support and scope in relation to Strongest surviving objection; outcome: Prefer, combine, delimit or suspend.*
 
-[**Quick reference  6.8.3**](10-6-evaluation-and-intellectual-judgment.html#table-10-6-8-epistemic-adjudication-6-8)      /      [**Review questions**](6-8-epistemic-adjudication.html#6-8-3-issue-a-bounded-judgment)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  6.8.3**](10-6-evaluation-and-intellectual-judgment.html#table-1068--epistemic-adjudication-68)      /      [**Review questions**](6-8-epistemic-adjudication.html#683-issue-a-bounded-judgment)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Prefer an account, divide their scope, combine compatible mechanisms, or suspend judgment. Identify the strongest surviving objection, the evidence that could reverse the ranking, and the practical consequence of remaining undecided.
 

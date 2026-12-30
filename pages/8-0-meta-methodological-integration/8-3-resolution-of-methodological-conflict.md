@@ -16,7 +16,7 @@ folder: 8-0-meta-methodological-integration
 
 **Do the methods disagree about facts, meanings or values?**
 
-[**Quick reference   /   Table 10.8.3**](10-8-meta-methodological-integration.html#table-10-8-3-resolution-of-methodological-conflict-8-3)     /     [**Methodological conflict**](m-glossary-index.html#m-glossary-index)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference   /   Table 10.8.3**](10-8-meta-methodological-integration.html#table-1083--resolution-of-methodological-conflict-83)     /     [**Methodological conflict**](m-glossary-index.html#glossary-methodological-conflict)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Identify whether disagreement concerns facts, concepts, causal mechanisms, boundaries, temporal conditions, or evaluative criteria. Determine whether it is resolvable by clarification, evidence, contextual qualification, or deliberation, and retain genuine uncertainty where it is not.
 
@@ -42,7 +42,7 @@ Within Domain 8.0 it sits between integration (8.2), which relates accounts addr
 
 *Analytical aid: Consider Claim A with exact scope in relation to Claim B with same definitions and comparison; outcome: Actual conflict or compatibility.*
 
-[**Quick reference  8.3.1**](10-8-meta-methodological-integration.html#table-10-8-3-resolution-of-methodological-conflict-8-3)      /      [**Review questions**](8-3-resolution-of-methodological-conflict.html#8-3-1-find-the-exact-point-of-conflict)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  8.3.1**](10-8-meta-methodological-integration.html#table-1083--resolution-of-methodological-conflict-83)      /      [**Review questions**](8-3-resolution-of-methodological-conflict.html#831-find-the-exact-point-of-conflict)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Restate each claim using the same population, period, definition, and outcome. Rising output per staff hour and growing total waiting time can coexist when arrivals increase faster than completions.
 
@@ -100,7 +100,7 @@ The review is complete when both claims are restated on shared slots or the impo
 
 *Analytical aid: Diagnosed conflict type; Empirical, conceptual or normative resolution; Appropriate adjudication method.*
 
-[**Quick reference  8.3.2**](10-8-meta-methodological-integration.html#table-10-8-3-resolution-of-methodological-conflict-8-3)      /      [**Review questions**](8-3-resolution-of-methodological-conflict.html#8-3-2-choose-a-way-to-adjudicate)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  8.3.2**](10-8-meta-methodological-integration.html#table-1083--resolution-of-methodological-conflict-83)      /      [**Review questions**](8-3-resolution-of-methodological-conflict.html#832-choose-a-way-to-adjudicate)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Use a discriminating observation for rival predictions, conceptual clarification for ambiguous terms, and deliberation for conflicting priorities. Where the disagreement survives, state how each position changes the decision.
 

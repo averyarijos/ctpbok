@@ -18,7 +18,7 @@ folder: 10-0-tools-and-techniques-for-thinking-and-analysis
 
 ### Table 10.3.1 — Structural thinking (3.1)
 
-[**3.1.1 Decompose by relation**](3-1-structural-thinking.html#3-1-1-decompose-by-relation)
+[**3.1.1 Decompose by relation**](3-1-structural-thinking.html#311-decompose-by-relation)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -27,7 +27,7 @@ folder: 10-0-tools-and-techniques-for-thinking-and-analysis
 | **Process** | Select the relation relevant to the outcome and map only that relation first. Label direction and frequency, mark where responsibility and authority diverge, then overlay a second relation and compare the two structures before explaining anything. |
 | **Output** | A structure showing which relation connects each pair, where the maps disagree, and which positions carry responsibility without corresponding authority; see full entry 3.1.1. Scoped configuration with typed constituent relations. |
 
-[**3.1.2 Reconstruct the whole**](3-1-structural-thinking.html#3-1-2-reconstruct-the-whole)
+[**3.1.2 Reconstruct the whole**](3-1-structural-thinking.html#312-reconstruct-the-whole)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -38,7 +38,7 @@ folder: 10-0-tools-and-techniques-for-thinking-and-analysis
 
 ### Table 10.3.2 — Functional thinking (3.2)
 
-[**3.2.1 Purpose, contribution and beneficiary**](3-2-functional-thinking.html#3-2-1-purpose-contribution-and-beneficiary)
+[**3.2.1 Purpose, contribution and beneficiary**](3-2-functional-thinking.html#321-purpose-contribution-and-beneficiary)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -47,7 +47,7 @@ folder: 10-0-tools-and-techniques-for-thinking-and-analysis
 | **Process** | List intended purpose, actual contributions, and side effects in separate columns. For each, name the beneficiary and burden bearer and the evidence that would distinguish them; refuse to let evidence for one contribution stand in for another. |
 | **Output** | A distinction among purpose, contribution, and side effect, each with its beneficiary and evidence status, ready for necessity testing; see full entry 3.2.1. |
 
-[**3.2.2 Test necessity by removal**](3-2-functional-thinking.html#3-2-2-test-necessity-by-removal)
+[**3.2.2 Test necessity by removal**](3-2-functional-thinking.html#322-test-necessity-by-removal)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -58,7 +58,7 @@ folder: 10-0-tools-and-techniques-for-thinking-and-analysis
 
 ### Table 10.3.3 — Technical and mechanism-oriented thinking (3.3)
 
-[**3.3.1 Trace an operation**](3-3-technical-and-mechanism-oriented-thinking.html#3-3-1-trace-an-operation)
+[**3.3.1 Trace an operation**](3-3-technical-and-mechanism-oriented-thinking.html#331-trace-an-operation)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -67,7 +67,7 @@ folder: 10-0-tools-and-techniques-for-thinking-and-analysis
 | **Process** | Follow the instance transition by transition: who or what acts, what information and authority each action requires, and what state changes result. Mark transitions supported by records separately from those supplied by assumption. |
 | **Output** | A mechanism chain with evidence at each transition, the discretion points identified, and the links that remain inferred rather than observed; see full entry 3.3.1. |
 
-[**3.3.2 Look for a missing link**](3-3-technical-and-mechanism-oriented-thinking.html#3-3-2-look-for-a-missing-link)
+[**3.3.2 Look for a missing link**](3-3-technical-and-mechanism-oriented-thinking.html#332-look-for-a-missing-link)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -78,7 +78,7 @@ folder: 10-0-tools-and-techniques-for-thinking-and-analysis
 
 ### Table 10.3.4 — Material thinking (3.4)
 
-[**3.4.1 Distinguish stock from usable capacity**](3-4-material-thinking.html#3-4-1-distinguish-stock-from-usable-capacity)
+[**3.4.1 Distinguish stock from usable capacity**](3-4-material-thinking.html#341-distinguish-stock-from-usable-capacity)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -87,7 +87,7 @@ folder: 10-0-tools-and-techniques-for-thinking-and-analysis
 | **Process** | Start from stock, subtract what is unavailable or incompatible, align skills and shifts, then identify which complementary input limits output first. Express capacity per period, not as a static count of things owned. |
 | **Output** | Usable capacity per period with the binding condition named, and the gap between inventory and capacity made explicit for planners; see full entry 3.4.1. |
 
-[**3.4.2 Account for renewal**](3-4-material-thinking.html#3-4-2-account-for-renewal)
+[**3.4.2 Account for renewal**](3-4-material-thinking.html#342-account-for-renewal)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -98,7 +98,7 @@ folder: 10-0-tools-and-techniques-for-thinking-and-analysis
 
 ### Table 10.3.5 — Relational and systemic thinking (3.5)
 
-[**3.5.1 Dependency as an elementary relation**](3-5-relational-and-systemic-thinking.html#3-5-1-dependency-as-an-elementary-relation)
+[**3.5.1 Dependency as an elementary relation**](3-5-relational-and-systemic-thinking.html#351-dependency-as-an-elementary-relation)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -107,7 +107,7 @@ folder: 10-0-tools-and-techniques-for-thinking-and-analysis
 | **Process** | Specify each relation directionally: who relies on whom or what, for which capability, under which conditions, with what alternatives. Map the reverse reliance separately, then test provider failure and price the fallback honestly. |
 | **Output** | Directed dependency relations with exposure if unmet, asymmetry made visible, and alternatives assessed rather than assumed; see full entry 3.5.1. Cross-boundary dependencies and affected capacities. |
 
-[**3.5.2 Feedback and emergence**](3-5-relational-and-systemic-thinking.html#3-5-2-feedback-and-emergence)
+[**3.5.2 Feedback and emergence**](3-5-relational-and-systemic-thinking.html#352-feedback-and-emergence)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -118,7 +118,7 @@ folder: 10-0-tools-and-techniques-for-thinking-and-analysis
 
 ### Table 10.3.6 — Causal thinking (3.6)
 
-[**3.6.1 Causal roles**](3-6-causal-thinking.html#3-6-1-causal-roles)
+[**3.6.1 Causal roles**](3-6-causal-thinking.html#361-causal-roles)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -127,7 +127,7 @@ folder: 10-0-tools-and-techniques-for-thinking-and-analysis
 | **Process** | Assign each factor a role: what made the outcome possible, what initiated it, what carried the effect, and what sustains it now. Ask which roles persist after the trigger disappears before recommending intervention. |
 | **Output** | A causal account with each role separately qualified, so removing a trigger is not confused with removing the conditions that sustain the outcome; see full entry 3.6.1. |
 
-[**3.6.2 Rival explanations**](3-6-causal-thinking.html#3-6-2-rival-explanations)
+[**3.6.2 Rival explanations**](3-6-causal-thinking.html#362-rival-explanations)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -138,7 +138,7 @@ folder: 10-0-tools-and-techniques-for-thinking-and-analysis
 
 ### Table 10.3.7 — Processual and temporal thinking (3.7)
 
-[**3.7.1 Order and delay**](3-7-processual-and-temporal-thinking.html#3-7-1-order-and-delay)
+[**3.7.1 Order and delay**](3-7-processual-and-temporal-thinking.html#371-order-and-delay)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -147,7 +147,7 @@ folder: 10-0-tools-and-techniques-for-thinking-and-analysis
 | **Process** | Order events by occurrence, then by observability, then by earliest plausible effect. Separate waiting, active processing, and parallel work, and mark orderings the evidence cannot settle rather than forcing a single line. |
 | **Output** | A sequence with delays located, uncertain ordering flagged, and temporary effects — such as training reducing output — distinguished from failures; see full entry 3.7.1. |
 
-[**3.7.2 Recurrence and accumulation**](3-7-processual-and-temporal-thinking.html#3-7-2-recurrence-and-accumulation)
+[**3.7.2 Recurrence and accumulation**](3-7-processual-and-temporal-thinking.html#372-recurrence-and-accumulation)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -158,7 +158,7 @@ folder: 10-0-tools-and-techniques-for-thinking-and-analysis
 
 ### Table 10.3.8 — Historical and contextual thinking (3.8)
 
-[**3.8.1 Recover the branch point**](3-8-historical-and-contextual-thinking.html#3-8-1-recover-the-branch-point)
+[**3.8.1 Recover the branch point**](3-8-historical-and-contextual-thinking.html#381-recover-the-branch-point)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -167,7 +167,7 @@ folder: 10-0-tools-and-techniques-for-thinking-and-analysis
 | **Process** | Locate a period when more than one arrangement was genuinely available. Identify which actors could choose, which options they knew, and which constraints they faced; separate a rejected alternative from one imagined only in retrospect. |
 | **Output** | A historically credible branch point with its actors and constraints, showing which features of the present were chosen, imposed, or accidental; see full entry 3.8.1. |
 
-[**3.8.2 Explain persistence**](3-8-historical-and-contextual-thinking.html#3-8-2-explain-persistence)
+[**3.8.2 Explain persistence**](3-8-historical-and-contextual-thinking.html#382-explain-persistence)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -178,7 +178,7 @@ folder: 10-0-tools-and-techniques-for-thinking-and-analysis
 
 ### Table 10.3.9 — Agent, institutional, and interpretive thinking (3.9)
 
-[**3.9.1 Rules in use**](3-9-agent-institutional-and-interpretive-thinking.html#3-9-1-rules-in-use)
+[**3.9.1 Rules in use**](3-9-agent-institutional-and-interpretive-thinking.html#391-rules-in-use)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -187,7 +187,7 @@ folder: 10-0-tools-and-techniques-for-thinking-and-analysis
 | **Process** | Compare the written rule with a difficult decision: who interpreted it, who could waive it, who enforced the result. Treat recurring exceptions as evidence of where operational authority actually resides. |
 | **Output** | The operative rule as practiced, the distribution of discretion it creates, and the gap between formal and actual authority; see full entry 3.9.1. |
 
-[**3.9.2 Strategic interaction**](3-9-agent-institutional-and-interpretive-thinking.html#3-9-2-strategic-interaction)
+[**3.9.2 Strategic interaction**](3-9-agent-institutional-and-interpretive-thinking.html#392-strategic-interaction)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -198,7 +198,7 @@ folder: 10-0-tools-and-techniques-for-thinking-and-analysis
 
 ### Table 10.3.10 — Meaning, experience and aesthetic judgment (3.10)
 
-[**3.10.1 Describe before explaining**](3-10-meaning-experience-and-aesthetic-judgment.html#3-10-1-describe-before-explaining)
+[**3.10.1 Describe before explaining**](3-10-meaning-experience-and-aesthetic-judgment.html#3101-describe-before-explaining)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -207,7 +207,7 @@ folder: 10-0-tools-and-techniques-for-thinking-and-analysis
 | **Process** | Invite the account of one occasion and follow changes in bodily orientation, expectation, time, and attention. Distinguish what the person said from what the interpreter supplied, and preserve language that resists paraphrase. |
 | **Output** | A situated description with interpretive additions marked, usable as a finding in itself and as evidence about burden; see full entry 3.10.1. |
 
-[**3.10.2 Move between part and whole**](3-10-meaning-experience-and-aesthetic-judgment.html#3-10-2-move-between-part-and-whole)
+[**3.10.2 Move between part and whole**](3-10-meaning-experience-and-aesthetic-judgment.html#3102-move-between-part-and-whole)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -216,7 +216,7 @@ folder: 10-0-tools-and-techniques-for-thinking-and-analysis
 | **Process** | Read the phrase against the surrounding account, then ask whether the phrase changes the meaning of the whole. Seek another use of the expression and a dissenting reading before settling any interpretation. |
 | **Output** | A contextual reading with unresolved ambiguity preserved, and rival readings recorded in full rather than averaged away; see full entry 3.10.2. |
 
-[**3.10.3 Attend to form**](3-10-meaning-experience-and-aesthetic-judgment.html#3-10-3-attend-to-form)
+[**3.10.3 Attend to form**](3-10-meaning-experience-and-aesthetic-judgment.html#3103-attend-to-form)
 
 | **Element** | **Guidance** |
 | --- | --- |

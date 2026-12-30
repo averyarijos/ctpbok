@@ -16,7 +16,7 @@ folder: 3-0-analysis-of-actuality
 
 **Which earlier choices still shape the options available?**
 
-[**Quick reference   /   Table 10.3.8**](10-3-analysis-of-actuality.html#table-10-3-8-historical-and-contextual-thinking-3-8)     /     [**Historical contingency**](h-glossary-index.html#h-glossary-index)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference   /   Table 10.3.8**](10-3-analysis-of-actuality.html#table-1038--historical-and-contextual-thinking-38)     /     [**Historical contingency**](h-glossary-index.html#glossary-historical-contingency)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Analyze formation, institutional inheritance, changing circumstances, and path dependence. History explains how current configurations became possible, and it helps distinguish contingent forms from structural requirements.
 
@@ -42,7 +42,7 @@ It links to critical interrogation of naturalized arrangements (4.2), which need
 
 *Analytical aid: Historical branch point; Then-available alternatives and constraints; Contingent path rather than hindsight.*
 
-[**Quick reference  3.8.1**](10-3-analysis-of-actuality.html#table-10-3-8-historical-and-contextual-thinking-3-8)      /      [**Review questions**](3-8-historical-and-contextual-thinking.html#3-8-1-recover-the-branch-point)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  3.8.1**](10-3-analysis-of-actuality.html#table-1038--historical-and-contextual-thinking-38)      /      [**Review questions**](3-8-historical-and-contextual-thinking.html#381-recover-the-branch-point)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Locate a period when more than one arrangement was available. Identify which actors could choose, which options they knew and which constraints they faced, and separate evidence of a rejected alternative from a possibility imagined in retrospect.
 
@@ -110,7 +110,7 @@ When was more than one arrangement genuinely available? Who could choose, what d
 
 *Analytical aid: Consider Conditions of origin in relation to Current reproduction and switching cost; outcome: Mechanism of persistence.*
 
-[**Quick reference  3.8.2**](10-3-analysis-of-actuality.html#table-10-3-8-historical-and-contextual-thinking-3-8)      /      [**Review questions**](3-8-historical-and-contextual-thinking.html#3-8-2-explain-persistence)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  3.8.2**](10-3-analysis-of-actuality.html#table-1038--historical-and-contextual-thinking-38)      /      [**Review questions**](3-8-historical-and-contextual-thinking.html#382-explain-persistence)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Investigate why a form continues after the conditions of its origin change. Training investments, compatible equipment and expectations can make switching costly even when the original reason for adoption has disappeared.
 

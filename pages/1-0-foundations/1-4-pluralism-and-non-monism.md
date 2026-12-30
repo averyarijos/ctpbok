@@ -16,7 +16,7 @@ folder: 1-0-foundations
 
 **Which perspectives reveal different parts of the problem?**
 
-[**Quick reference   /   Table 10.1.4**](10-1-foundations.html#table-10-1-4-pluralism-and-non-monism-1-4)     /     [**Pluralism**](p-glossary-index.html#p-glossary-index)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference   /   Table 10.1.4**](10-1-foundations.html#table-1014--pluralism-and-non-monism-14)     /     [**Pluralism**](p-glossary-index.html#glossary-pluralism)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Recognize that neither a single explanatory framework nor a single arrangement should be presumed universally superior. Pluralism, on this understanding, is disciplined openness to alternatives, not an obligation to accept every claim or to multiply perspectives endlessly.
 
@@ -46,7 +46,7 @@ It becomes central whenever a field has a dominant framework, a contested proble
 
 *Analytical aid: Consider Candidate perspective in relation to What it reveals or changes; outcome: Admit only relevant contribution.*
 
-[**Quick reference  1.4.1**](10-1-foundations.html#table-10-1-4-pluralism-and-non-monism-1-4)      /      [**Review questions**](1-4-pluralism-and-non-monism.html#1-4-1-admission-of-perspectives)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  1.4.1**](10-1-foundations.html#table-1014--pluralism-and-non-monism-14)      /      [**Review questions**](1-4-pluralism-and-non-monism.html#141-admission-of-perspectives)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Include a perspective when it can change the question, expose neglected evidence, supply a rival mechanism, or identify an affected interest. Ask its strongest advocate, in particular, what the existing account gets wrong.
 
@@ -110,7 +110,7 @@ What does the current frame exclude? Which perspective would most discomfort it,
 
 *Analytical aid: Consider Claim A with stated scope in relation to Claim B with stated scope; outcome: Compatible contributions or discriminating test.*
 
-[**Quick reference  1.4.2**](10-1-foundations.html#table-10-1-4-pluralism-and-non-monism-1-4)      /      [**Review questions**](1-4-pluralism-and-non-monism.html#1-4-2-discrimination-among-claims)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  1.4.2**](10-1-foundations.html#table-1014--pluralism-and-non-monism-14)      /      [**Review questions**](1-4-pluralism-and-non-monism.html#142-discrimination-among-claims)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Two accounts can illuminate different aspects of an event, and both may stand. When they predict incompatible outcomes for the same population under the same conditions, however, identify evidence that could distinguish them, and preserve a tie where that evidence is unavailable.
 

@@ -1,0 +1,1028 @@
+[
+  {
+    "term": "Abstraction",
+    "definition": "An abstraction retains features relevant to a purpose while omitting others. Its transfer to another case depends on whether the omitted features matter there.",
+    "url": "a-glossary-index.html#glossary-abstraction",
+    "mark": true
+  },
+  {
+    "term": "Access",
+    "definition": "The opportunity to observe an event, use a service or enter a record. An access barrier can make an affected group disappear from the evidence.",
+    "url": "a-glossary-index.html#glossary-access",
+    "mark": false
+  },
+  {
+    "term": "Accumulation",
+    "definition": "The buildup of a quantity over time as additions exceed removals. A queue grows whenever arrivals consistently exceed completions.",
+    "url": "a-glossary-index.html#glossary-accumulation",
+    "mark": true
+  },
+  {
+    "term": "Adaptation",
+    "definition": "Adaptation is the revision of an arrangement in response to experience or changing conditions. A useful review identifies what must remain stable during the change.",
+    "url": "a-glossary-index.html#glossary-adaptation",
+    "mark": false
+  },
+  {
+    "term": "Adjudication",
+    "definition": "Adjudication compares competing claims against relevant reasons and evidence. A judgment can resolve part of a disagreement while identifying what remains unsettled.",
+    "url": "a-glossary-index.html#glossary-adjudication",
+    "mark": true
+  },
+  {
+    "term": "Admissibility",
+    "definition": "The conditions a contribution must meet to deserve consideration. Admitting an account leaves its credibility and weight open for assessment.",
+    "url": "a-glossary-index.html#glossary-admissibility",
+    "mark": true
+  },
+  {
+    "term": "Adversarial testing",
+    "definition": "Adversarial testing develops a serious challenge to a preferred account and seeks evidence that could expose its weaknesses.",
+    "url": "a-glossary-index.html#glossary-adversarial-testing",
+    "mark": true
+  },
+  {
+    "term": "Agency",
+    "definition": "Agency is the capacity to act within particular conditions. A formal right to refuse an assignment may offer little practical choice when refusal threatens a livelihood.",
+    "url": "a-glossary-index.html#glossary-agency",
+    "mark": false
+  },
+  {
+    "term": "Aggregation",
+    "definition": "Combining observations into a summary. An overall rate can change when the mix of groups changes, even if every group’s rate stays constant.",
+    "url": "a-glossary-index.html#glossary-aggregation",
+    "mark": false
+  },
+  {
+    "term": "Alternative",
+    "definition": "A distinct course of action or arrangement against which to compare a proposal. Include continuation of current practice when that remains possible.",
+    "url": "a-glossary-index.html#glossary-alternative",
+    "mark": false
+  },
+  {
+    "term": "Analogy",
+    "definition": "A comparison that transfers a relationship from a familiar case to a new one. Check whether the conditions that make the relationship work also transfer.",
+    "url": "a-glossary-index.html#glossary-analogy",
+    "mark": false
+  },
+  {
+    "term": "Analytical definition",
+    "definition": "A statement identifying the scope and distinguishing features of a concept. In this manual it establishes what a component or operation covers.",
+    "url": "a-glossary-index.html#glossary-analytical-definition",
+    "mark": true
+  },
+  {
+    "term": "Analytical purpose",
+    "definition": "The analytical purpose identifies what the answer must accomplish. Describing a change, explaining it and deciding whether to repeat it require different kinds of support.",
+    "url": "a-glossary-index.html#glossary-analytical-purpose",
+    "mark": true
+  },
+  {
+    "term": "Anomaly",
+    "definition": "An observation that conflicts with an expectation. Check the record before treating the discrepancy as grounds to revise an explanation.",
+    "url": "a-glossary-index.html#glossary-anomaly",
+    "mark": false
+  },
+  {
+    "term": "Architecture",
+    "definition": "Architecture describes how the parts of a design fit together, where decisions occur and how information or resources pass between parts.",
+    "url": "a-glossary-index.html#glossary-architecture",
+    "mark": false
+  },
+  {
+    "term": "Assumption",
+    "definition": "An assumption is a proposition an argument takes for granted. Making it explicit lets a reader test whether the conclusion survives a plausible alternative.",
+    "url": "a-glossary-index.html#glossary-assumption",
+    "mark": true
+  },
+  {
+    "term": "Authority",
+    "definition": "The recognized right to make or enforce a decision within a particular scope. People may hold authority while lacking the resources to exercise it.",
+    "url": "a-glossary-index.html#glossary-authority",
+    "mark": false
+  },
+  {
+    "term": "Baseline",
+    "definition": "The reference condition used to assess change. A historical baseline may need adjustment when circumstances have changed independently of the intervention.",
+    "url": "b-glossary-index.html#glossary-baseline",
+    "mark": false
+  },
+  {
+    "term": "Bias",
+    "definition": "A systematic tendency for a procedure to produce a distorted result. A larger sample cannot by itself repair a selection rule that excludes a relevant group.",
+    "url": "b-glossary-index.html#glossary-bias",
+    "mark": true
+  },
+  {
+    "term": "Bottleneck",
+    "definition": "The point that limits the rate at which work passes through a system. Adding capacity elsewhere may only increase the queue at that point.",
+    "url": "b-glossary-index.html#glossary-bottleneck",
+    "mark": true
+  },
+  {
+    "term": "Boundary",
+    "definition": "A boundary sets the people, processes, places and time periods an inquiry includes. Changing it can reveal that a local improvement transfers work elsewhere.",
+    "url": "b-glossary-index.html#glossary-boundary",
+    "mark": true
+  },
+  {
+    "term": "Break-even value",
+    "definition": "The value of an uncertain quantity or weight at which two options have equal scores. Values on either side may favor different choices.",
+    "url": "b-glossary-index.html#glossary-break-even-value",
+    "mark": true
+  },
+  {
+    "term": "Capability",
+    "definition": "Capability is the effective ability to perform an activity under specified conditions. Equipment contributes only when people can access, operate and maintain it.",
+    "url": "c-glossary-index.html#glossary-capability",
+    "mark": false
+  },
+  {
+    "term": "Capacity",
+    "definition": "The amount of work a person or system can perform over a specified period under stated conditions.",
+    "url": "c-glossary-index.html#glossary-capacity",
+    "mark": false
+  },
+  {
+    "term": "Causal attribution",
+    "definition": "A judgment about how much of an observed change arose from a particular factor. It requires a credible account of what would otherwise have happened.",
+    "url": "c-glossary-index.html#glossary-causal-attribution",
+    "mark": true
+  },
+  {
+    "term": "Causation",
+    "definition": "A causal claim says that changing a factor would make a difference to an outcome under specified conditions. A credible account explains why the difference arises.",
+    "url": "c-glossary-index.html#glossary-causation",
+    "mark": true
+  },
+  {
+    "term": "Claim",
+    "definition": "An assertion that someone might rely on. A precise claim identifies the subject, the asserted relationship and the conditions under which it holds.",
+    "url": "c-glossary-index.html#glossary-claim",
+    "mark": false
+  },
+  {
+    "term": "Closure",
+    "definition": "A decision to stop inquiry for a particular purpose. State what has been settled, what remains open and who can request further review.",
+    "url": "c-glossary-index.html#glossary-closure",
+    "mark": false
+  },
+  {
+    "term": "Collective inquiry",
+    "definition": "Collective inquiry organizes the contributions of several people so that they can compare evidence, question assumptions and preserve important disagreements.",
+    "url": "c-glossary-index.html#glossary-collective-inquiry",
+    "mark": true
+  },
+  {
+    "term": "Comparability",
+    "definition": "Comparability is the degree to which differences in definitions, populations, time periods and conditions allow a comparison to answer the intended question.",
+    "url": "c-glossary-index.html#glossary-comparability",
+    "mark": false
+  },
+  {
+    "term": "Component",
+    "definition": "A subdivision of a domain that groups operations addressing a shared analytical problem. For example, §6.1 brings together evidence tracing and independence assessment.",
+    "url": "c-glossary-index.html#glossary-component",
+    "mark": false
+  },
+  {
+    "term": "Conceptual analysis",
+    "definition": "Conceptual analysis clarifies how a term is used, which cases it includes and where a change in meaning would alter an argument.",
+    "url": "c-glossary-index.html#glossary-conceptual-analysis",
+    "mark": true
+  },
+  {
+    "term": "Confidence",
+    "definition": "The degree of reliance a judgment merits given its evidence, remaining objections and scope. Explain what would raise or lower that confidence.",
+    "url": "c-glossary-index.html#glossary-confidence",
+    "mark": false
+  },
+  {
+    "term": "Configuration",
+    "definition": "A configuration is a particular combination of roles, rules, resources and settings. A change that works in one combination may fail in another.",
+    "url": "c-glossary-index.html#glossary-configuration",
+    "mark": false
+  },
+  {
+    "term": "Confounding",
+    "definition": "A distortion that arises when a factor influences both exposure to a proposed cause and the outcome under study.",
+    "url": "c-glossary-index.html#glossary-confounding",
+    "mark": true
+  },
+  {
+    "term": "Constitutive critique",
+    "definition": "Constitutive critique examines the rules and categories that define an arrangement, including who counts, what gets measured and which choices participants may make.",
+    "url": "c-glossary-index.html#glossary-constitutive-critique",
+    "mark": true
+  },
+  {
+    "term": "Constitutive dimension",
+    "definition": "The analytical distinction between a relatively constituted totality and its differentiated particularities, including their relations and mediation. It is independent of modal status.",
+    "url": "c-glossary-index.html#glossary-constitutive-dimension",
+    "mark": true
+  },
+  {
+    "term": "Constraint",
+    "definition": "A condition that limits available actions or outcomes. Test whether a rule, resource shortage or physical limit is responsible before deciding how to respond.",
+    "url": "c-glossary-index.html#glossary-constraint",
+    "mark": false
+  },
+  {
+    "term": "Context",
+    "definition": "The surrounding conditions that affect the meaning or operation of a relationship. A procedure can depend on local practices absent from another setting.",
+    "url": "c-glossary-index.html#glossary-context",
+    "mark": false
+  },
+  {
+    "term": "Contradiction",
+    "definition": "A practical contradiction arises when meeting one requirement erodes the conditions for meeting another, as when cutting training hours undermines a service commitment.",
+    "url": "c-glossary-index.html#glossary-contradiction",
+    "mark": true
+  },
+  {
+    "term": "Corroboration",
+    "definition": "Additional support for a claim from evidence that can reveal errors in the original source. Repeating a source adds little protection against its blind spots.",
+    "url": "c-glossary-index.html#glossary-corroboration",
+    "mark": true
+  },
+  {
+    "term": "Counterfactual",
+    "definition": "A counterfactual describes a plausible alternative course of events under a specified change. It provides a comparison for judging the difference an intervention made.",
+    "url": "c-glossary-index.html#glossary-counterfactual",
+    "mark": true
+  },
+  {
+    "term": "Criterion",
+    "definition": "A criterion is a standard for judging an option. Reliable access is a criterion a team might assess using several measures, including cancellations and waiting times.",
+    "url": "c-glossary-index.html#glossary-criterion",
+    "mark": false
+  },
+  {
+    "term": "Critical Technical Pluralism (CTP)",
+    "definition": "A meta-methodology for choosing, combining and revising approaches to inquiry in light of a question, its purpose and its conditions.",
+    "url": "c-glossary-index.html#glossary-critical-technical-pluralism-ctp",
+    "mark": true
+  },
+  {
+    "term": "CTP Body of Knowledge (CTPBOK)",
+    "definition": "The reference manual that organizes CTP into domains, components and operations. Users select relevant entries according to their purpose.",
+    "url": "c-glossary-index.html#glossary-ctp-body-of-knowledge-ctpbok",
+    "mark": true
+  },
+  {
+    "term": "Decision record",
+    "definition": "A record of the alternatives, criteria, evidence and reasons for a choice. It allows a reviewer to identify which change would reverse the decision.",
+    "url": "d-glossary-index.html#glossary-decision-record",
+    "mark": true
+  },
+  {
+    "term": "Delay",
+    "definition": "The interval between an action and its effect. Reviewing a change too early may miss later benefits or harms.",
+    "url": "d-glossary-index.html#glossary-delay",
+    "mark": false
+  },
+  {
+    "term": "Denominator",
+    "definition": "The quantity against which a count is expressed as a rate or proportion. Its inclusion rules determine whom the result describes.",
+    "url": "d-glossary-index.html#glossary-denominator",
+    "mark": true
+  },
+  {
+    "term": "Dependency",
+    "definition": "A dependency exists when one party needs a condition, resource or action supplied by another. The cost of interruption depends partly on available substitutes.",
+    "url": "d-glossary-index.html#glossary-dependency",
+    "mark": true
+  },
+  {
+    "term": "Desirability",
+    "definition": "The degree to which an option serves defensible aims for the parties concerned. People may agree that a proposal can work while disagreeing about its worth.",
+    "url": "d-glossary-index.html#glossary-desirability",
+    "mark": true
+  },
+  {
+    "term": "Discovery",
+    "definition": "Discovery generates new candidate explanations or designs by investigating surprises, borrowing relationships from another setting or changing how the problem is represented.",
+    "url": "d-glossary-index.html#glossary-discovery",
+    "mark": false
+  },
+  {
+    "term": "Discriminating evidence",
+    "definition": "An observation that favors one account because its rivals predict a different result. Evidence expected under every account does little to resolve the dispute.",
+    "url": "d-glossary-index.html#glossary-discriminating-evidence",
+    "mark": true
+  },
+  {
+    "term": "Distributional analysis",
+    "definition": "Distributional analysis traces the benefits, burdens and risks of a change to the particular groups that experience them, including those outside the decision process.",
+    "url": "d-glossary-index.html#glossary-distributional-analysis",
+    "mark": true
+  },
+  {
+    "term": "Domain",
+    "definition": "One of eight broad areas of inquiry in this reference. A single practical question may require operations from several domains.",
+    "url": "d-glossary-index.html#glossary-domain",
+    "mark": false
+  },
+  {
+    "term": "Emergence",
+    "definition": "A pattern that arises through interactions among parts. A traffic jam can develop even when no driver intends to obstruct the road.",
+    "url": "e-glossary-index.html#glossary-emergence",
+    "mark": true
+  },
+  {
+    "term": "Enabling condition",
+    "definition": "A circumstance that allows a capability to be exercised. Access to a system may require a current credential even when training is complete.",
+    "url": "e-glossary-index.html#glossary-enabling-condition",
+    "mark": true
+  },
+  {
+    "term": "Error",
+    "definition": "A discrepancy between what a record or estimate reports and the quantity or event it is meant to represent.",
+    "url": "e-glossary-index.html#glossary-error",
+    "mark": false
+  },
+  {
+    "term": "Evaluation",
+    "definition": "An assessment of a claim, option or outcome against stated criteria. Readers need to know why the criteria apply and whose interests they reflect.",
+    "url": "e-glossary-index.html#glossary-evaluation",
+    "mark": false
+  },
+  {
+    "term": "Evidence",
+    "definition": "Evidence is information that bears on a claim. Its force depends on how people obtained it, what the record omits and how well it distinguishes competing accounts.",
+    "url": "e-glossary-index.html#glossary-evidence",
+    "mark": true
+  },
+  {
+    "term": "Experimental design",
+    "definition": "Experimental design sets out what will vary, what will be compared and how results will be assessed so the test can answer a specified question.",
+    "url": "e-glossary-index.html#glossary-experimental-design",
+    "mark": true
+  },
+  {
+    "term": "Explication",
+    "definition": "An explanation that develops the meaning of a definition by clarifying its implications, boundaries or use in a concrete case.",
+    "url": "e-glossary-index.html#glossary-explication",
+    "mark": true
+  },
+  {
+    "term": "Failure mode",
+    "definition": "A particular way an arrangement or line of reasoning can fail. Identifying the mechanism of failure helps select a correction.",
+    "url": "f-glossary-index.html#glossary-failure-mode",
+    "mark": true
+  },
+  {
+    "term": "Fallibilism",
+    "definition": "Fallibilism holds that even a well-supported belief may require correction. Realism allows that the object of inquiry can resist our preferred interpretation.",
+    "url": "f-glossary-index.html#glossary-fallibilism",
+    "mark": true
+  },
+  {
+    "term": "Feasibility",
+    "definition": "Feasibility is the ability to carry out a proposal with the resources, permissions, knowledge and time available in the specified setting.",
+    "url": "f-glossary-index.html#glossary-feasibility",
+    "mark": true
+  },
+  {
+    "term": "Feedback",
+    "definition": "A process in which the effects of an activity influence its later operation. A backlog may generate repeat calls that further slow responses.",
+    "url": "f-glossary-index.html#glossary-feedback",
+    "mark": false
+  },
+  {
+    "term": "Framing",
+    "definition": "The way an inquiry defines its problem, relevant parties and acceptable answers. Framing delay as a staffing issue may hide avoidable approval steps.",
+    "url": "f-glossary-index.html#glossary-framing",
+    "mark": false
+  },
+  {
+    "term": "Function",
+    "definition": "A function is the contribution an activity makes to a specified outcome or system. Its actual contribution can differ from its stated purpose.",
+    "url": "f-glossary-index.html#glossary-function",
+    "mark": false
+  },
+  {
+    "term": "Functional equivalence",
+    "definition": "Two arrangements are functionally equivalent for a purpose when both meet the specified requirement under relevant conditions. They may differ in cost, access or control.",
+    "url": "f-glossary-index.html#glossary-functional-equivalence",
+    "mark": true
+  },
+  {
+    "term": "Handoff",
+    "definition": "The transfer of a finding to another person, operation or decision. Include its source, scope and unresolved uncertainty so the recipient can judge its use.",
+    "url": "h-glossary-index.html#glossary-handoff",
+    "mark": false
+  },
+  {
+    "term": "Historical contingency",
+    "definition": "An arrangement is historically contingent when its present form depends on a particular sequence of events that could plausibly have unfolded differently.",
+    "url": "h-glossary-index.html#glossary-historical-contingency",
+    "mark": true
+  },
+  {
+    "term": "Hypothesis",
+    "definition": "A proposed explanation or relationship that guides inquiry. Specify what would be expected if it held and what would count against it.",
+    "url": "h-glossary-index.html#glossary-hypothesis",
+    "mark": true
+  },
+  {
+    "term": "Ideology",
+    "definition": "Ideology refers here to patterns of interpretation that make particular social arrangements appear natural, necessary or legitimate. Assess specific claims on their evidence as well.",
+    "url": "i-glossary-index.html#glossary-ideology",
+    "mark": true
+  },
+  {
+    "term": "Ignorance",
+    "definition": "A gap in knowledge that matters to a judgment. Some gaps can be named and investigated, while others become visible only after a surprise.",
+    "url": "i-glossary-index.html#glossary-ignorance",
+    "mark": true
+  },
+  {
+    "term": "Independence of evidence",
+    "definition": "The extent to which sources can support a claim without sharing the same routes to error. Separate authors may still rely on one underlying register.",
+    "url": "i-glossary-index.html#glossary-independence-of-evidence",
+    "mark": true
+  },
+  {
+    "term": "Indicator",
+    "definition": "An observable measure used to track an objective. A rise in the indicator supports a claim of improvement only while the relationship to the objective holds.",
+    "url": "i-glossary-index.html#glossary-indicator",
+    "mark": false
+  },
+  {
+    "term": "Inference",
+    "definition": "The move from evidence or premises to a conclusion. A sound assessment makes the connecting reason explicit and considers competing interpretations.",
+    "url": "i-glossary-index.html#glossary-inference",
+    "mark": true
+  },
+  {
+    "term": "Input",
+    "definition": "The evidence, assumptions, decisions or resources an operation requires. A missing input may limit the strength of the output.",
+    "url": "i-glossary-index.html#glossary-input",
+    "mark": false
+  },
+  {
+    "term": "Institution",
+    "definition": "A durable arrangement of rules, roles and expectations that shapes recurring activity. Informal practices can reinforce or weaken its formal rules.",
+    "url": "i-glossary-index.html#glossary-institution",
+    "mark": false
+  },
+  {
+    "term": "Integration",
+    "definition": "Integration connects findings while preserving their scope and assumptions. The connecting account explains how one process affects another.",
+    "url": "i-glossary-index.html#glossary-integration",
+    "mark": false
+  },
+  {
+    "term": "Intellectual operation",
+    "definition": "A defined act of inquiry, such as tracing evidence or comparing explanations, that changes what someone can understand, decide or do.",
+    "url": "i-glossary-index.html#glossary-intellectual-operation",
+    "mark": true
+  },
+  {
+    "term": "Interest",
+    "definition": "A stake a party has in an outcome. People may have interests they have yet to express or recognize.",
+    "url": "i-glossary-index.html#glossary-interest",
+    "mark": false
+  },
+  {
+    "term": "Interoperability",
+    "definition": "Methods are interoperable when an output can serve as an input elsewhere without losing the definitions, qualifications or units needed for its use.",
+    "url": "i-glossary-index.html#glossary-interoperability",
+    "mark": true
+  },
+  {
+    "term": "Interpretive inquiry",
+    "definition": "Interpretive inquiry reconstructs how participants understand an action or experience in context. Different roles may give the same event different meanings.",
+    "url": "i-glossary-index.html#glossary-interpretive-inquiry",
+    "mark": true
+  },
+  {
+    "term": "Intervention",
+    "definition": "An intervention is a deliberate change intended to influence an outcome. The case for acting depends on expected effects, possible harms and the consequences of waiting.",
+    "url": "i-glossary-index.html#glossary-intervention",
+    "mark": false
+  },
+  {
+    "term": "Intervention fidelity",
+    "definition": "The extent to which a team delivered an intervention as planned. Check delivery before attributing a disappointing result to the design.",
+    "url": "i-glossary-index.html#glossary-intervention-fidelity",
+    "mark": true
+  },
+  {
+    "term": "Legitimacy",
+    "definition": "The grounds on which people can justify a rule, authority or decision to those affected by it. Technical success alone leaves this question open.",
+    "url": "l-glossary-index.html#glossary-legitimacy",
+    "mark": false
+  },
+  {
+    "term": "Level of analysis",
+    "definition": "The level of analysis is the scale at which a claim applies. A pattern across teams can arise even when no individual team shows that pattern. A unit may be a relative totality or particular depending on the reference relation.",
+    "url": "l-glossary-index.html#glossary-level-of-analysis",
+    "mark": true
+  },
+  {
+    "term": "Lived experience",
+    "definition": "Lived experience is how a person encounters and makes sense of a situation. A waiting-time average can conceal the strain of waiting without knowing when help will arrive.",
+    "url": "l-glossary-index.html#glossary-lived-experience",
+    "mark": true
+  },
+  {
+    "term": "Material constraint",
+    "definition": "A material constraint limits an activity through conditions such as space, equipment, energy or available labor. Identify where the limit binds and over what period.",
+    "url": "m-glossary-index.html#glossary-material-constraint",
+    "mark": true
+  },
+  {
+    "term": "Material feasibility",
+    "definition": "The availability of the labor, resources, infrastructure and time needed to realize an arrangement in a specific setting.",
+    "url": "m-glossary-index.html#glossary-material-feasibility",
+    "mark": true
+  },
+  {
+    "term": "Material grounding",
+    "definition": "An account is materially grounded when it identifies the labor, time, infrastructure and resources that make an activity possible and keep it going.",
+    "url": "m-glossary-index.html#glossary-material-grounding",
+    "mark": true
+  },
+  {
+    "term": "Mechanism",
+    "definition": "A mechanism is the process through which an outcome comes about. A reminder can improve attendance by giving someone enough time to rearrange a shift.",
+    "url": "m-glossary-index.html#glossary-mechanism",
+    "mark": true
+  },
+  {
+    "term": "Mediation",
+    "definition": "A concrete relation or process through which constituent and configuration-level conditions, properties or effects connect: for example coordination, dependency, recognition, aggregation or feedback. A bridge must be warranted, not assumed.",
+    "url": "m-glossary-index.html#glossary-mediation",
+    "mark": true
+  },
+  {
+    "term": "Meta-ethics",
+    "definition": "Meta-ethics examines what moral claims mean and what could justify them. It helps distinguish disagreement about a principle from disagreement about how to apply it.",
+    "url": "m-glossary-index.html#glossary-meta-ethics",
+    "mark": true
+  },
+  {
+    "term": "Meta-methodology",
+    "definition": "Inquiry into how people select, combine, evaluate and revise methodologies, including the assumptions that guide those choices.",
+    "url": "m-glossary-index.html#glossary-meta-methodology",
+    "mark": true
+  },
+  {
+    "term": "Method",
+    "definition": "An organized way of answering a question, such as observation, comparative analysis or an experiment.",
+    "url": "m-glossary-index.html#glossary-method",
+    "mark": false
+  },
+  {
+    "term": "Method selection",
+    "definition": "Method selection matches the question that matters most to an operation capable of answering it with the available evidence and resources.",
+    "url": "m-glossary-index.html#glossary-method-selection",
+    "mark": true
+  },
+  {
+    "term": "Methodological conflict",
+    "definition": "A methodological conflict arises when approaches use incompatible assumptions, definitions or standards of support. Locating the disagreement helps determine whether it can be resolved.",
+    "url": "m-glossary-index.html#glossary-methodological-conflict",
+    "mark": true
+  },
+  {
+    "term": "Methodological economy",
+    "definition": "Methodological economy weighs the likely value of further inquiry against the time, expense and consequences of delay.",
+    "url": "m-glossary-index.html#glossary-methodological-economy",
+    "mark": true
+  },
+  {
+    "term": "Methodology",
+    "definition": "The rationale and arrangement of methods used for a particular inquiry. It explains why the selected methods can answer the question together.",
+    "url": "m-glossary-index.html#glossary-methodology",
+    "mark": true
+  },
+  {
+    "term": "Modal differentiation",
+    "definition": "Distinguishing the senses in which something is possible. An internally consistent design may remain beyond available technical means or resources.",
+    "url": "m-glossary-index.html#glossary-modal-differentiation",
+    "mark": true
+  },
+  {
+    "term": "Modal dimension",
+    "definition": "The analytical distinction between actuality and possibility under specified conditions, applicable to both totalities and particulars.",
+    "url": "m-glossary-index.html#glossary-modal-dimension",
+    "mark": true
+  },
+  {
+    "term": "Model",
+    "definition": "A model represents selected features and relationships for a defined purpose. A model that forecasts demand accurately may still give poor explanations of its causes.",
+    "url": "m-glossary-index.html#glossary-model",
+    "mark": false
+  },
+  {
+    "term": "Monitoring",
+    "definition": "Repeated observation of conditions and results so responsible parties can detect change and decide when to intervene.",
+    "url": "m-glossary-index.html#glossary-monitoring",
+    "mark": false
+  },
+  {
+    "term": "Necessary condition",
+    "definition": "A condition without which the specified outcome cannot occur. Its presence alone may leave other requirements unmet.",
+    "url": "n-glossary-index.html#glossary-necessary-condition",
+    "mark": true
+  },
+  {
+    "term": "Need",
+    "definition": "A condition required for a person, activity or system to function or flourish in a specified respect.",
+    "url": "n-glossary-index.html#glossary-need",
+    "mark": false
+  },
+  {
+    "term": "Normative judgment",
+    "definition": "A judgment about what ought to be done or valued. Its justification depends on reasons for accepting the underlying standard.",
+    "url": "n-glossary-index.html#glossary-normative-judgment",
+    "mark": true
+  },
+  {
+    "term": "Normative transparency",
+    "definition": "A judgment is normatively transparent when readers can identify the values it uses, who endorsed them and how a different priority would change the result.",
+    "url": "n-glossary-index.html#glossary-normative-transparency",
+    "mark": true
+  },
+  {
+    "term": "Objective",
+    "definition": "An outcome a person or group chooses to pursue. A clear objective identifies the intended change and the people it should benefit.",
+    "url": "o-glossary-index.html#glossary-objective",
+    "mark": false
+  },
+  {
+    "term": "Objective formation",
+    "definition": "Objective formation is the process through which people translate needs, interests and values into goals. The choice of a measurable target can shift the original priority.",
+    "url": "o-glossary-index.html#glossary-objective-formation",
+    "mark": true
+  },
+  {
+    "term": "Objective plurality",
+    "definition": "Objective plurality arises when a decision must accommodate several goals that may belong to different parties and resist reduction to a single score.",
+    "url": "o-glossary-index.html#glossary-objective-plurality",
+    "mark": true
+  },
+  {
+    "term": "Observation",
+    "definition": "Something a person or instrument registers under particular conditions. Explain how the event became observable before drawing a wider conclusion.",
+    "url": "o-glossary-index.html#glossary-observation",
+    "mark": false
+  },
+  {
+    "term": "Ontology",
+    "definition": "Ontology concerns what exists and what makes something the kind of thing it is. A building can survive the dissolution of the organization that owns it.",
+    "url": "o-glossary-index.html#glossary-ontology",
+    "mark": true
+  },
+  {
+    "term": "Operation",
+    "definition": "The smallest numbered unit of practice in the manual. Each operation identifies a purpose, inputs, a procedure and criteria for evaluating the result.",
+    "url": "o-glossary-index.html#glossary-operation",
+    "mark": false
+  },
+  {
+    "term": "Opportunity cost",
+    "definition": "The value of the best alternative forgone when resources are committed to a choice. Include displaced work even when it creates no cash expense.",
+    "url": "o-glossary-index.html#glossary-opportunity-cost",
+    "mark": true
+  },
+  {
+    "term": "Output",
+    "definition": "The result an operation makes available for further use. A narrower claim or a precisely identified disagreement can be a useful output.",
+    "url": "o-glossary-index.html#glossary-output",
+    "mark": false
+  },
+  {
+    "term": "Parameter",
+    "definition": "A setting that can vary while the organizing rules of an arrangement remain fixed, such as the number of staff assigned to a shift.",
+    "url": "p-glossary-index.html#glossary-parameter",
+    "mark": false
+  },
+  {
+    "term": "Parametric critique",
+    "definition": "An examination of whether different settings within an existing arrangement would improve its performance.",
+    "url": "p-glossary-index.html#glossary-parametric-critique",
+    "mark": true
+  },
+  {
+    "term": "Particularity",
+    "definition": "The differentiated identity, properties, relations, agency or conditions of an entity or process considered in relation to a specified configuration. A particular may itself constitute a totality at another grain.",
+    "url": "p-glossary-index.html#glossary-particularity",
+    "mark": true
+  },
+  {
+    "term": "Path dependence",
+    "definition": "The influence of earlier choices on the cost or availability of later options. A long-standing software platform may make migration expensive.",
+    "url": "p-glossary-index.html#glossary-path-dependence",
+    "mark": true
+  },
+  {
+    "term": "Pilot",
+    "definition": "A limited implementation that tests delivery in a real setting. The conditions of a pilot may differ substantially from those of full deployment.",
+    "url": "p-glossary-index.html#glossary-pilot",
+    "mark": false
+  },
+  {
+    "term": "Pluralism",
+    "definition": "Pluralism allows several approaches to inform a judgment while requiring each claim to meet standards appropriate to the question it answers.",
+    "url": "p-glossary-index.html#glossary-pluralism",
+    "mark": true
+  },
+  {
+    "term": "Population",
+    "definition": "The full set of cases a claim is meant to describe. Compare it with the cases that actually entered the data.",
+    "url": "p-glossary-index.html#glossary-population",
+    "mark": false
+  },
+  {
+    "term": "Possibility frontier",
+    "definition": "The possibility frontier marks the limit of what appears attainable under stated conditions. New knowledge or investment can change the boundary or reveal an earlier mistake.",
+    "url": "p-glossary-index.html#glossary-possibility-frontier",
+    "mark": true
+  },
+  {
+    "term": "Possibility space",
+    "definition": "A possibility space contains the arrangements an inquiry can specify under stated assumptions. Changing a rule or a dependency may reveal previously excluded options.",
+    "url": "p-glossary-index.html#glossary-possibility-space",
+    "mark": true
+  },
+  {
+    "term": "Power",
+    "definition": "Power is the capacity to shape other people’s options, decisions or exposure to consequences. Control of a hard-to-replace resource is one source of power.",
+    "url": "p-glossary-index.html#glossary-power",
+    "mark": false
+  },
+  {
+    "term": "Preference",
+    "definition": "A ranking or expressed inclination among alternatives. The choices people make can also reflect limited access or pressure.",
+    "url": "p-glossary-index.html#glossary-preference",
+    "mark": false
+  },
+  {
+    "term": "Problematization",
+    "definition": "Problematization separates the condition that prompted concern from the expectations, explanations and proposed remedies built into the question.",
+    "url": "p-glossary-index.html#glossary-problematization",
+    "mark": true
+  },
+  {
+    "term": "Prototype",
+    "definition": "An early version of a design used to investigate a specific feature or interaction before committing to implementation.",
+    "url": "p-glossary-index.html#glossary-prototype",
+    "mark": false
+  },
+  {
+    "term": "Provenance",
+    "definition": "The history of how information was produced, selected, transformed and passed on. It helps identify where several reports share an origin.",
+    "url": "p-glossary-index.html#glossary-provenance",
+    "mark": true
+  },
+  {
+    "term": "Provisional closure",
+    "definition": "Provisional closure ends an inquiry for a stated purpose while recording the limits of the answer and the conditions under which it should be reconsidered.",
+    "url": "p-glossary-index.html#glossary-provisional-closure",
+    "mark": true
+  },
+  {
+    "term": "Reachability",
+    "definition": "The existence of a credible path from current conditions to a proposed state, including the resources and permissions needed along the way.",
+    "url": "r-glossary-index.html#glossary-reachability",
+    "mark": true
+  },
+  {
+    "term": "Rebutter",
+    "definition": "A reason to believe a conclusion is false. A dated receipt can rebut a claim that no payment occurred.",
+    "url": "r-glossary-index.html#glossary-rebutter",
+    "mark": true
+  },
+  {
+    "term": "Reflexivity",
+    "definition": "Reflexivity examines how the investigator’s position, categories and methods shaped what became visible and how the result was interpreted.",
+    "url": "r-glossary-index.html#glossary-reflexivity",
+    "mark": true
+  },
+  {
+    "term": "Relative constitution",
+    "definition": "The relation-dependent status of a configuration as a totality or of an entity as a particular. Reference boundary, level and question must be specified; overlapping and non-nested relations are possible.",
+    "url": "r-glossary-index.html#glossary-relative-constitution",
+    "mark": true
+  },
+  {
+    "term": "Reopening trigger",
+    "definition": "An event or threshold that calls for a fresh review of a provisional conclusion. Assign someone to monitor it and initiate review.",
+    "url": "r-glossary-index.html#glossary-reopening-trigger",
+    "mark": true
+  },
+  {
+    "term": "Representativeness",
+    "definition": "How closely the observed cases reflect the population in respects that matter to the claim. The answer can differ across properties of the same sample.",
+    "url": "r-glossary-index.html#glossary-representativeness",
+    "mark": true
+  },
+  {
+    "term": "Reproduction",
+    "definition": "The recurring work that renews the resources, skills and relationships an activity depends on over time.",
+    "url": "r-glossary-index.html#glossary-reproduction",
+    "mark": false
+  },
+  {
+    "term": "Reversibility",
+    "definition": "The extent to which an action and its consequences can be undone within tolerable time and cost. Restoring a rule may leave earlier harms in place.",
+    "url": "r-glossary-index.html#glossary-reversibility",
+    "mark": false
+  },
+  {
+    "term": "Robustness",
+    "definition": "The ability of a conclusion or design to remain acceptable across plausible variations in assumptions or conditions.",
+    "url": "r-glossary-index.html#glossary-robustness",
+    "mark": false
+  },
+  {
+    "term": "Scope",
+    "definition": "The range of cases, conditions and periods to which a claim applies. State it explicitly when passing a result to another user.",
+    "url": "s-glossary-index.html#glossary-scope",
+    "mark": false
+  },
+  {
+    "term": "Selection",
+    "definition": "The process that determines which cases enter an observation or record. Eligibility rules and willingness to participate can both affect selection.",
+    "url": "s-glossary-index.html#glossary-selection",
+    "mark": false
+  },
+  {
+    "term": "Sensitivity analysis",
+    "definition": "Varying assumptions or weights to see when a conclusion changes. Report the threshold and whether reaching it is plausible.",
+    "url": "s-glossary-index.html#glossary-sensitivity-analysis",
+    "mark": true
+  },
+  {
+    "term": "Simulation",
+    "definition": "An investigation of how a model behaves under specified conditions. Applying its results to practice depends on how well the model represents that setting.",
+    "url": "s-glossary-index.html#glossary-simulation",
+    "mark": false
+  },
+  {
+    "term": "Spillover",
+    "definition": "An effect on people or activities outside the immediate target of an intervention, such as extra work transferred to another team.",
+    "url": "s-glossary-index.html#glossary-spillover",
+    "mark": true
+  },
+  {
+    "term": "Stakeholder",
+    "definition": "A person or group that can affect a decision or experience its consequences, including those without formal representation.",
+    "url": "s-glossary-index.html#glossary-stakeholder",
+    "mark": false
+  },
+  {
+    "term": "Standpoint",
+    "definition": "A standpoint is the position from which someone encounters a situation. Duties, access and exposure to consequences can shape what that person notices or can safely report.",
+    "url": "s-glossary-index.html#glossary-standpoint",
+    "mark": true
+  },
+  {
+    "term": "Stop condition",
+    "definition": "An agreed circumstance that requires a trial to pause or end. Specify who can act and how participants will be protected.",
+    "url": "s-glossary-index.html#glossary-stop-condition",
+    "mark": true
+  },
+  {
+    "term": "Structure",
+    "definition": "Structure is the arrangement of parts and relationships that channels action. A reporting hierarchy, for example, determines who can formally approve a change.",
+    "url": "s-glossary-index.html#glossary-structure",
+    "mark": false
+  },
+  {
+    "term": "Sufficient condition",
+    "definition": "A condition or combination of conditions that guarantees a specified outcome within the stated scope.",
+    "url": "s-glossary-index.html#glossary-sufficient-condition",
+    "mark": true
+  },
+  {
+    "term": "Synthesis",
+    "definition": "An account that brings findings together into a justified answer while retaining important qualifications and unresolved disagreements.",
+    "url": "s-glossary-index.html#glossary-synthesis",
+    "mark": false
+  },
+  {
+    "term": "Technical possibility",
+    "definition": "The existence of a workable means of realizing an idea in principle. Local resources and permissions still require assessment.",
+    "url": "t-glossary-index.html#glossary-technical-possibility",
+    "mark": true
+  },
+  {
+    "term": "Technical rationality",
+    "definition": "Technical rationality examines how a design or action could achieve an end under specific conditions. It leaves the legitimacy of that end open to separate scrutiny.",
+    "url": "t-glossary-index.html#glossary-technical-rationality",
+    "mark": true
+  },
+  {
+    "term": "Temporal sequence",
+    "definition": "A temporal sequence describes the order and spacing of events. Delays, repeated exposure and accumulation can change the effect of an otherwise identical action.",
+    "url": "t-glossary-index.html#glossary-temporal-sequence",
+    "mark": true
+  },
+  {
+    "term": "Testimony",
+    "definition": "Information received through another person’s account. Its value depends on the person’s access to the event and the conditions under which they report it.",
+    "url": "t-glossary-index.html#glossary-testimony",
+    "mark": false
+  },
+  {
+    "term": "Threshold",
+    "definition": "A value at which a decision, classification or ranking changes. Explain who set it and what follows from crossing it.",
+    "url": "t-glossary-index.html#glossary-threshold",
+    "mark": false
+  },
+  {
+    "term": "Tool or technique",
+    "definition": "A means of carrying out an operation. A dependency register, for example, helps a team document who relies on whom.",
+    "url": "t-glossary-index.html#glossary-tool-or-technique",
+    "mark": false
+  },
+  {
+    "term": "Totality",
+    "definition": "A relatively bounded, organized configuration of entities, relations, processes and conditions treated as a whole for a specified question. It can itself be a particular in another configuration; no analytical supremacy follows.",
+    "url": "t-glossary-index.html#glossary-totality",
+    "mark": true
+  },
+  {
+    "term": "Traceability",
+    "definition": "The ability to follow a claim back through its supporting records, assumptions and transformations to the original evidence.",
+    "url": "t-glossary-index.html#glossary-traceability",
+    "mark": true
+  },
+  {
+    "term": "Trade-off",
+    "definition": "A trade-off occurs when gaining more of one valued outcome requires sacrificing another under the options currently available.",
+    "url": "t-glossary-index.html#glossary-trade-off",
+    "mark": true
+  },
+  {
+    "term": "Transition",
+    "definition": "A transition is the sequence of changes connecting a current arrangement to a proposed one. Each intermediate stage needs support while essential services continue.",
+    "url": "t-glossary-index.html#glossary-transition",
+    "mark": false
+  },
+  {
+    "term": "Transversal dimension",
+    "definition": "An orientation relevant across more than one domain or operation, not itself an extra domain, stage or required procedure.",
+    "url": "t-glossary-index.html#glossary-transversal-dimension",
+    "mark": true
+  },
+  {
+    "term": "Uncertainty",
+    "definition": "Uncertainty concerns what remains unknown or variable in a judgment. The appropriate response depends on what can be learned and what would change the decision.",
+    "url": "u-glossary-index.html#glossary-uncertainty",
+    "mark": true
+  },
+  {
+    "term": "Undercutter",
+    "definition": "A reason to doubt the connection between evidence and conclusion. A faulty clock weakens an inference about arrival time without proving the person was late.",
+    "url": "u-glossary-index.html#glossary-undercutter",
+    "mark": true
+  },
+  {
+    "term": "Unit of analysis",
+    "definition": "The entity a conclusion describes. A register may count visits while the inquiry concerns households, each of which may make several visits.",
+    "url": "u-glossary-index.html#glossary-unit-of-analysis",
+    "mark": true
+  },
+  {
+    "term": "Unity and plurality",
+    "definition": "Unity concerns integration or a common arrangement; plurality concerns differentiated alternatives or constituents. Both may be open to revision or rigid, and neither alone establishes monism, autonomy or desirability.",
+    "url": "u-glossary-index.html#glossary-unity-and-plurality",
+    "mark": true
+  },
+  {
+    "term": "Validation",
+    "definition": "Validation examines whether a method or representation supports the intended use under relevant conditions. The test must address the specific claim made for it.",
+    "url": "v-glossary-index.html#glossary-validation",
+    "mark": true
+  },
+  {
+    "term": "Verification",
+    "definition": "Checking whether an implementation or calculation follows its specification. A verified formula can still answer the wrong question.",
+    "url": "v-glossary-index.html#glossary-verification",
+    "mark": true
+  },
+  {
+    "term": "Viability",
+    "definition": "The ability of an arrangement to continue operating over time as resources are consumed, conditions change and maintenance becomes necessary.",
+    "url": "v-glossary-index.html#glossary-viability",
+    "mark": true
+  },
+  {
+    "term": "Warrant",
+    "definition": "A warrant is the reason a particular observation supports a claim. Inferring demand from registrations requires a reason to believe that people who need the service can register.",
+    "url": "w-glossary-index.html#glossary-warrant",
+    "mark": true
+  },
+  {
+    "term": "Weight",
+    "definition": "The relative importance assigned to a criterion in a comparison. Explain whose priorities the weight represents and test plausible alternatives.",
+    "url": "w-glossary-index.html#glossary-weight",
+    "mark": false
+  }
+]

@@ -8,27 +8,27 @@ folder: 6-0-evaluation-and-intellectual-judgment
 
 # 6.0 Evaluation and intellectual judgment
 
-[**6.1 Evidential and epistemic judgment**](6-1-evidential-and-epistemic-judgment.html#6-1-evidential-and-epistemic-judgment)	355
+[**6.1 Evidential and epistemic judgment**](6-1-evidential-and-epistemic-judgment.html#61-evidential-and-epistemic-judgment)	355
 
-[**6.2 Comparative and contextual judgment**](6-2-comparative-and-contextual-judgment.html#6-2-comparative-and-contextual-judgment)	362
+[**6.2 Comparative and contextual judgment**](6-2-comparative-and-contextual-judgment.html#62-comparative-and-contextual-judgment)	362
 
-[**6.3 Normative reasoning and objective constitution**](6-3-normative-reasoning-and-objective-constitution.html#6-3-normative-reasoning-and-objective-constitution)	369
+[**6.3 Normative reasoning and objective constitution**](6-3-normative-reasoning-and-objective-constitution.html#63-normative-reasoning-and-objective-constitution)	369
 
-[**6.4 Objective plurality and multi-agent judgment**](6-4-objective-plurality-and-multi-agent-judgment.html#6-4-objective-plurality-and-multi-agent-judgment)	376
+[**6.4 Objective plurality and multi-agent judgment**](6-4-objective-plurality-and-multi-agent-judgment.html#64-objective-plurality-and-multi-agent-judgment)	376
 
-[**6.5 Feasibility, viability, and robustness reasoning**](6-5-feasibility-viability-and-robustness-reasoning.html#6-5-feasibility-viability-and-robustness-reasoning)	383
+[**6.5 Feasibility, viability, and robustness reasoning**](6-5-feasibility-viability-and-robustness-reasoning.html#65-feasibility-viability-and-robustness-reasoning)	383
 
-[**6.6 Trade-off and opportunity reasoning**](6-6-trade-off-and-opportunity-reasoning.html#6-6-trade-off-and-opportunity-reasoning)	390
+[**6.6 Trade-off and opportunity reasoning**](6-6-trade-off-and-opportunity-reasoning.html#66-trade-off-and-opportunity-reasoning)	390
 
-[**6.7 Distributional and consequence analysis**](6-7-distributional-and-consequence-analysis.html#6-7-distributional-and-consequence-analysis)	396
+[**6.7 Distributional and consequence analysis**](6-7-distributional-and-consequence-analysis.html#67-distributional-and-consequence-analysis)	396
 
-[**6.8 Epistemic adjudication**](6-8-epistemic-adjudication.html#6-8-epistemic-adjudication)	404
+[**6.8 Epistemic adjudication**](6-8-epistemic-adjudication.html#68-epistemic-adjudication)	404
 
-[**6.9 Uncertainty, ignorance and adaptive judgment**](6-9-uncertainty-ignorance-and-adaptive-judgment.html#6-9-uncertainty-ignorance-and-adaptive-judgment)	415
+[**6.9 Uncertainty, ignorance and adaptive judgment**](6-9-uncertainty-ignorance-and-adaptive-judgment.html#69-uncertainty-ignorance-and-adaptive-judgment)	415
 
-[**6.10 Meta-ethics of evaluation**](6-10-meta-ethics-of-evaluation.html#6-10-meta-ethics-of-evaluation)	425
+[**6.10 Meta-ethics of evaluation**](6-10-meta-ethics-of-evaluation.html#610-meta-ethics-of-evaluation)	425
 
-[**6.X Integrative exposition**](6-x-integrative-exposition.html#6-x-integrative-exposition)	435
+[**6.X Integrative exposition**](6-x-integrative-exposition.html#6x-integrative-exposition)	435
 
 This domain provides the means of discriminating among explanations, possible configurations, and competing evaluations. Evaluation remains conditional on the quality of evidence, the relevant conditions, and the stated criteria.
 

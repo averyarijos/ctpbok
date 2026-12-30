@@ -18,7 +18,7 @@ Review.  Try an excluded case. If including it would reverse the question, reope
 
 ### Table 10.2.1 — Problematization (2.1)
 
-[**2.1.1 Recover the discrepancy**](2-1-problematization.html#2-1-1-recover-the-discrepancy)
+[**2.1.1 Recover the discrepancy**](2-1-problematization.html#211-recover-the-discrepancy)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -27,7 +27,7 @@ Review.  Try an excluded case. If including it would reverse the question, reope
 | **Process** | Restate any proposed remedy as the condition that prompted it. Compare what happened with what was expected under equivalent conditions, name whose expectation supplied the baseline, and specify who is affected, how much, and over what period. |
 | **Output** | A specific discrepancy statement naming the condition, the affected party, its magnitude, and the time period, with the baseline's source made explicit for later challenge. |
 
-[**2.1.2 Competing formulations**](2-1-problematization.html#2-1-2-competing-formulations)
+[**2.1.2 Competing formulations**](2-1-problematization.html#212-competing-formulations)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -38,7 +38,7 @@ Review.  Try an excluded case. If including it would reverse the question, reope
 
 ### Table 10.2.2 — Conceptual analysis (2.2)
 
-[**2.2.1 Boundary cases**](2-2-conceptual-analysis.html#2-2-1-boundary-cases)
+[**2.2.1 Boundary cases**](2-2-conceptual-analysis.html#221-boundary-cases)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -47,7 +47,7 @@ Review.  Try an excluded case. If including it would reverse the question, reope
 | **Process** | Test the concept against the clear instance, the clear exclusion, and the hard case. Change one property until classification becomes uncertain, then decide which property the inquiry actually cares about and why. |
 | **Output** | A working definition stating its criteria of membership, with at least one explicit borderline case and the reason it falls on the chosen side of the line. |
 
-[**2.2.2 Consequences of definition**](2-2-conceptual-analysis.html#2-2-2-consequences-of-definition)
+[**2.2.2 Consequences of definition**](2-2-conceptual-analysis.html#222-consequences-of-definition)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -58,7 +58,7 @@ Review.  Try an excluded case. If including it would reverse the question, reope
 
 ### Table 10.2.3 — Boundary determination (2.3)
 
-[**2.3.1 Locate exclusions**](2-3-boundary-determination.html#2-3-1-locate-exclusions)
+[**2.3.1 Locate exclusions**](2-3-boundary-determination.html#231-locate-exclusions)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -67,7 +67,7 @@ Review.  Try an excluded case. If including it would reverse the question, reope
 | **Process** | Follow one important input upstream and one consequence downstream beyond the proposed boundary. Include transferred work and delayed effects when judging the total, even where the responsible organization cannot measure them directly. |
 | **Output** | A register of excluded dependencies, groups, and delayed effects, each marked as safely excluded, included by estimate, or capable of reversing the conclusion if ignored. |
 
-[**2.3.2 Check sensitivity to scope**](2-3-boundary-determination.html#2-3-2-check-sensitivity-to-scope)
+[**2.3.2 Check sensitivity to scope**](2-3-boundary-determination.html#232-check-sensitivity-to-scope)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -78,7 +78,7 @@ Review.  Try an excluded case. If including it would reverse the question, reope
 
 ### Table 10.2.4 — Abstraction and analytical levels (2.4)
 
-[**2.4.1 Choose the unit**](2-4-abstraction-and-analytical-levels.html#2-4-1-choose-the-unit)
+[**2.4.1 Choose the unit**](2-4-abstraction-and-analytical-levels.html#241-choose-the-unit)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -87,7 +87,7 @@ Review.  Try an excluded case. If including it would reverse the question, reope
 | **Process** | Name the entity about which the claim is made and the unit actually observed. Check for repeated counting of the same entity, missing units that never enter the record, and mismatches between the two. |
 | **Output** | A defensible unit of analysis, an explicit denominator, and the level of inference the observations can support without borrowing evidence from another level. Boundary, unit, property locus and scope-qualified claim. |
 
-[**2.4.2 Explain the transition between levels**](2-4-abstraction-and-analytical-levels.html#2-4-2-explain-the-transition-between-levels)
+[**2.4.2 Explain the transition between levels**](2-4-abstraction-and-analytical-levels.html#242-explain-the-transition-between-levels)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -98,7 +98,7 @@ Review.  Try an excluded case. If including it would reverse the question, reope
 
 ### Table 10.2.5 — Standpoint and interpretive inquiry (2.5)
 
-[**2.5.1 Access and blind spots**](2-5-standpoint-and-interpretive-inquiry.html#2-5-1-access-and-blind-spots)
+[**2.5.1 Access and blind spots**](2-5-standpoint-and-interpretive-inquiry.html#251-access-and-blind-spots)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -107,7 +107,7 @@ Review.  Try an excluded case. If including it would reverse the question, reope
 | **Process** | List what each person could observe, what they risked saying, and what remained out of view from their position. Identify which facts no present standpoint can establish and whose knowledge is absent entirely. |
 | **Output** | Complementary accounts mapped to their positions, a named missing vantage point, and the specific claims that must wait for evidence no current standpoint supplies. |
 
-[**2.5.2 Interpretation as a cause**](2-5-standpoint-and-interpretive-inquiry.html#2-5-2-interpretation-as-a-cause)
+[**2.5.2 Interpretation as a cause**](2-5-standpoint-and-interpretive-inquiry.html#252-interpretation-as-a-cause)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -118,7 +118,7 @@ Review.  Try an excluded case. If including it would reverse the question, reope
 
 ### Table 10.2.6 — Question classification and analytical purpose (2.6)
 
-[**2.6.1 Separate the questions**](2-6-question-classification-and-analytical-purpose.html#2-6-1-separate-the-questions)
+[**2.6.1 Separate the questions**](2-6-question-classification-and-analytical-purpose.html#261-separate-the-questions)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -127,7 +127,7 @@ Review.  Try an excluded case. If including it would reverse the question, reope
 | **Process** | Separate questions of existence, description, causation, interpretation, possibility, evaluation, and action. Identify which answers depend on others, which are being smuggled in as if already settled, and which can proceed independently in parallel. |
 | **Output** | Distinct questions, each classified by type, arranged in a justified order of inquiry with dependencies and the evidence type each one needs. |
 
-[**2.6.2 Specify an adequate answer**](2-6-question-classification-and-analytical-purpose.html#2-6-2-specify-an-adequate-answer)
+[**2.6.2 Specify an adequate answer**](2-6-question-classification-and-analytical-purpose.html#262-specify-an-adequate-answer)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -138,7 +138,7 @@ Review.  Try an excluded case. If including it would reverse the question, reope
 
 ### Table 10.2.7 — Construction and transfer of abstractions (2.7)
 
-[**2.7.1 Construct by contrast**](2-7-construction-and-transfer-of-abstractions.html#2-7-1-construct-by-contrast)
+[**2.7.1 Construct by contrast**](2-7-construction-and-transfer-of-abstractions.html#271-construct-by-contrast)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -147,7 +147,7 @@ Review.  Try an excluded case. If including it would reverse the question, reope
 | **Process** | Identify the relation shared by the first two cases and absent in the third — the relation doing the explanatory work. Revise the category if only its familiar name survives the comparison. |
 | **Output** | A candidate abstraction defined by its operative relation rather than its label, with its intended scope and a stated counterexample that would defeat it. |
 
-[**2.7.2 Restore an exclusion**](2-7-construction-and-transfer-of-abstractions.html#2-7-2-restore-an-exclusion)
+[**2.7.2 Restore an exclusion**](2-7-construction-and-transfer-of-abstractions.html#272-restore-an-exclusion)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -156,7 +156,7 @@ Review.  Try an excluded case. If including it would reverse the question, reope
 | **Process** | Put back the excluded feature and rerun the reasoning. If only magnitude changes, narrow the estimate; if the conclusion reverses or the mechanism changes, revise the abstraction or restrict its domain. |
 | **Output** | Each exclusion judged harmless, consequential, or fatal for this use, with the revised estimate, restricted domain, or rebuilt abstraction that follows from the judgment. |
 
-[**2.7.3 Connect levels**](2-7-construction-and-transfer-of-abstractions.html#2-7-3-connect-levels)
+[**2.7.3 Connect levels**](2-7-construction-and-transfer-of-abstractions.html#273-connect-levels)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -167,7 +167,7 @@ Review.  Try an excluded case. If including it would reverse the question, reope
 
 ### Table 10.2.8 — Representation and modeling (2.8)
 
-[**2.8.1 Choose the form**](2-8-representation-and-modeling.html#2-8-1-choose-the-form)
+[**2.8.1 Choose the form**](2-8-representation-and-modeling.html#281-choose-the-form)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -176,7 +176,7 @@ Review.  Try an excluded case. If including it would reverse the question, reope
 | **Process** | Specify what the chosen form cannot express and whose experience disappears from it. Match form to inference: sequence for handoffs, network for dependencies, quantitative model for delays under stated assumptions. |
 | **Output** | A chosen representation with its intended use, its known exclusions, and the inferences it is prohibited from supporting however plausible they look. |
 
-[**2.8.2 Verify the construction**](2-8-representation-and-modeling.html#2-8-2-verify-the-construction)
+[**2.8.2 Verify the construction**](2-8-representation-and-modeling.html#282-verify-the-construction)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -185,7 +185,7 @@ Review.  Try an excluded case. If including it would reverse the question, reope
 | **Process** | Trace one case manually from input to output and compare with the model's result. Check extreme and simultaneous cases against the specification, since averages can hide violations of the model's own assumptions. |
 | **Output** | Verified behavior for the tested cases, a defect list distinguishing construction errors from specification ambiguities, and the cases still untested. |
 
-[**2.8.3 Validate and stress the inference**](2-8-representation-and-modeling.html#2-8-3-validate-and-stress-the-inference)
+[**2.8.3 Validate and stress the inference**](2-8-representation-and-modeling.html#283-validate-and-stress-the-inference)
 
 | **Element** | **Guidance** |
 | --- | --- |

@@ -16,7 +16,7 @@ folder: 5-0-analysis-of-possibility
 
 **What could an unexpected result teach us about other options?**
 
-[**Quick reference   /   Table 10.5.7**](10-5-analysis-of-possibility.html#table-10-5-7-discovery-and-intellectual-creativity-5-7)     /     [**Discovery**](d-glossary-index.html#d-glossary-index)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference   /   Table 10.5.7**](10-5-analysis-of-possibility.html#table-1057--discovery-and-intellectual-creativity-57)     /     [**Discovery**](d-glossary-index.html#glossary-discovery)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Discovery enlarges the set of explanations or arrangements worth investigating. Abduction proposes a hypothesis that would make a surprising observation intelligible, and its creative value lies in opening a line of inquiry, while its evidential standing depends on what survives testing.
 
@@ -42,7 +42,7 @@ It is equally central in research settings, where the surprising observation is 
 
 *Analytical aid: Consider Expected outcome in relation to Surprising observed outcome; outcome: Rival explanations within and beyond frame.*
 
-[**Quick reference  5.7.1**](10-5-analysis-of-possibility.html#table-10-5-7-discovery-and-intellectual-creativity-5-7)      /      [**Review questions**](5-7-discovery-and-intellectual-creativity.html#5-7-1-work-from-surprise)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  5.7.1**](10-5-analysis-of-possibility.html#table-1057--discovery-and-intellectual-creativity-57)      /      [**Review questions**](5-7-discovery-and-intellectual-creativity.html#571-work-from-surprise)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Specify what the existing account led you to expect and locate the discrepancy. Generate one explanation within the prevailing frame and one that changes the unit, relation, or purpose assumed by the frame.
 
@@ -110,7 +110,7 @@ What exactly did we expect, on what basis? Where does observation diverge? What 
 
 *Analytical aid: Consider Source roles and dependencies in relation to Target roles and mismatch; outcome: Transferable mechanism and breakdown point.*
 
-[**Quick reference  5.7.2**](10-5-analysis-of-possibility.html#table-10-5-7-discovery-and-intellectual-creativity-5-7)      /      [**Review questions**](5-7-discovery-and-intellectual-creativity.html#5-7-2-transfer-by-analogy)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  5.7.2**](10-5-analysis-of-possibility.html#table-1057--discovery-and-intellectual-creativity-57)      /      [**Review questions**](5-7-discovery-and-intellectual-creativity.html#572-transfer-by-analogy)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Map roles, dependencies, and failure conditions between settings, and find the point where the analogy breaks. Recombine one transferable mechanism with a local capability and examine the new interface it creates.
 
@@ -180,7 +180,7 @@ What structure does our problem share with a setting handling it better? Which r
 
 *Analytical aid: Assumption shared by all proposals; Vary fixed dimension or unbundle right; New dimension of choice.*
 
-[**Quick reference  5.7.3**](10-5-analysis-of-possibility.html#table-10-5-7-discovery-and-intellectual-creativity-5-7)      /      [**Review questions**](5-7-discovery-and-intellectual-creativity.html#5-7-3-create-a-dimension-of-choice)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  5.7.3**](10-5-analysis-of-possibility.html#table-1057--discovery-and-intellectual-creativity-57)      /      [**Review questions**](5-7-discovery-and-intellectual-creativity.html#573-create-a-dimension-of-choice)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Ask which feature every existing proposal holds constant. Split a bundled right, change the timing of a commitment, or make a fixed boundary negotiable, and sketch an experiment that could expose a previously invisible option.
 

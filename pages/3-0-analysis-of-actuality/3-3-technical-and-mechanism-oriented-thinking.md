@@ -16,7 +16,7 @@ folder: 3-0-analysis-of-actuality
 
 **What happens between the proposed cause and its effect?**
 
-[**Quick reference   /   Table 10.3.3**](10-3-analysis-of-actuality.html#table-10-3-3-technical-and-mechanism-oriented-thinking-3-3)     /     [**Mechanism**](m-glossary-index.html#m-glossary-index)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference   /   Table 10.3.3**](10-3-analysis-of-actuality.html#table-1033--technical-and-mechanism-oriented-thinking-33)     /     [**Mechanism**](m-glossary-index.html#glossary-mechanism)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Examine how capabilities are produced and how mechanisms transform conditions into outcomes. Analyze the organization of means, their requirements, interactions, and limits; technical analysis does not require mathematical formalization.
 
@@ -46,7 +46,7 @@ It is equally at home in a benefits office, a repair service, a software pipelin
 
 *Analytical aid: Trigger and incoming information; Rules, actors, handoffs and transformation; Concrete operating mechanism.*
 
-[**Quick reference  3.3.1**](10-3-analysis-of-actuality.html#table-10-3-3-technical-and-mechanism-oriented-thinking-3-3)      /      [**Review questions**](3-3-technical-and-mechanism-oriented-thinking.html#3-3-1-trace-an-operation)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  3.3.1**](10-3-analysis-of-actuality.html#table-1033--technical-and-mechanism-oriented-thinking-33)      /      [**Review questions**](3-3-technical-and-mechanism-oriented-thinking.html#331-trace-an-operation)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Start with a concrete instance. A request arrives, someone classifies it, a rule directs it to a queue, and an authorized person acts. Identify the information and discretion required at each transition.
 
@@ -116,7 +116,7 @@ How is the effect generated, transition by transition? Which link is indispensab
 
 *Analytical aid: Observed break in process; Missing authority, access, resource or action; Identified missing causal link.*
 
-[**Quick reference  3.3.2**](10-3-analysis-of-actuality.html#table-10-3-3-technical-and-mechanism-oriented-thinking-3-3)      /      [**Review questions**](3-3-technical-and-mechanism-oriented-thinking.html#3-3-2-look-for-a-missing-link)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  3.3.2**](10-3-analysis-of-actuality.html#table-1033--technical-and-mechanism-oriented-thinking-33)      /      [**Review questions**](3-3-technical-and-mechanism-oriented-thinking.html#332-look-for-a-missing-link)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  If detection improves while correction does not, examine the passage from notice to action. An alert cannot repair a fault when its recipient lacks access, time, or authority. Look for acknowledged alerts followed by stalled work.
 

@@ -16,7 +16,7 @@ folder: 5-0-analysis-of-possibility
 
 **What would likely have happened without the change?**
 
-[**Quick reference   /   Table 10.5.2**](10-5-analysis-of-possibility.html#table-10-5-2-counterfactual-thinking-5-2)     /     [**Counterfactual**](c-glossary-index.html#c-glossary-index)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference   /   Table 10.5.2**](10-5-analysis-of-possibility.html#table-1052--counterfactual-thinking-52)     /     [**Counterfactual**](c-glossary-index.html#glossary-counterfactual)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Examine how outcomes might differ if relevant conditions were altered, absent, or reversed. Ground the comparison in causal relationships rather than unconstrained imagination.
 
@@ -46,7 +46,7 @@ It relates backward to 3.6, where actual causal mechanisms are traced, and forwa
 
 *Analytical aid: Actual departure point; Change specified condition; Coherent alternative trajectory.*
 
-[**Quick reference  5.2.1**](10-5-analysis-of-possibility.html#table-10-5-2-counterfactual-thinking-5-2)      /      [**Review questions**](5-2-counterfactual-thinking.html#5-2-1-construct-a-credible-alternative-history)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  5.2.1**](10-5-analysis-of-possibility.html#table-1052--counterfactual-thinking-52)      /      [**Review questions**](5-2-counterfactual-thinking.html#521-construct-a-credible-alternative-history)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Choose a point of departure and change one condition, and let the consequences of that change vary. Removing an approval step, for example, may also affect error detection, staff behavior, and the number of cases returned for correction.
 
@@ -118,7 +118,7 @@ Where do the histories diverge, and could that divergence plausibly have occurre
 
 *Analytical aid: Consider Actual case in relation to Comparable counterfactual basis; outcome: Credible comparison and residual differences.*
 
-[**Quick reference  5.2.2**](10-5-analysis-of-possibility.html#table-10-5-2-counterfactual-thinking-5-2)      /      [**Review questions**](5-2-counterfactual-thinking.html#5-2-2-check-the-comparison)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  5.2.2**](10-5-analysis-of-possibility.html#table-1052--counterfactual-thinking-52)      /      [**Review questions**](5-2-counterfactual-thinking.html#522-check-the-comparison)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Explain why the proposed alternative is credible. Use a comparable site, a temporary interruption, or a documented earlier procedure where possible, and state the differences that could defeat the analogy.
 

@@ -16,7 +16,7 @@ folder: 6-0-evaluation-and-intellectual-judgment
 
 **What makes an outcome count as an improvement?**
 
-[**Quick reference   /   Table 10.6.3**](10-6-evaluation-and-intellectual-judgment.html#table-10-6-3-normative-reasoning-and-objective-constitution-6-3)     /     [**Criterion**](c-glossary-index.html#c-glossary-index)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference   /   Table 10.6.3**](10-6-evaluation-and-intellectual-judgment.html#table-1063--normative-reasoning-and-objective-constitution-63)     /     [**Criterion**](c-glossary-index.html#glossary-criterion)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Investigate what should matter, who is affected, how objectives arise, and whether the decision standards are legitimate. Distinguish ethical constraints, evaluative preferences, and instrumental goals.
 
@@ -44,7 +44,7 @@ Objective plurality (6.4) is the necessary complement — 6.3 asks what should m
 
 *Analytical aid: Consider Reported indicator in relation to Intended end and affected outcome; outcome: Alignment or proxy failure.*
 
-[**Quick reference  6.3.1**](10-6-evaluation-and-intellectual-judgment.html#table-10-6-3-normative-reasoning-and-objective-constitution-6-3)      /      [**Review questions**](6-3-normative-reasoning-and-objective-constitution.html#6-3-1-distinguish-ends-from-indicators)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  6.3.1**](10-6-evaluation-and-intellectual-judgment.html#table-1063--normative-reasoning-and-objective-constitution-63)      /      [**Review questions**](6-3-normative-reasoning-and-objective-constitution.html#631-distinguish-ends-from-indicators)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Ask why the indicator matters, and what end it is meant to serve. A shorter wait may serve access, yet a service can shorten recorded waits by turning away complex requests, so preserve the end explicitly when revising the measure.
 
@@ -112,7 +112,7 @@ Why does this number matter, and to whom? How could it improve while the end wor
 
 *Analytical aid: Consider Compensable losses in relation to Binding constraints or noncompensable losses; outcome: Permitted trade-off boundary.*
 
-[**Quick reference  6.3.2**](10-6-evaluation-and-intellectual-judgment.html#table-10-6-3-normative-reasoning-and-objective-constitution-6-3)      /      [**Review questions**](6-3-normative-reasoning-and-objective-constitution.html#6-3-2-set-limits-on-compensation)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  6.3.2**](10-6-evaluation-and-intellectual-judgment.html#table-1063--normative-reasoning-and-objective-constitution-63)      /      [**Review questions**](6-3-normative-reasoning-and-objective-constitution.html#632-set-limits-on-compensation)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Some losses may be acceptable in return for other gains, but others may violate a commitment that the decision makers treat as binding. For each such limit, state who established it, how it can be contested, and which alternatives it excludes.
 

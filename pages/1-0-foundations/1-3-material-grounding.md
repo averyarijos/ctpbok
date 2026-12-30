@@ -16,7 +16,7 @@ folder: 1-0-foundations
 
 **What must people supply or renew to sustain this activity?**
 
-[**Quick reference   /   Table 10.1.3**](10-1-foundations.html#table-10-1-3-material-grounding-1-3)     /     [**Material grounding**](m-glossary-index.html#m-glossary-index)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference   /   Table 10.1.3**](10-1-foundations.html#table-1013--material-grounding-13)     /     [**Material grounding**](m-glossary-index.html#glossary-material-grounding)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Investigate the concrete conditions of existence and realization. Materiality encompasses resources, bodies, energy, infrastructure, capabilities, information carriers, and the practices through which institutions are reproduced; taking those conditions seriously does not require denying meaning, intention, or ethical significance.
 
@@ -46,7 +46,7 @@ It becomes central for access, implementation, feasibility, and durability — h
 
 *Analytical aid: Formal entitlement; Access, time, resources, permission; Actual capability to exercise entitlement.*
 
-[**Quick reference  1.3.1**](10-1-foundations.html#table-10-1-3-material-grounding-1-3)      /      [**Review questions**](1-3-material-grounding.html#1-3-1-conditions-of-exercise)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  1.3.1**](10-1-foundations.html#table-1013--material-grounding-13)      /      [**Review questions**](1-3-material-grounding.html#131-conditions-of-exercise)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Follow a formal entitlement into an ordinary day. Can a night worker learn of a meeting, travel to it, speak without retaliation, and act on the outcome? Each missing condition along that path changes the practical meaning of participation.
 
@@ -112,7 +112,7 @@ What is promised, and to whom? What must an ordinary day supply? Where does the 
 
 *Analytical aid: Resources consumed in use; Renewal, labor and replenishment; Sustainable or eroding capacity.*
 
-[**Quick reference  1.3.2**](10-1-foundations.html#table-10-1-3-material-grounding-1-3)      /      [**Review questions**](1-3-material-grounding.html#1-3-2-reproduction-of-capacity)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  1.3.2**](10-1-foundations.html#table-1013--material-grounding-13)      /      [**Review questions**](1-3-material-grounding.html#132-reproduction-of-capacity)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Ask who renews the resources consumed in exercising the entitlement. A meeting sustained by unpaid preparation, for example, may give participants a voice while gradually exhausting the people who make participation possible.
 

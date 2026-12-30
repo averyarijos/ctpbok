@@ -16,7 +16,7 @@ folder: 2-0-constitution-of-inquiry
 
 **What did this action mean to the people involved?**
 
-[**Quick reference   /   Table 10.2.5**](10-2-constitution-of-inquiry.html#table-10-2-5-standpoint-and-interpretive-inquiry-2-5)     /     [**Interpretive inquiry**](i-glossary-index.html#i-glossary-index)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference   /   Table 10.2.5**](10-2-constitution-of-inquiry.html#table-1025--standpoint-and-interpretive-inquiry-25)     /     [**Interpretive inquiry**](i-glossary-index.html#glossary-interpretive-inquiry)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Consider how actors understand their conditions, what information is accessible to them, and how their interpretations influence action. Standpoints are socially situated sources of insight, not guarantees of correctness.
 
@@ -48,7 +48,7 @@ Its outputs feed the analysis of lived experience and form (3.9, 3.10), power an
 
 *Analytical aid: Consider What standpoint A can access in relation to What standpoint B can access; outcome: Complementary knowledge and blind spots.*
 
-[**Quick reference  2.5.1**](10-2-constitution-of-inquiry.html#table-10-2-5-standpoint-and-interpretive-inquiry-2-5)      /      [**Review questions**](2-5-standpoint-and-interpretive-inquiry.html#2-5-1-access-and-blind-spots)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  2.5.1**](10-2-constitution-of-inquiry.html#table-1025--standpoint-and-interpretive-inquiry-25)      /      [**Review questions**](2-5-standpoint-and-interpretive-inquiry.html#251-access-and-blind-spots)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Ask what each position makes observable. Applicants know the work required to submit a request, while staff see the internal queue, and neither account alone establishes how many people abandoned the attempt before registration.
 
@@ -118,7 +118,7 @@ What does each position make observable and systematically hide? Who is absent, 
 
 *Analytical aid: Rule or shared sign; Meaning as interpreted by actors; Conduct shaped by meaning.*
 
-[**Quick reference  2.5.2**](10-2-constitution-of-inquiry.html#table-10-2-5-standpoint-and-interpretive-inquiry-2-5)      /      [**Review questions**](2-5-standpoint-and-interpretive-inquiry.html#2-5-2-interpretation-as-a-cause)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  2.5.2**](10-2-constitution-of-inquiry.html#table-1025--standpoint-and-interpretive-inquiry-25)      /      [**Review questions**](2-5-standpoint-and-interpretive-inquiry.html#252-interpretation-as-a-cause)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Find out what a rule means to the people who must act under it. If staff interpret a recommendation as mandatory, for example, that belief may organize conduct even when the written policy permits discretion.
 

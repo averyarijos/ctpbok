@@ -18,7 +18,7 @@ Input — a question that spans domains, the evidence available, and a practical
 
 ### Table 10.9-1 — Framing and learning
 
-[**9.1 Worked inquiry — housing provision**](9-1-worked-inquiry-housing-provision.html#9-1-worked-inquiry-housing-provision)
+[**9.1 Worked inquiry — housing provision**](9-1-worked-inquiry-housing-provision.html#91-worked-inquiry--housing-provision)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -27,7 +27,7 @@ Input — a question that spans domains, the evidence available, and a practical
 | **Process** | Separate land tenure, building ownership, construction, finance, management, and admission; test combinations for functional equivalence; trace who pays for renewal, bears risk, and controls membership under a lease change; then state conditions rather than a universal verdict. |
 | **Output** | Conditional housing design specifying which functions each institution performs, with unresolved financing, control, and evidence questions named; the quality marker is that no objective is assumed to be achieved by institutional form alone. |
 
-[**9.2 Navigating the domains during inquiry**](9-2-navigating-the-domains-during-inquiry.html#9-2-navigating-the-domains-during-inquiry)
+[**9.2 Navigating the domains during inquiry**](9-2-navigating-the-domains-during-inquiry.html#92-navigating-the-domains-during-inquiry)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -36,7 +36,7 @@ Input — a question that spans domains, the evidence available, and a practical
 | **Process** | Locate whether blockage concerns meaning, material capacity, cause, rights, or transition; send competing meanings of affordability to 2.2, resource gaps to 3.4, disputed rights to 6.10; return when that question settles or changes. |
 | **Output** | Next inquiry step selected by source of disagreement, with return condition stated; quality marker is movement governed throughout, not domains traversed mechanically in fixed sequence. |
 
-[**9.3 Intellectual outcomes rather than formal deliverables**](9-3-intellectual-outcomes-rather-than-formal-deliverables.html#9-3-intellectual-outcomes-rather-than-formal-deliverables)
+[**9.3 Intellectual outcomes rather than formal deliverables**](9-3-intellectual-outcomes-rather-than-formal-deliverables.html#93-intellectual-outcomes-rather-than-formal-deliverables)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -45,7 +45,7 @@ Input — a question that spans domains, the evidence available, and a practical
 | **Process** | State what someone can now distinguish, explain, decide, or do that they could not before; test against a difficult case; remove or simplify documentation adding no understanding; retain only forms the purpose requires. |
 | **Output** | Specific intellectual gain stated as new distinction, explanation, dependency, alternative, or conditional judgment, or reason to simplify; the quality marker is competence shown in use, not components mentioned. |
 
-[**9.4 Development and revision of the body of knowledge**](9-4-development-and-revision-of-the-body-of-knowledge.html#9-4-development-and-revision-of-the-body-of-knowledge)
+[**9.4 Development and revision of the body of knowledge**](9-4-development-and-revision-of-the-body-of-knowledge.html#94-development-and-revision-of-the-body-of-knowledge)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -56,7 +56,7 @@ Input — a question that spans domains, the evidence available, and a practical
 
 ### Table 10.9-2 — Deciding and reviewing
 
-[**9.5 Worked decision — who should control the work schedule?**](9-5-worked-decision-who-should-control-the-work-schedule.html#9-5-worked-decision-who-should-control-the-work-schedule)
+[**9.5 Worked decision — who should control the work schedule?**](9-5-worked-decision-who-should-control-the-work-schedule.html#95-worked-decision--who-should-control-the-work-schedule)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -65,7 +65,7 @@ Input — a question that spans domains, the evidence available, and a practical
 | **Process** | Define kept appointment by original window; trace an overrun through crew, dispatcher, and resident knowledge; separate notice from authority; compare backup arrangements preserving original windows; trial reversible notice before permanent transfer. |
 | **Output** | Reversible trial of earlier notice and voluntary reassignment, permanent authority unresolved, cancellations and consent monitored; quality marker is original window preserved so punctuality cannot improve by redefinition. |
 
-[**9.6 Selecting a method when inquiry stalls**](9-6-selecting-a-method-when-inquiry-stalls.html#9-6-selecting-a-method-when-inquiry-stalls)
+[**9.6 Selecting a method when inquiry stalls**](9-6-selecting-a-method-when-inquiry-stalls.html#96-selecting-a-method-when-inquiry-stalls)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -74,7 +74,7 @@ Input — a question that spans domains, the evidence available, and a practical
 | **Process** | Find whether obstacle concerns meaning, cause, capability, legitimacy, remedy, or evidence; select operation addressing that obstacle specifically; if further inquiry cannot change action, state limited conclusion and preserve remaining questions for review. |
 | **Output** | Next method named with condition for switching again or stopping; quality marker is stall diagnosed before method chosen, not more analysis producing only more questions. |
 
-[**9.7 A reusable form of argument**](9-7-a-reusable-form-of-argument.html#9-7-a-reusable-form-of-argument)
+[**9.7 A reusable form of argument**](9-7-a-reusable-form-of-argument.html#97-a-reusable-form-of-argument)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -83,7 +83,7 @@ Input — a question that spans domains, the evidence available, and a practical
 | **Process** | Link each conclusion to evidence and mechanism, explain strongest rival and discriminating finding, state success standard and who chose it, separate function from present form, name conditions reversing judgment explicitly now. |
 | **Output** | Reusable argument with explicit premises, limits, legitimate remaining disagreement, and revision trigger; the quality marker is that the reader can locate the value judgment and the evidence link supporting each conclusion. |
 
-[**9.8 Assessing the quality of an inquiry**](9-8-assessing-the-quality-of-an-inquiry.html#9-8-assessing-the-quality-of-an-inquiry)
+[**9.8 Assessing the quality of an inquiry**](9-8-assessing-the-quality-of-an-inquiry.html#98-assessing-the-quality-of-an-inquiry)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -94,7 +94,7 @@ Input — a question that spans domains, the evidence available, and a practical
 
 ### Table 10.9-3 — Testing judgments and methods
 
-[**9.9 Developing and testing CTP**](9-9-developing-and-testing-ctp.html#9-9-developing-and-testing-ctp)
+[**9.9 Developing and testing CTP**](9-9-developing-and-testing-ctp.html#99-developing-and-testing-ctp)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -103,7 +103,7 @@ Input — a question that spans domains, the evidence available, and a practical
 | **Process** | Equalize resources, conceal labels where feasible, vary analysts across approaches, compare missed errors, useful findings, false leads, duplicated effort and time; revisit predictions after implementation where practical and record component-level contributions. |
 | **Output** | Evidence about contribution within tested setting, including costs and cases where simpler inquiry sufficed; quality marker is specific changed judgments recorded, not general usefulness asserted. |
 
-[**9.10 Worked adjudication — what did the cooperative improve?**](9-10-worked-adjudication-what-did-the-cooperative-improve.html#9-10-worked-adjudication-what-did-the-cooperative-improve)
+[**9.10 Worked adjudication — what did the cooperative improve?**](9-10-worked-adjudication-what-did-the-cooperative-improve.html#910-worked-adjudication--what-did-the-cooperative-improve)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -112,7 +112,7 @@ Input — a question that spans domains, the evidence available, and a practical
 | **Process** | Compare the original-window rates of 72% and 80% with the rates among visits begun; note thirteen fewer late visits and five extra cancellations; divide thirteen by five to obtain the break-even weight of 2.6; and challenge the uniform burden assumption. |
 | **Output** | Break-even weight 2.6 late visits per cancellation, with resident valuations unknown and mechanism unresolved; quality marker is ranking shown conditional on assumed weights, not resident preference. |
 
-[**9.11 A comparative test of the framework**](9-11-a-comparative-test-of-the-framework.html#9-11-a-comparative-test-of-the-framework)
+[**9.11 A comparative test of the framework**](9-11-a-comparative-test-of-the-framework.html#911-a-comparative-test-of-the-framework)
 
 | **Element** | **Guidance** |
 | --- | --- |

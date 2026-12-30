@@ -18,7 +18,7 @@ Review.  Ask an independent reader to reconstruct the decisive inference; a miss
 
 ### Table 10.8.1 — Selection of intellectual operations (8.1)
 
-[**8.1.1 Identify the decisive uncertainty**](8-1-selection-of-intellectual-operations.html#8-1-1-identify-the-decisive-uncertainty)
+[**8.1.1 Identify the decisive uncertainty**](8-1-selection-of-intellectual-operations.html#811-identify-the-decisive-uncertainty)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -27,7 +27,7 @@ Review.  Ask an independent reader to reconstruct the decisive inference; a miss
 | **Process** | List unresolved premises, then for each ask whether settling it either way would change the explanation, the options, or the action. Rank by that power, not by ease of study, and name the operation matched to the top uncertainty's kind. |
 | **Output** | A priority question stated as one answerable sentence, the intellectual operation selected to address it, and the premises deliberately set aside as non-decisive for now. |
 
-[**8.1.2 Know when to switch**](8-1-selection-of-intellectual-operations.html#8-1-2-know-when-to-switch)
+[**8.1.2 Know when to switch**](8-1-selection-of-intellectual-operations.html#812-know-when-to-switch)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -38,7 +38,7 @@ Review.  Ask an independent reader to reconstruct the decisive inference; a miss
 
 ### Table 10.8.2 — Integration across levels and perspectives (8.2)
 
-[**8.2.1 Build a connecting explanation**](8-2-integration-across-levels-and-perspectives.html#8-2-1-build-a-connecting-explanation)
+[**8.2.1 Build a connecting explanation**](8-2-integration-across-levels-and-perspectives.html#821-build-a-connecting-explanation)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -47,7 +47,7 @@ Review.  Ask an independent reader to reconstruct the decisive inference; a miss
 | **Process** | Supply the steps connecting an individual action to an institutional pattern and back, giving each link its own support, and mark every transition that is assumed rather than evidenced, in either direction of the chain. |
 | **Output** | An integrated explanation whose links are individually inspectable, with unsupported transitions exposed as gaps rather than hidden inside a summary claim. Integrated claim with evidence for each bridge. |
 
-[**8.2.2 Preserve differences in scope**](8-2-integration-across-levels-and-perspectives.html#8-2-2-preserve-differences-in-scope)
+[**8.2.2 Preserve differences in scope**](8-2-integration-across-levels-and-perspectives.html#822-preserve-differences-in-scope)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -58,7 +58,7 @@ Review.  Ask an independent reader to reconstruct the decisive inference; a miss
 
 ### Table 10.8.3 — Resolution of methodological conflict (8.3)
 
-[**8.3.1 Find the exact point of conflict**](8-3-resolution-of-methodological-conflict.html#8-3-1-find-the-exact-point-of-conflict)
+[**8.3.1 Find the exact point of conflict**](8-3-resolution-of-methodological-conflict.html#831-find-the-exact-point-of-conflict)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -67,7 +67,7 @@ Review.  Ask an independent reader to reconstruct the decisive inference; a miss
 | **Process** | Restate each claim using the same population, period, definition, and outcome, locate the earliest divergence in definitions, data, inference, model, or values, and check whether the claims are genuinely incompatible. |
 | **Output** | The precise point of conflict, classified as factual, conceptual, causal, boundary, temporal, or normative — or a finding that the claims can coexist. |
 
-[**8.3.2 Choose a way to adjudicate**](8-3-resolution-of-methodological-conflict.html#8-3-2-choose-a-way-to-adjudicate)
+[**8.3.2 Choose a way to adjudicate**](8-3-resolution-of-methodological-conflict.html#832-choose-a-way-to-adjudicate)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -78,7 +78,7 @@ Review.  Ask an independent reader to reconstruct the decisive inference; a miss
 
 ### Table 10.8.4 — Synthesis and provisional closure (8.4)
 
-[**8.4.1 State the narrowest warranted conclusion**](8-4-synthesis-and-provisional-closure.html#8-4-1-state-the-narrowest-warranted-conclusion)
+[**8.4.1 State the narrowest warranted conclusion**](8-4-synthesis-and-provisional-closure.html#841-state-the-narrowest-warranted-conclusion)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -87,7 +87,7 @@ Review.  Ask an independent reader to reconstruct the decisive inference; a miss
 | **Process** | Remove each unsupported extension of population, certainty, period, or causal force, separate what the inquiry establishes from what it merely permits, and confirm the remainder still answers the question posed. |
 | **Output** | A defensible conclusion with its scope, conditions, and confidence stated, plus an explicit list of what remains open or merely permitted. |
 
-[**8.4.2 Set a reopening condition**](8-4-synthesis-and-provisional-closure.html#8-4-2-set-a-reopening-condition)
+[**8.4.2 Set a reopening condition**](8-4-synthesis-and-provisional-closure.html#842-set-a-reopening-condition)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -98,7 +98,7 @@ Review.  Ask an independent reader to reconstruct the decisive inference; a miss
 
 ### Table 10.8.5 — Reflexivity and meta-methodological revision (8.5)
 
-[**8.5.1 Examine the analyst's influence**](8-5-reflexivity-and-meta-methodological-revision.html#8-5-1-examine-the-analysts-influence)
+[**8.5.1 Examine the analyst's influence**](8-5-reflexivity-and-meta-methodological-revision.html#851-examine-the-analysts-influence)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -107,7 +107,7 @@ Review.  Ask an independent reader to reconstruct the decisive inference; a miss
 | **Process** | Compare how access, incentives, language, and the analyst's presence shaped what evidence could appear, seek a contrasting account, and identify which conclusions the distortion could reach and which it plainly cannot touch. |
 | **Output** | A named possible distortion, the conclusions it threatens, and a corrective check proportionate to the threat — or a reasoned finding that none is needed. |
 
-[**8.5.2 Test the contribution of CTP**](8-5-reflexivity-and-meta-methodological-revision.html#8-5-2-test-the-contribution-of-ctp)
+[**8.5.2 Test the contribution of CTP**](8-5-reflexivity-and-meta-methodological-revision.html#852-test-the-contribution-of-ctp)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -118,7 +118,7 @@ Review.  Ask an independent reader to reconstruct the decisive inference; a miss
 
 ### Table 10.8.6 — Intersubjective and collective inquiry (8.6)
 
-[**8.6.1 Distribute the intellectual work**](8-6-intersubjective-and-collective-inquiry.html#8-6-1-distribute-the-intellectual-work)
+[**8.6.1 Distribute the intellectual work**](8-6-intersubjective-and-collective-inquiry.html#861-distribute-the-intellectual-work)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -127,7 +127,7 @@ Review.  Ask an independent reader to reconstruct the decisive inference; a miss
 | **Process** | Assign observation, interpretation, challenge, and decision to people with appropriate access, specify what each can establish and what another must independently check, and provide time, access, and protection for participation, especially where authority differences are sharp. |
 | **Output** | A division of intellectual labor with independent checks specified, unrepresented experience named, and participation conditions stated rather than assumed, including who may challenge the decision itself. |
 
-[**8.6.2 Protect independent observation**](8-6-intersubjective-and-collective-inquiry.html#8-6-2-protect-independent-observation)
+[**8.6.2 Protect independent observation**](8-6-intersubjective-and-collective-inquiry.html#862-protect-independent-observation)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -136,7 +136,7 @@ Review.  Ask an independent reader to reconstruct the decisive inference; a miss
 | **Process** | Collect initial accounts before circulating a preferred explanation, invite less authoritative participants to contribute privately, then compare initial responses with the joint account for conformity effects and unexplained shifts toward authority. |
 | **Output** | Independent accounts preserved in their original form, possible conformity effects identified, and dissent protected rather than absorbed into consensus, with minority accounts kept retrievable afterward. |
 
-[**8.6.3 Validate across boundaries**](8-6-intersubjective-and-collective-inquiry.html#8-6-3-validate-across-boundaries)
+[**8.6.3 Validate across boundaries**](8-6-intersubjective-and-collective-inquiry.html#863-validate-across-boundaries)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -147,7 +147,7 @@ Review.  Ask an independent reader to reconstruct the decisive inference; a miss
 
 ### Table 10.8.7 — Methodological interoperability (8.7)
 
-[**8.7.1 Combine contributions**](8-7-methodological-interoperability.html#8-7-1-combine-contributions)
+[**8.7.1 Combine contributions**](8-7-methodological-interoperability.html#871-combine-contributions)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -156,7 +156,7 @@ Review.  Ask an independent reader to reconstruct the decisive inference; a miss
 | **Process** | Identify shared and complementary questions, embed selected case inquiries within a wider comparison, explain how selection affects what the smaller study can establish, and state reliance explicitly, including which findings would fall if a partner method failed. |
 | **Output** | Combined evidence with explicit reliance between methods: what each contributes, where they genuinely corroborate, and where agreement is only apparent. |
 
-[**8.7.2 Transfer or replace**](8-7-methodological-interoperability.html#8-7-2-transfer-or-replace)
+[**8.7.2 Transfer or replace**](8-7-methodological-interoperability.html#872-transfer-or-replace)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -165,7 +165,7 @@ Review.  Ask an independent reader to reconstruct the decisive inference; a miss
 | **Process** | Translate a difficult case into the second representation and back, check which distinctions survive, test agreement on consequential rather than routine cases, and record lost distinctions and the purposes for which those losses are, or are not, tolerable. |
 | **Output** | A permitted substitution bounded to stated purposes, with the losses that prohibit transfer named and the cases where substitution must not be used. |
 
-[**8.7.3 Manage conflict**](8-7-methodological-interoperability.html#8-7-3-manage-conflict)
+[**8.7.3 Manage conflict**](8-7-methodological-interoperability.html#873-manage-conflict)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -176,7 +176,7 @@ Review.  Ask an independent reader to reconstruct the decisive inference; a miss
 
 ### Table 10.8.8 — Methodological economy and closure (8.8)
 
-[**8.8.1 Locate the decision boundary**](8-8-methodological-economy-and-closure.html#8-8-1-locate-the-decision-boundary)
+[**8.8.1 Locate the decision boundary**](8-8-methodological-economy-and-closure.html#881-locate-the-decision-boundary)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -185,7 +185,7 @@ Review.  Ask an independent reader to reconstruct the decisive inference; a miss
 | **Process** | Find the smallest credible change in evidence or priorities that would change the choice, name the pivotal unknown, and check whether any accessible inquiry could actually resolve it in time. |
 | **Output** | The decision boundary stated explicitly, the pivotal unknown identified, and a judgment about whether further inquiry can reach it before the horizon closes. |
 
-[**8.8.2 Compare the next inquiries**](8-8-methodological-economy-and-closure.html#8-8-2-compare-the-next-inquiries)
+[**8.8.2 Compare the next inquiries**](8-8-methodological-economy-and-closure.html#882-compare-the-next-inquiries)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -194,7 +194,7 @@ Review.  Ask an independent reader to reconstruct the decisive inference; a miss
 | **Process** | Describe the action under each plausible result, compare avoidable harm and waste against delay, effort, participant burden, and displaced work, and rank inquiries by decision value, not curiosity alone, and record what was deferred. |
 | **Output** | A prioritized next inquiry with its justification, or a reasoned decision to act with existing knowledge, with costs to each affected party made visible. |
 
-[**8.8.3 Close proportionately**](8-8-methodological-economy-and-closure.html#8-8-3-close-proportionately)
+[**8.8.3 Close proportionately**](8-8-methodological-economy-and-closure.html#883-close-proportionately)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -205,7 +205,7 @@ Review.  Ask an independent reader to reconstruct the decisive inference; a miss
 
 ### Table 10.8.9 — Methodological validation (8.9)
 
-[**8.9.1 Make a limited claim**](8-9-methodological-validation.html#8-9-1-make-a-limited-claim)
+[**8.9.1 Make a limited claim**](8-9-methodological-validation.html#891-make-a-limited-claim)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -214,7 +214,7 @@ Review.  Ask an independent reader to reconstruct the decisive inference; a miss
 | **Process** | Define users, tasks, available time, expected improvement, and what would count against the claim; give the comparator comparable training and resources so the comparison is fair and neither side is set up to fail. |
 | **Output** | A scoped performance claim with an explicit failure criterion, bounded to stated users, tasks, and conditions rather than general superiority. |
 
-[**8.9.2 Separate method from practitioner**](8-9-methodological-validation.html#8-9-2-separate-method-from-practitioner)
+[**8.9.2 Separate method from practitioner**](8-9-methodological-validation.html#892-separate-method-from-practitioner)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -223,7 +223,7 @@ Review.  Ask an independent reader to reconstruct the decisive inference; a miss
 | **Process** | Balance experience across methods, vary assignments, limit carryover with fresh problems, record which operations participants actually used, and have reviewers assess anonymized arguments against independent criteria fixed before scoring begins. |
 | **Output** | A comparison plan controlling for skill, familiarity, and order effects, so observed differences can be attributed to the method rather than the practitioner. |
 
-[**8.9.3 Test contribution and cost**](8-9-methodological-validation.html#8-9-3-test-contribution-and-cost)
+[**8.9.3 Test contribution and cost**](8-9-methodological-validation.html#893-test-contribution-and-cost)
 
 | **Element** | **Guidance** |
 | --- | --- |

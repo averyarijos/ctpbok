@@ -16,7 +16,7 @@ folder: 2-0-constitution-of-inquiry
 
 **Can the representation support this particular inference?**
 
-[**Quick reference   /   Table 10.2.8**](10-2-constitution-of-inquiry.html#table-10-2-8-representation-and-modeling-2-8)     /     [**Model**](m-glossary-index.html#m-glossary-index)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference   /   Table 10.2.8**](10-2-constitution-of-inquiry.html#table-1028--representation-and-modeling-28)     /     [**Model**](m-glossary-index.html#glossary-model)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  A representation selects features of an object and gives them a form in which someone can reason, and a model further specifies relationships that permit inferences about the object. A narrative, map, or simulation can each perform this function, and its adequacy depends on the intended inference.
 
@@ -46,7 +46,7 @@ Its standing rule is that adequacy is relative to an intended inference, never a
 
 *Analytical aid: Consider Target question and phenomenon in relation to Candidate representations; outcome: Form suited to question and loss limits.*
 
-[**Quick reference  2.8.1**](10-2-constitution-of-inquiry.html#table-10-2-8-representation-and-modeling-2-8)      /      [**Review questions**](2-8-representation-and-modeling.html#2-8-1-choose-the-form)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  2.8.1**](10-2-constitution-of-inquiry.html#table-1028--representation-and-modeling-28)      /      [**Review questions**](2-8-representation-and-modeling.html#281-choose-the-form)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  A sequence can reveal a missed handoff, a network can show who depends on it, and a queue model can estimate delays under assumptions about arrivals and service. Whatever form is chosen, specify what it cannot express and whose experience disappears from it.
 
@@ -116,7 +116,7 @@ Which result will someone act on? What can this form not express, and could that
 
 *Analytical aid: Specification and model; Hand trace, units and extremes; Verified construction or corrected error.*
 
-[**Quick reference  2.8.2**](10-2-constitution-of-inquiry.html#table-10-2-8-representation-and-modeling-2-8)      /      [**Review questions**](2-8-representation-and-modeling.html#2-8-2-verify-the-construction)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  2.8.2**](10-2-constitution-of-inquiry.html#table-1028--representation-and-modeling-28)      /      [**Review questions**](2-8-representation-and-modeling.html#282-verify-the-construction)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Trace one case by hand, inspect units and boundary rules, and check extreme cases against the specification. A model that assigns the same crew to simultaneous visits, for example, violates its own capacity assumption even if its average looks plausible.
 
@@ -186,7 +186,7 @@ Can one case be traced by hand to the same result? Do units and boundaries survi
 
 *Analytical aid: Consider Expected behavior and held-out evidence in relation to Plausible parameter and structural changes; outcome: Validated scope and sensitivity.*
 
-[**Quick reference  2.8.3**](10-2-constitution-of-inquiry.html#table-10-2-8-representation-and-modeling-2-8)      /      [**Review questions**](2-8-representation-and-modeling.html#2-8-3-validate-and-stress-the-inference)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  2.8.3**](10-2-constitution-of-inquiry.html#table-1028--representation-and-modeling-28)      /      [**Review questions**](2-8-representation-and-modeling.html#283-validate-and-stress-the-inference)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Compare behavior with evidence withheld from construction, vary inputs separately and jointly, and then change a structural assumption. Report where the decision reverses, distinguishing uncertainty about a parameter from uncertainty about the model form.
 

@@ -18,7 +18,7 @@ Review.  Would changing one disputed priority reverse the result? If so, carry t
 
 ### Table 10.6.1 — Evidential and epistemic judgment (6.1)
 
-[**6.1.1 Trace the evidence**](6-1-evidential-and-epistemic-judgment.html#6-1-1-trace-the-evidence)
+[**6.1.1 Trace the evidence**](6-1-evidential-and-epistemic-judgment.html#611-trace-the-evidence)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -27,7 +27,7 @@ Review.  Would changing one disputed priority reverse the result? If so, carry t
 | **Process** | Reconstruct the chain from event to record to claim: who observed, under what inclusion rule, with what transformations and exclusions. Test what the record would look like if the claim were false, and name who never reaches it. |
 | **Output** | An evidence chain showing each link's provenance and failure points, with explicit limits on representativeness and the claims this evidence cannot support. |
 
-[**6.1.2 Judge independence**](6-1-evidential-and-epistemic-judgment.html#6-1-2-judge-independence)
+[**6.1.2 Judge independence**](6-1-evidential-and-epistemic-judgment.html#612-judge-independence)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -38,7 +38,7 @@ Review.  Would changing one disputed priority reverse the result? If so, carry t
 
 ### Table 10.6.2 — Comparative and contextual judgment (6.2)
 
-[**6.2.1 Establish a fair baseline**](6-2-comparative-and-contextual-judgment.html#6-2-1-establish-a-fair-baseline)
+[**6.2.1 Establish a fair baseline**](6-2-comparative-and-contextual-judgment.html#621-establish-a-fair-baseline)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -47,7 +47,7 @@ Review.  Would changing one disputed priority reverse the result? If so, carry t
 | **Process** | Fix a shared basis: same period, population, workload, and definitions for every option, including doing nothing and repairing the incumbent. State residual asymmetries openly rather than adjusting them away silently. |
 | **Output** | A comparable baseline for all alternatives, with remaining imbalances named and the sensitivity of any ranking to those imbalances stated. |
 
-[**6.2.2 Assess transferability**](6-2-comparative-and-contextual-judgment.html#6-2-2-assess-transferability)
+[**6.2.2 Assess transferability**](6-2-comparative-and-contextual-judgment.html#622-assess-transferability)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -58,7 +58,7 @@ Review.  Would changing one disputed priority reverse the result? If so, carry t
 
 ### Table 10.6.3 — Normative reasoning and objective constitution (6.3)
 
-[**6.3.1 Distinguish ends from indicators**](6-3-normative-reasoning-and-objective-constitution.html#6-3-1-distinguish-ends-from-indicators)
+[**6.3.1 Distinguish ends from indicators**](6-3-normative-reasoning-and-objective-constitution.html#631-distinguish-ends-from-indicators)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -67,7 +67,7 @@ Review.  Would changing one disputed priority reverse the result? If so, carry t
 | **Process** | Ask why the indicator matters and trace each link from measure to end. Try to break it: find conduct that raises the score while harming the purpose, then add a direct check on the outcome that conduct sacrifices. |
 | **Output** | A qualified indicator with its known failure modes, a balancing measure protecting the end, and a rule for when the measure must be revised. |
 
-[**6.3.2 Set limits on compensation**](6-3-normative-reasoning-and-objective-constitution.html#6-3-2-set-limits-on-compensation)
+[**6.3.2 Set limits on compensation**](6-3-normative-reasoning-and-objective-constitution.html#632-set-limits-on-compensation)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -78,7 +78,7 @@ Review.  Would changing one disputed priority reverse the result? If so, carry t
 
 ### Table 10.6.4 — Objective plurality and multi-agent judgment (6.4)
 
-[**6.4.1 Map objectives by actor**](6-4-objective-plurality-and-multi-agent-judgment.html#6-4-1-map-objectives-by-actor)
+[**6.4.1 Map objectives by actor**](6-4-objective-plurality-and-multi-agent-judgment.html#641-map-objectives-by-actor)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -87,7 +87,7 @@ Review.  Would changing one disputed priority reverse the result? If so, carry t
 | **Process** | Record each party's aims, vetoes, and floor. Distinguish what actors say, what they depend on, and what they can decide. Identify genuine overlaps, hard conflicts, and parties with no seat at the table. |
 | **Output** | A map of agreement, conflict, and missing representation, with no aggregate objective invented where none is shared and floors stated per actor. |
 
-[**6.4.2 Examine collective choice**](6-4-objective-plurality-and-multi-agent-judgment.html#6-4-2-examine-collective-choice)
+[**6.4.2 Examine collective choice**](6-4-objective-plurality-and-multi-agent-judgment.html#642-examine-collective-choice)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -98,7 +98,7 @@ Review.  Would changing one disputed priority reverse the result? If so, carry t
 
 ### Table 10.6.5 — Feasibility, viability, and robustness reasoning (6.5)
 
-[**6.5.1 Distinguish launch from continuity**](6-5-feasibility-viability-and-robustness-reasoning.html#6-5-1-distinguish-launch-from-continuity)
+[**6.5.1 Distinguish launch from continuity**](6-5-feasibility-viability-and-robustness-reasoning.html#651-distinguish-launch-from-continuity)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -107,7 +107,7 @@ Review.  Would changing one disputed priority reverse the result? If so, carry t
 | **Process** | Separate one-time resources from continuing commitments. For each recurring need, name its post-launch source and what happens if it falls short. Judge launch feasibility and continuity viability as two different claims. |
 | **Output** | Separate launch and continuity judgments, each with its resource basis, shortfall risks, the date temporary support expires, and who owns each recurring obligation. |
 
-[**6.5.2 Stress the arrangement**](6-5-feasibility-viability-and-robustness-reasoning.html#6-5-2-stress-the-arrangement)
+[**6.5.2 Stress the arrangement**](6-5-feasibility-viability-and-robustness-reasoning.html#652-stress-the-arrangement)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -118,7 +118,7 @@ Review.  Would changing one disputed priority reverse the result? If so, carry t
 
 ### Table 10.6.6 — Trade-off and opportunity reasoning (6.6)
 
-[**6.6.1 Name the displaced alternative**](6-6-trade-off-and-opportunity-reasoning.html#6-6-1-name-the-displaced-alternative)
+[**6.6.1 Name the displaced alternative**](6-6-trade-off-and-opportunity-reasoning.html#661-name-the-displaced-alternative)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -127,7 +127,7 @@ Review.  Would changing one disputed priority reverse the result? If so, carry t
 | **Process** | For each option, name what will not happen because this does, including competition for the same experienced people across separate budgets. Compare incremental gains and losses, and who loses the displaced benefit. |
 | **Output** | The displaced activity for each option, its value, and who bears its loss — stated before any ranking is defended, so the sacrifice is visible to those approving it. |
 
-[**6.6.2 Test whether the conflict persists**](6-6-trade-off-and-opportunity-reasoning.html#6-6-2-test-whether-the-conflict-persists)
+[**6.6.2 Test whether the conflict persists**](6-6-trade-off-and-opportunity-reasoning.html#662-test-whether-the-conflict-persists)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -138,7 +138,7 @@ Review.  Would changing one disputed priority reverse the result? If so, carry t
 
 ### Table 10.6.7 — Distributional and consequence analysis (6.7)
 
-[**6.7.1 Follow incidence**](6-7-distributional-and-consequence-analysis.html#6-7-1-follow-incidence)
+[**6.7.1 Follow incidence**](6-7-distributional-and-consequence-analysis.html#671-follow-incidence)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -147,7 +147,7 @@ Review.  Would changing one disputed priority reverse the result? If so, carry t
 | **Process** | Trace each cost beyond the party that first pays it, including work shifted into households and access that quietly deteriorates. Report gains and losses by group and period, never as net aggregate alone. |
 | **Output** | A distribution of gains, losses, risks, and authority by group and time, with displaced costs brought back inside the account. Disaggregated effects and unobserved or excluded parties. |
 
-[**6.7.2 Examine exposure and remedy**](6-7-distributional-and-consequence-analysis.html#6-7-2-examine-exposure-and-remedy)
+[**6.7.2 Examine exposure and remedy**](6-7-distributional-and-consequence-analysis.html#672-examine-exposure-and-remedy)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -158,7 +158,7 @@ Review.  Would changing one disputed priority reverse the result? If so, carry t
 
 ### Table 10.6.8 — Epistemic adjudication (6.8)
 
-[**6.8.1 Align the claims**](6-8-epistemic-adjudication.html#6-8-1-align-the-claims)
+[**6.8.1 Align the claims**](6-8-epistemic-adjudication.html#681-align-the-claims)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -167,7 +167,7 @@ Review.  Would changing one disputed priority reverse the result? If so, carry t
 | **Process** | Fix outcome, population, period, and comparison for every account. Where accounts answer different questions, separate those questions before testing rivalry; only aligned claims, fixed to the same outcome and period, can genuinely contradict each other. |
 | **Output** | Either a genuine rivalry stated in commensurable terms, or distinct questions separated so each can be judged on its own evidence. |
 
-[**6.8.2 Weigh discriminating evidence**](6-8-epistemic-adjudication.html#6-8-2-weigh-discriminating-evidence)
+[**6.8.2 Weigh discriminating evidence**](6-8-epistemic-adjudication.html#682-weigh-discriminating-evidence)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -176,7 +176,7 @@ Review.  Would changing one disputed priority reverse the result? If so, carry t
 | **Process** | Weigh observations by discriminating power, not volume: a fact both rivals expect settles little. Check production reliability, selection into the record, and independence before letting any observation move the ranking. |
 | **Output** | Evidence favoring each account, inconclusive observations identified as such, and the future observations that would most change the balance between rivals. |
 
-[**6.8.3 Issue a bounded judgment**](6-8-epistemic-adjudication.html#6-8-3-issue-a-bounded-judgment)
+[**6.8.3 Issue a bounded judgment**](6-8-epistemic-adjudication.html#683-issue-a-bounded-judgment)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -187,7 +187,7 @@ Review.  Would changing one disputed priority reverse the result? If so, carry t
 
 ### Table 10.6.9 — Uncertainty, ignorance and adaptive judgment (6.9)
 
-[**6.9.1 Diagnose the source**](6-9-uncertainty-ignorance-and-adaptive-judgment.html#6-9-1-diagnose-the-source)
+[**6.9.1 Diagnose the source**](6-9-uncertainty-ignorance-and-adaptive-judgment.html#691-diagnose-the-source)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -196,7 +196,7 @@ Review.  Would changing one disputed priority reverse the result? If so, carry t
 | **Process** | Classify each uncertainty: fluctuating cases, missing records, imprecise measurement, disputed categories, contested causal structure, or unformulated possibilities. For each, state whether it can be reduced before commitment, and at what cost. |
 | **Output** | An inventory of uncertainty by source and reducibility, showing what more data would settle, what it would not, and by when. |
 
-[**6.9.2 Match the response**](6-9-uncertainty-ignorance-and-adaptive-judgment.html#6-9-2-match-the-response)
+[**6.9.2 Match the response**](6-9-uncertainty-ignorance-and-adaptive-judgment.html#692-match-the-response)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -205,7 +205,7 @@ Review.  Would changing one disputed priority reverse the result? If so, carry t
 | **Process** | Match each material uncertainty to its response type. Use ranges only with reasoned endpoints. Prefer actions that perform acceptably across plausible futures over actions optimal in one and fragile in others. |
 | **Output** | A response matched to each material uncertainty, with buffers, scenarios, and measurement improvements each justified by the source of uncertainty it addresses. |
 
-[**6.9.3 Prepare for surprise**](6-9-uncertainty-ignorance-and-adaptive-judgment.html#6-9-3-prepare-for-surprise)
+[**6.9.3 Prepare for surprise**](6-9-uncertainty-ignorance-and-adaptive-judgment.html#693-prepare-for-surprise)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -216,7 +216,7 @@ Review.  Would changing one disputed priority reverse the result? If so, carry t
 
 ### Table 10.6.10 — Meta-ethics of evaluation (6.10)
 
-[**6.10.1 Identify the grounds**](6-10-meta-ethics-of-evaluation.html#6-10-1-identify-the-grounds)
+[**6.10.1 Identify the grounds**](6-10-meta-ethics-of-evaluation.html#6101-identify-the-grounds)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -225,7 +225,7 @@ Review.  Would changing one disputed priority reverse the result? If so, carry t
 | **Process** | Determine whether the appeal is to independent moral fact, terms justifiable to each affected person, or a commitment to be expressed and defended. Identify where disagreement is about grounds rather than conclusions. |
 | **Output** | The moral premises in play, the points of genuine disagreement, and what argument or evidence could move each position, if anything could. |
 
-[**6.10.2 Specify the force of the claim**](6-10-meta-ethics-of-evaluation.html#6-10-2-specify-the-force-of-the-claim)
+[**6.10.2 Specify the force of the claim**](6-10-meta-ethics-of-evaluation.html#6102-specify-the-force-of-the-claim)
 
 | **Element** | **Guidance** |
 | --- | --- |
@@ -234,7 +234,7 @@ Review.  Would changing one disputed priority reverse the result? If so, carry t
 | **Process** | Convert abstract claims into specific relations: who may demand what of whom, what happens on breach, when the obligation ends. For aggregate benefits, state whose welfare counts and how burdens are compared. |
 | **Output** | Specific obligations with holders, bearers, exceptions, and remedies — and the disputed limits where specification runs out and judgment must be argued. |
 
-[**6.10.3 Interrogate authority**](6-10-meta-ethics-of-evaluation.html#6-10-3-interrogate-authority)
+[**6.10.3 Interrogate authority**](6-10-meta-ethics-of-evaluation.html#6103-interrogate-authority)
 
 | **Element** | **Guidance** |
 | --- | --- |

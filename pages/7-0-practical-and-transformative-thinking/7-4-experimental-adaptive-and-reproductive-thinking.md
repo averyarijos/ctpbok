@@ -16,7 +16,7 @@ folder: 7-0-practical-and-transformative-thinking
 
 **What needs to change as the intervention takes effect?**
 
-[**Quick reference   /   Table 10.7.4**](10-7-practical-and-transformative-thinking.html#table-10-7-4-experimental-adaptive-and-reproductive-thinking-7-4)     /     [**Adaptation**](a-glossary-index.html#a-glossary-index)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference   /   Table 10.7.4**](10-7-practical-and-transformative-thinking.html#table-1074--experimental-adaptive-and-reproductive-thinking-74)     /     [**Adaptation**](a-glossary-index.html#glossary-adaptation)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Treat interventions as fallible hypotheses that can generate new knowledge. Examine actual outcomes, unexpected effects, reproduction requirements, and appropriate revisions, rather than judging success solely by intended design.
 
@@ -38,7 +38,7 @@ Within Domain 7 it is the learning loop: it receives expectations from 7.3, deli
 
 *Analytical aid: Consider Intended intervention in relation to Delivered intervention and exposure; outcome: Implementation vs theory failure.*
 
-[**Quick reference  7.4.1**](10-7-practical-and-transformative-thinking.html#table-10-7-4-experimental-adaptive-and-reproductive-thinking-7-4)      /      [**Review questions**](7-4-experimental-adaptive-and-reproductive-thinking.html#7-4-1-distinguish-implementation-from-theory)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  7.4.1**](10-7-practical-and-transformative-thinking.html#table-1074--experimental-adaptive-and-reproductive-thinking-74)      /      [**Review questions**](7-4-experimental-adaptive-and-reproductive-thinking.html#741-distinguish-implementation-from-theory)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Establish whether participants actually experienced the intended change. A failed trial of delegated authority means little about delegation if every consequential decision still required managerial approval.
 
@@ -112,7 +112,7 @@ Did participants experience the intended change? Where is the first break: deliv
 
 *Analytical aid: Consider Exceptional founding support in relation to Routine support after withdrawal; outcome: Reproductive sustainability.*
 
-[**Quick reference  7.4.2**](10-7-practical-and-transformative-thinking.html#table-10-7-4-experimental-adaptive-and-reproductive-thinking-7-4)      /      [**Review questions**](7-4-experimental-adaptive-and-reproductive-thinking.html#7-4-2-test-reproduction-after-support-ends)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  7.4.2**](10-7-practical-and-transformative-thinking.html#table-1074--experimental-adaptive-and-reproductive-thinking-74)      /      [**Review questions**](7-4-experimental-adaptive-and-reproductive-thinking.html#742-test-reproduction-after-support-ends)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Revisit the arrangement when the founding team leaves, exceptional resources expire, or routine pressures return. Decide which supports belong permanently in the design and which can safely be withdrawn.
 

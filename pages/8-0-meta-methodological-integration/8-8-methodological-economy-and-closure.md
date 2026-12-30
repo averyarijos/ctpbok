@@ -16,7 +16,7 @@ folder: 8-0-meta-methodological-integration
 
 **Would another round of work change the decision enough to justify its cost?**
 
-[**Quick reference   /   Table 10.8.8**](10-8-meta-methodological-integration.html#table-10-8-8-methodological-economy-and-closure-8-8)     /     [**Methodological economy**](m-glossary-index.html#m-glossary-index)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference   /   Table 10.8.8**](10-8-meta-methodological-integration.html#table-1088--methodological-economy-and-closure-88)     /     [**Methodological economy**](m-glossary-index.html#glossary-methodological-economy)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Methodological economy allocates scarce time, attention and resources to questions whose resolution matters. The value of information depends on what a person could do differently after learning it. Knowledge can also have independent value for understanding, public accountability or those whose experiences have been excluded.
 
@@ -42,7 +42,7 @@ Economy therefore governs producing and reading CTP itself, not only studies con
 
 *Analytical aid: Consider Current choice in relation to Nearest credible alternative; outcome: Unresolved premise at decision boundary.*
 
-[**Quick reference  8.8.1**](10-8-meta-methodological-integration.html#table-10-8-8-methodological-economy-and-closure-8-8)      /      [**Review questions**](8-8-methodological-economy-and-closure.html#8-8-1-locate-the-decision-boundary)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  8.8.1**](10-8-meta-methodological-integration.html#table-1088--methodological-economy-and-closure-88)      /      [**Review questions**](8-8-methodological-economy-and-closure.html#881-locate-the-decision-boundary)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Name the current choice, the nearest credible alternative and the unresolved premise that separates them. For explanatory work, identify the finding that would change the account's scope or central mechanism.
 
@@ -108,7 +108,7 @@ What would we do differently if this premise resolved the other way? Is the alte
 
 *Analytical aid: Consider Expected action change or avoided loss in relation to Cost, burden, delay and obligations; outcome: Priority of next inquiry.*
 
-[**Quick reference  8.8.2**](10-8-meta-methodological-integration.html#table-10-8-8-methodological-economy-and-closure-8-8)      /      [**Review questions**](8-8-methodological-economy-and-closure.html#8-8-2-compare-the-next-inquiries)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  8.8.2**](10-8-meta-methodological-integration.html#table-1088--methodological-economy-and-closure-88)      /      [**Review questions**](8-8-methodological-economy-and-closure.html#882-compare-the-next-inquiries)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  For each possible result, ask what action would follow, how much harm or waste it might avert and whether it arrives in time. Include delay, participation burden and displaced work. Use numerical expectations only when the probabilities and comparisons are defensible.
 
@@ -176,7 +176,7 @@ What action follows each result? Does it arrive before the decision hardens? Who
 
 *Analytical aid: Consider Remaining uncertainty and stakes in relation to Cost of more inquiry and irreversibility; outcome: Proportionate closure and monitoring.*
 
-[**Quick reference  8.8.3**](10-8-meta-methodological-integration.html#table-10-8-8-methodological-economy-and-closure-8-8)      /      [**Review questions**](8-8-methodological-economy-and-closure.html#8-8-3-close-proportionately)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  8.8.3**](10-8-meta-methodological-integration.html#table-1088--methodological-economy-and-closure-88)      /      [**Review questions**](8-8-methodological-economy-and-closure.html#883-close-proportionately)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  For a reversible step, specify a monitoring signal and a way back. For a lasting commitment, seek stronger independent challenge. End the current inquiry when further accessible evidence would make no material difference within the decision horizon and minimum obligations are met. Name a condition for reopening.
 

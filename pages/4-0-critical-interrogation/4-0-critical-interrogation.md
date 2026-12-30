@@ -8,21 +8,21 @@ folder: 4-0-critical-interrogation
 
 # 4.0 Critical interrogation
 
-[**4.1 Assumption analysis**](4-1-assumption-analysis.html#4-1-assumption-analysis)	244
+[**4.1 Assumption analysis**](4-1-assumption-analysis.html#41-assumption-analysis)	244
 
-[**4.2 Constitutive and parametric critique**](4-2-constitutive-and-parametric-critique.html#4-2-constitutive-and-parametric-critique)	251
+[**4.2 Constitutive and parametric critique**](4-2-constitutive-and-parametric-critique.html#42-constitutive-and-parametric-critique)	251
 
-[**4.3 Contradiction, constraint, and failure analysis**](4-3-contradiction-constraint-and-failure-analysis.html#4-3-contradiction-constraint-and-failure-analysis)	258
+[**4.3 Contradiction, constraint, and failure analysis**](4-3-contradiction-constraint-and-failure-analysis.html#43-contradiction-constraint-and-failure-analysis)	258
 
-[**4.4 Power and dependency critique**](4-4-power-and-dependency-critique.html#4-4-power-and-dependency-critique)	265
+[**4.4 Power and dependency critique**](4-4-power-and-dependency-critique.html#44-power-and-dependency-critique)	265
 
-[**4.5 Ideological and normative critique**](4-5-ideological-and-normative-critique.html#4-5-ideological-and-normative-critique)	272
+[**4.5 Ideological and normative critique**](4-5-ideological-and-normative-critique.html#45-ideological-and-normative-critique)	272
 
-[**4.6 Epistemological critique and adversarial testing**](4-6-epistemological-critique-and-adversarial-testing.html#4-6-epistemological-critique-and-adversarial-testing)	279
+[**4.6 Epistemological critique and adversarial testing**](4-6-epistemological-critique-and-adversarial-testing.html#46-epistemological-critique-and-adversarial-testing)	279
 
-[**4.7 Formation and revision of objectives**](4-7-formation-and-revision-of-objectives.html#4-7-formation-and-revision-of-objectives)	286
+[**4.7 Formation and revision of objectives**](4-7-formation-and-revision-of-objectives.html#47-formation-and-revision-of-objectives)	286
 
-[**4.X Integrative exposition**](4-x-integrative-exposition.html#4-x-integrative-exposition)	296
+[**4.X Integrative exposition**](4-x-integrative-exposition.html#4x-integrative-exposition)	296
 
 Critical interrogation examines the conditions, assumptions, limits, and contradictions of both phenomena and the interpretations applied to them. It is not synonymous with rejection.
 

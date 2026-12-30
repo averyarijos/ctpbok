@@ -16,7 +16,7 @@ folder: 4-0-critical-interrogation
 
 **Who turned this need into a target, and what changed along the way?**
 
-[**Quick reference   /   Table 10.4.7**](10-4-critical-interrogation.html#table-10-4-7-formation-and-revision-of-objectives-4-7)     /     [**Objective formation**](o-glossary-index.html#o-glossary-index)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference   /   Table 10.4.7**](10-4-critical-interrogation.html#table-1047--formation-and-revision-of-objectives-47)     /     [**Objective formation**](o-glossary-index.html#glossary-objective-formation)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  A need names a condition required for some specified form of life or activity. A preference ranks options in a setting. An interest concerns what affects someone's prospects, whether recognized or disputed. A reflectively endorsed value is a commitment someone can defend after considering alternatives and objections. An objective selects a result to pursue from these sometimes conflicting sources.
 
@@ -42,7 +42,7 @@ Within Domain 4.0, 4.7 is the point at which critique turns from assumptions, st
 
 *Analytical aid: Formation of initial objective; Options, rewards, constraints and history; Conditions shaping the end.*
 
-[**Quick reference  4.7.1**](10-4-critical-interrogation.html#table-10-4-7-formation-and-revision-of-objectives-4-7)      /      [**Review questions**](4-7-formation-and-revision-of-objectives.html#4-7-1-trace-the-history-of-the-end)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  4.7.1**](10-4-critical-interrogation.html#table-1047--formation-and-revision-of-objectives-47)      /      [**Review questions**](4-7-formation-and-revision-of-objectives.html#471-trace-the-history-of-the-end)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Follow who first named the problem, what alternatives were visible, and how budgets, incentives, habits, and sanctions shaped the choices people learned to make. Distinguish personal aims from the institution's rule for aggregating them.
 
@@ -116,7 +116,7 @@ Who named this problem, and what other names were available? Which alternatives 
 
 *Analytical aid: Consider Preference under present conditions in relation to Preference under changed choice conditions; outcome: Preference stability or adaptation.*
 
-[**Quick reference  4.7.2**](10-4-critical-interrogation.html#table-10-4-7-formation-and-revision-of-objectives-4-7)      /      [**Review questions**](4-7-formation-and-revision-of-objectives.html#4-7-2-vary-the-choice-conditions)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  4.7.2**](10-4-critical-interrogation.html#table-1047--formation-and-revision-of-objectives-47)      /      [**Review questions**](4-7-formation-and-revision-of-objectives.html#472-vary-the-choice-conditions)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Ask how preferences change when an option becomes credible, a penalty disappears, or people gain experience with an alternative. Distinguish a changed belief about means from a revision of the end itself.
 
@@ -188,7 +188,7 @@ Which options were too costly to request? What penalty attaches to choosing, or 
 
 *Analytical aid: Consider Existing objective and authority in relation to Affected parties' contestation; outcome: Authorized revision and accountable criterion.*
 
-[**Quick reference  4.7.3**](10-4-critical-interrogation.html#table-10-4-7-formation-and-revision-of-objectives-4-7)      /      [**Review questions**](4-7-formation-and-revision-of-objectives.html#4-7-3-return-the-objective-to-those-affected)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  4.7.3**](10-4-critical-interrogation.html#table-1047--formation-and-revision-of-objectives-47)      /      [**Review questions**](4-7-formation-and-revision-of-objectives.html#473-return-the-objective-to-those-affected)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Provide a way to challenge the interpretation without penalty. Record who may amend the goal, who controls the performance indicator, and what happens when achievement of the indicator undermines the purpose.
 

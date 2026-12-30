@@ -16,7 +16,7 @@ folder: 5-0-analysis-of-possibility
 
 **Which limit has been demonstrated, and which remains untested?**
 
-[**Quick reference   /   Table 10.5.6**](10-5-analysis-of-possibility.html#table-10-5-6-modal-differentiation-and-possibility-frontier-5-6)     /     [**Possibility frontier**](p-glossary-index.html#p-glossary-index)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference   /   Table 10.5.6**](10-5-analysis-of-possibility.html#table-1056--modal-differentiation-and-possibility-frontier-56)     /     [**Possibility frontier**](p-glossary-index.html#glossary-possibility-frontier)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Distinguish logical consistency, technical possibility, material feasibility, historical reachability, sustained viability, and desirability. Identify which conditions delimit each category and whether the limits might themselves be transformed.
 
@@ -42,7 +42,7 @@ It becomes central whenever "impossible" or "inevitable" is asserted, whenever a
 
 *Analytical aid: Consider Technical or logical obstacle in relation to Resource, viability or transition obstacle; outcome: Classified limit and evidence needed.*
 
-[**Quick reference  5.6.1**](10-5-analysis-of-possibility.html#table-10-5-6-modal-differentiation-and-possibility-frontier-5-6)      /      [**Review questions**](5-6-modal-differentiation-and-possibility-frontier.html#5-6-1-classify-the-obstacle)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  5.6.1**](10-5-analysis-of-possibility.html#table-1056--modal-differentiation-and-possibility-frontier-56)      /      [**Review questions**](5-6-modal-differentiation-and-possibility-frontier.html#561-classify-the-obstacle)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  An internally coherent arrangement can lack a proven mechanism, a working mechanism can lack local resources, and a viable destination can lack a transition path. Identify the exact gap and the evidence needed to close it.
 
@@ -108,7 +108,7 @@ At which level is this blocked, by what condition, on what evidence? Which level
 
 *Analytical aid: Consider Current frontier and constraints in relation to Changed resources, knowledge or rules; outcome: Explored or expanded frontier.*
 
-[**Quick reference  5.6.2**](10-5-analysis-of-possibility.html#table-10-5-6-modal-differentiation-and-possibility-frontier-5-6)      /      [**Review questions**](5-6-modal-differentiation-and-possibility-frontier.html#5-6-2-interrogate-the-frontier)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  5.6.2**](10-5-analysis-of-possibility.html#table-1056--modal-differentiation-and-possibility-frontier-56)      /      [**Review questions**](5-6-modal-differentiation-and-possibility-frontier.html#562-interrogate-the-frontier)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  A frontier is conditional on objectives, resources, knowledge, and rules. Distinguish an option nobody has examined from one shown to be unavailable, and ask which investment or institutional change could alter the limit and what it would consume.
 

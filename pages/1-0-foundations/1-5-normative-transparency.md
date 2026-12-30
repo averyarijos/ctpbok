@@ -16,7 +16,7 @@ folder: 1-0-foundations
 
 **Whose values guide this decision?**
 
-[**Quick reference   /   Table 10.1.5**](10-1-foundations.html#table-10-1-5-normative-transparency-1-5)     /     [**Normative transparency**](n-glossary-index.html#n-glossary-index)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference   /   Table 10.1.5**](10-1-foundations.html#table-1015--normative-transparency-15)     /     [**Normative transparency**](n-glossary-index.html#glossary-normative-transparency)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Recognize that facts and values are distinct but interact in inquiry. State what is being evaluated, whose concerns are represented, and what standards warrant a judgment; ethical commitments, made explicit in this way, may legitimately constrain the set of options considered.
 
@@ -42,7 +42,7 @@ Within Domain 1, normative transparency sits between pluralism (1.4), which admi
 
 *Analytical aid: Proposed improvement; Explicit criterion and value premise; Transparent evaluative judgment.*
 
-[**Quick reference  1.5.1**](10-1-foundations.html#table-10-1-5-normative-transparency-1-5)      /      [**Review questions**](1-5-normative-transparency.html#1-5-1-the-evaluative-premise)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  1.5.1**](10-1-foundations.html#table-1015--normative-transparency-15)      /      [**Review questions**](1-5-normative-transparency.html#151-the-evaluative-premise)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Complete the sentence "This change counts as an improvement because..." A shorter queue counts as progress if speed matters and the reduction reflects service actually delivered, whereas removing unresolved requests from the count challenges the factual premise underneath the verdict.
 
@@ -108,7 +108,7 @@ What is called good or bad, by what criterion? Can the metric improve while the 
 
 *Analytical aid: Consider Authority to set standard in relation to Affected parties' standing and reasons; outcome: Justifiable or contested evaluation.*
 
-[**Quick reference  1.5.2**](10-1-foundations.html#table-10-1-5-normative-transparency-1-5)      /      [**Review questions**](1-5-normative-transparency.html#1-5-2-standing-and-justification)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  1.5.2**](10-1-foundations.html#table-1015--normative-transparency-15)      /      [**Review questions**](1-5-normative-transparency.html#152-standing-and-justification)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Ask who may challenge the standard and what reasons they could reasonably demand. A manager, for example, can authorize a target within an organization while still owing an account of the burdens that target imposes on others.
 

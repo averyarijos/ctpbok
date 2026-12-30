@@ -16,7 +16,7 @@ folder: 3-0-analysis-of-actuality
 
 **Which observation would distinguish the rival explanations?**
 
-[**Quick reference   /   Table 10.3.6**](10-3-analysis-of-actuality.html#table-10-3-6-causal-thinking-3-6)     /     [**Causation**](c-glossary-index.html#c-glossary-index)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference   /   Table 10.3.6**](10-3-analysis-of-actuality.html#table-1036--causal-thinking-36)     /     [**Causation**](c-glossary-index.html#glossary-causation)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Investigate the mechanisms, enabling conditions, triggering events, interactions, and countervailing forces that produce an outcome. In doing so, distinguish cause from correlation, necessity from sufficiency, and demonstrated mechanisms from hypotheses.
 
@@ -38,7 +38,7 @@ The distinctions the component depends on — cause versus correlation, necessit
 
 *Analytical aid: Consider Enabling condition and trigger in relation to Mechanism carrying effect; outcome: Qualified causal roles.*
 
-[**Quick reference  3.6.1**](10-3-analysis-of-actuality.html#table-10-3-6-causal-thinking-3-6)      /      [**Review questions**](3-6-causal-thinking.html#3-6-1-causal-roles)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  3.6.1**](10-3-analysis-of-actuality.html#table-1036--causal-thinking-36)      /      [**Review questions**](3-6-causal-thinking.html#361-causal-roles)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Distinguish a background condition, a trigger and the process carrying the effect. A staffing shortage may leave no spare capacity, a surge may initiate a backlog, and repeated interruptions may sustain it after arrivals return to normal.
 
@@ -112,7 +112,7 @@ What made this possible, set it off, carried it, keeps it going? Necessary, suff
 
 *Analytical aid: Consider Favored explanation in relation to Rival producing same pattern; outcome: Discriminating evidence.*
 
-[**Quick reference  3.6.2**](10-3-analysis-of-actuality.html#table-10-3-6-causal-thinking-3-6)      /      [**Review questions**](3-6-causal-thinking.html#3-6-2-rival-explanations)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  3.6.2**](10-3-analysis-of-actuality.html#table-1036--causal-thinking-36)      /      [**Review questions**](3-6-causal-thinking.html#362-rival-explanations)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Ask what else could generate the same pattern. Harder cases may both attract more reviewers and take longer, so compare similar cases and reconstruct the timing before attributing delay to the number of reviewers.
 

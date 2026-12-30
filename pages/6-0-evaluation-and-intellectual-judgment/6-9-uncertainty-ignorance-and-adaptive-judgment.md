@@ -16,7 +16,7 @@ folder: 6-0-evaluation-and-intellectual-judgment
 
 **Would more data, a pilot or a contingency plan help most?**
 
-[**Quick reference   /   Table 10.6.9**](10-6-evaluation-and-intellectual-judgment.html#table-10-6-9-uncertainty-ignorance-and-adaptive-judgment-6-9)     /     [**Uncertainty**](u-glossary-index.html#u-glossary-index)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference   /   Table 10.6.9**](10-6-evaluation-and-intellectual-judgment.html#table-1069--uncertainty-ignorance-and-adaptive-judgment-69)     /     [**Uncertainty**](u-glossary-index.html#glossary-uncertainty)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Variability is difference across events or cases. Epistemic uncertainty concerns what is poorly known. Deep uncertainty arises when plausible models, probabilities, or criteria remain seriously disputed. Ignorance includes possibilities the inquiry has yet to formulate. Which uncertainty can be reduced depends on the observer, resources, and decision horizon.
 
@@ -42,7 +42,7 @@ It works with 2.3 on boundaries, 6.5 on robustness, and 8.8 on stopping. Its plu
 
 *Analytical aid: Consider Variation or reducible missing data in relation to Ambiguity or structural ignorance; outcome: Uncertainty diagnosis.*
 
-[**Quick reference  6.9.1**](10-6-evaluation-and-intellectual-judgment.html#table-10-6-9-uncertainty-ignorance-and-adaptive-judgment-6-9)      /      [**Review questions**](6-9-uncertainty-ignorance-and-adaptive-judgment.html#6-9-1-diagnose-the-source)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  6.9.1**](10-6-evaluation-and-intellectual-judgment.html#table-1069--uncertainty-ignorance-and-adaptive-judgment-69)      /      [**Review questions**](6-9-uncertainty-ignorance-and-adaptive-judgment.html#691-diagnose-the-source)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Distinguish fluctuating demand from missing records, imprecise measurement, disputed categories, and doubt about causal structure. More observations may refine a demand estimate while leaving a contested definition of adequate service untouched.
 
@@ -114,7 +114,7 @@ What could we learn before commitment? What would still vary with excellent info
 
 *Analytical aid: Diagnosed uncertainty; Measurement, slack or robust comparison; Response matched to source.*
 
-[**Quick reference  6.9.2**](10-6-evaluation-and-intellectual-judgment.html#table-10-6-9-uncertainty-ignorance-and-adaptive-judgment-6-9)      /      [**Review questions**](6-9-uncertainty-ignorance-and-adaptive-judgment.html#6-9-2-match-the-response)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  6.9.2**](10-6-evaluation-and-intellectual-judgment.html#table-1069--uncertainty-ignorance-and-adaptive-judgment-69)      /      [**Review questions**](6-9-uncertainty-ignorance-and-adaptive-judgment.html#692-match-the-response)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Improve measurement where the uncertainty is reducible in time. Provide slack for persistent variation. Compare actions across plausible futures when probabilities lack support. Use ranges only when their endpoints have reasons behind them.
 
@@ -188,7 +188,7 @@ Does each response engage its source or merely its symptom? What does slack cost
 
 *Analytical aid: Plausible surprise; Signals, reversible commitments, spare capacity; Readiness and adaptive response.*
 
-[**Quick reference  6.9.3**](10-6-evaluation-and-intellectual-judgment.html#table-10-6-9-uncertainty-ignorance-and-adaptive-judgment-6-9)      /      [**Review questions**](6-9-uncertainty-ignorance-and-adaptive-judgment.html#6-9-3-prepare-for-surprise)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  6.9.3**](10-6-evaluation-and-intellectual-judgment.html#table-1069--uncertainty-ignorance-and-adaptive-judgment-69)      /      [**Review questions**](6-9-uncertainty-ignorance-and-adaptive-judgment.html#693-prepare-for-surprise)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Preserve spare capacity, dissent channels, and reversible commitments. Name an observable signal, who interprets it, and how much time remains to act. Allow people to report an event that fits none of the anticipated categories.
 

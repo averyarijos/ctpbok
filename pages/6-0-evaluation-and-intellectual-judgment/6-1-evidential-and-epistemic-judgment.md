@@ -16,7 +16,7 @@ folder: 6-0-evaluation-and-intellectual-judgment
 
 **Do these reports draw on independent observations?**
 
-[**Quick reference   /   Table 10.6.1**](10-6-evaluation-and-intellectual-judgment.html#table-10-6-1-evidential-and-epistemic-judgment-6-1)     /     [**Evidence**](e-glossary-index.html#e-glossary-index)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference   /   Table 10.6.1**](10-6-evaluation-and-intellectual-judgment.html#table-1061--evidential-and-epistemic-judgment-61)     /     [**Evidence**](e-glossary-index.html#glossary-evidence)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Distinguish observation, inference, testimony, analogy, hypothesis, and evaluation. Assess sources, relevance, representativeness, causal warrant, consistency, uncertainty, and what evidence would resolve a consequential disagreement.
 
@@ -38,7 +38,7 @@ Use this component when the answer depends on what the records establish. If the
 
 *Analytical aid: Decisive claim and evidence; Production, selection and transformation chain; Traceable evidence register.*
 
-[**Quick reference  6.1.1**](10-6-evaluation-and-intellectual-judgment.html#table-10-6-1-evidential-and-epistemic-judgment-6-1)      /      [**Review questions**](6-1-evidential-and-epistemic-judgment.html#6-1-1-trace-the-evidence)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  6.1.1**](10-6-evaluation-and-intellectual-judgment.html#table-1061--evidential-and-epistemic-judgment-61)      /      [**Review questions**](6-1-evidential-and-epistemic-judgment.html#611-trace-the-evidence)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  For each decisive claim, reconstruct how the information came into being. A complaint log, for example, records only the complaints that reached the system, so its silence about a group could reflect satisfaction, exclusion, or fear of reporting.
 
@@ -106,7 +106,7 @@ Can you follow each decisive claim to an observation or identify where the trail
 
 *Analytical aid: Consider Reports sharing source or failure mode in relation to Independent route to phenomenon; outcome: Distinct evidence streams.*
 
-[**Quick reference  6.1.2**](10-6-evaluation-and-intellectual-judgment.html#table-10-6-1-evidential-and-epistemic-judgment-6-1)      /      [**Review questions**](6-1-evidential-and-epistemic-judgment.html#6-1-2-judge-independence)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  6.1.2**](10-6-evaluation-and-intellectual-judgment.html#table-1061--evidential-and-epistemic-judgment-61)      /      [**Review questions**](6-1-evidential-and-epistemic-judgment.html#612-judge-independence)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Three reports based on the same file share that file's omissions, so their agreement adds little. Seek instead a source with a different route to the phenomenon, and compare the records with direct observation and with accounts from people who left before a record was created.
 

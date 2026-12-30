@@ -16,27 +16,27 @@ folder: 10-0-tools-and-techniques-for-thinking-and-analysis
 
 **Figure 10.2**   A district-level count cannot establish regional demand without evidence about reporting and conditions elsewhere (§8.7).
 
-[**10.1 Foundations**](10-1-foundations.html#10-1-foundations)	585
+[**10.1 Foundations**](10-1-foundations.html#101-foundations)	585
 
-[**10.2 Constitution of inquiry**](10-2-constitution-of-inquiry.html#10-2-constitution-of-inquiry)	592
+[**10.2 Constitution of inquiry**](10-2-constitution-of-inquiry.html#102-constitution-of-inquiry)	592
 
-[**10.3 Analysis of actuality**](10-3-analysis-of-actuality.html#10-3-analysis-of-actuality)	599
+[**10.3 Analysis of actuality**](10-3-analysis-of-actuality.html#103-analysis-of-actuality)	599
 
-[**10.4 Critical interrogation**](10-4-critical-interrogation.html#10-4-critical-interrogation)	608
+[**10.4 Critical interrogation**](10-4-critical-interrogation.html#104-critical-interrogation)	608
 
-[**10.5 Analysis of possibility**](10-5-analysis-of-possibility.html#10-5-analysis-of-possibility)	616
+[**10.5 Analysis of possibility**](10-5-analysis-of-possibility.html#105-analysis-of-possibility)	616
 
-[**10.6 Evaluation and intellectual judgment**](10-6-evaluation-and-intellectual-judgment.html#10-6-evaluation-and-intellectual-judgment)	622
+[**10.6 Evaluation and intellectual judgment**](10-6-evaluation-and-intellectual-judgment.html#106-evaluation-and-intellectual-judgment)	622
 
-[**10.7 Practical and transformative thinking**](10-7-practical-and-transformative-thinking.html#10-7-practical-and-transformative-thinking)	630
+[**10.7 Practical and transformative thinking**](10-7-practical-and-transformative-thinking.html#107-practical-and-transformative-thinking)	630
 
-[**10.8 Meta-methodological integration**](10-8-meta-methodological-integration.html#10-8-meta-methodological-integration)	636
+[**10.8 Meta-methodological integration**](10-8-meta-methodological-integration.html#108-meta-methodological-integration)	636
 
-[**10.9 Applied synthesis and use of the reference architecture**](10-9-applied-synthesis-and-use-of-the-reference-architecture.html#10-9-applied-synthesis-and-use-of-the-reference-architecture)	644
+[**10.9 Applied synthesis and use of the reference architecture**](10-9-applied-synthesis-and-use-of-the-reference-architecture.html#109-applied-synthesis-and-use-of-the-reference-architecture)	644
 
-[**10.10 Reusable tools and working forms**](10-10-reusable-tools-and-working-forms.html#10-10-reusable-tools-and-working-forms)	650
+[**10.10 Reusable tools and working forms**](10-10-reusable-tools-and-working-forms.html#1010-reusable-tools-and-working-forms)	650
 
-[**10.11 Worked sequence from a record to a decision**](10-11-worked-sequence-from-a-record-to-a-decision.html#10-11-worked-sequence-from-a-record-to-a-decision)	673
+[**10.11 Worked sequence from a record to a decision**](10-11-worked-sequence-from-a-record-to-a-decision.html#1011-worked-sequence-from-a-record-to-a-decision)	673
 
 Start with the judgment you need to make. If a service reports better results, ask first what the measure counts. Use 2.4.1 to recover the denominator, 6.3.1 to test whether the indicator can improve while the service deteriorates, and 6.7.1 to identify who bears the difference. Stop there if the question concerns measurement alone. A claim about the cause of the improvement, by contrast, also requires 3.6.2 or another credible comparison.
 

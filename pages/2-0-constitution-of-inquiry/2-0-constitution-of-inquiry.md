@@ -8,23 +8,23 @@ folder: 2-0-constitution-of-inquiry
 
 # 2.0 Constitution of inquiry
 
-[**2.1 Problematization**](2-1-problematization.html#2-1-problematization)	100
+[**2.1 Problematization**](2-1-problematization.html#21-problematization)	100
 
-[**2.2 Conceptual analysis**](2-2-conceptual-analysis.html#2-2-conceptual-analysis)	107
+[**2.2 Conceptual analysis**](2-2-conceptual-analysis.html#22-conceptual-analysis)	107
 
-[**2.3 Boundary determination**](2-3-boundary-determination.html#2-3-boundary-determination)	114
+[**2.3 Boundary determination**](2-3-boundary-determination.html#23-boundary-determination)	114
 
-[**2.4 Abstraction and analytical levels**](2-4-abstraction-and-analytical-levels.html#2-4-abstraction-and-analytical-levels)	121
+[**2.4 Abstraction and analytical levels**](2-4-abstraction-and-analytical-levels.html#24-abstraction-and-analytical-levels)	121
 
-[**2.5 Standpoint and interpretive inquiry**](2-5-standpoint-and-interpretive-inquiry.html#2-5-standpoint-and-interpretive-inquiry)	128
+[**2.5 Standpoint and interpretive inquiry**](2-5-standpoint-and-interpretive-inquiry.html#25-standpoint-and-interpretive-inquiry)	128
 
-[**2.6 Question classification and analytical purpose**](2-6-question-classification-and-analytical-purpose.html#2-6-question-classification-and-analytical-purpose)	135
+[**2.6 Question classification and analytical purpose**](2-6-question-classification-and-analytical-purpose.html#26-question-classification-and-analytical-purpose)	135
 
-[**2.7 Construction and transfer of abstractions**](2-7-construction-and-transfer-of-abstractions.html#2-7-construction-and-transfer-of-abstractions)	142
+[**2.7 Construction and transfer of abstractions**](2-7-construction-and-transfer-of-abstractions.html#27-construction-and-transfer-of-abstractions)	142
 
-[**2.8 Representation and modeling**](2-8-representation-and-modeling.html#2-8-representation-and-modeling)	152
+[**2.8 Representation and modeling**](2-8-representation-and-modeling.html#28-representation-and-modeling)	152
 
-[**2.X Integrative exposition**](2-x-integrative-exposition.html#2-x-integrative-exposition)	162
+[**2.X Integrative exposition**](2-x-integrative-exposition.html#2x-integrative-exposition)	162
 
 Establishes what is being investigated and the conceptual conditions of the inquiry. It may be revisited whenever analysis reveals a misspecified problem.
 

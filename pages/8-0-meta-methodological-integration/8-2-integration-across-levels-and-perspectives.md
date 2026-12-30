@@ -16,7 +16,7 @@ folder: 8-0-meta-methodological-integration
 
 **How do the findings fit together across levels?**
 
-[**Quick reference   /   Table 10.8.2**](10-8-meta-methodological-integration.html#table-10-8-2-integration-across-levels-and-perspectives-8-2)     /     [**Integration**](i-glossary-index.html#i-glossary-index)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference   /   Table 10.8.2**](10-8-meta-methodological-integration.html#table-1082--integration-across-levels-and-perspectives-82)     /     [**Integration**](i-glossary-index.html#glossary-integration)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Relate perspectives that address distinct dimensions, mechanisms, or levels of inquiry. Explain how claims connect without forcing them into one vocabulary, and maintain the level and conditions of each explanation as you do so.
 
@@ -44,7 +44,7 @@ Integration becomes central whenever an explanation must cross from rules to con
 
 *Analytical aid: One level or perspective; Connecting action or mechanism; Integrated explanation.*
 
-[**Quick reference  8.2.1**](10-8-meta-methodological-integration.html#table-10-8-2-integration-across-levels-and-perspectives-8-2)      /      [**Review questions**](8-2-integration-across-levels-and-perspectives.html#8-2-1-build-a-connecting-explanation)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  8.2.1**](10-8-meta-methodological-integration.html#table-1082--integration-across-levels-and-perspectives-82)      /      [**Review questions**](8-2-integration-across-levels-and-perspectives.html#821-build-a-connecting-explanation)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  State the intermediate action linking two accounts. A funding rule changes which activities earn reimbursement; supervisors alter schedules in response; workers then have less time for unrecorded tasks. Each link needs its own support.
 
@@ -106,7 +106,7 @@ Who must do what differently for this condition to reach that outcome? Which lin
 
 *Analytical aid: Consider Local account and warranted scope in relation to Aggregate pattern and warranted scope; outcome: Combined account without scope inflation.*
 
-[**Quick reference  8.2.2**](10-8-meta-methodological-integration.html#table-10-8-2-integration-across-levels-and-perspectives-8-2)      /      [**Review questions**](8-2-integration-across-levels-and-perspectives.html#8-2-2-preserve-differences-in-scope)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  8.2.2**](10-8-meta-methodological-integration.html#table-1082--integration-across-levels-and-perspectives-82)      /      [**Review questions**](8-2-integration-across-levels-and-perspectives.html#822-preserve-differences-in-scope)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  A first-person account can establish what a rule meant to someone without estimating prevalence, and an aggregate estimate can establish a pattern without explaining its meaning. Preserve both contributions at their actual size, and identify what remains unknown between them.
 

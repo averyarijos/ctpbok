@@ -16,7 +16,7 @@ folder: 3-0-analysis-of-actuality
 
 **Which physical limit or resource shortage matters here?**
 
-[**Quick reference   /   Table 10.3.4**](10-3-analysis-of-actuality.html#table-10-3-4-material-thinking-3-4)     /     [**Material constraint**](m-glossary-index.html#m-glossary-index)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference   /   Table 10.3.4**](10-3-analysis-of-actuality.html#table-1034--material-thinking-34)     /     [**Material constraint**](m-glossary-index.html#glossary-material-constraint)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Identify the resources, physical and institutional conditions, labor, infrastructure, information, energy, environmental demands, and maintenance that enable an arrangement. Trace requirements upstream to their suppliers and consequences downstream to those who bear them.
 
@@ -44,7 +44,7 @@ Its limits are stated in the source and bind throughout: do not treat an abstrac
 
 *Analytical aid: Consider Nominal stock in relation to Availability and complementary inputs; outcome: Usable capacity within time horizon.*
 
-[**Quick reference  3.4.1**](10-3-analysis-of-actuality.html#table-10-3-4-material-thinking-3-4)      /      [**Review questions**](3-4-material-thinking.html#3-4-1-distinguish-stock-from-usable-capacity)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  3.4.1**](10-3-analysis-of-actuality.html#table-1034--material-thinking-34)      /      [**Review questions**](3-4-material-thinking.html#341-distinguish-stock-from-usable-capacity)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  An inventory counts equipment. A capacity judgment also requires availability, trained operators, compatible inputs, and time. Establish which condition limits output during the period that matters.
 
@@ -112,7 +112,7 @@ What can actually be produced this period, and what stops it being more? Which c
 
 *Analytical aid: Operation and resource depletion; Replenishment and renewal rates; Reproduction balance.*
 
-[**Quick reference  3.4.2**](10-3-analysis-of-actuality.html#table-10-3-4-material-thinking-3-4)      /      [**Review questions**](3-4-material-thinking.html#3-4-2-account-for-renewal)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  3.4.2**](10-3-analysis-of-actuality.html#table-1034--material-thinking-34)      /      [**Review questions**](3-4-material-thinking.html#342-account-for-renewal)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Trace what operation consumes or degrades and how quickly it is restored. A service may sustain throughput by postponing training, drawing down supplies, or deferring repairs. Identify when the resulting obligation comes due.
 

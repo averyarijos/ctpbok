@@ -16,7 +16,7 @@ folder: 4-0-critical-interrogation
 
 **Which interests does the accepted account make hard to see?**
 
-[**Quick reference   /   Table 10.4.5**](10-4-critical-interrogation.html#table-10-4-5-ideological-and-normative-critique-4-5)     /     [**Ideology**](i-glossary-index.html#i-glossary-index)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference   /   Table 10.4.5**](10-4-critical-interrogation.html#table-1045--ideological-and-normative-critique-45)     /     [**Ideology**](i-glossary-index.html#glossary-ideology)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Investigate how frameworks of interpretation and evaluation organize attention, establish desirable outcomes, and sometimes naturalize contingent arrangements. A standpoint can disclose real harms without exhausting the available technical solutions.
 
@@ -42,7 +42,7 @@ It becomes central wherever universal terms — efficiency, freedom, safety, fai
 
 *Analytical aid: Standpoint's strongest account; Injury, norm and explanation; Reconstructed critique with limits.*
 
-[**Quick reference  4.5.1**](10-4-critical-interrogation.html#table-10-4-5-ideological-and-normative-critique-4-5)      /      [**Review questions**](4-5-ideological-and-normative-critique.html#4-5-1-reconstruct-the-standpoint)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  4.5.1**](10-4-critical-interrogation.html#table-1045--ideological-and-normative-critique-45)      /      [**Review questions**](4-5-ideological-and-normative-critique.html#451-reconstruct-the-standpoint)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Give the strongest account of the problem as the standpoint sees it. What injury becomes visible, which standard makes it an injury, and which features of the existing order appear necessary within that account?
 
@@ -104,7 +104,7 @@ What injury becomes visible, and to whom? Which standard makes it an injury? Wha
 
 *Analytical aid: Consider Critique and normative constraint in relation to Multiple mechanisms satisfying it; outcome: Underdetermined technical design space.*
 
-[**Quick reference  4.5.2**](10-4-critical-interrogation.html#table-10-4-5-ideological-and-normative-critique-4-5)      /      [**Review questions**](4-5-ideological-and-normative-critique.html#4-5-2-technical-underdetermination)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  4.5.2**](10-4-critical-interrogation.html#table-1045--ideological-and-normative-critique-45)      /      [**Review questions**](4-5-ideological-and-normative-critique.html#452-technical-underdetermination)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  A critique of arbitrary supervision gives reasons to constrain discretion. It leaves open whether review boards, transparent rules, worker election, or shared control would do so. Derive the requirement, and investigate each mechanism separately.
 

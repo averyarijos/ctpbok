@@ -16,7 +16,7 @@ folder: 7-0-practical-and-transformative-thinking
 
 **How much commitment does the current evidence justify?**
 
-[**Quick reference   /   Table 10.7.1**](10-7-practical-and-transformative-thinking.html#table-10-7-1-practical-judgment-and-intervention-7-1)     /     [**Intervention**](i-glossary-index.html#i-glossary-index)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference   /   Table 10.7.1**](10-7-practical-and-transformative-thinking.html#table-1071--practical-judgment-and-intervention-71)     /     [**Intervention**](i-glossary-index.html#glossary-intervention)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Determine what can reasonably be done given current knowledge, constraints, urgency, and consequences. Choose a sufficiently warranted action without insisting that uncertainty must first vanish.
 
@@ -38,7 +38,7 @@ Within Domain 7 it is the gatekeeper: 7.2 asks whether the chosen action can be 
 
 *Analytical aid: Consider Evidential warrant and uncertainty in relation to Consequence, reversibility and cost of delay; outcome: Proportionate commitment.*
 
-[**Quick reference  7.1.1**](10-7-practical-and-transformative-thinking.html#table-10-7-1-practical-judgment-and-intervention-7-1)      /      [**Review questions**](7-1-practical-judgment-and-intervention.html#7-1-1-match-commitment-to-evidence)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  7.1.1**](10-7-practical-and-transformative-thinking.html#table-1071--practical-judgment-and-intervention-71)      /      [**Review questions**](7-1-practical-judgment-and-intervention.html#711-match-commitment-to-evidence)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Compare the cost of delay with the consequences of being wrong. A reversible scheduling trial can proceed with more uncertainty than a permanent transfer of decision rights, because the former can be undone if the evidence turns. Identify who can reverse the action in practice.
 
@@ -108,7 +108,7 @@ Smallest need-meeting step? Who reverses it in practice, leaving what residue? W
 
 *Analytical aid: Consider Act now in relation to Wait under plausible developments; outcome: Cost of waiting and learning value.*
 
-[**Quick reference  7.1.2**](10-7-practical-and-transformative-thinking.html#table-10-7-1-practical-judgment-and-intervention-7-1)      /      [**Review questions**](7-1-practical-judgment-and-intervention.html#7-1-2-include-the-consequences-of-waiting)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  7.1.2**](10-7-practical-and-transformative-thinking.html#table-1071--practical-judgment-and-intervention-71)      /      [**Review questions**](7-1-practical-judgment-and-intervention.html#712-include-the-consequences-of-waiting)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Describe the likely course of events if nobody acts. Delay may preserve useful options, or it may allow a critical capability to disappear. Explain which uncertainty additional time could realistically resolve.
 

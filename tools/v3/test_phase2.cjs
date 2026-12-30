@@ -1,0 +1,409 @@
+// Phase 2 DOM-stub harness: router, cross-reference previews, command
+// palette, glossary marking/popover, plus CSS assertions for the search
+// dropdown separation and heading-anchor fixes. Mock DOM; not visual QA.
+const fs = require('fs'), vm = require('vm'), assert = require('assert'), path = require('path');
+const root = path.join(__dirname, '../..');
+const js = fs.readFileSync(path.join(root, 'assets/js/site.js'), 'utf8');
+const css = fs.readFileSync(path.join(root, 'assets/css/style.css'), 'utf8');
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+
+// ---- minimal DOM ----
+let documentRef = null;
+class TextNode {
+  constructor(text) { this.nodeType = 3; this.nodeValue = text; this.parentNode = null; }
+  get textContent() { return this.nodeValue; }
+  get parentElement() { return this.parentNode && this.parentNode.nodeType === 1 ? this.parentNode : null; }
+  splitText(offset) {
+    const rest = new TextNode(this.nodeValue.slice(offset));
+    this.nodeValue = this.nodeValue.slice(0, offset);
+    if (this.parentNode) {
+      const i = this.parentNode._nodes.indexOf(this);
+      this.parentNode._nodes.splice(i + 1, 0, rest);
+      rest.parentNode = this.parentNode;
+    }
+    return rest;
+  }
+}
+function matchCompound(el, sel) {
+  if (!el || el.nodeType !== 1) return false;
+  sel = sel.trim();
+  if (sel === ':hover') return !!el._hover;
+  const not = sel.match(/:not\(([^)]+)\)/);
+  if (not) {
+    if (matchCompound(el, not[1])) return false;
+    sel = sel.replace(not[0], '');
+  }
+  const tag = sel.match(/^[a-zA-Z][\w-]*/);
+  if (tag && el.tagName !== tag[0].toUpperCase()) return false;
+  for (const m of sel.matchAll(/#([\w-]+)/g)) if (el.id !== m[1]) return false;
+  for (const m of sel.matchAll(/\.([\w-]+)/g)) if (!el.classList.contains(m[1])) return false;
+  for (const m of sel.matchAll(/\[([\w-]+)(?:="([^"]*)")?\]/g)) {
+    const v = el.getAttribute(m[1]);
+    if (v === null || (m[2] !== undefined && v !== m[2])) return false;
+  }
+  return true;
+}
+function matchesSel(el, sel) {
+  return sel.split(',').some(part => {
+    const compounds = part.trim().split(/\s+/);
+    if (!matchCompound(el, compounds[compounds.length - 1])) return false;
+    let node = el.parentElement;
+    for (let i = compounds.length - 2; i >= 0; i--) {
+      while (node && !matchCompound(node, compounds[i])) node = node.parentElement;
+      if (!node) return false;
+      node = node.parentElement;
+    }
+    return true;
+  });
+}
+class El {
+  constructor(tag) {
+    this.nodeType = 1; this.tagName = tag.toUpperCase(); this._nodes = [];
+    this.parentNode = null; this.attributes = {}; this.dataset = {};
+    this.style = {}; this._listeners = {}; this.hidden = false; this.value = '';
+    this._classes = new Set();
+    const self = this;
+    this.classList = {
+      add: (...c) => c.forEach(x => self._classes.add(x)),
+      remove: (...c) => c.forEach(x => self._classes.delete(x)),
+      contains: c => self._classes.has(c),
+      toggle: (c, force) => {
+        const on = force === undefined ? !self._classes.has(c) : !!force;
+        if (on) self._classes.add(c); else self._classes.delete(c);
+        return on;
+      }
+    };
+    this.style.setProperty = (k, v) => { self.style[k] = v; };
+  }
+  get children() { return this._nodes.filter(n => n.nodeType === 1); }
+  get childNodes() { return this._nodes; }
+  get firstChild() { return this._nodes[0] || null; }
+  get firstElementChild() { return this.children[0] || null; }
+  get parentElement() { return this.parentNode && this.parentNode.nodeType === 1 ? this.parentNode : null; }
+  get id() { return this.attributes.id || ''; }
+  set id(v) { this.attributes.id = v; }
+  get className() { return [...this._classes].join(' '); }
+  set className(v) { this._classes = new Set(String(v).split(/\s+/).filter(Boolean)); }
+  get href() {
+    const h = this.attributes.href;
+    return h ? new URL(h, documentRef._location.href).href : '';
+  }
+  set href(v) { this.attributes.href = v; }
+  get textContent() { return this._nodes.map(n => n.textContent).join(''); }
+  set textContent(v) { this._nodes = v ? [new TextNode(String(v))] : []; this._nodes.forEach(n => n.parentNode = this); }
+  setAttribute(k, v) {
+    this.attributes[k] = String(v);
+    if (k === 'class') this.className = v;
+    if (k.startsWith('data-')) {
+      const key = k.slice(5).replace(/-(\w)/g, (_, c) => c.toUpperCase());
+      this.dataset[key] = String(v);
+    }
+  }
+  getAttribute(k) { return k in this.attributes ? this.attributes[k] : null; }
+  removeAttribute(k) { delete this.attributes[k]; }
+  appendChild(node) {
+    if (node.parentNode) node.parentNode._nodes = node.parentNode._nodes.filter(n => n !== node);
+    node.parentNode = this; this._nodes.push(node); return node;
+  }
+  append(...nodes) { nodes.forEach(n => this.appendChild(typeof n === 'string' ? new TextNode(n) : n)); }
+  insertBefore(node, ref) {
+    if (node.parentNode) node.parentNode._nodes = node.parentNode._nodes.filter(n => n !== node);
+    const i = ref ? this._nodes.indexOf(ref) : -1;
+    node.parentNode = this;
+    if (i === -1) this._nodes.push(node); else this._nodes.splice(i, 0, node);
+    return node;
+  }
+  insertAdjacentElement(pos, node) {
+    if (pos === 'afterend' && this.parentNode) {
+      const i = this.parentNode._nodes.indexOf(this);
+      node.parentNode = this.parentNode;
+      this.parentNode._nodes.splice(i + 1, 0, node);
+    } else if (pos === 'beforebegin' && this.parentNode) {
+      this.parentNode.insertBefore(node, this);
+    } else this.appendChild(node);
+    return node;
+  }
+  remove() {
+    if (this.parentNode) this.parentNode._nodes = this.parentNode._nodes.filter(n => n !== this);
+    this.parentNode = null;
+  }
+  replaceChildren(...nodes) { this._nodes = []; nodes.forEach(n => this.appendChild(n)); }
+  contains(node) {
+    for (let n = node; n; n = n.parentNode) if (n === this) return true;
+    return false;
+  }
+  closest(sel) {
+    for (let n = this; n && n.nodeType === 1; n = n.parentElement) {
+      if (matchesSel(n, sel)) return n;
+    }
+    return null;
+  }
+  matches(sel) { return matchesSel(this, sel); }
+  querySelectorAll(sel) {
+    const out = [];
+    const walk = node => node.children.forEach(c => {
+      if (matchesSel(c, sel)) out.push(c);
+      walk(c);
+    });
+    walk(this);
+    return out;
+  }
+  querySelector(sel) { return this.querySelectorAll(sel)[0] || null; }
+  addEventListener(type, fn) { (this._listeners[type] ||= []).push(fn); }
+  focus() { documentRef.activeElement = this; fire(this, 'focusin', {}); }
+  select() {}
+  scrollIntoView() {}
+  getBoundingClientRect() {
+    return this._rect || { top: 100, bottom: 122, left: 50, right: 210, width: 160, height: 22 };
+  }
+  get offsetHeight() { return 160; }
+  get clientHeight() { return 600; }
+  get scrollHeight() { return 1200; }
+}
+function fire(target, type, props) {
+  const event = Object.assign({
+    type, target, relatedTarget: null, key: '',
+    preventDefault() {}, stopPropagation() {}
+  }, props);
+  const seen = new Set();
+  for (let n = target; n; n = n.parentNode) {
+    seen.add(n);
+    (n._listeners && n._listeners[type] || []).slice().forEach(fn => fn(event));
+  }
+  if (!seen.has(documentRef)) {
+    (documentRef._listeners[type] || []).slice().forEach(fn => fn(event));
+  }
+  (documentRef._windowListeners[type] || []).slice().forEach(fn => fn(event));
+  return event;
+}
+function makeDocument(location) {
+  const doc = new El('#document');
+  doc.nodeType = 9;
+  doc._location = location;
+  doc._listeners = {}; doc._windowListeners = {};
+  doc.documentElement = new El('html');
+  doc.body = new El('body');
+  doc.documentElement.appendChild(doc.body);
+  doc.appendChild(doc.documentElement);
+  doc.activeElement = doc.body;
+  doc.createElement = tag => new El(tag);
+  doc.createTextNode = text => new TextNode(text);
+  doc.getElementById = id => doc.querySelectorAll('#' + id)[0] || null;
+  doc.createTreeWalker = (rootEl, _what, filter) => {
+    const nodes = [];
+    const walk = node => node._nodes.forEach(n => {
+      if (n.nodeType === 3) { if (filter.acceptNode(n) === 1) nodes.push(n); }
+      else walk(n);
+    });
+    walk(rootEl);
+    let i = -1;
+    return { nextNode: () => nodes[++i] || null, get currentNode() { return nodes[i]; } };
+  };
+  documentRef = doc;
+  return doc;
+}
+function el(tag, cls, text, attrs) {
+  const e = new El(tag);
+  if (cls) e.className = cls;
+  if (text) e.appendChild(new TextNode(text));
+  if (attrs) Object.entries(attrs).forEach(([k, v]) => e.setAttribute(k, v));
+  return e;
+}
+
+(async () => {
+  const location = new URL('https://example.com/ctpbok/5-6-modal-differentiation-and-possibility-frontier.html');
+  const document = makeDocument(location);
+  const store = new Map([
+    ['ctpbok.bookmarks.v1', JSON.stringify([{ title: '6.8 Epistemic adjudication', url: 'https://example.com/ctpbok/6-8-epistemic-adjudication.html' }])],
+    ['ctpbok.recent.v1', JSON.stringify([{ title: '3.0 Analysis of actuality', url: 'https://example.com/ctpbok/3-0-analysis-of-actuality.html' }])]
+  ]);
+  const storage = {
+    getItem: k => store.has(k) ? store.get(k) : null,
+    setItem: (k, v) => store.set(k, String(v))
+  };
+  // Header search + theme
+  const header = el('header', 'topnav');
+  const form = el('form', 'search-form', null, { action: 'search.html' });
+  const headerInput = el('input', '', null, { id: 'search-input', type: 'search' });
+  form.appendChild(headerInput); header.appendChild(form);
+  const themeSelect = el('select', '', null, { id: 'theme-select' });
+  themeSelect.value = 'system'; header.appendChild(themeSelect);
+  document.body.appendChild(header);
+  // Article
+  const post = el('article', 'post', null, {
+    'data-page-title': '5.6 Modal differentiation and possibility frontier',
+    'data-page-url': location.href
+  });
+  const postHeader = el('header', 'post-header');
+  postHeader.appendChild(el('h1', 'post-title', '5.6 Modal differentiation and possibility frontier'));
+  postHeader.appendChild(el('div', 'post-tools'));
+  post.appendChild(postHeader);
+  const content = el('div', 'post-content');
+  const h2 = el('h2', '', '5.6.1 Classify the obstacle', { id: '561-classify-the-obstacle' });
+  content.appendChild(h2);
+  const p1 = el('p', '', 'Dependency and warrant matter here. Dependency again, plus meta-methodology and access.');
+  content.appendChild(p1);
+  const p2 = el('p');
+  const goodLink = el('a', '', '6.8 Epistemic adjudication', { href: '6-8-epistemic-adjudication.html#68-epistemic-adjudication' });
+  const extLink = el('a', '', 'external', { href: 'https://example.org/x.html' });
+  const sameLink = el('a', '', 'same page', { href: '5-6-modal-differentiation-and-possibility-frontier.html#561-classify-the-obstacle' });
+  const fragLink = el('a', '', 'fragment', { href: '#561-classify-the-obstacle' });
+  p2.append(goodLink, new TextNode(' '), extLink, new TextNode(' '), sameLink, new TextNode(' '), fragLink);
+  content.appendChild(p2);
+  // Router (as on the homepage)
+  const router = el('div', 'inquiry-router', null, { 'data-router': '' });
+  const optA = el('button', 'router-option', 'Understand', { 'data-route': 'understand', 'aria-pressed': 'true' });
+  const optB = el('button', 'router-option', 'Assess', { 'data-route': 'assess', 'aria-pressed': 'false' });
+  const panelA = el('section', 'router-panel', 'Panel A', { 'data-panel': 'understand' });
+  const panelB = el('section', 'router-panel', 'Panel B', { 'data-panel': 'assess' });
+  panelB.hidden = true;
+  router.append(optA, optB, panelA, panelB);
+  content.appendChild(router);
+  post.appendChild(content);
+  document.body.appendChild(post);
+
+  const operations = [{
+    id: '5.6.1', title: '5.6.1 Classify the obstacle',
+    url: '5-6-modal-differentiation-and-possibility-frontier.html#561-classify-the-obstacle',
+    content: 'Distinguish possibility from feasibility.', kind: 'operation'
+  }, {
+    id: '6.8.1', title: '6.8.1 Weigh rival claims',
+    url: '6-8-epistemic-adjudication.html#681-weigh-rival-claims',
+    content: 'Adjudicate rivals by discriminating evidence.', kind: 'operation'
+  }];
+  const articles = [{
+    title: '6.8 Epistemic adjudication',
+    url: '6-8-epistemic-adjudication.html',
+    content: '6.8 Epistemic adjudication compares competing claims against evidence.'
+  }];
+  const glossary = [
+    { term: 'Dependency', definition: 'Who relies on whom, for what capability.', url: 'd-glossary-index.html#glossary-dependency', mark: true },
+    { term: 'Warrant', definition: 'The reason an observation supports a claim.', url: 'w-glossary-index.html#glossary-warrant', mark: true },
+    { term: 'Meta-methodology', definition: 'Choosing and revising methods.', url: 'm-glossary-index.html#glossary-meta-methodology', mark: true },
+    { term: 'Access', definition: 'Generic; not marked.', url: 'a-glossary-index.html#glossary-access', mark: false }
+  ];
+  const fetchStub = url => Promise.resolve({
+    ok: true,
+    json: () => Promise.resolve(
+      url.includes('glossary') ? glossary :
+      url.includes('operation') ? operations : articles)
+  });
+  const windowListeners = document._windowListeners;
+  const context = {
+    document, location, URL, URLSearchParams, console,
+    fetch: fetchStub,
+    localStorage: storage, sessionStorage: storage,
+    navigator: {}, history: { replaceState() {} },
+    matchMedia: q => ({ matches: q.includes('hover'), addEventListener() {} }),
+    getComputedStyle: () => ({ getPropertyValue: () => '72px' }),
+    requestAnimationFrame: cb => cb(),
+    setTimeout, clearTimeout,
+    NodeFilter: { SHOW_TEXT: 4, FILTER_ACCEPT: 1, FILTER_REJECT: 2 },
+    innerWidth: 390, innerHeight: 800, scrollY: 0,
+    addEventListener: (t, fn) => { (windowListeners[t] ||= []).push(fn); },
+    scrollTo() {}
+  };
+  context.window = context;
+  vm.runInNewContext(js, context);
+  await sleep(20);
+
+  const phase2 = context.window.CTPBOK_PHASE2;
+  assert.ok(phase2, 'phase2 exposed');
+
+  // Glossary: first occurrence only, generic excluded, text preserved.
+  assert.equal(phase2.glossaryMarked(), 3, 'three terms marked');
+  const termButtons = content.querySelectorAll('.glossary-term');
+  assert.equal(termButtons.length, 3);
+  assert.equal(p1.textContent,
+    'Dependency and warrant matter here. Dependency again, plus meta-methodology and access.',
+    'visible text unchanged');
+  const depBtn = termButtons[0];
+  assert.equal(depBtn.textContent, 'Dependency');
+  fire(depBtn, 'click', {});
+  const pop = document.getElementById('glossary-popover');
+  assert.ok(pop && !pop.hidden, 'glossary popover opens');
+  assert.ok(pop.textContent.includes('Who relies on whom'));
+  assert.ok(pop.querySelector('a').href.includes('#glossary-dependency'));
+  assert.equal(depBtn.getAttribute('aria-expanded'), 'true');
+  fire(document.body, 'keydown', { key: 'Escape' });
+  assert.ok(pop.hidden, 'Esc closes glossary popover');
+  assert.equal(document.activeElement, depBtn, 'focus returns to term');
+
+  // Router
+  fire(optB, 'click', {});
+  assert.equal(optB.getAttribute('aria-pressed'), 'true');
+  assert.equal(optA.getAttribute('aria-pressed'), 'false');
+  assert.equal(panelB.hidden, false);
+  assert.equal(panelA.hidden, true);
+  optB.focus();
+  fire(optB, 'keydown', { key: 'ArrowRight' });
+  assert.equal(document.activeElement, optA, 'arrow cycles router options');
+  assert.equal(panelA.hidden, false);
+
+  // Previews: eligibility + show/hide
+  assert.equal(phase2.eligibleLink(goodLink), true);
+  assert.equal(phase2.eligibleLink(extLink), false, 'external skipped');
+  assert.equal(phase2.eligibleLink(sameLink), false, 'same page skipped');
+  assert.equal(phase2.eligibleLink(fragLink), false, 'fragment skipped');
+  goodLink._hover = true;
+  fire(goodLink, 'mouseover', {});
+  await sleep(340);
+  const preview = document.getElementById('xref-preview');
+  assert.ok(preview && !preview.hidden, 'preview shows on hover');
+  assert.ok(preview.textContent.includes('6.8 Epistemic adjudication'));
+  assert.ok(preview.textContent.includes('compares competing claims'));
+  fire(document.body, 'keydown', { key: 'Escape' });
+  assert.ok(preview.hidden, 'Esc hides preview');
+
+  // Command palette: open, empty state, keyboard, search, navigate, focus return
+  headerInput.focus();
+  fire(document.body, 'keydown', { key: 'k', ctrlKey: true });
+  const overlay = document.querySelector('.palette-overlay');
+  assert.ok(overlay && !overlay.hidden, 'palette opens with Ctrl+K');
+  const paletteInput = document.querySelector('.palette-input');
+  assert.equal(document.activeElement, paletteInput, 'palette input focused');
+  const items = () => document.querySelectorAll('.palette-item');
+  assert.ok(items().length >= 6, 'actions + bookmarked + recent shown');
+  assert.ok(items()[0].classList.contains('active'), 'first item active');
+  fire(paletteInput, 'keydown', { key: 'ArrowDown' });
+  assert.ok(items()[1].classList.contains('active'), 'ArrowDown moves');
+  fire(paletteInput, 'keydown', { key: 'Tab' });
+  assert.equal(document.activeElement, paletteInput, 'Tab trapped in palette');
+  // Theme action (second item)
+  const themeBefore = document.documentElement.dataset.theme;
+  fire(items()[1], 'click', {});
+  assert.ok(overlay.hidden, 'palette closes on action');
+  assert.notEqual(document.documentElement.dataset.theme, themeBefore, 'theme toggled');
+  // Reopen, search an operation, Enter navigates to the corrected anchor.
+  fire(document.body, 'keydown', { key: 'k', metaKey: true });
+  assert.ok(!overlay.hidden, 'palette reopens with Cmd+K');
+  paletteInput.value = 'classify obstacle';
+  fire(paletteInput, 'input', {});
+  await sleep(20);
+  assert.ok(items().length >= 1 && items()[0].textContent.includes('5.6.1'),
+    'operation ranked first in palette');
+  fire(paletteInput, 'keydown', { key: 'Enter' });
+  assert.ok(location.href.includes('#561-classify-the-obstacle'),
+    'Enter navigates to corrected anchor: ' + location.href);
+  // Esc + focus return
+  headerInput.focus();
+  fire(document.body, 'keydown', { key: 'k', ctrlKey: true });
+  fire(paletteInput, 'keydown', { key: 'Escape' });
+  assert.ok(overlay.hidden, 'Esc closes palette');
+  assert.equal(document.activeElement, headerInput, 'focus returns after palette');
+
+  // CSS assertions: dropdown separation, heading anchor, print, layout bounds
+  assert.ok(/\.search-suggestion\{display:grid;gap:\.22rem/.test(css), 'suggestion gap');
+  assert.ok(/\.search-suggestion-title\{display:block/.test(css), 'title block');
+  assert.ok(/\.search-suggestion-snippet\{display:-webkit-box;margin-top:/.test(css), 'snippet separated');
+  assert.ok(/\.search-suggestions-scroll \.search-suggestion \+ \.search-suggestion\{border-top:/.test(css), 'row separator');
+  assert.ok(/\.heading-anchor\{position:absolute;right:0;/.test(css), 'anchor pinned inline');
+  assert.ok(/\.heading-anchor\{[^}]*white-space:nowrap/.test(css), 'anchor never wraps');
+  assert.ok(/padding-right:2rem/.test(css), 'heading reserves anchor space');
+  assert.ok(/\.palette\{width:min\(36rem,100%\)/.test(css), 'palette fits 390px');
+  assert.ok(/\.domain-map ol\{[^}]*minmax\(min\(15rem,100%\),1fr\)/.test(css), 'map stacks at 390px');
+  assert.ok(/\.xref-preview,\.palette-overlay,\.glossary-popover/.test(css), 'chrome print-hidden');
+
+  console.log('PASS: router, glossary marking/popover, preview eligibility/show/Esc, ' +
+    'palette open/actions/keyboard/search/navigate/focus-return, CSS fixes.');
+})().catch(err => { console.error(err); process.exitCode = 1; });

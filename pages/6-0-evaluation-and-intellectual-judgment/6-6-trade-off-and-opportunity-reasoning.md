@@ -16,7 +16,7 @@ folder: 6-0-evaluation-and-intellectual-judgment
 
 **What would we give up, and at what point would we choose differently?**
 
-[**Quick reference   /   Table 10.6.6**](10-6-evaluation-and-intellectual-judgment.html#table-10-6-6-trade-off-and-opportunity-reasoning-6-6)     /     [**Trade-off**](t-glossary-index.html#t-glossary-index)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference   /   Table 10.6.6**](10-6-evaluation-and-intellectual-judgment.html#table-1066--trade-off-and-opportunity-reasoning-66)     /     [**Trade-off**](t-glossary-index.html#glossary-trade-off)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Evaluate alternatives across competing objectives and identify costs, benefits, synergies, constraints, and foregone opportunities. Distinguish unavoidable trade-offs from conflicts that a better design could reduce.
 
@@ -38,7 +38,7 @@ That last clause is where the component's evaluative character shows: trade-off 
 
 *Analytical aid: Consider Proposed use of scarce capability in relation to Best credible displaced use; outcome: Opportunity cost.*
 
-[**Quick reference  6.6.1**](10-6-evaluation-and-intellectual-judgment.html#table-10-6-6-trade-off-and-opportunity-reasoning-6-6)      /      [**Review questions**](6-6-trade-off-and-opportunity-reasoning.html#6-6-1-name-the-displaced-alternative)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  6.6.1**](10-6-evaluation-and-intellectual-judgment.html#table-1066--trade-off-and-opportunity-reasoning-66)      /      [**Review questions**](6-6-trade-off-and-opportunity-reasoning.html#661-name-the-displaced-alternative)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Identify the best credible use of the same scarce capacity, because that is the real rival to any proposal. Two initiatives may have separate budgets yet compete for the same experienced organizer, and the opportunity cost lies in what that organizer could otherwise accomplish.
 
@@ -108,7 +108,7 @@ What capacity actually binds? What is the best credible other use of it, in this
 
 *Analytical aid: Consider Trade-off under default arrangement in relation to Reconfigured timing, scope or authority; outcome: Residual unavoidable conflict.*
 
-[**Quick reference  6.6.2**](10-6-evaluation-and-intellectual-judgment.html#table-10-6-6-trade-off-and-opportunity-reasoning-6-6)      /      [**Review questions**](6-6-trade-off-and-opportunity-reasoning.html#6-6-2-test-whether-the-conflict-persists)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  6.6.2**](10-6-evaluation-and-intellectual-judgment.html#table-1066--trade-off-and-opportunity-reasoning-66)      /      [**Review questions**](6-6-trade-off-and-opportunity-reasoning.html#662-test-whether-the-conflict-persists)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Try changing timing, scope, or decision rights before accepting a sacrifice, because many presented trade-offs are artifacts of unchosen defaults. If a conflict remains after those variations, state what would be surrendered, by whom, and under which priority the sacrifice could be justified.
 

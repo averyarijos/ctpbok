@@ -39,4 +39,4 @@ The second group received eight more timely visits and five more cancellations. 
 
 **Follow the case**
 
-[**Decision  §9.5**     ](9-5-worked-decision-who-should-control-the-work-schedule.html#9-5-worked-decision-who-should-control-the-work-schedule)[**Adjudication  §9.10**     ](9-10-worked-adjudication-what-did-the-cooperative-improve.html#9-10-worked-adjudication-what-did-the-cooperative-improve)[**Full sequence  §10.11**](10-11-worked-sequence-from-a-record-to-a-decision.html#10-11-worked-sequence-from-a-record-to-a-decision)
+[**Decision  §9.5**     ](9-5-worked-decision-who-should-control-the-work-schedule.html#95-worked-decision--who-should-control-the-work-schedule)[**Adjudication  §9.10**     ](9-10-worked-adjudication-what-did-the-cooperative-improve.html#910-worked-adjudication--what-did-the-cooperative-improve)[**Full sequence  §10.11**](10-11-worked-sequence-from-a-record-to-a-decision.html#1011-worked-sequence-from-a-record-to-a-decision)

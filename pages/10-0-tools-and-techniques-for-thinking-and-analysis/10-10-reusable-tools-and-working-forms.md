@@ -38,7 +38,7 @@ One rule binds all six forms: never let a result carry a stronger claim than the
 
 ### Evidence record
 
-[**Open the blank worksheet   →**](10-10-reusable-tools-and-working-forms.html#evidence-record-worksheet)
+[**Open the blank worksheet   →**](10-10-reusable-tools-and-working-forms.html#evidence-record----worksheet)
 
 **Applies to.**  1.7, 6.1 and 6.8.
 
@@ -80,7 +80,7 @@ Completion check.  Could a second reader point to the step that would fail if th
 
 ### Dependency register
 
-[**Open the blank worksheet   →**](10-10-reusable-tools-and-working-forms.html#dependency-register-worksheet) Where relevant, mark the reference totality, constituent role, level of mechanism and cross-boundary effects in the existing dependency register.
+[**Open the blank worksheet   →**](10-10-reusable-tools-and-working-forms.html#dependency-register----worksheet) Where relevant, mark the reference totality, constituent role, level of mechanism and cross-boundary effects in the existing dependency register.
 
 **Applies to.**  3.5, 4.4 and 7.2.
 
@@ -122,7 +122,7 @@ Completion check.  Does every entry name the party, provider, condition, time, a
 
 ### Alternative design matrix
 
-[**Open the blank worksheet   →**](10-10-reusable-tools-and-working-forms.html#alternative-design-matrix-worksheet) For multi-level designs, identify which rows are particular capacities and which represent configuration-level functions or rules; test combinations and identify revision authority at consequential interfaces.
+[**Open the blank worksheet   →**](10-10-reusable-tools-and-working-forms.html#alternative-design-matrix----worksheet) For multi-level designs, identify which rows are particular capacities and which represent configuration-level functions or rules; test combinations and identify revision authority at consequential interfaces.
 
 **Applies to.**  5.1, 5.3 and 5.5.
 
@@ -158,7 +158,7 @@ Completion check.  Does every row name a function, with arrangements concrete en
 
 ### Decision record
 
-[**Open the blank worksheet   →**](10-10-reusable-tools-and-working-forms.html#decision-record-worksheet)
+[**Open the blank worksheet   →**](10-10-reusable-tools-and-working-forms.html#decision-record----worksheet)
 
 **Applies to.**  6.3 through 6.7.
 
@@ -196,7 +196,7 @@ Completion check.  Is the baseline described as carefully as the alternatives? D
 
 ### Trial and recovery plan
 
-[**Open the blank worksheet   →**](10-10-reusable-tools-and-working-forms.html#trial-and-recovery-plan-worksheet)
+[**Open the blank worksheet   →**](10-10-reusable-tools-and-working-forms.html#trial-and-recovery-plan----worksheet)
 
 **Applies to.**  7.1, 7.4 and 7.5.
 
@@ -232,7 +232,7 @@ Completion check.  Is the sentence complete, mechanism included? Is delivery ver
 
 ### Synthesis and closure note
 
-[**Open the blank worksheet   →**](10-10-reusable-tools-and-working-forms.html#synthesis-and-closure-note-worksheet) When a conclusion crosses constitutive levels, record the mediating mechanism and warrant in the scope and reasoning entries. Distinguish claims about actuality from conditional claims about possibility.
+[**Open the blank worksheet   →**](10-10-reusable-tools-and-working-forms.html#synthesis-and-closure-note----worksheet) When a conclusion crosses constitutive levels, record the mediating mechanism and warrant in the scope and reasoning entries. Distinguish claims about actuality from conditional claims about possibility.
 
 **Applies to.**  8.3, 8.4 and 8.8.
 

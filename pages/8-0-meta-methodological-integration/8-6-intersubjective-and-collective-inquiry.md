@@ -16,7 +16,7 @@ folder: 8-0-meta-methodological-integration
 
 **Who can challenge the findings, and whose account is missing?**
 
-[**Quick reference   /   Table 10.8.6**](10-8-meta-methodological-integration.html#table-10-8-6-intersubjective-and-collective-inquiry-8-6)     /     [**Collective inquiry**](c-glossary-index.html#c-glossary-index)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference   /   Table 10.8.6**](10-8-meta-methodological-integration.html#table-1086--intersubjective-and-collective-inquiry-86)     /     [**Collective inquiry**](c-glossary-index.html#glossary-collective-inquiry)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Intersubjective inquiry makes reasons accessible to other people for challenge and correction. Collective inquiry, in turn, organizes contributions across people whose access, skill and authority differ. Its central difficulty is preserving the evidence available at each position while assembling a judgment no single participant could reach alone.
 
@@ -42,7 +42,7 @@ Its economy matters as much as its rigor: collective inquiry costs time, exposes
 
 *Analytical aid: Consider Access and competence of participants in relation to Independent roles and review needs; outcome: Distributed inquiry responsibilities.*
 
-[**Quick reference  8.6.1**](10-8-meta-methodological-integration.html#table-10-8-6-intersubjective-and-collective-inquiry-8-6)      /      [**Review questions**](8-6-intersubjective-and-collective-inquiry.html#8-6-1-distribute-the-intellectual-work)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  8.6.1**](10-8-meta-methodological-integration.html#table-1086--intersubjective-and-collective-inquiry-86)      /      [**Review questions**](8-6-intersubjective-and-collective-inquiry.html#861-distribute-the-intellectual-work)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Identify who experiences the effect, who understands the process, who maintains the records and who can challenge the decision. Specify what each person can establish and what another must independently check. Provide time, access and protection for participation.
 
@@ -114,7 +114,7 @@ Who knows something consequential without a recognized role? Whose evidence woul
 
 *Analytical aid: Consider Independently collected accounts in relation to Shared deliberation and preferred hypothesis; outcome: Protected evidence and dissent.*
 
-[**Quick reference  8.6.2**](10-8-meta-methodological-integration.html#table-10-8-6-intersubjective-and-collective-inquiry-8-6)      /      [**Review questions**](8-6-intersubjective-and-collective-inquiry.html#8-6-2-protect-independent-observation)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  8.6.2**](10-8-meta-methodological-integration.html#table-1086--intersubjective-and-collective-inquiry-86)      /      [**Review questions**](8-6-intersubjective-and-collective-inquiry.html#862-protect-independent-observation)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Collect initial accounts before circulating a preferred explanation. Invite people with less authority to contribute privately. During deliberation, ask each party to restate a rival account and let its proponent correct the restatement.
 
@@ -188,7 +188,7 @@ What had participants heard before capture? The review is complete when first ac
 
 *Analytical aid: Claim through source and handoffs; Return synthesis to participants; Corrected integration and minority findings.*
 
-[**Quick reference  8.6.3**](10-8-meta-methodological-integration.html#table-10-8-6-intersubjective-and-collective-inquiry-8-6)      /      [**Review questions**](8-6-intersubjective-and-collective-inquiry.html#8-6-3-validate-across-boundaries)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  8.6.3**](10-8-meta-methodological-integration.html#table-1086--intersubjective-and-collective-inquiry-86)      /      [**Review questions**](8-6-intersubjective-and-collective-inquiry.html#863-validate-across-boundaries)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Trace a disputed claim from its source through each handoff. Return the synthesis for correction. Record minority conclusions, their evidence and what would reopen them. Distinguish the person accountable for a decision from those entitled to question its grounds.
 

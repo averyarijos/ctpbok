@@ -36,7 +36,7 @@ In architecture and design, investigate how unity and plurality are distributed 
 
 Use the distinction economically. When the question turns only on a measured fact at a stable level, no additional mapping is required. Where a change of boundary, level or configuration can reverse a conclusion, make the four orientations explicit and trace the mediating mechanisms. Apply §2.3–2.4 to scope, §3.1 and §3.5 to constitution, §4.2 to the revisability of constitutive conditions, §5.3–5.5 to alternatives, §6.7 to differentiated consequences and §8.2 to their integration.
 
-Related operations: [§2.4 analytical levels](2-4-abstraction-and-analytical-levels.html#2-4-abstraction-and-analytical-levels)     /     [§3.1 structure](3-1-structural-thinking.html#3-1-structural-thinking)     /     [§5.5 design](5-5-architectural-and-design-thinking.html#5-5-architectural-and-design-thinking)     /     [§8.2 integration](8-2-integration-across-levels-and-perspectives.html#8-2-integration-across-levels-and-perspectives)
+Related operations: [§2.4 analytical levels](2-4-abstraction-and-analytical-levels.html#24-abstraction-and-analytical-levels)     /     [§3.1 structure](3-1-structural-thinking.html#31-structural-thinking)     /     [§5.5 design](5-5-architectural-and-design-thinking.html#55-architectural-and-design-thinking)     /     [§8.2 integration](8-2-integration-across-levels-and-perspectives.html#82-integration-across-levels-and-perspectives)
 
 ![Figure 0.9   Modal and constitutive dimensions intersect without replacing the eight domains. The orientations guide questions; they do not constitute four additional operations.](images/figure-0-9.png)
 

@@ -16,7 +16,7 @@ folder: 6-0-evaluation-and-intellectual-judgment
 
 **What kind of reasons could justify this value judgment?**
 
-[**Quick reference   /   Table 10.6.10**](10-6-evaluation-and-intellectual-judgment.html#table-10-6-10-meta-ethics-of-evaluation-6-10)     /     [**Meta-ethics**](m-glossary-index.html#m-glossary-index)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference   /   Table 10.6.10**](10-6-evaluation-and-intellectual-judgment.html#table-10610--meta-ethics-of-evaluation-610)     /     [**Meta-ethics**](m-glossary-index.html#glossary-meta-ethics)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Meta-ethical inquiry asks what an evaluative claim means, what could justify it, and why it should bind anyone. Normative inquiry, by contrast, asks which duties, rights, or outcomes ought to guide action. Legitimacy concerns the grounds on which someone may exercise authority over others. CTP requires reasons for these commitments while leaving competing accounts of moral truth open to argument.
 
@@ -44,7 +44,7 @@ Within Domain 6 it closes the movement from comparison (6.8) and uncertainty (6.
 
 *Analytical aid: Consider Normative claim in relation to Possible grounds of its authority; outcome: Explicit meta-ethical grounds and limits.*
 
-[**Quick reference  6.10.1**](10-6-evaluation-and-intellectual-judgment.html#table-10-6-10-meta-ethics-of-evaluation-6-10)      /      [**Review questions**](6-10-meta-ethics-of-evaluation.html#6-10-1-identify-the-grounds)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  6.10.1**](10-6-evaluation-and-intellectual-judgment.html#table-10610--meta-ethics-of-evaluation-610)      /      [**Review questions**](6-10-meta-ethics-of-evaluation.html#6101-identify-the-grounds)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Ask whether a speaker appeals to a moral fact they take to hold independently of agreement, to terms people could justify to each other, or to a commitment they seek to express and defend. Identify what criticism could count within each account.
 
@@ -120,7 +120,7 @@ Why should this reason bind a dissenter? What criticism would the speaker recogn
 
 *Analytical aid: Consider Right, duty or consequence in relation to Holder, bearer, affected parties and remedy; outcome: Specified normative force.*
 
-[**Quick reference  6.10.2**](10-6-evaluation-and-intellectual-judgment.html#table-10-6-10-meta-ethics-of-evaluation-6-10)      /      [**Review questions**](6-10-meta-ethics-of-evaluation.html#6-10-2-specify-the-force-of-the-claim)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  6.10.2**](10-6-evaluation-and-intellectual-judgment.html#table-10610--meta-ethics-of-evaluation-610)      /      [**Review questions**](6-10-meta-ethics-of-evaluation.html#6102-specify-the-force-of-the-claim)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  For a right, name its holder, the corresponding duty, its bearer, and the available remedy. For a consequence, name whose welfare counts and how burdens are compared. For an obligation arising from a relationship, explain what created it and when it ends.
 
@@ -192,7 +192,7 @@ Who holds this, who bears it, what happens on breach? Whose welfare counts, and 
 
 *Analytical aid: Consider Agreement on desired outcome in relation to Authority, representation, appeal and refusal; outcome: Justification of authority.*
 
-[**Quick reference  6.10.3**](10-6-evaluation-and-intellectual-judgment.html#table-10-6-10-meta-ethics-of-evaluation-6-10)      /      [**Review questions**](6-10-meta-ethics-of-evaluation.html#6-10-3-interrogate-authority)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  6.10.3**](10-6-evaluation-and-intellectual-judgment.html#table-10610--meta-ethics-of-evaluation-610)      /      [**Review questions**](6-10-meta-ethics-of-evaluation.html#6103-interrogate-authority)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Separate agreement on an outcome from authorization to impose it. Test the rule with roles reversed. Examine representation, meaningful refusal, appeal, and the standing of absent parties. Name any disputed premise that survives deliberation.
 

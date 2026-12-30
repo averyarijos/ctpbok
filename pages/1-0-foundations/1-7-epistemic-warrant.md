@@ -16,7 +16,7 @@ folder: 1-0-foundations
 
 **Why does this evidence support that conclusion?**
 
-[**Quick reference   /   Table 10.1.7**](10-1-foundations.html#table-10-1-7-epistemic-warrant-1-7)     /     [**Warrant**](w-glossary-index.html#w-glossary-index)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference   /   Table 10.1.7**](10-1-foundations.html#table-1017--epistemic-warrant-17)     /     [**Warrant**](w-glossary-index.html#glossary-warrant)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  A warrant is the reason a particular body of evidence supports a particular claim under stated conditions. A true guess can therefore lack warrant, and a well-supported conclusion can turn out to be false. The governing question is what someone was entitled to assert given the evidence available at the time.
 
@@ -42,7 +42,7 @@ Use it whenever a single record, quotation, measurement, or testimony is about t
 
 *Analytical aid: Event and observer access; Record and inclusion rule; Bounded observation plus exclusions.*
 
-[**Quick reference  1.7.1**](10-1-foundations.html#table-10-1-7-epistemic-warrant-1-7)      /      [**Review questions**](1-7-epistemic-warrant.html#1-7-1-recover-the-observation)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  1.7.1**](10-1-foundations.html#table-1017--epistemic-warrant-17)      /      [**Review questions**](1-7-epistemic-warrant.html#171-recover-the-observation)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Separate the event, the observer's access to it, and the surviving record. Name the instrument or witness, the occasion, and any rule that determined which events could leave a trace.
 
@@ -108,7 +108,7 @@ Which part did anyone actually witness? What could not have left a trace here, a
 
 *Analytical aid: Recorded trace; Convention and contextual exceptions; Conditional interpretation.*
 
-[**Quick reference  1.7.2**](10-1-foundations.html#table-10-1-7-epistemic-warrant-1-7)      /      [**Review questions**](1-7-epistemic-warrant.html#1-7-2-expose-the-interpretation)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  1.7.2**](10-1-foundations.html#table-1017--epistemic-warrant-17)      /      [**Review questions**](1-7-epistemic-warrant.html#172-expose-the-interpretation)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Say how a trace acquires meaning. A timestamp becomes evidence of arrival only if the person who created it did so at the destination, so identify the convention at work and the circumstances in which it breaks down.
 
@@ -174,7 +174,7 @@ How does this trace acquire its meaning, and who says so? What would the record 
 
 *Analytical aid: Consider Interpreted grounds and warrant in relation to Rebutter or undercutter; outcome: Narrow warranted conclusion.*
 
-[**Quick reference  1.7.3**](10-1-foundations.html#table-10-1-7-epistemic-warrant-1-7)      /      [**Review questions**](1-7-epistemic-warrant.html#1-7-3-justify-the-inference)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  1.7.3**](10-1-foundations.html#table-1017--epistemic-warrant-17)      /      [**Review questions**](1-7-epistemic-warrant.html#173-justify-the-inference)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Supply the premise connecting the interpreted evidence to the conclusion. Look for a rebutter, which supports a contrary conclusion, and an undercutter, which weakens the connection itself; then narrow the assertion until the remaining reasons suffice to support it.
 

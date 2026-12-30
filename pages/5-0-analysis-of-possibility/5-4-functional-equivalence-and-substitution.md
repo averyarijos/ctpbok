@@ -16,7 +16,7 @@ folder: 5-0-analysis-of-possibility
 
 **Can another arrangement deliver the same essential service?**
 
-[**Quick reference   /   Table 10.5.4**](10-5-analysis-of-possibility.html#table-10-5-4-functional-equivalence-and-substitution-5-4)     /     [**Functional equivalence**](f-glossary-index.html#f-glossary-index)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference   /   Table 10.5.4**](10-5-analysis-of-possibility.html#table-1054--functional-equivalence-and-substitution-54)     /     [**Functional equivalence**](f-glossary-index.html#glossary-functional-equivalence)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Identify different mechanisms that can perform a relevant operation given specified conditions. Distinguish equivalence on one functional dimension from equivalence across performance, rights, costs, risks, and effects.
 
@@ -42,7 +42,7 @@ Those six levels must not be merged: passing an equivalence test settles none of
 
 *Analytical aid: Consider Original function and user need in relation to Candidate substitute and conditions; outcome: Explicit performance requirement.*
 
-[**Quick reference  5.4.1**](10-5-analysis-of-possibility.html#table-10-5-4-functional-equivalence-and-substitution-5-4)      /      [**Review questions**](5-4-functional-equivalence-and-substitution.html#5-4-1-specify-the-performance-requirement)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  5.4.1**](10-5-analysis-of-possibility.html#table-1054--functional-equivalence-and-substitution-54)      /      [**Review questions**](5-4-functional-equivalence-and-substitution.html#541-specify-the-performance-requirement)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Define the operation, users, conditions, duration, and acceptable failure. Two channels may both receive maintenance requests during business hours, but that limited equivalence says little about urgent requests or people who cannot use either channel.
 
@@ -96,7 +96,7 @@ What must remain, stated without its mechanism? Who must use it, including who c
 
 *Analytical aid: Consider Original primary and incidental services in relation to Replacement services and omissions; outcome: Residual differences and mitigation.*
 
-[**Quick reference  5.4.2**](10-5-analysis-of-possibility.html#table-10-5-4-functional-equivalence-and-substitution-5-4)      /      [**Review questions**](5-4-functional-equivalence-and-substitution.html#5-4-2-identify-residual-differences)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  5.4.2**](10-5-analysis-of-possibility.html#table-1054--functional-equivalence-and-substitution-54)      /      [**Review questions**](5-4-functional-equivalence-and-substitution.html#542-identify-residual-differences)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Ask what the original arrangement supplied incidentally. A staffed desk may detect confusion, explain eligibility, and help someone complete a request, so decide which secondary functions must survive substitution and who will perform them.
 

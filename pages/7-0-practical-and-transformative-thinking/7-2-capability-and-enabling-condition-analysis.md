@@ -16,7 +16,7 @@ folder: 7-0-practical-and-transformative-thinking
 
 **What must be in place before people can use these resources?**
 
-[**Quick reference   /   Table 10.7.2**](10-7-practical-and-transformative-thinking.html#table-10-7-2-capability-and-enabling-condition-analysis-7-2)     /     [**Capability**](c-glossary-index.html#c-glossary-index)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference   /   Table 10.7.2**](10-7-practical-and-transformative-thinking.html#table-1072--capability-and-enabling-condition-analysis-72)     /     [**Capability**](c-glossary-index.html#glossary-capability)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Identify the resources, skills, decision authority, infrastructure, coordination capacity, and relationships necessary to realize an intended arrangement. Then determine what exists, what must be developed, and what cannot presently be obtained.
 
@@ -38,7 +38,7 @@ Within the domain it mediates between commitment (7.1) and transition (7.3): it 
 
 *Analytical aid: Consider Nominal resources in relation to Authority, availability and access; outcome: Mobilizable capacity.*
 
-[**Quick reference  7.2.1**](10-7-practical-and-transformative-thinking.html#table-10-7-2-capability-and-enabling-condition-analysis-7-2)      /      [**Review questions**](7-2-capability-and-enabling-condition-analysis.html#7-2-1-distinguish-possession-from-mobilization)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  7.2.1**](10-7-practical-and-transformative-thinking.html#table-1072--capability-and-enabling-condition-analysis-72)      /      [**Review questions**](7-2-capability-and-enabling-condition-analysis.html#721-distinguish-possession-from-mobilization)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Locate the person or institution able to commit each resource. Available expertise may be inaccessible because its holder has no protected time, mandate, or relationship with the implementing group.
 
@@ -108,7 +108,7 @@ Who can commit each resource, and have they? What displaces commitment? What is 
 
 *Analytical aid: Capability gap; Practice, instruction and feedback; Independent performance criterion.*
 
-[**Quick reference  7.2.2**](10-7-practical-and-transformative-thinking.html#table-10-7-2-capability-and-enabling-condition-analysis-7-2)      /      [**Review questions**](7-2-capability-and-enabling-condition-analysis.html#7-2-2-build-missing-capacity)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  7.2.2**](10-7-practical-and-transformative-thinking.html#table-1072--capability-and-enabling-condition-analysis-72)      /      [**Review questions**](7-2-capability-and-enabling-condition-analysis.html#722-build-missing-capacity)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Identify how a novice becomes able to perform the task independently. Name the source of instruction, the opportunities for practice and feedback, and the condition under which responsibility can transfer without interrupting service.
 

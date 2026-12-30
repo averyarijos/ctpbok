@@ -16,7 +16,7 @@ folder: 4-0-critical-interrogation
 
 **What is the strongest informed objection to this account?**
 
-[**Quick reference   /   Table 10.4.6**](10-4-critical-interrogation.html#table-10-4-6-epistemological-critique-and-adversarial-testing-4-6)     /     [**Adversarial testing**](a-glossary-index.html#a-glossary-index)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference   /   Table 10.4.6**](10-4-critical-interrogation.html#table-1046--epistemological-critique-and-adversarial-testing-46)     /     [**Adversarial testing**](a-glossary-index.html#glossary-adversarial-testing)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Expose claims to strong objections, counterexamples, alternative explanations, and scrutiny of how evidence was generated. Apply comparable standards to favored and disfavored accounts.
 
@@ -42,7 +42,7 @@ It becomes central whenever a preferred explanation feels settled, whenever evid
 
 *Analytical aid: Favored account and strong prediction; Hard but appropriate test case; Surviving claim or consequential counterexample.*
 
-[**Quick reference  4.6.1**](10-4-critical-interrogation.html#table-10-4-6-epistemological-critique-and-adversarial-testing-4-6)      /      [**Review questions**](4-6-epistemological-critique-and-adversarial-testing.html#4-6-1-seek-the-hardest-case)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  4.6.1**](10-4-critical-interrogation.html#table-1046--epistemological-critique-and-adversarial-testing-46)      /      [**Review questions**](4-6-epistemological-critique-and-adversarial-testing.html#461-seek-the-hardest-case)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Choose a case where the favored account should perform well, and look for failure there. If greater discretion is expected to improve response under stable conditions, investigate a well-resourced team where discretion increased and response deteriorated.
 
@@ -106,7 +106,7 @@ What is the strongest plausible objection? Where should this account perform bes
 
 *Analytical aid: Consider Standards applied to favored claim in relation to Standards applied to rival claim; outcome: Consistent treatment or justified difference.*
 
-[**Quick reference  4.6.2**](10-4-critical-interrogation.html#table-10-4-6-epistemological-critique-and-adversarial-testing-4-6)      /      [**Review questions**](4-6-epistemological-critique-and-adversarial-testing.html#4-6-2-apply-symmetry)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  4.6.2**](10-4-critical-interrogation.html#table-1046--epistemological-critique-and-adversarial-testing-46)      /      [**Review questions**](4-6-epistemological-critique-and-adversarial-testing.html#462-apply-symmetry)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Exchange the labels of the preferred and rival proposals. Would testimony, missing records, or implementation difficulties then receive the same weight? Justify any difference by the character of the evidence or by the stakes.
 

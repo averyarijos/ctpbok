@@ -16,7 +16,7 @@ folder: 2-0-constitution-of-inquiry
 
 **What did the simplified account leave out?**
 
-[**Quick reference   /   Table 10.2.7**](10-2-constitution-of-inquiry.html#table-10-2-7-construction-and-transfer-of-abstractions-2-7)     /     [**Abstraction**](a-glossary-index.html#a-glossary-index)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference   /   Table 10.2.7**](10-2-constitution-of-inquiry.html#table-1027--construction-and-transfer-of-abstractions-27)     /     [**Abstraction**](a-glossary-index.html#glossary-abstraction)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  An abstraction retains selected features or relations while setting others aside for a purpose, whereas an idealization deliberately introduces a simplifying departure from the case. A useful abstraction therefore makes explicit what must remain invariant for an inference to travel.
 
@@ -48,7 +48,7 @@ Within the domain of conceptual constitution, it follows the choice of level in 
 
 *Analytical aid: Consider Distinct cases sharing relation in relation to Near-neighbor lacking relation; outcome: Abstraction founded on contrast.*
 
-[**Quick reference  2.7.1**](10-2-constitution-of-inquiry.html#table-10-2-7-construction-and-transfer-of-abstractions-2-7)      /      [**Review questions**](2-7-construction-and-transfer-of-abstractions.html#2-7-1-construct-by-contrast)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  2.7.1**](10-2-constitution-of-inquiry.html#table-1027--construction-and-transfer-of-abstractions-27)      /      [**Review questions**](2-7-construction-and-transfer-of-abstractions.html#271-construct-by-contrast)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Select two materially different cases that should count as alike and one near neighbor that should fall outside the category, then identify the relation that does the explanatory work. Revise the category if only its familiar name survives that test.
 
@@ -118,7 +118,7 @@ What relation, stated without the label, unites the positives? Why is the near n
 
 *Analytical aid: Consider Abstracted result in relation to Restore an excluded feature; outcome: Retain, narrow or reconstruct abstraction.*
 
-[**Quick reference  2.7.2**](10-2-constitution-of-inquiry.html#table-10-2-7-construction-and-transfer-of-abstractions-2-7)      /      [**Review questions**](2-7-construction-and-transfer-of-abstractions.html#2-7-2-restore-an-exclusion)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  2.7.2**](10-2-constitution-of-inquiry.html#table-1027--construction-and-transfer-of-abstractions-27)      /      [**Review questions**](2-7-construction-and-transfer-of-abstractions.html#272-restore-an-exclusion)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Put back a feature previously set aside. If doing so changes only magnitude, narrow the estimate; if it reverses the conclusion or changes the mechanism, revise the abstraction or restrict its domain.
 
@@ -190,7 +190,7 @@ What has been made invisible, and for whom is it visible? Which exclusion, resto
 
 *Analytical aid: Local actions and aggregation; Higher-level constraints on action; Multilevel account with mechanisms.*
 
-[**Quick reference  2.7.3**](10-2-constitution-of-inquiry.html#table-10-2-7-construction-and-transfer-of-abstractions-2-7)      /      [**Review questions**](2-7-construction-and-transfer-of-abstractions.html#2-7-3-connect-levels)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  2.7.3**](10-2-constitution-of-inquiry.html#table-1027--construction-and-transfer-of-abstractions-27)      /      [**Review questions**](2-7-construction-and-transfer-of-abstractions.html#273-connect-levels)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Explain how local actions combine, how the resulting arrangement constrains subsequent action, and what evidence would show each connection. Then test whether the same aggregate could arise from different local processes.
 

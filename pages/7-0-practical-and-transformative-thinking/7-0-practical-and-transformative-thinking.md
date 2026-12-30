@@ -8,17 +8,17 @@ folder: 7-0-practical-and-transformative-thinking
 
 # 7.0 Practical and transformative thinking
 
-[**7.1 Practical judgment and intervention**](7-1-practical-judgment-and-intervention.html#7-1-practical-judgment-and-intervention)	439
+[**7.1 Practical judgment and intervention**](7-1-practical-judgment-and-intervention.html#71-practical-judgment-and-intervention)	439
 
-[**7.2 Capability and enabling-condition analysis**](7-2-capability-and-enabling-condition-analysis.html#7-2-capability-and-enabling-condition-analysis)	446
+[**7.2 Capability and enabling-condition analysis**](7-2-capability-and-enabling-condition-analysis.html#72-capability-and-enabling-condition-analysis)	446
 
-[**7.3 Strategic and transition thinking**](7-3-strategic-and-transition-thinking.html#7-3-strategic-and-transition-thinking)	453
+[**7.3 Strategic and transition thinking**](7-3-strategic-and-transition-thinking.html#73-strategic-and-transition-thinking)	453
 
-[**7.4 Experimental, adaptive, and reproductive thinking**](7-4-experimental-adaptive-and-reproductive-thinking.html#7-4-experimental-adaptive-and-reproductive-thinking)	460
+[**7.4 Experimental, adaptive, and reproductive thinking**](7-4-experimental-adaptive-and-reproductive-thinking.html#74-experimental-adaptive-and-reproductive-thinking)	460
 
-[**7.5 Experimental design and iterative learning**](7-5-experimental-design-and-iterative-learning.html#7-5-experimental-design-and-iterative-learning)	467
+[**7.5 Experimental design and iterative learning**](7-5-experimental-design-and-iterative-learning.html#75-experimental-design-and-iterative-learning)	467
 
-[**7.X Integrative exposition**](7-x-integrative-exposition.html#7-x-integrative-exposition)	477
+[**7.X Integrative exposition**](7-x-integrative-exposition.html#7x-integrative-exposition)	477
 
 Connects explanation and evaluation to the capacity for action while keeping intervention distinct from critique and ideal design.
 

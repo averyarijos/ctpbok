@@ -16,7 +16,7 @@ folder: 5-0-analysis-of-possibility
 
 **Which combinations of settings could work together?**
 
-[**Quick reference   /   Table 10.5.3**](10-5-analysis-of-possibility.html#table-10-5-3-parametric-and-configurational-thinking-5-3)     /     [**Configuration**](c-glossary-index.html#c-glossary-index)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference   /   Table 10.5.3**](10-5-analysis-of-possibility.html#table-1053--parametric-and-configurational-thinking-53)     /     [**Configuration**](c-glossary-index.html#glossary-configuration)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Treat features of an arrangement as distinguishable dimensions that can vary in degree, combination, or type. Investigate thresholds and interactions among parameters rather than relying on binary labels.
 
@@ -44,7 +44,7 @@ Its outputs—response patterns, promising ranges, candidate configurations, inc
 
 *Analytical aid: Reference configuration; Variation of one dimension; Effect across values and thresholds.*
 
-[**Quick reference  5.3.1**](10-5-analysis-of-possibility.html#table-10-5-3-parametric-and-configurational-thinking-5-3)      /      [**Review questions**](5-3-parametric-and-configurational-thinking.html#5-3-1-vary-a-dimension)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  5.3.1**](10-5-analysis-of-possibility.html#table-1053--parametric-and-configurational-thinking-53)      /      [**Review questions**](5-3-parametric-and-configurational-thinking.html#531-vary-a-dimension)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Identify what changes by degree and what changes by kind. Extending a lease changes its duration, whereas giving residents the right to renew changes who controls continuation; examine each change independently.
 
@@ -114,7 +114,7 @@ What exactly varies, and who controls its setting? Where does the effect reverse
 
 *Analytical aid: Consider Parameter change with setting A in relation to Same change with setting B; outcome: Interactions and viable combinations.*
 
-[**Quick reference  5.3.2**](10-5-analysis-of-possibility.html#table-10-5-3-parametric-and-configurational-thinking-5-3)      /      [**Review questions**](5-3-parametric-and-configurational-thinking.html#5-3-2-test-combinations)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  5.3.2**](10-5-analysis-of-possibility.html#table-1053--parametric-and-configurational-thinking-53)      /      [**Review questions**](5-3-parametric-and-configurational-thinking.html#532-test-combinations)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Compare the effect of one change under two settings of another. A longer lease may protect occupancy while leaving costs exposed if rent can reset freely, because the value of duration depends partly on the price rule.
 

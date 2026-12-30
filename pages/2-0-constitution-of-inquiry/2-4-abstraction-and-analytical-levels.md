@@ -16,7 +16,7 @@ folder: 2-0-constitution-of-inquiry
 
 **Does the conclusion concern a person, a team or a system?**
 
-[**Quick reference   /   Table 10.2.4**](10-2-constitution-of-inquiry.html#table-10-2-4-abstraction-and-analytical-levels-2-4)     /     [**Level of analysis**](l-glossary-index.html#l-glossary-index)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference   /   Table 10.2.4**](10-2-constitution-of-inquiry.html#table-1024--abstraction-and-analytical-levels-24)     /     [**Level of analysis**](l-glossary-index.html#glossary-level-of-analysis)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Move between concrete phenomena and generalized categories. Determine the appropriate granularity and level of analysis, keeping cross-level causal claims distinct.
 
@@ -44,7 +44,7 @@ Within Domain 2, this component follows boundary determination (2.3): once the s
 
 *Analytical aid: Consider Unit of claim in relation to Unit of observation; outcome: Defensible unit and scope.*
 
-[**Quick reference  2.4.1**](10-2-constitution-of-inquiry.html#table-10-2-4-abstraction-and-analytical-levels-2-4)      /      [**Review questions**](2-4-abstraction-and-analytical-levels.html#2-4-1-choose-the-unit)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  2.4.1**](10-2-constitution-of-inquiry.html#table-1024--abstraction-and-analytical-levels-24)      /      [**Review questions**](2-4-abstraction-and-analytical-levels.html#241-choose-the-unit)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Name the entity about which the claim is made and the unit actually observed. A survey of meetings, for example, may show frequent opportunities to speak while saying little about how many distinct people exercised them.
 
@@ -102,7 +102,7 @@ What entity is this claim about, and what was counted? What is the denominator, 
 
 *Analytical aid: Lower-level activity; Connecting aggregation or mediation; Upper-level pattern and evidence.*
 
-[**Quick reference  2.4.2**](10-2-constitution-of-inquiry.html#table-10-2-4-abstraction-and-analytical-levels-2-4)      /      [**Review questions**](2-4-abstraction-and-analytical-levels.html#2-4-2-explain-the-transition-between-levels)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  2.4.2**](10-2-constitution-of-inquiry.html#table-1024--abstraction-and-analytical-levels-24)      /      [**Review questions**](2-4-abstraction-and-analytical-levels.html#242-explain-the-transition-between-levels)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Supply the connecting process. Individual teams, for example, can each protect their schedules by reserving scarce equipment early, and overlapping reservations can then leave the organization unable to reassign unused capacity.
 

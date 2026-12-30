@@ -16,7 +16,7 @@ folder: 8-0-meta-methodological-integration
 
 **What would demonstrate that the method is fit for this use?**
 
-[**Quick reference   /   Table 10.8.9**](10-8-meta-methodological-integration.html#table-10-8-9-methodological-validation-8-9)     /     [**Validation**](v-glossary-index.html#v-glossary-index)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference   /   Table 10.8.9**](10-8-meta-methodological-integration.html#table-1089--methodological-validation-89)     /     [**Validation**](v-glossary-index.html#glossary-validation)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Methodological validation examines whether using a method improves a specified intellectual or practical outcome relative to a credible alternative under stated conditions. Distinguish teachability, consistency of use, quality of reasoning and downstream effects. A method can improve one while worsening another.
 
@@ -42,7 +42,7 @@ Until then, the elaboration's honest status is a hypothesis with costs already i
 
 *Analytical aid: Users, tasks and comparator; Expected gain and disconfirming failure; Limited testable method claim.*
 
-[**Quick reference  8.9.1**](10-8-meta-methodological-integration.html#table-10-8-9-methodological-validation-8-9)      /      [**Review questions**](8-9-methodological-validation.html#8-9-1-make-a-limited-claim)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  8.9.1**](10-8-meta-methodological-integration.html#table-1089--methodological-validation-89)      /      [**Review questions**](8-9-methodological-validation.html#891-make-a-limited-claim)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Specify users, task, comparator, available time and expected gain. Identify a failure that should count against the claim. Choose an alternative a skilled practitioner would actually use and give it comparable training and resources.
 
@@ -108,7 +108,7 @@ For whom, at what, against what, and in how much time is improvement expected? W
 
 *Analytical aid: Consider Multiple practitioners and cases in relation to Counterbalanced design and blind review; outcome: Method contribution vs practitioner effect.*
 
-[**Quick reference  8.9.2**](10-8-meta-methodological-integration.html#table-10-8-9-methodological-validation-8-9)      /      [**Review questions**](8-9-methodological-validation.html#8-9-2-separate-method-from-practitioner)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  8.9.2**](10-8-meta-methodological-integration.html#table-1089--methodological-validation-89)      /      [**Review questions**](8-9-methodological-validation.html#892-separate-method-from-practitioner)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Vary analysts and cases, counterbalance order and use fresh problems to limit carryover. Record which operations participants actually used. Have reviewers assess anonymized arguments against criteria defined independently of CTP vocabulary.
 
@@ -174,7 +174,7 @@ Could better analysts, easier cases, or favorable order explain the difference? 
 
 *Analytical aid: Consider Full method in relation to Method with target component omitted; outcome: Marginal benefit, errors and cost.*
 
-[**Quick reference  8.9.3**](10-8-meta-methodological-integration.html#table-10-8-9-methodological-validation-8-9)      /      [**Review questions**](8-9-methodological-validation.html#8-9-3-test-contribution-and-cost)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  8.9.3**](10-8-meta-methodological-integration.html#table-1089--methodological-validation-89)      /      [**Review questions**](8-9-methodological-validation.html#893-test-contribution-and-cost)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Compare the full approach with a version omitting the component thought to matter. Examine errors introduced, effort displaced, burdens on participants and effects on the decision. Follow outcomes where possible. Document null, mixed and adverse results alongside favorable ones.
 

@@ -16,7 +16,7 @@ folder: 3-0-analysis-of-actuality
 
 **How does the service feel to someone who uses it?**
 
-[**Quick reference   /   Table 10.3.10**](10-3-analysis-of-actuality.html#table-10-3-10-meaning-experience-and-aesthetic-judgment-3-10)     /     [**Lived experience**](l-glossary-index.html#l-glossary-index)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference   /   Table 10.3.10**](10-3-analysis-of-actuality.html#table-10310--meaning-experience-and-aesthetic-judgment-310)     /     [**Lived experience**](l-glossary-index.html#glossary-lived-experience)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Lived experience concerns how a situation appears and matters to a person. Phenomenological description attends to that experience, hermeneutic interpretation examines how its meaning emerges through language, history and context, and aesthetic inquiry asks how form, rhythm, sound, texture and spatial arrangement shape attention and feeling.
 
@@ -46,7 +46,7 @@ Its outputs — situated descriptions, contextual readings with unresolved ambig
 
 *Analytical aid: Lived occasion in own terms; Attention, experience and concrete detail; Description prior to explanation.*
 
-[**Quick reference  3.10.1**](10-3-analysis-of-actuality.html#table-10-3-10-meaning-experience-and-aesthetic-judgment-3-10)      /      [**Review questions**](3-10-meaning-experience-and-aesthetic-judgment.html#3-10-1-describe-before-explaining)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  3.10.1**](10-3-analysis-of-actuality.html#table-10310--meaning-experience-and-aesthetic-judgment-310)      /      [**Review questions**](3-10-meaning-experience-and-aesthetic-judgment.html#3101-describe-before-explaining)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Invite an account of a particular occasion in the person's own terms. Follow changes in bodily orientation, expectation, time and attention, and distinguish what the person said from what the interpreter supplied.
 
@@ -118,7 +118,7 @@ What was it like to inhabit this occasion? Where was attention, and when did it 
 
 *Analytical aid: Consider Particular expression in relation to Whole account and divergent reading; outcome: Revised contextual interpretation.*
 
-[**Quick reference  3.10.2**](10-3-analysis-of-actuality.html#table-10-3-10-meaning-experience-and-aesthetic-judgment-3-10)      /      [**Review questions**](3-10-meaning-experience-and-aesthetic-judgment.html#3-10-2-move-between-part-and-whole)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  3.10.2**](10-3-analysis-of-actuality.html#table-10310--meaning-experience-and-aesthetic-judgment-310)      /      [**Review questions**](3-10-meaning-experience-and-aesthetic-judgment.html#3102-move-between-part-and-whole)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Read a phrase against the surrounding account, then ask whether the phrase changes the meaning of the whole. Seek another use of the same expression and a dissenting interpretation within the same community.
 
@@ -190,7 +190,7 @@ What does the surrounding account do to this phrase? What does the phrase do to 
 
 *Analytical aid: Consider Similar content in form A in relation to Similar content in form B; outcome: How presentation changes experience.*
 
-[**Quick reference  3.10.3**](10-3-analysis-of-actuality.html#table-10-3-10-meaning-experience-and-aesthetic-judgment-3-10)      /      [**Review questions**](3-10-meaning-experience-and-aesthetic-judgment.html#3-10-3-attend-to-form)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
+[**Quick reference  3.10.3**](10-3-analysis-of-actuality.html#table-10310--meaning-experience-and-aesthetic-judgment-310)      /      [**Review questions**](3-10-meaning-experience-and-aesthetic-judgment.html#3103-attend-to-form)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d------cross-referenced-glossary)
 
 **In practice.**  Compare two presentations of similar content. Describe what a pause, a line break, the arrangement of seats or the sound of a door makes perceptible, and leave room for delight, estrangement or ambiguity even where no useful function follows.
 
