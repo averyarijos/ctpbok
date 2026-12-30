@@ -124,12 +124,12 @@
   var indexPromise=null;
   function loadSearchIndex(){
     if(indexPromise) return indexPromise;
-    var articleIndex=window.CTPBOK_SEARCH_INDEX?Promise.resolve(window.CTPBOK_SEARCH_INDEX):fetch('search.json?v=3.1.8').then(function(r){if(!r.ok)throw Error('index');return r.json();});
-    var operationIndex=fetch('assets/data/operation-search.json?v=3.1.8').then(function(r){if(!r.ok)throw Error('operation index');return r.json();});
-    var glossaryIndex=fetch('assets/data/glossary.json?v=3.1.8').then(function(r){if(!r.ok)throw Error('glossary index');return r.json();}).then(function(entries){
+    var articleIndex=window.CTPBOK_SEARCH_INDEX?Promise.resolve(window.CTPBOK_SEARCH_INDEX):fetch('search.json?v=3.1.9').then(function(r){if(!r.ok)throw Error('index');return r.json();});
+    var operationIndex=fetch('assets/data/operation-search.json?v=3.1.9').then(function(r){if(!r.ok)throw Error('operation index');return r.json();});
+    var glossaryIndex=fetch('assets/data/glossary.json?v=3.1.9').then(function(r){if(!r.ok)throw Error('glossary index');return r.json();}).then(function(entries){
       return entries.map(function(e){return {title:e.term,content:e.definition+' '+(e.distinction||'')+' '+((e.schools||[]).map(function(x){return x.name||x;}).join(' ')),url:e.url,kind:'glossary'};});
     });
-    var schoolIndex=fetch('assets/data/schools.json?v=3.1.8').then(function(r){if(!r.ok)throw Error('school index');return r.json();}).then(function(entries){
+    var schoolIndex=fetch('assets/data/schools.json?v=3.1.9').then(function(r){if(!r.ok)throw Error('school index');return r.json();}).then(function(entries){
       return entries.map(function(e){return {title:e.name,content:e.summary+' '+e.asks,url:e.url,kind:'school'};});
     });
     indexPromise=Promise.allSettled([articleIndex,operationIndex,glossaryIndex,schoolIndex]).then(function(results){
@@ -216,8 +216,10 @@
   // (highlighted by appendHighlighted) is always visible in the window.
   function snippetFor(p,terms,before,after){
     var content=(p.content||'')
-      .replace(/([a-z])([A-Z])/g,'$1 $2')
-      .replace(/([a-z]{2})(\d+\.\d)/g,'$1 $2')
+      .replace(/([A-Z]+)([A-Z][a-z])/g,'$1 $2')
+      .replace(/([a-z]{2})([A-Z])/g,'$1 $2')
+      .replace(/([A-Za-z]{2})(\d)/g,'$1 $2')
+      .replace(/(\d)([A-Za-z]{2})/g,'$1 $2')
       .replace(/\s+/g,' ').trim();
     if(!content) return '';
     var lower=content.toLowerCase(), i=-1;
@@ -1103,7 +1105,7 @@
   var preview=null, previewTimer=null, hideTimer=null, previewFor=null, indexByKey=null;
   function ensureIndexMap(){
     if(indexByKey || !search) return Promise.resolve(indexByKey);
-    var glossary=fetch('assets/data/glossary.json?v=3.1.8').then(function(r){
+    var glossary=fetch('assets/data/glossary.json?v=3.1.9').then(function(r){
       if(!r.ok) throw Error('glossary');
       return r.json();
     }).then(function(entries){
@@ -1722,8 +1724,8 @@
   }
   if(isArticle || isGlossaryPage){
     Promise.allSettled([
-      fetch('assets/data/sections.json?v=3.1.8').then(function(r){return r.ok?r.json():[];}),
-      fetch('assets/data/operation-search.json?v=3.1.8').then(function(r){return r.ok?r.json():[];})
+      fetch('assets/data/sections.json?v=3.1.9').then(function(r){return r.ok?r.json():[];}),
+      fetch('assets/data/operation-search.json?v=3.1.9').then(function(r){return r.ok?r.json():[];})
     ]).then(function(results){
       var sections=results[0].status==='fulfilled'?results[0].value:[];
       var operations=results[1].status==='fulfilled'?results[1].value:[];
@@ -1731,7 +1733,7 @@
     }).catch(function(){ /* cross-links are an enhancement */ });
   }
   if(isArticle){
-    fetch('assets/data/glossary.json?v=3.1.8').then(function(r){
+    fetch('assets/data/glossary.json?v=3.1.9').then(function(r){
       if(!r.ok) throw Error('glossary');
       return r.json();
     }).then(function(entries){

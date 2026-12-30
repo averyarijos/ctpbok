@@ -167,8 +167,8 @@
      * register -> architectures -> components), nodes ordered by degree
      * within each column, with a soft anchor keeping columns readable
      * while the force simulation relaxes spacing. */
-    var COLUMN_X = { field: -580, school: -580, tradition: -350,
-      parameter: -100, register: 150, architecture: 390, component: 590 };
+    var COLUMN_X = { field: -520, school: -520, tradition: -315,
+      parameter: -105, register: 105, architecture: 305, component: 505 };
     var fitK = 1;
     function layout() {
       var byType = {};
@@ -195,8 +195,17 @@
     function fitView() {
       var rect = canvas.getBoundingClientRect();
       var w = Math.max(300, rect.width), h = Math.max(300, rect.height);
-      fitK = Math.min(w / 1420, h / 980);
-      view = { x: 0, y: 0, k: fitK };
+      var vis = nodes.filter(visible);
+      if (!vis.length) { fitK = Math.min(w / 1300, h / 980); view = { x: 0, y: 0, k: fitK }; return; }
+      var minX = 1e9, maxX = -1e9, minY = 1e9, maxY = -1e9;
+      vis.forEach(function (n) {
+        minX = Math.min(minX, n.x); maxX = Math.max(maxX, n.x);
+        minY = Math.min(minY, n.y); maxY = Math.max(maxY, n.y);
+      });
+      /* Pad for centred labels so edge labels never clip. */
+      var padX = 150, padY = 70;
+      fitK = Math.min(w / (maxX - minX + padX * 2), h / (maxY - minY + padY * 2));
+      view = { x: -(minX + maxX) / 2 * fitK, y: -(minY + maxY) / 2 * fitK, k: fitK };
     }
 
     function step(n) {
@@ -214,7 +223,7 @@
             a.vx += dx / d * f; a.vy += dy / d * f;
             b.vx -= dx / d * f; b.vy -= dy / d * f;
           }
-          a.vx += ((a.anchorX || 0) - a.x) * 0.012; a.vy -= a.y * 0.0016;
+          a.vx += ((a.anchorX || 0) - a.x) * 0.03; a.vy -= a.y * 0.0016;
         }
         edges.forEach(function (e) {
           if (!visSet.has(e.source) || !visSet.has(e.target)) return;
@@ -260,7 +269,7 @@
       if (highlighted.size) return highlighted.has(n.id);
       var d = n.degree || 0, z = view.k / (fitK || 1);
       if (z < 1.35) return n.type === 'field' || n.type === 'architecture' ||
-        (n.type === 'parameter' && d >= 44);
+        (n.type === 'parameter' && d >= 52);
       if (z < 2.1) return n.type === 'field' || n.type === 'architecture' ||
         (n.type === 'parameter' && d >= 26) ||
         (n.type === 'tradition' && d >= 17);
@@ -278,7 +287,7 @@
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
       ctx.clearRect(0, 0, w, h);
       var styles = getComputedStyle(document.documentElement);
-      var edgeColor = styles.getPropertyValue('--border').trim() || '#ccc';
+      var edgeColor = styles.getPropertyValue('--muted').trim() || '#888';
       var textColor = styles.getPropertyValue('--text').trim() || '#111';
       ctx.save();
       ctx.translate(w / 2 + view.x, h / 2 + view.y);
@@ -288,8 +297,8 @@
         if (!visible(s) || !visible(t)) return;
         var hot = highlightEdges.has(e);
         ctx.strokeStyle = hot ? '#0e7c86' : edgeColor;
-        ctx.globalAlpha = highlighted.size && !hot ? 0.05 : hot ? 0.95 : 0.16;
-        ctx.lineWidth = (hot ? 2 : 0.7) / view.k;
+        ctx.globalAlpha = highlighted.size && !hot ? 0.05 : hot ? 0.95 : 0.3;
+        ctx.lineWidth = (hot ? 2 : 0.9) / view.k;
         ctx.beginPath(); ctx.moveTo(s.x, s.y); ctx.lineTo(t.x, t.y); ctx.stroke();
       });
       ctx.globalAlpha = 1;
@@ -304,7 +313,11 @@
           ctx.beginPath(); ctx.arc(n.x, n.y, (n.r + 4) / Math.sqrt(view.k), 0, 7); ctx.stroke();
         }
         if (showLabel(n)) {
-          var label = n.label.length > 34 ? n.label.slice(0, 33) + '…' : n.label;
+          var label = n.label
+            .replace(/^[0-9.]+ /, '')
+            .replace(/^Architecture /, '')
+            .replace(/^(P-[A-Z]+[0-9]+)[\s—:].*$/, '$1');
+          if (label.length > 30) label = label.slice(0, 29) + '…';
           ctx.font = (11 / view.k) + 'px sans-serif';
           ctx.textAlign = 'center';
           /* Halo so labels stay legible over edges and neighbouring nodes. */
@@ -482,12 +495,12 @@
       // positions
       [0, 1, 2, 3].forEach(function (col) {
         var list = ovNodes.filter(function (n) { return n.col === col; });
-        var span = Math.min(bottom - top - 34, Math.max(0, list.length - 1) * 92);
+        var span = Math.min(bottom - top - 34, Math.max(0, list.length - 1) * 96);
         var startY = top + (bottom - top - 34 - span) / 2;
         list.forEach(function (n, i) {
           n.sx = colX[col];
           n.sy = startY + (list.length === 1 ? span / 2 : i / (list.length - 1) * span);
-          n.sr = Math.min(15, 6.5 + Math.sqrt(n.weight) * 1.15);
+          n.sr = Math.min(12, 6 + Math.sqrt(n.weight) * 1.0);
         });
       });
       // headers
@@ -523,7 +536,8 @@
         ctx.stroke();
       });
       ctx.globalAlpha = 1;
-      // nodes + labels (labels always shown; spacing guarantees no overlap)
+      // nodes first, labels second: a label can never be covered by the
+      // node below it, and row spacing (canvas height) clears sub-labels.
       ovNodes.forEach(function (n) {
         var dim = focus && !connected.has(n.id);
         ctx.globalAlpha = dim ? 0.25 : 1;
@@ -533,6 +547,10 @@
           ctx.strokeStyle = textColor; ctx.lineWidth = 2;
           ctx.beginPath(); ctx.arc(n.sx, n.sy, n.sr + 4, 0, 7); ctx.stroke();
         }
+      });
+      ovNodes.forEach(function (n) {
+        var dim = focus && !connected.has(n.id);
+        ctx.globalAlpha = dim ? 0.25 : 1;
         ctx.font = (narrow ? 10 : 11.5) + 'px sans-serif';
         var lines = wrapLabel(ctx, n.label, w / 4 - 14, 2);
         lines.forEach(function (line, li) {
@@ -855,7 +873,7 @@
       }
     });
     [typeSelect, fieldSelect, dispSelect, showAll].forEach(function (sel) {
-      if (sel) sel.addEventListener('change', function () { ticks = 0; animate(); draw(); });
+      if (sel) sel.addEventListener('change', function () { ticks = 0; fitView(); animate(); draw(); });
     });
     resetBtn.addEventListener('click', function () {
       if (mode === 'embed') { search.value = ''; ovSelect(null); return; }

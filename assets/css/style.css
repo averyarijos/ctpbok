@@ -630,13 +630,13 @@ body.home .home-post>.post-content,body.home .home-post>.post-trust,body.home .h
 .network-legend{display:flex;flex-wrap:wrap;gap:.4rem 1rem;font-size:.82rem;color:var(--muted)}
 .network-legend-item{display:inline-flex;align-items:center;gap:.35rem}
 .network-dot{width:.65rem;height:.65rem;border-radius:50%;display:inline-block}
-.network-main{display:grid;grid-template-columns:minmax(0,1fr) 19rem;gap:var(--space-3);align-items:start}
-.network-canvas{width:100%;height:34rem;border:1px solid var(--border);border-radius:var(--radius-l);background:var(--canvas);touch-action:none;cursor:grab}
+.network-main{display:grid;grid-template-columns:minmax(0,1fr);gap:var(--space-3);align-items:start}
+.network-canvas{width:100%;height:42rem;border:1px solid var(--border);border-radius:var(--radius-l);background:var(--canvas);touch-action:none;cursor:grab}
 .network-canvas:focus-visible{outline:2px solid var(--focus);outline-offset:2px}
 [data-network][data-mode="embed"] .network-main{grid-template-columns:minmax(0,1fr)}
-[data-network][data-mode="embed"] .network-canvas{height:30rem;cursor:default}
+[data-network][data-mode="embed"] .network-canvas{height:40rem;cursor:default}
 [data-network][data-mode="embed"] .network-detail{max-height:none}
-.network-detail{border:1px solid var(--border);border-radius:var(--radius-l);background:var(--surface);padding:var(--space-3);max-height:34rem;overflow:auto}
+.network-detail{border:1px solid var(--border);border-radius:var(--radius-l);background:var(--surface);padding:var(--space-3);max-height:26rem;overflow:auto}
 .network-detail-title{margin:.1rem 0}
 .network-detail-type{color:var(--muted);margin:.1rem 0 var(--space-2)}
 .network-detail-meta{font-size:.88rem;margin:.25rem 0}
@@ -650,8 +650,8 @@ body.home .home-post>.post-content,body.home .home-post>.post-trust,body.home .h
 .network-fallback-list{columns:2;font-size:.88rem;padding-left:1.1rem}
 @media (max-width:56rem){
   .network-main{grid-template-columns:minmax(0,1fr)}
-  .network-canvas{height:24rem}
-  [data-network][data-mode="embed"] .network-canvas{height:34rem}
+  .network-canvas{height:32rem}
+  [data-network][data-mode="embed"] .network-canvas{height:38rem}
   .network-detail{max-height:none}
   .network-fallback-list{columns:1}
 }
