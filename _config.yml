@@ -1,0 +1,46 @@
+# CTPBOK v2.0 — BTABoK-style Jekyll site (original layouts; no BTABoK code copied)
+title: Critical Technical Pluralism Body of Knowledge
+site_title: CTPBOK
+description: "The Critical Technical Pluralism Body of Knowledge (CTPBOK), Reference Edition Version 2.0 — a standardized methodological reference system for thinking and analysis."
+author: Avery Rijos
+repository: averyarijos/ctpbok
+url: https://averyarijos.github.io
+baseurl: /ctpbok
+github_editme_path: averyarijos/ctpbok/blob/main/
+output: web
+markdown: kramdown
+kramdown:
+  input: GFM
+  auto_ids: true
+  hard_wrap: false
+highlighter: rouge
+permalink: /:title.html
+sidebars:
+  - mydoc_sidebar
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: page
+      sidebar: mydoc_sidebar
+      topnav: topnav
+      search: true
+exclude:
+  - tools
+  - BUILD-REPORT.md
+  - README.md
+  - CONTRIBUTING.md
+  - LICENSE
+  - CITATION.cff
+  - Gemfile
+  - Gemfile.lock
+  # Retained in this repository from the previous (v1.4.2) platform, but NOT
+  # part of this site. The full pre-replacement state is preserved on the
+  # archive/v1.4.2-platform-2026-12-29 branch.
+  - obsidian
+  - data
+  - build.py
+  - requirements.txt
+  - CTPBOK-Digital-Reference-Platform-Plan.md
+  - assets/app.js
+  - assets/style.css
