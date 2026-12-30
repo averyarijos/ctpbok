@@ -125,12 +125,12 @@
   if(typeof window.addEventListener==='function')window.addEventListener('online',function(){indexPromise=null;});
   function loadSearchIndex(){
     if(indexPromise) return indexPromise;
-    var articleIndex=window.CTPBOK_SEARCH_INDEX?Promise.resolve(window.CTPBOK_SEARCH_INDEX):fetch('search.json?v=3.1.14').then(function(r){if(!r.ok)throw Error('index');return r.json();});
-    var operationIndex=fetch('assets/data/operation-search.json?v=3.1.14').then(function(r){if(!r.ok)throw Error('operation index');return r.json();});
-    var glossaryIndex=fetch('assets/data/glossary.json?v=3.1.14').then(function(r){if(!r.ok)throw Error('glossary index');return r.json();}).then(function(entries){
+    var articleIndex=window.CTPBOK_SEARCH_INDEX?Promise.resolve(window.CTPBOK_SEARCH_INDEX):fetch('search.json?v=3.1.15').then(function(r){if(!r.ok)throw Error('index');return r.json();});
+    var operationIndex=fetch('assets/data/operation-search.json?v=3.1.15').then(function(r){if(!r.ok)throw Error('operation index');return r.json();});
+    var glossaryIndex=fetch('assets/data/glossary.json?v=3.1.15').then(function(r){if(!r.ok)throw Error('glossary index');return r.json();}).then(function(entries){
       return entries.map(function(e){return {title:e.term,content:e.definition+' '+(e.distinction||'')+' '+((e.schools||[]).map(function(x){return x.name||x;}).join(' ')),url:e.url,kind:'glossary',aliases:e.aliases,related:e.related,sections:e.sections,operations:e.operations};});
     });
-    var schoolIndex=fetch('assets/data/schools.json?v=3.1.14').then(function(r){if(!r.ok)throw Error('school index');return r.json();}).then(function(entries){
+    var schoolIndex=fetch('assets/data/schools.json?v=3.1.15').then(function(r){if(!r.ok)throw Error('school index');return r.json();}).then(function(entries){
       return entries.map(function(e){return {title:e.name,content:e.summary+' '+e.asks,url:e.url,kind:'school'};});
     });
     indexPromise=Promise.allSettled([articleIndex,operationIndex,glossaryIndex,schoolIndex]).then(function(results){
@@ -309,6 +309,23 @@
     if(/^9\./.test(id)) return 'Applied synthesis';
     return 'Article';
   }
+  function resultType(p){
+    var label=kindLabel(p);
+    if(p.kind==='shortcut')return 'Start here';
+    return label.replace(/^(Operation|Component|Domain) \d[\d.]*$/,'$1');
+  }
+  function resultKind(p){
+    var type=resultType(p);
+    if(type==='Operation')return 'operation';
+    if(type==='Component'||type==='Domain')return 'structure';
+    if(type==='Glossary')return 'glossary';
+    if(type==='Comparative analysis'||type==='Adjudication / reconfiguration'||type==='School of thought')return 'tradition';
+    return 'article';
+  }
+  function displayTerms(query){
+    return /^\s*§?\s*\d+(?:\.\d+)+\s*$/.test(query)
+      ?[query.replace(/^\s*§\s*/, '').trim()]:queryWords(query);
+  }
   // Highlights every case-insensitive substring occurrence (so "manage"
   // marks inside "manager"/"management", preserving casing) with <mark>,
   // built only from text nodes — never innerHTML. Terms are literal, not
@@ -396,7 +413,12 @@
     var scrollRegion=document.createElement('div');
     scrollRegion.className='search-suggestions-scroll';
     scrollRegion.setAttribute('role','presentation');
-    list.appendChild(scrollRegion);
+    var trayHead=document.createElement('div');trayHead.className='search-tray-head';
+    trayHead.setAttribute('role','presentation');
+    var trayLabel=document.createElement('span');trayLabel.className='search-tray-label';
+    var trayCount=document.createElement('span');trayCount.className='search-tray-count';
+    trayHead.append(trayLabel,trayCount);
+    list.append(trayHead,scrollRegion);
     var status=document.createElement('div');
     status.className='visually-hidden'; status.setAttribute('aria-live','polite');
     form.append(list,status);
@@ -411,16 +433,19 @@
     function position(){
       var formRect=form.getBoundingClientRect(), inputRect=input.getBoundingClientRect();
       // Homepage hero: dropdown spans the full pill. Elsewhere cap at 448px.
-      var width=form.classList.contains('hero-search-form')
-        ? Math.min(formRect.width,window.innerWidth-16)
-        : Math.min(448,window.innerWidth-16);
+      var wide=form.classList.contains('hero-search-form')||form.classList.contains('search-workspace-form');
+      var width=wide?Math.min(formRect.width,window.innerWidth-16):Math.min(560,window.innerWidth-16);
       // Wide (search-page/hero) input: align under it. Narrow header input:
       // right-align the wider dropdown to it. Clamp inside the viewport.
-      var desired=form.classList.contains('hero-search-form')?formRect.left
+      var desired=wide?formRect.left
         :(inputRect.width>=320?inputRect.left:inputRect.right-width);
       var left=Math.max(8,Math.min(desired,window.innerWidth-width-8));
       list.style.width=width+'px';
       list.style.left=(left-formRect.left)+'px';
+      if(!form.classList.contains('hero-search-form')){
+        var room=Math.max(120,window.innerHeight-formRect.bottom-16);
+        list.style.maxHeight=Math.min(500,room)+'px';
+      }
     }
     function setOpen(value){
       open=value; list.hidden=!value;
@@ -457,17 +482,21 @@
       var title=document.createElement('span'); title.className='search-suggestion-title';
       if(item.allResults) title.textContent='See all results for “'+item.query+'”';
       else appendHighlighted(title,item.p.title||'',terms);
-      el.appendChild(title);
       if(!item.allResults){
-        var meta=document.createElement('span'); meta.className='search-suggestion-meta';
-        meta.textContent=item.p.kind==='shortcut'?'Start here':kindLabel(item.p);
-        el.appendChild(meta);
+        el.dataset.resultKind=resultKind(item.p);
+        var body=document.createElement('div');body.className='search-option-body';
+        var meta=document.createElement('span');meta.className='search-suggestion-meta';
+        meta.textContent=resultType(item.p);body.append(meta,title);
         var snip=snippetFor(item.p,terms);
         if(snip){
-          var small=document.createElement('span'); small.className='search-suggestion-snippet';
-          appendHighlighted(small,snip,terms);
-          el.appendChild(small);
+          var small=document.createElement('span');small.className='search-suggestion-snippet';
+          appendHighlighted(small,snip,terms);body.appendChild(small);
         }
+        var arrow=document.createElement('span');arrow.className='search-option-arrow';arrow.setAttribute('aria-hidden','true');arrow.textContent='↗';
+        el.append(body,arrow);
+      }else{
+        var footerHint=document.createElement('span');footerHint.className='search-footer-key';footerHint.setAttribute('aria-hidden','true');footerHint.textContent='↵';
+        el.append(title,footerHint);
       }
       el.addEventListener('mousedown',function(e){e.preventDefault();});
       el.addEventListener('mouseenter',function(){setActive(index);});
@@ -487,11 +516,12 @@
       // pop the shortcuts panel open intermittently.
       if(input.dataset && input.dataset.suppressFocusSuggestions==='true') return;
       var query=input.value.trim().slice(0,300);
-      var terms=/^\s*§?\s*\d+(?:\.\d+)+\s*$/.test(query)?[query.replace(/^\s*§\s*/, '').trim()]:queryWords(query);
+      var terms=displayTerms(query);
       scrollRegion.replaceChildren();
-      Array.from(list.children).forEach(function(el){if(el!==scrollRegion) el.remove();});
+      Array.from(list.children).forEach(function(el){if(el!==scrollRegion && el!==trayHead) el.remove();});
       items=[]; optionEls=[]; activeIndex=-1;
       input.removeAttribute('aria-activedescendant');
+      trayLabel.textContent=query?'Matching reference entries':'Start here';trayCount.textContent='';
       if(!query){
         items=SHORTCUTS.map(function(p){return {p:p};});
         items.forEach(function(item,i){addOption(item,i,[]);});
@@ -513,12 +543,14 @@
       var hits=rankSuggestions(loadState.entries,query,8)
         .filter(function(h){return safeUrl(h.p.url);});
       if(!hits.length){
+        trayCount.textContent='0 matches';
         scrollRegion.appendChild(noteEl('No matches for “'+query+'” — press Enter to search anyway.'));
         items=[{allResults:true,query:query}];
         addOption(items[0],0,terms);
         status.textContent='No suggestions for '+query+'.';
         setOpen(true); return;
       }
+      trayCount.textContent=hits.length+' shown';
       items=hits.map(function(h){return {p:h.p};});
       items.push({allResults:true,query:query});
       items.forEach(function(item,i){addOption(item,i,terms);});
@@ -562,7 +594,7 @@
       form.classList.toggle('has-query',!!input.value);
       ensureIndex();
       clearTimeout(timer);
-      timer=setTimeout(render,120);
+      timer=setTimeout(function(){if(document.activeElement===input)render();},120);
     });
     input.addEventListener('keydown',function(e){
       if(e.key==='ArrowDown' || e.key==='ArrowUp'){
@@ -593,6 +625,7 @@
       }
     });
     input.addEventListener('blur',function(){
+      clearTimeout(timer);
       if(input.dataset) delete input.dataset.suppressFocusSuggestions;
     });
     document.addEventListener('pointerdown',function(e){
@@ -692,23 +725,14 @@
 
   // Shared with the command palette and cross-reference previews (below).
   window.CTPBOK_SEARCH={load:loadSearchIndex,rank:rankSuggestions,safe:safeUrl,
-    kind:kindLabel,snippet:snippetFor,highlight:appendHighlighted,shortcuts:SHORTCUTS};
+    kind:kindLabel,type:resultType,resultKind:resultKind,terms:displayTerms,snippet:snippetFor,highlight:appendHighlighted,shortcuts:SHORTCUTS};
 
-  // "/" focuses search from anywhere outside a text field: the hero pill
-  // on the homepage, the header search everywhere else.
+  // The global shortcut is handled by the modal below, not by a header input.
   if(realDOM && headerInput && headerInput.closest('form')){
-    var chip=document.createElement('kbd');
-    chip.className='search-kbd'; chip.textContent='/'; chip.setAttribute('aria-hidden','true');
-    headerInput.closest('form').appendChild(chip);
-    document.addEventListener('keydown',function(e){
-      if(e.key!=='/' || e.metaKey || e.ctrlKey || e.altKey) return;
-      var el=document.activeElement;
-      if(el && (el.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(el.tagName))) return;
-      e.preventDefault();
-      var target=heroInput||headerInput;
-      if(target.dataset) delete target.dataset.suppressFocusSuggestions;
-      target.focus(); target.select();
-    });
+    var chip=document.createElement('button');chip.type='button';
+    chip.className='search-kbd search-dialog-trigger';chip.setAttribute('data-open-palette','');
+    chip.setAttribute('aria-label','Open search dialog');chip.title='Open search dialog (/ or Ctrl+K)';
+    chip.textContent='/';headerInput.closest('form').appendChild(chip);
   }
 
   if(box){
@@ -717,9 +741,9 @@
     if(pageInput) pageInput.value=q;
     if(headerInput){headerInput.value=q;headerInput.closest('form').classList.toggle('has-query',!!q);}
     var run=function(index){
-      var terms=/^\s*§?\s*\d+(?:\.\d+)+\s*$/.test(q)?[q.replace(/^\s*§\s*/, '').trim()]:queryWords(q);
+      var terms=displayTerms(q);
       box.replaceChildren();
-      function message(content){var e=document.createElement('p'); e.textContent=content; box.appendChild(e);}
+      function message(content){var e=document.createElement('p');e.className='search-empty-state'; e.textContent=content; box.appendChild(e);}
       if(!terms.length){message('Type an operation number, concept, or keyword above.');return;}
       var hits=rankEntries(index,q);
       if(!hits.length){message('No results for '+q+'.');return;}
@@ -735,15 +759,16 @@
         return label;
       }
       var controls=document.createElement('div'),label=document.createElement('label'),filter=document.createElement('select');
-      filter.id='search-result-type';label.htmlFor=filter.id;label.textContent='Result type: ';
+      controls.className='search-result-toolbar';filter.id='search-result-type';label.htmlFor=filter.id;label.textContent='Filter by type';
       var counts=new Map();hits.forEach(function(h){var k=category(h.p);counts.set(k,(counts.get(k)||0)+1);});
       function choice(value,name){var opt=document.createElement('option');opt.value=value;opt.textContent=name;filter.appendChild(opt);}
       choice('all','All results ('+hits.length+')');
       Array.from(counts.keys()).sort().forEach(function(k){choice(k,k+' ('+counts.get(k)+')');});
-      controls.append(label,filter);box.appendChild(controls);
-      var summary=document.createElement('p');summary.setAttribute('role','status');box.appendChild(summary);
-      var ul=document.createElement('ul');box.appendChild(ul);
-      var more=document.createElement('button');more.type='button';more.textContent='Show more results';box.appendChild(more);
+      var summary=document.createElement('p');summary.className='search-result-count';summary.setAttribute('role','status');
+      var facet=document.createElement('div');facet.className='search-result-facet';facet.append(label,filter);
+      controls.append(summary,facet);box.appendChild(controls);
+      var ul=document.createElement('ul');ul.className='search-result-list';box.appendChild(ul);
+      var more=document.createElement('button');more.type='button';more.className='search-more-button';more.textContent='Show more results';box.appendChild(more);
       var limit=50;
       function renderResults(){
         var filtered=hits.filter(function(h){return filter.value==='all'||category(h.p)===filter.value;});
@@ -752,10 +777,12 @@
         filtered.slice(0,limit).forEach(function(h){
           var p=h.p, li=document.createElement('li'), a=document.createElement('a'), small=document.createElement('small');
           var url=safeUrl(p.url);if(!url)return;
-          a.href=url;appendHighlighted(a,p.title||'',terms);
-          small.appendChild(document.createTextNode(kindLabel(p)+' · '));
-          appendHighlighted(small,snippetFor(p,terms,70,170),terms);
-          li.append(a,document.createElement('br'),small);
+          li.className='search-result-record';li.dataset.resultKind=resultKind(p);
+          a.href=url;a.className='search-result-title';appendHighlighted(a,p.title||'',terms);
+          var arrow=document.createElement('span');arrow.className='search-record-arrow';arrow.setAttribute('aria-hidden','true');arrow.textContent='↗';a.appendChild(arrow);
+          var type=document.createElement('span');type.className='search-record-type';type.textContent=resultType(p);
+          small.className='search-record-snippet';appendHighlighted(small,snippetFor(p,terms,70,170),terms);
+          li.append(type,a,small);
           // Only explicit links in glossary records; never inferred associations.
           var relationships=[].concat(p.related||[],p.sections||[],p.operations||[]);
           var related=relationships.filter(function(r){return r && (r.term||r.title) && safeUrl(r.url);});
@@ -768,7 +795,7 @@
               var item=document.createElement('li'),link=document.createElement('a');
               link.href=u;link.textContent=r.term||r.title;item.appendChild(link);links.appendChild(item);
             });
-            details.appendChild(links);li.appendChild(details);
+            details.className='search-record-related';details.appendChild(links);li.appendChild(details);
           }
           ul.appendChild(li);
         });
@@ -783,7 +810,7 @@
       if(!result.entries.length){box.textContent=navigator.onLine?'Search index unavailable.':'Search index is not on this device yet. Connect once and search, or download the corpus from the Install & offline guide, and search will work offline.';return;}
       run(result.entries);
       if(result.partial){
-        var warning=document.createElement('p');warning.textContent='Some search sources could not be loaded.';box.appendChild(warning);
+        var warning=document.createElement('p');warning.className='search-empty-state';warning.textContent='Some search sources could not be loaded.';box.appendChild(warning);
       }
     });
   }
@@ -1285,7 +1312,7 @@
   var preview=null, previewTimer=null, hideTimer=null, previewFor=null, indexByKey=null;
   function ensureIndexMap(){
     if(indexByKey || !search) return Promise.resolve(indexByKey);
-    var glossary=fetch('assets/data/glossary.json?v=3.1.14').then(function(r){
+    var glossary=fetch('assets/data/glossary.json?v=3.1.15').then(function(r){
       if(!r.ok) throw Error('glossary');
       return r.json();
     }).then(function(entries){
@@ -1431,7 +1458,7 @@
 
   // ---- command palette (Ctrl/Cmd+K) ----
   var palette=null, paletteInput=null, paletteList=null, paletteItems=[],
-      paletteActive=-1, paletteOpen=false, paletteReturnFocus=null, paletteSeq=0;
+      paletteActive=-1, paletteOpen=false, paletteReturnFocus=null, paletteSeq=0, paletteClose=null, paletteStatus=null, paletteInert=[];
   var ACTIONS=[
     {title:'Copy citation for this page',meta:'Action',action:'cite'},
     {title:'Toggle light / dark theme',meta:'Action',action:'theme'},
@@ -1443,10 +1470,16 @@
     palette.className='palette-overlay'; palette.hidden=true;
     var dialog=document.createElement('div');
     dialog.className='palette'; dialog.setAttribute('role','dialog');
-    dialog.setAttribute('aria-modal','true'); dialog.setAttribute('aria-label','Command palette');
+    dialog.setAttribute('aria-modal','true');dialog.setAttribute('aria-labelledby','palette-heading');
+    var bar=document.createElement('div');bar.className='palette-header';
+    var heading=document.createElement('h2');heading.id='palette-heading';heading.textContent='Search the CTPBOK';
+    paletteClose=document.createElement('button');paletteClose.type='button';paletteClose.className='palette-close';paletteClose.setAttribute('aria-label','Close search dialog');paletteClose.textContent='×';
+    bar.append(heading,paletteClose);
+    var field=document.createElement('div');field.className='palette-field';
+    var icon=document.createElement('span');icon.className='search-workspace-icon';icon.setAttribute('aria-hidden','true');field.appendChild(icon);
     paletteInput=document.createElement('input');
     paletteInput.type='search'; paletteInput.className='palette-input';
-    paletteInput.placeholder='Jump to an operation, article, or action…';
+    paletteInput.placeholder='Ask a question or find a reference…';paletteInput.maxLength=300;
     paletteInput.setAttribute('role','combobox');
     paletteInput.setAttribute('aria-expanded','true');
     paletteInput.setAttribute('aria-controls','palette-list');
@@ -1459,8 +1492,9 @@
     paletteList.setAttribute('aria-label','Results');
     var hint=document.createElement('div');
     hint.className='palette-hint';
-    hint.textContent='↑↓ move · Enter open · Esc close';
-    dialog.append(paletteInput,paletteList,hint);
+    hint.textContent='↑ ↓ Navigate     ↵ Open     Esc Close';
+    paletteStatus=document.createElement('div');paletteStatus.className='visually-hidden';paletteStatus.setAttribute('role','status');
+    field.appendChild(paletteInput);dialog.append(bar,field,paletteList,hint,paletteStatus);
     palette.appendChild(dialog);
     document.body.appendChild(palette);
     palette.addEventListener('pointerdown',function(e){
@@ -1468,6 +1502,11 @@
     });
     paletteInput.addEventListener('input',function(){renderPalette();});
     paletteInput.addEventListener('keydown',paletteKeydown);
+    paletteClose.addEventListener('click',closePalette);
+    dialog.addEventListener('keydown',function(e){
+      if(e.key==='Escape'){e.preventDefault();e.stopPropagation();closePalette();}
+      if(e.key==='Tab'){e.preventDefault();(document.activeElement===paletteClose?paletteInput:paletteClose).focus();}
+    });
   }
   function paletteRow(item,index,terms){
     var el=document.createElement('div');
@@ -1479,7 +1518,11 @@
     else title.textContent=item.title;
     var meta=document.createElement('span');
     meta.className='palette-item-meta'; meta.textContent=item.meta||'';
-    el.append(title,meta);
+    if(item.kind)el.dataset.resultKind=item.kind;
+    var body=document.createElement('div');body.className='palette-item-body';body.append(meta,title);
+    if(item.snippet){var snip=document.createElement('span');snip.className='palette-item-snippet';search.highlight(snip,item.snippet,terms||[]);body.appendChild(snip);}
+    var arrow=document.createElement('span');arrow.className='search-option-arrow';arrow.setAttribute('aria-hidden','true');arrow.textContent='↗';
+    el.append(body,arrow);
     el.addEventListener('mouseenter',function(){setPaletteActive(index);});
     el.addEventListener('mousedown',function(e){e.preventDefault();});
     el.addEventListener('click',function(){activatePalette(item);});
@@ -1500,7 +1543,7 @@
   }
   function renderPalette(){
     if(!palette) return;
-    var query=paletteInput.value.trim();
+    var query=paletteInput.value.trim().slice(0,300);
     var seq=++paletteSeq;
     paletteItems=[]; paletteActive=-1;
     paletteList.replaceChildren();
@@ -1517,6 +1560,7 @@
       });
     }
     if(!query){
+      if(search)addSection('Start here',search.shortcuts.map(function(p){return {title:p.title,meta:'Reference',url:p.url};}));
       addSection('Actions',ACTIONS.slice());
       if(reader){
         var seen={};
@@ -1541,20 +1585,21 @@
     var actionHits=ACTIONS.filter(function(a){
       return a.title.toLowerCase().indexOf(query.toLowerCase())>-1;
     });
-    var terms=queryWords(query);
+    var terms=search?search.terms(query):query.toLowerCase().split(/\s+/);
     if(!search){ addSection('Actions',actionHits,terms); return; }
     var loading=document.createElement('div');
     loading.className='palette-note is-loading'; loading.textContent='Searching…';
-    paletteList.appendChild(loading);
+    paletteList.appendChild(loading);paletteStatus.textContent='Searching the reference…';
     search.load().then(function(result){
       if(seq!==paletteSeq || !paletteOpen) return;
       paletteItems=[]; paletteList.replaceChildren();
       var hits=search.rank(result.entries,query,10)
         .filter(function(h){return search.safe(h.p.url);})
         .map(function(h){
-          return {title:h.p.title,meta:search.kind(h.p),url:h.p.url};
+          return {title:h.p.title,meta:search.type(h.p),url:h.p.url,kind:search.resultKind(h.p),snippet:search.snippet(h.p,terms)};
         });
-      addSection('Results',hits,terms);
+      addSection('Matching reference entries',hits,terms);
+      paletteStatus.textContent=hits.length+' matching entries.';
       addSection('Actions',actionHits,terms);
       if(!paletteItems.length){
         var note=document.createElement('div');
@@ -1562,6 +1607,7 @@
         note.textContent='No matches for “'+query+'”.';
         paletteList.appendChild(note);
       } else setPaletteActive(1); // first row after the section head
+      addSection('Search results page',[{title:'View all results',meta:'Search',url:'search.html?q='+encodeURIComponent(query)}]);
     }).catch(function(){
       if(seq!==paletteSeq) return;
       paletteList.replaceChildren();
@@ -1593,8 +1639,6 @@
     var rows=Array.from(paletteList.querySelectorAll('.palette-item'));
     if(e.key==='Escape'){
       e.preventDefault(); e.stopPropagation(); closePalette();
-    } else if(e.key==='Tab'){
-      e.preventDefault(); paletteInput.focus();
     } else if(e.key==='ArrowDown' || e.key==='ArrowUp'){
       e.preventDefault();
       if(!rows.length) return;
@@ -1617,6 +1661,9 @@
     if(paletteOpen) return;
     paletteReturnFocus=document.activeElement;
     paletteOpen=true; palette.hidden=false;
+    paletteInert=Array.from(document.body.children).filter(function(el){return el!==palette&&!el.inert&&!/^(SCRIPT|STYLE|LINK)$/.test(el.tagName);});
+    paletteInert.forEach(function(el){el.inert=true;});
+    document.body.classList.add('search-dialog-open');
     paletteInput.value='';
     renderPalette();
     paletteInput.focus();
@@ -1624,10 +1671,26 @@
   }
   function closePalette(){
     if(!palette || !paletteOpen) return;
-    paletteOpen=false; palette.hidden=true;
-    if(paletteReturnFocus && paletteReturnFocus.focus) paletteReturnFocus.focus();
+    paletteOpen=false; palette.hidden=true;paletteSeq++;
+    paletteInert.forEach(function(el){el.inert=false;});paletteInert=[];
+    document.body.classList.remove('search-dialog-open');
+    if(paletteReturnFocus && paletteReturnFocus.focus){
+      if(paletteReturnFocus.id==='hero-search-input'&&!paletteReturnFocus.value)paletteReturnFocus.dataset.suppressFocusSuggestions='true';
+      paletteReturnFocus.focus({preventScroll:true});
+    }
   }
+  document.querySelectorAll('[data-open-palette]').forEach(function(btn){btn.addEventListener('click',openPalette);});
   document.addEventListener('keydown',function(e){
+    if(e.defaultPrevented||e.isComposing)return;
+    if(e.key==='/'&&!e.ctrlKey&&!e.metaKey&&!e.altKey&&!e.shiftKey&&!paletteOpen){
+      var active=document.activeElement;
+      var editable=active&&(active.isContentEditable||/^(INPUT|TEXTAREA|SELECT)$/.test(active.tagName));
+      // A blank focused hero search is the landing page default; slash should
+      // still summon the modal. Never hijack a query being typed.
+      var blankSearch=active&&active.type==='search'&&!active.value&&/^(hero-search-input|search-input|search-page-input)$/.test(active.id);
+      if(!editable||blankSearch){e.preventDefault();openPalette();}
+      return;
+    }
     if((e.ctrlKey || e.metaKey) && !e.altKey && (e.key==='k' || e.key==='K')){
       e.preventDefault();
       if(paletteOpen) closePalette(); else openPalette();
@@ -1904,8 +1967,8 @@
   }
   if(isArticle || isGlossaryPage){
     Promise.allSettled([
-      fetch('assets/data/sections.json?v=3.1.14').then(function(r){return r.ok?r.json():[];}),
-      fetch('assets/data/operation-search.json?v=3.1.14').then(function(r){return r.ok?r.json():[];})
+      fetch('assets/data/sections.json?v=3.1.15').then(function(r){return r.ok?r.json():[];}),
+      fetch('assets/data/operation-search.json?v=3.1.15').then(function(r){return r.ok?r.json():[];})
     ]).then(function(results){
       var sections=results[0].status==='fulfilled'?results[0].value:[];
       var operations=results[1].status==='fulfilled'?results[1].value:[];
@@ -1913,7 +1976,7 @@
     }).catch(function(){ /* cross-links are an enhancement */ });
   }
   if(isArticle){
-    fetch('assets/data/glossary.json?v=3.1.14').then(function(r){
+    fetch('assets/data/glossary.json?v=3.1.15').then(function(r){
       if(!r.ok) throw Error('glossary');
       return r.json();
     }).then(function(entries){
