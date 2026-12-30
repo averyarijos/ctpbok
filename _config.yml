@@ -27,6 +27,8 @@ defaults:
       topnav: topnav
       search: true
 exclude:
+  - vendor
+  - .bundle
   - tools
   - BUILD-REPORT.md
   - README.md
