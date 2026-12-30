@@ -533,3 +533,5 @@ body.home .home-post>.post-content,body.home .home-post>.post-trust,body.home .h
 @media(max-width:640px){.school-term-list{columns:1}}
 .number-link{font-variant-numeric:tabular-nums;text-decoration:underline dotted var(--accent) .08em;text-underline-offset:.24em}
 .number-link:hover{color:var(--accent-strong);background:var(--accent-soft)}
+.glossary-term-heading{margin-top:1.6em}
+.post-content p.glossary-meta{margin:.15em 0}
