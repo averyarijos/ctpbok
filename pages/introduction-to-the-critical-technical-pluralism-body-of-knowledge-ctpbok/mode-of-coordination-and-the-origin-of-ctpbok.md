@@ -66,7 +66,6 @@ The origin of the CTPBOK also places the reference under its own critical requir
 
 - Avery Rijos, *The Mode of Coordination and the Mode of Production*, working theoretical essay, December 2026.
 - Avery Rijos, *Economic Modes of Coordination*, working theoretical essay, December 2026.
-- Avery Rijos, *The Coordinative Fetters of Capital: Artificial Intelligence and an Endogenous Theory of Socialist Transition*, Essay IV of the Mode of Coordination research program, December 2026, particularly “The historically specific costs of capitalist coordination” and “The costs of coordination within the labor process.”
 - Avery Rijos, *Critical Technical Pluralism Body of Knowledge*, Reference Edition v2.0, introduction, especially §§2, 11 and 13, and Domain 8.
 
 These works establish the author's theoretical context and motivation. They are not independent empirical confirmation of the propositions presented here. The general theory and the effectiveness of methodological coordination remain open to comparative investigation.
