@@ -10,7 +10,7 @@ folder: 12-0-constitutive-reconfiguration-and-meta-methodological-adjudication
 
 [12.0 Constitutive Reconfiguration and Meta-Methodological Adjudication](12-0-constitutive-reconfiguration-and-meta-methodological-adjudication.html) › 12.14 Provisional synthesis: an open methodological architecture
 
-*Status: published in the web edition (December 30, 2026). The Zenodo Version 3.0 deposit remains the authoritative deposited edition; Sections 11–12 await a versioned deposit. Nothing proposed here is author-approved or implemented unless already true in the corpus.*
+*Status: published in the web edition (December 30, 2026). The Zenodo Version 3.0 deposit remains the authoritative deposited edition; Sections 11–13 await a versioned deposit. Nothing proposed here is author-approved or implemented unless already true in the corpus.*
 
 This synthesis is provisional in the strict sense of §8.4: a closure that states its scope, preserves unresolved disagreement, and names the conditions under which it reopens. It does not complete CTP, and it does not certify Section 12. It states what kind of object the CTPBOK now is, what this section has and has not established, and what would have to happen for the architecture to be retained, revised, or superseded on evidence rather than on assertion.
 

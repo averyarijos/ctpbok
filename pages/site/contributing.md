@@ -17,7 +17,7 @@ The CTPBOK is an open body of knowledge. Anyone can propose a correction, clarif
 ## Editing guidelines
 
 - **Markdown articles.** Each article is one Markdown file under `pages/`, with front matter giving `title`, `sidebar: mydoc_sidebar`, `permalink`, and `folder`. Keep the front matter intact when editing.
-- **Wording fidelity.** This site is the Version 3.0 web edition, carrying the same text as the archived Version 3.0 deposit on Zenodo ([doi:10.5281/zenodo.25776736](https://doi.org/10.5281/zenodo.25776736)). Corrections of transcription errors are welcome; changes to the substance of the text should be proposed as changes to the reference itself and will be considered for the next versioned edition.
+- **Wording fidelity.** This site is the CTPBOK web edition. Version 3.0 is the authoritative deposited edition, archived on Zenodo ([doi:10.5281/zenodo.25776736](https://doi.org/10.5281/zenodo.25776736)); the web edition runs ahead of that deposit, with Sections 11–13 awaiting a versioned deposit. Corrections of transcription errors are welcome; changes to the substance of the text should be proposed as changes to the reference itself and will be considered for the next versioned edition.
 - **Images.** Figures live in the `images/` folder in PNG format. New images must be licensed for free use or created by the contributor, with permission stated in the pull request. Every figure needs a caption in the article text.
 - **Linking.** Link relatively within the site (for example `1-1-ontological-orientation.html`) so links keep working wherever the site is published.
 - **Sidebar.** New articles must be added to `_data/sidebars/mydoc_sidebar.yml` in reading order, or they will not appear in the table of contents.

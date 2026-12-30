@@ -10,7 +10,7 @@ folder: 12-0-constitutive-reconfiguration-and-meta-methodological-adjudication
 
 [12.0 Constitutive Reconfiguration and Meta-Methodological Adjudication](12-0-constitutive-reconfiguration-and-meta-methodological-adjudication.html) › 12.13 Reflexive critique of constitutive revisability
 
-*Status: published in the web edition (December 30, 2026). The Zenodo Version 3.0 deposit remains the authoritative deposited edition; Sections 11–12 await a versioned deposit. Nothing proposed here is author-approved or implemented unless already true in the corpus.*
+*Status: published in the web edition (December 30, 2026). The Zenodo Version 3.0 deposit remains the authoritative deposited edition; Sections 11–13 await a versioned deposit. Nothing proposed here is author-approved or implemented unless already true in the corpus.*
 
 Section 12 claims to make CTP criticizable, correctable, reconfigurable, displaceable, and supersedable. This section applies that claim to Section 12 itself. The suspicion to be examined is precise: constitutive revisability may be the most sophisticated self-sealing device in the corpus, because it converts every criticism into evidence of the framework's openness. A section that scrutinizes everything except its own scrutinizing apparatus would fail §8.5 on its own terms. What follows is therefore not a defense with caveats attached. It is an attempt to state the strongest objections to the machinery of [§12.9](12-9-constitutive-revision-and-architectural-transformation.html) and [§12.10](12-10-methodological-validation-and-adversarial-testing.html), and to record which of them the machinery cannot answer from inside.
 

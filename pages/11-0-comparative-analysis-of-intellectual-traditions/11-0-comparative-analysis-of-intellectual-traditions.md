@@ -8,7 +8,7 @@ folder: 11-0-comparative-analysis-of-intellectual-traditions
 
 # 11.0 Comparative Analysis of Intellectual Traditions
 
-*Section 11 was added in CTPBOK v3.1, published in the web edition (December 30, 2026); the Zenodo Version 3.0 deposit remains the authoritative deposited edition, and Sections 11–12 await a versioned deposit. It is an applied, comparative, integrative, and reflexive layer. It adds no ninth domain and changes no foundational commitment of §§1.0–8.0.*
+*Section 11 was published in the web edition (December 30, 2026), which runs ahead of the Zenodo Version 3.0 deposit; Version 3.0 remains the authoritative deposited edition, and Sections 11–13 await a versioned deposit. It is an applied, comparative, integrative, and reflexive layer. It adds no ninth domain and changes no foundational commitment of §§1.0–8.0.*
 
 Critical Technical Pluralism does not invent its operations from nothing. Warrant, boundary determination, causal thinking, design, adjudication, and reflexivity all have long histories inside older intellectual traditions, and the Introduction already says so plainly: the CTPBOK's intended contribution lies in systematic organization, methodological articulation, contextual selection, and operational elaboration, not in a claim that its operations are wholly novel. Section 11 makes that relationship inspectable. It examines the traditions from which CTP draws, the traditions against which it defines itself, and the traditions whose capacities it does not yet possess, and it does so under a rule the rest of the reference also claims for itself: comparable scrutiny for favored and disfavored accounts alike.
 
