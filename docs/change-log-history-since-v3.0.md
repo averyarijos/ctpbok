@@ -160,6 +160,30 @@ is approved, merged, and deposited.
   *(Apparatus: carry the ordering into PDF/EPUB/Obsidian regeneration;
   no body text changed.)*
 
+### Progressive Web App + hero background (December 30, 2026, web interface)
+
+- The site is now an installable, offline-capable PWA on the same
+  GitHub Pages/Jekyll architecture: web app manifest (CTPBOK /
+  Critical Technical Pluralism Body of Knowledge, standalone display,
+  shortcuts), brand-derived icons including maskable and Apple touch
+  icons, a scope-relative service worker (works at ctpbok.org and
+  under `/ctpbok/`), tiered caching (versioned app shell precache;
+  network-first corpus pages; stale-while-revalidate assets and JSON
+  search indexes), an opt-in complete-corpus download with progress
+  and removal, online/offline and update-available indicators with
+  reader-controlled reload, and a quiet Install CTPBOK toolbar control
+  (native prompt where supported, platform instructions elsewhere).
+- New reader pages: `install-ctpbok.html` (install & offline guide,
+  linked from the sidebar Home group and the footer) and
+  `offline.html` (offline fallback, excluded from search).
+- Homepage hero gained a blurred abstract background, art-directed
+  separately for light (warm-paper) and dark (teal-graphite) themes,
+  self-hosted and precached for offline use.
+- Architecture and maintenance documented in `docs/pwa.md`; automated
+  checks in `tools/test_pwa.cjs`. Asset version bumped to `?v=3.1.3`.
+  *(Web interface only: no body text, numbering, or apparatus changed;
+  the two new pages are site apparatus, not corpus content.)*
+
 ## Divergence summary for the next deposit
 
 | Layer | Zenodo v3.0 deposit | Live site | v3.1 branch |

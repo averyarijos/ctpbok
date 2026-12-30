@@ -1,0 +1,43 @@
+---
+layout: null
+permalink: offline-corpus.json
+search: false
+---
+{%- comment -%}
+  Generated at build time from the actual site: every titled page, the
+  JSON indexes search depends on, and every figure. Consumed only by
+  service-worker.js when a reader explicitly downloads the corpus for
+  offline use (see docs/pwa.md). Paths are scope-relative so the same
+  build works at ctpbok.org/ and under the /ctpbok/ GitHub Pages path.
+{%- endcomment -%}
+{
+  "generated": {{ site.time | date_to_xmlschema | jsonify }},
+  "pages": [
+    {%- assign first = true -%}
+    {%- for page in site.pages -%}
+      {%- if page.title and page.search != false -%}
+        {%- unless first %},{% endunless -%}
+        {%- if page.url == "/" %}"index.html"{% else %}{{ page.url | remove_first: "/" | jsonify }}{% endif -%}
+        {%- assign first = false -%}
+      {%- endif -%}
+    {%- endfor %}
+  ],
+  "data": [
+    "search.json",
+    "assets/data/operation-search.json",
+    "assets/data/glossary.json",
+    "assets/data/schools.json",
+    "assets/data/sections.json",
+    "assets/data/traditions.json"
+  ],
+  "images": [
+    {%- assign first = true -%}
+    {%- for figure in site.static_files -%}
+      {%- if figure.path contains "/images/" and figure.extname == ".png" -%}
+        {%- unless first %},{% endunless -%}
+        {{- figure.path | remove_first: "/" | jsonify -}}
+        {%- assign first = false -%}
+      {%- endif -%}
+    {%- endfor %}
+  ]
+}

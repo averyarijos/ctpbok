@@ -549,3 +549,63 @@ body.home .home-post>.post-content,body.home .home-post>.post-trust,body.home .h
 .sidebar-controls button{flex:1;padding:.42rem .5rem;border:1px solid var(--interactive-border);border-radius:8px;background:var(--surface);color:var(--text);font:600 .8rem/1.2 var(--sans,inherit);cursor:pointer}
 .sidebar-controls button:hover{border-color:var(--accent);color:var(--accent-strong)}
 .sidebar-controls button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+/* ---- 13. PWA: install control, status, offline guide, hero art ------ */
+/* Blurred abstract hero background, art-directed per theme (light:
+   warm-paper field; dark: teal-graphite). Self-hosted and precached,
+   so it renders offline in the installed app. The center of each image
+   is intentionally quiet; a canvas wash at the foot blends the hero
+   into the reading surface below. */
+.home-hero{isolation:isolate;overflow:hidden}
+.home-hero::before{content:"";position:absolute;inset:0;z-index:-2;background:url("../images/hero-abstract-blur.jpg") center/cover no-repeat}
+:root[data-theme="dark"] .home-hero::before{background-image:url("../images/hero-abstract-blur-dark.jpg")}
+@media(prefers-color-scheme:dark){:root:not([data-theme]) .home-hero::before{background-image:url("../images/hero-abstract-blur-dark.jpg")}}
+.home-hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(to bottom,transparent 62%,var(--canvas) 100%)}
+.hero-chip{background:color-mix(in srgb,var(--surface) 68%,transparent);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.home-scroll-cue{background:color-mix(in srgb,var(--surface) 55%,transparent);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+
+/* Quiet Install control in the utility toolbar; hidden by pwa.js once
+   installed or when running standalone. */
+#pwa-install{display:inline-flex;align-items:center;gap:.45rem;padding:.42rem .7rem;border:1px solid var(--hairline-soft);background:var(--inset);color:var(--text);font-size:.8125rem;font-weight:600;white-space:nowrap}
+#pwa-install:hover{background:var(--accent-soft);color:var(--accent-strong);border-color:transparent}
+.pwa-install-icon{position:relative;width:.85rem;height:.85rem;flex:none}
+.pwa-install-icon::before{content:"";position:absolute;left:50%;top:0;width:.5rem;height:.5rem;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:translateX(-50%) rotate(45deg)}
+.pwa-install-icon::after{content:"";position:absolute;left:0;right:0;bottom:0;border-bottom:2px solid currentColor}
+@media(max-width:880px){.pwa-install-label{display:none}#pwa-install{padding:.42rem .55rem}}
+.pwa-standalone #pwa-install{display:none!important}
+
+/* Installed-app window: respect device safe areas, no browser chrome
+   to lean on. */
+@media(display-mode:standalone),(display-mode:minimal-ui){
+  .topnav-inner{padding-top:max(.45rem,env(safe-area-inset-top))}
+  body{padding-bottom:env(safe-area-inset-bottom)}
+}
+
+/* Online/offline status pill and update banner: bottom-anchored,
+   dismissible, never modal, never promotional. */
+.pwa-status{position:fixed;left:50%;bottom:max(1rem,env(safe-area-inset-bottom));transform:translateX(-50%);z-index:80;max-width:min(92vw,34rem);padding:.55rem .95rem;border:1px solid var(--border);border-radius:999px;background:var(--overlay);color:var(--text);box-shadow:var(--shadow);font-size:.85rem;text-align:center}
+.pwa-update{position:fixed;right:1rem;bottom:max(1rem,env(safe-area-inset-bottom));z-index:81;display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;max-width:min(92vw,30rem);padding:.8rem 1rem;border:1px solid var(--accent);border-radius:var(--radius-l);background:var(--overlay);color:var(--text);box-shadow:var(--shadow);font-size:.9rem}
+.pwa-update-reload{padding:.45rem .85rem;border:0;border-radius:999px;background:var(--accent);color:var(--on-accent);font-weight:700}
+.pwa-update-reload:hover{background:var(--accent-strong);color:var(--on-accent)}
+.pwa-update-dismiss{padding:.45rem .7rem;border:1px solid var(--border);border-radius:999px;background:transparent;color:var(--muted)}
+
+/* Platform installation instructions dialog. */
+.pwa-dialog{width:min(92vw,30rem);border:1px solid var(--border);border-radius:var(--radius-l);background:var(--overlay);color:var(--text);box-shadow:var(--shadow);padding:1.4rem 1.5rem}
+.pwa-dialog::backdrop{background:var(--scrim)}
+.pwa-dialog h2{margin:0 0 .8rem;font-family:var(--display);font-size:1.25rem;letter-spacing:-.02em}
+.pwa-dialog ol{margin:0;padding-left:1.3rem}
+.pwa-dialog li{margin:.45rem 0}
+.pwa-dialog-actions{display:flex;align-items:center;justify-content:space-between;gap:1rem;margin-top:1.2rem}
+.pwa-dialog-actions button{padding:.5rem 1rem;border:1px solid var(--interactive-border);border-radius:999px;background:var(--surface);color:var(--text);font-weight:600}
+
+/* Install & offline guide controls. */
+.pwa-panel{border:1px solid var(--border);border-radius:var(--radius-l);background:var(--inset);padding:1.1rem 1.25rem;margin:1.3rem 0}
+.pwa-panel p{margin:.35rem 0}
+.pwa-actions{display:flex;flex-wrap:wrap;gap:.6rem;margin:.9rem 0 .4rem}
+.pwa-actions button{padding:.55rem 1rem;border:1px solid var(--interactive-border);border-radius:999px;background:var(--surface);color:var(--text);font-weight:600}
+.pwa-actions button:hover:not(:disabled){background:var(--accent-soft);color:var(--accent-strong)}
+.pwa-actions .pwa-primary{background:var(--accent);border-color:transparent;color:var(--on-accent)}
+.pwa-actions .pwa-primary:hover:not(:disabled){background:var(--accent-strong);color:var(--on-accent)}
+.pwa-progress{width:100%;height:.6rem;accent-color:var(--accent)}
+.pwa-meta{font:400 .8rem/1.6 var(--mono);color:var(--faint)}
+@media print{#pwa-install,.pwa-status,.pwa-update,.pwa-dialog{display:none!important}.home-hero::before,.home-hero::after{display:none}}

@@ -1,0 +1,60 @@
+{
+  "name": "Critical Technical Pluralism Body of Knowledge",
+  "short_name": "CTPBOK",
+  "description": "The Critical Technical Pluralism Body of Knowledge (CTPBOK) — a standardized methodological reference system for thinking and analysis: eight domains, 64 components, 143 operations, and a cross-referenced glossary. Installable and readable offline.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "any",
+  "lang": "en",
+  "dir": "ltr",
+  "categories": ["education", "reference", "productivity"],
+  "theme_color": "#0a5e63",
+  "background_color": "#f3f1ea",
+  "icons": [
+    { "src": "assets/icons/icon-48.png", "sizes": "48x48", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icons/icon-72.png", "sizes": "72x72", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icons/icon-96.png", "sizes": "96x96", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icons/icon-128.png", "sizes": "128x128", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icons/icon-144.png", "sizes": "144x144", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icons/icon-152.png", "sizes": "152x152", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icons/icon-256.png", "sizes": "256x256", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icons/icon-384.png", "sizes": "384x384", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icons/icon-maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "assets/icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    {
+      "name": "Search the CTPBOK",
+      "short_name": "Search",
+      "description": "Search 143 operations, 64 components, and the glossary",
+      "url": "search.html",
+      "icons": [{ "src": "assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "Glossary",
+      "short_name": "Glossary",
+      "description": "Cross-referenced glossary of CTPBOK terms",
+      "url": "appendix-d-cross-referenced-glossary.html",
+      "icons": [{ "src": "assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "Domains",
+      "short_name": "Domains",
+      "description": "Start with 1.0 Foundations and the eight domains",
+      "url": "1-0-foundations.html",
+      "icons": [{ "src": "assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "Install and offline use",
+      "short_name": "Offline",
+      "description": "Install CTPBOK and download the corpus for offline reading",
+      "url": "install-ctpbok.html",
+      "icons": [{ "src": "assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    }
+  ]
+}

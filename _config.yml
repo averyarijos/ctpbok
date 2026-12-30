@@ -50,3 +50,4 @@ exclude:
   - assets/style.css
 
   - docs/design-system.md
+  - docs/pwa.md

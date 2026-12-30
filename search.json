@@ -3,7 +3,6 @@ layout: null
 permalink: search.json
 ---
 [
-{% assign titled = site.pages | where_exp: "p", "p.title" %}{% for page in titled %}
-{"title": {{ page.title | jsonify }}, "url": {{ page.url | remove_first: '/' | jsonify }}, "content": {{ page.content | strip_html | strip_newlines | jsonify }}}{% unless forloop.last %},{% endunless %}
-{% endfor %}
+{% assign first = true %}{% for page in site.pages %}{% if page.title and page.search != false %}{% unless first %},{% endunless %}
+{"title": {{ page.title | jsonify }}, "url": {{ page.url | remove_first: '/' | jsonify }}, "content": {{ page.content | strip_html | strip_newlines | jsonify }}}{% assign first = false %}{% endif %}{% endfor %}
 ]

@@ -10,6 +10,7 @@
     <form class="search-form" action="{{ '/search.html' | relative_url }}" method="get" role="search">
       <span class="search-icon" aria-hidden="true"></span><input type="search" name="q" id="search-input" placeholder="Search the CTPBOK" aria-label="Search the CTPBOK">
     </form>
+    <button id="pwa-install" type="button" data-pwa-install data-tooltip="Install CTPBOK as an app" aria-label="Install CTPBOK as an app"><span class="pwa-install-icon" aria-hidden="true"></span><span class="pwa-install-label">Install CTPBOK</span></button>
     <div class="theme-control">
       <label for="theme-select">Theme</label>
       <select id="theme-select" aria-label="Appearance">

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="CTPBOK">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0a5e63"/>
+      <stop offset="1" stop-color="#07484d"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="95" fill="url(#bg)"/>
+  <polygon fill="#f3f1ea" points="205,110 110,110 82,402 178,402 178,361 124,361 145,151 205,151"/>
+  <g stroke="#57c7cc" stroke-opacity=".75" stroke-width="10">
+    <line x1="338" y1="165" x2="415" y2="266"/>
+    <line x1="415" y1="266" x2="330" y2="356"/>
+    <line x1="338" y1="165" x2="330" y2="356"/>
+  </g>
+  <circle cx="338" cy="165" r="44" fill="none" stroke="#57c7cc" stroke-opacity=".45" stroke-width="7"/>
+  <circle cx="338" cy="165" r="30" fill="#57c7cc"/>
+  <circle cx="415" cy="266" r="34" fill="none" stroke="#f3f1ea" stroke-opacity=".45" stroke-width="6"/>
+  <circle cx="415" cy="266" r="23" fill="#f3f1ea"/>
+  <circle cx="330" cy="356" r="39" fill="none" stroke="#a99be0" stroke-opacity=".45" stroke-width="7"/>
+  <circle cx="330" cy="356" r="27" fill="#a99be0"/>
+</svg>

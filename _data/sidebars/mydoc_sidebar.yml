@@ -12,6 +12,9 @@ entries:
     - title: Connect via MCP
       url: /connect-via-mcp.html
       output: web
+    - title: Install & offline use
+      url: /install-ctpbok.html
+      output: web
     - title: Practitioner pathways
       url: /practitioner-pathways.html
       output: web

@@ -76,6 +76,17 @@ do?" router suggests entry points by situation.
 
 Version 3.0 builds on Version 2.0 and introduces new theoretical, scholarly, practical, visual and computational material for open review. See [publication status](docs/v3-publication-status.md) for review limits. `BUILD-REPORT.md` records verification of the original v2.0 source.
 
+## Install CTPBOK / read offline
+
+This site is a Progressive Web App: it can be installed directly from
+the browser (no app store, no separate download) on Windows, macOS,
+Linux, Android, and iOS, opening in its own window and reading offline.
+Pages you read are stored on your device automatically, and the
+complete corpus — text, search, glossary, and figures — can be
+downloaded for full offline consultation. See the
+[Install & offline guide](https://ctpbok.org/install-ctpbok.html) for
+readers, and `docs/pwa.md` for the architecture.
+
 ## License and reuse
 
 The CTPBOK content is licensed **CC BY 4.0**: you may copy, redistribute,

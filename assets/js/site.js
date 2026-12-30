@@ -595,7 +595,7 @@
       });box.appendChild(ul);
     };
     loadSearchIndex().then(function(result){
-      if(!result.entries.length){box.textContent='Search index unavailable.';return;}
+      if(!result.entries.length){box.textContent=navigator.onLine?'Search index unavailable.':'Search index is not on this device yet. Connect once and search, or download the corpus from the Install & offline guide, and search will work offline.';return;}
       run(result.entries);
       if(result.partial){
         var warning=document.createElement('p');warning.textContent='Some search sources could not be loaded.';box.appendChild(warning);
