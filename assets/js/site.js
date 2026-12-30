@@ -304,7 +304,7 @@
         setOpen(true); return;
       }
       if(loadState==='loading'){
-        scrollRegion.appendChild(noteEl('Searching…'));
+        var loadingNote=noteEl('Searching…'); loadingNote.classList.add('is-loading'); scrollRegion.appendChild(loadingNote);
         status.textContent='Searching…';
         setOpen(true); return;
       }
@@ -550,6 +550,7 @@
       var actions=document.createElement('span');actions.className='figure-actions';
       var button=document.createElement('button');button.type='button';button.textContent='View full size';
       button.setAttribute('aria-label','View full size: '+(img.alt||'figure'));
+      button.setAttribute('data-tooltip','Enlarge this figure');
       button.addEventListener('click',function(){
         var image=dialog.querySelector('img');image.src=img.currentSrc||img.src;image.alt=img.alt;dialog.showModal();
       });
@@ -656,6 +657,7 @@
   if(tools && !isSearch){
     var cite=document.createElement('button');
     cite.type='button'; cite.className='tool-button'; cite.textContent='Copy citation';
+    cite.setAttribute('data-tooltip','Copy a Version 3.0 citation');
     cite.addEventListener('click',function(){
       copyText(citationText(),function(ok){
         if(!ok) return;
@@ -673,6 +675,7 @@
         mark.textContent=saved?'★ Bookmarked':'☆ Bookmark';
         mark.setAttribute('aria-pressed',String(saved));
         mark.setAttribute('aria-label',(saved?'Remove bookmark for ':'Bookmark ')+title);
+        mark.setAttribute('data-tooltip',saved?'Remove bookmark (this browser only)':'Bookmark (this browser only)');
       }
       paintMark();
       mark.addEventListener('click',function(){
@@ -708,6 +711,7 @@
     var button=document.createElement('button');
     button.type='button'; button.className='heading-anchor';
     button.setAttribute('aria-label','Copy link to section: '+label);
+    button.setAttribute('data-tooltip','Copy link to this section');
     var glyph=document.createElement('span');
     glyph.setAttribute('aria-hidden','true'); glyph.textContent='#';
     button.appendChild(glyph);
@@ -1152,7 +1156,7 @@
     });
     if(!search){ addSection('Actions',actionHits); return; }
     var loading=document.createElement('div');
-    loading.className='palette-note'; loading.textContent='Searching…';
+    loading.className='palette-note is-loading'; loading.textContent='Searching…';
     paletteList.appendChild(loading);
     search.load().then(function(result){
       if(seq!==paletteSeq || !paletteOpen) return;
