@@ -14,11 +14,11 @@ Its designation reflects three mutually constraining methodological commitments.
 
 **Critical** refers to the systematic interrogation of assumptions, categories, explanations, objectives, institutional arrangements, power relations, evaluative criteria, and methodological commitments. No proposition or configuration is exempt from examination merely because it is established, conventional, authoritative, or preferred.
 
-Technical refers to investigating functions, mechanisms, processes, dependencies, material conditions, capacities, constraints, and means of realization. Technical inquiry asks how phenomena operate, how outcomes are produced, and how alternative conditions might be materially realized.
+**Technical** refers to investigating functions, mechanisms, processes, dependencies, material conditions, capacities, constraints, and means of realization. Technical inquiry asks how phenomena operate, how outcomes are produced, and how alternative conditions might be materially realized.
 
 The technical dimension is not restricted to technology or engineering. It also encompasses the operational organization of physical, social, institutional, informational, and intellectual processes.
 
-Pluralism refers to recognizing that phenomena may require multiple analytical perspectives. It also recognizes that functions, objectives, and social arrangements may admit heterogeneous forms of realization.
+**Pluralism** refers to recognizing that phenomena may require multiple analytical perspectives. It also recognizes that functions, objectives, and social arrangements may admit heterogeneous forms of realization.
 
 Pluralism does not, however, imply that all explanations are equally valid or that all alternatives are equally desirable. Competing propositions remain subject to empirical, logical, causal, contextual, and normative evaluation.
 
