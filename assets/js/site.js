@@ -137,7 +137,7 @@
       var all=results.filter(function(r){return r.status==='fulfilled' && Array.isArray(r.value);}).flatMap(function(r){return r.value;})
         .filter(function(p){return p && typeof p.title==='string' && typeof p.url==='string' && safeUrl(p.url);});
       var partial=results.some(function(r){return r.status==='rejected' || !Array.isArray(r.value);});
-      return {entries:all,partial:partial};
+      return prepareSearchAsync(all).then(function(){return {entries:all,partial:partial};});
     });
     return indexPromise;
   }
@@ -177,19 +177,49 @@
   function searchId(p){
     return String(p.id||((p.title||'').match(/^\s*§?\s*(\d+(?:\.\d+){1,3})(?![\d.])/)||[])[1]||'');
   }
-  function prepareSearch(index){
-    var cached=searchCache.get(index); if(cached) return cached;
-    var vocabulary=new Set();
-    var rows=index.filter(function(p){return p && typeof p.title==='string' && typeof p.url==='string';}).map(function(p){
-      var title=normalizeSearch(p.title), titleWords=searchWords(p.title);
+  function createSearchPreparation(index){
+    var vocabulary=new Set(),rows=[],pos=0;
+    function next(){
+      var p=index[pos++];
+      if(!p || typeof p.title!=='string' || typeof p.url!=='string')return;
+      var title=normalizeSearch(p.title),titleWords=searchWords(p.title);
       var aliases=(Array.isArray(p.aliases)?p.aliases:[]).filter(function(x){return typeof x==='string';});
-      var aliasWords=searchWords(aliases.join(' '));
+      var aliasWords=searchWords(aliases.join(' ')),id=searchId(p);
       titleWords.concat(aliasWords).forEach(function(w){vocabulary.add(w);});
-      return {p:p,title:title,titleTokens:titleWords,titleWords:new Set(titleWords),aliasWords:new Set(aliasWords),
-        aliases:aliases.map(normalizeSearch),body:' '+searchWords(p.content).join(' ')+' ',id:searchId(p)};
+      rows.push({p:p,title:title,titleTokens:titleWords,titleWords:new Set(titleWords),aliasWords:new Set(aliasWords),
+        plainTitle:id?normalizeSearch(p.title.replace(/^\s*§?\s*\d+(?:\.\d+){1,3}\s*/,'')):title,
+        aliases:aliases.map(normalizeSearch),body:' '+searchWords(p.content).join(' ')+' ',id:id});
+    }
+    return {
+      done:function(){return pos>=index.length;},
+      next:next,
+      finish:function(){
+        var cached={rows:rows,vocabulary:Array.from(vocabulary),vocabularySet:vocabulary};
+        searchCache.set(index,cached);return cached;
+      }
+    };
+  }
+  function prepareSearch(index){
+    var cached=searchCache.get(index);if(cached)return cached;
+    var preparation=createSearchPreparation(index);
+    while(!preparation.done())preparation.next();
+    return preparation.finish();
+  }
+  // Yield between cold-index batches so the existing loading state paints
+  // and user input/navigation remains responsive. Once prepared, all shared
+  // search surfaces reuse the same normalized records.
+  function prepareSearchAsync(index){
+    if(searchCache.has(index))return Promise.resolve();
+    var prep=createSearchPreparation(index);
+    return new Promise(function(resolve){
+      function batch(){
+        var deadline=Date.now()+8;
+        do{if(!prep.done())prep.next();}while(!prep.done()&&Date.now()<deadline);
+        if(prep.done()){prep.finish();resolve();}
+        else setTimeout(batch,0);
+      }
+      setTimeout(batch,0);
     });
-    cached={rows:rows,vocabulary:Array.from(vocabulary),vocabularySet:vocabulary};
-    searchCache.set(index,cached); return cached;
   }
   // One substitution, insertion, deletion or adjacent transposition.
   function oneEdit(a,b){
@@ -226,8 +256,7 @@
         else if(row.id.indexOf(identifier+'.')===0) score=W.id/10;
         else return;
       }else{
-        var plainTitle=row.id?normalizeSearch(p.title.replace(/^\s*§?\s*\d+(?:\.\d+){1,3}\s*/,'')):row.title;
-        var exact=row.title===normalized || plainTitle===normalized || row.aliases.indexOf(normalized)!==-1;
+        var exact=row.title===normalized || row.plainTitle===normalized || row.aliases.indexOf(normalized)!==-1;
         if(exact)score+=W.exactTitle;
         if(row.title.indexOf(normalized)!==-1)score+=W.titlePhrase;
         if(row.title.indexOf(normalized)===0)score+=W.titlePrefix;
