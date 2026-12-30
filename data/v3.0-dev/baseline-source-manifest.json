@@ -1,0 +1,957 @@
+[
+  {
+    "path": ".github/workflows/pages.yml",
+    "sha": "94110ee57d8561f12ea4d4378549b835bfcfedcb",
+    "size": 1037
+  },
+  {
+    "path": "BUILD-REPORT.md",
+    "sha": "2b49e581c9a4b42e550c00643a9b326c90785666",
+    "size": 7777
+  },
+  {
+    "path": "CITATION.cff",
+    "sha": "9159bc44b058de9dd680813c9f33cff0843e8a8f",
+    "size": 390
+  },
+  {
+    "path": "LICENSE",
+    "sha": "daba2aaae00720aea4ab1998f7facea4c574cc81",
+    "size": 1297
+  },
+  {
+    "path": "README.md",
+    "sha": "1a74471d6573f1fd8e133121c04cddec8503fbbb",
+    "size": 3303
+  },
+  {
+    "path": "_config.yml",
+    "sha": "7b4923c56f7fb9b8388641ce12193dd3773ff961",
+    "size": 1317
+  },
+  {
+    "path": "_data/sidebars/mydoc_sidebar.yml",
+    "sha": "363b217838451c3868d235561a1a7f006a63bfa3",
+    "size": 21745
+  },
+  {
+    "path": "_data/topnav.yml",
+    "sha": "ca42b6fe80fd43a92f7c7164f9dd9c4edc1bb662",
+    "size": 615
+  },
+  {
+    "path": "_includes/footer.html",
+    "sha": "cfd6a2726c242b07b58c48898fca88d47f69bea2",
+    "size": 441
+  },
+  {
+    "path": "_includes/sidebar.html",
+    "sha": "8e96d24441e130985e57a6c01671eeb6e271ba57",
+    "size": 572
+  },
+  {
+    "path": "_includes/topnav.html",
+    "sha": "588f30676476c98486d5813eb4b6b81ff2d9c942",
+    "size": 570
+  },
+  {
+    "path": "_layouts/default.html",
+    "sha": "4d8caaa5e982a2130480e60a063601c23bbe3aa8",
+    "size": 597
+  },
+  {
+    "path": "_layouts/page.html",
+    "sha": "685724d9bff35bed1e49f56a9c7a5b7abcf42e73",
+    "size": 311
+  },
+  {
+    "path": "assets/css/style.css",
+    "sha": "fc7c98e6bb0b9b0fd187ce096ce791f214245ae2",
+    "size": 3172
+  },
+  {
+    "path": "assets/js/site.js",
+    "sha": "2e445462bc3a72cd2244155b586ad6dda8278b30",
+    "size": 1534
+  },
+  {
+    "path": "data/v1.4.1/CTPBOK-Schema-v1.4.1.json",
+    "sha": "73c8d08c7404e007b444d204eb542e827484d727",
+    "size": 19622
+  },
+  {
+    "path": "data/v1.4.1/CTPBOK-v1.4.1-README.md",
+    "sha": "f882454fa30a9ba3ea100dffbe489954d7b4c2c0",
+    "size": 2016
+  },
+  {
+    "path": "index.md",
+    "sha": "27257e958196f67ee85318cf4af318a3acaed23b",
+    "size": 4397
+  },
+  {
+    "path": "pages/1-0-foundations/1-0-foundations.md",
+    "sha": "061401d82095a1149714f6f9527d0336b74b8240",
+    "size": 5858
+  },
+  {
+    "path": "pages/1-0-foundations/1-1-ontological-orientation.md",
+    "sha": "b87525be89951b5abfded37ce5324b8a989f01a7",
+    "size": 23722
+  },
+  {
+    "path": "pages/1-0-foundations/1-2-epistemic-fallibilism-and-realism.md",
+    "sha": "184109411df3178197613334e4471ad2254b8315",
+    "size": 21481
+  },
+  {
+    "path": "pages/1-0-foundations/1-3-material-grounding.md",
+    "sha": "75ccd4d0313c519e1d32e90f3aa4de1312d2b9be",
+    "size": 23219
+  },
+  {
+    "path": "pages/1-0-foundations/1-4-pluralism-and-non-monism.md",
+    "sha": "5c76ddd6d4371e5c90b9a8a3a3ec4db2cd414800",
+    "size": 22449
+  },
+  {
+    "path": "pages/1-0-foundations/1-5-normative-transparency.md",
+    "sha": "2865955accca887c41aed57539c17f6417cc2547",
+    "size": 21481
+  },
+  {
+    "path": "pages/1-0-foundations/1-6-technical-rationality-and-intellectual-autonomy.md",
+    "sha": "f43f7d63e096797c8c3eb3522525dc2794d6779a",
+    "size": 21699
+  },
+  {
+    "path": "pages/1-0-foundations/1-7-epistemic-warrant.md",
+    "sha": "29bbda12ad6816f2cccdd476b0002f20bac251a7",
+    "size": 31856
+  },
+  {
+    "path": "pages/1-0-foundations/1-8-the-knowing-subject.md",
+    "sha": "fbf132497b404f7812a4c02db924bf01634b92bc",
+    "size": 32148
+  },
+  {
+    "path": "pages/1-0-foundations/1-x-integrative-exposition.md",
+    "sha": "50d0e00e2b0e127f648951e77099dec344cd9edd",
+    "size": 6504
+  },
+  {
+    "path": "pages/10-0-tools-and-techniques-for-thinking-and-analysis/10-0-tools-and-techniques-for-thinking-and-analysis.md",
+    "sha": "d9598a6d4e921273ba1b8bbf761434667b9367ab",
+    "size": 4634
+  },
+  {
+    "path": "pages/10-0-tools-and-techniques-for-thinking-and-analysis/10-1-foundations.md",
+    "sha": "98d2676a9d66b4b34c4d0eb50269298b50956c3b",
+    "size": 18633
+  },
+  {
+    "path": "pages/10-0-tools-and-techniques-for-thinking-and-analysis/10-10-reusable-tools-and-working-forms.md",
+    "sha": "f6f8cc265beefe18bac8df6e96f6382d9860c950",
+    "size": 54966
+  },
+  {
+    "path": "pages/10-0-tools-and-techniques-for-thinking-and-analysis/10-11-worked-sequence-from-a-record-to-a-decision.md",
+    "sha": "fb26c19b4a8f8c34218a5dab36400bf74188adc6",
+    "size": 13742
+  },
+  {
+    "path": "pages/10-0-tools-and-techniques-for-thinking-and-analysis/10-2-constitution-of-inquiry.md",
+    "sha": "43bfcddb5fba01450dd6854befffaa20952f9b79",
+    "size": 17588
+  },
+  {
+    "path": "pages/10-0-tools-and-techniques-for-thinking-and-analysis/10-3-analysis-of-actuality.md",
+    "sha": "d20950d10a47d610289f3340ebf8096fa17db06e",
+    "size": 22152
+  },
+  {
+    "path": "pages/10-0-tools-and-techniques-for-thinking-and-analysis/10-4-critical-interrogation.md",
+    "sha": "611cdb72e6d50e6b9bca5831a786f01ad515cfc5",
+    "size": 18014
+  },
+  {
+    "path": "pages/10-0-tools-and-techniques-for-thinking-and-analysis/10-5-analysis-of-possibility.md",
+    "sha": "7abbb67a4cc108b3da56f5e782d2966811f3e2f3",
+    "size": 15898
+  },
+  {
+    "path": "pages/10-0-tools-and-techniques-for-thinking-and-analysis/10-6-evaluation-and-intellectual-judgment.md",
+    "sha": "7b60b226f477b4865ececc5d28cd4b510967c908",
+    "size": 22786
+  },
+  {
+    "path": "pages/10-0-tools-and-techniques-for-thinking-and-analysis/10-7-practical-and-transformative-thinking.md",
+    "sha": "fddcabfed36b7b51a172d020f6e1f9a9da44159b",
+    "size": 12849
+  },
+  {
+    "path": "pages/10-0-tools-and-techniques-for-thinking-and-analysis/10-8-meta-methodological-integration.md",
+    "sha": "43f77734a9d249c8374eee9a8268b30f116deaf4",
+    "size": 22436
+  },
+  {
+    "path": "pages/10-0-tools-and-techniques-for-thinking-and-analysis/10-9-applied-synthesis-and-use-of-the-reference-architecture.md",
+    "sha": "688a09cc12bbc3db819844c68d31609046ec375b",
+    "size": 14228
+  },
+  {
+    "path": "pages/2-0-constitution-of-inquiry/2-0-constitution-of-inquiry.md",
+    "sha": "cdce9bc25fed3877fc55dac5c52ca2010a999fae",
+    "size": 4849
+  },
+  {
+    "path": "pages/2-0-constitution-of-inquiry/2-1-problematization.md",
+    "sha": "38f34e1c1a0e74b51c9e0ce990193618a5155808",
+    "size": 22977
+  },
+  {
+    "path": "pages/2-0-constitution-of-inquiry/2-2-conceptual-analysis.md",
+    "sha": "91411bbda1c34d809d0ce3c2b2f69a0f2a464e81",
+    "size": 22451
+  },
+  {
+    "path": "pages/2-0-constitution-of-inquiry/2-3-boundary-determination.md",
+    "sha": "2bdc7b1fb0f0e0790fb1d5dd4b8ec699eacb72e2",
+    "size": 23388
+  },
+  {
+    "path": "pages/2-0-constitution-of-inquiry/2-4-abstraction-and-analytical-levels.md",
+    "sha": "96ad06c80bc76379c46b134f7b85bb6f065045de",
+    "size": 23787
+  },
+  {
+    "path": "pages/2-0-constitution-of-inquiry/2-5-standpoint-and-interpretive-inquiry.md",
+    "sha": "afafc012c34f18cbf7ece7272323fb5336c560aa",
+    "size": 23772
+  },
+  {
+    "path": "pages/2-0-constitution-of-inquiry/2-6-question-classification-and-analytical-purpose.md",
+    "sha": "3b39b4eaf17b40daf5b8e550ed0c4e2e14f42113",
+    "size": 23943
+  },
+  {
+    "path": "pages/2-0-constitution-of-inquiry/2-7-construction-and-transfer-of-abstractions.md",
+    "sha": "62c4b081d4c7c4d7310c811fde6d1fe2da93d1e1",
+    "size": 32067
+  },
+  {
+    "path": "pages/2-0-constitution-of-inquiry/2-8-representation-and-modeling.md",
+    "sha": "4f48daa4c4e3735b91afa62885126deb1d16fc4c",
+    "size": 31926
+  },
+  {
+    "path": "pages/2-0-constitution-of-inquiry/2-x-integrative-exposition.md",
+    "sha": "3c2c0f3f944918d65b4fc7553235e5f020f32f95",
+    "size": 6168
+  },
+  {
+    "path": "pages/3-0-analysis-of-actuality/3-0-analysis-of-actuality.md",
+    "sha": "f57347c3e0209d356deb705a8347d4eee3c40809",
+    "size": 6299
+  },
+  {
+    "path": "pages/3-0-analysis-of-actuality/3-1-structural-thinking.md",
+    "sha": "1807a05d4e977d603fb1bfd88b402c08eaecb7d4",
+    "size": 23259
+  },
+  {
+    "path": "pages/3-0-analysis-of-actuality/3-10-meaning-experience-and-aesthetic-judgment.md",
+    "sha": "c19271352c73e64186bdc4a931c67f2ad270e225",
+    "size": 31998
+  },
+  {
+    "path": "pages/3-0-analysis-of-actuality/3-2-functional-thinking.md",
+    "sha": "e60779721299eb56db664ba7d52040d6f23a19c5",
+    "size": 23046
+  },
+  {
+    "path": "pages/3-0-analysis-of-actuality/3-3-technical-and-mechanism-oriented-thinking.md",
+    "sha": "bbffcfab0d3060a379e10d00a562829a9be31b9d",
+    "size": 22473
+  },
+  {
+    "path": "pages/3-0-analysis-of-actuality/3-4-material-thinking.md",
+    "sha": "4034fe3db311163fb7f1d528324fd441f809cecf",
+    "size": 21462
+  },
+  {
+    "path": "pages/3-0-analysis-of-actuality/3-5-relational-and-systemic-thinking.md",
+    "sha": "d7cad3f31eeb8c9d39b4711f1de2842d150964d3",
+    "size": 24050
+  },
+  {
+    "path": "pages/3-0-analysis-of-actuality/3-6-causal-thinking.md",
+    "sha": "6093ca8636c70be60a26485fdc0ffa9d29b6b909",
+    "size": 21858
+  },
+  {
+    "path": "pages/3-0-analysis-of-actuality/3-7-processual-and-temporal-thinking.md",
+    "sha": "b93a36918e866483eb123a20256387a6ae007503",
+    "size": 22562
+  },
+  {
+    "path": "pages/3-0-analysis-of-actuality/3-8-historical-and-contextual-thinking.md",
+    "sha": "e2f8ee54555d7b4c79d2e4a0bbfbc296671741bf",
+    "size": 22830
+  },
+  {
+    "path": "pages/3-0-analysis-of-actuality/3-9-agent-institutional-and-interpretive-thinking.md",
+    "sha": "36a66ee8d47af96cc50776158c125f6539134f56",
+    "size": 22990
+  },
+  {
+    "path": "pages/3-0-analysis-of-actuality/3-x-integrative-exposition.md",
+    "sha": "4ed745828c41412ca087546237ceb29e517d35aa",
+    "size": 11217
+  },
+  {
+    "path": "pages/4-0-critical-interrogation/4-0-critical-interrogation.md",
+    "sha": "e0380563ec61f822843f4f282d8215e21f27efb2",
+    "size": 4490
+  },
+  {
+    "path": "pages/4-0-critical-interrogation/4-1-assumption-analysis.md",
+    "sha": "d49b2f2c4b4465fa6388d637e4f4fdc70ffa5ea9",
+    "size": 23284
+  },
+  {
+    "path": "pages/4-0-critical-interrogation/4-2-constitutive-and-parametric-critique.md",
+    "sha": "3f4bb2c8e69ead134a8c5f2cf6cb8aec71ab6c9c",
+    "size": 24658
+  },
+  {
+    "path": "pages/4-0-critical-interrogation/4-3-contradiction-constraint-and-failure-analysis.md",
+    "sha": "5aea2a50d4689eae7cc025077eaa4376e0c3e221",
+    "size": 24765
+  },
+  {
+    "path": "pages/4-0-critical-interrogation/4-4-power-and-dependency-critique.md",
+    "sha": "dee03e201ceae702556fd89a2e9d2a98f1fbd518",
+    "size": 24331
+  },
+  {
+    "path": "pages/4-0-critical-interrogation/4-5-ideological-and-normative-critique.md",
+    "sha": "8b402634b07f09cfd9f38f5b0094ce4d0081d751",
+    "size": 24151
+  },
+  {
+    "path": "pages/4-0-critical-interrogation/4-6-epistemological-critique-and-adversarial-testing.md",
+    "sha": "59ffd7c7511c2a777727e11f4900e243fa1d7345",
+    "size": 23525
+  },
+  {
+    "path": "pages/4-0-critical-interrogation/4-7-formation-and-revision-of-objectives.md",
+    "sha": "921970f0646efde5edc4d68956f6080da7d1fe5e",
+    "size": 33468
+  },
+  {
+    "path": "pages/4-0-critical-interrogation/4-x-integrative-exposition.md",
+    "sha": "cf415678f9fd05d70e378a4e62c5d0f0f2c4300f",
+    "size": 6373
+  },
+  {
+    "path": "pages/5-0-analysis-of-possibility/5-0-analysis-of-possibility.md",
+    "sha": "5f9db21571e48eb8851296d7da7a67365c1c6cf8",
+    "size": 6416
+  },
+  {
+    "path": "pages/5-0-analysis-of-possibility/5-1-possibilistic-thinking.md",
+    "sha": "3c2f917d67d6f975d2411c3d15cbb568a78d0aec",
+    "size": 23393
+  },
+  {
+    "path": "pages/5-0-analysis-of-possibility/5-2-counterfactual-thinking.md",
+    "sha": "ea5dcbcbdcafec41abc17d982a56a68e215c26ba",
+    "size": 23013
+  },
+  {
+    "path": "pages/5-0-analysis-of-possibility/5-3-parametric-and-configurational-thinking.md",
+    "sha": "3fe084027ef01cf20a8174d7bccd3975f7e92c4f",
+    "size": 23632
+  },
+  {
+    "path": "pages/5-0-analysis-of-possibility/5-4-functional-equivalence-and-substitution.md",
+    "sha": "7345585cd9d1754b7da2c323d0f2be9bd0b4c788",
+    "size": 23985
+  },
+  {
+    "path": "pages/5-0-analysis-of-possibility/5-5-architectural-and-design-thinking.md",
+    "sha": "351e22bf223b574ba8efe94f4c3b0db5af26b354",
+    "size": 23644
+  },
+  {
+    "path": "pages/5-0-analysis-of-possibility/5-6-modal-differentiation-and-possibility-frontier.md",
+    "sha": "4a016f7dc3fff419e7d5afca5b4f5e7efbca8344",
+    "size": 25005
+  },
+  {
+    "path": "pages/5-0-analysis-of-possibility/5-7-discovery-and-intellectual-creativity.md",
+    "sha": "06fcf797bc256ef8ac21336105014deff8d835b4",
+    "size": 32037
+  },
+  {
+    "path": "pages/5-0-analysis-of-possibility/5-x-integrative-exposition.md",
+    "sha": "221d4c5c8c2c902703ad8dbcbd0405256e6de7ad",
+    "size": 6986
+  },
+  {
+    "path": "pages/6-0-evaluation-and-intellectual-judgment/6-0-evaluation-and-intellectual-judgment.md",
+    "sha": "d503874a85b7de2ec5d70cee6e66739ef0525b18",
+    "size": 5300
+  },
+  {
+    "path": "pages/6-0-evaluation-and-intellectual-judgment/6-1-evidential-and-epistemic-judgment.md",
+    "sha": "19c78a371ba9b580b0e8d08b4fe03cb366780af1",
+    "size": 21654
+  },
+  {
+    "path": "pages/6-0-evaluation-and-intellectual-judgment/6-10-meta-ethics-of-evaluation.md",
+    "sha": "5971bdb669794d06a621f993e603d5f02c91798c",
+    "size": 32017
+  },
+  {
+    "path": "pages/6-0-evaluation-and-intellectual-judgment/6-2-comparative-and-contextual-judgment.md",
+    "sha": "702a45035460a50cba3499685e4bb6b8381dc607",
+    "size": 22829
+  },
+  {
+    "path": "pages/6-0-evaluation-and-intellectual-judgment/6-3-normative-reasoning-and-objective-constitution.md",
+    "sha": "dcba046b86209a2ec0244b6ad783e4a67c5660d9",
+    "size": 22430
+  },
+  {
+    "path": "pages/6-0-evaluation-and-intellectual-judgment/6-4-objective-plurality-and-multi-agent-judgment.md",
+    "sha": "1438d0046b9a57b4d7a6eecafefcd0450b580ec1",
+    "size": 21695
+  },
+  {
+    "path": "pages/6-0-evaluation-and-intellectual-judgment/6-5-feasibility-viability-and-robustness-reasoning.md",
+    "sha": "ba7efbc95de67b3d412f4d2473928d5808c1e7f0",
+    "size": 23416
+  },
+  {
+    "path": "pages/6-0-evaluation-and-intellectual-judgment/6-6-trade-off-and-opportunity-reasoning.md",
+    "sha": "1599510815b8130aa39a7168306b6d53d33d6c67",
+    "size": 21080
+  },
+  {
+    "path": "pages/6-0-evaluation-and-intellectual-judgment/6-7-distributional-and-consequence-analysis.md",
+    "sha": "58acb648317269011d6012c56899229832a2277b",
+    "size": 26348
+  },
+  {
+    "path": "pages/6-0-evaluation-and-intellectual-judgment/6-8-epistemic-adjudication.md",
+    "sha": "9bbc1c38f4eb2c8e2cb377cc070207b01f45c01d",
+    "size": 36303
+  },
+  {
+    "path": "pages/6-0-evaluation-and-intellectual-judgment/6-9-uncertainty-ignorance-and-adaptive-judgment.md",
+    "sha": "779af34c71d4a01d6366a0a39d566490024fc6af",
+    "size": 33681
+  },
+  {
+    "path": "pages/6-0-evaluation-and-intellectual-judgment/6-x-integrative-exposition.md",
+    "sha": "91d4e4a84491abadb1ee91b6a091f8dc224e5e38",
+    "size": 6926
+  },
+  {
+    "path": "pages/7-0-practical-and-transformative-thinking/7-0-practical-and-transformative-thinking.md",
+    "sha": "9d2c3cbfc2a22abce5cdcdc8e51f73956642c533",
+    "size": 4969
+  },
+  {
+    "path": "pages/7-0-practical-and-transformative-thinking/7-1-practical-judgment-and-intervention.md",
+    "sha": "83a7a7e539c1b3b681538d6c3ba0716d28f1a3c3",
+    "size": 23977
+  },
+  {
+    "path": "pages/7-0-practical-and-transformative-thinking/7-2-capability-and-enabling-condition-analysis.md",
+    "sha": "51505255ff5469b337c8d0bf1073d7316d7ce4d5",
+    "size": 24323
+  },
+  {
+    "path": "pages/7-0-practical-and-transformative-thinking/7-3-strategic-and-transition-thinking.md",
+    "sha": "e7d25adaed45f219b00529c53bb7d139b00f8e38",
+    "size": 23924
+  },
+  {
+    "path": "pages/7-0-practical-and-transformative-thinking/7-4-experimental-adaptive-and-reproductive-thinking.md",
+    "sha": "9fe56d4ada051fd43ae66530d701949d35161ce7",
+    "size": 24055
+  },
+  {
+    "path": "pages/7-0-practical-and-transformative-thinking/7-5-experimental-design-and-iterative-learning.md",
+    "sha": "e07cf71244b10eeea4f4278479f4992d4be096bf",
+    "size": 32829
+  },
+  {
+    "path": "pages/7-0-practical-and-transformative-thinking/7-x-integrative-exposition.md",
+    "sha": "227de7cdd6146fef425a9900710fe518885c5a2e",
+    "size": 5585
+  },
+  {
+    "path": "pages/8-0-meta-methodological-integration/8-0-meta-methodological-integration.md",
+    "sha": "1a4f0f2fed68429c7bf6d2f96c7be60de3e10cac",
+    "size": 6377
+  },
+  {
+    "path": "pages/8-0-meta-methodological-integration/8-1-selection-of-intellectual-operations.md",
+    "sha": "9972e2ed950482008fc4505f41c67c3b496f4026",
+    "size": 24310
+  },
+  {
+    "path": "pages/8-0-meta-methodological-integration/8-2-integration-across-levels-and-perspectives.md",
+    "sha": "4c03aaf2b67a8a2fea4b0e7cfecf74ed152be872",
+    "size": 24644
+  },
+  {
+    "path": "pages/8-0-meta-methodological-integration/8-3-resolution-of-methodological-conflict.md",
+    "sha": "649fe26eaf6b1a5f639f9131c39e1bd6f6e5ec6a",
+    "size": 22756
+  },
+  {
+    "path": "pages/8-0-meta-methodological-integration/8-4-synthesis-and-provisional-closure.md",
+    "sha": "72c6e94eea8fcd85f0db8a3b0769747666783742",
+    "size": 22986
+  },
+  {
+    "path": "pages/8-0-meta-methodological-integration/8-5-reflexivity-and-meta-methodological-revision.md",
+    "sha": "cf88ff03784b9ca64fd1e1751ca6845b753132cc",
+    "size": 23078
+  },
+  {
+    "path": "pages/8-0-meta-methodological-integration/8-6-intersubjective-and-collective-inquiry.md",
+    "sha": "d280c4b22624c515e09beb7b524859c3ef7d1404",
+    "size": 33084
+  },
+  {
+    "path": "pages/8-0-meta-methodological-integration/8-7-methodological-interoperability.md",
+    "sha": "0d74523f4898d287c9ab7620155df99ee04fa948",
+    "size": 32444
+  },
+  {
+    "path": "pages/8-0-meta-methodological-integration/8-8-methodological-economy-and-closure.md",
+    "sha": "d291c0fc400b112f723de4d257ccfc28d630b461",
+    "size": 32410
+  },
+  {
+    "path": "pages/8-0-meta-methodological-integration/8-9-methodological-validation.md",
+    "sha": "e3da311292c1a838c25980740bdecccfd9d27686",
+    "size": 33559
+  },
+  {
+    "path": "pages/8-0-meta-methodological-integration/8-x-integrative-exposition.md",
+    "sha": "29b4629930f83e48fc4dc0843baec876aea5ffde",
+    "size": 10829
+  },
+  {
+    "path": "pages/9-0-applied-synthesis-and-use-of-the-reference-architecture/9-0-applied-synthesis-and-use-of-the-reference-architecture.md",
+    "sha": "19f8e5dff3ffe330d0cdccc4364bff3251435cf9",
+    "size": 4942
+  },
+  {
+    "path": "pages/9-0-applied-synthesis-and-use-of-the-reference-architecture/9-1-worked-inquiry-housing-provision.md",
+    "sha": "dd7d91f1bffab4773d54e58c60b5623d98f836ea",
+    "size": 8661
+  },
+  {
+    "path": "pages/9-0-applied-synthesis-and-use-of-the-reference-architecture/9-10-worked-adjudication-what-did-the-cooperative-improve.md",
+    "sha": "ddaf087b8672352b1c13e0128fec0c9719b657cf",
+    "size": 5568
+  },
+  {
+    "path": "pages/9-0-applied-synthesis-and-use-of-the-reference-architecture/9-11-a-comparative-test-of-the-framework.md",
+    "sha": "b3bdf7ddafce5c6ba9f194dc3b294021d5e20d80",
+    "size": 6880
+  },
+  {
+    "path": "pages/9-0-applied-synthesis-and-use-of-the-reference-architecture/9-2-navigating-the-domains-during-inquiry.md",
+    "sha": "2bf316f196d4562915f42da010800c63eca758b7",
+    "size": 6278
+  },
+  {
+    "path": "pages/9-0-applied-synthesis-and-use-of-the-reference-architecture/9-3-intellectual-outcomes-rather-than-formal-deliverables.md",
+    "sha": "fe1b0b42029ddfa59f097cbdf3937d1c3fc7a7dd",
+    "size": 5393
+  },
+  {
+    "path": "pages/9-0-applied-synthesis-and-use-of-the-reference-architecture/9-4-development-and-revision-of-the-body-of-knowledge.md",
+    "sha": "ec936954a256449e0c4c757db2f5ab7596d1744c",
+    "size": 5513
+  },
+  {
+    "path": "pages/9-0-applied-synthesis-and-use-of-the-reference-architecture/9-5-worked-decision-who-should-control-the-work-schedule.md",
+    "sha": "71cd99337a7e9087f6e501fedee232b0795c4976",
+    "size": 6390
+  },
+  {
+    "path": "pages/9-0-applied-synthesis-and-use-of-the-reference-architecture/9-6-selecting-a-method-when-inquiry-stalls.md",
+    "sha": "529611742bdd81839019ffdd2127d447d468b93b",
+    "size": 6070
+  },
+  {
+    "path": "pages/9-0-applied-synthesis-and-use-of-the-reference-architecture/9-7-a-reusable-form-of-argument.md",
+    "sha": "9eaed1fd11f000a344fd0b052bcf06bda23d54ba",
+    "size": 6073
+  },
+  {
+    "path": "pages/9-0-applied-synthesis-and-use-of-the-reference-architecture/9-8-assessing-the-quality-of-an-inquiry.md",
+    "sha": "a4407e7dc7ce37356d1d7ccb424e32b1eef10d21",
+    "size": 6050
+  },
+  {
+    "path": "pages/9-0-applied-synthesis-and-use-of-the-reference-architecture/9-9-developing-and-testing-ctp.md",
+    "sha": "8d2ab38594ef468a7fb436cafceb9532d3c14c39",
+    "size": 5613
+  },
+  {
+    "path": "pages/appendix-a-reference-index-for-the-fifteen-extensions/appendix-a-reference-index-for-the-fifteen-extensions.md",
+    "sha": "7dc4d0dd4a434ceacba9aa7637efd6709c601047",
+    "size": 3188
+  },
+  {
+    "path": "pages/appendix-b-index-of-components/appendix-b-index-of-components.md",
+    "sha": "60452c3959582d8be1a56bb1ea180b040fc9d587",
+    "size": 3732
+  },
+  {
+    "path": "pages/appendix-b-index-of-components/component-index-continued-2.md",
+    "sha": "b810ec6cb874732ab0b656287c638be66a21e4cf",
+    "size": 4745
+  },
+  {
+    "path": "pages/appendix-b-index-of-components/component-index-continued-3.md",
+    "sha": "31d0f5b6367685515a7f0600816b037a03dbe741",
+    "size": 4092
+  },
+  {
+    "path": "pages/appendix-b-index-of-components/component-index-continued.md",
+    "sha": "d25ce498c2a5514758dfe0a09af0544cb431050d",
+    "size": 4312
+  },
+  {
+    "path": "pages/appendix-c-document-history-and-editorial-notes/appendix-c-document-history-and-editorial-notes.md",
+    "sha": "e3e706bfc46201611c9632ddc9915a1a60357ba4",
+    "size": 6466
+  },
+  {
+    "path": "pages/appendix-d-cross-referenced-glossary/a-glossary-index.md",
+    "sha": "07b2e06500804c1a9ff9296ea0a55bad61b1c2eb",
+    "size": 6679
+  },
+  {
+    "path": "pages/appendix-d-cross-referenced-glossary/appendix-d-cross-referenced-glossary.md",
+    "sha": "046847edcde3eb6fccc0864a2f5ee84c1b5203fd",
+    "size": 1379
+  },
+  {
+    "path": "pages/appendix-d-cross-referenced-glossary/b-glossary-index.md",
+    "sha": "b490b0940b3462c9437ab6c7fe3c360d22f89c41",
+    "size": 2174
+  },
+  {
+    "path": "pages/appendix-d-cross-referenced-glossary/c-glossary-index.md",
+    "sha": "9e4b734fbd5499ea889afb792967c501ed687625",
+    "size": 9584
+  },
+  {
+    "path": "pages/appendix-d-cross-referenced-glossary/d-glossary-index.md",
+    "sha": "b9f2125bd340c78ab2a560565d177010ab6f6684",
+    "size": 3800
+  },
+  {
+    "path": "pages/appendix-d-cross-referenced-glossary/e-glossary-index.md",
+    "sha": "c54960ee1358ea8c9ddb96b3b90dddbabeb7786e",
+    "size": 2775
+  },
+  {
+    "path": "pages/appendix-d-cross-referenced-glossary/f-glossary-index.md",
+    "sha": "a1278ea8a835ee8f7772ed9d962bf06871e9ec92",
+    "size": 2858
+  },
+  {
+    "path": "pages/appendix-d-cross-referenced-glossary/h-glossary-index.md",
+    "sha": "00841825e12b9d6f9ef374ccafcf93b9324c2a19",
+    "size": 1310
+  },
+  {
+    "path": "pages/appendix-d-cross-referenced-glossary/i-glossary-index.md",
+    "sha": "027de304eb5a4e638f2f06ad934256ce4ef87bfd",
+    "size": 5828
+  },
+  {
+    "path": "pages/appendix-d-cross-referenced-glossary/l-glossary-index.md",
+    "sha": "5bb5137dbe421aa5c6e1f0afb227d4e0ebbf4bcf",
+    "size": 1548
+  },
+  {
+    "path": "pages/appendix-d-cross-referenced-glossary/m-glossary-index.md",
+    "sha": "56bd443267fe9054c2624355e9c99fe93500a49d",
+    "size": 6692
+  },
+  {
+    "path": "pages/appendix-d-cross-referenced-glossary/n-glossary-index.md",
+    "sha": "3a27196e227bb365622b84071fb80a55689275ba",
+    "size": 1642
+  },
+  {
+    "path": "pages/appendix-d-cross-referenced-glossary/o-glossary-index.md",
+    "sha": "b5759761cdd5c59a94cf23d5345d4564d348abdc",
+    "size": 3500
+  },
+  {
+    "path": "pages/appendix-d-cross-referenced-glossary/p-glossary-index.md",
+    "sha": "8010c8d48d21ac3d9eec5b0a0d6c99ddd9afac21",
+    "size": 6406
+  },
+  {
+    "path": "pages/appendix-d-cross-referenced-glossary/r-glossary-index.md",
+    "sha": "bb6531c240db2d9db717edb9e919a9cf8459948f",
+    "size": 3705
+  },
+  {
+    "path": "pages/appendix-d-cross-referenced-glossary/s-glossary-index.md",
+    "sha": "13c8dfc3d143ec8b740bda5e0f70cbabf9c14f6e",
+    "size": 4399
+  },
+  {
+    "path": "pages/appendix-d-cross-referenced-glossary/t-glossary-index.md",
+    "sha": "0725bb78a8fd896ea218410158004e284a5d96e3",
+    "size": 4791
+  },
+  {
+    "path": "pages/appendix-d-cross-referenced-glossary/u-glossary-index.md",
+    "sha": "2819510886cdd129dbaa170a2eec481f6a0f94d7",
+    "size": 1920
+  },
+  {
+    "path": "pages/appendix-d-cross-referenced-glossary/v-glossary-index.md",
+    "sha": "0803844b6ca951d6a5165cf01f8ad18b967d131b",
+    "size": 1473
+  },
+  {
+    "path": "pages/appendix-d-cross-referenced-glossary/w-glossary-index.md",
+    "sha": "ba0df949a8ca29f77db8a71a092be2c4de4d3bae",
+    "size": 1034
+  },
+  {
+    "path": "pages/authors-note/authors-note.md",
+    "sha": "4a37684dd774266a94ee72d73bef50da0533066c",
+    "size": 4820
+  },
+  {
+    "path": "pages/conclusion/conclusion.md",
+    "sha": "8e042dd47c8c7f3b3226ea20a52897b9e56f0638",
+    "size": 1011
+  },
+  {
+    "path": "pages/contents/contents.md",
+    "sha": "d8c0c84d7d57263676a65e408653d48e3e01f6a1",
+    "size": 3538
+  },
+  {
+    "path": "pages/copyright-licensing-attribution-and-disclaimer/copyright-licensing-attribution-and-disclaimer.md",
+    "sha": "2c3952c987d66f9bb16509b7a92ef0cfd9365ca4",
+    "size": 4639
+  },
+  {
+    "path": "pages/front-matter/title-page.md",
+    "sha": "61fee13803a7a538aba07d0c319a57a6795cd22c",
+    "size": 893
+  },
+  {
+    "path": "pages/how-to-use-this-reference/how-to-use-this-reference.md",
+    "sha": "1729a551a0cdbdb4a315b9ff20a9a3202b3d16d9",
+    "size": 3781
+  },
+  {
+    "path": "pages/introduction-to-the-critical-technical-pluralism-body-of-knowledge-ctpbok/1-introduction.md",
+    "sha": "eda1af70bc9736d87d27aab9e95cacca935b9b36",
+    "size": 1443
+  },
+  {
+    "path": "pages/introduction-to-the-critical-technical-pluralism-body-of-knowledge-ctpbok/10-relationship-to-existing-intellectual-traditions.md",
+    "sha": "ed4862983304e8ceb763570b36e4604db2e6bed0",
+    "size": 1536
+  },
+  {
+    "path": "pages/introduction-to-the-critical-technical-pluralism-body-of-knowledge-ctpbok/11-application-to-artificial-intelligence.md",
+    "sha": "ea86e88a4d183f1fa72627cfc5fbc6ba9860044f",
+    "size": 2457
+  },
+  {
+    "path": "pages/introduction-to-the-critical-technical-pluralism-body-of-knowledge-ctpbok/12-intended-audience-and-scope-of-application.md",
+    "sha": "f61b955e7b6168c2bf4c4bb03e3bc5383821c43d",
+    "size": 1342
+  },
+  {
+    "path": "pages/introduction-to-the-critical-technical-pluralism-body-of-knowledge-ctpbok/13-methodological-quality-and-proportionality.md",
+    "sha": "db7e6d409cd2cff1e855b61e75752ed5aaf814bd",
+    "size": 1527
+  },
+  {
+    "path": "pages/introduction-to-the-critical-technical-pluralism-body-of-knowledge-ctpbok/14-constitutive-revisability-and-methodological-validation.md",
+    "sha": "a3e73c3631f4a94a4b1bd2dc1a8bd14a18322125",
+    "size": 2549
+  },
+  {
+    "path": "pages/introduction-to-the-critical-technical-pluralism-body-of-knowledge-ctpbok/15-limitations-and-boundaries.md",
+    "sha": "59418534e065590b77b7a7d7dbd48a0ede5a5c00",
+    "size": 1548
+  },
+  {
+    "path": "pages/introduction-to-the-critical-technical-pluralism-body-of-knowledge-ctpbok/16-vision-and-long-term-development.md",
+    "sha": "d5633d389bc12c790b85f5c26b0e88cc36427fdd",
+    "size": 1331
+  },
+  {
+    "path": "pages/introduction-to-the-critical-technical-pluralism-body-of-knowledge-ctpbok/17-concluding-statement.md",
+    "sha": "6b9a6bfc28d06e81eb63c1fb3de4e30316acd2d7",
+    "size": 2016
+  },
+  {
+    "path": "pages/introduction-to-the-critical-technical-pluralism-body-of-knowledge-ctpbok/2-background-and-rationale.md",
+    "sha": "f108678fcccf9e3ba111dfcf05bd4907b8a13b49",
+    "size": 2265
+  },
+  {
+    "path": "pages/introduction-to-the-critical-technical-pluralism-body-of-knowledge-ctpbok/3-the-problem-addressed-by-the-ctpbok.md",
+    "sha": "90d6fe5ea7fe571d06cc772b66b55959301ced71",
+    "size": 5820
+  },
+  {
+    "path": "pages/introduction-to-the-critical-technical-pluralism-body-of-knowledge-ctpbok/4-what-is-critical-technical-pluralism.md",
+    "sha": "c90e68c61a6bfd5bc890f678dce26dfc33494df4",
+    "size": 2522
+  },
+  {
+    "path": "pages/introduction-to-the-critical-technical-pluralism-body-of-knowledge-ctpbok/5-ctp-as-a-meta-methodology.md",
+    "sha": "d64fdf9699858031893898067ad23c50a9da6f5f",
+    "size": 1549
+  },
+  {
+    "path": "pages/introduction-to-the-critical-technical-pluralism-body-of-knowledge-ctpbok/6-purpose-and-objectives.md",
+    "sha": "1f279339284179bc63aae7d443618f4d71473f78",
+    "size": 1847
+  },
+  {
+    "path": "pages/introduction-to-the-critical-technical-pluralism-body-of-knowledge-ctpbok/7-structure-of-the-ctpbok.md",
+    "sha": "8106aae954d48661546f6702555880febfb64343",
+    "size": 2574
+  },
+  {
+    "path": "pages/introduction-to-the-critical-technical-pluralism-body-of-knowledge-ctpbok/8-how-the-ctpbok-is-applied.md",
+    "sha": "bfd510ef5aff479976d7dd867085306fd2ec327b",
+    "size": 2076
+  },
+  {
+    "path": "pages/introduction-to-the-critical-technical-pluralism-body-of-knowledge-ctpbok/9-toward-the-professionalization-of-thinking-and-analysis.md",
+    "sha": "3133fa7431d49e3205411fa77af059d4a096064a",
+    "size": 1806
+  },
+  {
+    "path": "pages/introduction-to-the-critical-technical-pluralism-body-of-knowledge-ctpbok/introduction-to-the-critical-technical-pluralism-body-of-knowledge-ctpbok.md",
+    "sha": "4ffd5cf43a8952cf2566b0f18ce0071720f2074e",
+    "size": 2055
+  },
+  {
+    "path": "pages/introduction-to-the-critical-technical-pluralism-body-of-knowledge-ctpbok/the-ctpbok-as-a-methodological-reference.md",
+    "sha": "0ae12597fe04f56534ec74511e7f75cc9f86f82c",
+    "size": 1434
+  },
+  {
+    "path": "pages/introduction-to-the-critical-technical-pluralism-body-of-knowledge-ctpbok/the-purpose-and-function-of-the-ctpbok.md",
+    "sha": "493fd3b381fafbb5b150992d6211d83480038919",
+    "size": 1680
+  },
+  {
+    "path": "pages/key-terms-and-conventions/key-terms-and-conventions.md",
+    "sha": "46d8513420e985677c9abedc37de04e56ab33da1",
+    "size": 4036
+  },
+  {
+    "path": "pages/list-of-figures/list-of-figures.md",
+    "sha": "915dc6145f64cca5c793680fa47d77ec7c95ae41",
+    "size": 9645
+  },
+  {
+    "path": "pages/reference-architecture-of-the-ctp-body-of-knowledge/how-to-use-this-body-of-knowledge.md",
+    "sha": "692053c70e33e7c0d77a6ec32c12ce967f8b2a02",
+    "size": 2193
+  },
+  {
+    "path": "pages/reference-architecture-of-the-ctp-body-of-knowledge/reading-map.md",
+    "sha": "d88efd5fe79203f43c2096b4a15d489e8c3ec90d",
+    "size": 1644
+  },
+  {
+    "path": "pages/reference-architecture-of-the-ctp-body-of-knowledge/reference-architecture-of-the-ctp-body-of-knowledge.md",
+    "sha": "8a2114cce9ea8a6801a58f8dd53f5f8b4dcd6b5a",
+    "size": 7205
+  },
+  {
+    "path": "pages/site/contributing.md",
+    "sha": "a56471b6bb9a5406d3af07e8ecd9a92a248975e0",
+    "size": 2222
+  },
+  {
+    "path": "pages/site/search.md",
+    "sha": "cb4c5deba19f8886e0302b7d67f1e8fc66b7f27f",
+    "size": 356
+  },
+  {
+    "path": "pages/the-purpose-of-a-meta-methodology/the-purpose-of-a-meta-methodology.md",
+    "sha": "59e26b77adc6efb980dc76e42eec0583d96deac4",
+    "size": 2146
+  },
+  {
+    "path": "pages/what-counts-as-better-service/what-counts-as-better-service.md",
+    "sha": "e3462b49c4c02eaa67bddd46efd8ae88243a0387",
+    "size": 2902
+  },
+  {
+    "path": "search.json",
+    "sha": "9965f1dfbaa57d4aa5665ae6c4513551909992c1",
+    "size": 349
+  },
+  {
+    "path": "tools/build_from_docx.py",
+    "sha": "3c9d644997ae53ab3e72a48c2a75352fa6c1e646",
+    "size": 9976
+  },
+  {
+    "path": "tools/decode_images.py",
+    "sha": "7c65d08868acdb09d37ed1415601d681e06fa0b5",
+    "size": 783
+  },
+  {
+    "path": "tools/manifest.json",
+    "sha": "ddb547b6e4e2ed5095661b33bd3ec4a1436f3efc",
+    "size": 52944
+  },
+  {
+    "path": "tools/render_preview.py",
+    "sha": "f5197b0ed4b55360ea0ab6057b8c47e1e46a36b6",
+    "size": 8050
+  },
+  {
+    "path": "tools/verification.json",
+    "sha": "33f89eb09e91ccdc54ff77d970cc32c972e8b570",
+    "size": 532
+  },
+  {
+    "path": "tools/verify_site.py",
+    "sha": "c02985f39aa8d11f341cdcc3dc8499a6300d5770",
+    "size": 4897
+  },
+  {
+    "path": "tools/write_shell.py",
+    "sha": "c56831ddbb211d44a38a4286a766d231a4bda407",
+    "size": 23408
+  }
+]

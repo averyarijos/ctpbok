@@ -1,0 +1,25 @@
+digraph Coordination {
+ graph [rankdir=TB, bgcolor="white", pad="0.24", nodesep="0.45", ranksep="0.38", fontname="DejaVu Sans", fontsize=18, labelloc=t, label="AI changes where coordinative work occurs"];
+ node [shape=box, style="rounded,filled", color="#31586f", fillcolor="#edf5f9", fontname="DejaVu Sans", fontcolor="#143247", margin="0.15,0.11", fontsize=12];
+ edge [color="#52697b", arrowsize=0.65, fontname="DejaVu Sans", fontsize=10];
+ goal [label="Same inquiry objective and quality threshold", fillcolor="#e2f4eb", color="#287451"];
+ human [label="Human-centered configuration", shape=box, fillcolor="#d9e8f0"];
+ ai [label="AI-assisted configuration", shape=box, fillcolor="#d9e8f0"];
+ {rank=same; human; ai;}
+ goal -> human; goal -> ai;
+ h0 [label="Problem framing and\ncontext preparation"];
+ a0 [label="Problem framing and\ncontext preparation"];
+ h1 [label="Human research and drafting\n+ supporting infrastructure"];
+ a1 [label="AI-assisted generation\n+ supporting infrastructure"];
+ h2 [label="Verification, correction\nand integration"];
+ a2 [label="Verification, correction\nand integration"];
+ human -> h0 -> h1 -> h2;
+ ai -> a0 -> a1 -> a2;
+ {rank=same; h0; a0;}
+ {rank=same; h1; a1;}
+ {rank=same; h2; a2;}
+ comparison [label="Compare resources, quality, risk,\ntime horizon and distribution of burdens", fillcolor="#e2f4eb",color="#287451"];
+ h2 -> comparison; a2 -> comparison;
+ note [shape=plaintext, label="Net costs may decrease, increase or remain similar.", fontsize=12, fontcolor="#334e60"];
+ comparison -> note [style=invis];
+}

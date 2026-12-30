@@ -8,6 +8,10 @@ folder: 10-0-tools-and-techniques-for-thinking-and-analysis
 
 ## 10.2 Constitution of inquiry
 
+![Consider Problem, concepts and boundaries in relation to Questions, abstractions and representations; outcome: Select tools that match framing problem.](images/v3-dev/method-10-2-constitution-of-inquiry.png)
+
+*Analytical aid: Consider Problem, concepts and boundaries in relation to Questions, abstractions and representations; outcome: Select tools that match framing problem.*
+
 2.X Integrated use. Input — a discrepancy and the people who experience it. Process — compare formulations, choose a unit, test boundaries, and select a representation suited to the intended answer. Output — an answerable question with a scope, evidence needs, and an adequacy criterion.
 
 Review.  Try an excluded case. If including it would reverse the question, reopen 2.3 before collecting more data.

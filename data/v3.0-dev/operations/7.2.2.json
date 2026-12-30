@@ -1,0 +1,127 @@
+{
+  "id": "7.2.2",
+  "name": "Build missing capacity",
+  "domain_id": "7.0",
+  "component_id": "7.2",
+  "source": {
+    "edition": "2.0",
+    "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+    "path": "pages/7-0-practical-and-transformative-thinking/7-2-capability-and-enabling-condition-analysis.md",
+    "blob_sha": "51505255ff5469b337c8d0bf1073d7316d7ce4d5",
+    "line_start": 99,
+    "line_end": 170,
+    "route": "7-2-capability-and-enabling-condition-analysis.html#7-2-2-build-missing-capacity"
+  },
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "status": "draft normalized natural-language contract; formal semantics and author review pending",
+  "source_fields": {
+    "in_practice": "Identify how a novice becomes able to perform the task independently. Name the source of instruction, the opportunities for practice and feedback, and the condition under which responsibility can transfer without interrupting service.",
+    "definition": "Building missing capacity is the developmental operation that specifies how a novice or new holder becomes able to perform a task independently to a stated standard under ordinary conditions. It sequences instruction, graded practice, diagnostic feedback, protected learning time, and staged responsibility transfer, and it counts capability as built only on demonstrated independent performance, not on appointment, attendance, or credential.",
+    "purpose": "Where 7.2.1 finds gaps, this operation asks how they close. Capacity is built, not declared: novices become independently able through competent instruction, practice on real but survivable versions of the task, feedback that distinguishes error from bad luck, and staged responsibility transfer that does not interrupt the service being learned on.\n\nPlans that skip this production — appointing people, announcing responsibilities, scheduling handover dates — mistake assigning a function for creating the capability to perform it. Done well, gaps become development sequences with lead times, letting transition planning (7.3) sequence around the slowest-building capacity rather than discovering it at deadlines.\n\nIt also protects learners. Unsupported transfer manufactures individual failure from institutional neglect: predictable errors occur, conclusions blame the person, not missing instruction, practice, feedback. Naming the building process beforehand makes misattribution harder.\n\nFeedback quality matters as much as frequency: learners need to know whether an error came from missing knowledge, misread cues, workload, or a defective procedure, because each cause implies a different next practice task. Without that diagnosis, repetition can entrench workarounds and confidence can rise faster than competence, leaving the readiness demonstration to discover gaps that earlier, better-specified feedback would have closed cheaply.",
+    "key_distinctions": "•\tTraining transmits knowledge and technique. It is necessary, but it is not sufficient, because attendance is not capability.\n\n•\tPractice with feedback means performing the real task where errors are survivable and corrected. This is how judgment, not just procedure, is acquired.\n\n•\tIndependent performance is the standard to be met: performing to criterion without the instructor, under ordinary workload and distractions.\n\n•\tResponsibility transfer is the staged movement of accountability under explicit conditions, protecting both service continuity and learning. It is not simply a handover date.\n\n•\tCapability and credential must not be confused. Certificates attest exposure, while demonstrations attest performance; only the second closes gaps.",
+    "applicability_guidance": "Use it whenever 7.2.1 classifies a requirement as buildable, responsibilities transfer to new holders, or designs assume competence existing by a date. The signals are roles filled by appointment, \"capacity building\" without a sequence, and handover dates set by calendar rather than readiness.\n\nProportionality applies: simple documented tasks may need only supervised practice and demonstration, while judgment-heavy work — casework, negotiation, clinical or legal tasks — needs extended feedback practice and explicit transfer conditions. Where capacity cannot be built in time, return the findings to 7.1 and 7.3 for resizing or resequencing; pretending otherwise manufactures failure. If capacity exists elsewhere and is mobilizable, building anew may waste resources; compare honestly.",
+    "input_guidance": "(1) The gap specified as performance: what must be done, to what standard, and under what conditions. (2) Candidate learners, their starting points, available time, and competing duties, because unprotected learning time will not occur. (3) Instruction sources: who teaches, whether they can assess, and whether their capacity is mobilizable (7.2.1). (4) Practice opportunities: graded real tasks with survivable error, plus a feedback mechanism and provider. (5) Lead times and the required date.\n\nWithout a competent instructor, state what remains unknowable or proceed under an explicit assumption; peer learning and external partnership change the risk and must be named as chosen routes.",
+    "procedure_guidance": "**1.**\t**Specify target performance and standard observably.** \"Understand the process\" is no standard; \"complete intake unaided, correctly, within ordinary time\" is.\n\n**2.**\tAssess learners' starting points and gap sizes; differing gaps need differing sequences—one course for all fits none.\n\n**3.**\tCompare routes—training, redeploying existing capacity, acquisition, partnership—on lead time, cost, durability, and residue when each ends.\n\n**4.**\tSequence instruction, graded practice, feedback; protect learning time in schedules and budgets, not borrowed from rest.\n\n**5.**\tStage transfer: observation, assisted performance, supervised independence, full accountability—each with advancement conditions and a way back not punishing learners for sequence misjudgment.\n\n**6.**\tRequire competence demonstration under ordinary conditions before counting capability built; record assessor.\n\n**7.**\tPlan reproduction: how next novices are built once this cohort is experienced, so capability survives turnover.",
+    "tools_and_techniques": "A capability development plan (§10) structures sequence, ownership, and the readiness test. Its distortion is plan-as-achievement, mistaking completed documents for built capacity; demonstration requirements correct it. Graded task ladders order practice by difficulty and consequence. Supervised caseloads with review suit judgment-heavy work. Teach-back, in which the learner instructs another, tests depth cheaply. Substitute tools that preserve the inference: capability is claimed only on demonstrated independent performance.",
+    "output_and_quality_guidance": "The output is a development sequence with lead times, protected time, named instructors, practice and feedback arrangements, transfer conditions, and a readiness demonstration. The tests are these: readers can say when capability exists and how anyone knows; learning time appears in actual schedules; and the transfer condition is performance, not a date. A complete negative result — capacity unbuildable in time by any route — decisively informs commitment and sequencing; it is no operational failure.",
+    "worked_example": "A tenant association wins the right to run its building's repair-request system, previously the landlord's agent's. Gap: intake, triage, contractor scheduling, record-keeping—none previously performed by members. Sequence pairs two members with a sympathetic housing worker for instruction, starts with shadowed intakes, moves to supervised routine requests while urgent cases still route to the agent, and requires each member to run a full week unaided, including a simulated emergency, before accountability transfers.\n\nStipends protect training hours shift-working members otherwise could not attend. Contrast failure: announcing a transfer date, handing over the phone number, reading ensuing chaos as proof tenants cannot manage—a conclusion about people drawn from an absent building process.",
+    "failure_modes_and_corrections": "In appointment as capability, a role is filled and competence is assumed. In training without practice, knowledge is transmitted but judgment goes unexercised, so errors are first met at full consequence. In unprotected learning time, development is layered atop full workloads and quietly does not happen. In date-driven transfer, accountability moves by calendar while readiness lags. In single-point capability, exactly one person is competent, so their departure takes the capability with them; reproduction planning belongs here, not as an afterthought.",
+    "limits_and_handoffs": "Capacity-building takes its time. Sequencing and protecting it cannot arbitrarily compress judgment formation, and claims otherwise are findings about the claimants. Whether building beats partnership or redesign is Domain 6's call; persistence is the reproduction test in 7.4.2. The handoff rule is that capability transfers as demonstrated performance under stated conditions, never as course completion; plans assuming more inherit unmarked risk.",
+    "review_and_closure": "How does a novice become independently able? Who instructs, where is practice survivable, who feeds back, what condition transfers responsibility?",
+    "completion_check": "The review is complete when sequence, lead times, protected time, and readiness demonstration are specified and owned. Reopen the inquiry when learners, instructors, deadlines change, or demonstrations reveal misjudged gaps."
+  },
+  "procedure_steps": [
+    {
+      "number": 1,
+      "text": "**Specify target performance and standard observably.** \"Understand the process\" is no standard; \"complete intake unaided, correctly, within ordinary time\" is."
+    },
+    {
+      "number": 2,
+      "text": "Assess learners' starting points and gap sizes; differing gaps need differing sequences—one course for all fits none."
+    },
+    {
+      "number": 3,
+      "text": "Compare routes—training, redeploying existing capacity, acquisition, partnership—on lead time, cost, durability, and residue when each ends."
+    },
+    {
+      "number": 4,
+      "text": "Sequence instruction, graded practice, feedback; protect learning time in schedules and budgets, not borrowed from rest."
+    },
+    {
+      "number": 5,
+      "text": "Stage transfer: observation, assisted performance, supervised independence, full accountability—each with advancement conditions and a way back not punishing learners for sequence misjudgment."
+    },
+    {
+      "number": 6,
+      "text": "Require competence demonstration under ordinary conditions before counting capability built; record assessor."
+    },
+    {
+      "number": 7,
+      "text": "Plan reproduction: how next novices are built once this cohort is experienced, so capability survives turnover."
+    }
+  ],
+  "semantic_metadata": {
+    "question_types": [
+      "capability-development",
+      "constructive or trace inquiry"
+    ],
+    "applicable_objects": [
+      "Capability gap",
+      "Practice, instruction and feedback"
+    ],
+    "required_inputs": [
+      "capability gap",
+      "training and practice resources",
+      "independent performance criterion"
+    ],
+    "optional_inputs": null,
+    "preconditions": [
+      "Use it whenever 7.2.1 classifies a requirement as buildable, responsibilities transfer to new holders, or designs assume competence existing by a date. The signals are roles filled by appointment, \"capacity building\" without a sequence, and handover dates set by calendar rather than readiness.\n\nProportionality applies: simple documented tasks may need only supervised practice and demonstration, while judgment-heavy work — casework, negotiation, clinical or legal tasks — needs extended feedback practice and explicit transfer conditions. Where capacity cannot be built in time, return the findings to 7.1 and 7.3 for resizing or resequencing; pretending otherwise manufactures failure. If capacity exists elsewhere and is mobilizable, building anew may waste resources; compare honestly."
+    ],
+    "expected_outputs": [
+      "Independent performance criterion"
+    ],
+    "output_quality_criteria": [
+      "The output is a development sequence with lead times, protected time, named instructors, practice and feedback arrangements, transfer conditions, and a readiness demonstration. The tests are these: readers can say when capability exists and how anyone knows; learning time appears in actual schedules; and the transfer condition is performance, not a date. A complete negative result — capacity unbuildable in time by any route — decisively informs commitment and sequencing; it is no operational failure."
+    ],
+    "applicability_conditions": [
+      "Use it whenever 7.2.1 classifies a requirement as buildable, responsibilities transfer to new holders, or designs assume competence existing by a date. The signals are roles filled by appointment, \"capacity building\" without a sequence, and handover dates set by calendar rather than readiness.\n\nProportionality applies: simple documented tasks may need only supervised practice and demonstration, while judgment-heavy work — casework, negotiation, clinical or legal tasks — needs extended feedback practice and explicit transfer conditions. Where capacity cannot be built in time, return the findings to 7.1 and 7.3 for resizing or resequencing; pretending otherwise manufactures failure. If capacity exists elsewhere and is mobilizable, building anew may waste resources; compare honestly."
+    ],
+    "exclusion_conditions": [
+      "Capacity-building takes its time. Sequencing and protecting it cannot arbitrarily compress judgment formation, and claims otherwise are findings about the claimants. Whether building beats partnership or redesign is Domain 6's call; persistence is the reproduction test in 7.4.2. The handoff rule is that capability transfers as demonstrated performance under stated conditions, never as course completion; plans assuming more inherit unmarked risk."
+    ],
+    "dependencies": null,
+    "complementary_operations": [],
+    "alternative_operations": null,
+    "handoff_conditions": [
+      "Capacity-building takes its time. Sequencing and protecting it cannot arbitrarily compress judgment formation, and claims otherwise are findings about the claimants. Whether building beats partnership or redesign is Domain 6's call; persistence is the reproduction test in 7.4.2. The handoff rule is that capability transfers as demonstrated performance under stated conditions, never as course completion; plans assuming more inherit unmarked risk."
+    ],
+    "epistemic_limitations": [
+      "Capacity-building takes its time. Sequencing and protecting it cannot arbitrarily compress judgment formation, and claims otherwise are findings about the claimants. Whether building beats partnership or redesign is Domain 6's call; persistence is the reproduction test in 7.4.2. The handoff rule is that capability transfers as demonstrated performance under stated conditions, never as course completion; plans assuming more inherit unmarked risk."
+    ],
+    "completion_criteria": [
+      "The review is complete when sequence, lead times, protected time, and readiness demonstration are specified and owned. Reopen the inquiry when learners, instructors, deadlines change, or demonstrations reveal misjudged gaps."
+    ],
+    "reopening_conditions": null
+  },
+  "scholarly_provenance": [
+    {
+      "source_id": "tacit",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Build missing capacity: Capability gap; Practice, instruction and feedback; Independent performance criterion. Component-level rationale: Possession differs from authorized mobilization and developed competence; instruction alone is not a demonstrated capability. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    },
+    {
+      "source_id": "capability",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Build missing capacity: Capability gap; Practice, instruction and feedback; Independent performance criterion. Component-level rationale: Possession differs from authorized mobilization and developed competence; instruction alone is not a demonstrated capability. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    }
+  ],
+  "contract_review": {
+    "input_classification": "provisional information slots; missing evidence must remain explicit",
+    "criteria_form": "natural-language guidance; not machine predicates",
+    "execution_status": "not an executable operation"
+  }
+}

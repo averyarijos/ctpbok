@@ -8,6 +8,12 @@ folder: 8-0-meta-methodological-integration
 
 ## 8.5 Reflexivity and meta-methodological revision
 
+[Scholarly context and related literature](scholarly-reading-map.html#lineage-8-5).
+
+![Consider 8.5.1 Examine the analyst’s influence in relation to 8.5.2 Test the contribution of CTP; outcome: Reflexivity and meta-methodological revision — complementary focus areas.](images/v3-dev/method-8-5-reflexivity-and-meta-methodological-revision.png)
+
+*Analytical aid: Consider 8.5.1 Examine the analyst’s influence in relation to 8.5.2 Test the contribution of CTP; outcome: Reflexivity and meta-methodological revision — complementary focus areas.*
+
 **How did our own choices shape the result?**
 
 [**Quick reference   /   Table 10.8.5**](10-8-meta-methodological-integration.html#table-10-8-5-reflexivity-and-meta-methodological-revision-8-5)     /     [**Reflexivity**](r-glossary-index.html#r-glossary-index)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
@@ -31,6 +37,10 @@ This textbook-length elaboration of the CTP Body of Knowledge is itself a proper
 Those costs are not arguments against the elaboration; they are the terms on which it must justify itself, operation by operation, under 8.5.2's removal test. Within Domain 8.0, this component governs the whole body of knowledge and feeds 8.9, where claims about CTP's contribution become comparative and testable rather than asserted.
 
 ### 8.5.1 Examine the analyst’s influence
+
+![Consider Investigator access, framing and audience in relation to Evidence obscured or newly elicited; outcome: Reflexive limits and correction.](images/v3-dev/method-8-5-1.png)
+
+*Analytical aid: Consider Investigator access, framing and audience in relation to Evidence obscured or newly elicited; outcome: Reflexive limits and correction.*
 
 [**Quick reference  8.5.1**](10-8-meta-methodological-integration.html#table-10-8-5-reflexivity-and-meta-methodological-revision-8-5)      /      [**Review questions**](8-5-reflexivity-and-meta-methodological-revision.html#8-5-1-examine-the-analysts-influence)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 
@@ -87,6 +97,10 @@ What has my framework made difficult to see? Who could not speak safely here, an
 **Completion check.**  The review is complete when the memo names predicted effects, absences are interpreted against them, a contrasting account was sought, and each distortion carries a check or stated limitation. Reopening condition: a source shows an effect the memo did not predict, or a corrective check introduced a new filter.
 
 ### 8.5.2 Test the contribution of CTP
+
+![Consider CTP-assisted inquiry in relation to Credible simpler approach; outcome: Incremental contribution and burden.](images/v3-dev/method-8-5-2.png)
+
+*Analytical aid: Consider CTP-assisted inquiry in relation to Credible simpler approach; outcome: Incremental contribution and burden.*
 
 [**Quick reference  8.5.2**](10-8-meta-methodological-integration.html#table-10-8-5-reflexivity-and-meta-methodological-revision-8-5)      /      [**Review questions**](8-5-reflexivity-and-meta-methodological-revision.html#8-5-2-test-the-contribution-of-ctp)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 

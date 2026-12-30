@@ -6,11 +6,19 @@ permalink: index.html
 folder: site
 ---
 
-The Critical Technical Pluralism Body of Knowledge (CTPBOK) is a free, open reference for thinking and analysis: a standardized methodological reference system that helps you decide how to investigate a question, assess a claim, or compare possible actions. This site presents **Reference Edition Version 2.0** in full — eight domains, 64 components, and 143 operations — as a set of linked articles you can read, search, and propose corrections to.
+The Critical Technical Pluralism Body of Knowledge (CTPBOK) is a free, open reference for thinking and analysis: a standardized methodological reference system that helps you decide how to investigate a question, assess a claim, or compare possible actions. This public **Version 3.0 web edition** builds on Reference Edition Version 2.0 — eight domains, 64 components, and 143 operations — as a set of linked articles you can read, search, and propose corrections to.
 
-The Word/PDF Reference Edition remains the authoritative publication; this site is a checked derivative of it. The published edition is open access under CC BY 4.0 at [doi:10.5281/zenodo.25736733](https://doi.org/10.5281/zenodo.25736733) (all versions: [doi:10.5281/zenodo.25640933](https://doi.org/10.5281/zenodo.25640933)).
+The Word/PDF Reference Edition v2.0 remains the archival publication. Version 3.0 is the living web revision, published for open review; scholarly lineage, conceptual boundaries, and computational semantics remain revisable. The v2.0 published edition is open access under CC BY 4.0 at [doi:10.5281/zenodo.25736733](https://doi.org/10.5281/zenodo.25736733) (all versions: [doi:10.5281/zenodo.25640933](https://doi.org/10.5281/zenodo.25640933)).
 
 ![The eight domains contain 64 components and 143 operations.](images/figure-0-8.png)
+
+## Start with the inquiry you face
+
+- [The Mode of Coordination and the origin of the CTPBOK](mode-of-coordination-and-the-origin-of-ctpbok.html) — why coordinating inquiry matters as AI redistributes intellectual work.
+- [Practitioner pathways](practitioner-pathways.html) — choose a rapid, structured, advanced or reference approach.
+- [Choosing between adjacent operations](adjacent-operations.html) — understand differences and reuse existing analytical work.
+- [Scholarly reading map](scholarly-reading-map.html) — trace comparative disciplinary grounding and its limits.
+- [Computational reference](computational-reference.html) — explore the structured draft operation registry.
 
 ## Who is the CTPBOK for?
 
@@ -32,7 +40,7 @@ Version 2.0 formally integrates Totality and Particularity as a transversal cons
 
 ## Roadmap
 
-The CTPBOK is constitutively revisable: its own reflexivity and validation requirements (§§8.5, 8.9) apply to itself. Corrections, clarifications, and proposed extensions are welcome through the contribution process below; substantive changes are versioned and deposited with a DOI rather than silently edited.
+The CTPBOK is constitutively revisable: its own reflexivity and validation requirements (§§8.5, 8.9) apply to itself. Corrections, clarifications, and proposed extensions are welcome through the contribution process below; substantive changes are versioned and documented rather than silently edited. Archival DOI deposits are separate from web releases.
 
 ## Committers and editors
 

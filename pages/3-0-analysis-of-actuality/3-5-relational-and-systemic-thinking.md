@@ -8,6 +8,8 @@ folder: 3-0-analysis-of-actuality
 
 ## 3.5 Relational and systemic thinking
 
+[Scholarly context and related literature](scholarly-reading-map.html#lineage-3-5).
+
 ![Figure 3.2   A second keyholder reduces dependence on the caretaker only if that person can authorize entry at the required time (§3.5).](images/figure-3-2.png)
 
 **Figure 3.2**   A second keyholder reduces dependence on the caretaker only if that person can authorize entry at the required time (§3.5).
@@ -33,6 +35,10 @@ Its internal logic runs from unit to configuration to dynamics. Operation 3.5.1 
 And asymmetry in reliance is not automatic domination, because alternatives and exit costs mediate what asymmetry permits. This component becomes central whenever removing, replacing, or pressuring one element is contemplated, whenever an intervention's effects keep reappearing elsewhere, and whenever the system is invoked as an explanation. Within Domain 3 it sits between material thinking (3.4), which establishes what must be supplied and renewed, and causal thinking (3.6), which asks which of the relations traced here actually produce the outcome. It relates to 2.3 on boundaries, 4.4 on power, and 7.3 on intervention, and it disciplines all three: a boundary that cuts through dense reliance is a modeling choice with costs, a power claim without a dependency map is incomplete, and an intervention that ignores feedback will be surprised by its own consequences.
 
 ### 3.5.1 Dependency as an elementary relation
+
+![Dependent actor and required capability; Provider, conditions and substitutes; Specified dependency relation and reverse reliance.](images/v3-dev/method-3-5-1.png)
+
+*Analytical aid: Dependent actor and required capability; Provider, conditions and substitutes; Specified dependency relation and reverse reliance.*
 
 [**Quick reference  3.5.1**](10-3-analysis-of-actuality.html#table-10-3-5-relational-and-systemic-thinking-3-5)      /      [**Review questions**](3-5-relational-and-systemic-thinking.html#3-5-1-dependency-as-an-elementary-relation)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 
@@ -101,6 +107,10 @@ Which capabilities stop if each provider stops? What does each provider rely on 
 **Completion check.**  The review is complete when relations are specified in both directions, alternatives and exit costs stated, failure tested, asymmetry claims citing mediating conditions. Reopen the inquiry when a provider or alternative changes. Where constitutive scope changes, record the boundary, mediation and warrant before extending the result.
 
 ### 3.5.2 Feedback and emergence
+
+![Initial condition and effect; Feedback to producing condition; Emergent pattern and counteracting loop.](images/v3-dev/method-3-5-2.png)
+
+*Analytical aid: Initial condition and effect; Feedback to producing condition; Emergent pattern and counteracting loop.*
 
 [**Quick reference  3.5.2**](10-3-analysis-of-actuality.html#table-10-3-5-relational-and-systemic-thinking-3-5)      /      [**Review questions**](3-5-relational-and-systemic-thinking.html#3-5-2-feedback-and-emergence)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 

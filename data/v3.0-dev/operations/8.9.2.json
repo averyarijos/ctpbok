@@ -1,0 +1,135 @@
+{
+  "id": "8.9.2",
+  "name": "Separate method from practitioner",
+  "domain_id": "8.0",
+  "component_id": "8.9",
+  "source": {
+    "edition": "2.0",
+    "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+    "path": "pages/8-0-meta-methodological-integration/8-9-methodological-validation.md",
+    "blob_sha": "e3da311292c1a838c25980740bdecccfd9d27686",
+    "line_start": 99,
+    "line_end": 160,
+    "route": "8-9-methodological-validation.html#8-9-2-separate-method-from-practitioner"
+  },
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "status": "draft normalized natural-language contract; formal semantics and author review pending",
+  "source_fields": {
+    "in_practice": "Vary analysts and cases, counterbalance order and use fresh problems to limit carryover. Record which operations participants actually used. Have reviewers assess anonymized arguments against criteria defined independently of CTP vocabulary.",
+    "definition": "Separating method from practitioner is the design operation that makes a comparative test believable by varying analysts and cases, counterbalancing order, using fresh problems to limit carryover, recording which operations participants actually used, and having reviewers assess anonymized arguments against vocabulary-independent criteria. Its output is a comparison in which practitioner, case, order, and reputation effects are controlled or named as confounds; it claims no more attribution than those controls achieved.",
+    "purpose": "A method never acts alone. Particular people, with particular skill, motivation, and familiarity, use it on particular cases, often in an order that teaches them as they go. Enthusiasts, gifted analysts, and second attempts can each manufacture apparent effects. Separating method from practitioner keeps a study measuring what it claims to measure.\n\nIt converts 8.9.1's limited claim into a believable comparison and supplies 8.9.3 with clean ratings and records. It draws on 1.8's knowing subject—what each participant could perceive and do—and 8.6's independent observation, since reviewers who know which method produced an argument are not independent of its reputation. Scale rigor to stakes, but avoid confounds making results meaningless.",
+    "key_distinctions": "A practitioner effect is improvement from who used the method, not from the method itself. A case effect is variation from problem difficulty or familiarity, and designer-chosen cases confer unearned advantage. Carryover is learning or fatigue transferred between tasks, confounding sequential use of both methods; counterbalancing varies the order so that sequence effects do not align with one method.\n\nFidelity of use records the operations actually performed, distinguishing a method that failed from one never tried, or one succeeding via quiet substitution. Anonymized assessment masks labels and authorship, while criterion independence judges arguments without the method's vocabulary. Familiarity asymmetry, deep practice in one approach against first exposure to the other, confounds in either direction.",
+    "applicability_guidance": "Use it whenever a comparative claim is tested, at the scale stakes justify: a few analysts and fresh cases internally, a larger balanced design before adoption or public claims. For this manual, elaborator fluency, reader sympathy, and longer reading time could each mimic an effect. Teachability claims need simpler measures. Imperfect comparisons with named confounds beat testimony; never report confounded ones as separated.",
+    "input_guidance": "Six things are needed. First, the scoped claim and failure criterion from 8.9.1. Second, analysts spanning the claimed population in experience and sympathy, recruited so that assignment is not confounded with enthusiasm. Third, fresh, representative cases, none used in training, with difficulty varied deliberately.\n\nFourth, training and time for both sides, matched in quality and duration. Fifth, a fidelity record from work products or logs checked against artifacts. Sixth, reviewers for the anonymized arguments under independent criteria, ideally including comparator practitioners. Too few people or cases means a pilot; generalization then remains unknowable.",
+    "procedure_guidance": "**1.**\tAssign analysts so experience, prior training, and sympathy balance across groups, by randomization or matched allocation; record the rule before outcomes.\n\n**2.**\tSelect fresh cases where the method should help, should not matter, and might mislead. Without the last two kinds, false alarms cannot be detected.\n\n**3.**\tEqualize training and total time, or record differences as claim costs. Deliver comparator training with equal care.\n\n**4.**\tIf participants use both approaches, counterbalance order with comparable cases; where learning cannot be unlearned, prefer separate groups to crossover.\n\n**5.**\tRecord fidelity from artifacts: operations used, departures, substitutions—not recollection alone.\n\n**6.**\tAnonymize arguments, stripping labels, formatting cues, and authorship where feasible; score against vocabulary-independent criteria.\n\n**7.**\tPreserve reviewer disagreement; disputes about improvement are evidence about criteria, belonging in the report.\n\n**8.**\t**Analyze by analyst and case, not only aggregate.** A gain driven by one exceptional practitioner is a practitioner effect in method clothing.",
+    "tools_and_techniques": "The balanced study design (§10.8.9) balances experience, varies assignments, limits carryover, and masks labels in scoring. Matched allocation pairs similar analysts when numbers are small. Counterbalanced ordering distributes sequence effects.\n\nFresh-case sets withheld from training prevent rehearsal masquerading as judgment. Fidelity logs link outcomes to operations performed, enabling 8.9.3. Masked review protects scoring from reputation and vocabulary. Disaggregation by analyst, experience, and case type exposes concentrated effects. Volunteer-versus-rest comparisons never substitute.",
+    "output_and_quality_guidance": "The output is a comparison plan and executed record: the allocation rule, the case rationale, training equivalence, fidelity records, anonymized scores with disagreement preserved, and disaggregated results. It passes when a skeptic cannot point to an untouched alternative explanation, whether better analysts, easier cases, favorable order, unmasked scoring, or vocabulary criteria. A complete negative result finds separation unachievable with the available people or cases; the output is then a pilot report with confounds named, not a validation claim.",
+    "worked_example": "To test elaborated entries against the concise edition, recruit twelve analysts new to CTP, match pairs by experience, assign one of each pair to each text, and give equal total reading-and-analysis time—so the elaborated group must choose what to read, as real users would. Each works two fresh cases: a service-design dispute where pivotal-uncertainty reasoning should help, and a routine scheduling problem where heavy apparatus might generate false alarms. Worksheets capture operations actually used.\n\nArguments are anonymized, stripped of component numbers and formatting, and scored by reviewers including standard structured-analysis practitioners, on identifying what would change the decision, stating warranted conclusions, and avoiding unsupported claims—none rewarding CTP terms. If elaboration helps novices on the dispute but slows everyone and adds false alarms on scheduling, that mixed pattern, not an average, is what 8.9.3 weighs. No such study is claimed to have run.",
+    "failure_modes_and_corrections": "Enthusiast allocation gives the method to believers, and designer cases showcase it. Order confounding credits the second method with second-attempt improvement. Familiarity asymmetry compares years of practice with an afternoon, in either direction.\n\nLabel leakage lets reviewers reward a favored style or vocabulary. Fidelity blindness leaves both success and failure uninterpretable. The CTP misuse treats fluent component numbering as better judgment, when it may only evidence exposure. Redesign against these alternative explanations, or scope the conclusions to admit them.",
+    "limits_and_handoffs": "Separation is never complete: analysts know their method, novelty motivates, masking may strip context reviewers need. The strongest objection is genuine interaction: a framework may work by developing analysts over time, which momentary separation misses. Claim that developmental effect separately and test it over time; do not let it excuse confounded short-term comparisons. Hand scores, fidelity, and disaggregated patterns to 8.9.3; criterion disputes to 6.0 and 8.3. Claim no more attribution than controls achieved.",
+    "review_and_closure": "Could better analysts, easier cases, or favorable order explain the difference? Were training and time comparable? Which operations were actually used? Could reviewers recognize the method? Check for balanced allocation; fresh cases including the no-difference and might-mislead kinds; carryover addressed; fidelity captured; masked, independent scoring with disagreement preserved; and disaggregation. Reopen the inquiry when confounds surface, disagreement exposes criterion problems, or aggregates conceal concentrated effects.",
+    "completion_check": null
+  },
+  "procedure_steps": [
+    {
+      "number": 1,
+      "text": "Assign analysts so experience, prior training, and sympathy balance across groups, by randomization or matched allocation; record the rule before outcomes."
+    },
+    {
+      "number": 2,
+      "text": "Select fresh cases where the method should help, should not matter, and might mislead. Without the last two kinds, false alarms cannot be detected."
+    },
+    {
+      "number": 3,
+      "text": "Equalize training and total time, or record differences as claim costs. Deliver comparator training with equal care."
+    },
+    {
+      "number": 4,
+      "text": "If participants use both approaches, counterbalance order with comparable cases; where learning cannot be unlearned, prefer separate groups to crossover."
+    },
+    {
+      "number": 5,
+      "text": "Record fidelity from artifacts: operations used, departures, substitutions—not recollection alone."
+    },
+    {
+      "number": 6,
+      "text": "Anonymize arguments, stripping labels, formatting cues, and authorship where feasible; score against vocabulary-independent criteria."
+    },
+    {
+      "number": 7,
+      "text": "Preserve reviewer disagreement; disputes about improvement are evidence about criteria, belonging in the report."
+    },
+    {
+      "number": 8,
+      "text": "**Analyze by analyst and case, not only aggregate.** A gain driven by one exceptional practitioner is a practitioner effect in method clothing."
+    }
+  ],
+  "semantic_metadata": {
+    "question_types": [
+      "method-validation",
+      "comparative or discriminating inquiry"
+    ],
+    "applicable_objects": [
+      "Multiple practitioners and cases",
+      "Counterbalanced design and blind review"
+    ],
+    "required_inputs": [
+      "methods, analysts and cases",
+      "design and order",
+      "performance and review criteria"
+    ],
+    "optional_inputs": null,
+    "preconditions": [
+      "Use it whenever a comparative claim is tested, at the scale stakes justify: a few analysts and fresh cases internally, a larger balanced design before adoption or public claims. For this manual, elaborator fluency, reader sympathy, and longer reading time could each mimic an effect. Teachability claims need simpler measures. Imperfect comparisons with named confounds beat testimony; never report confounded ones as separated."
+    ],
+    "expected_outputs": [
+      "Method contribution vs practitioner effect"
+    ],
+    "output_quality_criteria": [
+      "The output is a comparison plan and executed record: the allocation rule, the case rationale, training equivalence, fidelity records, anonymized scores with disagreement preserved, and disaggregated results. It passes when a skeptic cannot point to an untouched alternative explanation, whether better analysts, easier cases, favorable order, unmasked scoring, or vocabulary criteria. A complete negative result finds separation unachievable with the available people or cases; the output is then a pilot report with confounds named, not a validation claim."
+    ],
+    "applicability_conditions": [
+      "Use it whenever a comparative claim is tested, at the scale stakes justify: a few analysts and fresh cases internally, a larger balanced design before adoption or public claims. For this manual, elaborator fluency, reader sympathy, and longer reading time could each mimic an effect. Teachability claims need simpler measures. Imperfect comparisons with named confounds beat testimony; never report confounded ones as separated."
+    ],
+    "exclusion_conditions": [
+      "Separation is never complete: analysts know their method, novelty motivates, masking may strip context reviewers need. The strongest objection is genuine interaction: a framework may work by developing analysts over time, which momentary separation misses. Claim that developmental effect separately and test it over time; do not let it excuse confounded short-term comparisons. Hand scores, fidelity, and disaggregated patterns to 8.9.3; criterion disputes to 6.0 and 8.3. Claim no more attribution than controls achieved."
+    ],
+    "dependencies": null,
+    "complementary_operations": [
+      "8.9.3"
+    ],
+    "alternative_operations": null,
+    "handoff_conditions": [
+      "Separation is never complete: analysts know their method, novelty motivates, masking may strip context reviewers need. The strongest objection is genuine interaction: a framework may work by developing analysts over time, which momentary separation misses. Claim that developmental effect separately and test it over time; do not let it excuse confounded short-term comparisons. Hand scores, fidelity, and disaggregated patterns to 8.9.3; criterion disputes to 6.0 and 8.3. Claim no more attribution than controls achieved."
+    ],
+    "epistemic_limitations": [
+      "Separation is never complete: analysts know their method, novelty motivates, masking may strip context reviewers need. The strongest objection is genuine interaction: a framework may work by developing analysts over time, which momentary separation misses. Claim that developmental effect separately and test it over time; do not let it excuse confounded short-term comparisons. Hand scores, fidelity, and disaggregated patterns to 8.9.3; criterion disputes to 6.0 and 8.3. Claim no more attribution than controls achieved."
+    ],
+    "completion_criteria": [
+      "Could better analysts, easier cases, or favorable order explain the difference? Were training and time comparable? Which operations were actually used? Could reviewers recognize the method? Check for balanced allocation; fresh cases including the no-difference and might-mislead kinds; carryover addressed; fidelity captured; masked, independent scoring with disagreement preserved; and disaggregation. Reopen the inquiry when confounds surface, disagreement exposes criterion problems, or aggregates conceal concentrated effects."
+    ],
+    "reopening_conditions": [
+      "Reopen the inquiry when confounds surface, disagreement exposes criterion problems, or aggregates conceal concentrated effects."
+    ]
+  },
+  "scholarly_provenance": [
+    {
+      "source_id": "experimental",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Separate method from practitioner: Multiple practitioners and cases; Counterbalanced design and blind review; Method contribution vs practitioner effect. Component-level rationale: Formulates bounded claims, controls practitioner variation and compares component contribution and cost; tests require execution, not just protocol. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    },
+    {
+      "source_id": "experiment",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Separate method from practitioner: Multiple practitioners and cases; Counterbalanced design and blind review; Method contribution vs practitioner effect. Component-level rationale: Formulates bounded claims, controls practitioner variation and compares component contribution and cost; tests require execution, not just protocol. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    }
+  ],
+  "contract_review": {
+    "input_classification": "provisional information slots; missing evidence must remain explicit",
+    "criteria_form": "natural-language guidance; not machine predicates",
+    "execution_status": "not an executable operation"
+  }
+}

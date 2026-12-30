@@ -1,0 +1,123 @@
+{
+  "id": "6.2.2",
+  "name": "Assess transferability",
+  "domain_id": "6.0",
+  "component_id": "6.2",
+  "source": {
+    "edition": "2.0",
+    "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+    "path": "pages/6-0-evaluation-and-intellectual-judgment/6-2-comparative-and-contextual-judgment.md",
+    "blob_sha": "702a45035460a50cba3499685e4bb6b8381dc607",
+    "line_start": 99,
+    "line_end": 164,
+    "route": "6-2-comparative-and-contextual-judgment.html#6-2-2-assess-transferability"
+  },
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "status": "draft normalized natural-language contract; formal semantics and author review pending",
+  "source_fields": {
+    "in_practice": "Identify what must travel with a successful practice if it is to work elsewhere. A local team may reproduce another team's meeting format without inheriting its authority to settle disputes, so explain why the mechanism should survive the move.",
+    "definition": "Assessing transferability is the cross-setting operation that, for a practice that succeeded somewhere, identifies the mechanism that produced the effect and the enabling conditions it requires, then compares their presence in the source and target settings. Its characteristic output is a conditional judgment — adopt, adapt, build the missing conditions first, or do not transfer — with gaps costed and an early failure signal set; unlike establishing a fair baseline (6.2.1), it asks whether a result travels, not whether rivals here were compared fairly.",
+    "purpose": "Practices travel badly when only their visible form is copied. A meeting format, triage protocol, or organizing tactic succeeded inside a configuration of authority, skills, relationships, incentives, and resources. Importers copy the agenda or script, omit what made it work, then conclude the practice was oversold or local people failed it — wasting what the original success taught about mechanism and conditions.\n\nAssessing transferability identifies the mechanism, lists its enabling conditions, and compares their presence in source and target. The output is conditional: transferable as-is, with conditions built first, or not without becoming something else. It complements 6.2.1 and connects to functional equivalence (5.0): a different local form may serve the function better than a faithful copy.",
+    "key_distinctions": "•\tForm is the observable procedure, whereas mechanism is the process by which it produces its effect; transfer the mechanism and adapt the form.\n\n•\tEnabling conditions include authority, skills, trust, staffing, time, material resources, and legal or institutional permission — whatever must travel with the practice or be built locally.\n\n•\tSource success means the practice demonstrably worked there, on traced evidence (6.1), rather than merely being celebrated.\n\n•\tA relevant difference is one that touches the mechanism; settings differ in countless ways, but only those differences matter.\n\n•\tFidelity means reproducing every step, whereas function means preserving what the steps accomplished, and high fidelity to form can defeat function.",
+    "applicability_guidance": "Use it whenever a practice is borrowed across settings, \"it worked there\" is offered as evidence for here, or before scaling a pilot — transfer to a larger, usually less favorable setting. A quick version lists mechanism and three conditions. Where a small trial is cheaper than analysis, trial it (7.5) instead.\n\nThe same discipline applies in research and health settings, where a protocol's results may depend on staffing ratios, case mix, or follow-up intensity that a borrowing site does not share; naming those dependencies before adoption is cheaper than discovering them through avoidable failure, and fairer to the people who would experience it.",
+    "input_guidance": "You need (1) the source success traced per 6.1.1, including for whom it worked and who it excluded; (2) an account of the mechanism; (3) the source enabling conditions, informal ones included, such as a respected convener, schedule slack, or authority to decide; (4) the target described on the same dimensions; and (5) the costs of building missing conditions, and who bears them. If the mechanism is unknown, transfer is a gamble to be sized as a trial, not an adoption.",
+    "procedure_guidance": "Describe how the proposed change would work before listing the resources it requires, so that the mechanism leads and the inventory follows.\n\n**1.**\tVerify the source result on evidence surviving 6.1, noting who it excluded; majority success may rest on exclusion.\n\n**2.**\tState the mechanism in causal terms concrete enough to fail: which step produces which change, through whose action.\n\n**3.**\tList enabling conditions — authority, skills, relationships, incentives, resources, permissions — including ones too familiar at the source to mention.\n\n**4.**\tCompare target conditions: present, weaker, absent, or differently formed.\n\n**5.**\tJudge each gap: buildable, substitutable by a local equivalent, or fatal. Cost the building, time and political effort included.\n\n**6.**\tIssue the conditional judgment, specifying an early failure signal so failure reads as information, not implementer blame.",
+    "tools_and_techniques": "Section 10 recommends context comparison: conditions the mechanism needs, compared across settings. A two-column inventory (source versus target, strength and evidence noted) plus a mechanism diagram is its working form. Its distortion is checklist literalism: conditions interact, and every row can be satisfied while the combination is missing. Treat rows as prompts for judgment, not a score.",
+    "output_and_quality_guidance": "The output is a transfer judgment — adopt, adapt, build first, or do not transfer — with missing conditions named and costed. It passes if the mechanism is concrete enough to be wrong, the source success is evidenced, gaps are classified, and a failure signal is set in advance. A negative result, such as seeking a locally designed equivalent instead, is a successful output.",
+    "worked_example": "A tenant association is known for meetings that settle disputes with management; a newer association copies its format — agenda, speaking rules, rotating chair. The source result is real, though shift workers are underrepresented. The mechanism is not the agenda: an elected committee holds a recognized mandate, management must answer decisions within a set period, and long-standing relationships make commitments stick.\n\nThe target lacks all three. Format alone would yield orderly meetings deciding nothing, teaching members participation is futile — harm falling on those who gave scarce time. Judgment: build conditions first (recognition, a response agreement), adapt the form meanwhile to mandate-building conversations, and treat attendance without decisions as the failure signal. Had the mechanism been merely reducing chaos, the format might have traveled intact.",
+    "failure_modes_and_corrections": "Copying form while omitting authority reproduces a practice's appearance without its effect. Reputation transfer lacks traced source evidence; context as veto protects incumbents; blaming implementers punishes predictable missing conditions; and a fidelity fetish rejects a better local equivalent. Ask what made it work, and what here would let that happen.",
+    "limits_and_handoffs": "This is judgment under uncertainty, not prediction, so adoption should usually be staged as a trial with failure signals (7.5). Whether the ends are worth pursuing here is 6.3's question, not this operation's. Hand the conditional judgment to Domain 7, and never let \"proven elsewhere\" travel without its conditions.",
+    "review_and_closure": "What exactly worked, for whom, and how do we know? By what mechanism? What must travel with it, and what is present, weaker, or absent here? Which gaps are buildable, substitutable, or fatal, and at what cost to whom? What early signal would show the mechanism failing?",
+    "completion_check": "The review is complete when source success is evidenced, mechanism and conditions are listed, gaps are classified and costed, and the judgment is conditional with a failure signal. Reopen the review if target conditions change or early signals contradict the mechanism account."
+  },
+  "procedure_steps": [
+    {
+      "number": 1,
+      "text": "Verify the source result on evidence surviving 6.1, noting who it excluded; majority success may rest on exclusion."
+    },
+    {
+      "number": 2,
+      "text": "State the mechanism in causal terms concrete enough to fail: which step produces which change, through whose action."
+    },
+    {
+      "number": 3,
+      "text": "List enabling conditions — authority, skills, relationships, incentives, resources, permissions — including ones too familiar at the source to mention."
+    },
+    {
+      "number": 4,
+      "text": "Compare target conditions: present, weaker, absent, or differently formed."
+    },
+    {
+      "number": 5,
+      "text": "Judge each gap: buildable, substitutable by a local equivalent, or fatal. Cost the building, time and political effort included."
+    },
+    {
+      "number": 6,
+      "text": "Issue the conditional judgment, specifying an early failure signal so failure reads as information, not implementer blame."
+    }
+  ],
+  "semantic_metadata": {
+    "question_types": [
+      "comparative-judgment",
+      "comparative or discriminating inquiry"
+    ],
+    "applicable_objects": [
+      "Origin context and mechanism",
+      "Target context and enabling conditions"
+    ],
+    "required_inputs": [
+      "origin and target contexts",
+      "successful practice and mechanism",
+      "enabling conditions and differences"
+    ],
+    "optional_inputs": null,
+    "preconditions": [
+      "Use it whenever a practice is borrowed across settings, \"it worked there\" is offered as evidence for here, or before scaling a pilot — transfer to a larger, usually less favorable setting. A quick version lists mechanism and three conditions. Where a small trial is cheaper than analysis, trial it (7.5) instead.\n\nThe same discipline applies in research and health settings, where a protocol's results may depend on staffing ratios, case mix, or follow-up intensity that a borrowing site does not share; naming those dependencies before adoption is cheaper than discovering them through avoidable failure, and fairer to the people who would experience it."
+    ],
+    "expected_outputs": [
+      "Transfer limits and adaptation"
+    ],
+    "output_quality_criteria": [
+      "The output is a transfer judgment — adopt, adapt, build first, or do not transfer — with missing conditions named and costed. It passes if the mechanism is concrete enough to be wrong, the source success is evidenced, gaps are classified, and a failure signal is set in advance. A negative result, such as seeking a locally designed equivalent instead, is a successful output."
+    ],
+    "applicability_conditions": [
+      "Use it whenever a practice is borrowed across settings, \"it worked there\" is offered as evidence for here, or before scaling a pilot — transfer to a larger, usually less favorable setting. A quick version lists mechanism and three conditions. Where a small trial is cheaper than analysis, trial it (7.5) instead.\n\nThe same discipline applies in research and health settings, where a protocol's results may depend on staffing ratios, case mix, or follow-up intensity that a borrowing site does not share; naming those dependencies before adoption is cheaper than discovering them through avoidable failure, and fairer to the people who would experience it."
+    ],
+    "exclusion_conditions": [
+      "This is judgment under uncertainty, not prediction, so adoption should usually be staged as a trial with failure signals (7.5). Whether the ends are worth pursuing here is 6.3's question, not this operation's. Hand the conditional judgment to Domain 7, and never let \"proven elsewhere\" travel without its conditions."
+    ],
+    "dependencies": null,
+    "complementary_operations": [],
+    "alternative_operations": null,
+    "handoff_conditions": [
+      "This is judgment under uncertainty, not prediction, so adoption should usually be staged as a trial with failure signals (7.5). Whether the ends are worth pursuing here is 6.3's question, not this operation's. Hand the conditional judgment to Domain 7, and never let \"proven elsewhere\" travel without its conditions."
+    ],
+    "epistemic_limitations": [
+      "This is judgment under uncertainty, not prediction, so adoption should usually be staged as a trial with failure signals (7.5). Whether the ends are worth pursuing here is 6.3's question, not this operation's. Hand the conditional judgment to Domain 7, and never let \"proven elsewhere\" travel without its conditions."
+    ],
+    "completion_criteria": [
+      "The review is complete when source success is evidenced, mechanism and conditions are listed, gaps are classified and costed, and the judgment is conditional with a failure signal. Reopen the review if target conditions change or early signals contradict the mechanism account."
+    ],
+    "reopening_conditions": null
+  },
+  "scholarly_provenance": [
+    {
+      "source_id": "experiment",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Assess transferability: Origin context and mechanism; Target context and enabling conditions; Transfer limits and adaptation. Component-level rationale: Requires fair baselines and contextual transfer conditions; comparisons cannot erase relevant institutional or material differences. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    },
+    {
+      "source_id": "validation",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Assess transferability: Origin context and mechanism; Target context and enabling conditions; Transfer limits and adaptation. Component-level rationale: Requires fair baselines and contextual transfer conditions; comparisons cannot erase relevant institutional or material differences. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    }
+  ],
+  "contract_review": {
+    "input_classification": "provisional information slots; missing evidence must remain explicit",
+    "criteria_form": "natural-language guidance; not machine predicates",
+    "execution_status": "not an executable operation"
+  }
+}

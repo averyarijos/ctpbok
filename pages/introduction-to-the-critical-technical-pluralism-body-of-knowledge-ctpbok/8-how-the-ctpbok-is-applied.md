@@ -8,6 +8,10 @@ folder: introduction-to-the-critical-technical-pluralism-body-of-knowledge-ctpbo
 
 ## 8. How the CTPBOK is applied
 
+![Constitute question and diagnose uncertainty; Select, combine and revise operations; Integrate findings and close provisionally.](images/v3-dev/method-8-how-the-ctpbok-is-applied.png)
+
+*Analytical aid: Constitute question and diagnose uncertainty; Select, combine and revise operations; Integrate findings and close provisionally.*
+
 The CTPBOK is not intended to be applied as a rigid, sequential checklist.
 
 Inquiry is recursive, contextual, and adaptive. An investigation may begin with a causal question, encounter a conceptual ambiguity, and then require historical analysis; it may reveal an unexamined normative assumption, and subsequently return to causal investigation with a revised understanding of the phenomenon.

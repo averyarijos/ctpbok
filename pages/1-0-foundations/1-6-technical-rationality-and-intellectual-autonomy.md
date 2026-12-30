@@ -8,6 +8,12 @@ folder: 1-0-foundations
 
 ## 1.6 Technical rationality and intellectual autonomy
 
+[Scholarly context and related literature](scholarly-reading-map.html#lineage-1-6).
+
+![Consider 1.6.1 Purpose and capability in relation to 1.6.2 Independence of judgment; outcome: Technical rationality and intellectual autonomy — complementary focus areas.](images/v3-dev/method-1-6-technical-rationality-and-intellectual-autonomy.png)
+
+*Analytical aid: Consider 1.6.1 Purpose and capability in relation to 1.6.2 Independence of judgment; outcome: Technical rationality and intellectual autonomy — complementary focus areas.*
+
 **Can the proposed means achieve the stated end?**
 
 [**Quick reference   /   Table 10.1.6**](10-1-foundations.html#table-10-1-6-technical-rationality-and-intellectual-autonomy-1-6)     /     [**Technical rationality**](t-glossary-index.html#t-glossary-index)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
@@ -31,6 +37,10 @@ This component becomes central wherever a tool, system, procedure, or design is 
 Its forward links are to 3.2 and 3.3 on mechanisms and dependencies, 5.4 on realizability of alternatives, and 7.2 on matching commitment to evidence in practice. A complete use leaves the inquirer able to say three things separately: what this capability is, what this deployment does with it, and whether the end it serves survives independent examination.
 
 ### 1.6.1 Purpose and capability
+
+![Consider Technical capability in relation to Particular proposed purpose; outcome: Fit, possible alternative uses and limits.](images/v3-dev/method-1-6-1.png)
+
+*Analytical aid: Consider Technical capability in relation to Particular proposed purpose; outcome: Fit, possible alternative uses and limits.*
 
 [**Quick reference  1.6.1**](10-1-foundations.html#table-10-1-6-technical-rationality-and-intellectual-autonomy-1-6)      /      [**Review questions**](1-6-technical-rationality-and-intellectual-autonomy.html#1-6-1-purpose-and-capability)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 
@@ -95,6 +105,10 @@ What does it let someone do, without its purpose? Which links are untested? Who 
 **Completion check.**  The review is complete when description, marked chain, and control-point map exist and one alternative was considered. Reopen the inquiry when access rules or ownership change.
 
 ### 1.6.2 Independence of judgment
+
+![Consider Given ends and constraints in relation to Consequences of available means; outcome: Retain or reopen ends and means.](images/v3-dev/method-1-6-2.png)
+
+*Analytical aid: Consider Given ends and constraints in relation to Consequences of available means; outcome: Retain or reopen ends and means.*
 
 [**Quick reference  1.6.2**](10-1-foundations.html#table-10-1-6-technical-rationality-and-intellectual-autonomy-1-6)      /      [**Review questions**](1-6-technical-rationality-and-intellectual-autonomy.html#1-6-2-independence-of-judgment)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 

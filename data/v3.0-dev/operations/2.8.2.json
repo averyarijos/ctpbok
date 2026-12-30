@@ -1,0 +1,127 @@
+{
+  "id": "2.8.2",
+  "name": "Verify the construction",
+  "domain_id": "2.0",
+  "component_id": "2.8",
+  "source": {
+    "edition": "2.0",
+    "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+    "path": "pages/2-0-constitution-of-inquiry/2-8-representation-and-modeling.md",
+    "blob_sha": "4f48daa4c4e3735b91afa62885126deb1d16fc4c",
+    "line_start": 107,
+    "line_end": 172,
+    "route": "2-8-representation-and-modeling.html#2-8-2-verify-the-construction"
+  },
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "status": "draft normalized natural-language contract; formal semantics and author review pending",
+  "source_fields": {
+    "in_practice": "Trace one case by hand, inspect units and boundary rules, and check extreme cases against the specification. A model that assigns the same crew to simultaneous visits, for example, violates its own capacity assumption even if its average looks plausible.",
+    "definition": "Verifying the construction is the fidelity-to-specification check that determines whether a representation behaves as its own specification requires on cases whose correct handling is known independently, by tracing a case by hand and inspecting units, boundary rules, capacity and conservation constraints, and extreme cases.\n\nIt distinguishes a demonstrated defect from a limitation of the specification itself, and its output is a scoped record of cases tested, defects found and fixed, and regions untested; passing verification says nothing about fidelity to the world, which is validation's question (2.8.3).",
+    "purpose": "Between specification and implementation, errors enter quietly: a unit mismatch, a boundary rule that double-counts, a capacity constraint stated in prose but absent in the spreadsheet, a category that swallows cases it should exclude. Verification addresses this gap. It asks the narrow, answerable question: does this representation behave as its own specification requires, on cases where the correct behavior is known independently?\n\nIt sits between form choice (2.8.1) and validation (2.8.3), protecting both: validating an unverified model wastes fresh evidence on what may be a coding error.",
+    "key_distinctions": "•\tVerification is fidelity to specification, whereas validation is fidelity to purpose and world (2.8.3). Passing one says nothing about the other.\n\n•\tUnits state what each quantity counts, such as crew-hours versus crews, applications versus applicants, or stock versus flow. Unit errors survive plausibility checks because magnitudes stay familiar.\n\n•\tBoundary rules state what enters, exits, or is excluded at the edges: start and end times, eligibility cutoffs, and cases counted twice or never.\n\n•\tExtreme cases include zero input, maximum load, simultaneous demands, and empty categories. Constructions reveal their assumptions at extremes, where averages cannot hide them.\n\n•\tA defect is a demonstrated departure from specification, as distinct from a limitation, in which the specification works as intended but does not serve the use.",
+    "applicability_guidance": "Use it whenever a representation's output will be acted on, after any change to formulas, categories, or code, and before validation consumes held-out evidence. It adds little for a sketch explicitly labeled exploratory and never quoted, but sketches have a way of being quoted, so the label must travel with the numbers.",
+    "input_guidance": "The model or representation itself, its specification — intended relationships, units, boundary rules, and capacity assumptions — and at least one case whose correct handling can be determined by hand are required. If no written specification exists, verification first requires reconstructing one from the builder's intent, and that reconstruction is itself a finding: an unspecified model cannot be verified, only admired.",
+    "procedure_guidance": "**1.**\tAssemble the specification in one place: relationships, units, boundaries, constraints. Note any element that exists only as habit.\n\n**2.**\tTrace one ordinary case by hand through every step, comparing intermediate values, not just the final result. Discrepancies localize defects.\n\n**3.**\t**Inspect units at every junction where quantities combine.** Ask of each total: a total of what, over what period, counted once?\n\n**4.**\tTest boundary rules with cases designed to fall on the edge: the application submitted at closing time, the job spanning two weeks, the person in two categories.\n\n**5.**\tCheck extreme cases against the specification: zero arrivals, double load, all demands simultaneous, a category empty. The construction should behave as specified, even if the behavior is unrealistic — realism is validation's question.\n\n**6.**\tCheck capacity and conservation constraints directly: no crew in two places, no stock created from nothing, totals that reconcile across views.\n\n**7.**\tRecord defects found, fixes made, and cases tested, so \"verified\" means a list of passed checks rather than a feeling. Order is flexible except that the specification must precede the tests; testing against unstated expectations verifies nothing.",
+    "tools_and_techniques": "The §10 tools are hand calculation and the extreme-case test. Hand calculation's strength is independence — it does not share the model's assumptions about its own steps; its distortion is scale, since only simple cases can be traced, and defects may hide in complexity. Reconciliation — requiring two independent routes to the same total to agree — substitutes well in accounting-like models. Any substitute must preserve independence from the construction being checked; re-running the same formulas is not verification.",
+    "output_and_quality_guidance": "The output is verified behavior for tested cases plus a defect list: what was checked, what failed, what was fixed, what remains untested. It passes if a skeptic can repeat the hand trace, if constraints are demonstrated rather than asserted, and if untested regions are named. A complete negative result — the construction cannot be made to match its specification, or no specification can be recovered — properly blocks validation and use until repaired. \"Verified\" must never be reported without its scope: verified for these cases, against this specification.",
+    "worked_example": "A housing repairs service builds a scheduling model: available operative-hours against job hours, by week. Verification traces one week by hand and finds the model counts a two-person job as two jobs in demand but one in capacity — a unit inconsistency inflating apparent backlog. Boundary testing shows jobs raised late Friday are counted in both weeks.\n\nThe extreme case is decisive: set demand to eight five-hour jobs in one morning with two crews, and the model, working in weekly totals, reports exact capacity while assigning crews to simultaneous visits — violating its own assumption that a crew does one job at a time. The defect is structural, not arithmetic: the construction cannot represent simultaneity, so its specification is revised to state plainly that it verifies weekly labor totals only, and a route-level representation is required for appointment promises.",
+    "failure_modes_and_corrections": "One failure checks outputs for plausibility instead of checking the construction against its specification, and another traces a case using the model's own intermediate values, so that the error checks itself. Testing only typical cases lets defects hide inside averages, and fixing defects without recording them allows the same class of error to return. The CTP misuse is stamping 'verified' as a general warrant, a decorative rigor that licenses stronger claims than the checks support.",
+    "limits_and_handoffs": "Verification cannot detect a wrong specification faithfully implemented, a wrong form correctly built, or false assumptions consistently applied; those belong to 2.8.1 and 2.8.3. Objection: hand-tracing is slow and old-fashioned beside automated tests. Automated tests are welcome — they are hand calculations made repeatable — provided their expected values were derived independently rather than copied from the model's own output. Hand off to validation only with the defect list closed or explicitly carried, since open defects contaminate every empirical comparison.",
+    "review_and_closure": "Can one case be traced by hand to the same result? Do units and boundaries survive edge cases? Does the construction respect its own capacity constraints at extremes?",
+    "completion_check": "The review is complete when tested cases, defects, and untested regions are listed. Reopen after any change to formulas, categories, or data feeds, however small it looks."
+  },
+  "procedure_steps": [
+    {
+      "number": 1,
+      "text": "Assemble the specification in one place: relationships, units, boundaries, constraints. Note any element that exists only as habit."
+    },
+    {
+      "number": 2,
+      "text": "Trace one ordinary case by hand through every step, comparing intermediate values, not just the final result. Discrepancies localize defects."
+    },
+    {
+      "number": 3,
+      "text": "**Inspect units at every junction where quantities combine.** Ask of each total: a total of what, over what period, counted once?"
+    },
+    {
+      "number": 4,
+      "text": "Test boundary rules with cases designed to fall on the edge: the application submitted at closing time, the job spanning two weeks, the person in two categories."
+    },
+    {
+      "number": 5,
+      "text": "Check extreme cases against the specification: zero arrivals, double load, all demands simultaneous, a category empty. The construction should behave as specified, even if the behavior is unrealistic — realism is validation's question."
+    },
+    {
+      "number": 6,
+      "text": "Check capacity and conservation constraints directly: no crew in two places, no stock created from nothing, totals that reconcile across views."
+    },
+    {
+      "number": 7,
+      "text": "Record defects found, fixes made, and cases tested, so \"verified\" means a list of passed checks rather than a feeling. Order is flexible except that the specification must precede the tests; testing against unstated expectations verifies nothing."
+    }
+  ],
+  "semantic_metadata": {
+    "question_types": [
+      "representation",
+      "constructive or trace inquiry"
+    ],
+    "applicable_objects": [
+      "Specification and model",
+      "Hand trace, units and extremes"
+    ],
+    "required_inputs": [
+      "model or representation",
+      "construction specification",
+      "test cases, units and rules"
+    ],
+    "optional_inputs": null,
+    "preconditions": [
+      "Use it whenever a representation's output will be acted on, after any change to formulas, categories, or code, and before validation consumes held-out evidence. It adds little for a sketch explicitly labeled exploratory and never quoted, but sketches have a way of being quoted, so the label must travel with the numbers."
+    ],
+    "expected_outputs": [
+      "Verified construction or corrected error"
+    ],
+    "output_quality_criteria": [
+      "The output is verified behavior for tested cases plus a defect list: what was checked, what failed, what was fixed, what remains untested. It passes if a skeptic can repeat the hand trace, if constraints are demonstrated rather than asserted, and if untested regions are named. A complete negative result — the construction cannot be made to match its specification, or no specification can be recovered — properly blocks validation and use until repaired. \"Verified\" must never be reported without its scope: verified for these cases, against this specification."
+    ],
+    "applicability_conditions": [
+      "Use it whenever a representation's output will be acted on, after any change to formulas, categories, or code, and before validation consumes held-out evidence. It adds little for a sketch explicitly labeled exploratory and never quoted, but sketches have a way of being quoted, so the label must travel with the numbers."
+    ],
+    "exclusion_conditions": [
+      "Verification cannot detect a wrong specification faithfully implemented, a wrong form correctly built, or false assumptions consistently applied; those belong to 2.8.1 and 2.8.3. Objection: hand-tracing is slow and old-fashioned beside automated tests. Automated tests are welcome — they are hand calculations made repeatable — provided their expected values were derived independently rather than copied from the model's own output. Hand off to validation only with the defect list closed or explicitly carried, since open defects contaminate every empirical comparison."
+    ],
+    "dependencies": null,
+    "complementary_operations": [],
+    "alternative_operations": null,
+    "handoff_conditions": [
+      "Verification cannot detect a wrong specification faithfully implemented, a wrong form correctly built, or false assumptions consistently applied; those belong to 2.8.1 and 2.8.3. Objection: hand-tracing is slow and old-fashioned beside automated tests. Automated tests are welcome — they are hand calculations made repeatable — provided their expected values were derived independently rather than copied from the model's own output. Hand off to validation only with the defect list closed or explicitly carried, since open defects contaminate every empirical comparison."
+    ],
+    "epistemic_limitations": [
+      "Verification cannot detect a wrong specification faithfully implemented, a wrong form correctly built, or false assumptions consistently applied; those belong to 2.8.1 and 2.8.3. Objection: hand-tracing is slow and old-fashioned beside automated tests. Automated tests are welcome — they are hand calculations made repeatable — provided their expected values were derived independently rather than copied from the model's own output. Hand off to validation only with the defect list closed or explicitly carried, since open defects contaminate every empirical comparison."
+    ],
+    "completion_criteria": [
+      "The review is complete when tested cases, defects, and untested regions are listed. Reopen after any change to formulas, categories, or data feeds, however small it looks."
+    ],
+    "reopening_conditions": null
+  },
+  "scholarly_provenance": [
+    {
+      "source_id": "assessment",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Verify the construction: Specification and model; Hand trace, units and extremes; Verified construction or corrected error. Component-level rationale: Representation, construction verification and inference validation have different tests; model adequacy is purpose-specific. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    },
+    {
+      "source_id": "validation",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Verify the construction: Specification and model; Hand trace, units and extremes; Verified construction or corrected error. Component-level rationale: Representation, construction verification and inference validation have different tests; model adequacy is purpose-specific. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    }
+  ],
+  "contract_review": {
+    "input_classification": "provisional information slots; missing evidence must remain explicit",
+    "criteria_form": "natural-language guidance; not machine predicates",
+    "execution_status": "not an executable operation"
+  }
+}

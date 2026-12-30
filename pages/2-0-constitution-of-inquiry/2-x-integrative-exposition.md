@@ -8,6 +8,10 @@ folder: 2-0-constitution-of-inquiry
 
 ## 2.X Integrative exposition
 
+![Consider Problem framing and concept boundaries in relation to Levels, standpoint and representation; outcome: Well-constituted question.](images/v3-dev/method-2-x-integrative-exposition.png)
+
+*Analytical aid: Consider Problem framing and concept boundaries in relation to Levels, standpoint and representation; outcome: Well-constituted question.*
+
 From abstraction to representation. A model inherits the exclusions of the abstraction it expresses. When its results fail, check the calculations, then ask whether the original category grouped together cases that need different treatment.
 
 Constitutive scope. Consider a clinic that meets its wait-time target by transferring complex cases. The clinic, referral network and individual patient are different reference objects. Set a boundary (§2.3), align the observation and claim units (§2.4), and determine what the metric omits (§2.7–2.8). The clinic may be a totality for staffing analysis and a particular within the network. Moving between those roles requires an explicit mediation claim, not a change of vocabulary alone.

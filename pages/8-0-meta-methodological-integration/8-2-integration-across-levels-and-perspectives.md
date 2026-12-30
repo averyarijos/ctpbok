@@ -8,6 +8,8 @@ folder: 8-0-meta-methodological-integration
 
 ## 8.2 Integration across levels and perspectives
 
+[Scholarly context and related literature](scholarly-reading-map.html#lineage-8-2).
+
 ![Figure 8.2   Both reports can be accurate because the form changes where the work takes place. Retain the scope of each finding when combining them (§8.2).](images/figure-8-2.png)
 
 **Figure 8.2**   Both reports can be accurate because the form changes where the work takes place. Retain the scope of each finding when combining them (§8.2).
@@ -37,6 +39,10 @@ The corrective is built into the component: a level earns its place only if a co
 Integration becomes central whenever an explanation must cross from rules to conduct, from aggregates to cases, or from conditions to meanings — which is to say, in most inquiries about institutions and the people inside them. Its output is a connected account whose joints are visible: each claim at its own level, each transition stated and supported or marked as a gap, and the residue of what no included perspective establishes named rather than papered over.
 
 ### 8.2.1 Build a connecting explanation
+
+![One level or perspective; Connecting action or mechanism; Integrated explanation.](images/v3-dev/method-8-2-1.png)
+
+*Analytical aid: One level or perspective; Connecting action or mechanism; Integrated explanation.*
 
 [**Quick reference  8.2.1**](10-8-meta-methodological-integration.html#table-10-8-2-integration-across-levels-and-perspectives-8-2)      /      [**Review questions**](8-2-integration-across-levels-and-perspectives.html#8-2-1-build-a-connecting-explanation)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 
@@ -95,6 +101,10 @@ Who must do what differently for this condition to reach that outcome? Which lin
 **Completion check.**  The review is complete when links carry support or marked gaps, a rival was considered, and feedback is addressed. Reopening condition: a broken link, a site where the passage differs, or intervention effects the chain did not predict. Where constitutive scope changes, record the boundary, mediation and warrant before extending the result.
 
 ### 8.2.2 Preserve differences in scope
+
+![Consider Local account and warranted scope in relation to Aggregate pattern and warranted scope; outcome: Combined account without scope inflation.](images/v3-dev/method-8-2-2.png)
+
+*Analytical aid: Consider Local account and warranted scope in relation to Aggregate pattern and warranted scope; outcome: Combined account without scope inflation.*
 
 [**Quick reference  8.2.2**](10-8-meta-methodological-integration.html#table-10-8-2-integration-across-levels-and-perspectives-8-2)      /      [**Review questions**](8-2-integration-across-levels-and-perspectives.html#8-2-2-preserve-differences-in-scope)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 

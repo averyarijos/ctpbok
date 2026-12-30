@@ -8,6 +8,10 @@ folder: introduction-to-the-critical-technical-pluralism-body-of-knowledge-ctpbo
 
 ## 12. Intended audience and scope of application
 
+![Consider Individuals and professional practitioners in relation to Organizations, researchers and AI systems; outcome: Contextual application without uniform purposes.](images/v3-dev/method-12-intended-audience-and-scope-of-application.png)
+
+*Analytical aid: Consider Individuals and professional practitioners in relation to Organizations, researchers and AI systems; outcome: Contextual application without uniform purposes.*
+
 The CTPBOK is intended for individuals and institutions engaged in intellectual, analytical, professional, educational, or practical inquiry.
 
 Its potential users include researchers, analysts, engineers, project managers, systems practitioners, organizational leaders, educators, policymakers, philosophers, students, and developers of artificial intelligence systems.

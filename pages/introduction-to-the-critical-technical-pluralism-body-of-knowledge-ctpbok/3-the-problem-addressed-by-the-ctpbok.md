@@ -8,6 +8,10 @@ folder: introduction-to-the-critical-technical-pluralism-body-of-knowledge-ctpbo
 
 ## 3. The problem addressed by the CTPBOK
 
+![Consider Access to isolated techniques in relation to Unexamined framing and method selection; outcome: Coordinate intellectual work to fit the problem.](images/v3-dev/method-3-the-problem-addressed-by-the-ctpbok.png)
+
+*Analytical aid: Consider Access to isolated techniques in relation to Unexamined framing and method selection; outcome: Coordinate intellectual work to fit the problem.*
+
 The central problem the CTPBOK addresses can be characterized as the problem of methodological coordination.
 
 Given a phenomenon, question, objective, or practical difficulty, how should an inquirer determine which intellectual operations are necessary? How should those operations be performed, how should their findings be integrated, and under what conditions should the resulting judgment be accepted, rejected, or revised?

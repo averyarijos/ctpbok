@@ -1,0 +1,129 @@
+{
+  "id": "8.1.1",
+  "name": "Identify the decisive uncertainty",
+  "domain_id": "8.0",
+  "component_id": "8.1",
+  "source": {
+    "edition": "2.0",
+    "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+    "path": "pages/8-0-meta-methodological-integration/8-1-selection-of-intellectual-operations.md",
+    "blob_sha": "9972e2ed950482008fc4505f41c67c3b496f4026",
+    "line_start": 39,
+    "line_end": 96,
+    "route": "8-1-selection-of-intellectual-operations.html#8-1-1-identify-the-decisive-uncertainty"
+  },
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "status": "draft normalized natural-language contract; formal semantics and author review pending",
+  "source_fields": {
+    "in_practice": "Ask which unanswered question could change the judgment. If parties agree that a procedure reduces delay but dispute the right to impose it, another timing study has little power to settle their disagreement, because the blocking uncertainty concerns legitimacy rather than timing.",
+    "definition": "Identifying the decisive uncertainty is the selection operation that tests each unresolved premise counterfactually — varying it across its plausible range to see whether any answer would change the explanation, preferred option, or action — and ranks the survivors by consequence, reducibility, and time to resolve. Its output is a priority question, classified by kind and matched to an operation; it does not itself answer that question.",
+    "purpose": "Attention flows to what is measurable, fundable, familiar, or loudly contested; none guarantees consequence. This operation supplies the missing test: an uncertainty matters, for present purposes, in proportion to what would be believed or done differently once it is resolved. A question peripheral by disciplinary habit may prove to be the premise the judgment pivots on.\n\nIt sits at the entry to inquiry and wherever inquiry stalls, drawing on 2.6 and feeding every analysis domain. It does not answer the question it identifies; its product is a priority and a matched mode of thought. Its value is preventing a well-executed study of a question no judgment depended on.",
+    "key_distinctions": "A decisive uncertainty is an unanswered question at least one plausible answer to which would change the explanation, preferred option, or action. An interesting uncertainty enriches understanding without altering a pending judgment; a residual uncertainty is carried into the conclusion as a qualification.\n\nDecision sensitivity is how much the judgment moves as a premise varies — a premise can be highly uncertain yet insensitive, if every plausible value supports the same action. Uncertainty about the world is reducible by evidence; disagreement about criteria is clarified, not dissolved, by facts, though facts change what criteria cost.",
+    "applicability_guidance": "Use it when a study is proposed and no one can say what finding would change the decision, when parties supply evidence past each other, when resources force a choice among inquiries, and before difficult-to-reverse commitments. Quick use is one sentence; contested use makes rival judgments explicit. Skip elaboration when the blocking question is obvious and already addressed, or when delay is the harm and a reversible step can proceed meanwhile. If the question itself is misconceived, 2.0 goes first.",
+    "input_guidance": "Four inputs are needed: (1) the judgment at stake, stated as a choice among named alternatives or as a claim with rivals; (2) the unresolved premises, with their source and warrant; (3) the plausible range of answers to each premise; and (4) the constraints of time, cost, and access, including who bears the cost of delay. If alternatives cannot be named, that is itself the finding: the uncertainty is probably conceptual or possibilistic, and generating alternatives (5.0) comes first. Where ranges are unknown, proceed by a stated assumption and mark the ranking as conditional on it.",
+    "procedure_guidance": "**1.**\tState the judgment: what will be decided or claimed, by whom, by when. \"Understand the problem better\" supports no sensitivity test; narrow until a change of mind is describable.\n\n**2.**\tList unresolved premises, including undisputed ones, where decisive uncertainties hide.\n\n**3.**\tVary each premise across its plausible range, holding others fixed. Premises that never move the option, scope, or next action are set aside, however uncertain.\n\n**4.**\tCompare surviving premises by consequence, reducibility, and time to resolve. A less pivotal question answerable this week may outrank a pivotal one unanswerable before the deadline; record the trade-off.\n\n**5.**\tClassify the winning uncertainty by kind — conceptual, causal, normative, material, strategic, interpretive — and match it to the operation addressing that kind. This classification is the handoff.\n\n**6.**\tState in advance what each plausible answer would lead you to do or conclude.\n\n**7.**\tRecord uncertainties deliberately not pursued, with reasons, so an honest reopening condition can later be set (8.4.2).",
+    "tools_and_techniques": "Section 10 recommends the decision sensitivity check: vary one unresolved premise at a time; identify which answer would most change the explanation or action. Its distortion is false precision from invented ranges; ranges are only as defensible as their sources.\n\nImplied companions: a premise inventory, consequence-against-reducibility comparison, and pre-mortem questioning — what finding would make us regret this choice? Substitution rule: another tool is acceptable when it preserves the inference, the counterfactual test of whether an answer would change the judgment, and fits the setting better. A discussion genuinely varying premises is more useful than a spreadsheet merely scoring them.",
+    "output_and_quality_guidance": "Output: a priority question, its kind, the matched operation, pre-stated implications of each plausible answer, and a record of set-aside uncertainties. It passes if an independent reader can say what finding would change the judgment and what would then happen; if every answer leads to the same action, the question was not decisive. A complete negative result is legitimate: where no accessible inquiry would change the judgment in time, act under stated uncertainty with monitoring rather than commission inert research.",
+    "worked_example": "A library system considers replacing staffed evening hours with self-service access. Staff propose a satisfaction survey, administrators a count of evening visits, and neighbors object that the branch is a supervised place for teenagers. Varying demand moves the efficiency case but not the objection, which concerns what the service is for. Varying the definition of service moves everything: if supervised presence is part of the service, conversion is a cut, not a format change, and costs must be compared again.\n\nThe decisive uncertainty is conceptual and normative before empirical; clarification and deliberation come first, after which visit counts disaggregated by who is present become informative. Had the definition been agreed and only demand disputed, the same procedure would select the counting study at once — and deliberation would be the delay.",
+    "failure_modes_and_corrections": "In measurability capture, the easiest uncertainty to quantify is called decisive. In sensitivity theater, premises are varied across ranges nobody believes. In premise blindness, only disputed premises are ranked while an undisputed one carries the judgment. In decisive-question inflation, everything is pivotal, so nothing is selected. The CTP-specific failure is citing 8.1.1, or traversing all eight domains as a thoroughness ritual, while the blocking question goes unnamed — decorative numbering replacing the counterfactual test.",
+    "limits_and_handoffs": "Sensitivity depends on the alternatives and ranges supplied, and it can be gamed with a straw alternative or a truncated range, so rival framings must be made explicit rather than averaged. The operation also cannot value knowledge that matters independently of the pending decision — for accountability, or for excluded experience — which 8.8 preserves. The handoff rule is strict: the output licenses a priority, not a conclusion, and it is never evidence that the answer will favor any party.",
+    "review_and_closure": "What finding would change our minds, and what would we then do? Which premise, if wrong, embarrasses the judgment? Are we disputing facts, meanings, or criteria?",
+    "completion_check": "The review is complete when priority, kind, matched operation, and each answer's implications are written down, with set-asides recorded. Reopening condition: a new alternative, changed deadline, or a set-aside premise proving load-bearing."
+  },
+  "procedure_steps": [
+    {
+      "number": 1,
+      "text": "State the judgment: what will be decided or claimed, by whom, by when. \"Understand the problem better\" supports no sensitivity test; narrow until a change of mind is describable."
+    },
+    {
+      "number": 2,
+      "text": "List unresolved premises, including undisputed ones, where decisive uncertainties hide."
+    },
+    {
+      "number": 3,
+      "text": "Vary each premise across its plausible range, holding others fixed. Premises that never move the option, scope, or next action are set aside, however uncertain."
+    },
+    {
+      "number": 4,
+      "text": "Compare surviving premises by consequence, reducibility, and time to resolve. A less pivotal question answerable this week may outrank a pivotal one unanswerable before the deadline; record the trade-off."
+    },
+    {
+      "number": 5,
+      "text": "Classify the winning uncertainty by kind — conceptual, causal, normative, material, strategic, interpretive — and match it to the operation addressing that kind. This classification is the handoff."
+    },
+    {
+      "number": 6,
+      "text": "State in advance what each plausible answer would lead you to do or conclude."
+    },
+    {
+      "number": 7,
+      "text": "Record uncertainties deliberately not pursued, with reasons, so an honest reopening condition can later be set (8.4.2)."
+    }
+  ],
+  "semantic_metadata": {
+    "question_types": [
+      "method-selection",
+      "comparative or discriminating inquiry"
+    ],
+    "applicable_objects": [
+      "Current possible judgments",
+      "Uncertainty capable of changing judgment"
+    ],
+    "required_inputs": [
+      "inquiry purpose",
+      "current credible judgments",
+      "unresolved uncertainties"
+    ],
+    "optional_inputs": null,
+    "preconditions": [
+      "Use it when a study is proposed and no one can say what finding would change the decision, when parties supply evidence past each other, when resources force a choice among inquiries, and before difficult-to-reverse commitments. Quick use is one sentence; contested use makes rival judgments explicit. Skip elaboration when the blocking question is obvious and already addressed, or when delay is the harm and a reversible step can proceed meanwhile. If the question itself is misconceived, 2.0 goes first."
+    ],
+    "expected_outputs": [
+      "Decisive question and suitable operation"
+    ],
+    "output_quality_criteria": [
+      "Output: a priority question, its kind, the matched operation, pre-stated implications of each plausible answer, and a record of set-aside uncertainties. It passes if an independent reader can say what finding would change the judgment and what would then happen; if every answer leads to the same action, the question was not decisive. A complete negative result is legitimate: where no accessible inquiry would change the judgment in time, act under stated uncertainty with monitoring rather than commission inert research."
+    ],
+    "applicability_conditions": [
+      "Use it when a study is proposed and no one can say what finding would change the decision, when parties supply evidence past each other, when resources force a choice among inquiries, and before difficult-to-reverse commitments. Quick use is one sentence; contested use makes rival judgments explicit. Skip elaboration when the blocking question is obvious and already addressed, or when delay is the harm and a reversible step can proceed meanwhile. If the question itself is misconceived, 2.0 goes first."
+    ],
+    "exclusion_conditions": [
+      "Sensitivity depends on the alternatives and ranges supplied, and it can be gamed with a straw alternative or a truncated range, so rival framings must be made explicit rather than averaged. The operation also cannot value knowledge that matters independently of the pending decision — for accountability, or for excluded experience — which 8.8 preserves. The handoff rule is strict: the output licenses a priority, not a conclusion, and it is never evidence that the answer will favor any party."
+    ],
+    "dependencies": null,
+    "complementary_operations": [
+      "8.8.1"
+    ],
+    "alternative_operations": null,
+    "handoff_conditions": [
+      "Sensitivity depends on the alternatives and ranges supplied, and it can be gamed with a straw alternative or a truncated range, so rival framings must be made explicit rather than averaged. The operation also cannot value knowledge that matters independently of the pending decision — for accountability, or for excluded experience — which 8.8 preserves. The handoff rule is strict: the output licenses a priority, not a conclusion, and it is never evidence that the answer will favor any party."
+    ],
+    "epistemic_limitations": [
+      "Sensitivity depends on the alternatives and ranges supplied, and it can be gamed with a straw alternative or a truncated range, so rival framings must be made explicit rather than averaged. The operation also cannot value knowledge that matters independently of the pending decision — for accountability, or for excluded experience — which 8.8 preserves. The handoff rule is strict: the output licenses a priority, not a conclusion, and it is never evidence that the answer will favor any party."
+    ],
+    "completion_criteria": [
+      "The review is complete when priority, kind, matched operation, and each answer's implications are written down, with set-asides recorded. Reopening condition: a new alternative, changed deadline, or a set-aside premise proving load-bearing."
+    ],
+    "reopening_conditions": null
+  },
+  "scholarly_provenance": [
+    {
+      "source_id": "decision",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Identify the decisive uncertainty: Current possible judgments; Uncertainty capable of changing judgment; Decisive question and suitable operation. Component-level rationale: Selects a relevant inquiry operation based on uncertainty, not habit; choice and switching remain contextual. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    },
+    {
+      "source_id": "pragmatism",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Identify the decisive uncertainty: Current possible judgments; Uncertainty capable of changing judgment; Decisive question and suitable operation. Component-level rationale: Selects a relevant inquiry operation based on uncertainty, not habit; choice and switching remain contextual. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    }
+  ],
+  "contract_review": {
+    "input_classification": "provisional information slots; missing evidence must remain explicit",
+    "criteria_form": "natural-language guidance; not machine predicates",
+    "execution_status": "not an executable operation"
+  }
+}

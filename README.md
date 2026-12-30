@@ -1,7 +1,6 @@
 # Welcome to the CTPBOK
 
-**The Critical Technical Pluralism Body of Knowledge (CTPBOK), Reference
-Edition Version 2.0**, by Avery Rijos.
+**The Critical Technical Pluralism Body of Knowledge (CTPBOK), Version 3.0 web edition**, by Avery Rijos.
 
 👉 **Read it online: https://averyarijos.github.io/ctpbok/**
 
@@ -14,7 +13,7 @@ hidden assumption, a contested value, an unexamined alternative — and choose
 the analytical operations that actually address that uncertainty.
 
 It is organized as **eight domains, 64 components, and 143 operations**,
-with 175 tables and 67 figures. Think of it the way engineers use a body of
+with the v2.0 reference's 175 tables and 67 original figures, and new explanatory visuals in v3.0. Think of it the way engineers use a body of
 knowledge: you do not read it cover to cover before starting work; you look
 up the part that matches the difficulty in front of you.
 
@@ -57,16 +56,12 @@ or number (for example, "4.1 Assumption analysis").
 
 ## The authoritative edition
 
-This website presents the complete Reference Edition Version 2.0, checked
-1:1 against the published edition. The authoritative text is the Word/PDF
-Reference Edition, published open access on Zenodo:
+This website presents the living Version 3.0 web revision, built on the archived Reference Edition Version 2.0. The archival Word/PDF publication remains available on Zenodo:
 
 - **Version 2.0:** [doi:10.5281/zenodo.25736733](https://doi.org/10.5281/zenodo.25736733)
 - **All versions:** doi:10.5281/zenodo.25640933
 
-If this site and the published edition ever appear to differ, the published
-edition governs. `BUILD-REPORT.md` in this repository records the
-completeness verification of this site against the source document.
+Version 3.0 introduces new theoretical, scholarly, practical, visual and computational material for open review. See [publication status](docs/v3-publication-status.md) for review limits. `BUILD-REPORT.md` records verification of the original v2.0 source.
 
 ## License and reuse
 
@@ -99,13 +94,12 @@ Structure:
 
 - `index.md` — site homepage
 - `pages/` — one Markdown article per unit, with `title` / `sidebar` /
-  `permalink` / `folder` front matter; concatenating the articles in
-  sidebar order reproduces the full v2.0 text
+  `permalink` / `folder` front matter; retains the v2.0 articles and adds reviewed web-revision material
 - `_data/sidebars/mydoc_sidebar.yml` — left sidebar table of contents
 - `_data/topnav.yml` — top navigation bar
 - `_layouts/`, `_includes/`, `assets/` — original layouts/CSS/JS written
   for this build (no third-party code, content, or branding copied)
-- `images/` — all 67 figures extracted from the source DOCX, stored as
+- `images/` — the original figures plus new web-edition graphics, stored as
   base64 text (`images/*.png.b64`) and decoded to PNG by GitHub Actions
   before the Jekyll build; decode locally with
   `python3 tools/decode_images.py` (this replaces the `.b64` files with

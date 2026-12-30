@@ -8,6 +8,10 @@ folder: 8-0-meta-methodological-integration
 
 ## 8.X Integrative exposition
 
+![Consider Selection, integration and conflict in relation to Closure, reflexivity, economy and validation; outcome: Proportionate coordinated inquiry.](images/v3-dev/method-8-x-integrative-exposition.png)
+
+*Analytical aid: Consider Selection, integration and conflict in relation to Closure, reflexivity, economy and validation; outcome: Proportionate coordinated inquiry.*
+
 Judging the inquiry itself. An extra method earns its place when its contribution survives challenge and warrants the effort it consumes. The same standard applies to CTP. A shorter inquiry that protects the same interests and reaches an equally sound conclusion is evidence for using less of the framework.
 
 Constitutive integration and economy. The analyst should connect claims about local capacity to whole-network feasibility by specifying shared specialists, referral rules and causal effects. If two findings have different scopes, preserve both rather than treating them as contradictions (§8.2–8.3). Where the bridge is uncertain, make closure conditional (§8.4). Where existing operations already answer the question, avoid additional mapping (§8.8). The architecture’s own constitutive rules and the benefits and costs of this new distinction remain open to revision and comparative testing (§8.5, §8.9).

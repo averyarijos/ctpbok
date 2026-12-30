@@ -8,6 +8,8 @@ folder: 3-0-analysis-of-actuality
 
 ## 3.7 Processual and temporal thinking
 
+[Scholarly context and related literature](scholarly-reading-map.html#lineage-3-7).
+
 ![Figure 3.4   The apparent gain depends on when the review ends. Follow maintenance deferrals long enough to observe their effect on downtime (§3.7).](images/figure-3-4.png)
 
 **Figure 3.4**   The apparent gain depends on when the review ends. Follow maintenance deferrals long enough to observe their effect on downtime (§3.7).
@@ -35,6 +37,10 @@ This component becomes central whenever evaluation, blame, or remedy depends on 
 It supports dependency and feedback analysis (3.5), because a delay inside a feedback loop changes the loop's behavior, and intervention design (7.3), because sequencing and lag determine when a pilot can be judged. Its characteristic limit is the mirror of its strength: a well-ordered timeline is not yet a causal account, and forcing feedback-dominated or simultaneous processes into a single linear sequence distorts exactly what the component is meant to reveal.
 
 ### 3.7.1 Order and delay
+
+![Change in condition; Visibility, lag and action; Timed consequences and uncertainty.](images/v3-dev/method-3-7-1.png)
+
+*Analytical aid: Change in condition; Visibility, lag and action; Timed consequences and uncertainty.*
 
 [**Quick reference  3.7.1**](10-3-analysis-of-actuality.html#table-10-3-7-processual-and-temporal-thinking-3-7)      /      [**Review questions**](3-7-processual-and-temporal-thinking.html#3-7-1-order-and-delay)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 
@@ -99,6 +105,10 @@ When did the condition change, and when could each actor observe it? What must h
 **Completion check.**  The review is complete when dates are sourced and typed, exposure and lag explicit, uncertain orderings listed, and the earliest defensible evaluation date stated. Reopen the review if new records shift a date across the exposure boundary, or the lag expires without the predicted change.
 
 ### 3.7.2 Recurrence and accumulation
+
+![Consider Arrivals or additions per period in relation to Completions or losses per period; outcome: Accumulating or declining stock.](images/v3-dev/method-3-7-2.png)
+
+*Analytical aid: Consider Arrivals or additions per period in relation to Completions or losses per period; outcome: Accumulating or declining stock.*
 
 [**Quick reference  3.7.2**](10-3-analysis-of-actuality.html#table-10-3-7-processual-and-temporal-thinking-3-7)      /      [**Review questions**](3-7-processual-and-temporal-thinking.html#3-7-2-recurrence-and-accumulation)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 

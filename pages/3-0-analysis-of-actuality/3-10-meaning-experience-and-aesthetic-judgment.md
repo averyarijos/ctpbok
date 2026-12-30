@@ -8,6 +8,8 @@ folder: 3-0-analysis-of-actuality
 
 ## 3.10 Meaning, experience and aesthetic judgment
 
+[Scholarly context and related literature](scholarly-reading-map.html#lineage-3-10).
+
 ![Figure 3.5   Several meanings fit the same silence. Compare participants’ accounts with the sequence of events before attributing agreement (§3.10).](images/figure-3-5.png)
 
 **Figure 3.5**   Several meanings fit the same silence. Compare participants’ accounts with the sequence of events before attributing agreement (§3.10).
@@ -39,6 +41,10 @@ This component becomes central when interpretation is itself the object: testimo
 Its outputs — situated descriptions, contextual readings with unresolved ambiguity, and accounts of how form shapes experience — may complete an interpretive inquiry on their own, or inform a decision without being reduced to a metric.
 
 ### 3.10.1 Describe before explaining
+
+![Lived occasion in own terms; Attention, experience and concrete detail; Description prior to explanation.](images/v3-dev/method-3-10-1.png)
+
+*Analytical aid: Lived occasion in own terms; Attention, experience and concrete detail; Description prior to explanation.*
 
 [**Quick reference  3.10.1**](10-3-analysis-of-actuality.html#table-10-3-10-meaning-experience-and-aesthetic-judgment-3-10)      /      [**Review questions**](3-10-meaning-experience-and-aesthetic-judgment.html#3-10-1-describe-before-explaining)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 
@@ -108,6 +114,10 @@ What was it like to inhabit this occasion? Where was attention, and when did it 
 
 ### 3.10.2 Move between part and whole
 
+![Consider Particular expression in relation to Whole account and divergent reading; outcome: Revised contextual interpretation.](images/v3-dev/method-3-10-2.png)
+
+*Analytical aid: Consider Particular expression in relation to Whole account and divergent reading; outcome: Revised contextual interpretation.*
+
 [**Quick reference  3.10.2**](10-3-analysis-of-actuality.html#table-10-3-10-meaning-experience-and-aesthetic-judgment-3-10)      /      [**Review questions**](3-10-meaning-experience-and-aesthetic-judgment.html#3-10-2-move-between-part-and-whole)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 
 **In practice.**  Read a phrase against the surrounding account, then ask whether the phrase changes the meaning of the whole. Seek another use of the same expression and a dissenting interpretation within the same community.
@@ -175,6 +185,10 @@ What does the surrounding account do to this phrase? What does the phrase do to 
 **Completion check.**  The review is complete when both directions have been traversed, another use and a dissenting reading have been sought, ambiguity is named, and paraphrase-resistant language remains intact. Reopen the inquiry when a new use, a dissenting account, or the narrator's own revised reading appears. Where constitutive scope changes, record the boundary, mediation and warrant before extending the result.
 
 ### 3.10.3 Attend to form
+
+![Consider Similar content in form A in relation to Similar content in form B; outcome: How presentation changes experience.](images/v3-dev/method-3-10-3.png)
+
+*Analytical aid: Consider Similar content in form A in relation to Similar content in form B; outcome: How presentation changes experience.*
 
 [**Quick reference  3.10.3**](10-3-analysis-of-actuality.html#table-10-3-10-meaning-experience-and-aesthetic-judgment-3-10)      /      [**Review questions**](3-10-meaning-experience-and-aesthetic-judgment.html#3-10-3-attend-to-form)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 

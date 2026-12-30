@@ -1,0 +1,127 @@
+{
+  "id": "4.2.1",
+  "name": "Identify the defining relation",
+  "domain_id": "4.0",
+  "component_id": "4.2",
+  "source": {
+    "edition": "2.0",
+    "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+    "path": "pages/4-0-critical-interrogation/4-2-constitutive-and-parametric-critique.md",
+    "blob_sha": "3f4bb2c8e69ead134a8c5f2cf6cb8aec71ab6c9c",
+    "line_start": 37,
+    "line_end": 100,
+    "route": "4-2-constitutive-and-parametric-critique.html#4-2-1-identify-the-defining-relation"
+  },
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "status": "draft normalized natural-language contract; formal semantics and author review pending",
+  "source_fields": {
+    "in_practice": "Say which object is being classified. Changing the quorum may preserve a member assembly, because the members' power to decide remains. Removing members' power to decide, by contrast, may preserve the meeting while changing the institution of self-government.",
+    "definition": "Defining-relation identification is the classification operation that states, for a specified object, who holds which rights over what and answerable to whom, then varies scale, rights-holders, and substitutes to sort features as constitutive, parametric, or contingent. Its output classifies a proposed modification and its consent and reversibility consequences; it settles what kind of decision is being taken, not whether the decision should be taken. Specify which rules are constitutive at the selected level and which are variable parameters; repeat at an adjacent relevant level if needed.",
+    "purpose": "Reform proposals speak the vocabulary of adjustment — streamlining, modernizing, rebalancing — whether or not adjustment is what they do. Without the defining relation, nothing principled distinguishes changing how an arrangement operates from changing what it is, yet the two warrant different scrutiny, authorization, and reversibility. Identifying it names the rights and rules constituting the arrangement, so modifications classify as parameter change, contingent replacement, or structural change. Classification does not settle merit; it settles what kind of decision this is, who must be party to it, and what honest description requires.\n\nThe object must be specified first: one event can preserve one object and transform another — the meeting survives, self-government does not — and conflating objects lets structural change pass as administration. Input comes from 4.1; output goes to 5.3 and 5.5 for design, 4.7 for whose objectives the relation serves.",
+    "key_distinctions": "A constitutive property is one whose removal changes the kind of thing the arrangement is; a parameter varies within an identity-preserving range; and a contingent feature is historically acquired and replaceable without loss of identity or function.\n\nThe defining relation — who holds which rights over what, answerable to whom — is what does the constituting, and in social arrangements it is a relation among people, not a property of a thing. Formal identity (name, charter, legal shell) can therefore diverge from operative identity (the relation actually functioning), so state which one you are tracking. Identity is also purpose-relative: the same legal entity may cease to be the same kind of association.",
+    "applicability_guidance": "Use it when a \"minor\" change touches rights, membership, decision authority, or the service's definition; when essence is invoked against any change; when reversal will be hard; or when parties dispute whether the same institution exists. A quick pass — relation in one sentence, proposal tested against it — suits routine governance. It adds little inside an agreed parameter range, such as meeting times. A constitutive finding does not freeze an arrangement: it establishes what changing a feature means, not that it must never change.",
+    "input_guidance": "Per §10.4, begin with the arrangement and the proposed modification, both concretely described. You also need the arrangement's account of itself — charter, mission, and founding commitments — as evidence of intended identity, not as a verdict on it.\n\nSet beside that the actual distribution of rights in practice, since operative identity may have drifted from the formal account, and the decision the classification must serve. History helps separate the contingent from the constitutive, but origin does not settle current function. If you have documents only, state that the classification concerns formal identity, and only provisionally.",
+    "procedure_guidance": "**1.**\t**Name the object and the decision.** \"Still self-governing if the landlord appoints its chair?\" is answerable; \"still itself?\" is not.\n\n**2.**\tState the defining relation in one sentence, as rights and relations: who decides what, who belongs, who removes whom, what it exists to do and for whom.\n\n**3.**\t**Vary scale and intensity.** What survives enlarging, shrinking, speeding, slowing is likely parametric; note the range for 4.2.2.\n\n**4.**\tAlter who holds a defining right — decision authority, membership control, removal power. This is the sharpest probe, since defining relations allocate rights.\n\n**5.**\tTest familiar features for contingency: could a substitute do the work while the relation persists? Then it is contingent or parametric, however beloved.\n\n**6.**\t**Classify the modification relative to the named object.** If contested, record both classifications with the relation-statements producing them.\n\n**7.**\tState consequences: whose consent, what re-founding act, what happens to accumulated rights. Classification without consequences is scholasticism.",
+    "tools_and_techniques": "Section 10 recommends the identity test: vary scale or intensity, then alter who holds a defining right, stating what makes the arrangement the same kind of thing. Its distortion is intuition-mongering — \"surely still a cooperative\" — unless variations are concrete enough to check the relation's presence.\n\nSubstitution probing tests contingency with a functional alternative, distorting when the substitute is too abstract to show frictions. Charter-versus-practice comparison detects drift, distorting when documents count as wholly authoritative or wholly irrelevant. Any technique varying features one at a time against a stated relation preserves the inference.",
+    "output_and_quality_guidance": "A classification statement: object, defining relation in one sentence, modification classified, supporting tests. A dissenting reader should locate the exact sentence of divergence; formal and operative identity stay distinct; favored and disfavored changes face the same test. A complete negative result maps rival identity claims and consequences for adjudication (6.8) instead of forcing a verdict.",
+    "worked_example": "A tenants' association is offered funding and a coordinator by the housing provider, if the provider sets agendas, the coordinator chairs, and decisions become recommendations it \"will consider.\" The object is not the meeting, which continues, but the association as self-governing body. Defining relation: members set their agenda and take binding decisions representing their position.\n\nDoubling membership or meeting monthly leaves that intact — parametric. Transferring agenda, chair, and binding decision to the provider leaves gathering, minutes, and name, but not the relation. Classification: structural change into a consultation forum. Merit is separate — resources may be worth accepting — but members should accept as founding a different body, knowing what rights are surrendered and whether surrender is reversible.",
+    "failure_modes_and_corrections": "In essence inflation, every change is treated as betrayal, so use substitution probing to test which features are really defining. Parameter laundering calls a transfer of rights mere tuning; correct it by testing explicitly who holds the rights before and after.\n\nObject slippage claims continuity for whichever object happens to survive, so fix the object first. Charter fetishism lets founding documents settle operative identity, while its mirror image ignores dormant rights that can be reactivated. Decorative classification, finally, serves no decision and carries no consent consequences, and is CTP as ornament.",
+    "limits_and_handoffs": "Identity conditions are partly conventional and contested, so this operation locates disagreement even when it cannot dissolve it. Against the objection that arrangements are processes, not kinds, the reply is that participants make identity claims with real consequences for rights and authorization, so critique engages those claims while noting their constructed character.\n\nJustification of a change belongs to 6.0, the interests it serves to 4.7, and reconfiguration paths to 5.5 and 7.0. The handoff rule is that classification licenses claims about what kind of decision this is, never, on its own, whether to take it.",
+    "review_and_closure": "Which conditions define the system? Which may vary without changing identity? What would fundamental reconfiguration require? Who can alter defining rights?",
+    "completion_check": "The review is complete when object and relation are stated, scale and rights-transfer tests run, and classification carries consent and reversibility consequences. Reopen the inquiry when practice drifts from the formal account, a parameter nears identity failure (4.2.2), or a new party claims standing. Where constitutive scope changes, record the boundary, mediation and warrant before extending the result."
+  },
+  "procedure_steps": [
+    {
+      "number": 1,
+      "text": "**Name the object and the decision.** \"Still self-governing if the landlord appoints its chair?\" is answerable; \"still itself?\" is not."
+    },
+    {
+      "number": 2,
+      "text": "State the defining relation in one sentence, as rights and relations: who decides what, who belongs, who removes whom, what it exists to do and for whom."
+    },
+    {
+      "number": 3,
+      "text": "**Vary scale and intensity.** What survives enlarging, shrinking, speeding, slowing is likely parametric; note the range for 4.2.2."
+    },
+    {
+      "number": 4,
+      "text": "Alter who holds a defining right — decision authority, membership control, removal power. This is the sharpest probe, since defining relations allocate rights."
+    },
+    {
+      "number": 5,
+      "text": "Test familiar features for contingency: could a substitute do the work while the relation persists? Then it is contingent or parametric, however beloved."
+    },
+    {
+      "number": 6,
+      "text": "**Classify the modification relative to the named object.** If contested, record both classifications with the relation-statements producing them."
+    },
+    {
+      "number": 7,
+      "text": "State consequences: whose consent, what re-founding act, what happens to accumulated rights. Classification without consequences is scholasticism."
+    }
+  ],
+  "semantic_metadata": {
+    "question_types": [
+      "constitutive-critique",
+      "comparative or discriminating inquiry"
+    ],
+    "applicable_objects": [
+      "Change that preserves identity",
+      "Change that removes defining relation"
+    ],
+    "required_inputs": [
+      "classified object",
+      "defining relation or criterion",
+      "possible modification"
+    ],
+    "optional_inputs": null,
+    "preconditions": [
+      "Use it when a \"minor\" change touches rights, membership, decision authority, or the service's definition; when essence is invoked against any change; when reversal will be hard; or when parties dispute whether the same institution exists. A quick pass — relation in one sentence, proposal tested against it — suits routine governance. It adds little inside an agreed parameter range, such as meeting times. A constitutive finding does not freeze an arrangement: it establishes what changing a feature means, not that it must never change."
+    ],
+    "expected_outputs": [
+      "Constitutive boundary"
+    ],
+    "output_quality_criteria": [
+      "A classification statement: object, defining relation in one sentence, modification classified, supporting tests. A dissenting reader should locate the exact sentence of divergence; formal and operative identity stay distinct; favored and disfavored changes face the same test. A complete negative result maps rival identity claims and consequences for adjudication (6.8) instead of forcing a verdict."
+    ],
+    "applicability_conditions": [
+      "Use it when a \"minor\" change touches rights, membership, decision authority, or the service's definition; when essence is invoked against any change; when reversal will be hard; or when parties dispute whether the same institution exists. A quick pass — relation in one sentence, proposal tested against it — suits routine governance. It adds little inside an agreed parameter range, such as meeting times. A constitutive finding does not freeze an arrangement: it establishes what changing a feature means, not that it must never change."
+    ],
+    "exclusion_conditions": [
+      "Identity conditions are partly conventional and contested, so this operation locates disagreement even when it cannot dissolve it. Against the objection that arrangements are processes, not kinds, the reply is that participants make identity claims with real consequences for rights and authorization, so critique engages those claims while noting their constructed character.\n\nJustification of a change belongs to 6.0, the interests it serves to 4.7, and reconfiguration paths to 5.5 and 7.0. The handoff rule is that classification licenses claims about what kind of decision this is, never, on its own, whether to take it."
+    ],
+    "dependencies": null,
+    "complementary_operations": [],
+    "alternative_operations": null,
+    "handoff_conditions": [
+      "Identity conditions are partly conventional and contested, so this operation locates disagreement even when it cannot dissolve it. Against the objection that arrangements are processes, not kinds, the reply is that participants make identity claims with real consequences for rights and authorization, so critique engages those claims while noting their constructed character.\n\nJustification of a change belongs to 6.0, the interests it serves to 4.7, and reconfiguration paths to 5.5 and 7.0. The handoff rule is that classification licenses claims about what kind of decision this is, never, on its own, whether to take it."
+    ],
+    "epistemic_limitations": [
+      "Identity conditions are partly conventional and contested, so this operation locates disagreement even when it cannot dissolve it. Against the objection that arrangements are processes, not kinds, the reply is that participants make identity claims with real consequences for rights and authorization, so critique engages those claims while noting their constructed character.\n\nJustification of a change belongs to 6.0, the interests it serves to 4.7, and reconfiguration paths to 5.5 and 7.0. The handoff rule is that classification licenses claims about what kind of decision this is, never, on its own, whether to take it."
+    ],
+    "completion_criteria": [
+      "The review is complete when object and relation are stated, scale and rights-transfer tests run, and classification carries consent and reversibility consequences. Reopen the inquiry when practice drifts from the formal account, a parameter nears identity failure (4.2.2), or a new party claims standing. Where constitutive scope changes, record the boundary, mediation and warrant before extending the result."
+    ],
+    "reopening_conditions": null
+  },
+  "scholarly_provenance": [
+    {
+      "source_id": "identity",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Identify the defining relation: Change that preserves identity; Change that removes defining relation; Constitutive boundary. Component-level rationale: Constitutive identity differs from parameter change; thresholds can alter function without formal reclassification. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    },
+    {
+      "source_id": "concept",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Identify the defining relation: Change that preserves identity; Change that removes defining relation; Constitutive boundary. Component-level rationale: Constitutive identity differs from parameter change; thresholds can alter function without formal reclassification. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    }
+  ],
+  "contract_review": {
+    "input_classification": "provisional information slots; missing evidence must remain explicit",
+    "criteria_form": "natural-language guidance; not machine predicates",
+    "execution_status": "not an executable operation"
+  }
+}

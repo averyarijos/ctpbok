@@ -8,6 +8,12 @@ folder: 3-0-analysis-of-actuality
 
 ## 3.3 Technical and mechanism-oriented thinking
 
+[Scholarly context and related literature](scholarly-reading-map.html#lineage-3-3).
+
+![Consider 3.3.1 Trace an operation in relation to 3.3.2 Look for a missing link; outcome: Technical and mechanism-oriented thinking — complementary focus areas.](images/v3-dev/method-3-3-technical-and-mechanism-oriented-thinking.png)
+
+*Analytical aid: Consider 3.3.1 Trace an operation in relation to 3.3.2 Look for a missing link; outcome: Technical and mechanism-oriented thinking — complementary focus areas.*
+
 **What happens between the proposed cause and its effect?**
 
 [**Quick reference   /   Table 10.3.3**](10-3-analysis-of-actuality.html#table-10-3-3-technical-and-mechanism-oriented-thinking-3-3)     /     [**Mechanism**](m-glossary-index.html#m-glossary-index)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
@@ -35,6 +41,10 @@ The component becomes central whenever inquiry must move from "what should happe
 It is equally at home in a benefits office, a repair service, a software pipeline, or a volunteer rota. Its discipline is modest but strict: name the instance, follow the transitions, record the information and authority each step required, and never let a well-drawn chain stand in for evidence that the chain operates.
 
 ### 3.3.1 Trace an operation
+
+![Trigger and incoming information; Rules, actors, handoffs and transformation; Concrete operating mechanism.](images/v3-dev/method-3-3-1.png)
+
+*Analytical aid: Trigger and incoming information; Rules, actors, handoffs and transformation; Concrete operating mechanism.*
 
 [**Quick reference  3.3.1**](10-3-analysis-of-actuality.html#table-10-3-3-technical-and-mechanism-oriented-thinking-3-3)      /      [**Review questions**](3-3-technical-and-mechanism-oriented-thinking.html#3-3-1-trace-an-operation)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 
@@ -101,6 +111,10 @@ How is the effect generated, transition by transition? Which link is indispensab
 **Completion check.**  The review is complete when one instance is traced end to end, each transition names actor, information, discretion, and evidence status, waiting is accounted for, and divergences are listed. Reopen the inquiry on a new instance type, a procedure change, or an unexplained failure.
 
 ### 3.3.2 Look for a missing link
+
+![Observed break in process; Missing authority, access, resource or action; Identified missing causal link.](images/v3-dev/method-3-3-2.png)
+
+*Analytical aid: Observed break in process; Missing authority, access, resource or action; Identified missing causal link.*
 
 [**Quick reference  3.3.2**](10-3-analysis-of-actuality.html#table-10-3-3-technical-and-mechanism-oriented-thinking-3-3)      /      [**Review questions**](3-3-technical-and-mechanism-oriented-thinking.html#3-3-2-look-for-a-missing-link)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 

@@ -1,0 +1,131 @@
+{
+  "id": "6.9.2",
+  "name": "Match the response",
+  "domain_id": "6.0",
+  "component_id": "6.9",
+  "source": {
+    "edition": "2.0",
+    "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+    "path": "pages/6-0-evaluation-and-intellectual-judgment/6-9-uncertainty-ignorance-and-adaptive-judgment.md",
+    "blob_sha": "779af34c71d4a01d6366a0a39d566490024fc6af",
+    "line_start": 105,
+    "line_end": 174,
+    "route": "6-9-uncertainty-ignorance-and-adaptive-judgment.html#6-9-2-match-the-response"
+  },
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "status": "draft normalized natural-language contract; formal semantics and author review pending",
+  "source_fields": {
+    "in_practice": "Improve measurement where the uncertainty is reducible in time. Provide slack for persistent variation. Compare actions across plausible futures when probabilities lack support. Use ranges only when their endpoints have reasons behind them.",
+    "definition": "Matching the response assigns each material uncertainty in the 6.9.1 inventory a primary response whose mechanism engages that source — measurement for what is reducible in time, slack for persistent variation, comparison across plausible futures where probabilities lack support, deliberation where criteria are disputed, or explicit acceptance and monitoring — with costs, deadlines, and decision triggers stated.\n\nIts characteristic output is a defensible portfolio of matched responses plus the residual exposure handed to 6.9.3; a range or probability belongs in it only where its endpoints or weights have stated reasons.",
+    "purpose": "Diagnosis without a matched response is an elegant way to stall. This operation converts the 6.9.1 inventory into commitments: for each material uncertainty, a response whose mechanism actually engages that source, resourced and timed against the decision horizon. The failure it addresses is the uniform remedy — every uncertainty met with more analysis, or with a buffer, or forced into a probability so that one expected value can be computed.\n\nDone well, matching makes the portfolio defensible line by line: this measurement because it can arrive in time, this slack because variation will persist, this scenario comparison because probabilities would be invented, this deliberation because the dispute concerns criteria, not facts. It consumes the inventory, and its residual exposure — what remains unsettled after the matched responses — becomes input to 6.9.3.",
+    "key_distinctions": "•\tReducible-in-time uncertainty is uncertainty inquiry can reduce before commitment; its matched response is better measurement, with a deadline.\n\n•\tPersistent variation is fluctuation that excellent information would not remove; its matched response is slack — spare capacity or margin sized to the variation, not a point forecast.\n\n•\tDeep uncertainty involves disputed models, probabilities, or criteria; its matched response is comparing actions across plausible futures.\n\n•\tA reasoned range is one whose endpoints rest on stated grounds — observed extremes, mechanism limits, rival models — unlike a decorative range widened to look humble.\n\n•\tA robust action performs acceptably across futures, degrading gracefully. It is distinct from the action optimal under one assumed future.\n\n•\tA deliberative response is the reply to disputed criteria, where justification addressed to those affected (6.10) is needed, not measurement.",
+    "applicability_guidance": "Use it whenever resources are about to be spent \"reducing uncertainty\" in general, a plan is optimized to a point forecast, a range is quoted, or probabilities appear where models are contested. A reversible, low-stakes choice needs only a sentence per uncertainty, whereas irreversible commitments with asymmetric downside warrant full scenario comparison. Do not match responses to immaterial uncertainties, and do not let matching defer a decision whose delay costs fall on people waiting for service — that distributional cost belongs in the analysis, explicitly.",
+    "input_guidance": "You need (1) the 6.9.1 inventory, with sources and reducibility; (2) the decision horizon and commitment points, including what remains reversible afterward; (3) response costs — measurement and delay, idle slack, scenario work — and who bears each; (4) candidate actions concrete enough to compare across futures; and (5) plausible futures or rival models, each with its grounds. Where probabilities lack support, say so; unspecifiable futures belong to 6.9.3, not to invented scenarios. Unknown costs require an explicit assumption and provisional matching.",
+    "procedure_guidance": "**1.**\tAssign each material uncertainty one primary response: measure, buffer, compare across futures, deliberate, or accept and monitor.\n\n**2.**\tFor measurement, specify what, by when, and what decision each result triggers; measurement without a trigger is postponement.\n\n**3.**\tSize slack to observed or reasoned fluctuation; state its cost and who pays for idle capacity.\n\n**4.**\tFor deep uncertainty, build few plausible futures differing on the disputed dimension; compare candidate actions across all.\n\n**5.**\tPrefer actions acceptable across futures over actions optimal in one and poor in others, unless downside is cheap and reversible.\n\n**6.**\tAudit every range and probability for reasons behind endpoints and weights; strip numbers that have none.\n\n**7.**\tCheck interactions: slack here may create brittleness elsewhere; measurement may change the behavior measured.\n\n8.\tRecord the residual exposure and hand it to 6.9.3 with its signals. Classification precedes response and residual exposure is computed last; steps 2–5 can proceed in parallel across rows.",
+    "tools_and_techniques": "Section 10 recommends robust decision analysis: comparing actions across plausible futures without agreed probabilities, and identifying where each fails. Its strength is honesty under deep uncertainty; its distortion is scenario capture — the chosen futures encode the analysts' blind spots, and \"robust across scenarios\" is misread as \"robust.\" Include a future proponents dislike and one built from a rival model. Substitutes must preserve the inference: response type follows uncertainty source, not analyst habit.",
+    "output_and_quality_guidance": "The output is a response matched to each material uncertainty, with costs, deadlines, triggers, and residual exposure. It passes if each response traces to its source row and a reader can see what was deliberately not measured, buffered, or probabilized, and why. A complete negative result — no action performs acceptably across futures — properly returns the decision to redesign or to explicit acceptance of exposure, rather than forcing a choice under a fabricated probability.",
+    "worked_example": "A community clinic planning winter staffing faces three uncertainties. Demand fluctuates weekly even in stable years, so it is matched with slack: two on-call shifts rather than a precise roster. Consultation lengths are unrecorded at one site, which is reducible in time, so it is matched with a two-week audit and a trigger — if lengths exceed the planning assumption, session templates change before winter.\n\nWhether an eligibility change will alter demand is deeply uncertain, with rival models and no defensible probabilities, so it is matched by comparing plans under both rules and preferring the one degrading gracefully under either. In the contrasting case, a manager commissions a more precise forecast for all three; it arrives after rosters lock and settles none.",
+    "failure_modes_and_corrections": "In forecast fetishism, the plan is optimized to a point estimate amid persistent variation. In buffer as virtue, slack is spread everywhere, unsized and uncosted, until it starves the service. In scenario decoration, futures differ cosmetically while sharing the decisive assumption. In range laundering, endpoints are chosen for presentational comfort. In measurement as delay, inquiry has no trigger and avoids commitment while waiting costs accumulate on others. The correction, in each case, is to re-derive the response from its source row and name its cost bearer.",
+    "limits_and_handoffs": "Matching cannot create unsupported probabilities, settle disputed criteria, or anticipate unformulated possibilities; those go to 6.10 and 6.9.3. The objection that robustness sacrifices excellence for mediocrity is answered by scope discipline: robustness is claimed only across stated futures, and where the downside is cheap, optimization remains available. Never let \"matched\" read as \"resolved\" — downstream claims must carry the residual exposure.",
+    "review_and_closure": "Does each response engage its source or merely its symptom? What does slack cost, and who pays? Which future would embarrass the preferred action?",
+    "completion_check": "The review is complete when every material row has a typed response with cost and trigger, every number has reasons, and residual exposure is written down. Reopen the inquiry when a measurement arrives, a future materializes, or delay costs change the matching."
+  },
+  "procedure_steps": [
+    {
+      "number": 1,
+      "text": "Assign each material uncertainty one primary response: measure, buffer, compare across futures, deliberate, or accept and monitor."
+    },
+    {
+      "number": 2,
+      "text": "For measurement, specify what, by when, and what decision each result triggers; measurement without a trigger is postponement."
+    },
+    {
+      "number": 3,
+      "text": "Size slack to observed or reasoned fluctuation; state its cost and who pays for idle capacity."
+    },
+    {
+      "number": 4,
+      "text": "For deep uncertainty, build few plausible futures differing on the disputed dimension; compare candidate actions across all."
+    },
+    {
+      "number": 5,
+      "text": "Prefer actions acceptable across futures over actions optimal in one and poor in others, unless downside is cheap and reversible."
+    },
+    {
+      "number": 6,
+      "text": "Audit every range and probability for reasons behind endpoints and weights; strip numbers that have none."
+    },
+    {
+      "number": 7,
+      "text": "Check interactions: slack here may create brittleness elsewhere; measurement may change the behavior measured."
+    },
+    {
+      "number": 8,
+      "text": "Record the residual exposure and hand it to 6.9.3 with its signals. Classification precedes response and residual exposure is computed last; steps 2–5 can proceed in parallel across rows."
+    }
+  ],
+  "semantic_metadata": {
+    "question_types": [
+      "uncertainty",
+      "constructive or trace inquiry"
+    ],
+    "applicable_objects": [
+      "Diagnosed uncertainty",
+      "Measurement, slack or robust comparison"
+    ],
+    "required_inputs": [
+      "diagnosed uncertainty",
+      "feasible responses",
+      "time, stakes and obligations"
+    ],
+    "optional_inputs": null,
+    "preconditions": [
+      "Use it whenever resources are about to be spent \"reducing uncertainty\" in general, a plan is optimized to a point forecast, a range is quoted, or probabilities appear where models are contested. A reversible, low-stakes choice needs only a sentence per uncertainty, whereas irreversible commitments with asymmetric downside warrant full scenario comparison. Do not match responses to immaterial uncertainties, and do not let matching defer a decision whose delay costs fall on people waiting for service — that distributional cost belongs in the analysis, explicitly."
+    ],
+    "expected_outputs": [
+      "Response matched to source"
+    ],
+    "output_quality_criteria": [
+      "The output is a response matched to each material uncertainty, with costs, deadlines, triggers, and residual exposure. It passes if each response traces to its source row and a reader can see what was deliberately not measured, buffered, or probabilized, and why. A complete negative result — no action performs acceptably across futures — properly returns the decision to redesign or to explicit acceptance of exposure, rather than forcing a choice under a fabricated probability."
+    ],
+    "applicability_conditions": [
+      "Use it whenever resources are about to be spent \"reducing uncertainty\" in general, a plan is optimized to a point forecast, a range is quoted, or probabilities appear where models are contested. A reversible, low-stakes choice needs only a sentence per uncertainty, whereas irreversible commitments with asymmetric downside warrant full scenario comparison. Do not match responses to immaterial uncertainties, and do not let matching defer a decision whose delay costs fall on people waiting for service — that distributional cost belongs in the analysis, explicitly."
+    ],
+    "exclusion_conditions": [
+      "Matching cannot create unsupported probabilities, settle disputed criteria, or anticipate unformulated possibilities; those go to 6.10 and 6.9.3. The objection that robustness sacrifices excellence for mediocrity is answered by scope discipline: robustness is claimed only across stated futures, and where the downside is cheap, optimization remains available. Never let \"matched\" read as \"resolved\" — downstream claims must carry the residual exposure."
+    ],
+    "dependencies": null,
+    "complementary_operations": [],
+    "alternative_operations": null,
+    "handoff_conditions": [
+      "Matching cannot create unsupported probabilities, settle disputed criteria, or anticipate unformulated possibilities; those go to 6.10 and 6.9.3. The objection that robustness sacrifices excellence for mediocrity is answered by scope discipline: robustness is claimed only across stated futures, and where the downside is cheap, optimization remains available. Never let \"matched\" read as \"resolved\" — downstream claims must carry the residual exposure."
+    ],
+    "epistemic_limitations": [
+      "Matching cannot create unsupported probabilities, settle disputed criteria, or anticipate unformulated possibilities; those go to 6.10 and 6.9.3. The objection that robustness sacrifices excellence for mediocrity is answered by scope discipline: robustness is claimed only across stated futures, and where the downside is cheap, optimization remains available. Never let \"matched\" read as \"resolved\" — downstream claims must carry the residual exposure."
+    ],
+    "completion_criteria": [
+      "The review is complete when every material row has a typed response with cost and trigger, every number has reasons, and residual exposure is written down. Reopen the inquiry when a measurement arrives, a future materializes, or delay costs change the matching."
+    ],
+    "reopening_conditions": null
+  },
+  "scholarly_provenance": [
+    {
+      "source_id": "robust",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Match the response: Diagnosed uncertainty; Measurement, slack or robust comparison; Response matched to source. Component-level rationale: Different forms of uncertainty require different responses; probabilities should not be manufactured when structure or knowledge is unclear. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    },
+    {
+      "source_id": "risk",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Match the response: Diagnosed uncertainty; Measurement, slack or robust comparison; Response matched to source. Component-level rationale: Different forms of uncertainty require different responses; probabilities should not be manufactured when structure or knowledge is unclear. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    }
+  ],
+  "contract_review": {
+    "input_classification": "provisional information slots; missing evidence must remain explicit",
+    "criteria_form": "natural-language guidance; not machine predicates",
+    "execution_status": "not an executable operation"
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "id": "2.1.1",
+  "name": "Recover the discrepancy",
+  "domain_id": "2.0",
+  "component_id": "2.1",
+  "source": {
+    "edition": "2.0",
+    "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+    "path": "pages/2-0-constitution-of-inquiry/2-1-problematization.md",
+    "blob_sha": "38f34e1c1a0e74b51c9e0ce990193618a5155808",
+    "line_start": 41,
+    "line_end": 104,
+    "route": "2-1-problematization.html#2-1-1-recover-the-discrepancy"
+  },
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "status": "draft normalized natural-language contract; formal semantics and author review pending",
+  "source_fields": {
+    "in_practice": "Replace a proposed remedy with the condition that prompted it, so that 'We need a new platform' becomes 'Requests wait between intake and assignment.' Then establish who waits, for how long, and against what expectation.",
+    "definition": "Recovering the discrepancy converts a remedy-first presenting statement into a discrepancy statement: an observed condition, attached to a named affected party over a stated period, measured against an explicit baseline expectation. Its discriminating move is to separate that condition from both the proposed remedy and any causal claim, so that evidence could disconfirm it; unlike competing formulations (2.1.2), it produces one precise statement whose plurality is tested next.",
+    "purpose": "Requests usually arrive solution-first: new software, a training, more volunteers. Accept the remedy as the problem and only procurement questions remain, while its embedded diagnosis escapes examination. Recovering the discrepancy reopens that diagnosis without dismissing the requester: the remedy is evidence that something is experienced as wrong, and the operation asks what.\n\nDone well, it converts a demand into an investigable condition with an affected party, a duration or frequency, and an explicit baseline. Evidence can then confirm or disconfirm it, remedies become comparable, and failure is recognizable against the condition, not delivery of the remedy. Within 2.1 it comes first: 2.1.2 needs a discrepancy to formulate differently, 2.2 needs to know which terms carry weight.",
+    "key_distinctions": "•\tA discrepancy is a gap between an observed condition and an expectation, attached to an affected party and a period. Without all four elements, there is a grievance or a goal, but not yet a workable discrepancy.\n\n•\tA remedy is a proposed intervention that implies a diagnosis. Recovering the discrepancy makes that implied diagnosis explicit, and therefore checkable.\n\n•\tA baseline is the expectation against which the condition counts as a problem: a standard, promise, prior performance, comparable case, or right. Who set that baseline matters.\n\n•\tA symptom registers a problem, whereas a cause produces it. This operation states the symptom precisely and leaves causation open.",
+    "applicability_guidance": "Use it whenever the presenting statement names an intervention, purchase, hire, or campaign rather than a condition; whenever success means delivering the remedy; or whenever parties endorse the same remedy for incompatible reasons. Scale to stakes: one sentence for low-stakes cases, explicit baseline negotiation for contested ones. Do not stall urgent, well-understood action — a bursting pipe is already a recovered discrepancy — and do not problematize away a remedy that is itself a right or settled commitment, where the real question is implementation.",
+    "input_guidance": "(1) The presenting statement in the requester's own words, preserving the original framing for comparison. (2) Records behind it — complaints, waiting lists, error logs — with source, period, and known gaps. (3) The expectation invoked and who set it. (4) Access to some of those experiencing the condition. If records are absent, proceed on testimony labeled as such and state what is unmeasured; if the affected party is unreachable, mark the discrepancy one-sided and provisional pending 2.1.2.",
+    "procedure_guidance": "**1.**\t**Record the presenting statement verbatim, remedy included.** Its wording is evidence about how the problem was framed, and by whom.\n\n**2.**\t**Separate remedy from condition.** Ask: if this remedy worked perfectly tomorrow, what would differ, and for whom? That difference is the candidate discrepancy.\n\n**3.**\tName the affected party specifically — who waits, pays, errs, is excluded, or absorbs extra work — and note who does not.\n\n**4.**\tEstablish magnitude and period: how often, how long, since when, stable or growing. Label estimates as estimates.\n\n**5.**\tSurface the baseline: against what expectation is this a problem, who set it, and does the affected party share it?\n\n**6.**\tRestate the discrepancy in one or two sentences — condition, party, period, baseline — with no remedy or causal claim smuggled in, in a form evidence could disconfirm.\n\n**7.**\tReturn the restatement to requester and, where possible, affected party. Disagreement here is information, usually signaling that 2.1.2 is needed.",
+    "tools_and_techniques": "Section 10 recommends gap analysis: comparing what happened with what was expected under equivalent conditions, identifying whose expectation supplied the baseline. It forces the baseline into the open; its characteristic distortion is treating the measured gap as the whole problem, dropping whatever is unmeasured. Complement it with the step-2 rewrite and, where records are thin, a discrepancy log kept by those affected. Substitutes are acceptable if they preserve the inference: condition, party, period, and baseline stated separately from the remedy.",
+    "output_and_quality_guidance": "The output is a discrepancy statement — condition, affected party, period, named baseline — with the evidence or assumption behind each element noted. It passes if a reader can tell what improvement, worsening, or misdescription would look like, and if it asserts no remedy or cause. A negative result is complete and legitimate: no discrepancy against the stated baseline, or the baseline itself is the real dispute. Report that as such rather than reverting to the original remedy request.",
+    "worked_example": "A benefits office requests a new appointment platform because “the current system is failing.” Asked what would differ if it worked, staff say applicants would learn appointments sooner and miss fewer. Records show letters are generated promptly but mailed in weekly batches, so some arrive after the appointment; others arrive in time, but appointments fall in working hours applicants cannot leave.\n\nTwo discrepancies emerge: notice arriving too late, against the office's own adequate-notice standard; and inaccessible appointment times, against the expectation that applying should not cost a day's pay. Neither is primarily a platform problem. Contrast a clinic whose reminder request checking confirms: the remedy proceeds, with a measurable target.",
+    "failure_modes_and_corrections": "In remedy laundering, the remedy is restated as a condition, as in 'we lack an adequate platform,' hiding the embedded diagnosis. In baseline smuggling, measurement against an unagreed expectation presents the gap as objective.\n\nAffected-party vagueness names everyone, which shields the statement from evidence, while causal creep inserts a cause such as 'staff are careless' and forecloses causal inquiry. Finally, elaboration becomes delay when refinement continues indefinitely; further precision is justified only if it would change the evidence gathered or the remedies considered.",
+    "limits_and_handoffs": "This operation states what is wrong, not why or what to do; causes belong to later domains, remedy choice to practical judgment (7.0). The strongest objection is that reframing can be a power move, substituting the analyst's framing for the requester's. The safeguards are procedural: keep the original statement on record, return the restatement for response, and carry disagreement into 2.1.2. Never let the output claim more than was established: a gap against a managerial baseline is not yet a gap against the affected party's expectation.",
+    "review_and_closure": "What condition prompted this remedy? Who experiences it, how often, against whose expectation? What evidence would show it misdescribed?",
+    "completion_check": "The review is complete when the statement contains condition, party, period, and baseline, sources noted, causes excluded. Reopen the review if new parties surface, the baseline is contested, or one condition proves to be two."
+  },
+  "procedure_steps": [
+    {
+      "number": 1,
+      "text": "**Record the presenting statement verbatim, remedy included.** Its wording is evidence about how the problem was framed, and by whom."
+    },
+    {
+      "number": 2,
+      "text": "**Separate remedy from condition.** Ask: if this remedy worked perfectly tomorrow, what would differ, and for whom? That difference is the candidate discrepancy."
+    },
+    {
+      "number": 3,
+      "text": "Name the affected party specifically — who waits, pays, errs, is excluded, or absorbs extra work — and note who does not."
+    },
+    {
+      "number": 4,
+      "text": "Establish magnitude and period: how often, how long, since when, stable or growing. Label estimates as estimates."
+    },
+    {
+      "number": 5,
+      "text": "Surface the baseline: against what expectation is this a problem, who set it, and does the affected party share it?"
+    },
+    {
+      "number": 6,
+      "text": "Restate the discrepancy in one or two sentences — condition, party, period, baseline — with no remedy or causal claim smuggled in, in a form evidence could disconfirm."
+    },
+    {
+      "number": 7,
+      "text": "Return the restatement to requester and, where possible, affected party. Disagreement here is information, usually signaling that 2.1.2 is needed."
+    }
+  ],
+  "semantic_metadata": {
+    "question_types": [
+      "problem-formulation",
+      "constructive or trace inquiry"
+    ],
+    "applicable_objects": [
+      "Proposed solution",
+      "Recover condition, baseline and affected parties"
+    ],
+    "required_inputs": [
+      "presented concern and proposed remedy",
+      "observable discrepancy",
+      "affected parties and expected condition"
+    ],
+    "optional_inputs": null,
+    "preconditions": [
+      "Use it whenever the presenting statement names an intervention, purchase, hire, or campaign rather than a condition; whenever success means delivering the remedy; or whenever parties endorse the same remedy for incompatible reasons. Scale to stakes: one sentence for low-stakes cases, explicit baseline negotiation for contested ones. Do not stall urgent, well-understood action — a bursting pipe is already a recovered discrepancy — and do not problematize away a remedy that is itself a right or settled commitment, where the real question is implementation."
+    ],
+    "expected_outputs": [
+      "Problem discrepancy without presumed remedy"
+    ],
+    "output_quality_criteria": [
+      "The output is a discrepancy statement — condition, affected party, period, named baseline — with the evidence or assumption behind each element noted. It passes if a reader can tell what improvement, worsening, or misdescription would look like, and if it asserts no remedy or cause. A negative result is complete and legitimate: no discrepancy against the stated baseline, or the baseline itself is the real dispute. Report that as such rather than reverting to the original remedy request."
+    ],
+    "applicability_conditions": [
+      "Use it whenever the presenting statement names an intervention, purchase, hire, or campaign rather than a condition; whenever success means delivering the remedy; or whenever parties endorse the same remedy for incompatible reasons. Scale to stakes: one sentence for low-stakes cases, explicit baseline negotiation for contested ones. Do not stall urgent, well-understood action — a bursting pipe is already a recovered discrepancy — and do not problematize away a remedy that is itself a right or settled commitment, where the real question is implementation."
+    ],
+    "exclusion_conditions": [
+      "This operation states what is wrong, not why or what to do; causes belong to later domains, remedy choice to practical judgment (7.0). The strongest objection is that reframing can be a power move, substituting the analyst's framing for the requester's. The safeguards are procedural: keep the original statement on record, return the restatement for response, and carry disagreement into 2.1.2. Never let the output claim more than was established: a gap against a managerial baseline is not yet a gap against the affected party's expectation."
+    ],
+    "dependencies": null,
+    "complementary_operations": [],
+    "alternative_operations": null,
+    "handoff_conditions": [
+      "This operation states what is wrong, not why or what to do; causes belong to later domains, remedy choice to practical judgment (7.0). The strongest objection is that reframing can be a power move, substituting the analyst's framing for the requester's. The safeguards are procedural: keep the original statement on record, return the restatement for response, and carry disagreement into 2.1.2. Never let the output claim more than was established: a gap against a managerial baseline is not yet a gap against the affected party's expectation.",
+      "2.2.1: When the discrepancy depends on contested category membership, examine boundary cases."
+    ],
+    "epistemic_limitations": [
+      "This operation states what is wrong, not why or what to do; causes belong to later domains, remedy choice to practical judgment (7.0). The strongest objection is that reframing can be a power move, substituting the analyst's framing for the requester's. The safeguards are procedural: keep the original statement on record, return the restatement for response, and carry disagreement into 2.1.2. Never let the output claim more than was established: a gap against a managerial baseline is not yet a gap against the affected party's expectation."
+    ],
+    "completion_criteria": [
+      "The review is complete when the statement contains condition, party, period, and baseline, sources noted, causes excluded. Reopen the review if new parties surface, the baseline is contested, or one condition proves to be two."
+    ],
+    "reopening_conditions": null
+  },
+  "scholarly_provenance": [
+    {
+      "source_id": "design",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Recover the discrepancy: Proposed solution; Recover condition, baseline and affected parties; Problem discrepancy without presumed remedy. Component-level rationale: Problem discovery and stakeholder divergence precede remedy selection; CTP permits recursive reformulation rather than prescribing a design phase. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    }
+  ],
+  "contract_review": {
+    "input_classification": "provisional information slots; missing evidence must remain explicit",
+    "criteria_form": "natural-language guidance; not machine predicates",
+    "execution_status": "not an executable operation"
+  }
+}

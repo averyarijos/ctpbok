@@ -1,0 +1,123 @@
+{
+  "id": "1.8.2",
+  "name": "Elicit tacit expertise",
+  "domain_id": "1.0",
+  "component_id": "1.8",
+  "source": {
+    "edition": "2.0",
+    "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+    "path": "pages/1-0-foundations/1-8-the-knowing-subject.md",
+    "blob_sha": "fbf132497b404f7812a4c02db924bf01634b92bc",
+    "line_start": 97,
+    "line_end": 162,
+    "route": "1-8-the-knowing-subject.html#1-8-2-elicit-tacit-expertise"
+  },
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "status": "draft normalized natural-language contract; formal semantics and author review pending",
+  "source_fields": {
+    "in_practice": "Ask a practitioner to demonstrate a difficult distinction, then vary one feature at a time. Compare what they attend to with what a novice notices, because some know-how survives demonstration better than verbal explanation.",
+    "definition": "Eliciting tacit expertise tests a practitioner's reliable but incompletely statable discrimination through demonstration on matched cases with outcomes concealed, varying one feature at a time and contrasting a novice's attention, in order to identify candidate cues and check whether they transfer to fresh cases in other hands. Its output is a teachable, testable cue with known limits, or a finding that no cue transfers or that the supposed expertise does not survive concealed outcomes.",
+    "purpose": "Practitioners often discriminate reliably before they can say how: the mechanic hearing which bearing is failing, the organizer reading a doorstep in seconds. This tacit expertise lives in attention, not propositions, so verbal explanation often yields a plausible story rather than the actual cue. Organizations then trust the expert wholesale, which is unaccountable, or demand explicit rules, discarding the valuable discrimination. This operation offers a third path: demonstration under controlled variation, so cues can be identified, tested, and taught.\n\nElicitation follows 1.8.1, since noticing depends on position and training, and it precedes 1.8.3. Its particular contribution is to recover knowledge that formal records systematically fail to capture.",
+    "key_distinctions": "•\tTacit expertise is reliable discriminative know-how that its holder cannot fully state as rules, and its mark is demonstrated discrimination rather than seniority or confidence.\n\n•\tA cue is the feature actually attended to — a sound, a pattern in access instructions, a hesitation — and it is distinct from the verbal account offered afterward, which may be retrospective invention.\n\n•\tDemonstration means performing the distinction on real or realistic cases while an observer records attention, and it is distinct from an interview, which elicits stories about the skill.\n\n•\tTransfer is whether a candidate cue works on fresh cases with outcomes concealed; a cue that redescribes only its source cases is not yet shown to be knowledge.",
+    "applicability_guidance": "Use it when trusted judgments cannot be explained, taught, audited, or built into a form or system. Also when expert and rule disagree consequentially. Consequential encoding warrants repeated variation and transfer tests. Do not use it where supposed expertise was never validated against outcomes — eliciting cues behind consistently wrong judgments systematizes error — nor in settings stripped of the cues the skill depends on, where failure indicts the setting first.",
+    "input_guidance": "The inputs are a practitioner with some track record; matched examples, including borderline cases; a novice or a rule for contrast; outcomes withheld during the demonstration; and the practitioner's informed cooperation, since extraction without consent is wrong and self-defeating, because guarded demonstration yields guarded cues. Without matched examples, mark candidate cues as untested rather than established.",
+    "procedure_guidance": "Observe a demonstration, then ask for an explanation. Vary the conditions before proposing a general rule.\n\n**1.**\tSpecify the distinction precisely — not \"experience,\" but the reliable judgment: this estimate is too short, this engine will fail.\n\n**2.**\tAssemble matched examples spanning the distinction, borderline cases included, outcomes known to you but concealed from the practitioner.\n\n**3.**\tHave the practitioner demonstrate, thinking aloud, recording what they attend to and ignore — before asking for general method.\n\n**4.**\t**Vary one feature at a time.** Features flipping judgment are candidate cues; features never mattering show what training made easy to dismiss.\n\n**5.**\tContrast a novice on the same cases: what they attend to and miss throws expert attention into relief.\n\n**6.**\tState candidate cues explicitly and test them on fresh cases, outcomes concealed, against both practitioner and a simple rule.\n\n**7.**\tRecord which cues transferred or failed, and whether failure means a false cue or a cue-poor setting.",
+    "tools_and_techniques": "Section 10 recommends the think-aloud demonstration: performing the distinction on matched examples, narrating attention, while the observer changes one cue at a time and watches whether judgment changes. Its distortion is performance: narrating can alter the process — hence variation, not narration, carries the evidential weight. A complement is paired-case comparison, two near-identical cases differing in one feature. Substitutes must preserve controlled variation and concealed outcomes; an unstructured interview preserves neither.",
+    "output_and_quality_guidance": "A candidate cue stated explicitly enough to teach and test, a fresh case for checking it, and conditions of success and failure. It passes when others applying the cue to unfamiliar cases reproduce a meaningful share of the practitioner's discrimination, with limits known — where it misleads, what overrides it — and when it identifies what the standard form or novice attention hides. A negative result is legitimate: no cue transfers (protect the skill's conditions), or supposed expertise collapses under concealed outcomes (stop deferring).",
+    "worked_example": "A bus depot trusts one senior mechanic's predictions of which vehicles will fail on route; she explains only that an engine \"sounds tired.\" The distinction is specified: among buses passed fit at morning inspection, which break down that day. Matched examples are assembled, outcomes concealed. Demonstrating, she barely glances at mileage and fault-code summaries the novice studies; she listens to idle recordings and asks whether the bus was recently moved between depots.\n\nVarying one feature at a time, her judgment flips with a particular irregularity in idle rhythm, and again on recent transfer, which she associates with unknown maintenance history. Tested fresh, the idle cue, taught to other mechanics, beats the fault-code rule; transfer helps only combined with it. The depot gains a teachable check, previously one person's say-so. Contrast a salesperson's \"feel\" for renewals, no better than contract length under concealed outcomes: deference is withdrawn from confidence masquerading as expertise.",
+    "failure_modes_and_corrections": "Interviewing instead of demonstrating collects the theory of the skill and mistakes it for the skill itself. Accepting the verbal account when variation contradicts it ignores the fact that the cue that flips judgment outranks the explanation offered for it. Varying several features at once leaves the effective cue unidentified.\n\nTesting cues on the cases that suggested them proves nothing about transfer. Stripping the setting of its sounds, documents, or time structure and then declaring the expertise illusory indicts the setting, not the skill. Extractive use proceeds without the practitioner's understanding. And ritual think-alouds, with no variation or transfer test, produce anecdotes rather than cues.",
+    "limits_and_handoffs": "Some know-how resists statable cues and survives only in supervised practice, and the right response then is apprenticeship design rather than forced formalization. Tacit expertise is also sometimes prejudice with seniority, which is why concealed outcomes and transfer tests matter more than assumed deference.\n\nDistinguishing false cues from cue-poor settings requires varying the setting, not just the cases. Encoding cues into forms or systems hands off to 1.6 and 5.4, and the expert's confidence hands off to 1.8.3. A cue proven in one depot on one fleet is a hypothesis elsewhere, so claim no more than transfer established.",
+    "review_and_closure": "What has training made easy for this practitioner to see, and easy to dismiss? Which single feature, varied alone, changes the judgment? Does the cue work on fresh cases, with outcomes concealed, in other hands? Before closing, check that the distinction is specified, demonstration came before explanation, one-feature variation was done, a novice contrast was drawn, transfer was tested, and the conditions of success and failure are recorded. Reopen the inquiry if changes in setting, equipment, or population remove the supporting cues.",
+    "completion_check": null
+  },
+  "procedure_steps": [
+    {
+      "number": 1,
+      "text": "Specify the distinction precisely — not \"experience,\" but the reliable judgment: this estimate is too short, this engine will fail."
+    },
+    {
+      "number": 2,
+      "text": "Assemble matched examples spanning the distinction, borderline cases included, outcomes known to you but concealed from the practitioner."
+    },
+    {
+      "number": 3,
+      "text": "Have the practitioner demonstrate, thinking aloud, recording what they attend to and ignore — before asking for general method."
+    },
+    {
+      "number": 4,
+      "text": "**Vary one feature at a time.** Features flipping judgment are candidate cues; features never mattering show what training made easy to dismiss."
+    },
+    {
+      "number": 5,
+      "text": "Contrast a novice on the same cases: what they attend to and miss throws expert attention into relief."
+    },
+    {
+      "number": 6,
+      "text": "State candidate cues explicitly and test them on fresh cases, outcomes concealed, against both practitioner and a simple rule."
+    },
+    {
+      "number": 7,
+      "text": "Record which cues transferred or failed, and whether failure means a false cue or a cue-poor setting."
+    }
+  ],
+  "semantic_metadata": {
+    "question_types": [
+      "situated-epistemic",
+      "comparative or discriminating inquiry"
+    ],
+    "applicable_objects": [
+      "Expert discrimination",
+      "Novice comparison and varied case"
+    ],
+    "required_inputs": [
+      "practitioner",
+      "task or difficult distinction",
+      "comparison cases and demonstrations"
+    ],
+    "optional_inputs": null,
+    "preconditions": [
+      "Use it when trusted judgments cannot be explained, taught, audited, or built into a form or system. Also when expert and rule disagree consequentially. Consequential encoding warrants repeated variation and transfer tests. Do not use it where supposed expertise was never validated against outcomes — eliciting cues behind consistently wrong judgments systematizes error — nor in settings stripped of the cues the skill depends on, where failure indicts the setting first."
+    ],
+    "expected_outputs": [
+      "Tacit cues and conditions of expertise"
+    ],
+    "output_quality_criteria": [
+      "A candidate cue stated explicitly enough to teach and test, a fresh case for checking it, and conditions of success and failure. It passes when others applying the cue to unfamiliar cases reproduce a meaningful share of the practitioner's discrimination, with limits known — where it misleads, what overrides it — and when it identifies what the standard form or novice attention hides. A negative result is legitimate: no cue transfers (protect the skill's conditions), or supposed expertise collapses under concealed outcomes (stop deferring)."
+    ],
+    "applicability_conditions": [
+      "Use it when trusted judgments cannot be explained, taught, audited, or built into a form or system. Also when expert and rule disagree consequentially. Consequential encoding warrants repeated variation and transfer tests. Do not use it where supposed expertise was never validated against outcomes — eliciting cues behind consistently wrong judgments systematizes error — nor in settings stripped of the cues the skill depends on, where failure indicts the setting first."
+    ],
+    "exclusion_conditions": [
+      "Some know-how resists statable cues and survives only in supervised practice, and the right response then is apprenticeship design rather than forced formalization. Tacit expertise is also sometimes prejudice with seniority, which is why concealed outcomes and transfer tests matter more than assumed deference.\n\nDistinguishing false cues from cue-poor settings requires varying the setting, not just the cases. Encoding cues into forms or systems hands off to 1.6 and 5.4, and the expert's confidence hands off to 1.8.3. A cue proven in one depot on one fleet is a hypothesis elsewhere, so claim no more than transfer established."
+    ],
+    "dependencies": null,
+    "complementary_operations": [],
+    "alternative_operations": null,
+    "handoff_conditions": [
+      "Some know-how resists statable cues and survives only in supervised practice, and the right response then is apprenticeship design rather than forced formalization. Tacit expertise is also sometimes prejudice with seniority, which is why concealed outcomes and transfer tests matter more than assumed deference.\n\nDistinguishing false cues from cue-poor settings requires varying the setting, not just the cases. Encoding cues into forms or systems hands off to 1.6 and 5.4, and the expert's confidence hands off to 1.8.3. A cue proven in one depot on one fleet is a hypothesis elsewhere, so claim no more than transfer established."
+    ],
+    "epistemic_limitations": [
+      "Some know-how resists statable cues and survives only in supervised practice, and the right response then is apprenticeship design rather than forced formalization. Tacit expertise is also sometimes prejudice with seniority, which is why concealed outcomes and transfer tests matter more than assumed deference.\n\nDistinguishing false cues from cue-poor settings requires varying the setting, not just the cases. Encoding cues into forms or systems hands off to 1.6 and 5.4, and the expert's confidence hands off to 1.8.3. A cue proven in one depot on one fleet is a hypothesis elsewhere, so claim no more than transfer established."
+    ],
+    "completion_criteria": [
+      "What has training made easy for this practitioner to see, and easy to dismiss? Which single feature, varied alone, changes the judgment? Does the cue work on fresh cases, with outcomes concealed, in other hands? Before closing, check that the distinction is specified, demonstration came before explanation, one-feature variation was done, a novice contrast was drawn, transfer was tested, and the conditions of success and failure are recorded. Reopen the inquiry if changes in setting, equipment, or population remove the supporting cues."
+    ],
+    "reopening_conditions": [
+      "Reopen the inquiry if changes in setting, equipment, or population remove the supporting cues."
+    ]
+  },
+  "scholarly_provenance": [
+    {
+      "source_id": "tacit",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Elicit tacit expertise: Expert discrimination; Novice comparison and varied case; Tacit cues and conditions of expertise. Component-level rationale: Situated access, learned discrimination and reflection on one's judgment are complementary; individual metacognition does not remove structural blind spots. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    }
+  ],
+  "contract_review": {
+    "input_classification": "provisional information slots; missing evidence must remain explicit",
+    "criteria_form": "natural-language guidance; not machine predicates",
+    "execution_status": "not an executable operation"
+  }
+}

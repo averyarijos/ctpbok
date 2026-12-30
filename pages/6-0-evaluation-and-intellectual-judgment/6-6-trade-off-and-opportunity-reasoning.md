@@ -8,6 +8,12 @@ folder: 6-0-evaluation-and-intellectual-judgment
 
 ## 6.6 Trade-off and opportunity reasoning
 
+[Scholarly context and related literature](scholarly-reading-map.html#lineage-6-6).
+
+![Consider 6.6.1 Name the displaced alternative in relation to 6.6.2 Test whether the conflict persists; outcome: Trade-off and opportunity reasoning — complementary focus areas.](images/v3-dev/method-6-6-trade-off-and-opportunity-reasoning.png)
+
+*Analytical aid: Consider 6.6.1 Name the displaced alternative in relation to 6.6.2 Test whether the conflict persists; outcome: Trade-off and opportunity reasoning — complementary focus areas.*
+
 **What would we give up, and at what point would we choose differently?**
 
 [**Quick reference   /   Table 10.6.6**](10-6-evaluation-and-intellectual-judgment.html#table-10-6-6-trade-off-and-opportunity-reasoning-6-6)     /     [**Trade-off**](t-glossary-index.html#t-glossary-index)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
@@ -27,6 +33,10 @@ The component's two operations work as a pair, and their order matters. Operatio
 That last clause is where the component's evaluative character shows: trade-off reasoning does not itself supply the priority. It clarifies what each priority would cost, and makes the distributional incidence of the sacrifice explicit, but the ranking of objectives belongs to normative judgment (6.3), multi-agent objective mapping (6.4), and distributional analysis (6.7). Pluralism about objectives is not equivalence among claims: some displaced alternatives are demonstrably more valuable under stated criteria, some conflicts demonstrably dissolve under redesign, and the component's job is to establish which. It links upstream to critical interrogation of objectives (4.3) and alternative generation (5.4), and it receives honest recurring costs from feasibility reasoning (6.5), without which opportunity costs are priced on launch figures.
 
 ### 6.6.1 Name the displaced alternative
+
+![Consider Proposed use of scarce capability in relation to Best credible displaced use; outcome: Opportunity cost.](images/v3-dev/method-6-6-1.png)
+
+*Analytical aid: Consider Proposed use of scarce capability in relation to Best credible displaced use; outcome: Opportunity cost.*
 
 [**Quick reference  6.6.1**](10-6-evaluation-and-intellectual-judgment.html#table-10-6-6-trade-off-and-opportunity-reasoning-6-6)      /      [**Review questions**](6-6-trade-off-and-opportunity-reasoning.html#6-6-1-name-the-displaced-alternative)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 
@@ -93,6 +103,10 @@ What capacity actually binds? What is the best credible other use of it, in this
 **Completion check.**  The review is complete when the decision can be stated as choosing this over that, with losers named. Reopen the inquiry when capacity changes, a new credible rival appears, or the chosen option's timeline slips into another period's capacity.
 
 ### 6.6.2 Test whether the conflict persists
+
+![Consider Trade-off under default arrangement in relation to Reconfigured timing, scope or authority; outcome: Residual unavoidable conflict.](images/v3-dev/method-6-6-2.png)
+
+*Analytical aid: Consider Trade-off under default arrangement in relation to Reconfigured timing, scope or authority; outcome: Residual unavoidable conflict.*
 
 [**Quick reference  6.6.2**](10-6-evaluation-and-intellectual-judgment.html#table-10-6-6-trade-off-and-opportunity-reasoning-6-6)      /      [**Review questions**](6-6-trade-off-and-opportunity-reasoning.html#6-6-2-test-whether-the-conflict-persists)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 

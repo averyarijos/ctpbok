@@ -1,0 +1,127 @@
+{
+  "id": "1.4.2",
+  "name": "Discrimination among claims",
+  "domain_id": "1.0",
+  "component_id": "1.4",
+  "source": {
+    "edition": "2.0",
+    "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+    "path": "pages/1-0-foundations/1-4-pluralism-and-non-monism.md",
+    "blob_sha": "5c76ddd6d4371e5c90b9a8a3a3ec4db2cd414800",
+    "line_start": 101,
+    "line_end": 162,
+    "route": "1-4-pluralism-and-non-monism.html#1-4-2-discrimination-among-claims"
+  },
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "status": "draft normalized natural-language contract; formal semantics and author review pending",
+  "source_fields": {
+    "in_practice": "Two accounts can illuminate different aspects of an event, and both may stand. When they predict incompatible outcomes for the same population under the same conditions, however, identify evidence that could distinguish them, and preserve a tie where that evidence is unavailable.",
+    "definition": "Discrimination among claims is the operation that, after aligning admitted claims by population, conditions, outcome, timeframe, and purpose, sorts them as complementary, genuinely competing, or incomparable, and identifies evidence that would be expected under one competing claim and not the other. Where no such discriminating evidence is available, its output preserves the tie with the observation that would break it, rather than forcing a winner or declaring equivalence.",
+    "purpose": "Admission (1.4.1) widens the field; this operation prevents widening from dissolving into eclecticism, where incompatible accounts are held simultaneously because each was welcomed. Its work is sorting: claims addressing different aspects that can both stand, claims genuinely competing, and claims not presently comparable or decidable. Without sorting, decisions follow whichever account is loudest or most convenient — monism through the back door.\n\nOnce sorted, claims pass to adjudication (6.8) and to integration (8.2–8.3) with their conflicts typed rather than blurred. They also pass back to evidence-gathering (1.2, 3.0), where a named discriminating observation becomes a research task. A preserved tie, on this account, is a legitimate output rather than a failure.",
+    "key_distinctions": "•\tComplementary claims differ from competing ones: complementary claims illuminate different aspects, levels, or periods, while competing claims predict incompatible outcomes for the same population under the same conditions, and only the competing claims need a winner.\n\n•\tIncompatibility differs from a difference of purpose: accounts serving different purposes — prediction, explanation, legitimation — may differ without conflicting, so purpose must be aligned before conflict is declared.\n\n•\tDiscriminating evidence is an observation expected under one claim and not the other; evidence consistent with both, however abundant, discriminates nothing.\n\n•\tA tie differs from equivalence: a tie means the available evidence cannot distinguish the claims, not that they are equally warranted in all respects or equally useful for every purpose.",
+    "applicability_guidance": "Use it whenever admitted claims appear to conflict, before synthesis, recommendation, or adjudication relying on them — essential when a decision forces choice between rival arrangements. Aligning population, conditions, and outcome resolves many apparent conflicts quickly. Do not force competition between claims addressing different questions, or demand discriminating evidence whose cost stakes do not justify; a recorded tie is often proportionate.",
+    "input_guidance": "(1) Claims stated comparably, with population, conditions, outcome, timeframe, and mechanism; sharpen vague claims with advocates' assent, not by strawmanning. (2) Each claim's purpose and level. (3) Existing evidence with its warrant (1.2). (4) Candidate discriminating observations, with cost, feasibility, and ethics. Where concepts do not align, record incommensurability rather than manufacturing a contest.",
+    "procedure_guidance": "**1.**\t**Extract comparable claims.** Assertions bearing on the question, with population, conditions, outcome, and timeframe attached.\n\n**2.**\t**Align scope and purpose.** Reclassify apparent rivals addressing different populations, levels, or purposes as complementary, with reasons.\n\n**3.**\t**Identify genuine incompatibilities.** Under these conditions, one claim expects this, the other that.\n\n**4.**\t**Seek discriminating evidence.** Name an observation favoring one claim over the other; check existing records first.\n\n**5.**\t**Assess what the evidence shows.** Apply warrant discipline (1.2): quality, independence, and relevance of the discriminating evidence, and whether it was gathered under the aligned conditions.\n\n**6.**\t**Sort and record.** Complementary, competing-and-decided, competing-and-tied, or incomparable, with evidence or its absence stated.\n\n**7.**\t**Specify reopening conditions.** For every tie, the observation that would break it and who could obtain it.",
+    "tools_and_techniques": "Section 10 recommends the common-case test: each claim applied to the same difficult instance. Its distortion is case selection — a case from one account's home territory rigs the test — so choose cases both advocates accept, or several. A prediction table exposes which evidence discriminates; scope alignment dissolves pseudo-conflicts. No verdict on unaligned claims.",
+    "output_and_quality_guidance": "The output is a sorted claim set: complements, competitions decided by named evidence, ties with breaking observations, incomparabilities. It passes when every conflict is typed and every decision cites discriminating, not merely consistent, evidence. All claims tied on present evidence is a complete, valuable result: it blocks false synthesis.",
+    "worked_example": "A city asks why bus ridership fell. Accounts: service cuts lengthened waits; fares rose; remote work cut commuting; riders feel unsafe at night. Sorting: remote work addresses peak commuting and safety evening travel — complementary segments. Waits and fares genuinely compete, both predicting fewer trips among the same riders. Discriminating evidence: routes where waits lengthened but a pass scheme held fares, versus routes where fares rose with frequency maintained.\n\nIf decline tracks waits, that claim is favored for this population and period; the fares claim is bounded, not refuted. If cuts and fare rises coincided everywhere, the honest output is a preserved tie, broken by a future fare change without service change. Averaging into “many factors contributed” sounds pluralist and decides nothing.",
+    "failure_modes_and_corrections": "False competition forces a winner between complements. False harmony declares rivals complementary to avoid deciding. The consistent-evidence fallacy piles up observations both claims predict. A rigged common case tests claims on one side's home ground. Tie-breaking by status lets seniority or funding decide what evidence could not. And premature synthesis blends accounts before their relations are typed.",
+    "limits_and_handoffs": "Discrimination sorts claims, but choosing actions requires values and stakes as well (1.5, 6.0, 7.0). A tied pair may still force a decision under uncertainty, provided the decision is taken as a decision and not disguised as a finding. Conceptual or normative conflicts pass to 4.0 and 6.10. Hand off ties intact, because integration (8.2) silently resolving one exceeds the warrant that was established.",
+    "review_and_closure": "Are these claims about the same population, conditions, and outcome? What does each predict that the other does not? What observation would favor one, and does it exist? Which relations are complementary, decided, tied, or incomparable?",
+    "completion_check": "The review is complete when every apparent conflict is typed, decisions cite discriminating evidence, and ties carry breaking observations. Reopen the inquiry when such an observation becomes available or claims are restated in newly comparable form."
+  },
+  "procedure_steps": [
+    {
+      "number": 1,
+      "text": "**Extract comparable claims.** Assertions bearing on the question, with population, conditions, outcome, and timeframe attached."
+    },
+    {
+      "number": 2,
+      "text": "**Align scope and purpose.** Reclassify apparent rivals addressing different populations, levels, or purposes as complementary, with reasons."
+    },
+    {
+      "number": 3,
+      "text": "**Identify genuine incompatibilities.** Under these conditions, one claim expects this, the other that."
+    },
+    {
+      "number": 4,
+      "text": "**Seek discriminating evidence.** Name an observation favoring one claim over the other; check existing records first."
+    },
+    {
+      "number": 5,
+      "text": "**Assess what the evidence shows.** Apply warrant discipline (1.2): quality, independence, and relevance of the discriminating evidence, and whether it was gathered under the aligned conditions."
+    },
+    {
+      "number": 6,
+      "text": "**Sort and record.** Complementary, competing-and-decided, competing-and-tied, or incomparable, with evidence or its absence stated."
+    },
+    {
+      "number": 7,
+      "text": "**Specify reopening conditions.** For every tie, the observation that would break it and who could obtain it."
+    }
+  ],
+  "semantic_metadata": {
+    "question_types": [
+      "methodological-comparison",
+      "comparative or discriminating inquiry"
+    ],
+    "applicable_objects": [
+      "Claim A with stated scope",
+      "Claim B with stated scope"
+    ],
+    "required_inputs": [
+      "competing or complementary claims",
+      "each claim's scope",
+      "available discriminating evidence"
+    ],
+    "optional_inputs": null,
+    "preconditions": [
+      "Use it whenever admitted claims appear to conflict, before synthesis, recommendation, or adjudication relying on them — essential when a decision forces choice between rival arrangements. Aligning population, conditions, and outcome resolves many apparent conflicts quickly. Do not force competition between claims addressing different questions, or demand discriminating evidence whose cost stakes do not justify; a recorded tie is often proportionate."
+    ],
+    "expected_outputs": [
+      "Compatible contributions or discriminating test"
+    ],
+    "output_quality_criteria": [
+      "The output is a sorted claim set: complements, competitions decided by named evidence, ties with breaking observations, incomparabilities. It passes when every conflict is typed and every decision cites discriminating, not merely consistent, evidence. All claims tied on present evidence is a complete, valuable result: it blocks false synthesis."
+    ],
+    "applicability_conditions": [
+      "Use it whenever admitted claims appear to conflict, before synthesis, recommendation, or adjudication relying on them — essential when a decision forces choice between rival arrangements. Aligning population, conditions, and outcome resolves many apparent conflicts quickly. Do not force competition between claims addressing different questions, or demand discriminating evidence whose cost stakes do not justify; a recorded tie is often proportionate."
+    ],
+    "exclusion_conditions": [
+      "Discrimination sorts claims, but choosing actions requires values and stakes as well (1.5, 6.0, 7.0). A tied pair may still force a decision under uncertainty, provided the decision is taken as a decision and not disguised as a finding. Conceptual or normative conflicts pass to 4.0 and 6.10. Hand off ties intact, because integration (8.2) silently resolving one exceeds the warrant that was established."
+    ],
+    "dependencies": null,
+    "complementary_operations": [],
+    "alternative_operations": null,
+    "handoff_conditions": [
+      "Discrimination sorts claims, but choosing actions requires values and stakes as well (1.5, 6.0, 7.0). A tied pair may still force a decision under uncertainty, provided the decision is taken as a decision and not disguised as a finding. Conceptual or normative conflicts pass to 4.0 and 6.10. Hand off ties intact, because integration (8.2) silently resolving one exceeds the warrant that was established."
+    ],
+    "epistemic_limitations": [
+      "Discrimination sorts claims, but choosing actions requires values and stakes as well (1.5, 6.0, 7.0). A tied pair may still force a decision under uncertainty, provided the decision is taken as a decision and not disguised as a finding. Conceptual or normative conflicts pass to 4.0 and 6.10. Hand off ties intact, because integration (8.2) silently resolving one exceeds the warrant that was established."
+    ],
+    "completion_criteria": [
+      "The review is complete when every apparent conflict is typed, decisions cite discriminating evidence, and ties carry breaking observations. Reopen the inquiry when such an observation becomes available or claims are restated in newly comparable form."
+    ],
+    "reopening_conditions": null
+  },
+  "scholarly_provenance": [
+    {
+      "source_id": "pluralism",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Discrimination among claims: Claim A with stated scope; Claim B with stated scope; Compatible contributions or discriminating test. Component-level rationale: Methodological diversity is conditioned on relevance and incompatible claims require discrimination; pluralism is not indiscriminate affirmation. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    },
+    {
+      "source_id": "argument",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Discrimination among claims: Claim A with stated scope; Claim B with stated scope; Compatible contributions or discriminating test. Component-level rationale: Methodological diversity is conditioned on relevance and incompatible claims require discrimination; pluralism is not indiscriminate affirmation. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    }
+  ],
+  "contract_review": {
+    "input_classification": "provisional information slots; missing evidence must remain explicit",
+    "criteria_form": "natural-language guidance; not machine predicates",
+    "execution_status": "not an executable operation"
+  }
+}

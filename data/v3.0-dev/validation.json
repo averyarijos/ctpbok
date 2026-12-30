@@ -1,0 +1,14 @@
+{
+  "status": "pass",
+  "domains": 8,
+  "components": 64,
+  "operations": 143,
+  "glossary_terms": 171,
+  "graph_nodes": 215,
+  "structural_edges": 207,
+  "candidate_reference_edges": 1214,
+  "typed_contextual_edges": 28,
+  "source_files_checked": 91,
+  "negative_schema_tests_passed": 3,
+  "limits": "Source extraction and schema/reference integrity only; external scholarly provenance, semantic review, empirical claims, and Jekyll accessibility are not validated."
+}

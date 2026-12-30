@@ -1,0 +1,125 @@
+{
+  "id": "5.7.2",
+  "name": "Transfer by analogy",
+  "domain_id": "5.0",
+  "component_id": "5.7",
+  "source": {
+    "edition": "2.0",
+    "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+    "path": "pages/5-0-analysis-of-possibility/5-7-discovery-and-intellectual-creativity.md",
+    "blob_sha": "06fcf797bc256ef8ac21336105014deff8d835b4",
+    "line_start": 101,
+    "line_end": 166,
+    "route": "5-7-discovery-and-intellectual-creativity.html#5-7-2-transfer-by-analogy"
+  },
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "status": "draft normalized natural-language contract; formal semantics and author review pending",
+  "source_fields": {
+    "in_practice": "Map roles, dependencies, and failure conditions between settings, and find the point where the analogy breaks. Recombine one transferable mechanism with a local capability and examine the new interface it creates.",
+    "definition": "Transfer by analogy maps roles, dependencies, and failure conditions between a source setting where a mechanism works and a target setting where it is proposed, names the breaking point where the correspondence fails, and recombines one transferable mechanism with a local capability. Unlike 5.4, which tests whether mechanisms perform the same function under specified conditions, analogy proposes a mechanism whose target function is still conjectural, so its output is a structured conjecture with a test.",
+    "purpose": "A problem novel in one setting is often routine in another, but the routine solution rarely announces itself: settings differ in vocabulary and surface while sharing a relational structure. Transfer by analogy finds and exploits that structure without being captured by it. It addresses two opposite failures. Teams reinvent mechanisms existing elsewhere because they search only their own domain's repertoire; or they import a fashionable model wholesale — a market, a platform, a triage system — on surface resemblance, discovering structural mismatches only after committing resources.\n\nWithin Domain 5 it supplies candidates 5.1 separation and 5.3 variation cannot reach, because the mechanism comes from outside the current possibility space. It differs from 5.4 functional equivalence, which tests whether mechanisms perform the same function under specified conditions; analogy proposes a mechanism whose target function is still conjectural. Its products need 5.4 and 5.5 discipline before Domain 6 evaluation or a 7.5 trial.",
+    "key_distinctions": "**•**\tSource setting and target setting: where the mechanism works and where it is proposed to work; both described relationally, not merely named.\n\n**•**\tRelational mapping: correspondence of roles, dependencies, and failure conditions, as opposed to resemblance of objects, labels, or aesthetics.\n\n**•**\tTransferable mechanism: the part doing the work — a queue discipline, a hold-and-claim separation, a mutual-inspection routine — separable from its original materials.\n\n**•**\tBreaking point: the correspondence that fails, where source and target differ in a way changing the mechanism's behavior. Finding it is part of the operation, not defeat.\n\n**•**\tRecombination: joining the borrowed mechanism to an existing local capability, producing a hybrid whose new interface must be examined.",
+    "applicability_guidance": "Use it when local proposals converge on one design, when the problem's structure — scarce slots, perishable capacity, trust between strangers, inspection under time pressure — is recognizable from another field, or when a neighboring organization solves a similar structure with less friction. Do not use it when a known local solution is merely unimplemented — that is transition (7.3) — or as a substitute for evidence about the target itself.",
+    "input_guidance": "You need the target problem in relational terms — who depends on whom, for what, under what constraints, and how failure presents (3.0) — and a source setting handling a similar structure, described in the same vocabulary, including failure conditions and quiet background supports. You also need the local capabilities available for recombination, such as skills, routines, trusted relationships, and assets, and the constraints the target cannot violate.",
+    "procedure_guidance": "**1.**\tState the target structure — roles, dependencies, scarcities, failure modes — avoiding customary labels where possible; labels smuggle in the incumbent solution.\n\n**2.**\t**Choose a source by structure, not prestige.** Several honestly mapped weak analogies usually teach more than one celebrated model.\n\n**3.**\t**Map roles and dependencies explicitly.** For each source element, name its target counterpart or record that none exists; unmapped elements are findings.\n\n**4.**\t**Map failure conditions.** How does the mechanism break in the source — overload, gaming, delay, exclusion — and what would that break look like, and cost whom, in the target?\n\n**5.**\tFind the breaking point: the failed correspondence most changing behavior — perishability, reversibility, power, cost of error — stated as a condition the design must respect.\n\n**6.**\tRecombine with a local capability rather than importing the source's supporting apparatus wholesale.\n\n**7.**\tExamine the new interface: what passes across the join, who verifies it, what happens on exception (detailed design to 5.5.1–5.5.2).\n\n**8.**\tState the conjecture and its test: what the hybrid should do that current arrangements do not, and the smallest observation or trial (7.5) that could show the transfer failing.",
+    "tools_and_techniques": "Section 10 recommends relational mapping: two-column correspondence of roles, dependencies, and failure conditions, with mismatches in a third column rather than suppressed. Its distortion is false completeness; substitutes must preserve explicit mapping and a named breaking point.",
+    "output_and_quality_guidance": "The output is a transferable idea with a specific limit: mechanism, supporting mapping, breaking point, recombination, and testable conjecture. It passes these tests: the mapping is relational, not verbal; at least one genuine mismatch is named with its design consequence; the hybrid changes some feasible action; and the conjecture could be shown wrong. A complete negative result — the analogy breaks at the load-bearing correspondence — is a success, since it prevents an expensive import and usually clarifies the target problem.",
+    "worked_example": "A repair cooperative's proposals assign scheduling either to crews or to a central dispatcher; both produce idle travel and contested priorities. The library hold separates reserving capacity from claiming a particular resource: residents reserve a window, crews claim specific jobs later, once locations are known.\n\nThe mapping is relational — scarce slots, advance reservation, later claim, expiry — and the breaking point clear: unlike books, crews require travel time, so geography-blind claims recreate the problem. Recombining with neighborhood captains who know local geography yields central window reservation, claims within geographic clusters, unclaimed windows expiring back to the pool. The conjecture: idle travel falls without centralizing priority decisions; replaying recent routes under the new rule could refute it.",
+    "failure_modes_and_corrections": "In surface resemblance, labels such as \"members\" or \"platform\" are matched instead of dependencies, and in prestige import only a famous source's successes are mapped. Suppressing the breaking point lets mismatches surface as implementation failures blamed on staff, while wholesale transfer imports apparatus the target cannot sustain. Finally, analogy as evidence treats the source's track record as proof for the target, skipping 5.4 and 7.5.",
+    "limits_and_handoffs": "Analogy cannot establish that the mechanism will work here, is best available, or distributes effects acceptably; those belong to 5.4, 6.5, and 6.6. The strongest objection — relational similarity is itself a contestable judgment — is answered by writing the mapping down where others can contest it (8.6). Hand off at earned strength: a structured conjecture with a named limit, not a proven model with a new address.",
+    "review_and_closure": "What structure does our problem share with a setting handling it better? Which roles and dependencies correspond, and which do not? Where does the analogy break, and what must the design respect? What local capability can the mechanism join?",
+    "completion_check": "The review is complete when mapping, breaking point, recombination, and a refutable conjecture are recorded; reopen when trial evidence arrives."
+  },
+  "procedure_steps": [
+    {
+      "number": 1,
+      "text": "State the target structure — roles, dependencies, scarcities, failure modes — avoiding customary labels where possible; labels smuggle in the incumbent solution."
+    },
+    {
+      "number": 2,
+      "text": "**Choose a source by structure, not prestige.** Several honestly mapped weak analogies usually teach more than one celebrated model."
+    },
+    {
+      "number": 3,
+      "text": "**Map roles and dependencies explicitly.** For each source element, name its target counterpart or record that none exists; unmapped elements are findings."
+    },
+    {
+      "number": 4,
+      "text": "**Map failure conditions.** How does the mechanism break in the source — overload, gaming, delay, exclusion — and what would that break look like, and cost whom, in the target?"
+    },
+    {
+      "number": 5,
+      "text": "Find the breaking point: the failed correspondence most changing behavior — perishability, reversibility, power, cost of error — stated as a condition the design must respect."
+    },
+    {
+      "number": 6,
+      "text": "Recombine with a local capability rather than importing the source's supporting apparatus wholesale."
+    },
+    {
+      "number": 7,
+      "text": "Examine the new interface: what passes across the join, who verifies it, what happens on exception (detailed design to 5.5.1–5.5.2)."
+    },
+    {
+      "number": 8,
+      "text": "State the conjecture and its test: what the hybrid should do that current arrangements do not, and the smallest observation or trial (7.5) that could show the transfer failing."
+    }
+  ],
+  "semantic_metadata": {
+    "question_types": [
+      "creative-discovery",
+      "comparative or discriminating inquiry"
+    ],
+    "applicable_objects": [
+      "Source roles and dependencies",
+      "Target roles and mismatch"
+    ],
+    "required_inputs": [
+      "source and target situations",
+      "roles and mechanisms",
+      "relevant similarities and differences"
+    ],
+    "optional_inputs": null,
+    "preconditions": [
+      "Use it when local proposals converge on one design, when the problem's structure — scarce slots, perishable capacity, trust between strangers, inspection under time pressure — is recognizable from another field, or when a neighboring organization solves a similar structure with less friction. Do not use it when a known local solution is merely unimplemented — that is transition (7.3) — or as a substitute for evidence about the target itself."
+    ],
+    "expected_outputs": [
+      "Transferable mechanism and breakdown point"
+    ],
+    "output_quality_criteria": [
+      "The output is a transferable idea with a specific limit: mechanism, supporting mapping, breaking point, recombination, and testable conjecture. It passes these tests: the mapping is relational, not verbal; at least one genuine mismatch is named with its design consequence; the hybrid changes some feasible action; and the conjecture could be shown wrong. A complete negative result — the analogy breaks at the load-bearing correspondence — is a success, since it prevents an expensive import and usually clarifies the target problem."
+    ],
+    "applicability_conditions": [
+      "Use it when local proposals converge on one design, when the problem's structure — scarce slots, perishable capacity, trust between strangers, inspection under time pressure — is recognizable from another field, or when a neighboring organization solves a similar structure with less friction. Do not use it when a known local solution is merely unimplemented — that is transition (7.3) — or as a substitute for evidence about the target itself."
+    ],
+    "exclusion_conditions": [
+      "Analogy cannot establish that the mechanism will work here, is best available, or distributes effects acceptably; those belong to 5.4, 6.5, and 6.6. The strongest objection — relational similarity is itself a contestable judgment — is answered by writing the mapping down where others can contest it (8.6). Hand off at earned strength: a structured conjecture with a named limit, not a proven model with a new address."
+    ],
+    "dependencies": null,
+    "complementary_operations": [],
+    "alternative_operations": null,
+    "handoff_conditions": [
+      "Analogy cannot establish that the mechanism will work here, is best available, or distributes effects acceptably; those belong to 5.4, 6.5, and 6.6. The strongest objection — relational similarity is itself a contestable judgment — is answered by writing the mapping down where others can contest it (8.6). Hand off at earned strength: a structured conjecture with a named limit, not a proven model with a new address."
+    ],
+    "epistemic_limitations": [
+      "Analogy cannot establish that the mechanism will work here, is best available, or distributes effects acceptably; those belong to 5.4, 6.5, and 6.6. The strongest objection — relational similarity is itself a contestable judgment — is answered by writing the mapping down where others can contest it (8.6). Hand off at earned strength: a structured conjecture with a named limit, not a proven model with a new address."
+    ],
+    "completion_criteria": [
+      "The review is complete when mapping, breaking point, recombination, and a refutable conjecture are recorded; reopen when trial evidence arrives."
+    ],
+    "reopening_conditions": null
+  },
+  "scholarly_provenance": [
+    {
+      "source_id": "analogy",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Transfer by analogy: Source roles and dependencies; Target roles and mismatch; Transferable mechanism and breakdown point. Component-level rationale: Surprise, analogical mapping and altering fixed choices generate alternatives; novelty does not establish value or viability. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    }
+  ],
+  "contract_review": {
+    "input_classification": "provisional information slots; missing evidence must remain explicit",
+    "criteria_form": "natural-language guidance; not machine predicates",
+    "execution_status": "not an executable operation"
+  }
+}

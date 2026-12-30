@@ -1,0 +1,121 @@
+{
+  "id": "3.4.1",
+  "name": "Distinguish stock from usable capacity",
+  "domain_id": "3.0",
+  "component_id": "3.4",
+  "source": {
+    "edition": "2.0",
+    "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+    "path": "pages/3-0-analysis-of-actuality/3-4-material-thinking.md",
+    "blob_sha": "4034fe3db311163fb7f1d528324fd441f809cecf",
+    "line_start": 35,
+    "line_end": 98,
+    "route": "3-4-material-thinking.html#3-4-1-distinguish-stock-from-usable-capacity"
+  },
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "status": "draft normalized natural-language contract; formal semantics and author review pending",
+  "source_fields": {
+    "in_practice": "An inventory counts equipment. A capacity judgment also requires availability, trained operators, compatible inputs, and time. Establish which condition limits output during the period that matters.",
+    "definition": "Distinguish stock from usable capacity is the period-bound judgment that converts an inventory of stock into the output actually achievable in a stated period, by aligning the complementary inputs each unit of output requires — availability, trained operators, compatible inputs, time, place, and authorization — and taking the smallest quantity those complements permit. Its output is usable capacity for that period together with the binding condition that limits it, checked by asking which single relief would raise output.",
+    "purpose": "Inventories reassure: so many vehicles, beds, laptops, posts. Yet services fail with full inventories — vehicles awaiting parts, beds without nurses, posts filled by people not yet trained. This operation converts stock into a capacity judgment for a stated period: how much output can actually be produced, and which condition limits it first.\n\nIt follows mechanism thinking (3.3), asking whether the conditions for its transitions exist together, in the right place and at the right time, and it precedes feasibility (5.6) and allocation (6.5). Its product is not a bigger inventory but a smaller, defensible number with a named binding condition.",
+    "key_distinctions": "**•**\tStock: units counted in an inventory, regardless of state or location.\n\n**•**\tUsable capacity: output achievable in a stated period given availability, operators, compatible inputs, and time. Always period-bound; capacity without a period is undefined.\n\n**•**\tAvailability: the share of stock actually serviceable and reachable when needed — not in repair, not committed elsewhere, not awaiting inspection.\n\n**•**\tComplementarity: inputs that work only together (vehicle, driver, fuel, route; device, power, connectivity, account). Capacity is set by the scarcest complement, not the sum.\n\n**•**\t**Binding condition: the requirement limiting output first.** Relieving others adds cost without output until this one moves.",
+    "applicability_guidance": "Use it when a plan cites inventory as capability, output falls short despite adequate resources, or deciding what to buy or hire next. Quick use: one period, binding condition named. Contested use: make each side state period, availability, and complements. Skip it only when stock is genuinely unconstrained by operators or inputs — rare, and worth verifying.",
+    "input_guidance": "(1) Inventory with location and state, not just totals. (2) Operating restrictions: maintenance schedules, licensing, opening hours, eligibility rules. (3) Operator availability by skill and shift, including absence cover. (4) Compatible inputs — fuel, consumables, parts, data, permissions — in quantities per period. (5) The period that matters and the output unit (trips per day, appointments per week).\n\nIf state or availability is unknown, say so and give capacity as a range under stated assumptions; an unqualified point figure built on unknown availability is the error this operation exists to prevent.",
+    "procedure_guidance": "**1.**\tFix the output unit and period first; every later figure inherits them.\n\n**2.**\tList the complements required per unit of output — equipment, operator skill, inputs, space, time, authorization.\n\n**3.**\tFor each complement, convert stock to available quantity in the period: subtract repair, commitment, expiry, and unreachable location.\n\n**4.**\tAlign complements in time and place; capacity present on different shifts or sites does not combine.\n\n**5.**\tCompute the output each complement permits; usable capacity is the smallest, and its complement is the binding condition.\n\n**6.**\tSensitivity-check: which single relief — one operator, one part, one hour — raises output, and by how much? If none does, the binding condition was misidentified.\n\n**7.**\tState capacity with period, binding condition, and the assumptions carrying the most uncertainty.",
+    "tools_and_techniques": "Section 10 recommends capacity reconciliation: subtract unavailable resources, align shifts and skills, check which complement limits use. Its distortion is false exactness, so carry ranges where inputs are soft. A complement table makes the minimum visible; a bottleneck walk following one unit of output catches omitted complements such as a single keyholder. Substitutes must preserve the minimum logic, never an average.",
+    "output_and_quality_guidance": "The output is usable capacity per period and the binding condition, per §10. It passes if the period and output unit are stated, if each complement's availability is shown rather than assumed, if the binding condition is identified and sensitivity-checked, and if uncertainty appears as ranges where inputs are unknown. A complete negative result — usable capacity near zero despite large stock, because one complement is absent — is a finding, not a failure of method, and it redirects spending to the binding condition.",
+    "worked_example": "A transport scheme reports twelve minibuses. Weekday reconciliation: three await parts or inspection; licensed drivers number six on early shift, four on late. Usable capacity is six vehicles at peak, four later — half the inventory — and drivers bind, not vehicles. A thirteenth minibus adds no trips; funding licences does. Contrast a scheme whose driver cover exceeds its fleet: there vehicles bind and purchase is right. Same inventory language, opposite decisions.",
+    "failure_modes_and_corrections": "Reporting stock as capacity in plans and bids lets inventory reassure where output cannot follow. Averaging complements instead of taking the minimum overstates what the scarcest complement permits. Counting capacity across shifts or sites as if simultaneous combines what never coexists. Treating filled posts as trained operators confuses headcount with capability. Ignoring small complements — keys, chargers, sign-off authority — lets them zero out large stocks. Reconciling once and reusing the figure after conditions change leaves the claim undated.",
+    "limits_and_handoffs": "Capacity is a judgment for a period, not a property of an organization; it decays as availability, skills, and inputs change, so date it and renew it (3.4.2). It says nothing about whether output is needed, well distributed, or good (3.2, 6.0), and reducing a service to its throughput can distort its purpose — the source's warning against reducing meaning to physical inputs applies here. Hand the binding condition to 5.6 for feasible redesign and 7.2 for intervention; hand the consumption it implies to 3.4.2. Claim capacity only for the period and assumptions stated.",
+    "review_and_closure": "What can actually be produced this period, and what stops it being more? Which complement is scarcest when aligned in time and place? What single relief raises output?",
+    "completion_check": "The review is complete when capacity is stated per period with its binding condition, complements are reconciled from stock to availability, and soft inputs carry ranges. Reopen the inquiry when availability, staffing, or the period changes, or when output persistently beats or misses the figure — the reconciliation missed a complement."
+  },
+  "procedure_steps": [
+    {
+      "number": 1,
+      "text": "Fix the output unit and period first; every later figure inherits them."
+    },
+    {
+      "number": 2,
+      "text": "List the complements required per unit of output — equipment, operator skill, inputs, space, time, authorization."
+    },
+    {
+      "number": 3,
+      "text": "For each complement, convert stock to available quantity in the period: subtract repair, commitment, expiry, and unreachable location."
+    },
+    {
+      "number": 4,
+      "text": "Align complements in time and place; capacity present on different shifts or sites does not combine."
+    },
+    {
+      "number": 5,
+      "text": "Compute the output each complement permits; usable capacity is the smallest, and its complement is the binding condition."
+    },
+    {
+      "number": 6,
+      "text": "Sensitivity-check: which single relief — one operator, one part, one hour — raises output, and by how much? If none does, the binding condition was misidentified."
+    },
+    {
+      "number": 7,
+      "text": "State capacity with period, binding condition, and the assumptions carrying the most uncertainty."
+    }
+  ],
+  "semantic_metadata": {
+    "question_types": [
+      "material-capacity",
+      "comparative or discriminating inquiry"
+    ],
+    "applicable_objects": [
+      "Nominal stock",
+      "Availability and complementary inputs"
+    ],
+    "required_inputs": [
+      "nominal stock",
+      "availability and complementary resources",
+      "time and output requirement"
+    ],
+    "optional_inputs": null,
+    "preconditions": [
+      "Use it when a plan cites inventory as capability, output falls short despite adequate resources, or deciding what to buy or hire next. Quick use: one period, binding condition named. Contested use: make each side state period, availability, and complements. Skip it only when stock is genuinely unconstrained by operators or inputs — rare, and worth verifying."
+    ],
+    "expected_outputs": [
+      "Usable capacity within time horizon"
+    ],
+    "output_quality_criteria": [
+      "The output is usable capacity per period and the binding condition, per §10. It passes if the period and output unit are stated, if each complement's availability is shown rather than assumed, if the binding condition is identified and sensitivity-checked, and if uncertainty appears as ranges where inputs are unknown. A complete negative result — usable capacity near zero despite large stock, because one complement is absent — is a finding, not a failure of method, and it redirects spending to the binding condition."
+    ],
+    "applicability_conditions": [
+      "Use it when a plan cites inventory as capability, output falls short despite adequate resources, or deciding what to buy or hire next. Quick use: one period, binding condition named. Contested use: make each side state period, availability, and complements. Skip it only when stock is genuinely unconstrained by operators or inputs — rare, and worth verifying."
+    ],
+    "exclusion_conditions": [
+      "Capacity is a judgment for a period, not a property of an organization; it decays as availability, skills, and inputs change, so date it and renew it (3.4.2). It says nothing about whether output is needed, well distributed, or good (3.2, 6.0), and reducing a service to its throughput can distort its purpose — the source's warning against reducing meaning to physical inputs applies here. Hand the binding condition to 5.6 for feasible redesign and 7.2 for intervention; hand the consumption it implies to 3.4.2. Claim capacity only for the period and assumptions stated."
+    ],
+    "dependencies": null,
+    "complementary_operations": [],
+    "alternative_operations": null,
+    "handoff_conditions": [
+      "Capacity is a judgment for a period, not a property of an organization; it decays as availability, skills, and inputs change, so date it and renew it (3.4.2). It says nothing about whether output is needed, well distributed, or good (3.2, 6.0), and reducing a service to its throughput can distort its purpose — the source's warning against reducing meaning to physical inputs applies here. Hand the binding condition to 5.6 for feasible redesign and 7.2 for intervention; hand the consumption it implies to 3.4.2. Claim capacity only for the period and assumptions stated."
+    ],
+    "epistemic_limitations": [
+      "Capacity is a judgment for a period, not a property of an organization; it decays as availability, skills, and inputs change, so date it and renew it (3.4.2). It says nothing about whether output is needed, well distributed, or good (3.2, 6.0), and reducing a service to its throughput can distort its purpose — the source's warning against reducing meaning to physical inputs applies here. Hand the binding condition to 5.6 for feasible redesign and 7.2 for intervention; hand the consumption it implies to 3.4.2. Claim capacity only for the period and assumptions stated."
+    ],
+    "completion_criteria": [
+      "The review is complete when capacity is stated per period with its binding condition, complements are reconciled from stock to availability, and soft inputs carry ranges. Reopen the inquiry when availability, staffing, or the period changes, or when output persistently beats or misses the figure — the reconciliation missed a complement."
+    ],
+    "reopening_conditions": null
+  },
+  "scholarly_provenance": [
+    {
+      "source_id": "capability",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Distinguish stock from usable capacity: Nominal stock; Availability and complementary inputs; Usable capacity within time horizon. Component-level rationale: Resources become usable capacity under enabling conditions and renewal; availability must be defined in context. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    }
+  ],
+  "contract_review": {
+    "input_classification": "provisional information slots; missing evidence must remain explicit",
+    "criteria_form": "natural-language guidance; not machine predicates",
+    "execution_status": "not an executable operation"
+  }
+}

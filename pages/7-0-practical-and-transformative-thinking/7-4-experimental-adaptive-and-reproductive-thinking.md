@@ -8,6 +8,12 @@ folder: 7-0-practical-and-transformative-thinking
 
 ## 7.4 Experimental, adaptive, and reproductive thinking
 
+[Scholarly context and related literature](scholarly-reading-map.html#lineage-7-4).
+
+![Consider 7.4.1 Distinguish implementation from theory in relation to 7.4.2 Test reproduction after support ends; outcome: Experimental, adaptive, and reproductive thinking — complementary focus areas.](images/v3-dev/method-7-4-experimental-adaptive-and-reproductive-thinking.png)
+
+*Analytical aid: Consider 7.4.1 Distinguish implementation from theory in relation to 7.4.2 Test reproduction after support ends; outcome: Experimental, adaptive, and reproductive thinking — complementary focus areas.*
+
 **What needs to change as the intervention takes effect?**
 
 [**Quick reference   /   Table 10.7.4**](10-7-practical-and-transformative-thinking.html#table-10-7-4-experimental-adaptive-and-reproductive-thinking-7-4)     /     [**Adaptation**](a-glossary-index.html#a-glossary-index)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
@@ -27,6 +33,10 @@ The component's governing distinction is between intended design and actual oper
 Within Domain 7 it is the learning loop: it receives expectations from 7.3, delivery records from implementation, and designs from 7.5, and it returns revised explanations to Domain 3, revised evaluations to Domain 6, and revised commitments to 7.1. Without it, interventions generate anecdotes; with it, they generate knowledge. It also separates adaptation from drift: changes made during delivery in response to observed obstacles can be intelligent learning, but only if they are recorded and their effects distinguished from the original design; unrecorded drift leaves later readers unable to say what was tested. Likewise, an arrangement's unintended effects — burdens shifted to nonparticipants, new dependencies created, legitimacy gained or lost — belong in the record alongside intended outcomes, because they often decide whether continuation is justified.
 
 ### 7.4.1 Distinguish implementation from theory
+
+![Consider Intended intervention in relation to Delivered intervention and exposure; outcome: Implementation vs theory failure.](images/v3-dev/method-7-4-1.png)
+
+*Analytical aid: Consider Intended intervention in relation to Delivered intervention and exposure; outcome: Implementation vs theory failure.*
 
 [**Quick reference  7.4.1**](10-7-practical-and-transformative-thinking.html#table-10-7-4-experimental-adaptive-and-reproductive-thinking-7-4)      /      [**Review questions**](7-4-experimental-adaptive-and-reproductive-thinking.html#7-4-1-distinguish-implementation-from-theory)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 
@@ -97,6 +107,10 @@ Did participants experience the intended change? Where is the first break: deliv
 **Completion check.**  The review is complete when classified with evidence and next step named. Reopen the inquiry when delivery records surface, adaptations are documented, or a further iteration tests the revised understanding.
 
 ### 7.4.2 Test reproduction after support ends
+
+![Consider Exceptional founding support in relation to Routine support after withdrawal; outcome: Reproductive sustainability.](images/v3-dev/method-7-4-2.png)
+
+*Analytical aid: Consider Exceptional founding support in relation to Routine support after withdrawal; outcome: Reproductive sustainability.*
 
 [**Quick reference  7.4.2**](10-7-practical-and-transformative-thinking.html#table-10-7-4-experimental-adaptive-and-reproductive-thinking-7-4)      /      [**Review questions**](7-4-experimental-adaptive-and-reproductive-thinking.html#7-4-2-test-reproduction-after-support-ends)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 

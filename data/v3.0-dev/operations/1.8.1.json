@@ -1,0 +1,123 @@
+{
+  "id": "1.8.1",
+  "name": "Locate access",
+  "domain_id": "1.0",
+  "component_id": "1.8",
+  "source": {
+    "edition": "2.0",
+    "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+    "path": "pages/1-0-foundations/1-8-the-knowing-subject.md",
+    "blob_sha": "fbf132497b404f7812a4c02db924bf01634b92bc",
+    "line_start": 33,
+    "line_end": 96,
+    "route": "1-8-the-knowing-subject.html#1-8-1-locate-access"
+  },
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "status": "draft normalized natural-language contract; formal semantics and author review pending",
+  "source_fields": {
+    "in_practice": "Reconstruct a decision from the information available in the moment. Include what the person could see, what they had reason to fear, and which alternatives they had time to consider, and set later discoveries aside.",
+    "definition": "Locating access reconstructs a past decision from the decision-maker's contemporaneous position — the information that could actually reach them through channels they had, what they had reason to fear, and which alternatives were recognizable within the time, attention, and authority available — while bracketing later discoveries. It establishes whether the decision was intelligible from that position, which is distinct from whether it was right.",
+    "purpose": "Decisions are usually judged from a position the decision-maker never occupied: after the outcome, with the full file, at leisure. From there the right choice looks obvious and the actual choice negligent — conclusions saying more about the reviewer's access than the decider's reasoning. This operation rebuilds the decision from inside the moment: information available, fears reasonable then, alternatives there was time to consider. Only then can it be fairly assessed, and disagreement diagnosed as differing access before dishonesty or incompetence.\n\nBefore asking how well someone reasoned, then, establish what there was to reason from. The operation complements 1.7.1, which recovers the observation behind a record; this one recovers the position behind a judgment.",
+    "key_distinctions": "•\tAccess is the information that could reach the person in the moment, given position, tools, and channels; information existing somewhere in an organization is not thereby access.\n\n•\tContemporaneous information is what was available at decision time, as against later discoveries emerging afterward, which must be set aside when assessing the decision however relevant they are to the outcome.\n\n•\tRecognizable alternatives are the options the person could formulate and consider under the available time and attention, not options visible in hindsight or requiring another's authority.\n\n•\tReasonable fear is what the person had grounds to worry about, such as sanctions, risks, or prior incidents; naming fears is explanation rather than excuse, and the two should not be conflated.",
+    "applicability_guidance": "Use it whenever a past decision is evaluated, when conflicting accounts impugn good faith, and before eliciting expertise (1.8.2), since noticing depends on position. A quick fairness check (\"what did they know, and when could they have known it?\") may suffice; consequential reviews warrant the full timeline. It does not settle whether the decision was right: intelligible decisions can still be wrong. Prospective design belongs to 5.0 and 7.0.",
+    "input_guidance": "The inputs are the decision specified precisely; contemporaneous traces that let later information be excluded; the arrangement of work, including caseload, interruptions, and authority; and the person's own account, checked against those traces. Where traces are missing, mark which elements are documented and which are inferred, and name what remains unknowable.",
+    "procedure_guidance": "Reconstruct the timeline before judging a decision. Include only the information available at the time.\n\n**1.**\tFix the decision point: the moment after which the choice could no longer be revised, and who held it.\n\n**2.**\tBuild an information timeline, entering each fact at the time it became available to this person through a channel they actually had — not when it entered some system.\n\n**3.**\t**Bracket everything learned later.** If reviewers know the outcome, assign someone to argue strictly from the pre-decision record.\n\n**4.**\tReconstruct the position: direct sight, filtered reports, what the dashboard foregrounded and buried.\n\n**5.**\tName what the person had reason to fear or protect, and how those stakes directed attention toward some facts and away from others.\n\n**6.**\tEnumerate recognizable alternatives, including doing nothing, noting which required lacking authority or information.\n\n**7.**\tState the located account — from this position, these options were recognizable, these considerations live — and assess the decision against it, separately from the outcome.",
+    "tools_and_techniques": "Section 10 recommends the information timeline: what was visible at decision time, later facts hidden. It makes hindsight contamination visible as entries that cannot be placed before the decision point. Its distortion is false precision: delivered information may never have been seen, so mark delivery, display, and acknowledgment separately where it matters. A complement is the position walkthrough of the person's screen, queue, and interruptions. Substitutes must preserve the contemporaneous/later separation.",
+    "output_and_quality_guidance": "An account of the options the person could recognize and considerations live for them. It passes when a reader who knows the outcome can still say why the decision was available to a competent person in that position — or pinpoint the specific fact, available then and disregarded, on which criticism properly rests. It also passes when it explains disagreement as differing access without declaring either side dishonest. A negative result — record too thin, judgment of the decider suspended — is sometimes necessary.",
+    "worked_example": "A night-shift warehouse supervisor is criticized after a worker is injured on a conveyor that, the incident report notes, had a reported fault. Locating access rebuilds the night: the fault report sat in a maintenance system she could not view; what reached her was a handover note, \"conveyor 4 checked,\" from a supervisor who had seen a technician at the machine. Her dashboard showed staffing two short, a backlog target already missed, no safety flag. She feared both injury and a warning for missed dispatch, with four minutes to reassign staff.\n\nRecognizable alternatives: run conveyor 4 as handed over, or stop it on suspicion she had no specific grounds for and miss dispatch entirely. The account relocates failure to the arrangement of work — maintenance data invisible to the person accountable, \"checked\" meaning \"attended to,\" not \"cleared.\" Correctives concern access design. Contrast a caseworker with risk information on screen, time, and authority, who did nothing: reconstruction removes the hindsight defense and sharpens criticism.",
+    "failure_modes_and_corrections": "Hindsight contamination imports later knowledge until the decision looks inexplicable. The database fallacy treats information existing in a system as information the person had. Opposite indulgence reconstructs the position so sympathetically that no decision could ever be criticized.\n\nLocating access only downward ignores those who designed the position, when access should be located upward as well. Taking the retrospective account as the timeline lets memory reorganize events around the outcome. And ritual timelines are built after the verdict, when a reconstruction that cannot change the assessment is decoration rather than inquiry.",
+    "limits_and_handoffs": "Reconstruction is partial and should carry its uncertainties openly. It distributes responsibility accurately, which sometimes means concentrating it rather than dispersing it. What access should have been is a design question for 3.0, 5.0, and 7.0, while skill rather than position hands off to 1.8.2 and your own hindsight hands off to 1.8.3. A claim that someone \"could not have known\" requires evidence about channels, not sympathy, so never claim more than the reconstruction established.",
+    "review_and_closure": "What could this person see, from where they stood, at the moment of decision? What did they have reason to fear, and which alternatives had they time to consider? Which facts in my assessment were learned only later? Before closing, check that the decision point is fixed, the timeline is built with later facts bracketed, position and stakes are named, alternatives are enumerated, and the assessment has been made against the located account. Reopen the inquiry on new contemporaneous traces, or on evidence that the arrangement of work differed from what was assumed.",
+    "completion_check": null
+  },
+  "procedure_steps": [
+    {
+      "number": 1,
+      "text": "Fix the decision point: the moment after which the choice could no longer be revised, and who held it."
+    },
+    {
+      "number": 2,
+      "text": "Build an information timeline, entering each fact at the time it became available to this person through a channel they actually had — not when it entered some system."
+    },
+    {
+      "number": 3,
+      "text": "**Bracket everything learned later.** If reviewers know the outcome, assign someone to argue strictly from the pre-decision record."
+    },
+    {
+      "number": 4,
+      "text": "Reconstruct the position: direct sight, filtered reports, what the dashboard foregrounded and buried."
+    },
+    {
+      "number": 5,
+      "text": "Name what the person had reason to fear or protect, and how those stakes directed attention toward some facts and away from others."
+    },
+    {
+      "number": 6,
+      "text": "Enumerate recognizable alternatives, including doing nothing, noting which required lacking authority or information."
+    },
+    {
+      "number": 7,
+      "text": "State the located account — from this position, these options were recognizable, these considerations live — and assess the decision against it, separately from the outcome."
+    }
+  ],
+  "semantic_metadata": {
+    "question_types": [
+      "situated-epistemic",
+      "constructive or trace inquiry"
+    ],
+    "applicable_objects": [
+      "Decision and situation",
+      "Information and constraints at the time"
+    ],
+    "required_inputs": [
+      "decision or observation",
+      "actor's situation",
+      "available knowledge, constraints and alternatives"
+    ],
+    "optional_inputs": null,
+    "preconditions": [
+      "Use it whenever a past decision is evaluated, when conflicting accounts impugn good faith, and before eliciting expertise (1.8.2), since noticing depends on position. A quick fairness check (\"what did they know, and when could they have known it?\") may suffice; consequential reviews warrant the full timeline. It does not settle whether the decision was right: intelligible decisions can still be wrong. Prospective design belongs to 5.0 and 7.0."
+    ],
+    "expected_outputs": [
+      "Situated account of access and blind spots"
+    ],
+    "output_quality_criteria": [
+      "An account of the options the person could recognize and considerations live for them. It passes when a reader who knows the outcome can still say why the decision was available to a competent person in that position — or pinpoint the specific fact, available then and disregarded, on which criticism properly rests. It also passes when it explains disagreement as differing access without declaring either side dishonest. A negative result — record too thin, judgment of the decider suspended — is sometimes necessary."
+    ],
+    "applicability_conditions": [
+      "Use it whenever a past decision is evaluated, when conflicting accounts impugn good faith, and before eliciting expertise (1.8.2), since noticing depends on position. A quick fairness check (\"what did they know, and when could they have known it?\") may suffice; consequential reviews warrant the full timeline. It does not settle whether the decision was right: intelligible decisions can still be wrong. Prospective design belongs to 5.0 and 7.0."
+    ],
+    "exclusion_conditions": [
+      "Reconstruction is partial and should carry its uncertainties openly. It distributes responsibility accurately, which sometimes means concentrating it rather than dispersing it. What access should have been is a design question for 3.0, 5.0, and 7.0, while skill rather than position hands off to 1.8.2 and your own hindsight hands off to 1.8.3. A claim that someone \"could not have known\" requires evidence about channels, not sympathy, so never claim more than the reconstruction established."
+    ],
+    "dependencies": null,
+    "complementary_operations": [],
+    "alternative_operations": null,
+    "handoff_conditions": [
+      "Reconstruction is partial and should carry its uncertainties openly. It distributes responsibility accurately, which sometimes means concentrating it rather than dispersing it. What access should have been is a design question for 3.0, 5.0, and 7.0, while skill rather than position hands off to 1.8.2 and your own hindsight hands off to 1.8.3. A claim that someone \"could not have known\" requires evidence about channels, not sympathy, so never claim more than the reconstruction established."
+    ],
+    "epistemic_limitations": [
+      "Reconstruction is partial and should carry its uncertainties openly. It distributes responsibility accurately, which sometimes means concentrating it rather than dispersing it. What access should have been is a design question for 3.0, 5.0, and 7.0, while skill rather than position hands off to 1.8.2 and your own hindsight hands off to 1.8.3. A claim that someone \"could not have known\" requires evidence about channels, not sympathy, so never claim more than the reconstruction established."
+    ],
+    "completion_criteria": [
+      "What could this person see, from where they stood, at the moment of decision? What did they have reason to fear, and which alternatives had they time to consider? Which facts in my assessment were learned only later? Before closing, check that the decision point is fixed, the timeline is built with later facts bracketed, position and stakes are named, alternatives are enumerated, and the assessment has been made against the located account. Reopen the inquiry on new contemporaneous traces, or on evidence that the arrangement of work differed from what was assumed."
+    ],
+    "reopening_conditions": [
+      "Reopen the inquiry on new contemporaneous traces, or on evidence that the arrangement of work differed from what was assumed."
+    ]
+  },
+  "scholarly_provenance": [
+    {
+      "source_id": "feminist",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Locate access: Decision and situation; Information and constraints at the time; Situated account of access and blind spots. Component-level rationale: Situated access, learned discrimination and reflection on one's judgment are complementary; individual metacognition does not remove structural blind spots. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    }
+  ],
+  "contract_review": {
+    "input_classification": "provisional information slots; missing evidence must remain explicit",
+    "criteria_form": "natural-language guidance; not machine predicates",
+    "execution_status": "not an executable operation"
+  }
+}

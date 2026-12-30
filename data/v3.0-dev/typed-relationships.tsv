@@ -1,0 +1,28 @@
+6.1.1	1.7.1	reuses_output_of	When a decisive source already has a sufficiently bounded provenance record, reuse it; otherwise recover access and inclusion.
+6.1.1	1.7.2	reuses_output_of	When a source interpretation was already explicitly justified, preserve that record rather than repeating interpretation.
+6.1.1	1.7.3	reuses_output_of	Preserve the connecting premise and scope already established for a decisive claim; reopen doubtful links.
+1.7.1	1.7.2	may_handoff_to	If the recovered trace has disputed meaning, pass trace and inclusion limits for interpretation.
+1.7.2	1.7.3	may_handoff_to	If an interpreted trace is used to support a claim, pass convention and counterinterpretations for warrant assessment.
+6.1.1	6.1.2	may_handoff_to	Where multiple evidence reports could share underlying failure modes, pass evidence-chain register.
+1.2.1	1.7.3	complements	Calibrate confidence in a claim and examine the local connecting premise if load-bearing.
+1.2.2	8.4.2	complements	Claim revision condition can become a reopening trigger when consequential to the provisional judgment.
+6.3.1	1.5.1	reuses_output_of	An explicit evaluative premise identifies the end; assess the proxy without recreating the premise.
+6.3.2	1.5.2	reuses_output_of	Use standing and justification record when determining whether a constraint is binding.
+1.5.2	6.10.3	may_handoff_to	If authority to impose standards is contested, investigate representation, refusal, approval and appeal.
+2.1.1	2.2.1	may_handoff_to	When the discrepancy depends on contested category membership, examine boundary cases.
+2.2.2	2.1.2	may_handoff_to	If changing a defensible definition changes the concern materially, revisit competing problem formulations.
+3.1.1	3.5.1	may_handoff_to	When a mapped relationship represents reliance for a capability, specify dependency, conditions and substitutes.
+3.5.2	3.1.2	may_handoff_to	Where feedback changes arrangement or capability, revise the structural reconstruction.
+5.3.1	4.2.1	may_handoff_to	If variation changes the kind of arrangement rather than degree, revisit defining relation.
+4.2.2	5.3.2	may_handoff_to	Where a functional threshold varies across other parameter settings, explore combinations.
+5.6.1	6.5.1	may_handoff_to	When material launch or continuity is the decisive obstacle, assess startup and recurring resource conditions.
+6.5.2	5.6.2	may_handoff_to	Stress and recovery evidence can revise the known possibility frontier.
+8.3.1	6.8.1	reuses_output_of	Where epistemic rivals were already aligned to a common claim, reuse the matching scope record.
+8.3.2	6.8.2	may_handoff_to	When conflict concerns commensurable empirical predictions, weigh discriminating evidence.
+8.3.2	6.10.1	may_handoff_to	Where conflict concerns grounds of normative force, investigate those grounds rather than treating it as solely empirical.
+6.8.3	8.4.1	may_handoff_to	When rival claims have been assessed, carry qualified judgment and surviving objections into synthesis.
+8.4.1	8.8.3	complements	Jointly assess what may be stated now and whether further inquiry is proportionate.
+8.8.1	8.1.1	complements	Decision boundary identifies which uncertainty can change the judgment; method selection uses that finding.
+8.8.2	8.4.2	complements	Preserve the consequential cost-benefit and timing conditions as potential reopening triggers.
+8.4.2	8.1.1	may_handoff_to	If a reopening trigger occurs, reassess the decisive uncertainty before selecting additional operations.
+8.9.2	8.9.3	complements	Separate practitioner effects before attributing incremental benefits and costs to a method component.

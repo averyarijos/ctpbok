@@ -1,0 +1,121 @@
+{
+  "id": "3.9.1",
+  "name": "Rules in use",
+  "domain_id": "3.0",
+  "component_id": "3.9",
+  "source": {
+    "edition": "2.0",
+    "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+    "path": "pages/3-0-analysis-of-actuality/3-9-agent-institutional-and-interpretive-thinking.md",
+    "blob_sha": "36a66ee8d47af96cc50776158c125f6539134f56",
+    "line_start": 37,
+    "line_end": 104,
+    "route": "3-9-agent-institutional-and-interpretive-thinking.html#3-9-1-rules-in-use"
+  },
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "status": "draft normalized natural-language contract; formal semantics and author review pending",
+  "source_fields": {
+    "in_practice": "Compare written authority with a difficult decision. Who interpreted the rule, granted an exception and enforced the result? A recurring exception can reveal where operational authority resides.",
+    "definition": "Rules-in-use analysis is the diagnostic operation that compares written authority with difficult and routine decisions to locate where interpretation, exception, and enforcement actually place discretion, and states the operative rule that predicts how cases will be handled. It identifies who can initiate, interpret, approve, veto, waive, appeal, and enforce, without by itself establishing that the arrangement is unjust or what should replace it.",
+    "purpose": "This operation addresses the gap between authority as written and as exercised. A handbook or procedure may assign a decision to one office, while difficult cases are settled elsewhere: by a supervisor who can waive a requirement, or a clerk whose reading of a category is never appealed. Inquiry that stops at the text misidentifies who to persuade, who to hold accountable, and why similar cases end differently.\n\nDone well, it yields the operative rule — the rule as it actually governs, including recognized exceptions and sanctions — and shows where discretion sits. It precedes strategic interaction (3.9.2), since anticipation depends on whose interpretation counts, and prepares questions of legitimacy and power (4.4) without settling them.",
+    "key_distinctions": "•\tWritten authority is the formal text or delegation purporting to govern. It is evidence, not a conclusion.\n\n•\tInterpretation applies a general term, such as urgent, eligible, or reasonable, to a particular case. The question is whose reading settles the matter.\n\n•\tAn exception is a departure granted, tolerated, or overlooked. When patterned and recurring, it becomes part of the operative rule, whereas a single exception may be error or mercy.\n\n•\tEnforcement is what actually follows compliance or breach, from sanction to silence.\n\n•\tDecision rights cover who may initiate, interpret, approve, veto, waive, appeal, and enforce, and they are often split across actors.\n\n•\tLegitimacy is whether those governed regard the exercise as rightful, which is distinct from whether it is effective.",
+    "applicability_guidance": "Use it when outcomes diverge from procedure, exceptions cluster around particular people or cases, accounts of who decides conflict, or reform and accountability are at issue. A quick use traces one difficult decision, while a contested use compares decisions across categories of applicant or resident. Do not use it where only the text's meaning is in question, or to treat every departure as corruption.",
+    "input_guidance": "First, the written authority: current text, date, delegations, guidance. Second, at least one difficult decision — ambiguous, contested, or costly — with the fullest record of interpretation, exception, and enforcement. Third, routine cases, so the difficult case is not mistaken for the norm. Fourth, accounts from differently positioned actors. If records are unavailable, say so: a rule inferred only from interviews is a reported rule, and frequency or distribution remains unknowable. Proceed only under the explicit assumption that available cases are not systematically unrepresentative.",
+    "procedure_guidance": "Identify the written rule before judging exceptions. Compare several cases before inferring which rule people follow in practice.\n\n**1.**\tState the written rule precisely: assigned decision rights, sanctions, appeals. Note ambiguous terms rather than resolving them silently; ambiguity is where discretion lives.\n\n**2.**\tReconstruct a difficult decision in sequence — trigger, interpretation, exception sought and granted or refused, enforcement, appeal — naming actors by role and capacity.\n\n**3.**\t**Compare routine cases.** Do they reach the formal decider, or are they settled earlier by screening, delay, or informal advice not to apply?\n\n**4.**\tTrack exceptions across cases: who receives them, who grants them, which reasons succeed, and for whom the same reason fails.\n\n**5.**\tMap decision rights as exercised, marking rights unused on paper and rights exercised without formal warrant.\n\n**6.**\tTest the map against a case it was not built from, and ask involved actors whether the predicted path matches their expectation. Revise where it fails.\n\n**7.**\tState the operative rule in one or two sentences, with its exception pattern, sanction, and recorded unknowns.",
+    "tools_and_techniques": "Section 10 recommends rule-in-use comparison, setting formal procedure beside observed practice and routine cases beside exceptions, and identifying who can waive and which sanctions follow. Its distortion is treating visible cases as the whole practice, when discretion may occur before a case is recorded, as in advice not to apply or a meeting never scheduled. A decision-rights matrix helps where rights are split, and a chronology helps where delay governs. Substitution is acceptable when it preserves the comparison of text, interpretation, exception, and enforcement.",
+    "output_and_quality_guidance": "The output states the operative rule and distribution of discretion, supported by cases examined and bounded by what was not. A reader should be able to check that interpretation, exception, and enforcement are each evidenced, patterned exceptions are distinguished from single departures, and the account would predict a new case. A complete negative result is valuable, because the written rule may govern as written, with exceptions rare and evenly available.",
+    "worked_example": "A tenant association's repair fund assigns large grants to an elected committee, hardship exceptions permitted. A resident needs urgent winter heating repair; the committee does not meet for two weeks. The treasurer authorizes payment after phoning the chair; the committee later ratifies without discussion. Past winters show the same authorization recurring, always for heating, always ratified.\n\nThe operative rule is thus narrower than the written one: urgent heating repairs are authorized jointly by treasurer and chair, retrospectively ratified, while other large grants wait. A contrasting urgent roof repair, refused interim authorization, shows the exception is specific to heating — invisible in the text, consequential for a resident whose emergency is of the wrong kind.",
+    "failure_modes_and_corrections": "Textualism treats the written rule as operative and departures as noise. Anecdotalism builds a rule from one vivid case without routine comparison. Intentionalism assumes whoever benefits designed the operative rule, when it may be an accretion of convenience and precedent. Corruption framing treats all discretion as abuse, missing how interpretation keeps rules workable. The CTP-specific error is decorative mapping: an elaborate chart that changes no judgment about accountability or reform.",
+    "limits_and_handoffs": "Locating operative authority does not establish that an arrangement is unjust or what should replace it; those pass to 4.4, 6.10, and Domain 5. Practice may be performed for the observer, so prefer records predating the inquiry. Never carry a stronger claim than established: an exception recurring for those who ask does not show it reaches those who never learn to ask.",
+    "review_and_closure": "Who interpreted the rule, and whose reading would be final? Who can grant an exception, and who has received one? What followed the last breach?",
+    "completion_check": "The review is complete when difficult and routine cases are compared, exceptions are patterned or shown rare, decision rights are mapped as exercised, unknowns are recorded, and the operative rule fits two sentences and predicts a new case. Reopen the inquiry when leadership, workload, or text changes, or a predicted exception is refused."
+  },
+  "procedure_steps": [
+    {
+      "number": 1,
+      "text": "State the written rule precisely: assigned decision rights, sanctions, appeals. Note ambiguous terms rather than resolving them silently; ambiguity is where discretion lives."
+    },
+    {
+      "number": 2,
+      "text": "Reconstruct a difficult decision in sequence — trigger, interpretation, exception sought and granted or refused, enforcement, appeal — naming actors by role and capacity."
+    },
+    {
+      "number": 3,
+      "text": "**Compare routine cases.** Do they reach the formal decider, or are they settled earlier by screening, delay, or informal advice not to apply?"
+    },
+    {
+      "number": 4,
+      "text": "Track exceptions across cases: who receives them, who grants them, which reasons succeed, and for whom the same reason fails."
+    },
+    {
+      "number": 5,
+      "text": "Map decision rights as exercised, marking rights unused on paper and rights exercised without formal warrant."
+    },
+    {
+      "number": 6,
+      "text": "Test the map against a case it was not built from, and ask involved actors whether the predicted path matches their expectation. Revise where it fails."
+    },
+    {
+      "number": 7,
+      "text": "State the operative rule in one or two sentences, with its exception pattern, sanction, and recorded unknowns."
+    }
+  ],
+  "semantic_metadata": {
+    "question_types": [
+      "institutional-strategic",
+      "comparative or discriminating inquiry"
+    ],
+    "applicable_objects": [
+      "Formal rule",
+      "Actual interpretation and exception"
+    ],
+    "required_inputs": [
+      "formal rule",
+      "case of actual implementation",
+      "discretion, enforcement and exception evidence"
+    ],
+    "optional_inputs": null,
+    "preconditions": [
+      "Use it when outcomes diverge from procedure, exceptions cluster around particular people or cases, accounts of who decides conflict, or reform and accountability are at issue. A quick use traces one difficult decision, while a contested use compares decisions across categories of applicant or resident. Do not use it where only the text's meaning is in question, or to treat every departure as corruption."
+    ],
+    "expected_outputs": [
+      "Operative institutional rule"
+    ],
+    "output_quality_criteria": [
+      "The output states the operative rule and distribution of discretion, supported by cases examined and bounded by what was not. A reader should be able to check that interpretation, exception, and enforcement are each evidenced, patterned exceptions are distinguished from single departures, and the account would predict a new case. A complete negative result is valuable, because the written rule may govern as written, with exceptions rare and evenly available."
+    ],
+    "applicability_conditions": [
+      "Use it when outcomes diverge from procedure, exceptions cluster around particular people or cases, accounts of who decides conflict, or reform and accountability are at issue. A quick use traces one difficult decision, while a contested use compares decisions across categories of applicant or resident. Do not use it where only the text's meaning is in question, or to treat every departure as corruption."
+    ],
+    "exclusion_conditions": [
+      "Locating operative authority does not establish that an arrangement is unjust or what should replace it; those pass to 4.4, 6.10, and Domain 5. Practice may be performed for the observer, so prefer records predating the inquiry. Never carry a stronger claim than established: an exception recurring for those who ask does not show it reaches those who never learn to ask."
+    ],
+    "dependencies": null,
+    "complementary_operations": [],
+    "alternative_operations": null,
+    "handoff_conditions": [
+      "Locating operative authority does not establish that an arrangement is unjust or what should replace it; those pass to 4.4, 6.10, and Domain 5. Practice may be performed for the observer, so prefer records predating the inquiry. Never carry a stronger claim than established: an exception recurring for those who ask does not show it reaches those who never learn to ask."
+    ],
+    "epistemic_limitations": [
+      "Locating operative authority does not establish that an arrangement is unjust or what should replace it; those pass to 4.4, 6.10, and Domain 5. Practice may be performed for the observer, so prefer records predating the inquiry. Never carry a stronger claim than established: an exception recurring for those who ask does not show it reaches those who never learn to ask."
+    ],
+    "completion_criteria": [
+      "The review is complete when difficult and routine cases are compared, exceptions are patterned or shown rare, decision rights are mapped as exercised, unknowns are recorded, and the operative rule fits two sentences and predicts a new case. Reopen the inquiry when leadership, workload, or text changes, or a predicted exception is refused."
+    ],
+    "reopening_conditions": null
+  },
+  "scholarly_provenance": [
+    {
+      "source_id": "institution",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Rules in use: Formal rule; Actual interpretation and exception; Operative institutional rule. Component-level rationale: Institutional rules and strategic interdependence illuminate actual authority and interaction; formal equilibrium is not presumed. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    }
+  ],
+  "contract_review": {
+    "input_classification": "provisional information slots; missing evidence must remain explicit",
+    "criteria_form": "natural-language guidance; not machine predicates",
+    "execution_status": "not an executable operation"
+  }
+}

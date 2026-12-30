@@ -8,6 +8,10 @@ folder: introduction-to-the-critical-technical-pluralism-body-of-knowledge-ctpbo
 
 ## 13. Methodological quality and proportionality
 
+![Consider Consequences and uncertainty in relation to Cost, delay and participation burden; outcome: Adequate depth relative to stakes.](images/v3-dev/method-13-methodological-quality-and-proportionality.png)
+
+*Analytical aid: Consider Consequences and uncertainty in relation to Cost, delay and participation burden; outcome: Adequate depth relative to stakes.*
+
 Rigorous inquiry does not necessarily require exhaustive inquiry.
 
 Time, attention, information, expertise, and analytical resources are finite. Excessive methodological elaboration can therefore impose costs without producing corresponding intellectual benefits.

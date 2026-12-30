@@ -8,6 +8,8 @@ folder: 3-0-analysis-of-actuality
 
 ## 3.1 Structural thinking
 
+[Scholarly context and related literature](scholarly-reading-map.html#lineage-3-1).
+
 ![Figure 3.1   Knowing who approves a payment tells us where authority sits. Explaining how the reviewer detects duplicates requires a closer look at the work (§§3.1–3.3).](images/figure-3-1.png)
 
 **Figure 3.1**   Knowing who approves a payment tells us where authority sits. Explaining how the reviewer detects duplicates requires a closer look at the work (§§3.1–3.3).
@@ -35,6 +37,10 @@ The component depends on distinctions between element and relation, formal arran
 Within Domain 3 it is the opening move: it establishes what is arranged before 3.2 asks what the arrangement does, 3.3 how its mechanisms work, 3.4 what material it requires, and 3.5 how its relations behave as a system over time. Its characteristic temptation, named in its applicability note, is to stop at the map — to treat a description of parts as a sufficient explanation of collective behavior, without the mechanisms, meanings, and histories that make the structure act.
 
 ### 3.1.1 Decompose by relation
+
+![Whole and outcome of interest; Decompose by relevant relations; Relation-specific structure map.](images/v3-dev/method-3-1-1.png)
+
+*Analytical aid: Whole and outcome of interest; Decompose by relevant relations; Relation-specific structure map.*
 
 [**Quick reference  3.1.1**](10-3-analysis-of-actuality.html#table-10-3-1-structural-thinking-3-1)      /      [**Review questions**](3-1-structural-thinking.html#3-1-1-decompose-by-relation)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 
@@ -97,6 +103,10 @@ Which relation, if changed, would change the outcome? Where do responsibility an
 **Completion check.**  The review is complete when outcome and relation are stated, grain is fixed, edges are evidenced from instances, formal and practiced arrangements are distinguished, and mismatches are listed. Reopen the inquiry when a traced case travels a route the map does not contain. Where constitutive scope changes, record the boundary, mediation and warrant before extending the result.
 
 ### 3.1.2 Reconstruct the whole
+
+![Consider Existing arrangement of parts in relation to Reconfigured connections; outcome: System effect of arrangement.](images/v3-dev/method-3-1-2.png)
+
+*Analytical aid: Consider Existing arrangement of parts in relation to Reconfigured connections; outcome: System effect of arrangement.*
 
 [**Quick reference  3.1.2**](10-3-analysis-of-actuality.html#table-10-3-1-structural-thinking-3-1)      /      [**Review questions**](3-1-structural-thinking.html#3-1-2-reconstruct-the-whole)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 

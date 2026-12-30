@@ -8,6 +8,8 @@ folder: 5-0-analysis-of-possibility
 
 ## 5.1 Possibilistic thinking
 
+[Scholarly context and related literature](scholarly-reading-map.html#lineage-5-1).
+
 ![Figure 5.1   Separating functions makes new combinations visible. Test the responsibilities at each handoff before treating a design as workable (§5.1).](images/figure-5-1.png)
 
 **Figure 5.1**   Separating functions makes new combinations visible. Test the responsibilities at each handoff before treating a design as workable (§5.1).
@@ -39,6 +41,10 @@ Use this component when options look suspiciously symmetrical, when every propos
 Use it lightly when a deadline, safety constraint, or settled mandate genuinely fixes the menu; even then, recording which options were excluded by constraint rather than examination protects later review. The output is not a recommendation. It is a wider, better-described set of candidates, each with assignments and enabling conditions explicit enough for feasibility, desirability, and transition questions to be asked separately.
 
 ### 5.1.1 Generate alternatives by separation
+
+![Bundled design or arrangement; Separate independent design decisions; Recombined alternative configurations.](images/v3-dev/method-5-1-1.png)
+
+*Analytical aid: Bundled design or arrangement; Separate independent design decisions; Recombined alternative configurations.*
 
 [**Quick reference  5.1.1**](10-5-analysis-of-possibility.html#table-10-5-1-possibilistic-thinking-5-1)      /      [**Review questions**](5-1-possibilistic-thinking.html#5-1-1-generate-alternatives-by-separation)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 
@@ -103,6 +109,10 @@ Which decisions does this label bundle? Which assignment is customary rather tha
 **Completion check.**  The review is complete when the bundle is inventoried, a genuinely distinct recombination exists or exhaustiveness is justified, interfaces are flagged, and feasibility is explicitly deferred. Reopen the inquiry when a new actor, constraint, or function appears.
 
 ### 5.1.2 Change the conditions of choice
+
+![Current feasible options; Change skills, resources, rules or authority; Newly enabled alternatives.](images/v3-dev/method-5-1-2.png)
+
+*Analytical aid: Current feasible options; Change skills, resources, rules or authority; Newly enabled alternatives.*
 
 [**Quick reference  5.1.2**](10-5-analysis-of-possibility.html#table-10-5-1-possibilistic-thinking-5-1)      /      [**Review questions**](5-1-possibilistic-thinking.html#5-1-2-change-the-conditions-of-choice)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 

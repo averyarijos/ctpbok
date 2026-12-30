@@ -8,6 +8,8 @@ folder: 1-0-foundations
 
 ## 1.1 Ontological orientation
 
+[Scholarly context and related literature](scholarly-reading-map.html#lineage-1-1).
+
 ![Figure 1.1   When recognition ends, the document and the right it once conferred follow different paths. Identify whose recognition sustains each right (§1.1.1).](images/figure-1-1.png)
 
 **Figure 1.1**   When recognition ends, the document and the right it once conferred follow different paths. Identify whose recognition sustains each right (§1.1.1).
@@ -35,6 +37,10 @@ This component becomes central whenever classification carries consequences: eli
 Its place in Domain 1 is foundational but not imperial: it governs how objects enter inquiry, not what will be found about them. A relational finding here does not prove that entities lack independent properties, and a recognition-dependent finding does not prove that an institution is unreal. Both errors convert an orientation into a doctrine, which the component itself forbids.
 
 ### 1.1.1 Object and description
+
+![Consider Object and its properties in relation to Descriptions and categories; outcome: What persists independently of classification?.](images/v3-dev/method-1-1-1.png)
+
+*Analytical aid: Consider Object and its properties in relation to Descriptions and categories; outcome: What persists independently of classification?.*
 
 [**Quick reference  1.1.1**](10-1-foundations.html#table-10-1-1-ontological-orientation-1-1)      /      [**Review questions**](1-1-ontological-orientation.html#1-1-1-object-and-description)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 
@@ -93,6 +99,10 @@ The list persists as data, but priority — constituted by program rules — lap
 If people stopped using this category, what would remain? For each feature that would change, explain whose recognition matters and why. You can close the review when the account covers the consequential features, including those that depend only partly on recognition. Revisit the finding if the category changes, different people acquire authority to recognize it or events contradict the classification.
 
 ### 1.1.2 Identity through change
+
+![Initial entity and continuity criterion; Change in attributes, relations or function; Judgment of identity within stated criterion.](images/v3-dev/method-1-1-2.png)
+
+*Analytical aid: Initial entity and continuity criterion; Change in attributes, relations or function; Judgment of identity within stated criterion.*
 
 [**Quick reference  1.1.2**](10-1-foundations.html#table-10-1-1-ontological-orientation-1-1)      /      [**Review questions**](1-1-ontological-orientation.html#1-1-2-identity-through-change)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 

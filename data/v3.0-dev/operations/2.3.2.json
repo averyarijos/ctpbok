@@ -1,0 +1,123 @@
+{
+  "id": "2.3.2",
+  "name": "Check sensitivity to scope",
+  "domain_id": "2.0",
+  "component_id": "2.3",
+  "source": {
+    "edition": "2.0",
+    "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+    "path": "pages/2-0-constitution-of-inquiry/2-3-boundary-determination.md",
+    "blob_sha": "2bdc7b1fb0f0e0790fb1d5dd4b8ec699eacb72e2",
+    "line_start": 97,
+    "line_end": 154,
+    "route": "2-3-boundary-determination.html#2-3-2-check-sensitivity-to-scope"
+  },
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "status": "draft normalized natural-language contract; formal semantics and author review pending",
+  "source_fields": {
+    "in_practice": "Widen the time horizon or include an excluded group. If the ranking changes, present the narrower finding with its boundary intact and explain why the wider result differs.",
+    "definition": "Checking sensitivity to scope is the adversarial test that takes a conclusion already reached within a stated boundary and reassesses it after widening one dimension — time, population, place, or organization — or, where wider data do not exist, bounds how large the excluded effect would have to be to reverse it. Judged against a materiality criterion set in advance, it classifies the finding as robust, scope-dependent, or boundary-bound and explains any difference; it does not by itself choose the correct boundary.",
+    "purpose": "A conclusion is always a conclusion within a boundary, but conclusions travel without theirs. This operation tests whether a finding survives the scope choices that produced it, or whether its ranking, sign, or recommendation is an artifact of where the line was drawn. It is the adversarial companion to 2.3.1: that operation names what is outside, this one asks whether letting it in changes the answer.\n\nDone well, it yields bounded claims rather than fragile ones. When the wider result differs, the narrow finding is not discarded but presented with its boundary intact, beside an explanation — a delayed cost arriving, an excluded group faring worse, a transfer coming home. The operation follows an initial conclusion, one's own or a report under review, and precedes using it to rank options or justify action (7.0).",
+    "key_distinctions": "Sensitivity here means dependence on scope, not on a statistical parameter. A finding is robust if it holds across defensible boundaries, scope-dependent if it reverses or materially weakens under a wider one, and boundary-bound if it is true only inside a boundary nobody would defend once stated.\n\nWiden one dimension at a time — time, population, place, or organization — rather than all at once, which would show that something matters without showing what. A ranking change also differs from a magnitude change, because a shrinking benefit and a reversing one support different decisions.",
+    "applicability_guidance": "Use it when a conclusion will rank options, allocate resources, or be quoted beyond its original setting; when the horizon is shorter than plausible delays; when the excluded group is large relative to the included; and when 2.3.1 found a transfer rivaling the claimed gain. A quick check widens the most disputed dimension with rough numbers; a contested decision widens each dimension separately and reports all results. Do not relitigate a boundary deliberately set for a stated purpose — instead check, more briefly, that the conclusion is not used beyond that purpose.",
+    "input_guidance": "The initial conclusion stated precisely enough to fail, with its boundary attached. The candidate exclusion, from the 2.3.1 inventory or a critic's objection, with a basis for estimating the wider result: extended records, a comparable population, a longer series, or an explicit scenario. A materiality criterion set before looking — ranking reversal, sign change, or crossing a decision threshold.\n\nWhere wider data do not exist, bound instead: state how large the excluded effect must be to reverse the conclusion and whether that size is plausible. A bound is not a measurement, and what remains unknowable must be said.",
+    "procedure_guidance": "**1.**\tRestate the conclusion with its boundary: for whom, where, over what period, counting what. Many problems dissolve here, the quoted claim being wider than the established one.\n\n**2.**\tChoose the dimension to widen by likely importance, not ease of measurement.\n\n**3.**\tReassess on the wider basis, holding methods constant where possible and noting forced changes.\n\n**4.**\tJudge against the pre-set criterion; if the conclusion holds, record the wider scope within which it is now known to hold.\n\n**5.**\tIf it changes, diagnose why — delayed effect, differently affected group, returning transfer, composition change. The explanation is part of the output.\n\n**6.**\tPresent narrow and wide findings, each bounded, stating which boundary matches the actual decision.",
+    "tools_and_techniques": "Section 10 recommends the boundary sensitivity test: extend one spatial, institutional, or temporal boundary and reassess. It isolates which dimension carries the conclusion; its distortion is missing interactions, where two exclusions matter only together. A break-even bound — how large the excluded effect must be to reverse the ranking — substitutes well without wider data and often settles arguments faster than new collection.\n\nScenario widening from partial evidence suits early decisions if assumptions are labeled, so the scenario is not later quoted as measurement. Any substitute preserving the inference — survival under a defensible wider scope — is acceptable.",
+    "output_and_quality_guidance": "The output is a scope-qualified conclusion: finding, boundary within which it holds, wider result where tested, explanation of any difference. Holding under the wider boundary is a complete negative result and a genuine strengthening, reported. Suspended judgment is complete when bounding shows reversal plausible but wider data unobtainable; reporting the narrow result as if the test had passed is not.",
+    "worked_example": "A workplace training program evaluated over its running quarter ranks above slower supervised practice on cost per competent employee. Widening to a year reverses the ranking: the fast program's graduates need more rework and supervision in later quarters, costs outside the original window, while the slower program's do not.\n\nBoth findings are presented, the quarterly one with its boundary intact, the annual one beside it, connected by the explanation — deferred supervision cost. Contrast a clinic where widening appointment access from registered patients to the eligible population leaves two scheduling systems' ranking unchanged: robustness across both populations, not just the ranking, is the reported result.",
+    "failure_modes_and_corrections": "Scope shopping widens or narrows the boundary until the preferred answer appears and then stops; pre-set criteria and reporting all tested scopes correct it. Asymmetric widening extends the boundary for one option only, so the comparison is no longer like with like. Boundary-free quotation strips scope in summaries, undoing the operation downstream. CTP misuse invokes 2.3.2 to delay indefinitely, each scope demanding a wider one, when the decision's own boundary is known and has been tested.",
+    "limits_and_handoffs": "This operation shows what depends on a boundary choice; it cannot choose the correct boundary, which involves purpose, responsibility, and values (2.6, 4.3, 6.0). Wider is not always truer: a wider boundary with worse measurement can mislead more than a narrow, sound one. Hand scope-dependent findings to integration (8.2), preserving narrow and wide results with their scopes. Never quote a conclusion at a scope wider than the widest at which it was tested.",
+    "review_and_closure": "Within what boundary was this established, and at what boundary will it be used? Which excluded group, period, or place could reverse it, and how large must that effect be? If widening changes the ranking, do we know why?",
+    "completion_check": "The review is complete when the conclusion carries its boundary, the most disputed dimension is widened or bounded, materiality was judged against a prior criterion, and differing results are presented with an explanation. Reopen the inquiry when the decision's scope changes or longer-run data arrive."
+  },
+  "procedure_steps": [
+    {
+      "number": 1,
+      "text": "Restate the conclusion with its boundary: for whom, where, over what period, counting what. Many problems dissolve here, the quoted claim being wider than the established one."
+    },
+    {
+      "number": 2,
+      "text": "Choose the dimension to widen by likely importance, not ease of measurement."
+    },
+    {
+      "number": 3,
+      "text": "Reassess on the wider basis, holding methods constant where possible and noting forced changes."
+    },
+    {
+      "number": 4,
+      "text": "Judge against the pre-set criterion; if the conclusion holds, record the wider scope within which it is now known to hold."
+    },
+    {
+      "number": 5,
+      "text": "If it changes, diagnose why — delayed effect, differently affected group, returning transfer, composition change. The explanation is part of the output."
+    },
+    {
+      "number": 6,
+      "text": "Present narrow and wide findings, each bounded, stating which boundary matches the actual decision."
+    }
+  ],
+  "semantic_metadata": {
+    "question_types": [
+      "scope",
+      "comparative or discriminating inquiry"
+    ],
+    "applicable_objects": [
+      "Original scope",
+      "Wider time, population or system scope"
+    ],
+    "required_inputs": [
+      "baseline scope and finding",
+      "alternative boundary or horizon",
+      "comparable evidence"
+    ],
+    "optional_inputs": null,
+    "preconditions": [
+      "Use it when a conclusion will rank options, allocate resources, or be quoted beyond its original setting; when the horizon is shorter than plausible delays; when the excluded group is large relative to the included; and when 2.3.1 found a transfer rivaling the claimed gain. A quick check widens the most disputed dimension with rough numbers; a contested decision widens each dimension separately and reports all results. Do not relitigate a boundary deliberately set for a stated purpose — instead check, more briefly, that the conclusion is not used beyond that purpose."
+    ],
+    "expected_outputs": [
+      "Stable or boundary-sensitive finding"
+    ],
+    "output_quality_criteria": [
+      "The output is a scope-qualified conclusion: finding, boundary within which it holds, wider result where tested, explanation of any difference. Holding under the wider boundary is a complete negative result and a genuine strengthening, reported. Suspended judgment is complete when bounding shows reversal plausible but wider data unobtainable; reporting the narrow result as if the test had passed is not."
+    ],
+    "applicability_conditions": [
+      "Use it when a conclusion will rank options, allocate resources, or be quoted beyond its original setting; when the horizon is shorter than plausible delays; when the excluded group is large relative to the included; and when 2.3.1 found a transfer rivaling the claimed gain. A quick check widens the most disputed dimension with rough numbers; a contested decision widens each dimension separately and reports all results. Do not relitigate a boundary deliberately set for a stated purpose — instead check, more briefly, that the conclusion is not used beyond that purpose."
+    ],
+    "exclusion_conditions": [
+      "This operation shows what depends on a boundary choice; it cannot choose the correct boundary, which involves purpose, responsibility, and values (2.6, 4.3, 6.0). Wider is not always truer: a wider boundary with worse measurement can mislead more than a narrow, sound one. Hand scope-dependent findings to integration (8.2), preserving narrow and wide results with their scopes. Never quote a conclusion at a scope wider than the widest at which it was tested."
+    ],
+    "dependencies": null,
+    "complementary_operations": [],
+    "alternative_operations": null,
+    "handoff_conditions": [
+      "This operation shows what depends on a boundary choice; it cannot choose the correct boundary, which involves purpose, responsibility, and values (2.6, 4.3, 6.0). Wider is not always truer: a wider boundary with worse measurement can mislead more than a narrow, sound one. Hand scope-dependent findings to integration (8.2), preserving narrow and wide results with their scopes. Never quote a conclusion at a scope wider than the widest at which it was tested."
+    ],
+    "epistemic_limitations": [
+      "This operation shows what depends on a boundary choice; it cannot choose the correct boundary, which involves purpose, responsibility, and values (2.6, 4.3, 6.0). Wider is not always truer: a wider boundary with worse measurement can mislead more than a narrow, sound one. Hand scope-dependent findings to integration (8.2), preserving narrow and wide results with their scopes. Never quote a conclusion at a scope wider than the widest at which it was tested."
+    ],
+    "completion_criteria": [
+      "The review is complete when the conclusion carries its boundary, the most disputed dimension is widened or bounded, materiality was judged against a prior criterion, and differing results are presented with an explanation. Reopen the inquiry when the decision's scope changes or longer-run data arrive."
+    ],
+    "reopening_conditions": null
+  },
+  "scholarly_provenance": [
+    {
+      "source_id": "systems",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Check sensitivity to scope: Original scope; Wider time, population or system scope; Stable or boundary-sensitive finding. Component-level rationale: Boundary and context affect measured consequences and assessed costs; the wider system is not automatically the appropriate scope for every question. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    },
+    {
+      "source_id": "policy",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Check sensitivity to scope: Original scope; Wider time, population or system scope; Stable or boundary-sensitive finding. Component-level rationale: Boundary and context affect measured consequences and assessed costs; the wider system is not automatically the appropriate scope for every question. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    }
+  ],
+  "contract_review": {
+    "input_classification": "provisional information slots; missing evidence must remain explicit",
+    "criteria_form": "natural-language guidance; not machine predicates",
+    "execution_status": "not an executable operation"
+  }
+}

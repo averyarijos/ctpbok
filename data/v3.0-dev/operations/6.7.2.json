@@ -1,0 +1,131 @@
+{
+  "id": "6.7.2",
+  "name": "Examine exposure and remedy",
+  "domain_id": "6.0",
+  "component_id": "6.7",
+  "source": {
+    "edition": "2.0",
+    "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+    "path": "pages/6-0-evaluation-and-intellectual-judgment/6-7-distributional-and-consequence-analysis.md",
+    "blob_sha": "58acb648317269011d6012c56899229832a2277b",
+    "line_start": 109,
+    "line_end": 182,
+    "route": "6-7-distributional-and-consequence-analysis.html#6-7-2-examine-exposure-and-remedy"
+  },
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "status": "draft normalized natural-language contract; formal semantics and author review pending",
+  "source_fields": {
+    "in_practice": "Distinguish ordinary burdens from the risk of a severe loss. For each exposed group, ask whether it can detect the harm, contest the decision, obtain correction, and recover what was lost.",
+    "definition": "Examining exposure and remedy is the operation that, for each group identified by the incidence map, separates its ordinary, predictable burden from its worst credible loss relative to its capacity to absorb it, and tests whether a harmed member could in practice detect the harm, contest the decision safely, obtain timely correction, and recover interim losses. Its characteristic output is the unremedied exposure that remains after realistic remedy; whether that remainder is acceptable requires evaluative premises the operation itself does not supply.",
+    "purpose": "Two distributions can match in an incidence map yet be different objects. In one, many people bear a small predictable cost that they can see, dispute, and absorb. In the other, a few face a small probability of losing home, livelihood, health, or status, with no effective challenge.\n\nExpected values can equate these; reality does not, because severe losses are often irreversible, absorption capacity is unequal, and uncontestable harm is also a statement about standing. The failure, accordingly, is treating exposure as burden: reporting averages while tail risk and absent remedy go unexamined.\n\nDone well, each group receives a paired judgment: its worst credible outcome, and what happens to a harmed member — notice, safe complaint, reversal, and timely restoration. Unremedied catastrophic exposure may then require redesign, compensation, or rejection, whereas a working appeal with interim relief may make the same policy defensible. Inputs come from 6.7.1, and findings hand to 6.3, 7.0, and 6.9.",
+    "key_distinctions": "•\tAn ordinary burden is predictable, bounded, and within capacity. Exposure, by contrast, is a probability of severe loss, with severity judged relative to resources — one sum burdens one household and ruins another.\n\n•\tDetection means knowing that harm occurred and attributing it to the decision. Invisible harms — a lowered score, an unoffered opportunity — fail at this stage, which moots any later remedy.\n\n•\tContestation requires a challenge route that is usable in practice. Cost, complexity, deadlines, and retaliation risk determine that usability, not the mere existence of an appeal form.\n\n•\tCorrection and recovery are different things: correction reverses the decision, while recovery restores interim losses. Systems often offer the first without the second.\n\n•\tA formal remedy differs from an effective one. A right that is slower than the harm, or that requires resources the group lacks, is itself part of the exposure.",
+    "applicability_guidance": "Use it when incidence is uneven and loss could be severe relative to resources, when decisions are automated or hard to attribute, when advice or exit is unequal, and when irreversibility threatens — eviction, deportation, health damage.\n\nFor quick use, write one sentence per group on worst loss and remedy; for high-stakes use, walk through the path from a typical member's position. It adds little where burdens are small, visible, and reversible and recourse is demonstrated — but that demonstration is its output, so check once before waiving it. If the harm itself is disputed, 6.8 and 1.7 precede.",
+    "input_guidance": "You need (1) the 6.7.1 incidence map; (2) resource context for judging severity relative to capacity — income stability, buffer, dependence, alternatives — without intrusive personal data; (3) the formal remedy architecture: notice, appeal, timelines, interim relief, compensation; (4) remedy in practice — uptake, success, duration, dropout — with selection into the records noted; and (5) retaliation and dependency: whether contesting risks the benefit, job, housing, or status at stake. Without practice evidence, walk the formal route and mark every step requiring money, time, literacy, connectivity, or courage as an attrition point.",
+    "procedure_guidance": "**1.**\tState ordinary burden separately from worst credible loss per group; never collapse them into an expected value.\n\n**2.**\tJudge severity relative to capacity: absorbable, destabilizing, or ruinous, and whether reversible.\n\n**3.**\tWalk the remedy path as that person: detection, learning cause and appeal route, filing costs in time, money, documentation.\n\n**4.**\tCheck interim position: does relief preserve housing, income, status, or health during contestation, or does harm complete first?\n\n**5.**\tCheck correction and recovery separately: reversal, and restoration of interim loss, or only stopping going forward?\n\n**6.**\tAssess retaliation and dependency: would a reasonable person fear contesting worsens treatment? Patterns outweigh formal prohibitions.\n\n**7.**\tSummarize unremedied exposure: loss remaining after realistic remedy, and barriers producing it. This is the finding.\n\n**8.**\tIdentify design responses — notice, burden-of-proof shifts, interim relief, compensation, worst-case caps, rejection — for implementation analysis.\n\nSeverity precedes remedy, since a remedy adequate for a burden may be worthless against catastrophe; likewise, the walkthrough precedes any claim that exposure has been mitigated.",
+    "tools_and_techniques": "The named tool is the remedy walkthrough: tracing a person from harm through detection, appeal, and relief, including time, access, and retaliation risk. Its characteristic distortion is competent-walker bias — the unafraid analyst completes steps that defeat the actual group — so constrain it with documented resources and testimony. Complements include worst-case tables, attrition accounting, and dependency mapping (3.0). The substitution rule is that any technique judging remedy from the exposed position, and reporting unremedied exposure separately, is acceptable.",
+    "output_and_quality_guidance": "The output, for each group, is its burden, its worst credible loss relative to capacity, its remedy path with attrition points, and its unremedied exposure.\n\nIt passes when no tail risk is hidden inside an average, when remedy is described as experienced and its timelines are set against the harm's own, when correction and recovery are separated, and when retaliation is addressed. A complete negative result — \"harm is effectively undetectable and uncontestable; exposure is unremedied\" — constrains design and is a finding, not a failure. Conversely, demonstrated timely remedy genuinely downgrades exposure and should be credited.",
+    "worked_example": "Automated housing screening flags some applicants as high risk; the averages look modest and processing is faster. For flagged applicants — disproportionately those with thin or error-prone records — the worst loss is exclusion from affordable housing, cascading to work and schooling: severe relative to capacity and partly irreversible, since correction does not return the home.\n\nDetection fails if applicants hear only \"not approved.\" Contestation then needs third-party records, in writing, quickly, while the unit goes to another applicant. Interim relief is absent, and recovery restores eligibility, not the home, so unremedied exposure is most of the loss. With specific notice, a pause before release, human review, and propagating correction, catastrophe becomes burden — which is the difference averages hide, and the actual decision.",
+    "failure_modes_and_corrections": "In expected-value collapse, a small probability multiplied by a large loss is reported as a small number, as if the loss were shared by all. In formalism, appeal rights are cited without being walked. Other failures include judging absolute severity while ignoring capacity, assuming detection under opacity, counting correction as recovery, and ignoring retaliation. Conversely, analysis can become so expansive that every proposal fails: the operation is meant to rank and redesign, and proportionate burdens with working remedy are legitimate.",
+    "limits_and_handoffs": "This operation establishes exposure and the reality of remedy, not what level of unremedied exposure is acceptable — that is an evaluative judgment needing explicit premises (6.3, 6.10) and affected people's assessment. Against paternalism — overriding people's willingness to bear risk for valued benefits — report capacity and remedy as facts, and severity as a premise correctable by those affected. Hand design responses to 7.0 and likelihood uncertainty to 6.9. Formal architecture never carries more than the walkthrough established.",
+    "review_and_closure": "Who faces severe loss relative to capacity? Can they detect, contest safely, obtain timely correction, and recover losses? What remains unremedied?",
+    "completion_check": "The review is complete when burden and tail risk are separate per group, remedy is walked from the group's position, correction and recovery distinguished, unremedied exposure summarized. Reopen the inquiry on new practice data, groups, or safeguards."
+  },
+  "procedure_steps": [
+    {
+      "number": 1,
+      "text": "State ordinary burden separately from worst credible loss per group; never collapse them into an expected value."
+    },
+    {
+      "number": 2,
+      "text": "Judge severity relative to capacity: absorbable, destabilizing, or ruinous, and whether reversible."
+    },
+    {
+      "number": 3,
+      "text": "Walk the remedy path as that person: detection, learning cause and appeal route, filing costs in time, money, documentation."
+    },
+    {
+      "number": 4,
+      "text": "Check interim position: does relief preserve housing, income, status, or health during contestation, or does harm complete first?"
+    },
+    {
+      "number": 5,
+      "text": "Check correction and recovery separately: reversal, and restoration of interim loss, or only stopping going forward?"
+    },
+    {
+      "number": 6,
+      "text": "Assess retaliation and dependency: would a reasonable person fear contesting worsens treatment? Patterns outweigh formal prohibitions."
+    },
+    {
+      "number": 7,
+      "text": "Summarize unremedied exposure: loss remaining after realistic remedy, and barriers producing it. This is the finding."
+    },
+    {
+      "number": 8,
+      "text": "Identify design responses — notice, burden-of-proof shifts, interim relief, compensation, worst-case caps, rejection — for implementation analysis."
+    }
+  ],
+  "semantic_metadata": {
+    "question_types": [
+      "distributional",
+      "comparative or discriminating inquiry"
+    ],
+    "applicable_objects": [
+      "Exposure and severity",
+      "Ability to detect, contest and recover"
+    ],
+    "required_inputs": [
+      "exposed groups",
+      "possible losses",
+      "detection, contestation and remediation options"
+    ],
+    "optional_inputs": null,
+    "preconditions": [
+      "Use it when incidence is uneven and loss could be severe relative to resources, when decisions are automated or hard to attribute, when advice or exit is unequal, and when irreversibility threatens — eviction, deportation, health damage.\n\nFor quick use, write one sentence per group on worst loss and remedy; for high-stakes use, walk through the path from a typical member's position. It adds little where burdens are small, visible, and reversible and recourse is demonstrated — but that demonstration is its output, so check once before waiving it. If the harm itself is disputed, 6.8 and 1.7 precede."
+    ],
+    "expected_outputs": [
+      "Risk with remedy assessment"
+    ],
+    "output_quality_criteria": [
+      "The output, for each group, is its burden, its worst credible loss relative to capacity, its remedy path with attrition points, and its unremedied exposure.\n\nIt passes when no tail risk is hidden inside an average, when remedy is described as experienced and its timelines are set against the harm's own, when correction and recovery are separated, and when retaliation is addressed. A complete negative result — \"harm is effectively undetectable and uncontestable; exposure is unremedied\" — constrains design and is a finding, not a failure. Conversely, demonstrated timely remedy genuinely downgrades exposure and should be credited."
+    ],
+    "applicability_conditions": [
+      "Use it when incidence is uneven and loss could be severe relative to resources, when decisions are automated or hard to attribute, when advice or exit is unequal, and when irreversibility threatens — eviction, deportation, health damage.\n\nFor quick use, write one sentence per group on worst loss and remedy; for high-stakes use, walk through the path from a typical member's position. It adds little where burdens are small, visible, and reversible and recourse is demonstrated — but that demonstration is its output, so check once before waiving it. If the harm itself is disputed, 6.8 and 1.7 precede."
+    ],
+    "exclusion_conditions": [
+      "This operation establishes exposure and the reality of remedy, not what level of unremedied exposure is acceptable — that is an evaluative judgment needing explicit premises (6.3, 6.10) and affected people's assessment. Against paternalism — overriding people's willingness to bear risk for valued benefits — report capacity and remedy as facts, and severity as a premise correctable by those affected. Hand design responses to 7.0 and likelihood uncertainty to 6.9. Formal architecture never carries more than the walkthrough established."
+    ],
+    "dependencies": null,
+    "complementary_operations": [],
+    "alternative_operations": null,
+    "handoff_conditions": [
+      "This operation establishes exposure and the reality of remedy, not what level of unremedied exposure is acceptable — that is an evaluative judgment needing explicit premises (6.3, 6.10) and affected people's assessment. Against paternalism — overriding people's willingness to bear risk for valued benefits — report capacity and remedy as facts, and severity as a premise correctable by those affected. Hand design responses to 7.0 and likelihood uncertainty to 6.9. Formal architecture never carries more than the walkthrough established."
+    ],
+    "epistemic_limitations": [
+      "This operation establishes exposure and the reality of remedy, not what level of unremedied exposure is acceptable — that is an evaluative judgment needing explicit premises (6.3, 6.10) and affected people's assessment. Against paternalism — overriding people's willingness to bear risk for valued benefits — report capacity and remedy as facts, and severity as a premise correctable by those affected. Hand design responses to 7.0 and likelihood uncertainty to 6.9. Formal architecture never carries more than the walkthrough established."
+    ],
+    "completion_criteria": [
+      "The review is complete when burden and tail risk are separate per group, remedy is walked from the group's position, correction and recovery distinguished, unremedied exposure summarized. Reopen the inquiry on new practice data, groups, or safeguards."
+    ],
+    "reopening_conditions": null
+  },
+  "scholarly_provenance": [
+    {
+      "source_id": "risk",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Examine exposure and remedy: Exposure and severity; Ability to detect, contest and recover; Risk with remedy assessment. Component-level rationale: Traces who receives costs or benefits and differentiates exposure from remedy; aggregated totals may conceal incidence. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    },
+    {
+      "source_id": "capability",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Examine exposure and remedy: Exposure and severity; Ability to detect, contest and recover; Risk with remedy assessment. Component-level rationale: Traces who receives costs or benefits and differentiates exposure from remedy; aggregated totals may conceal incidence. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    }
+  ],
+  "contract_review": {
+    "input_classification": "provisional information slots; missing evidence must remain explicit",
+    "criteria_form": "natural-language guidance; not machine predicates",
+    "execution_status": "not an executable operation"
+  }
+}

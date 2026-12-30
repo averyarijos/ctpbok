@@ -1,0 +1,352 @@
+[
+  {
+    "a": "2.4.2",
+    "b": "2.7.3",
+    "cosine": 0.2158,
+    "a_name": "Explain the transition between levels",
+    "b_name": "Connect levels",
+    "status": "reviewed against source definitions; provisional",
+    "disposition": "shared cross-level analysis; clarify reuse",
+    "note": "2.4.2 constructs and rival-tests a proposed aggregation/feedback mechanism for a claim; 2.7.3 audits an abstraction upward and downward with separately established warrants. Reuse a mechanism rather than tracing it twice."
+  },
+  {
+    "a": "8.5.2",
+    "b": "8.9.3",
+    "cosine": 0.1729,
+    "a_name": "Test the contribution of CTP",
+    "b_name": "Test contribution and cost",
+    "status": "reviewed against source definitions; provisional",
+    "disposition": "substantial overlap; distinguish evaluation scope",
+    "note": "8.5.2 tests CTP's added value relative to a credible alternative for the inquiry; 8.9.3 isolates a component and returns retain/narrow/change/retire. Use the same ablation evidence when sufficient; the latter's distinct output is a component lifecycle decision."
+  },
+  {
+    "a": "1.3.2",
+    "b": "3.4.2",
+    "cosine": 0.1668,
+    "a_name": "Reproduction of capacity",
+    "b_name": "Account for renewal",
+    "status": "reviewed against source definitions; provisional",
+    "disposition": "substantial overlap; shared renewal ledger",
+    "note": "1.3.2 assesses whether a practice reproduces the capacities on which it depends and identifies subsidy/bearer; 3.4.2 performs time-indexed renewal obligation accounting. Accounting can supply the foundational conclusion; no separate ledger if scope matches."
+  },
+  {
+    "a": "1.7.3",
+    "b": "4.1.1",
+    "cosine": 0.1416,
+    "a_name": "Justify the inference",
+    "b_name": "Recover the hidden premise",
+    "status": "reviewed against source definitions; provisional",
+    "disposition": "complementary; shared premise record",
+    "note": "4.1.1 recovers and ranks premises by counterexample; 1.7.3 checks warrant, defeaters and supported scope. A recovered premise is not itself justification."
+  },
+  {
+    "a": "2.7.1",
+    "b": "3.1.1",
+    "cosine": 0.1279,
+    "a_name": "Construct by contrast",
+    "b_name": "Decompose by relation",
+    "status": "reviewed against source definitions; provisional",
+    "disposition": "distinct analytic objects",
+    "note": "2.7.1 constructs a category or abstraction through positive and negative cases; 3.1.1 decomposes an observed arrangement into typed relations. A relation map may inform contrast but does not settle category membership."
+  },
+  {
+    "a": "1.7.3",
+    "b": "4.1.2",
+    "cosine": 0.126,
+    "a_name": "Justify the inference",
+    "b_name": "Vary the premise",
+    "status": "reviewed against source definitions; provisional",
+    "disposition": "complementary; reuse sensitivity result",
+    "note": "4.1.2 varies a premise to locate dependence; 1.7.3 asks whether reasons actually suffice and accounts for defeaters. Sensitivity does not establish truth or warrant."
+  },
+  {
+    "a": "1.5.1",
+    "b": "4.1.2",
+    "cosine": 0.1219,
+    "a_name": "The evaluative premise",
+    "b_name": "Vary the premise",
+    "status": "reviewed against source definitions; provisional",
+    "disposition": "distinct scope",
+    "note": "1.5.1 reconstructs evaluative standards, factual premises and priorities; 4.1.2 tests sensitivity to varied premises. Evaluation criteria need explicit normative treatment, not just sensitivity."
+  },
+  {
+    "a": "5.3.1",
+    "b": "5.7.3",
+    "cosine": 0.117,
+    "a_name": "Vary a dimension",
+    "b_name": "Create a dimension of choice",
+    "status": "reviewed against source definitions; provisional",
+    "disposition": "distinct possibility-space operation",
+    "note": "5.7.3 identifies a previously fixed feature and makes it a meaningful dimension; 5.3.1 explores settings of an already identified dimension. Reuse the newly defined dimension."
+  },
+  {
+    "a": "5.7.2",
+    "b": "6.2.2",
+    "cosine": 0.1156,
+    "a_name": "Transfer by analogy",
+    "b_name": "Assess transferability",
+    "status": "reviewed against source definitions; provisional",
+    "disposition": "generation versus evaluation",
+    "note": "5.7.2 proposes a target mechanism by analogical recombination; 6.2.2 evaluates enabling conditions and gaps for transfer. Neither successful analogy nor a source outcome warrants target adoption."
+  },
+  {
+    "a": "2.4.2",
+    "b": "8.2.1",
+    "cosine": 0.1155,
+    "a_name": "Explain the transition between levels",
+    "b_name": "Build a connecting explanation",
+    "status": "reviewed against source definitions; provisional",
+    "disposition": "substantial overlap; use one connecting mechanism",
+    "note": "2.4.2 develops a rival-tested shared-constraint/feedback hypothesis across levels; 8.2.1 integrates an explanation of the links with separate evidential support. A shared trace may serve both; hypothesis status and adequacy of support remain distinct."
+  },
+  {
+    "a": "3.3.2",
+    "b": "8.2.1",
+    "cosine": 0.1155,
+    "a_name": "Look for a missing link",
+    "b_name": "Build a connecting explanation",
+    "status": "reviewed against source definitions; provisional",
+    "disposition": "complementary; diagnostic versus synthesis",
+    "note": "3.3.2 locates where an expected event chain first fails, distinguishing weak links and observation gaps; 8.2.1 constructs evidentially supported connections between levels. Carry the missing-link result forward without treating a gap as proof of absence."
+  },
+  {
+    "a": "5.3.2",
+    "b": "5.7.3",
+    "cosine": 0.1149,
+    "a_name": "Test combinations",
+    "b_name": "Create a dimension of choice",
+    "status": "reviewed against source definitions; provisional",
+    "disposition": "distinct possibility-space operation",
+    "note": "5.3.2 evaluates interactions among known settings; 5.7.3 adds a previously unrecognized choice dimension. Test interactions after dimension creation if consequential."
+  },
+  {
+    "a": "7.4.1",
+    "b": "7.5.3",
+    "cosine": 0.1116,
+    "a_name": "Distinguish implementation from theory",
+    "b_name": "Interpret before expanding",
+    "status": "reviewed against source definitions; provisional",
+    "disposition": "shared pilot evidence; distinct decision",
+    "note": "7.4.1 classifies delivery, exposure, mechanism and outcome failures; 7.5.3 additionally integrates harms, evidence and decision criteria to choose expand/revise/repeat/stop. Reuse the failure diagnosis."
+  },
+  {
+    "a": "2.6.2",
+    "b": "8.1.1",
+    "cosine": 0.1115,
+    "a_name": "Specify an adequate answer",
+    "b_name": "Identify the decisive uncertainty",
+    "status": "reviewed against source definitions; provisional",
+    "disposition": "distinct inquiry-control decisions",
+    "note": "2.6.2 sets a sufficient-answer standard before inquiry; 8.1.1 prioritizes uncertainties by decision impact, reducibility and time. Neither determines the other automatically."
+  },
+  {
+    "a": "1.5.1",
+    "b": "4.1.1",
+    "cosine": 0.1107,
+    "a_name": "The evaluative premise",
+    "b_name": "Recover the hidden premise",
+    "status": "reviewed against source definitions; provisional",
+    "disposition": "nested scope; avoid duplicate premise recovery",
+    "note": "1.5.1 specializes premise reconstruction for values and evaluative criteria; 4.1.1 recovers hidden premises generically. Use the specialized analysis where evaluative judgment is at issue."
+  },
+  {
+    "a": "6.8.1",
+    "b": "8.2.2",
+    "cosine": 0.1048,
+    "a_name": "Align the claims",
+    "b_name": "Preserve differences in scope",
+    "status": "lexical candidate; not redundancy finding"
+  },
+  {
+    "a": "4.7.3",
+    "b": "6.3.1",
+    "cosine": 0.1045,
+    "a_name": "Return the objective to those affected",
+    "b_name": "Distinguish ends from indicators",
+    "status": "lexical candidate; not redundancy finding"
+  },
+  {
+    "a": "3.1.1",
+    "b": "4.2.1",
+    "cosine": 0.1032,
+    "a_name": "Decompose by relation",
+    "b_name": "Identify the defining relation",
+    "status": "lexical candidate; not redundancy finding"
+  },
+  {
+    "a": "1.4.2",
+    "b": "6.8.2",
+    "cosine": 0.1026,
+    "a_name": "Discrimination among claims",
+    "b_name": "Weigh discriminating evidence",
+    "status": "lexical candidate; not redundancy finding"
+  },
+  {
+    "a": "6.9.2",
+    "b": "8.1.1",
+    "cosine": 0.1019,
+    "a_name": "Match the response",
+    "b_name": "Identify the decisive uncertainty",
+    "status": "lexical candidate; not redundancy finding"
+  },
+  {
+    "a": "2.5.1",
+    "b": "8.6.1",
+    "cosine": 0.1017,
+    "a_name": "Access and blind spots",
+    "b_name": "Distribute the intellectual work",
+    "status": "lexical candidate; not redundancy finding"
+  },
+  {
+    "a": "2.5.2",
+    "b": "3.10.2",
+    "cosine": 0.0996,
+    "a_name": "Interpretation as a cause",
+    "b_name": "Move between part and whole",
+    "status": "lexical candidate; not redundancy finding"
+  },
+  {
+    "a": "3.5.1",
+    "b": "4.4.1",
+    "cosine": 0.0985,
+    "a_name": "Dependency as an elementary relation",
+    "b_name": "Locate leverage",
+    "status": "lexical candidate; not redundancy finding"
+  },
+  {
+    "a": "3.1.1",
+    "b": "3.5.1",
+    "cosine": 0.0977,
+    "a_name": "Decompose by relation",
+    "b_name": "Dependency as an elementary relation",
+    "status": "lexical candidate; not redundancy finding"
+  },
+  {
+    "a": "1.7.3",
+    "b": "8.4.1",
+    "cosine": 0.0972,
+    "a_name": "Justify the inference",
+    "b_name": "State the narrowest warranted conclusion",
+    "status": "lexical candidate; not redundancy finding"
+  },
+  {
+    "a": "2.5.2",
+    "b": "3.9.1",
+    "cosine": 0.0965,
+    "a_name": "Interpretation as a cause",
+    "b_name": "Rules in use",
+    "status": "lexical candidate; not redundancy finding"
+  },
+  {
+    "a": "7.4.1",
+    "b": "7.5.1",
+    "cosine": 0.0963,
+    "a_name": "Distinguish implementation from theory",
+    "b_name": "Specify the conjecture",
+    "status": "lexical candidate; not redundancy finding"
+  },
+  {
+    "a": "1.1.1",
+    "b": "2.7.1",
+    "cosine": 0.0959,
+    "a_name": "Object and description",
+    "b_name": "Construct by contrast",
+    "status": "lexical candidate; not redundancy finding"
+  },
+  {
+    "a": "1.5.2",
+    "b": "2.6.2",
+    "cosine": 0.0959,
+    "a_name": "Standing and justification",
+    "b_name": "Specify an adequate answer",
+    "status": "lexical candidate; not redundancy finding"
+  },
+  {
+    "a": "8.4.2",
+    "b": "8.8.3",
+    "cosine": 0.0949,
+    "a_name": "Set a reopening condition",
+    "b_name": "Close proportionately",
+    "status": "lexical candidate; not redundancy finding"
+  },
+  {
+    "a": "1.7.1",
+    "b": "6.1.1",
+    "cosine": 0.0934,
+    "a_name": "Recover the observation",
+    "b_name": "Trace the evidence",
+    "status": "lexical candidate; not redundancy finding"
+  },
+  {
+    "a": "3.2.2",
+    "b": "5.4.1",
+    "cosine": 0.0923,
+    "a_name": "Test necessity by removal",
+    "b_name": "Specify the performance requirement",
+    "status": "lexical candidate; not redundancy finding"
+  },
+  {
+    "a": "1.3.2",
+    "b": "3.4.1",
+    "cosine": 0.0921,
+    "a_name": "Reproduction of capacity",
+    "b_name": "Distinguish stock from usable capacity",
+    "status": "lexical candidate; not redundancy finding"
+  },
+  {
+    "a": "3.4.2",
+    "b": "4.3.2",
+    "cosine": 0.0913,
+    "a_name": "Account for renewal",
+    "b_name": "Identify a self-undermining tendency",
+    "status": "lexical candidate; not redundancy finding"
+  },
+  {
+    "a": "1.2.2",
+    "b": "8.4.2",
+    "cosine": 0.0911,
+    "a_name": "Revision conditions",
+    "b_name": "Set a reopening condition",
+    "status": "lexical candidate; not redundancy finding"
+  },
+  {
+    "a": "2.3.2",
+    "b": "8.2.2",
+    "cosine": 0.0907,
+    "a_name": "Check sensitivity to scope",
+    "b_name": "Preserve differences in scope",
+    "status": "lexical candidate; not redundancy finding"
+  },
+  {
+    "a": "2.3.1",
+    "b": "8.8.1",
+    "cosine": 0.0903,
+    "a_name": "Locate exclusions",
+    "b_name": "Locate the decision boundary",
+    "status": "lexical candidate; not redundancy finding"
+  },
+  {
+    "a": "6.1.2",
+    "b": "8.7.1",
+    "cosine": 0.0897,
+    "a_name": "Judge independence",
+    "b_name": "Combine contributions",
+    "status": "lexical candidate; not redundancy finding"
+  },
+  {
+    "a": "2.3.2",
+    "b": "8.8.1",
+    "cosine": 0.0878,
+    "a_name": "Check sensitivity to scope",
+    "b_name": "Locate the decision boundary",
+    "status": "lexical candidate; not redundancy finding"
+  },
+  {
+    "a": "8.2.2",
+    "b": "8.4.1",
+    "cosine": 0.0873,
+    "a_name": "Preserve differences in scope",
+    "b_name": "State the narrowest warranted conclusion",
+    "status": "lexical candidate; not redundancy finding"
+  }
+]

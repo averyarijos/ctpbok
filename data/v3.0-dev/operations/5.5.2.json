@@ -1,0 +1,131 @@
+{
+  "id": "5.5.2",
+  "name": "Walk through an exception",
+  "domain_id": "5.0",
+  "component_id": "5.5",
+  "source": {
+    "edition": "2.0",
+    "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+    "path": "pages/5-0-analysis-of-possibility/5-5-architectural-and-design-thinking.md",
+    "blob_sha": "351e22bf223b574ba8efe94f4c3b0db5af26b354",
+    "line_start": 97,
+    "line_end": 156,
+    "route": "5-5-architectural-and-design-thinking.html#5-5-2-walk-through-an-exception"
+  },
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "status": "draft normalized natural-language contract; formal semantics and author review pending",
+  "source_fields": {
+    "in_practice": "Follow a disputed defect from discovery to repair. If the builder disputes responsibility, who can authorize urgent work, advance funds, and seek reimbursement? An unresolved exception exposes a gap in the design.",
+    "definition": "Walking through an exception follows a credible disruption — a dispute, refusal, breakdown, absence, overload, or insolvency — step by step through a design's stated rules, authorities, and resources, from detection to recovery or dead end. It distinguishes interim holding from final liability and yields amendments or accepted risks with owners, testing under strain the intended paths that 5.5.1 specifies. Test how exceptions travel through the configuration, which particulars retain discretion, and how the interface or rule can be revised.",
+    "purpose": "Designs are presented in routine mode: applications approved, referrals accepted, members cooperating, funds on schedule. Viability is earned in exception mode — disputed responsibility, a key person gone, demand spiking, a partner defaulting, a user outside every anticipated category. This operation applies that test deliberately, before reality applies it expensively, following one credible disruption through the design's actual rules, authorities, and resources to expose authorizations nobody holds, funds nobody may advance, and escalation ending at a powerless party.\n\nDone well, vague anxiety becomes repairable findings: no authorized responder, no interim holder, recovery depending on a person rather than a role. Paired with 5.5.1's intended paths, it feeds 5.6 directly — an exception without recovery is often where a technically realizable arrangement fails sustainable viability — and disciplines 6.0 against comparing one option's routine with another's exception performance.",
+    "key_distinctions": "An exception is a credible departure from routine needing response beyond the standard path: dispute, refusal, breakdown, absence, overload, insolvency, or an unclassifiable case. Distinguish credible exceptions, grounded in failure history and incentives, from catastrophic fantasies vetoing any change, and distinguish detection, authorization, resourcing, and recovery, since designs supply one and assume the rest.\n\nInterim holding — who serves affected people during dispute — differs from final liability, and conflating them abandons people exactly while responsibility is contested. Note, finally, which exceptions a design absorbs and which it exports to users, families, or neighbors.",
+    "applicability_guidance": "Use it once a design has rules, authorities, and interfaces — typically after 5.5.1 — before committing resources or claiming viability. Triggers: unanimous enthusiasm, no failure discussion, dependence on one person, funder, or supplier.\n\nSmall reversible pilots need two or three likely disruptions; institutions holding homes, care, or livelihoods need systematic coverage of dispute, absence, overload, insolvency. Do not strangle indefinite alternatives at generation stage (5.7 suspends premature ranking), nor veto with one dramatic exception the incumbent fails worse; comparison is symmetric, per 4.0.",
+    "input_guidance": "You need the design as specified — 5.5.1 interfaces, governance, budgets, and staffing — and exceptions drawn from analogous failure history, participants' experience, and the design's dependencies; without history, declare selection conjectural and prefer generic classes over vivid specifics. You also need actual authorities and resources, not wished-for ones, the affected users' position during the exception, and the incumbent under the same exception as baseline. Without operationally knowledgeable participants, mark it a paper exercise needing validation by actual responders.",
+    "procedure_guidance": "**1.**\tChoose a credible, consequential, discriminating exception; state why.\n\n**2.**\tSet the scene concretely: discoverer, timing, information, who is affected immediately.\n\n**3.**\tStep through the response using only stated rules and resources — actor, authority, funds, timing at each step. Unauthorized improvisations are recorded as gaps, not solutions.\n\n**4.**\tAt disputes, identify the interim holder and who authorizes action before liability settles.\n\n**5.**\tFollow escalation to recovery or dead end, noting dependence on goodwill, individuals, or unobligated outsiders.\n\n**6.**\tTally costs, delay, and bearers against the incumbent under the same exception.\n\n**7.**\tConvert findings into amendments — authority, reserve fund, fallback provider, revised interface — or accepted risks with owners.\n\n**8.**\tRepeat with a contrasting class; dispute-robust designs may collapse under overload.",
+    "tools_and_techniques": "Section 10 recommends the tabletop exercise: participants walk through a missed transfer or refusal, following escalation to recovery or dead end. It suits distributed operational knowledge; its distortion is performance, participants improvising competence the design lacks, so facilitation must enforce stated-rules discipline. A pre-mortem generates candidates when history is thin; an exception register prevents rediscovering the same gap. Another tool is acceptable when it preserves the inference — the design's own rules tested step by step under credible strain — and fits better.",
+    "output_and_quality_guidance": "The result is an exception path record: the disruption, the authorized response step by step, dead ends, amendments, and accepted risks with owners. It passes if every step names an actor with authority and resources, interim holding is assigned, and costs have bearers. A complete negative result — no recovery path and no amendment within constraints — decisively requires recombination through 5.1 or withdrawal of the viability claim, and reporting that is success.",
+    "worked_example": "A volunteer-run tool library has a small paid coordinator, member borrowing, and a repair fund. Exception: the coordinator resigns mid-season as a borrowed ladder returns damaged and the borrower disputes liability. Discovery is easy; authorization is not. Booking records sit in the coordinator's personal account. Repair spending above a trivial sum needs the coordinator's countersignature.\n\nThe disputed ladder blocks other borrowers; the complaints holder is the coordinator; escalation ends at a monthly committee. Amendments: records in association accounts open to two officers, emergency spending by any two committee members, a deposit rule separating interim repair from final liability, a named deputy. Components unchanged, viability transformed. Routine borrowing alone — smooth in a trial month — would have certified the design until the resignation.",
+    "failure_modes_and_corrections": "In hero improvisation, competence the design never granted is supplied by a person, while in a catastrophe veto incredible disasters are demanded and the incumbent is exempted. Single-exception certification treats one pass as robustness, and liability-first design settles final responsibility while nobody holds affected people meanwhile. A register without amendment records gaps and changes nothing. The correction throughout is stated-rules discipline, symmetric comparison, contrasting classes, and owned amendments.",
+    "limits_and_handoffs": "Walkthroughs test the specified design, not a world where exceptions combine and actors adapt; passing raises confidence without guaranteeing viability. Accepting residual risk belongs to 6.0 with its bearers; amendment feasibility, reachability, and desirability belong to 5.6, keeping logically coherent, technically realizable, materially feasible, historically reachable, sustainably viable, and desirable distinct. Against incumbent bias, apply the same exceptions symmetrically. Handoff rule: pass named gaps, amendments, or accepted risks — never \"handles problems well.\"",
+    "review_and_closure": "Which credible exception strains this design most, and why? Who detects, authorizes, resources, and completes recovery, under what rule? Who holds affected people during dispute? Where does escalation dead-end or rely on goodwill? How does the incumbent fare identically tested?",
+    "completion_check": "The review is complete when contrasting classes are walked and dead ends amended or accepted with owners. Reopen the inquiry when staffing, funding, or partners change, or reality diverges from its walkthrough. Where constitutive scope changes, record the boundary, mediation and warrant before extending the result."
+  },
+  "procedure_steps": [
+    {
+      "number": 1,
+      "text": "Choose a credible, consequential, discriminating exception; state why."
+    },
+    {
+      "number": 2,
+      "text": "Set the scene concretely: discoverer, timing, information, who is affected immediately."
+    },
+    {
+      "number": 3,
+      "text": "Step through the response using only stated rules and resources — actor, authority, funds, timing at each step. Unauthorized improvisations are recorded as gaps, not solutions."
+    },
+    {
+      "number": 4,
+      "text": "At disputes, identify the interim holder and who authorizes action before liability settles."
+    },
+    {
+      "number": 5,
+      "text": "Follow escalation to recovery or dead end, noting dependence on goodwill, individuals, or unobligated outsiders."
+    },
+    {
+      "number": 6,
+      "text": "Tally costs, delay, and bearers against the incumbent under the same exception."
+    },
+    {
+      "number": 7,
+      "text": "Convert findings into amendments — authority, reserve fund, fallback provider, revised interface — or accepted risks with owners."
+    },
+    {
+      "number": 8,
+      "text": "Repeat with a contrasting class; dispute-robust designs may collapse under overload."
+    }
+  ],
+  "semantic_metadata": {
+    "question_types": [
+      "architectural-design",
+      "constructive or trace inquiry"
+    ],
+    "applicable_objects": [
+      "Exception or rejected output",
+      "Authority, financing, remedy and escalation"
+    ],
+    "required_inputs": [
+      "exception case",
+      "interface and responsibilities",
+      "authority and remediation options"
+    ],
+    "optional_inputs": null,
+    "preconditions": [
+      "Use it once a design has rules, authorities, and interfaces — typically after 5.5.1 — before committing resources or claiming viability. Triggers: unanimous enthusiasm, no failure discussion, dependence on one person, funder, or supplier.\n\nSmall reversible pilots need two or three likely disruptions; institutions holding homes, care, or livelihoods need systematic coverage of dispute, absence, overload, insolvency. Do not strangle indefinite alternatives at generation stage (5.7 suspends premature ranking), nor veto with one dramatic exception the incumbent fails worse; comparison is symmetric, per 4.0."
+    ],
+    "expected_outputs": [
+      "Resolvable exception path"
+    ],
+    "output_quality_criteria": [
+      "The result is an exception path record: the disruption, the authorized response step by step, dead ends, amendments, and accepted risks with owners. It passes if every step names an actor with authority and resources, interim holding is assigned, and costs have bearers. A complete negative result — no recovery path and no amendment within constraints — decisively requires recombination through 5.1 or withdrawal of the viability claim, and reporting that is success."
+    ],
+    "applicability_conditions": [
+      "Use it once a design has rules, authorities, and interfaces — typically after 5.5.1 — before committing resources or claiming viability. Triggers: unanimous enthusiasm, no failure discussion, dependence on one person, funder, or supplier.\n\nSmall reversible pilots need two or three likely disruptions; institutions holding homes, care, or livelihoods need systematic coverage of dispute, absence, overload, insolvency. Do not strangle indefinite alternatives at generation stage (5.7 suspends premature ranking), nor veto with one dramatic exception the incumbent fails worse; comparison is symmetric, per 4.0."
+    ],
+    "exclusion_conditions": [
+      "Walkthroughs test the specified design, not a world where exceptions combine and actors adapt; passing raises confidence without guaranteeing viability. Accepting residual risk belongs to 6.0 with its bearers; amendment feasibility, reachability, and desirability belong to 5.6, keeping logically coherent, technically realizable, materially feasible, historically reachable, sustainably viable, and desirable distinct. Against incumbent bias, apply the same exceptions symmetrically. Handoff rule: pass named gaps, amendments, or accepted risks — never \"handles problems well.\""
+    ],
+    "dependencies": null,
+    "complementary_operations": [],
+    "alternative_operations": null,
+    "handoff_conditions": [
+      "Walkthroughs test the specified design, not a world where exceptions combine and actors adapt; passing raises confidence without guaranteeing viability. Accepting residual risk belongs to 6.0 with its bearers; amendment feasibility, reachability, and desirability belong to 5.6, keeping logically coherent, technically realizable, materially feasible, historically reachable, sustainably viable, and desirable distinct. Against incumbent bias, apply the same exceptions symmetrically. Handoff rule: pass named gaps, amendments, or accepted risks — never \"handles problems well.\""
+    ],
+    "epistemic_limitations": [
+      "Walkthroughs test the specified design, not a world where exceptions combine and actors adapt; passing raises confidence without guaranteeing viability. Accepting residual risk belongs to 6.0 with its bearers; amendment feasibility, reachability, and desirability belong to 5.6, keeping logically coherent, technically realizable, materially feasible, historically reachable, sustainably viable, and desirable distinct. Against incumbent bias, apply the same exceptions symmetrically. Handoff rule: pass named gaps, amendments, or accepted risks — never \"handles problems well.\""
+    ],
+    "completion_criteria": [
+      "The review is complete when contrasting classes are walked and dead ends amended or accepted with owners. Reopen the inquiry when staffing, funding, or partners change, or reality diverges from its walkthrough. Where constitutive scope changes, record the boundary, mediation and warrant before extending the result."
+    ],
+    "reopening_conditions": null
+  },
+  "scholarly_provenance": [
+    {
+      "source_id": "arch",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Walk through an exception: Exception or rejected output; Authority, financing, remedy and escalation; Resolvable exception path. Component-level rationale: Interfaces, responsibilities and exception scenarios connect architecture to usable outcomes; structural diagrams alone do not ensure reliable handoffs. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    },
+    {
+      "source_id": "stakeholders",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Walk through an exception: Exception or rejected output; Authority, financing, remedy and escalation; Resolvable exception path. Component-level rationale: Interfaces, responsibilities and exception scenarios connect architecture to usable outcomes; structural diagrams alone do not ensure reliable handoffs. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    }
+  ],
+  "contract_review": {
+    "input_classification": "provisional information slots; missing evidence must remain explicit",
+    "criteria_form": "natural-language guidance; not machine predicates",
+    "execution_status": "not an executable operation"
+  }
+}

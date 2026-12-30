@@ -8,6 +8,12 @@ folder: 5-0-analysis-of-possibility
 
 ## 5.5 Architectural and design thinking
 
+[Scholarly context and related literature](scholarly-reading-map.html#lineage-5-5).
+
+![Consider 5.5.1 Design the handoff in relation to 5.5.2 Walk through an exception; outcome: Architectural and design thinking — complementary focus areas.](images/v3-dev/method-5-5-architectural-and-design-thinking.png)
+
+*Analytical aid: Consider 5.5.1 Design the handoff in relation to 5.5.2 Walk through an exception; outcome: Architectural and design thinking — complementary focus areas.*
+
 **How would a different arrangement of roles change coordination?**
 
 [**Quick reference   /   Table 10.5.5**](10-5-analysis-of-possibility.html#table-10-5-5-architectural-and-design-thinking-5-5)     /     [**Architecture**](a-glossary-index.html#a-glossary-index)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
@@ -31,6 +37,10 @@ Within Domain 5, 5.5 receives candidates from 5.1–5.4 and returns configuratio
 Its characteristic temptation is blueprint confidence: a coherent diagram is logically coherent, and may even describe a technically realizable mechanism, but coherence alone establishes neither material feasibility with available resources, nor historical reachability from here, nor sustainable viability across staff turnover and funding cycles, nor desirability for those who must live inside the design. Keeping those levels distinct is what separates architectural thinking from architectural fantasy. The component becomes central whenever a proposal has more than two moving parts, crosses organizational boundaries, or must survive the departure of its founders.
 
 ### 5.5.1 Design the handoff
+
+![Producing party's output; Interface, acceptance, verification and error; Receiving party's usable input.](images/v3-dev/method-5-5-1.png)
+
+*Analytical aid: Producing party's output; Interface, acceptance, verification and error; Receiving party's usable input.*
 
 [**Quick reference  5.5.1**](10-5-analysis-of-possibility.html#table-10-5-5-architectural-and-design-thinking-5-5)      /      [**Review questions**](5-5-architectural-and-design-thinking.html#5-5-1-design-the-handoff)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 
@@ -95,6 +105,10 @@ What passes, triggered by what, verified by whom? Who may reject, and who holds 
 What fallback applies, authorized by whom? Which interfaces are consented, and which are merely proposed? You are done when a case traces end to end, unowned nowhere. Reopen the inquiry when capacity changes, boundaries appear, or a supposedly specified transfer fails.
 
 ### 5.5.2 Walk through an exception
+
+![Exception or rejected output; Authority, financing, remedy and escalation; Resolvable exception path.](images/v3-dev/method-5-5-2.png)
+
+*Analytical aid: Exception or rejected output; Authority, financing, remedy and escalation; Resolvable exception path.*
 
 [**Quick reference  5.5.2**](10-5-analysis-of-possibility.html#table-10-5-5-architectural-and-design-thinking-5-5)      /      [**Review questions**](5-5-architectural-and-design-thinking.html#5-5-2-walk-through-an-exception)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 

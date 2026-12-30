@@ -1,0 +1,129 @@
+{
+  "id": "4.7.1",
+  "name": "Trace the history of the end",
+  "domain_id": "4.0",
+  "component_id": "4.7",
+  "source": {
+    "edition": "2.0",
+    "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+    "path": "pages/4-0-critical-interrogation/4-7-formation-and-revision-of-objectives.md",
+    "blob_sha": "921970f0646efde5edc4d68956f6080da7d1fe5e",
+    "line_start": 37,
+    "line_end": 106,
+    "route": "4-7-formation-and-revision-of-objectives.html#4-7-1-trace-the-history-of-the-end"
+  },
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "status": "draft normalized natural-language contract; formal semantics and author review pending",
+  "source_fields": {
+    "in_practice": "Follow who first named the problem, what alternatives were visible, and how budgets, incentives, habits, and sanctions shaped the choices people learned to make. Distinguish personal aims from the institution's rule for aggregating them.",
+    "definition": "Tracing the history of the end is the genealogical operation that reconstructs, with dated evidence, who first named the problem, which alternatives were visible or disappeared, how budgets, incentives, habits, and sanctions shaped learned choice, and what aggregation rule converted personal aims into one target. Its output identifies divergence points for 4.7.2 and 4.7.3; provenance explains an objective's authority in practice without by itself refuting or vindicating it.",
+    "purpose": "A target usually reaches a plan or performance framework presenting itself as the obvious response to an obvious problem. That appearance is produced: someone named the problem one way rather than another, some alternatives were costed and others never drafted, and people learned which requests were worth making. Recovering those steps lets the objective be assessed as a made thing, not a fact of nature — shifting the question from meeting the target to whether it is the right target, and who decided.\n\nWithin 4.7 it is diagnostic and prior: it cannot show what people would endorse under other conditions (4.7.2) or who may revise the end (4.7.3). Against 4.4 (leverage) and 4.5 (standpoint), its object is narrower: the biography of one end and its aggregation rule. Where 3.2 states the objective, 4.7.1 asks whether it can be taken at face value.",
+    "key_distinctions": "**•**\t**Problem-naming selects the difficulty to be solved.** Low uptake, poor access, and unpredictable scheduling may describe one situation while implying different objectives.\n\n**•**\tVisible alternatives were formulable or requestable at the time; one priced out of reach differs from one nobody could propose.\n\n**•**\tLearned choice is requesting or not requesting as acquired under incentives and sanctions — evidence about behavior under those conditions, not yet endorsement.\n\n**•**\tPersonal aims conflict and vary; an aggregation rule (majority, average satisfaction, throughput, funder's metric) converts them into one target, favoring some aims and failing to register others.\n\n**•**\tProvenance can diverge from authority in practice when a temporary target outlives its occasion.",
+    "applicability_guidance": "Use it when a target is defended by longevity, when demand figures are cited without their conditions of production, when a group inherits an objective it did not set, or when meeting the indicator leaves the purpose untouched. In quick use, establish the naming, one disappeared alternative, and the aggregation rule. Contested use adds accounts from proposers and governed alike, and research use reconstructs budget and sanction histories.\n\nProvenance is not verdict: compromised origin does not refute, participatory origin does not vindicate. Skip it where the objective is uncontested and cheap to revise; if means are disputed, start at 3.0 and 6.3.",
+    "input_guidance": "First, the target's exact wording, indicator, owner, and review date, from the governing document. Second, earlier decisions: minutes, bids, drafts, and superseded targets. Third, the sustaining structure, showing whether the objective is funded routinely, funded by exception, or penalized.\n\nFourth, alternatives considered or requested, including rejected proposals, complaints, and workarounds. Fifth, accounts from differently placed people, noting who can speak without penalty. Missing records are marked as gaps, reconstruction is labeled inference, and the output is narrowed accordingly, because an unknown origin is a finding, not a license to invent one.",
+    "procedure_guidance": "**1.**\tState the objective as it binds, with indicator and owner.\n\n**2.**\tFind the earliest recoverable naming: who, in what forum, with what mandate, presupposing what description.\n\n**3.**\tReconstruct visible alternatives then and at each revision, separating rejection on stated grounds, exclusion by cost or procedure, and non-formulation.\n\n**4.**\tTrace supports — budgets, staffing, eligibility, forms, defaults, sanctions — noting where temporary support hardened into structure.\n\n**5.**\tExamine learned choice: what people stopped requesting or worked around.\n\n**6.**\tIdentify the aggregation rule: whose aims it weights, whose it cannot register.\n\n**7.**\tWrite a dated, evidence-attached genealogy, marking inference, ending at divergence points for 4.7.2 to test and 4.7.3 to reopen.",
+    "tools_and_techniques": "Section 10 recommends objective genealogy: who introduced the target, which alternatives disappeared, what incentives sustained it. Run it as a three-column timeline — naming; alternatives' fate; supports. Its distortion is narrative smoothness: contingency made inevitable, or every step deliberate suppression. Record dead ends as counterweight.\n\nSupplements implied by the source: document comparison across versions (survivors overrepresent winners), incentive mapping (formal incentives may matter less than informal ones), workaround inventory (workarounds may show ingenuity, not dissent). Substitution rule: another tool is acceptable when it preserves the inference — a dated, evidence-attached account of naming, alternatives, and supports — and fits the setting better.",
+    "output_and_quality_guidance": "The output is a history of the objective and the interests it represents: the naming, the alternatives' fate, the supports, the aggregation rule, and the divergence points.\n\nIt passes four tests: record is distinguishable from inference; one alternative is stated as its proponents could recognize it; personal aims are visibly distinct from the aggregation rule; and authority is explained without treating origin as a verdict. A complete negative result — a recent, openly contested, easily revisable target — closes the operation quickly rather than manufacturing suspicion.",
+    "worked_example": "A library service aims to raise registered borrowers. The target arrived under funding paid per registration; the funder named the problem \"low membership,\" while staff had raised unpredictable hours and no study space. Evening opening was rejected as expensive per projected registration; residents stopped requesting study space, a category with no budget.\n\nTotal registrations cannot register wanting a reliable place to work. This does not prove the target wrong; it shows low expressed demand was partly produced by the category system, locating the funding formula for 4.7.2 to test and 4.7.3 to put to residents. Contrast a tenants' cleaning target set after open debate: short genealogy, operation stops.",
+    "failure_modes_and_corrections": "In genetic dismissal, a compromised origin is treated as a refutation, so separate provenance from justification (6.10). In conspiracy compression, every vanished alternative is read as suppression, so steelman the original decision first. Presentism judges the objective by alternatives visible only now. Aggregation blindness reads \"what users want\" off the combining rule. Misuse of CTP includes genealogy as delay, or decorative citation while the target proceeds unexamined. State what decision the history could change; if there is none, shorten it.",
+    "limits_and_handoffs": "Genealogy cannot establish endorsement under other conditions or ethical justification; see 4.7.2, 4.7.3, and 6.10. The strongest objection is that every objective has a history, so tracing one proves nothing. That objection defeats mere narration, which is why divergence points and aggregation effects are required outputs. Hand off to 4.4, 4.5, or 5.1 as the history indicates, and claim only how the end was formed, not that it should be abandoned.",
+    "review_and_closure": "Who named this problem, and what other names were available? Which alternatives disappeared, and how? What did people learn to stop requesting? Whose aims does the aggregation rule miss? Check the following before closing: the target, naming, one traced alternative, supports, and aggregation rule are recorded, with inference marked. Reopen the review if new records surface or the funding structure changes.",
+    "completion_check": null
+  },
+  "procedure_steps": [
+    {
+      "number": 1,
+      "text": "State the objective as it binds, with indicator and owner."
+    },
+    {
+      "number": 2,
+      "text": "Find the earliest recoverable naming: who, in what forum, with what mandate, presupposing what description."
+    },
+    {
+      "number": 3,
+      "text": "Reconstruct visible alternatives then and at each revision, separating rejection on stated grounds, exclusion by cost or procedure, and non-formulation."
+    },
+    {
+      "number": 4,
+      "text": "Trace supports — budgets, staffing, eligibility, forms, defaults, sanctions — noting where temporary support hardened into structure."
+    },
+    {
+      "number": 5,
+      "text": "Examine learned choice: what people stopped requesting or worked around."
+    },
+    {
+      "number": 6,
+      "text": "Identify the aggregation rule: whose aims it weights, whose it cannot register."
+    },
+    {
+      "number": 7,
+      "text": "Write a dated, evidence-attached genealogy, marking inference, ending at divergence points for 4.7.2 to test and 4.7.3 to reopen."
+    }
+  ],
+  "semantic_metadata": {
+    "question_types": [
+      "objective-formation",
+      "constructive or trace inquiry"
+    ],
+    "applicable_objects": [
+      "Formation of initial objective",
+      "Options, rewards, constraints and history"
+    ],
+    "required_inputs": [
+      "current objective",
+      "history of formulation",
+      "options, incentives and institutions"
+    ],
+    "optional_inputs": null,
+    "preconditions": [
+      "Use it when a target is defended by longevity, when demand figures are cited without their conditions of production, when a group inherits an objective it did not set, or when meeting the indicator leaves the purpose untouched. In quick use, establish the naming, one disappeared alternative, and the aggregation rule. Contested use adds accounts from proposers and governed alike, and research use reconstructs budget and sanction histories.\n\nProvenance is not verdict: compromised origin does not refute, participatory origin does not vindicate. Skip it where the objective is uncontested and cheap to revise; if means are disputed, start at 3.0 and 6.3."
+    ],
+    "expected_outputs": [
+      "Conditions shaping the end"
+    ],
+    "output_quality_criteria": [
+      "The output is a history of the objective and the interests it represents: the naming, the alternatives' fate, the supports, the aggregation rule, and the divergence points.\n\nIt passes four tests: record is distinguishable from inference; one alternative is stated as its proponents could recognize it; personal aims are visibly distinct from the aggregation rule; and authority is explained without treating origin as a verdict. A complete negative result — a recent, openly contested, easily revisable target — closes the operation quickly rather than manufacturing suspicion."
+    ],
+    "applicability_conditions": [
+      "Use it when a target is defended by longevity, when demand figures are cited without their conditions of production, when a group inherits an objective it did not set, or when meeting the indicator leaves the purpose untouched. In quick use, establish the naming, one disappeared alternative, and the aggregation rule. Contested use adds accounts from proposers and governed alike, and research use reconstructs budget and sanction histories.\n\nProvenance is not verdict: compromised origin does not refute, participatory origin does not vindicate. Skip it where the objective is uncontested and cheap to revise; if means are disputed, start at 3.0 and 6.3."
+    ],
+    "exclusion_conditions": [
+      "Genealogy cannot establish endorsement under other conditions or ethical justification; see 4.7.2, 4.7.3, and 6.10. The strongest objection is that every objective has a history, so tracing one proves nothing. That objection defeats mere narration, which is why divergence points and aggregation effects are required outputs. Hand off to 4.4, 4.5, or 5.1 as the history indicates, and claim only how the end was formed, not that it should be abandoned."
+    ],
+    "dependencies": null,
+    "complementary_operations": [],
+    "alternative_operations": null,
+    "handoff_conditions": [
+      "Genealogy cannot establish endorsement under other conditions or ethical justification; see 4.7.2, 4.7.3, and 6.10. The strongest objection is that every objective has a history, so tracing one proves nothing. That objection defeats mere narration, which is why divergence points and aggregation effects are required outputs. Hand off to 4.4, 4.5, or 5.1 as the history indicates, and claim only how the end was formed, not that it should be abandoned."
+    ],
+    "epistemic_limitations": [
+      "Genealogy cannot establish endorsement under other conditions or ethical justification; see 4.7.2, 4.7.3, and 6.10. The strongest objection is that every objective has a history, so tracing one proves nothing. That objection defeats mere narration, which is why divergence points and aggregation effects are required outputs. Hand off to 4.4, 4.5, or 5.1 as the history indicates, and claim only how the end was formed, not that it should be abandoned."
+    ],
+    "completion_criteria": [
+      "Who named this problem, and what other names were available? Which alternatives disappeared, and how? What did people learn to stop requesting? Whose aims does the aggregation rule miss? Check the following before closing: the target, naming, one traced alternative, supports, and aggregation rule are recorded, with inference marked. Reopen the review if new records surface or the funding structure changes."
+    ],
+    "reopening_conditions": [
+      "Reopen the review if new records surface or the funding structure changes."
+    ]
+  },
+  "scholarly_provenance": [
+    {
+      "source_id": "institution",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Trace the history of the end: Formation of initial objective; Options, rewards, constraints and history; Conditions shaping the end. Component-level rationale: Preferences and purposes can depend on available options and institutional conditions; procedure must distinguish elicitation from authority to revise. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    },
+    {
+      "source_id": "path",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Trace the history of the end: Formation of initial objective; Options, rewards, constraints and history; Conditions shaping the end. Component-level rationale: Preferences and purposes can depend on available options and institutional conditions; procedure must distinguish elicitation from authority to revise. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    }
+  ],
+  "contract_review": {
+    "input_classification": "provisional information slots; missing evidence must remain explicit",
+    "criteria_form": "natural-language guidance; not machine predicates",
+    "execution_status": "not an executable operation"
+  }
+}

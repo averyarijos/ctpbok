@@ -1,0 +1,123 @@
+{
+  "id": "6.2.1",
+  "name": "Establish a fair baseline",
+  "domain_id": "6.0",
+  "component_id": "6.2",
+  "source": {
+    "edition": "2.0",
+    "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+    "path": "pages/6-0-evaluation-and-intellectual-judgment/6-2-comparative-and-contextual-judgment.md",
+    "blob_sha": "702a45035460a50cba3499685e4bb6b8381dc607",
+    "line_start": 35,
+    "line_end": 98,
+    "route": "6-2-comparative-and-contextual-judgment.html#6-2-1-establish-a-fair-baseline"
+  },
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "status": "draft normalized natural-language contract; formal semantics and author review pending",
+  "source_fields": {
+    "in_practice": "Compare alternatives at similar levels of maturity and under explicit resource assumptions, so that neither side is granted advantages the other is denied. Include a credible improvement to the incumbent arrangement, so that basic repairs receive the same consideration as redesign.",
+    "definition": "Establishing a fair baseline is the alignment operation that places competing alternatives on comparable terms of period, population, workload, resources, maturity, and outcome definition, and includes a credible improvement of the incumbent among the options. Its characteristic output is a ranking conditional on stated criteria and assumptions, with residual imbalances and reversal points named; unlike assessing transferability (6.2.2), it works within one comparison rather than across settings.",
+    "purpose": "Comparisons decide budgets and reforms, yet the baseline is often chosen by accident or advocacy: a new service against the old one at its worst moment, a redesign's projected performance against the incumbent's actual performance under cuts, the incumbent denied repairs everyone knows it needs. The ranking is manufactured before evidence is consulted.\n\nA fair baseline aligns period, resources, workload, population, outcomes, and maturity, states residual imbalances, and forces the often-skipped option onto the table: the incumbent, credibly improved. Sometimes repair then wins — a finding, not a failure of ambition. It follows 6.1 and precedes adjudication (6.8) and commitment (7.0).",
+    "key_distinctions": "•\tA baseline is a constructed comparison point, possibly including realistic change without intervention; the frozen status quo is rarely the right counterfactual.\n\n•\tMaturity matters because a pilot with founders and slack is not its scaled successor; compare like stage with like, or price the difference.\n\n•\tExplicit resource assumptions state the staffing, money, time, authority, and attention each alternative is granted, because unstated resources are where rigged comparisons hide.\n\n•\tA credible improvement is the best realistic repair of the incumbent, specified concretely enough to cost, not a straw version nobody would implement.\n\n•\tA residual imbalance is a difference that alignment could not remove, named together with its likely direction of effect.",
+    "applicability_guidance": "Use it whenever alternatives compete for funding, a pilot is compared with an established service, or one side's figures are projections and the other's actuals. A quick version aligns period, population, and resources in a table; irreversible commitments warrant full costing. It adds little where an option violates a binding constraint (6.3.2).",
+    "input_guidance": "You need (1) the alternatives specified as arrangements with staffing and obligations, not mere labels; (2) current practice as actually performed, workarounds included; (3) resource envelopes and workload and population definitions for each option; (4) constant outcome definitions, with evaluative premises stated — which outcomes count, for whom, and over what horizon; and (5) a credible incumbent improvement. Mark projections as projections, because an uncostable option makes the comparison incomplete rather than a win for either side.",
+    "procedure_guidance": "Complete the comparisons in steps 2 and 3 before ranking the alternatives.\n\n**1.**\t**State criteria and premises.** Name the outcomes compared, whose outcomes they are, and the time horizon. Distributional effects — who gains, who bears cost or risk — are criteria, not afterthoughts.\n\n**2.**\t**Align the terms.** Same period, population, workload, and outcome definitions for every option. Convert projections and actuals to a common footing or label the mismatch.\n\n**3.**\t**Equalize resources and maturity.** Grant each alternative explicit, comparable resources; adjust for pilot conditions — extra staff, selected participants, founding energy — that will not survive scaling.\n\n**4.**\t**Build the improved-incumbent option.** Specify the credible repair package, cost it as seriously as the redesign, and include realistic drift: what happens with no intervention at all.\n\n**5.**\tCompare benefits and limitations together, with conditions: where does each option's advantage appear, and where does it reverse?\n\n**6.**\t**Record residual imbalance.** List what could not be aligned and which option each imbalance likely favors. A ranking that survives its residual imbalances is usable; one that depends on them is not.",
+    "tools_and_techniques": "Section 10 recommends like-for-like comparison: aligning period, resources, workload, population, and outcomes, including realistic change without intervention. A table (options as columns; resources, obligations, outcomes, distribution as rows) exposes misalignment; sensitivity checks test whether the ranking flips under plausible assumptions. Its distortion is false symmetry — identical rows can erase the difference that matters, such as relational value no throughput row registers. Keep a row for what the table cannot hold.",
+    "output_and_quality_guidance": "The output is a comparable baseline with residual imbalance stated, and a ranking conditional on the criteria and assumptions used. It passes if each option's resources and maturity are explicit, the improved incumbent was genuinely considered, projections are labeled, and a reader can see which assumption, if changed, would reverse the ranking. A negative result is also valid: if no fair baseline is achievable with the available evidence, the comparison must be suspended or narrowed, which is preferable to a manufactured ranking.",
+    "worked_example": "A city weighs replacing its benefits helpline with a contracted digital-first service projecting shorter waits and lower cost per contact; the incumbent's actuals include a policy-change backlog and two unfilled posts. A fair baseline aligns terms: same caller population, including residents without internet; resolution defined identically, not merely contact ended; the contract costed with support for digitally excluded callers; the incumbent costed with vacancies filled and its known callback fix as the credible improvement.\n\nPremises are explicit: cost per resolved case matters, but so does resolution for complex cases and callers with disabilities, whom the projection averaged away. Change, repair, or hybrid may win — but against a real opponent, with distributional cost visible before commitment. Comparing the vendor's projection with the helpline's worst month would have settled the question by baseline choice alone.",
+    "failure_modes_and_corrections": "In the actual-versus-idealized failure, one side's record is compared with the other's brochure. A frozen status quo denies realistic change, and a hidden subsidy leaves costs with volunteers, families, or another budget. Averaging away distribution conceals who bears what, and criteria smuggling encodes the preferred answer as neutral. Ask what each option was granted, and who pays.",
+    "limits_and_handoffs": "A fair baseline disciplines comparison; it cannot legitimate the criteria, which belong to 6.3, nor guarantee projected performance, which belongs to trial design (7.5). Perfect alignment is impossible and pursuing it becomes delay; residual imbalance, honestly stated, is the standard. Hand the conditional ranking and its reversal assumptions to 6.8 and Domain 7; never let a ranking travel without the baseline and premises that produced it.",
+    "review_and_closure": "Are the cases genuinely comparable? Is an actual arrangement being compared with an idealized one? What was each option granted, and what happens with no intervention? Who gains and who bears cost under each?",
+    "completion_check": "The review is complete when terms are aligned, resources and maturity explicit, improved incumbent costed, projections labeled, and residual imbalance recorded with its likely direction. Reopen the review if workloads, populations, or resource envelopes change materially."
+  },
+  "procedure_steps": [
+    {
+      "number": 1,
+      "text": "**State criteria and premises.** Name the outcomes compared, whose outcomes they are, and the time horizon. Distributional effects — who gains, who bears cost or risk — are criteria, not afterthoughts."
+    },
+    {
+      "number": 2,
+      "text": "**Align the terms.** Same period, population, workload, and outcome definitions for every option. Convert projections and actuals to a common footing or label the mismatch."
+    },
+    {
+      "number": 3,
+      "text": "**Equalize resources and maturity.** Grant each alternative explicit, comparable resources; adjust for pilot conditions — extra staff, selected participants, founding energy — that will not survive scaling."
+    },
+    {
+      "number": 4,
+      "text": "**Build the improved-incumbent option.** Specify the credible repair package, cost it as seriously as the redesign, and include realistic drift: what happens with no intervention at all."
+    },
+    {
+      "number": 5,
+      "text": "Compare benefits and limitations together, with conditions: where does each option's advantage appear, and where does it reverse?"
+    },
+    {
+      "number": 6,
+      "text": "**Record residual imbalance.** List what could not be aligned and which option each imbalance likely favors. A ranking that survives its residual imbalances is usable; one that depends on them is not."
+    }
+  ],
+  "semantic_metadata": {
+    "question_types": [
+      "comparative-judgment",
+      "comparative or discriminating inquiry"
+    ],
+    "applicable_objects": [
+      "Alternative A under stated conditions",
+      "Alternative B under matched conditions"
+    ],
+    "required_inputs": [
+      "alternatives",
+      "common outcome and criteria",
+      "resource, maturity and scope assumptions"
+    ],
+    "optional_inputs": null,
+    "preconditions": [
+      "Use it whenever alternatives compete for funding, a pilot is compared with an established service, or one side's figures are projections and the other's actuals. A quick version aligns period, population, and resources in a table; irreversible commitments warrant full costing. It adds little where an option violates a binding constraint (6.3.2)."
+    ],
+    "expected_outputs": [
+      "Fair comparator and qualified differences"
+    ],
+    "output_quality_criteria": [
+      "The output is a comparable baseline with residual imbalance stated, and a ranking conditional on the criteria and assumptions used. It passes if each option's resources and maturity are explicit, the improved incumbent was genuinely considered, projections are labeled, and a reader can see which assumption, if changed, would reverse the ranking. A negative result is also valid: if no fair baseline is achievable with the available evidence, the comparison must be suspended or narrowed, which is preferable to a manufactured ranking."
+    ],
+    "applicability_conditions": [
+      "Use it whenever alternatives compete for funding, a pilot is compared with an established service, or one side's figures are projections and the other's actuals. A quick version aligns period, population, and resources in a table; irreversible commitments warrant full costing. It adds little where an option violates a binding constraint (6.3.2)."
+    ],
+    "exclusion_conditions": [
+      "A fair baseline disciplines comparison; it cannot legitimate the criteria, which belong to 6.3, nor guarantee projected performance, which belongs to trial design (7.5). Perfect alignment is impossible and pursuing it becomes delay; residual imbalance, honestly stated, is the standard. Hand the conditional ranking and its reversal assumptions to 6.8 and Domain 7; never let a ranking travel without the baseline and premises that produced it."
+    ],
+    "dependencies": null,
+    "complementary_operations": [],
+    "alternative_operations": null,
+    "handoff_conditions": [
+      "A fair baseline disciplines comparison; it cannot legitimate the criteria, which belong to 6.3, nor guarantee projected performance, which belongs to trial design (7.5). Perfect alignment is impossible and pursuing it becomes delay; residual imbalance, honestly stated, is the standard. Hand the conditional ranking and its reversal assumptions to 6.8 and Domain 7; never let a ranking travel without the baseline and premises that produced it."
+    ],
+    "epistemic_limitations": [
+      "A fair baseline disciplines comparison; it cannot legitimate the criteria, which belong to 6.3, nor guarantee projected performance, which belongs to trial design (7.5). Perfect alignment is impossible and pursuing it becomes delay; residual imbalance, honestly stated, is the standard. Hand the conditional ranking and its reversal assumptions to 6.8 and Domain 7; never let a ranking travel without the baseline and premises that produced it."
+    ],
+    "completion_criteria": [
+      "The review is complete when terms are aligned, resources and maturity explicit, improved incumbent costed, projections labeled, and residual imbalance recorded with its likely direction. Reopen the review if workloads, populations, or resource envelopes change materially."
+    ],
+    "reopening_conditions": null
+  },
+  "scholarly_provenance": [
+    {
+      "source_id": "policy",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Establish a fair baseline: Alternative A under stated conditions; Alternative B under matched conditions; Fair comparator and qualified differences. Component-level rationale: Requires fair baselines and contextual transfer conditions; comparisons cannot erase relevant institutional or material differences. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    },
+    {
+      "source_id": "experiment",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Establish a fair baseline: Alternative A under stated conditions; Alternative B under matched conditions; Fair comparator and qualified differences. Component-level rationale: Requires fair baselines and contextual transfer conditions; comparisons cannot erase relevant institutional or material differences. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    }
+  ],
+  "contract_review": {
+    "input_classification": "provisional information slots; missing evidence must remain explicit",
+    "criteria_form": "natural-language guidance; not machine predicates",
+    "execution_status": "not an executable operation"
+  }
+}

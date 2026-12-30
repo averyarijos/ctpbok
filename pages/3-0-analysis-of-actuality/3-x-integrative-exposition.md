@@ -8,6 +8,10 @@ folder: 3-0-analysis-of-actuality
 
 ## 3.X Integrative exposition
 
+![Consider Structure, function, material relations in relation to Process, causes, history and meaning; outcome: Multidimensional account of actuality.](images/v3-dev/method-3-x-integrative-exposition.png)
+
+*Analytical aid: Consider Structure, function, material relations in relation to Process, causes, history and meaning; outcome: Multidimensional account of actuality.*
+
 Experience can itself be a finding, because a description of what it means to wait can complete an interpretive inquiry. When a decision follows, that account may also reveal why elapsed minutes alone fail to describe the burden.
 
 Actual constitution. A service network’s aggregate throughput is not the same property as the capacity of each clinic. Decompose the network by referral, resources and authority (§3.1); reconstruct it from those typed relations and trace queues, incentives and feedback (§3.5–3.7). Determine which capacities are generated through the arrangement, which remain local, and which depend on outside providers. Cross-level effects may be nonlinear, delayed or asymmetric. Neither an inventory of clinic attributes nor a single aggregate metric establishes the full explanation.

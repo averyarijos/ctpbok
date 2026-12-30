@@ -8,6 +8,12 @@ folder: 8-0-meta-methodological-integration
 
 ## 8.8 Methodological economy and closure
 
+[Scholarly context and related literature](scholarly-reading-map.html#lineage-8-8).
+
+![Consider 8.8.1 Locate the decision boundary in relation to 8.8.2 Compare the next inquiries / 8.8.3 Close proportionately; outcome: Methodological economy and closure — complementary focus areas.](images/v3-dev/method-8-8-methodological-economy-and-closure.png)
+
+*Analytical aid: Consider 8.8.1 Locate the decision boundary in relation to 8.8.2 Compare the next inquiries / 8.8.3 Close proportionately; outcome: Methodological economy and closure — complementary focus areas.*
+
 **Would another round of work change the decision enough to justify its cost?**
 
 [**Quick reference   /   Table 10.8.8**](10-8-meta-methodological-integration.html#table-10-8-8-methodological-economy-and-closure-8-8)     /     [**Methodological economy**](m-glossary-index.html#m-glossary-index)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
@@ -31,6 +37,10 @@ This component becomes central whenever defensible questions compete for a finit
 Economy therefore governs producing and reading CTP itself, not only studies conducted with it. Within Domain 8.0, 8.8 supplies the cost-and-consequence test that 8.1 uses in selecting operations, 8.4 in justifying provisional closure, 8.5 in asking whether CTP added anything, and 8.9 in testing that added value comparatively. It does not decide what is true or right; it decides where further effort to find out is warranted, for whom, and until when.
 
 ### 8.8.1 Locate the decision boundary
+
+![Consider Current choice in relation to Nearest credible alternative; outcome: Unresolved premise at decision boundary.](images/v3-dev/method-8-8-1.png)
+
+*Analytical aid: Consider Current choice in relation to Nearest credible alternative; outcome: Unresolved premise at decision boundary.*
 
 [**Quick reference  8.8.1**](10-8-meta-methodological-integration.html#table-10-8-8-methodological-economy-and-closure-8-8)      /      [**Review questions**](8-8-methodological-economy-and-closure.html#8-8-1-locate-the-decision-boundary)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 
@@ -93,6 +103,10 @@ Hand the pivotal unknown to 8.8.2, contested criteria to 6.0, and a no-switch fi
 What would we do differently if this premise resolved the other way? Is the alternative one a reasonable party would choose? Which uncertainty is pivotal, which merely large? What inquiry is owed regardless? Done for now requires: choice and alternative fairly named; divergent premises listed; switching point observable; obligations recorded; assumptions dated. **Reopen the inquiry when** a new alternative becomes credible, criteria change, an obligation surfaces, or evidence approaches the switching point.
 
 ### 8.8.2 Compare the next inquiries
+
+![Consider Expected action change or avoided loss in relation to Cost, burden, delay and obligations; outcome: Priority of next inquiry.](images/v3-dev/method-8-8-2.png)
+
+*Analytical aid: Consider Expected action change or avoided loss in relation to Cost, burden, delay and obligations; outcome: Priority of next inquiry.*
 
 [**Quick reference  8.8.2**](10-8-meta-methodological-integration.html#table-10-8-8-methodological-economy-and-closure-8-8)      /      [**Review questions**](8-8-methodological-economy-and-closure.html#8-8-2-compare-the-next-inquiries)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 
@@ -157,6 +171,10 @@ False-alarm neglect ignores the response costs of unconfirmable signals, a risk 
 What action follows each result? Does it arrive before the decision hardens? Who pays for delay and participation, and what work is displaced? Are the numbers defensible? Check that acting now was included, the result-action map is written, timeliness has been checked, burden and displacement are stated by group, and the ranking or sequence is recorded with its thresholds. Reopen the inquiry when costs, horizon, or boundary change, or when an interim result crosses a threshold.
 
 ### 8.8.3 Close proportionately
+
+![Consider Remaining uncertainty and stakes in relation to Cost of more inquiry and irreversibility; outcome: Proportionate closure and monitoring.](images/v3-dev/method-8-8-3.png)
+
+*Analytical aid: Consider Remaining uncertainty and stakes in relation to Cost of more inquiry and irreversibility; outcome: Proportionate closure and monitoring.*
 
 [**Quick reference  8.8.3**](10-8-meta-methodological-integration.html#table-10-8-8-methodological-economy-and-closure-8-8)      /      [**Review questions**](8-8-methodological-economy-and-closure.html#8-8-3-close-proportionately)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 

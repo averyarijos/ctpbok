@@ -1,0 +1,125 @@
+{
+  "id": "4.6.2",
+  "name": "Apply symmetry",
+  "domain_id": "4.0",
+  "component_id": "4.6",
+  "source": {
+    "edition": "2.0",
+    "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+    "path": "pages/4-0-critical-interrogation/4-6-epistemological-critique-and-adversarial-testing.md",
+    "blob_sha": "59ffd7c7511c2a777727e11f4900e243fa1d7345",
+    "line_start": 93,
+    "line_end": 154,
+    "route": "4-6-epistemological-critique-and-adversarial-testing.html#4-6-2-apply-symmetry"
+  },
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "status": "draft normalized natural-language contract; formal semantics and author review pending",
+  "source_fields": {
+    "in_practice": "Exchange the labels of the preferred and rival proposals. Would testimony, missing records, or implementation difficulties then receive the same weight? Justify any difference by the character of the evidence or by the stakes.",
+    "definition": "Applying symmetry is the audit operation that makes the operative evidence rules for favored and rival accounts explicit and exchanges their labels, concealing affiliations where feasible, to test whether testimony, missing records, and implementation difficulties receive comparable weight. Differences may be retained only when justified, as a general rule, by the character of the evidence or the stakes; the output is a consistent standard and a re-weighted judgment, not equal credence.",
+    "purpose": "Adversarial testing fails if standards shift with allegiance. This operation audits the inquirer's own evidentiary practice: credibility granted to testimony, interpretation of missing records, patience with implementation difficulties, burden of proof demanded.\n\nSymmetry is 4.6's second operation because it governs the first: hardest cases must be sought for favored accounts with the energy devoted to rivals' failures. Symmetry does not require identical conclusions — only that differences in treatment be justified by evidence or stakes, openly, not by affiliation.",
+    "key_distinctions": "Symmetry means comparable standards for comparable evidence, not equal credence regardless of track record or quality. An evidence rule is the operative, usually tacit standard: how much testimony suffices, what missing records imply, and how implementation failure counts. Motivated skepticism scrutinizes disfavored claims demandingly and favored ones credulously.\n\nFalse balance is the opposite error, treating accounts as equivalent after symmetric testing has shown they are not. Justified asymmetry exists, since higher error costs warrant more scrutiny and firsthand records genuinely differ from unattributed assertion. The distinction is whether the difference is named as a rule applying to any account in that position, or whether it tracks allegiance. Reversibility of scrutiny is the test: would I accept this reasoning from an opposing view?",
+    "applicability_guidance": "Use it when evaluating rival proposals for one decision, crediting one side's testimony while discounting the other's, reading missing records as concealment for rivals and accident for allies, or before publishing a comparative judgment. Do not flatten earned differences in evidence quality; that is false balance. Quick use: relabel one key evidence item and check the reaction. Full use: audit the whole evidence base with affiliations concealed where feasible.",
+    "input_guidance": "Begin with the favored and disfavored claims stated comparably, ideally reconstructed per 4.5.1, so that symmetry is not applied to a strong version of one side and a caricature of the other. You also need the evidence actually relied on for each, classified by character — testimony, records, measurements, known gaps, and implementation history — with the operative evidence rules made explicit. If affiliations cannot be concealed, use blinded assessment or pre-written rules; otherwise, record the limit and treat the conclusions as provisional.",
+    "procedure_guidance": "**1.**\tState favored and rival claims in comparable form and strength; symmetry over unequal reconstructions audits the reconstruction, not the standards.\n\n**2.**\tInventory evidence per side by character, noting how each item was actually weighted in the current judgment.\n\n**3.**\tExtract operative evidence rules: sufficient testimony, meaning of missing records, whether implementation difficulties counted as refutation, bad luck, or learning.\n\n**4.**\tExchange labels, concealing affiliations where feasible; re-read the evidence and record whether the same weight now seems appropriate.\n\n**5.**\tFlag every treatment difference revealed; justify each by character of evidence or stakes, stated as a rule for any account in that position.\n\n**6.**\tCorrect unjustified asymmetries by re-weighting under the consistent standard; note whether the comparative judgment changes, narrows, or survives.\n\n**7.**\tCheck the opposite error: confirm justified differences — earned track record, stronger evidence, asymmetric stakes — were not flattened for fairness' sake.\n\n**8.**\tDisclose the consistent standard now in force, retained asymmetries with justifications, and any asymmetry uncorrectable with available evidence.",
+    "tools_and_techniques": "Section 10 recommends the symmetry test: conceal affiliations where feasible, apply the same evidence rule, justify any difference in treatment. Its distortion is performative even-handedness — superficial relabeling while context knowledge restores original weights — guarded by writing rules before re-evaluation and using an uninformed reader where possible.\n\nCompanions: steelmanning, burden-of-proof audits, testimony checks. A two-column evidence ledger with rules fixed per row substitutes when concealment is impractical. Any substitute must show whether differences track evidence and stakes, or allegiance.",
+    "output_and_quality_guidance": "The output is a consistent standard, or a disclosed asymmetry requiring correction, together with the re-weighted judgment. It passes if claims were compared at comparable strength, if evidence rules are explicit, if label exchange was genuinely performed, and if retained differences carry stated justifications. A complete negative result — no unjustified asymmetry found under a documented audit that could have found one — meaningfully strengthens the comparative judgment.",
+    "worked_example": "A city agency weighs expanding public clinics against contracting private providers; the inquirer favors public expansion (illustrative). Auditing her ledger: clinic nurses' testimony on unmet need counted as frontline knowledge, provider staff testimony on capacity as salesmanship; missing clinic outcome records implied underfunded data systems, missing provider records implied concealment; clinic delays were learning, provider delays incompetence. Label exchange exposes each shift.\n\nSome differences survive: providers' financial interest genuinely changes how capacity claims should be verified — a rule applying to any interested party, including a public agency bidding for budget. Others do not: operational testimony deserves comparable weight from both workforces, and missing records imply the same gap whoever holds them. Re-weighting does not reverse her preference but narrows it to checkable claims about continuity of care, not a general credibility gap.",
+    "failure_modes_and_corrections": "Motivated skepticism indulges allies and scrutinizes rivals. False balance converts symmetric standards into equal conclusions. Caricature comparison audits a steelmanned favorite against a straw rival, so the test passes while the comparison stays rigged; 4.5.1 corrects it.\n\nStakes laundering invokes asymmetric stakes vaguely to justify any difference, so state the error costs concretely. Confession as correction discloses bias without re-weighting the evidence. Misuse of CTP includes citing 4.6.2 to demand equal time for positions symmetric testing has already discriminated, or performing label exchange rhetorically while the weights never move.",
+    "limits_and_handoffs": "Symmetry cannot determine which account is true; it certifies whether the comparison was fair, handing the corrected comparison to 6.8 and the evidence rules to 6.1. The strongest objection is that prior knowledge legitimately informs scrutiny, since accounts with long records of reliability or deception are not interchangeable, and blinded symmetry discards real information. A passed audit therefore certifies comparable standards, never the preferred account's truth.",
+    "review_and_closure": "Would I accept this reasoning from an opposing view? Would testimony, missing records, or implementation difficulties receive the same weight with labels exchanged? Is each difference justified by evidence character or stakes, as a general rule?",
+    "completion_check": "The review is complete when claims are comparably stated, rules explicit, exchange performed and documented, unjustified asymmetries corrected or disclosed, justified ones retained unflattened. Reopen the inquiry when new evidence arrives, stakes change materially, or one-directional findings suggest the audit itself was asymmetric."
+  },
+  "procedure_steps": [
+    {
+      "number": 1,
+      "text": "State favored and rival claims in comparable form and strength; symmetry over unequal reconstructions audits the reconstruction, not the standards."
+    },
+    {
+      "number": 2,
+      "text": "Inventory evidence per side by character, noting how each item was actually weighted in the current judgment."
+    },
+    {
+      "number": 3,
+      "text": "Extract operative evidence rules: sufficient testimony, meaning of missing records, whether implementation difficulties counted as refutation, bad luck, or learning."
+    },
+    {
+      "number": 4,
+      "text": "Exchange labels, concealing affiliations where feasible; re-read the evidence and record whether the same weight now seems appropriate."
+    },
+    {
+      "number": 5,
+      "text": "Flag every treatment difference revealed; justify each by character of evidence or stakes, stated as a rule for any account in that position."
+    },
+    {
+      "number": 6,
+      "text": "Correct unjustified asymmetries by re-weighting under the consistent standard; note whether the comparative judgment changes, narrows, or survives."
+    },
+    {
+      "number": 7,
+      "text": "Check the opposite error: confirm justified differences — earned track record, stronger evidence, asymmetric stakes — were not flattened for fairness' sake."
+    },
+    {
+      "number": 8,
+      "text": "Disclose the consistent standard now in force, retained asymmetries with justifications, and any asymmetry uncorrectable with available evidence."
+    }
+  ],
+  "semantic_metadata": {
+    "question_types": [
+      "adversarial-test",
+      "comparative or discriminating inquiry"
+    ],
+    "applicable_objects": [
+      "Standards applied to favored claim",
+      "Standards applied to rival claim"
+    ],
+    "required_inputs": [
+      "favored and rival claims",
+      "evidential standards",
+      "comparable evidence and scope"
+    ],
+    "optional_inputs": null,
+    "preconditions": [
+      "Use it when evaluating rival proposals for one decision, crediting one side's testimony while discounting the other's, reading missing records as concealment for rivals and accident for allies, or before publishing a comparative judgment. Do not flatten earned differences in evidence quality; that is false balance. Quick use: relabel one key evidence item and check the reaction. Full use: audit the whole evidence base with affiliations concealed where feasible."
+    ],
+    "expected_outputs": [
+      "Consistent treatment or justified difference"
+    ],
+    "output_quality_criteria": [
+      "The output is a consistent standard, or a disclosed asymmetry requiring correction, together with the re-weighted judgment. It passes if claims were compared at comparable strength, if evidence rules are explicit, if label exchange was genuinely performed, and if retained differences carry stated justifications. A complete negative result — no unjustified asymmetry found under a documented audit that could have found one — meaningfully strengthens the comparative judgment."
+    ],
+    "applicability_conditions": [
+      "Use it when evaluating rival proposals for one decision, crediting one side's testimony while discounting the other's, reading missing records as concealment for rivals and accident for allies, or before publishing a comparative judgment. Do not flatten earned differences in evidence quality; that is false balance. Quick use: relabel one key evidence item and check the reaction. Full use: audit the whole evidence base with affiliations concealed where feasible."
+    ],
+    "exclusion_conditions": [
+      "Symmetry cannot determine which account is true; it certifies whether the comparison was fair, handing the corrected comparison to 6.8 and the evidence rules to 6.1. The strongest objection is that prior knowledge legitimately informs scrutiny, since accounts with long records of reliability or deception are not interchangeable, and blinded symmetry discards real information. A passed audit therefore certifies comparable standards, never the preferred account's truth."
+    ],
+    "dependencies": null,
+    "complementary_operations": [],
+    "alternative_operations": null,
+    "handoff_conditions": [
+      "Symmetry cannot determine which account is true; it certifies whether the comparison was fair, handing the corrected comparison to 6.8 and the evidence rules to 6.1. The strongest objection is that prior knowledge legitimately informs scrutiny, since accounts with long records of reliability or deception are not interchangeable, and blinded symmetry discards real information. A passed audit therefore certifies comparable standards, never the preferred account's truth."
+    ],
+    "epistemic_limitations": [
+      "Symmetry cannot determine which account is true; it certifies whether the comparison was fair, handing the corrected comparison to 6.8 and the evidence rules to 6.1. The strongest objection is that prior knowledge legitimately informs scrutiny, since accounts with long records of reliability or deception are not interchangeable, and blinded symmetry discards real information. A passed audit therefore certifies comparable standards, never the preferred account's truth."
+    ],
+    "completion_criteria": [
+      "The review is complete when claims are comparably stated, rules explicit, exchange performed and documented, unjustified asymmetries corrected or disclosed, justified ones retained unflattened. Reopen the inquiry when new evidence arrives, stakes change materially, or one-directional findings suggest the audit itself was asymmetric."
+    ],
+    "reopening_conditions": null
+  },
+  "scholarly_provenance": [
+    {
+      "source_id": "argument",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Apply symmetry: Standards applied to favored claim; Standards applied to rival claim; Consistent treatment or justified difference. Component-level rationale: Tests favorable claims with hard cases and symmetry of evidential standards; no single counterexample invalidates all scope. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    }
+  ],
+  "contract_review": {
+    "input_classification": "provisional information slots; missing evidence must remain explicit",
+    "criteria_form": "natural-language guidance; not machine predicates",
+    "execution_status": "not an executable operation"
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "id": "3.8.1",
+  "name": "Recover the branch point",
+  "domain_id": "3.0",
+  "component_id": "3.8",
+  "source": {
+    "edition": "2.0",
+    "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+    "path": "pages/3-0-analysis-of-actuality/3-8-historical-and-contextual-thinking.md",
+    "blob_sha": "e2f8ee54555d7b4c79d2e4a0bbfbc296671741bf",
+    "line_start": 33,
+    "line_end": 96,
+    "route": "3-8-historical-and-contextual-thinking.html#3-8-1-recover-the-branch-point"
+  },
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "status": "draft normalized natural-language contract; formal semantics and author review pending",
+  "source_fields": {
+    "in_practice": "Locate a period when more than one arrangement was available. Identify which actors could choose, which options they knew and which constraints they faced, and separate evidence of a rejected alternative from a possibility imagined in retrospect.",
+    "definition": "Branch-point recovery is the historical operation that identifies a period when more than one arrangement was practically available to actors with the knowledge, authority, and resources to choose it, and separates contemporaneously evidenced rejected alternatives from possibilities imagined only in retrospect. Its output establishes credible availability under period constraints, not that the rejected path was better or is available now.",
+    "purpose": "This operation addresses the erasure of alternatives by hindsight. Once established, an arrangement looks like the only one ever possible, and change proposals meet the claim that nothing else could work here. Recovering a moment when another arrangement was actually available — proposed, costed, debated, perhaps piloted — breaks that spell with evidence. It also corrects the opposite romance, in which any imaginable alternative is treated as having been on the table when no actor had the authority, resources, or knowledge to pursue it.\n\nDone well, it produces a credible branch point: dated, populated by actors with specified capacities, bounded by their constraints. It precedes possibility work in 5.3, grounds 4.2's challenge to naturalized arrangements, and hands the taken path to 3.8.2.",
+    "key_distinctions": "•\tA branch point is a period when more than one arrangement was practically available to actors who could choose, not merely conceivable.\n\n•\tAn option was available, rather than merely imaginable, only if some actor knew of it, could authorize or resource it, and could implement it under then-existing constraints.\n\n•\tA rejected alternative leaves evidence such as minutes, proposals, budgets, or pilots, whereas a retrospective possibility is constructed later and must not borrow history's authority.\n\n•\tA constraint is a limit actors actually faced, whereas a preference is what they merely preferred. Conflating them excuses or condemns unfairly.\n\n•\tA contingent form is traceable to the branch choice, whereas a structural requirement is a feature any arrangement would need. Only the first is straightforwardly revisable.",
+    "applicability_guidance": "Use it when necessity is claimed for a current arrangement, comparable places organize the same function differently, or before generating alternatives for a stuck institution. One documented alternative can settle a meeting-room claim, while contested histories need full reconstruction. It adds little where no decision occurred, through drift or imposition, and it must not imply the rejected path would have succeeded, because availability is not vindication.",
+    "input_guidance": "You need contemporaneous records such as minutes, proposals, budgets, and correspondence, preferred over later recollection, together with evidence of rejected paths and their advocates. You also need the constraints then in force, including law, funding rules, technology, and labor supply, and actor capacities and decision rights. Where records are one-sided, state whose archive survives, and report absence of evidence rather than filling it.",
+    "procedure_guidance": "**1.**\t**Identify the arrangement whose necessity is in question.** Specify the feature claimed to be unavoidable, not the whole institution.\n\n**2.**\t**Work backward to a candidate branch period.** Find when the feature was adopted, funded, or standardized; formation often precedes formal decision.\n\n**3.**\t**Inventory alternatives visible at the time.** From contemporaneous sources list options actually proposed, piloted, or operating elsewhere and known to the actors.\n\n**4.**\t**Establish who could choose.** Map decision rights, resources, and knowledge for each actor; an option nobody could authorize was not available.\n\n**5.**\t**Reconstruct constraints as they then stood.** Apply the law, budgets, and technology of the period, not today's; note which constraints were themselves earlier choices.\n\n**6.**\t**Test each alternative for availability.** Knowledge, authority, resources, implementability. Classify survivors as credible branch options and the rest as retrospective possibilities, labeled as such.\n\n**7.**\t**Record why the path taken won.** Stated reasons, interests served, and accidents of timing, distinguishing evidence from inference. Steps 3–6 iterate as sources surface; step 5 must precede judgment in step 7, or presentism enters.",
+    "tools_and_techniques": "Section 10 recommends historical reconstruction, recovering alternatives visible at the time and checking which actors could pursue them. Its distortion is archive bias, because documented, literate, victorious actors are overrepresented, countered by seeking records of losers and informal proposals. An alternative inventory supports it with one row per option, covering evidence, advocates, constraints, and availability verdict. Substitute archival or oral-history methods freely if the evidence-versus-retrospect distinction is preserved.",
+    "output_and_quality_guidance": "The output is a historically credible branch point: period, actors, available options, constraints, and reasons the taken path prevailed, with retrospective possibilities separated. It passes if every claimed alternative cites contemporaneous evidence and an actor who could have pursued it. A complete negative result, in which no period is found where a genuine alternative was available, is informative, because the arrangement may be structurally required or imposed and inquiry redirects accordingly.",
+    "worked_example": "A town's contracted waste collection is defended as the only workable model. Reconstruction finds, twenty years earlier, a council debate in which a municipal crew proposal was costed, a neighboring town's in-house service was visited and reported on, and the contract was chosen by one vote, mainly to avoid capital borrowing that year.\n\nThe branch point is credible — option known, actors authorized, constraints identified — and the decisive constraint was a financing preference, not technical necessity. That does not prove the municipal crew would have performed better; it proves the present form is contingent, reopening questions 3.8.2 must price. Contrast: claiming the town \"could have\" adopted a technology that did not then exist — a retrospective possibility, useful in 5.3, worthless as history.",
+    "failure_modes_and_corrections": "Teleology narrates the past as leading inevitably to the present, while presentism judges actors by knowledge, law, or values unavailable to them. A romantic counterfactual assumes the rejected path would have flourished, and archive naivety treats surviving records as the whole debate. The single-moment fallacy forces gradual formation into one dramatic decision. The CTP misuse is branch-point hunting as ritual denunciation, where an alternative's availability is asserted to win an argument rather than evidenced.",
+    "limits_and_handoffs": "This operation establishes that alternatives existed, not that they were better or that they remain available now, since present feasibility belongs to 5.0 and 7.0. Records may simply not survive, and some formation processes have no branch point to recover. Hand the taken path's subsequent entrenchment to 3.8.2, the denaturalizing implication to 4.2, and revived alternatives to 5.3. The output must never claim more than credible availability under stated constraints.",
+    "review_and_closure": "When was more than one arrangement genuinely available? Who could choose, what did they know, and what constrained them? Which alternatives are evidenced, and which are imagined in retrospect?",
+    "completion_check": "The review is complete when each alternative carries contemporaneous evidence and an authorized actor, constraints are period-accurate, and retrospective possibilities are labeled. Reopen the review if new archives surface or a claimed constraint proves to have been a preference."
+  },
+  "procedure_steps": [
+    {
+      "number": 1,
+      "text": "**Identify the arrangement whose necessity is in question.** Specify the feature claimed to be unavoidable, not the whole institution."
+    },
+    {
+      "number": 2,
+      "text": "**Work backward to a candidate branch period.** Find when the feature was adopted, funded, or standardized; formation often precedes formal decision."
+    },
+    {
+      "number": 3,
+      "text": "**Inventory alternatives visible at the time.** From contemporaneous sources list options actually proposed, piloted, or operating elsewhere and known to the actors."
+    },
+    {
+      "number": 4,
+      "text": "**Establish who could choose.** Map decision rights, resources, and knowledge for each actor; an option nobody could authorize was not available."
+    },
+    {
+      "number": 5,
+      "text": "**Reconstruct constraints as they then stood.** Apply the law, budgets, and technology of the period, not today's; note which constraints were themselves earlier choices."
+    },
+    {
+      "number": 6,
+      "text": "**Test each alternative for availability.** Knowledge, authority, resources, implementability. Classify survivors as credible branch options and the rest as retrospective possibilities, labeled as such."
+    },
+    {
+      "number": 7,
+      "text": "**Record why the path taken won.** Stated reasons, interests served, and accidents of timing, distinguishing evidence from inference. Steps 3–6 iterate as sources surface; step 5 must precede judgment in step 7, or presentism enters."
+    }
+  ],
+  "semantic_metadata": {
+    "question_types": [
+      "historical",
+      "constructive or trace inquiry"
+    ],
+    "applicable_objects": [
+      "Historical branch point",
+      "Then-available alternatives and constraints"
+    ],
+    "required_inputs": [
+      "historical arrangement and period",
+      "then-available choices",
+      "actors and constraints"
+    ],
+    "optional_inputs": null,
+    "preconditions": [
+      "Use it when necessity is claimed for a current arrangement, comparable places organize the same function differently, or before generating alternatives for a stuck institution. One documented alternative can settle a meeting-room claim, while contested histories need full reconstruction. It adds little where no decision occurred, through drift or imposition, and it must not imply the rejected path would have succeeded, because availability is not vindication."
+    ],
+    "expected_outputs": [
+      "Contingent path rather than hindsight"
+    ],
+    "output_quality_criteria": [
+      "The output is a historically credible branch point: period, actors, available options, constraints, and reasons the taken path prevailed, with retrospective possibilities separated. It passes if every claimed alternative cites contemporaneous evidence and an actor who could have pursued it. A complete negative result, in which no period is found where a genuine alternative was available, is informative, because the arrangement may be structurally required or imposed and inquiry redirects accordingly."
+    ],
+    "applicability_conditions": [
+      "Use it when necessity is claimed for a current arrangement, comparable places organize the same function differently, or before generating alternatives for a stuck institution. One documented alternative can settle a meeting-room claim, while contested histories need full reconstruction. It adds little where no decision occurred, through drift or imposition, and it must not imply the rejected path would have succeeded, because availability is not vindication."
+    ],
+    "exclusion_conditions": [
+      "This operation establishes that alternatives existed, not that they were better or that they remain available now, since present feasibility belongs to 5.0 and 7.0. Records may simply not survive, and some formation processes have no branch point to recover. Hand the taken path's subsequent entrenchment to 3.8.2, the denaturalizing implication to 4.2, and revived alternatives to 5.3. The output must never claim more than credible availability under stated constraints."
+    ],
+    "dependencies": null,
+    "complementary_operations": [],
+    "alternative_operations": null,
+    "handoff_conditions": [
+      "This operation establishes that alternatives existed, not that they were better or that they remain available now, since present feasibility belongs to 5.0 and 7.0. Records may simply not survive, and some formation processes have no branch point to recover. Hand the taken path's subsequent entrenchment to 3.8.2, the denaturalizing implication to 4.2, and revived alternatives to 5.3. The output must never claim more than credible availability under stated constraints."
+    ],
+    "epistemic_limitations": [
+      "This operation establishes that alternatives existed, not that they were better or that they remain available now, since present feasibility belongs to 5.0 and 7.0. Records may simply not survive, and some formation processes have no branch point to recover. Hand the taken path's subsequent entrenchment to 3.8.2, the denaturalizing implication to 4.2, and revived alternatives to 5.3. The output must never claim more than credible availability under stated constraints."
+    ],
+    "completion_criteria": [
+      "The review is complete when each alternative carries contemporaneous evidence and an authorized actor, constraints are period-accurate, and retrospective possibilities are labeled. Reopen the review if new archives surface or a claimed constraint proves to have been a preference."
+    ],
+    "reopening_conditions": null
+  },
+  "scholarly_provenance": [
+    {
+      "source_id": "path",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Recover the branch point: Historical branch point; Then-available alternatives and constraints; Contingent path rather than hindsight. Component-level rationale: Historical sequence and persistence can depend on path-dependent mechanisms; no necessary destiny follows from a branch point. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    }
+  ],
+  "contract_review": {
+    "input_classification": "provisional information slots; missing evidence must remain explicit",
+    "criteria_form": "natural-language guidance; not machine predicates",
+    "execution_status": "not an executable operation"
+  }
+}

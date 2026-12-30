@@ -1,0 +1,127 @@
+{
+  "id": "2.7.2",
+  "name": "Restore an exclusion",
+  "domain_id": "2.0",
+  "component_id": "2.7",
+  "source": {
+    "edition": "2.0",
+    "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+    "path": "pages/2-0-constitution-of-inquiry/2-7-construction-and-transfer-of-abstractions.md",
+    "blob_sha": "62c4b081d4c7c4d7310c811fde6d1fe2da93d1e1",
+    "line_start": 105,
+    "line_end": 172,
+    "route": "2-7-construction-and-transfer-of-abstractions.html#2-7-2-restore-an-exclusion"
+  },
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "status": "draft normalized natural-language contract; formal semantics and author review pending",
+  "source_fields": {
+    "in_practice": "Put back a feature previously set aside. If doing so changes only magnitude, narrow the estimate; if it reverses the conclusion or changes the mechanism, revise the abstraction or restrict its domain.",
+    "definition": "Restoring an exclusion is the abstraction audit that reintroduces a feature previously set aside, or relaxes an idealization toward reality, one feature at a time at a realistic level for the destination setting, and then checks interactions among features that looked harmless alone.\n\nIt grades the damage as a change in magnitude, a reversal of conclusion or ranking, or a change of mechanism, and applies the matching repair — narrowing the estimate, revising the abstraction, restricting its domain, or rebuilding the account; it tests named exclusions only and cannot enumerate unknown ones.",
+    "purpose": "Every abstraction earns its clarity by exclusion, and every exclusion is a bet that the omitted feature does not matter for the inference at hand. The failure addressed here is not simplification itself but untested simplification, where nobody can say which omissions are harmless and which are load-bearing. Restoring an exclusion converts a suspicion — \"but what about…?\" — into a classified result.\n\nThe operation follows construction by contrast (2.7.1): once a candidate relation exists, restoration probes its edges. It also precedes modeling (2.8), because a feature that reverses a conclusion in prose will do the same inside a model, only less visibly, and at greater cost to diagnose.",
+    "key_distinctions": "•\tAn exclusion is a feature the abstraction sets aside, whereas an idealization is a feature it knowingly falsifies. Restoration applies to both, but idealizations are relaxed toward reality and exclusions are re-admitted.\n\n•\tIn a magnitude change, the conclusion's direction and mechanism survive and only size, timing, or confidence shifts. The repair is to narrow the estimate or widen the stated range.\n\n•\tIn a reversal, the conclusion flips sign or ranking once the feature returns. In that case the abstraction, not the arithmetic, is at fault.\n\n•\tIn a mechanism change, the outcome may look similar but is now produced differently, so interventions aimed at the old mechanism will miss. This is the most dangerous grade, because surface agreement hides it.\n\n•\tDomain restriction keeps the abstraction but fences it: it remains valid where the excluded feature is absent or weak, and silent elsewhere.",
+    "applicability_guidance": "Use it before an abstraction travels to a new setting, when a critic names a specific omitted feature, or when results differ across subgroups the category treats as identical. Do not restore everything at once, because that dissolves the abstraction back into raw particulars and teaches nothing about which feature mattered.",
+    "input_guidance": "The abstraction stated as a relation with scope (from 2.7.1 or equivalent), the inference it supports, and a list of candidate excluded features are all required. For each candidate, some account of its size or presence in the target setting is also needed; without it, the result is conditional — 'fatal if present at the level seen in setting X' — and that conditionality must be stated rather than filled with a guess.",
+    "procedure_guidance": "**1.**\tList the exclusions.\n\n**2.**\tRank candidates by threat: which, if restored, could plausibly reverse the conclusion or change the mechanism?\n\n**3.**\t**Restore one feature at a time.** Re-run the reasoning — estimate, comparison, or mechanism story — with the feature present at a realistic level for the destination setting.\n\n**4.**\tClassify the damage: magnitude only, reversal, or mechanism change.\n\n**5.**\t**Apply the matching repair.** Magnitude: narrow the estimate or report a range. Reversal: revise the relation or restrict the domain and say where the abstraction no longer speaks. Mechanism change: rebuild the account around the new mechanism, even if predictions barely move.\n\n**6.**\tCheck interactions between two restored features that each looked harmless alone; exclusions can compound, as when low income and poor transport access coincide.\n\n**7.**\tRecord the exclusion register with its verdicts, so later users inherit the audit rather than repeating or ignoring it. Order matters: one at a time first, interactions second. Restoring jointly from the start makes attribution impossible.",
+    "tools_and_techniques": "Section 10 recommends progressive specification: reintroducing detail in stages and watching what breaks. A simple exclusion register — feature, verdict, repair — is the working record. Where a model exists, sensitivity analysis (2.8.3) is the quantitative cousin, but it varies parameters inside a structure; restoration can challenge the structure itself, which is why the two are complements, not substitutes.",
+    "output_and_quality_guidance": "The output is the audited abstraction plus its exclusion register: each tested feature graded harmless, consequential, or fatal for this use, with the repair applied.\n\nIt passes if a skeptic's named omission can be looked up rather than re-argued, if domain restrictions are stated where a user will actually encounter them, and if at least the most threatening exclusion was genuinely capable of failing the test. A complete negative result — the abstraction collapses under restoration — is a success of the operation: it prevents a confident error and redirects construction.",
+    "worked_example": "A firm concludes that remote work raised team output, abstracting \"output\" as completed tickets per person and setting aside who absorbs interruptions. Restoring one exclusion — caregiving and household labor during work hours — first changes magnitude: gains shrink for some members once fragmented time is counted. Restoring a second — the informal coordination previously done in corridors, now done by a few conscientious members in long message threads — changes the mechanism.\n\nOutput did not simply rise; coordination costs were transferred to identifiable people and rendered invisible by the ticket measure. The repair is not to abandon the comparison but to revise the abstraction: output per person net of coordination burden, reported by subgroup, with the domain restricted to teams where coordination load is roughly shared. A contrasting case: restoring commute time saved changes only magnitude — it strengthens the original conclusion — and is recorded as harmless-to-favorable, narrowing the estimate upward.",
+    "failure_modes_and_corrections": "One failure restores a trivial feature, declares the abstraction robust, and stops; another restores features only in the setting where the abstraction was built, not at the destination where they may be stronger. Magnitude language such as 'somewhat smaller' can become a refuge when the ranking of options has actually flipped. Restoration can also be used as indefinite delay, since there is always another feature; the stopping rule is decision-relevance, not exhaustion. The CTP misuse is listing exclusions decoratively without letting any of them change the claim.",
+    "limits_and_handoffs": "Restoration tests named exclusions, but it cannot enumerate unknown ones, which is why transfer to genuinely new settings also needs the counterexample search of 2.7.1 and the holdout discipline of 2.8.3. It classifies damage to an inference, not the truth of the underlying account.",
+    "review_and_closure": "What has been made invisible, and for whom is it visible? Which exclusion, restored, would most embarrass the conclusion? Does the repair match the grade of damage?",
+    "completion_check": "The review is complete when the register exists, the top threats are classified, and repairs are written into the claim itself. Reopen the inquiry when the abstraction moves to a setting where a previously harmless exclusion is stronger."
+  },
+  "procedure_steps": [
+    {
+      "number": 1,
+      "text": "List the exclusions."
+    },
+    {
+      "number": 2,
+      "text": "Rank candidates by threat: which, if restored, could plausibly reverse the conclusion or change the mechanism?"
+    },
+    {
+      "number": 3,
+      "text": "**Restore one feature at a time.** Re-run the reasoning — estimate, comparison, or mechanism story — with the feature present at a realistic level for the destination setting."
+    },
+    {
+      "number": 4,
+      "text": "Classify the damage: magnitude only, reversal, or mechanism change."
+    },
+    {
+      "number": 5,
+      "text": "**Apply the matching repair.** Magnitude: narrow the estimate or report a range. Reversal: revise the relation or restrict the domain and say where the abstraction no longer speaks. Mechanism change: rebuild the account around the new mechanism, even if predictions barely move."
+    },
+    {
+      "number": 6,
+      "text": "Check interactions between two restored features that each looked harmless alone; exclusions can compound, as when low income and poor transport access coincide."
+    },
+    {
+      "number": 7,
+      "text": "Record the exclusion register with its verdicts, so later users inherit the audit rather than repeating or ignoring it. Order matters: one at a time first, interactions second. Restoring jointly from the start makes attribution impossible."
+    }
+  ],
+  "semantic_metadata": {
+    "question_types": [
+      "abstraction",
+      "comparative or discriminating inquiry"
+    ],
+    "applicable_objects": [
+      "Abstracted result",
+      "Restore an excluded feature"
+    ],
+    "required_inputs": [
+      "existing abstraction",
+      "omitted feature",
+      "comparison with restored feature"
+    ],
+    "optional_inputs": null,
+    "preconditions": [
+      "Use it before an abstraction travels to a new setting, when a critic names a specific omitted feature, or when results differ across subgroups the category treats as identical. Do not restore everything at once, because that dissolves the abstraction back into raw particulars and teaches nothing about which feature mattered."
+    ],
+    "expected_outputs": [
+      "Retain, narrow or reconstruct abstraction"
+    ],
+    "output_quality_criteria": [
+      "The output is the audited abstraction plus its exclusion register: each tested feature graded harmless, consequential, or fatal for this use, with the repair applied.\n\nIt passes if a skeptic's named omission can be looked up rather than re-argued, if domain restrictions are stated where a user will actually encounter them, and if at least the most threatening exclusion was genuinely capable of failing the test. A complete negative result — the abstraction collapses under restoration — is a success of the operation: it prevents a confident error and redirects construction."
+    ],
+    "applicability_conditions": [
+      "Use it before an abstraction travels to a new setting, when a critic names a specific omitted feature, or when results differ across subgroups the category treats as identical. Do not restore everything at once, because that dissolves the abstraction back into raw particulars and teaches nothing about which feature mattered."
+    ],
+    "exclusion_conditions": [
+      "Restoration tests named exclusions, but it cannot enumerate unknown ones, which is why transfer to genuinely new settings also needs the counterexample search of 2.7.1 and the holdout discipline of 2.8.3. It classifies damage to an inference, not the truth of the underlying account."
+    ],
+    "dependencies": null,
+    "complementary_operations": [],
+    "alternative_operations": null,
+    "handoff_conditions": [
+      "Restoration tests named exclusions, but it cannot enumerate unknown ones, which is why transfer to genuinely new settings also needs the counterexample search of 2.7.1 and the holdout discipline of 2.8.3. It classifies damage to an inference, not the truth of the underlying account."
+    ],
+    "epistemic_limitations": [
+      "Restoration tests named exclusions, but it cannot enumerate unknown ones, which is why transfer to genuinely new settings also needs the counterexample search of 2.7.1 and the holdout discipline of 2.8.3. It classifies damage to an inference, not the truth of the underlying account."
+    ],
+    "completion_criteria": [
+      "The review is complete when the register exists, the top threats are classified, and repairs are written into the claim itself. Reopen the inquiry when the abstraction moves to a setting where a previously harmless exclusion is stronger."
+    ],
+    "reopening_conditions": null
+  },
+  "scholarly_provenance": [
+    {
+      "source_id": "abstraction",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Restore an exclusion: Abstracted result; Restore an excluded feature; Retain, narrow or reconstruct abstraction. Component-level rationale: Constructs abstractions through shared relations, restores excluded features and links levels; idealization requires a defensible purpose. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    },
+    {
+      "source_id": "sensitivity",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Restore an exclusion: Abstracted result; Restore an excluded feature; Retain, narrow or reconstruct abstraction. Component-level rationale: Constructs abstractions through shared relations, restores excluded features and links levels; idealization requires a defensible purpose. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    }
+  ],
+  "contract_review": {
+    "input_classification": "provisional information slots; missing evidence must remain explicit",
+    "criteria_form": "natural-language guidance; not machine predicates",
+    "execution_status": "not an executable operation"
+  }
+}

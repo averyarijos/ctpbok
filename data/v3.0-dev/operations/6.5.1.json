@@ -1,0 +1,127 @@
+{
+  "id": "6.5.1",
+  "name": "Distinguish launch from continuity",
+  "domain_id": "6.0",
+  "component_id": "6.5",
+  "source": {
+    "edition": "2.0",
+    "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+    "path": "pages/6-0-evaluation-and-intellectual-judgment/6-5-feasibility-viability-and-robustness-reasoning.md",
+    "blob_sha": "ba7efbc95de67b3d412f4d2473928d5808c1e7f0",
+    "line_start": 29,
+    "line_end": 94,
+    "route": "6-5-feasibility-viability-and-robustness-reasoning.html#6-5-1-distinguish-launch-from-continuity"
+  },
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "status": "draft normalized natural-language contract; formal semantics and author review pending",
+  "source_fields": {
+    "in_practice": "Separate startup resources from recurring commitments, because they are financed and sustained differently. A grant may cover equipment and initial training, but continued operation depends on replacement, staff retention, supervision, and the ability to finance these after the grant ends.",
+    "definition": "Distinguishing launch from continuity is the temporal resource operation that separates one-time startup resources from the recurring commitments of each operating cycle, dates the expiry of every temporary input, and matches each commitment to a covering flow.\n\nIts characteristic output is two separate judgments — launch feasibility and continuity viability, each with conditions — plus a gap register with a bridge or wind-down for every uncovered commitment; unlike stressing the arrangement (6.5.2), it examines ordinary operation over time rather than performance under disruption.",
+    "purpose": "This operation addresses the launch illusion: a proposal judged by resources visible at its start, while its commitments extend indefinitely beyond them. Grants, founding enthusiasm, borrowed space, and unpaid overtime inflate apparent capacity; when they expire, failure harms people who came to depend on the arrangement. Separating launch from continuity changes the question from \"can we start?\" to \"what does starting obligate us to sustain, and with what?\" Done well, it yields two judgments that can diverge, and the divergence is the finding: launchable but not continuable is reason to redesign, phase, or decline, not a detail for later.\n\nWithin 6.5 it comes first: stress-testing (6.5.2) presupposes an honest ordinary-operation picture. It disciplines neighbors too — 6.6 cannot price understated recurring costs, and 6.7 needs to know whose labor subsidizes continuity. Upstream it depends on 3.4 and 5.6.",
+    "key_distinctions": "•\tStartup resources are committed once, such as equipment, initial training, and legal formation, whereas recurring commitments repeat every cycle, such as salaries, rent, supervision, maintenance, insurance, and replacement.\n\n•\tA stock is finite and drawn down, like a reserve or grant balance, whereas a flow regenerates per period, like revenue, dues, or a staffing pipeline; viability therefore requires flows, or stocks sized to a stated horizon.\n\n•\tCapacity is what could be done if everything were present, whereas capability is what the arrangement reliably does with its actual people and routines.\n\n•\tReplacement includes people leaving, so retention, succession, and retraining are recurring costs rather than surprises.\n\n•\tTemporary support is any input with an expiry — funding, seconded staff, donated space, a founder's availability — and each such input needs a successor or a planned wind-down.",
+    "applicability_guidance": "Use it when readiness evidence is mainly secured startup resources, temporary support is present, or people will depend on continuation. Signals: funded first year, blank later years; staffing naming individuals, not roles; maintenance as goodwill. A genuinely one-time action needs only a one-line check. If dependencies are unmapped, do 3.4 first.",
+    "input_guidance": "You need (1) a startup plan stating what is acquired, built, or hired, from which sources, with expiry dates; (2) an operating model covering recurring tasks, roles, supervision, and promised service levels; (3) recurring costs and revenues per period, with sources distinguished by reliability as contracted, historical, or hoped-for; (4) asset and staffing lifespans, including replacement intervals, turnover, and training duration; and (5) a support calendar showing when each temporary input ends. Where inputs are missing, assume explicitly, give a range, and mark the judgment conditional.",
+    "procedure_guidance": "**1.**\t**Inventory the launch.** List everything needed to begin and its source; flag recurring items disguised as one-time, like \"initial training\" for a high-turnover role.\n\n**2.**\t**Inventory the cycle.** Describe one ordinary period: labor, supervision, materials, space, compliance, maintenance, consumption, generation.\n\n**3.**\t**Date every expiry.** Attach an end date or trigger to each temporary input. An undated dependency is unexamined.\n\n**4.**\t**Match flows to commitments.** Name the covering flow for each commitment after temporary support ends; record gaps by size and timing.\n\n**5.**\t**Price replacement and retention.** Add equipment replacement, retraining, and supervision. If these are zero in the budget, the budget asserts they are free; make that explicit and test it.\n\n**6.**\t**Issue two judgments.** State launch feasibility and continuity viability separately, each with conditions. A combined verdict hides what this operation reveals.\n\n**7.**\t**Specify bridge or wind-down.** For each gap: a credible bridge (new revenue, reduced scope, handover) or orderly wind-down. \"We will fundraise\" is hope, not a bridge, absent a track record. Steps 1–4 are ordered; 5–7 iterate as gaps change the design.",
+    "tools_and_techniques": "Section 10 recommends lifecycle resource analysis: projecting commitments and flows period by period across the full life, usually as a simple table forcing expiry and replacement into view. Its distortion is false precision — speculative revenue looking contracted — so keep source reliability visible. A support-expiry calendar substitutes when people or permissions bind. Substitutes are acceptable when they preserve the launch/continuity separation.",
+    "output_and_quality_guidance": "The output is a pair of judgments — launch feasibility and continuity viability, each with its conditions — plus a gap register naming uncovered commitments, their timing, and a bridge or wind-down for each. The tests are that every temporary input has an expiry, every recurring commitment has a covering flow or a gap entry, and replacement and supervision are priced or explicitly assumed free. A negative result, \"launchable, not continuable as designed,\" is a success, because it prevents a harmful start or forces redesign while redesign is cheap.",
+    "worked_example": "A neighborhood tool-lending library receives a one-year grant covering shelving, initial tools, insurance, and a part-time coordinator. Launch passes easily. The cycle inventory shows coordinator hours, tool repair and replacement, insurance renewal, and space costs recurring monthly, while membership fees cover a fraction.\n\nThe expiry calendar shows the grant ending in month twelve with no successor flow; heavily used tools need repair within the first year, a recurring cost disguised as startup \"equipment.\" Judgments diverge: feasible to launch, not viable at the promised service level. Bridges: reduce hours to reliable volunteer coverage, raise fees (judging explicitly who that excludes), or negotiate host space and insurance. A one-off repair day, promising nothing recurring, passes trivially.",
+    "failure_modes_and_corrections": "The grant-equals-viability error treats startup funding as evidence of sustainability. The founder subsidy hides recurring labor in one person's unpaid availability until burnout, and zero-maintenance budgeting omits replacement and supervision altogether. Hope as a flow lists future fundraising beside contracted revenue as if the two were equivalents. CTP itself is misused when two columns are filled decoratively while the decision proceeds on launch enthusiasm, or when elaboration delays a decision the gap register already settles.",
+    "limits_and_handoffs": "It cannot settle whether continuity is worth its cost or what service level justice requires (6.3, 6.7). Objection: demanding full continuity strangles experimentation — accommodated by deliberate pilots with stated horizon, protected dependents, and wind-down plan. Hand redesign gaps to 5.4 and 7.2; never quote launch as viability.",
+    "review_and_closure": "What expires, and when? What repeats, and what flow covers it? What wears out, who leaves, what does replacement cost? Who is harmed if this stops abruptly?",
+    "completion_check": "The review is complete when both judgments stand separately with conditions and every gap has a bridge, wind-down, or explicit accepted risk. Reopen the inquiry when an expiry approaches, a key role turns over, or revenue misses enough to change the gap register."
+  },
+  "procedure_steps": [
+    {
+      "number": 1,
+      "text": "**Inventory the launch.** List everything needed to begin and its source; flag recurring items disguised as one-time, like \"initial training\" for a high-turnover role."
+    },
+    {
+      "number": 2,
+      "text": "**Inventory the cycle.** Describe one ordinary period: labor, supervision, materials, space, compliance, maintenance, consumption, generation."
+    },
+    {
+      "number": 3,
+      "text": "**Date every expiry.** Attach an end date or trigger to each temporary input. An undated dependency is unexamined."
+    },
+    {
+      "number": 4,
+      "text": "**Match flows to commitments.** Name the covering flow for each commitment after temporary support ends; record gaps by size and timing."
+    },
+    {
+      "number": 5,
+      "text": "**Price replacement and retention.** Add equipment replacement, retraining, and supervision. If these are zero in the budget, the budget asserts they are free; make that explicit and test it."
+    },
+    {
+      "number": 6,
+      "text": "**Issue two judgments.** State launch feasibility and continuity viability separately, each with conditions. A combined verdict hides what this operation reveals."
+    },
+    {
+      "number": 7,
+      "text": "**Specify bridge or wind-down.** For each gap: a credible bridge (new revenue, reduced scope, handover) or orderly wind-down. \"We will fundraise\" is hope, not a bridge, absent a track record. Steps 1–4 are ordered; 5–7 iterate as gaps change the design."
+    }
+  ],
+  "semantic_metadata": {
+    "question_types": [
+      "feasibility-viability",
+      "comparative or discriminating inquiry"
+    ],
+    "applicable_objects": [
+      "Startup resources",
+      "Recurring resources and renewal"
+    ],
+    "required_inputs": [
+      "proposed arrangement",
+      "startup resources",
+      "recurring resources and commitments"
+    ],
+    "optional_inputs": null,
+    "preconditions": [
+      "Use it when readiness evidence is mainly secured startup resources, temporary support is present, or people will depend on continuation. Signals: funded first year, blank later years; staffing naming individuals, not roles; maintenance as goodwill. A genuinely one-time action needs only a one-line check. If dependencies are unmapped, do 3.4 first."
+    ],
+    "expected_outputs": [
+      "Launch feasibility vs enduring viability"
+    ],
+    "output_quality_criteria": [
+      "The output is a pair of judgments — launch feasibility and continuity viability, each with its conditions — plus a gap register naming uncovered commitments, their timing, and a bridge or wind-down for each. The tests are that every temporary input has an expiry, every recurring commitment has a covering flow or a gap entry, and replacement and supervision are priced or explicitly assumed free. A negative result, \"launchable, not continuable as designed,\" is a success, because it prevents a harmful start or forces redesign while redesign is cheap."
+    ],
+    "applicability_conditions": [
+      "Use it when readiness evidence is mainly secured startup resources, temporary support is present, or people will depend on continuation. Signals: funded first year, blank later years; staffing naming individuals, not roles; maintenance as goodwill. A genuinely one-time action needs only a one-line check. If dependencies are unmapped, do 3.4 first."
+    ],
+    "exclusion_conditions": [
+      "It cannot settle whether continuity is worth its cost or what service level justice requires (6.3, 6.7). Objection: demanding full continuity strangles experimentation — accommodated by deliberate pilots with stated horizon, protected dependents, and wind-down plan. Hand redesign gaps to 5.4 and 7.2; never quote launch as viability."
+    ],
+    "dependencies": null,
+    "complementary_operations": [],
+    "alternative_operations": null,
+    "handoff_conditions": [
+      "It cannot settle whether continuity is worth its cost or what service level justice requires (6.3, 6.7). Objection: demanding full continuity strangles experimentation — accommodated by deliberate pilots with stated horizon, protected dependents, and wind-down plan. Hand redesign gaps to 5.4 and 7.2; never quote launch as viability."
+    ],
+    "epistemic_limitations": [
+      "It cannot settle whether continuity is worth its cost or what service level justice requires (6.3, 6.7). Objection: demanding full continuity strangles experimentation — accommodated by deliberate pilots with stated horizon, protected dependents, and wind-down plan. Hand redesign gaps to 5.4 and 7.2; never quote launch as viability."
+    ],
+    "completion_criteria": [
+      "The review is complete when both judgments stand separately with conditions and every gap has a bridge, wind-down, or explicit accepted risk. Reopen the inquiry when an expiry approaches, a key role turns over, or revenue misses enough to change the gap register."
+    ],
+    "reopening_conditions": null
+  },
+  "scholarly_provenance": [
+    {
+      "source_id": "evaluation",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Distinguish launch from continuity: Startup resources; Recurring resources and renewal; Launch feasibility vs enduring viability. Component-level rationale: Separates startup readiness, continuity and stress performance; readiness ratings are not lifecycle viability guarantees. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    },
+    {
+      "source_id": "risk",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Distinguish launch from continuity: Startup resources; Recurring resources and renewal; Launch feasibility vs enduring viability. Component-level rationale: Separates startup readiness, continuity and stress performance; readiness ratings are not lifecycle viability guarantees. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    }
+  ],
+  "contract_review": {
+    "input_classification": "provisional information slots; missing evidence must remain explicit",
+    "criteria_form": "natural-language guidance; not machine predicates",
+    "execution_status": "not an executable operation"
+  }
+}

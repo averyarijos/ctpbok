@@ -1,0 +1,127 @@
+{
+  "id": "7.1.2",
+  "name": "Include the consequences of waiting",
+  "domain_id": "7.0",
+  "component_id": "7.1",
+  "source": {
+    "edition": "2.0",
+    "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+    "path": "pages/7-0-practical-and-transformative-thinking/7-1-practical-judgment-and-intervention.md",
+    "blob_sha": "83a7a7e539c1b3b681538d6c3ba0716d28f1a3c3",
+    "line_start": 99,
+    "line_end": 164,
+    "route": "7-1-practical-judgment-and-intervention.html#7-1-2-include-the-consequences-of-waiting"
+  },
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "status": "draft normalized natural-language contract; formal semantics and author review pending",
+  "source_fields": {
+    "in_practice": "Describe the likely course of events if nobody acts. Delay may preserve useful options, or it may allow a critical capability to disappear. Explain which uncertainty additional time could realistically resolve.",
+    "definition": "Including the consequences of waiting prices delay as a course of action in its own right. It forecasts the status quo trajectory over the proposed interval, inventories the options waiting preserves or destroys, and tests each uncertainty invoked to justify delay against a named resolving mechanism and date, yielding a latest defensible decision point with interim protection or a finding that delay costs more than acting.",
+    "purpose": "Inaction is usually the unexamined baseline action must justify itself against, as if waiting preserved the present. It does not. Situations have trajectories: harms accumulate, capabilities decay or disperse, windows close, other actors move; later options rarely match present ones. This operation prices waiting as carefully as acting, making delay a chosen course with stated consequences, not a scrutiny-proof default. It also disciplines delay's commonest justification—\"we need more information\"—by requiring which uncertainty time will resolve, through what mechanism, by when.\n\nSome uncertainty waiting reduces; much it does not; some only acting reduces, since trials generate evidence observation cannot. Waiting also has a tempo: some trajectories deteriorate gradually and can be monitored, while others cross thresholds—a resignation, insolvency, seasonal deadline—after which the same action costs far more or becomes impossible. Pricing delay therefore requires locating thresholds, not merely averaging expected harm over the interval. Where monitoring is chosen, it needs named indicators, an owner, and a pre-committed response; otherwise observation drifts into the very default this operation exists to expose, and warning signs are rationalized until options have already decayed.\n\nWithin 7.1, this operation supplies the comparison term for 7.1.1. It draws on causal and historical analysis (3.2, 3.3) for the status quo trajectory, and on uncertainty diagnosis (6.9) to separate reducible ignorance from variability that waiting cannot cure.",
+    "key_distinctions": "•\tThe status quo trajectory is the likely course if nobody acts. It is a forecast with its own uncertainty, not the present extended indefinitely.\n\n•\tOption preservation and option decay describe the two directions delay can take. Delay may keep choices open, as when awaiting a test result before signing, or destroy them, as when a lease expires, a skilled team disperses, or a funding window closes.\n\n•\tReducible uncertainty is ignorance that a specified process will actually reduce within a specified period. It differs from mere discomfort, and from variability that no amount of waiting removes.\n\n•\tInterim protection consists of measures that limit harm during a justified wait without prejudging the decision.",
+    "applicability_guidance": "Use whenever delay is proposed, a deadline is negotiable, or \"more research is needed\" does argumentative work. It is equally required against claimed urgency: pricing delay detects manufactured urgency, since genuine deadlines appear as concrete trajectory changes, not volume.\n\nProportionality: quick decisions need a sentence on what waiting changes; contested deferrals need trajectory, learning mechanism, and interim protection written. Do not force action where waiting preserves options and information is arriving—it prices delay, not prohibits it. If nobody can describe the trajectory, Domain 3 analysis comes first.",
+    "input_guidance": "(1) The decision deadline: whether it is externally fixed or internally chosen, and by whom. (2) A status quo forecast over the delay — accumulating harms, decaying capabilities, approaching thresholds, and others' likely moves — with sources and uncertainty stated. (3) The uncertainties delay should resolve, each with its mechanism (a report arriving, a season passing, an external trial completing) and expected date. (4) Available interim protections and their costs. If no rough trajectory forecast is possible, say so: that ignorance is a finding, usually favoring a smaller information-generating commitment (7.1.1) over open-ended waiting.",
+    "procedure_guidance": "**1.**\tDescribe the trajectory over the proposed delay: what worsens, improves unaided, stays stable, or crosses thresholds.\n\n**2.**\tInventory options waiting preserves and destroys, dating time-bound decay.\n\n**3.**\tFor each uncertainty justifying delay, state resolving mechanism and timetable; strike those waiting cannot touch.\n\n**4.**\tAsk whether trial-scale action resolves it faster or better; evidence-generating action is often the quicker teacher.\n\n**5.**\tCompare priced delay with priced commitment (7.1.1), including who bears waiting-harms —often those with least voice.\n\n**6.**\tIf delaying, set latest defensible decision point, interim protections, and early-ending trigger.\n\n**7.**\tRecord what the wait should teach, so arrival of the date permits checking whether it did.",
+    "tools_and_techniques": "Cost-of-delay comparison (§10) structures inaction harm against learning gained. Its distortion is false precision — invented numbers for unquantifiable trajectories — so prefer ranges, thresholds, and dated events. A trajectory sketch, drawing the status quo forward with thresholds marked, suits cases where shape outweighs magnitude. An uncertainty ledger (uncertainty, mechanism, date) exposes delay justified by learning that will never occur. Any tool that forces trajectory and mechanism into the open preserves the inference.",
+    "output_and_quality_guidance": "The output is a latest defensible decision point with interim protection, or a finding that delay costs more. The tests are these: the trajectory names concrete changes, not \"things may get worse\"; resolvable uncertainties have a mechanism and a date; and waiting-harm bearers are identified. A complete negative result — delay justified, options preserved, learning genuinely in transit — succeeds, provided the decision point and protections are set rather than merely postponed.",
+    "worked_example": "A housing provider must replace a failing boiler system before winter or await a fuller engineering assessment due in spring. Priced delay: assessment resolves long-term efficiency uncertainty, not winter reliability, which only operation reveals; meanwhile breakdown risk rises with cold, emergency repairs cost more, residents bear heating-failure harm, and pre-season contractor availability disappears.\n\nInterim protection—temporary heaters, priority repair contract—limits but does not remove exposure. Comparison supports replacing the most failure-prone units now, one building first, letting spring assessment govern the rest. Delay is right, by contrast, before signing a long lease whose suitability a pending inspection settles within weeks while current premises stay secure: waiting preserves the option; the learning mechanism is real.",
+    "failure_modes_and_corrections": "In the frozen baseline, action is compared against a present assumed to persist. In the learning mirage, information is invoked that no process will deliver. In urgency theater, deadlines dissolve when a trajectory is requested. In bearer invisibility, delay costs are counted only where they fall on the decision-maker. In elaboration as delay, this analysis is refined endlessly to postpone a clear decision; it too must be proportionate.",
+    "limits_and_handoffs": "Status quo forecasts are fallible and gameable by partisans of action or delay; 6.8 adjudicates rival trajectories. This operation prices waiting, but it neither chooses the commitment (7.1.1) nor builds required capability (7.2). The handoff rule is that deferrals travel with a decision point and interim protections; an undated \"not yet\" is no output.",
+    "review_and_closure": "What happens if nobody acts, and to whom? Which uncertainty will time resolve, how and by when? What options decay?",
+    "completion_check": "The review is complete when trajectory, learning mechanism, and either decision point with protections or case for acting now are recorded. Reopen the inquiry on trajectory change, information arriving or failing, or approaching decision point."
+  },
+  "procedure_steps": [
+    {
+      "number": 1,
+      "text": "Describe the trajectory over the proposed delay: what worsens, improves unaided, stays stable, or crosses thresholds."
+    },
+    {
+      "number": 2,
+      "text": "Inventory options waiting preserves and destroys, dating time-bound decay."
+    },
+    {
+      "number": 3,
+      "text": "For each uncertainty justifying delay, state resolving mechanism and timetable; strike those waiting cannot touch."
+    },
+    {
+      "number": 4,
+      "text": "Ask whether trial-scale action resolves it faster or better; evidence-generating action is often the quicker teacher."
+    },
+    {
+      "number": 5,
+      "text": "Compare priced delay with priced commitment (7.1.1), including who bears waiting-harms —often those with least voice."
+    },
+    {
+      "number": 6,
+      "text": "If delaying, set latest defensible decision point, interim protections, and early-ending trigger."
+    },
+    {
+      "number": 7,
+      "text": "Record what the wait should teach, so arrival of the date permits checking whether it did."
+    }
+  ],
+  "semantic_metadata": {
+    "question_types": [
+      "practical-commitment",
+      "comparative or discriminating inquiry"
+    ],
+    "applicable_objects": [
+      "Act now",
+      "Wait under plausible developments"
+    ],
+    "required_inputs": [
+      "proposed act or postponement",
+      "plausible no-action trajectory",
+      "learning opportunity and loss"
+    ],
+    "optional_inputs": null,
+    "preconditions": [
+      "Use whenever delay is proposed, a deadline is negotiable, or \"more research is needed\" does argumentative work. It is equally required against claimed urgency: pricing delay detects manufactured urgency, since genuine deadlines appear as concrete trajectory changes, not volume.\n\nProportionality: quick decisions need a sentence on what waiting changes; contested deferrals need trajectory, learning mechanism, and interim protection written. Do not force action where waiting preserves options and information is arriving—it prices delay, not prohibits it. If nobody can describe the trajectory, Domain 3 analysis comes first."
+    ],
+    "expected_outputs": [
+      "Cost of waiting and learning value"
+    ],
+    "output_quality_criteria": [
+      "The output is a latest defensible decision point with interim protection, or a finding that delay costs more. The tests are these: the trajectory names concrete changes, not \"things may get worse\"; resolvable uncertainties have a mechanism and a date; and waiting-harm bearers are identified. A complete negative result — delay justified, options preserved, learning genuinely in transit — succeeds, provided the decision point and protections are set rather than merely postponed."
+    ],
+    "applicability_conditions": [
+      "Use whenever delay is proposed, a deadline is negotiable, or \"more research is needed\" does argumentative work. It is equally required against claimed urgency: pricing delay detects manufactured urgency, since genuine deadlines appear as concrete trajectory changes, not volume.\n\nProportionality: quick decisions need a sentence on what waiting changes; contested deferrals need trajectory, learning mechanism, and interim protection written. Do not force action where waiting preserves options and information is arriving—it prices delay, not prohibits it. If nobody can describe the trajectory, Domain 3 analysis comes first."
+    ],
+    "exclusion_conditions": [
+      "Status quo forecasts are fallible and gameable by partisans of action or delay; 6.8 adjudicates rival trajectories. This operation prices waiting, but it neither chooses the commitment (7.1.1) nor builds required capability (7.2). The handoff rule is that deferrals travel with a decision point and interim protections; an undated \"not yet\" is no output."
+    ],
+    "dependencies": null,
+    "complementary_operations": [],
+    "alternative_operations": null,
+    "handoff_conditions": [
+      "Status quo forecasts are fallible and gameable by partisans of action or delay; 6.8 adjudicates rival trajectories. This operation prices waiting, but it neither chooses the commitment (7.1.1) nor builds required capability (7.2). The handoff rule is that deferrals travel with a decision point and interim protections; an undated \"not yet\" is no output."
+    ],
+    "epistemic_limitations": [
+      "Status quo forecasts are fallible and gameable by partisans of action or delay; 6.8 adjudicates rival trajectories. This operation prices waiting, but it neither chooses the commitment (7.1.1) nor builds required capability (7.2). The handoff rule is that deferrals travel with a decision point and interim protections; an undated \"not yet\" is no output."
+    ],
+    "completion_criteria": [
+      "The review is complete when trajectory, learning mechanism, and either decision point with protections or case for acting now are recorded. Reopen the inquiry on trajectory change, information arriving or failing, or approaching decision point."
+    ],
+    "reopening_conditions": null
+  },
+  "scholarly_provenance": [
+    {
+      "source_id": "opportunity",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Include the consequences of waiting: Act now; Wait under plausible developments; Cost of waiting and learning value. Component-level rationale: Commitment and delay assessed against stakes, uncertainty and reversibility; not all obligations may be traded off. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    },
+    {
+      "source_id": "decision",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Include the consequences of waiting: Act now; Wait under plausible developments; Cost of waiting and learning value. Component-level rationale: Commitment and delay assessed against stakes, uncertainty and reversibility; not all obligations may be traded off. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    }
+  ],
+  "contract_review": {
+    "input_classification": "provisional information slots; missing evidence must remain explicit",
+    "criteria_form": "natural-language guidance; not machine predicates",
+    "execution_status": "not an executable operation"
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "id": "2.8.1",
+  "name": "Choose the form",
+  "domain_id": "2.0",
+  "component_id": "2.8",
+  "source": {
+    "edition": "2.0",
+    "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+    "path": "pages/2-0-constitution-of-inquiry/2-8-representation-and-modeling.md",
+    "blob_sha": "4f48daa4c4e3735b91afa62885126deb1d16fc4c",
+    "line_start": 41,
+    "line_end": 106,
+    "route": "2-8-representation-and-modeling.html#2-8-1-choose-the-form"
+  },
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "status": "draft normalized natural-language contract; formal semantics and author review pending",
+  "source_fields": {
+    "in_practice": "A sequence can reveal a missed handoff, a network can show who depends on it, and a queue model can estimate delays under assumptions about arrivals and service. Whatever form is chosen, specify what it cannot express and whose experience disappears from it.",
+    "definition": "Choosing the form is the representation-selection operation that matches a candidate form's expressive capacity — the relationships it can state about order, dependency, magnitude, distribution, or meaning — against the intended inference and the decision it informs.\n\nIt discriminates structural suppression, which more data in the same form cannot fix, from mere omission, names whose experience disappears from the form, and records prohibited inferences the representation must not be asked to support; it precedes verification (2.8.2) and validation (2.8.3), since neither can rescue a form that cannot express the decisive relationship.",
+    "purpose": "Representations are usually chosen by habit, software availability, or the data that happen to exist, and only later asked to support inferences they were never shaped for. The failure is form–inference mismatch, and it is hard to see from inside the form, because the form defines what counts as a visible fact. Choosing deliberately — starting from the inference someone will act on — makes the mismatch checkable before conclusions harden.\n\nThis operation opens 2.8 and depends on 2.7: the abstraction's relation and exclusions constrain which forms can carry it. It precedes verification and validation, since there is no point checking the construction of a form that cannot express the needed relationship.",
+    "key_distinctions": "•\tA representation selects and arranges features, whereas a model adds specified relationships that permit inference. Every model is a representation, but not every representation supports inference.\n\n•\tExpressive capacity is what relationships a form can state at all, such as order, dependency, magnitude, distribution, or meaning.\n\n•\tSuppression is what the form structurally cannot show, as distinct from what its author merely omitted. Suppression cannot be fixed by more data in the same form.\n\n•\tA prohibited inference is a conclusion the form must not be used for, stated in advance.\n\n•\tDisappearing experience is the standpoint for which the form has no place, often that of those who wait, absorb overflow, or do unrecorded coordination.",
+    "applicability_guidance": "Use it whenever a representation will carry a decision, when stakeholders argue past each other using different forms, or when a result feels precise but irrelevant. It adds little for purely archival records on which no inference rides, and it should not become an excuse to build several models when one well-matched form suffices, because comparison is for choosing, not for multiplying.",
+    "input_guidance": "The target inference stated as a decision someone will make, the abstraction from 2.7 with its exclusions, and candidate forms with their data demands are required. If the target inference cannot be stated, that is itself the finding: the representation is being built before its use is known, and form choice should wait or proceed explicitly as exploration.",
+    "procedure_guidance": "**1.**\tState the inference and the decision it informs: who will act, on what result, with what consequence for error.\n\n**2.**\tList candidate forms — sequence, network, queue or flow model, map, narrative, table of totals, simulation — without yet favoring the familiar one.\n\n**3.**\tFor each candidate, state what it can express, what it suppresses, and what data it demands. Suppression is the decisive column.\n\n**4.**\tMatch against the inference: which form's expressive capacity covers the relationship the decision depends on, including timing, distribution, or dependency if those are decisive?\n\n**5.**\tName whose experience disappears from the leading candidate, and judge whether that disappearance could reverse the decision or merely qualify it.\n\n**6.**\tChoose, and record the choice with its prohibited inferences: conclusions this representation must not be asked to support.\n\n**7.**\tIf no single form covers the inference, pair forms deliberately — for example a queue model for delay plus a narrative account of waiting — stating which inference each carries (8.7). Order matters: inference before form. Reversing it is the failure the operation exists to prevent.",
+    "tools_and_techniques": "Section 10 recommends the model selection matrix: candidate forms against expressive capacity, suppression, data demand, and fit to the inference. A worked miniature — running one real case through each candidate form — often reveals suppression faster than abstract comparison and can substitute where forms are few.",
+    "output_and_quality_guidance": "The output is a chosen representation with its intended use, its stated suppressions, its disappearing experience, and its prohibited inferences. It passes if a later user, tempted to ask the form a new question, can tell from the record whether that question is licensed. A complete negative result — no available form can express the decisive relationship — is valuable: it redirects effort to new data or a new form instead of laundering the gap through an ill-fitting model.",
+    "worked_example": "A benefits agency wants to reduce application delays and begins with monthly totals: applications received, processed, pending. The totals can express volume but suppress where cases wait and why. The decision, however, is where to add staff. A sequence representation of one application's path reveals a missed handoff between intake and verification, where files wait unowned. A network view shows verification depends on a single external records provider, so adding intake staff would only lengthen that queue. A queue model, given arrival and service assumptions, estimates delay under different staffing at the bottleneck.\n\nThe chosen pairing is sequence plus queue model; the totals are retained for budget reporting with a prohibited inference attached — they must not be used to locate the delay. Whose experience disappears? Applicants whose cases are atypical and loop between stages; the queue model's average wait does not describe them, so their path is tracked separately rather than averaged away.",
+    "failure_modes_and_corrections": "One failure chooses the form the data already fit, and another mistakes a form's precision for relevance. Listing suppressions generically, as in 'simplifies reality,' avoids naming the specific relationship that cannot be expressed. Narrative can be treated as decoration around a quantitative core, or a model as objective because it is numeric. The CTP misuse is completing a selection matrix after the form was already chosen, as retrospective justification.",
+    "limits_and_handoffs": "Form choice cannot guarantee the chosen form's relationships are true; that is validation's work (2.8.3), nor that its construction is correct (2.8.2). Objection: skilled analysts move fluidly between forms without this ceremony. Often true for exploration; the operation matters when a result will be acted on by others who inherit the form without the analyst's tacit knowledge of its limits. Hand off the chosen form and prohibited inferences with the representation itself, not in a separate memo nobody reads.",
+    "review_and_closure": "Which result will someone act on? What can this form not express, and could that reverse the decision? Whose experience has no place in it?",
+    "completion_check": "The review is complete when form, use, suppressions, and prohibited inferences are recorded together. Reopen the inquiry when the representation is asked a new question or the decision changes."
+  },
+  "procedure_steps": [
+    {
+      "number": 1,
+      "text": "State the inference and the decision it informs: who will act, on what result, with what consequence for error."
+    },
+    {
+      "number": 2,
+      "text": "List candidate forms — sequence, network, queue or flow model, map, narrative, table of totals, simulation — without yet favoring the familiar one."
+    },
+    {
+      "number": 3,
+      "text": "For each candidate, state what it can express, what it suppresses, and what data it demands. Suppression is the decisive column."
+    },
+    {
+      "number": 4,
+      "text": "Match against the inference: which form's expressive capacity covers the relationship the decision depends on, including timing, distribution, or dependency if those are decisive?"
+    },
+    {
+      "number": 5,
+      "text": "Name whose experience disappears from the leading candidate, and judge whether that disappearance could reverse the decision or merely qualify it."
+    },
+    {
+      "number": 6,
+      "text": "Choose, and record the choice with its prohibited inferences: conclusions this representation must not be asked to support."
+    },
+    {
+      "number": 7,
+      "text": "If no single form covers the inference, pair forms deliberately — for example a queue model for delay plus a narrative account of waiting — stating which inference each carries (8.7). Order matters: inference before form. Reversing it is the failure the operation exists to prevent."
+    }
+  ],
+  "semantic_metadata": {
+    "question_types": [
+      "representation",
+      "comparative or discriminating inquiry"
+    ],
+    "applicable_objects": [
+      "Target question and phenomenon",
+      "Candidate representations"
+    ],
+    "required_inputs": [
+      "question and target",
+      "candidate representation forms",
+      "required inferences and available data"
+    ],
+    "optional_inputs": null,
+    "preconditions": [
+      "Use it whenever a representation will carry a decision, when stakeholders argue past each other using different forms, or when a result feels precise but irrelevant. It adds little for purely archival records on which no inference rides, and it should not become an excuse to build several models when one well-matched form suffices, because comparison is for choosing, not for multiplying."
+    ],
+    "expected_outputs": [
+      "Form suited to question and loss limits"
+    ],
+    "output_quality_criteria": [
+      "The output is a chosen representation with its intended use, its stated suppressions, its disappearing experience, and its prohibited inferences. It passes if a later user, tempted to ask the form a new question, can tell from the record whether that question is licensed. A complete negative result — no available form can express the decisive relationship — is valuable: it redirects effort to new data or a new form instead of laundering the gap through an ill-fitting model."
+    ],
+    "applicability_conditions": [
+      "Use it whenever a representation will carry a decision, when stakeholders argue past each other using different forms, or when a result feels precise but irrelevant. It adds little for purely archival records on which no inference rides, and it should not become an excuse to build several models when one well-matched form suffices, because comparison is for choosing, not for multiplying."
+    ],
+    "exclusion_conditions": [
+      "Form choice cannot guarantee the chosen form's relationships are true; that is validation's work (2.8.3), nor that its construction is correct (2.8.2). Objection: skilled analysts move fluidly between forms without this ceremony. Often true for exploration; the operation matters when a result will be acted on by others who inherit the form without the analyst's tacit knowledge of its limits. Hand off the chosen form and prohibited inferences with the representation itself, not in a separate memo nobody reads."
+    ],
+    "dependencies": null,
+    "complementary_operations": [],
+    "alternative_operations": null,
+    "handoff_conditions": [
+      "Form choice cannot guarantee the chosen form's relationships are true; that is validation's work (2.8.3), nor that its construction is correct (2.8.2). Objection: skilled analysts move fluidly between forms without this ceremony. Often true for exploration; the operation matters when a result will be acted on by others who inherit the form without the analyst's tacit knowledge of its limits. Hand off the chosen form and prohibited inferences with the representation itself, not in a separate memo nobody reads."
+    ],
+    "epistemic_limitations": [
+      "Form choice cannot guarantee the chosen form's relationships are true; that is validation's work (2.8.3), nor that its construction is correct (2.8.2). Objection: skilled analysts move fluidly between forms without this ceremony. Often true for exploration; the operation matters when a result will be acted on by others who inherit the form without the analyst's tacit knowledge of its limits. Hand off the chosen form and prohibited inferences with the representation itself, not in a separate memo nobody reads."
+    ],
+    "completion_criteria": [
+      "The review is complete when form, use, suppressions, and prohibited inferences are recorded together. Reopen the inquiry when the representation is asked a new question or the decision changes."
+    ],
+    "reopening_conditions": null
+  },
+  "scholarly_provenance": [
+    {
+      "source_id": "models",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Choose the form: Target question and phenomenon; Candidate representations; Form suited to question and loss limits. Component-level rationale: Representation, construction verification and inference validation have different tests; model adequacy is purpose-specific. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    }
+  ],
+  "contract_review": {
+    "input_classification": "provisional information slots; missing evidence must remain explicit",
+    "criteria_form": "natural-language guidance; not machine predicates",
+    "execution_status": "not an executable operation"
+  }
+}

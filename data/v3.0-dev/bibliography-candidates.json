@@ -1,0 +1,530 @@
+[
+  {
+    "id": "pluralism",
+    "title": "Scientific Pluralism (Stanford Encyclopedia of Philosophy)",
+    "url": "https://plato.stanford.edu/entries/scientific-pluralism/",
+    "verification": "Relevant primary page or accessible section inspected; not a complete literature comparison",
+    "type": "scholarly reference entry",
+    "locator": "§3.1 Diversity of Scientific Inquiries",
+    "relevance": "Methodological diversity is a substantive issue of scientific inquiry, including its aims and practices.",
+    "limits": "Pluralism does not imply all methods are equally valid or compatible."
+  },
+  {
+    "id": "feminist",
+    "title": "Feminist Epistemology and Philosophy of Science",
+    "url": "https://plato.stanford.edu/entries/feminism-epistemology/index.html",
+    "verification": "Relevant primary page or accessible section inspected; not a complete literature comparison",
+    "type": "scholarly reference entry",
+    "locator": "§1 Situated Knowers",
+    "relevance": "Knowing is situated; access and standpoint affect what can be observed and understood.",
+    "limits": "CTP generalizes the examination of positional access without assuming a particular normative or epistemological school."
+  },
+  {
+    "id": "pragmatism",
+    "title": "Pragmatism",
+    "url": "https://plato.stanford.edu/entries/pragmatism/?trk=public_post_comment-text",
+    "verification": "Relevant primary page or accessible section inspected; not a complete literature comparison",
+    "type": "scholarly reference entry",
+    "locator": "§3 Pragmatist accounts of inquiry; discussion of fallible progress",
+    "relevance": "Pragmatist inquiry emphasizes self-correction under fallible conditions.",
+    "limits": "CTP does not assume a single pragmatist theory of truth, and its closure criteria are contextual."
+  },
+  {
+    "id": "fallibilism",
+    "title": "Epistemology",
+    "url": "https://plato.stanford.edu/entries/epistemology/",
+    "verification": "Relevant primary page or accessible section inspected; not a complete literature comparison",
+    "type": "scholarly reference entry",
+    "locator": "§1 The Varieties of Cognitive Success",
+    "relevance": "Epistemic success and truth or knowledge can be distinguished; justified inquiry may still be mistaken.",
+    "limits": "This entry surveys competing epistemological positions rather than endorsing a single confidence scale."
+  },
+  {
+    "id": "realism",
+    "title": "Scientific Realism",
+    "url": "https://plato.stanford.edu/entries/scientific-realism/",
+    "verification": "Relevant primary page or accessible section inspected; not a complete literature comparison",
+    "type": "scholarly reference entry",
+    "locator": "§1.2 The Three Dimensions of Realist Commitment",
+    "relevance": "Scientific realism distinguishes metaphysical, semantic and epistemic commitments, supporting an inquiry distinction between what exists and claims about it.",
+    "limits": "Scientific realism is disputed; it does not supply a general operational test of organizational identity."
+  },
+  {
+    "id": "systems",
+    "title": "Systems Thinking Concepts - SEBoK",
+    "url": "https://sebokwiki.org/wiki/Systems_Thinking_Concepts",
+    "verification": "Relevant primary page or accessible section inspected; not a complete literature comparison",
+    "type": "disciplinary body of knowledge",
+    "locator": "Systems of interest, boundaries, and context; Purpose, function, and value; Feedback and behavior over time",
+    "relevance": "Provides a plural system vocabulary for boundaries, purposes, relationships, time and emergence.",
+    "limits": "Systems concepts alone do not establish causal claims or a preferred system boundary."
+  },
+  {
+    "id": "power",
+    "title": "Domination",
+    "url": "https://plato.stanford.edu/entries/domination/",
+    "verification": "Relevant primary page or accessible section inspected; not a complete literature comparison",
+    "type": "scholarly reference entry",
+    "locator": "§1 Domination: The Basic Idea",
+    "relevance": "Examines power and vulnerability where agents depend on the uncontrolled authority of others.",
+    "limits": "Domination is a contested normative concept; dependence does not by itself establish domination."
+  },
+  {
+    "id": "causal",
+    "title": "Counterfactuals",
+    "url": "https://plato.stanford.edu/entries/counterfactuals/",
+    "verification": "Search result bibliographic identity and relevant excerpt inspected; full-text and exact locator review pending",
+    "type": "scholarly reference entry"
+  },
+  {
+    "id": "feedback",
+    "title": "System Dynamics Model for Firm (conference paper)",
+    "url": "https://proceedings.systemdynamics.org/2015/proceed/papers/P1107.pdf#page=4",
+    "verification": "Indexed and accessible paper passages inspected; bibliographic metadata still requires review",
+    "type": "disciplinary body of knowledge",
+    "locator": "Discussion of causal-loop diagrams and stocks and flows",
+    "relevance": "Qualitative feedback representation and quantitative simulation distinguish relations, accumulations and temporal dynamics.",
+    "limits": "The cited paper is an illustrative application, not the canonical primary source of system dynamics."
+  },
+  {
+    "id": "arch",
+    "title": "System Architecture Design Definition - SEBoK",
+    "url": "https://sebokwiki.org/wiki/System_Architecture_Design_Definition?trk=article-ssr-frontend-pulse_little-text-block",
+    "verification": "Relevant primary page or accessible section inspected; not a complete literature comparison",
+    "type": "disciplinary body of knowledge",
+    "locator": "System Architecture Design Overview",
+    "relevance": "Architecture connects system structure and behavior to requirements and distinct architectural views.",
+    "limits": "Architecture is not a complete theory of actual social institutions or explanation."
+  },
+  {
+    "id": "stakeholders",
+    "title": "Stakeholder Needs Definition - SEBoK",
+    "url": "https://sebokwiki.org/wiki/Stakeholder_Needs_and_Requirements",
+    "verification": "Relevant primary page or accessible section inspected; not a complete literature comparison",
+    "type": "disciplinary body of knowledge",
+    "locator": "Purpose and Definition",
+    "relevance": "Stakeholder needs identify capabilities required for the mission and are iterated with problem definition.",
+    "limits": "Stakeholder needs work does not by itself establish who is normatively entitled to decide."
+  },
+  {
+    "id": "counterfactual",
+    "title": "Counterfactual Theories of Causation",
+    "url": "https://plato.stanford.edu/entries/causation-counterfactual/",
+    "verification": "Relevant primary page or accessible section inspected; not a complete literature comparison",
+    "type": "scholarly reference entry",
+    "locator": "§1.1 Counterfactuals and Causal Dependence",
+    "relevance": "Counterfactual dependence compares outcomes under altered conditions.",
+    "limits": "Philosophical counterfactual theories do not alone identify credible empirical comparators."
+  },
+  {
+    "id": "ethics",
+    "title": "Normativity in Metaethics",
+    "url": "https://plato.stanford.edu/entries/normativity-metaethics/",
+    "verification": "Relevant primary page or accessible section inspected; not a complete literature comparison",
+    "type": "scholarly reference entry",
+    "locator": "§1 The Target Explanandum",
+    "relevance": "Action-guiding claims raise distinct questions of reasons and normative force.",
+    "limits": "This source discusses metaethical positions, not a universal procedure for settling political or moral disagreements."
+  },
+  {
+    "id": "risk",
+    "title": "Risk Management - SEBoK",
+    "url": "https://sebokwiki.org/wiki/Risk_Management",
+    "verification": "Relevant primary page or accessible section inspected; not a complete literature comparison",
+    "type": "disciplinary body of knowledge",
+    "locator": "Risk Management Process Overview",
+    "relevance": "Risk is assessed relative to objectives and uncertainty; forward-looking management integrates responsibilities and response.",
+    "limits": "Engineering project risks do not exhaust social harms or normative obligations."
+  },
+  {
+    "id": "design",
+    "title": "The Double Diamond - Design Council",
+    "url": "https://www.designcouncil.org.uk/resources/the-double-diamond/?trk=article-ssr-frontend-pulse_little-text-block",
+    "verification": "Relevant primary page or accessible section inspected; not a complete literature comparison",
+    "type": "reference or research document",
+    "locator": "How to use the Double Diamond",
+    "relevance": "Discovery investigates the problem, definition reframes it, and development considers alternatives before delivery.",
+    "limits": "CTP uses contextual and recursive selection, not necessarily a diamond-shaped design sequence."
+  },
+  {
+    "id": "models",
+    "title": "Scientific Representation",
+    "url": "https://plato.stanford.edu/entries/scientific-representation/",
+    "verification": "Relevant primary page or accessible section inspected; not a complete literature comparison",
+    "type": "scholarly reference entry",
+    "locator": "§1 Problems Concerning Scientific Representation",
+    "relevance": "Models represent targets and support inferences about them through different representational relationships.",
+    "limits": "Correct representation and empirically warranted interpretation remain distinct questions."
+  },
+  {
+    "id": "decision",
+    "title": "Normative Theories of Rational Choice: Expected Utility (Stanford Encyclopedia of Philosophy)",
+    "url": "https://plato.stanford.edu/entries/rationality-normative-utility/",
+    "verification": "Relevant primary page or accessible section inspected; not a complete literature comparison",
+    "type": "scholarly reference entry",
+    "locator": "§1 Defining Expected Utility",
+    "relevance": "Expected utility formalizes choices under specified probabilities and valuations.",
+    "limits": "CTP treats this as an optional decision model, not as a mandatory common objective or justification for fabricated probabilities."
+  },
+  {
+    "id": "socialchoice",
+    "title": "Social Choice Theory",
+    "url": "https://plato.stanford.edu/entries/social-choice/",
+    "verification": "Relevant primary page or accessible section inspected; not a complete literature comparison",
+    "type": "scholarly reference entry",
+    "locator": "Introduction; preference aggregation",
+    "relevance": "Social choice theory studies how individual preferences are combined into collective choices.",
+    "limits": "Formal collective outcomes do not automatically settle representation, standing, rights or legitimate authority."
+  },
+  {
+    "id": "critical",
+    "title": "Critical Theory (Frankfurt School) (Stanford Encyclopedia of Philosophy)",
+    "url": "https://plato.stanford.edu/entries/critical-theory/",
+    "verification": "Relevant primary page or accessible section inspected; not a complete literature comparison",
+    "type": "scholarly reference entry",
+    "locator": "Discussion of reification",
+    "relevance": "Traditions of critical theory investigate distorted and restrictive social relations and normative critique.",
+    "limits": "CTP remains applicable independently of the Frankfurt School and its substantive normative commitments."
+  },
+  {
+    "id": "evaluation",
+    "title": "U.S. GAO, Technology Readiness Assessment Guide, GAO-20-48G (2020)",
+    "url": "https://www.gao.gov/products/gao-20-48g",
+    "verification": "Official institutional overview and indexed report excerpt verified; full report not accessed",
+    "type": "reference or research document",
+    "locator": "Official GAO-20-48G report overview",
+    "relevance": "Technology readiness assessments assess maturity and evidence in view of integration risks.",
+    "limits": "Official overview and report excerpt consulted; maturity does not demonstrate lifecycle feasibility or economic viability."
+  },
+  {
+    "id": "experimental",
+    "title": "5.1.1. What is experimental design?",
+    "url": "https://itl.nist.gov/div898/handbook/pri/section1/pri11.htm",
+    "verification": "Relevant primary page or accessible section inspected; not a complete literature comparison",
+    "type": "reference or research document",
+    "locator": "§5.1.1 What is experimental design?",
+    "relevance": "Deliberate variation of factors and observation of responses can efficiently support learning.",
+    "limits": "Statistical experimentation requires design assumptions and may be infeasible or ethically inappropriate in context."
+  },
+  {
+    "id": "analogical",
+    "title": "Argument and Argumentation",
+    "url": "https://plato.stanford.edu/entries/argument/",
+    "verification": "Search result bibliographic identity and relevant excerpt inspected; full-text and exact locator review pending",
+    "type": "scholarly reference entry"
+  },
+  {
+    "id": "hermeneutics",
+    "title": "Hermeneutics",
+    "url": "https://plato.stanford.edu/entries/hermeneutics/",
+    "verification": "Relevant primary page or accessible section inspected; not a complete literature comparison",
+    "type": "scholarly reference entry",
+    "locator": "§1.3 The Hermeneutical Circle",
+    "relevance": "Interpretation depends on the revisable relationship of parts and wholes.",
+    "limits": "The broader hermeneutic philosophical claims need not be adopted to use interpretive comparison."
+  },
+  {
+    "id": "aesthetic",
+    "title": "Aesthetic Experience",
+    "url": "https://plato.stanford.edu/entries/aesthetic-experience/",
+    "verification": "Relevant primary page or accessible section inspected; not a complete literature comparison",
+    "type": "scholarly reference entry",
+    "locator": "§1.1 Form and Function",
+    "relevance": "Debates about aesthetic experience distinguish features of form, function and perceiver response.",
+    "limits": "Aesthetic judgments are not exhausted by a functional evaluation or a single descriptive method."
+  },
+  {
+    "id": "complex",
+    "title": "Mechanisms in Science",
+    "url": "https://plato.stanford.edu/archives/spr2026/entries/science-mechanisms/",
+    "verification": "Relevant primary page or accessible section inspected; not a complete literature comparison",
+    "type": "scholarly reference entry",
+    "locator": "Introduction; search for mechanisms and mechanistic explanation",
+    "relevance": "Mechanistic explanation asks how organized entities and activities produce phenomena and cross scales.",
+    "limits": "Mechanism accounts differ; a plausible mechanism alone cannot prove causation."
+  },
+  {
+    "id": "argument",
+    "title": "Informal Logic",
+    "url": "https://plato.stanford.edu/entries/logic-informal/",
+    "verification": "Relevant primary page or accessible section inspected; not a complete literature comparison",
+    "type": "scholarly reference entry",
+    "locator": "Discussion of premise acceptability and validity",
+    "relevance": "Informal argument evaluation separates assessment of premises, inferential strength and fallacies.",
+    "limits": "Argument schemes cannot replace evaluation of the material production and selection of evidence."
+  },
+  {
+    "id": "assessment",
+    "title": "SEBoK, System Verification",
+    "url": "https://sebokwiki.org/wiki/System_Verification",
+    "verification": "Relevant primary page or accessible section inspected; not a complete literature comparison",
+    "type": "disciplinary body of knowledge",
+    "locator": "Definition and Purpose",
+    "relevance": "Verification evaluates compliance against specified requirements.",
+    "limits": "Conformance is distinct from fitness for purpose and does not prove usefulness or epistemic validity."
+  },
+  {
+    "id": "org",
+    "title": "Project Planning - SEBoK",
+    "url": "https://sebokwiki.org/wiki/Planning",
+    "verification": "Relevant primary page or accessible section inspected; not a complete literature comparison",
+    "type": "disciplinary body of knowledge",
+    "locator": "SE Planning Process Overview",
+    "relevance": "Planning aligns technical work, objectives, risk, timing, constraints and commitments.",
+    "limits": "Planning establishes prospective dependencies, not the empirical feasibility of every transition."
+  },
+  {
+    "id": "policy",
+    "title": "The Green Book (2026) - GOV.UK",
+    "url": "https://www.gov.uk/government/publications/the-green-book--2/the-green-book-2026",
+    "verification": "Relevant primary page or accessible section inspected; not a complete literature comparison",
+    "type": "reference or research document",
+    "locator": "Shortlist appraisal",
+    "relevance": "Comparison of feasible options includes social costs, benefits and risks, with different methods for monetizable and nonmonetizable effects.",
+    "limits": "UK public appraisal guidance has jurisdictional assumptions; CTP does not mandate monetary valuation or a social objective."
+  },
+  {
+    "id": "designreq",
+    "title": "System Requirements Definition - SEBoK",
+    "url": "https://sebokwiki.org/wiki/System_Requirements_Definition",
+    "verification": "Relevant primary page or accessible section inspected; not a complete literature comparison",
+    "type": "disciplinary body of knowledge",
+    "locator": "Process for Generating System Requirements",
+    "relevance": "Engineering requirements express what a system must fulfill to satisfy identified needs, with well-formed statements or representations.",
+    "limits": "Conformance to requirements does not independently justify requirements or establish wider social consequences."
+  },
+  {
+    "id": "opportunity",
+    "title": "OpenStax, Principles of Microeconomics 3e, §2.1, The Concept of Opportunity Cost",
+    "url": "https://openstax.org/books/principles-microeconomics-3e/pages/2-1-how-individuals-make-choices-based-on-their-budget-constraint",
+    "verification": "Relevant primary page or accessible section inspected; not a complete literature comparison",
+    "type": "reference or research document",
+    "locator": "§2.1 The Concept of Opportunity Cost",
+    "relevance": "Scarcity makes alternative uses of resources and time relevant to assessing choices.",
+    "limits": "Not every displaced alternative has a reliable monetary valuation."
+  },
+  {
+    "id": "analogy",
+    "title": "Cognitive Science",
+    "url": "https://plato.stanford.edu/entries/cognitive-science/",
+    "verification": "Relevant primary page or accessible section inspected; not a complete literature comparison",
+    "type": "scholarly reference entry",
+    "locator": "§4.4 Analogies",
+    "relevance": "Cognitive science examines retrieval and mapping of analogies across situations under structural and purpose constraints.",
+    "limits": "Relevant similarity requires empirical or conceptual justification; analogy cannot prove target effects."
+  },
+  {
+    "id": "abstraction",
+    "title": "Mathematical Explanation",
+    "url": "https://plato.stanford.edu/entries/mathematics-explanation/",
+    "verification": "Relevant primary page or accessible section inspected; not a complete literature comparison",
+    "type": "scholarly reference entry",
+    "locator": "§1.3 Mathematical models and idealization",
+    "relevance": "Idealized models may contribute to explanation despite omitted or simplified aspects.",
+    "limits": "Mathematical idealization is not the only form of abstraction; restoration tests need context-specific justification."
+  },
+  {
+    "id": "validation",
+    "title": "System Validation - SEBoK",
+    "url": "https://sebokwiki.org/wiki/System_Validation",
+    "verification": "Relevant primary page or accessible section inspected; not a complete literature comparison",
+    "type": "disciplinary body of knowledge",
+    "locator": "Definition and Purpose; Why Validate?",
+    "relevance": "Validation uses objective evidence about intended use and context.",
+    "limits": "A validated engineered product does not automatically validate an intellectual operation, and unit-level fit cannot establish overall system validity."
+  },
+  {
+    "id": "game",
+    "title": "Social Norms (Stanford Encyclopedia of Philosophy)",
+    "url": "https://plato.stanford.edu/entries/social-norms/",
+    "verification": "Relevant primary page or accessible section inspected; not a complete literature comparison",
+    "type": "scholarly reference entry",
+    "locator": "§5 Game-Theoretic Accounts",
+    "relevance": "Strategic interactions depend on other agents' actions and expectations.",
+    "limits": "Equilibrium models are simplifications; not all institutional behavior is strategic utility maximization."
+  },
+  {
+    "id": "metacog",
+    "title": "metacognition – APA Dictionary of Psychology",
+    "url": "https://dictionary.apa.org/metacognition",
+    "verification": "Relevant primary page or accessible section inspected; not a complete literature comparison",
+    "type": "reference or research document",
+    "locator": "APA Dictionary entry, updated April 19, 2018",
+    "relevance": "Metacognition concerns awareness and possible control of one's own cognitive processes.",
+    "limits": "This definition does not validate a particular calibration technique."
+  },
+  {
+    "id": "identity",
+    "title": "Identity",
+    "url": "https://plato.stanford.edu/archives/win2026/entries/identity/",
+    "verification": "Relevant primary page or accessible section inspected; not a complete literature comparison",
+    "type": "scholarly reference entry",
+    "locator": "§5 Identity Over Time",
+    "relevance": "Examines persistence and the criteria by which entities can be identified across changes.",
+    "limits": "The competing metaphysical accounts do not mandate a particular practical identity criterion."
+  },
+  {
+    "id": "causation",
+    "title": "Causation and Manipulability",
+    "url": "https://plato.stanford.edu/entries/causation-mani/",
+    "verification": "Relevant primary page or accessible section inspected; not a complete literature comparison",
+    "type": "scholarly reference entry",
+    "locator": "Discussion of interventions",
+    "relevance": "Manipulability accounts examine changes to putative causes and possible alternative paths.",
+    "limits": "Observational causal inference and counterfactual reasoning require assumptions; controlled intervention is not always possible."
+  },
+  {
+    "id": "robust",
+    "title": "RAND, Do Differing Analyses Change the Decision? Using a Game to Assess Whether Differing Analytic Approaches Improve Decisionmaking",
+    "url": "https://www.rand.org/content/dam/rand/pubs/research_reports/RR2700/RR2735/RAND_RR2735.pdf#page=16",
+    "verification": "Relevant primary page or accessible section inspected; not a complete literature comparison",
+    "type": "reference or research document",
+    "locator": "Decisionmaking Under Deep Uncertainty (report section)",
+    "relevance": "Deep uncertainty can make probabilities and causal relationships difficult to specify; alternative scenarios can support decision inquiry.",
+    "limits": "Research compares approaches in a bounded setting; it cannot establish the general superiority of a method."
+  },
+  {
+    "id": "creativity",
+    "title": "Creativity",
+    "url": "https://plato.stanford.edu/archives/win2025/entries/creativity/",
+    "verification": "Relevant primary page or accessible section inspected; not a complete literature comparison",
+    "type": "scholarly reference entry",
+    "locator": "§2 What is Creativity?",
+    "relevance": "Debates in creativity research examine novelty and value as distinct criteria.",
+    "limits": "Novelty alone does not establish applicability, feasibility or benefit."
+  },
+  {
+    "id": "phenom",
+    "title": "Phenomenology",
+    "url": "https://plato.stanford.edu/entries/phenomenology/",
+    "verification": "Relevant primary page or accessible section inspected; not a complete literature comparison",
+    "type": "scholarly reference entry",
+    "locator": "§2 The Discipline of Phenomenology",
+    "relevance": "Phenomenology studies the structures of lived experience as experienced from a first-person position.",
+    "limits": "First-person descriptions cannot establish prevalence or all causal claims."
+  },
+  {
+    "id": "concept",
+    "title": "Concepts",
+    "url": "https://plato.stanford.edu/entries/concepts/",
+    "verification": "Relevant primary page or accessible section inspected; not a complete literature comparison",
+    "type": "scholarly reference entry",
+    "locator": "Discussion of classical concept theory and counterexamples",
+    "relevance": "Categorization and conceptual analysis can use definitions and counterexamples; alternative theories remain disputed.",
+    "limits": "Not every analytical concept has a single sufficient and necessary definition."
+  },
+  {
+    "id": "choice",
+    "title": "Decision Theory",
+    "url": "https://plato.stanford.edu/entries/decision-theory/",
+    "verification": "Relevant primary page or accessible section inspected; not a complete literature comparison",
+    "type": "scholarly reference entry",
+    "locator": "Introduction; §1 What are preferences over prospects?",
+    "relevance": "Normative decision theory examines coherence of beliefs, values and preferences across choices.",
+    "limits": "Normative choice theory does not establish how preferences actually form or confer authorization to impose an outcome."
+  },
+  {
+    "id": "experiment",
+    "title": "Magenta Book: Central Government guidance on evaluation (HTML) - GOV.UK",
+    "url": "https://www.gov.uk/government/publications/the-magenta-book/magenta-book-central-government-guidance-on-evaluation-html",
+    "verification": "Relevant primary page or accessible section inspected; not a complete literature comparison",
+    "type": "reference or research document",
+    "locator": "Theory-based approach to impact evaluation",
+    "relevance": "Evaluation examines mechanisms linking intervention and outcomes, including alternative explanations and context.",
+    "limits": "A specific evaluation method is inappropriate where its empirical or institutional assumptions cannot be met."
+  },
+  {
+    "id": "logic",
+    "title": "Fallacies",
+    "url": "https://plato.stanford.edu/entries/fallacies/?hl=en",
+    "verification": "Search result bibliographic identity and relevant excerpt inspected; full-text and exact locator review pending",
+    "type": "scholarly reference entry"
+  },
+  {
+    "id": "modal",
+    "title": "Medieval Theories of Modality",
+    "url": "https://plato.stanford.edu/entries/modality-medieval/",
+    "verification": "Relevant primary page or accessible section inspected; not a complete literature comparison",
+    "type": "scholarly reference entry",
+    "locator": "§1 Aspects of Ancient Modal Paradigms",
+    "relevance": "Historical modal theories differentiate necessity, possibility and types of constraint.",
+    "limits": "Logical modality is not equivalent to technical readiness, institutional feasibility or viability."
+  },
+  {
+    "id": "capability",
+    "title": "The Capability Approach",
+    "url": "https://plato.stanford.edu/archives/sum2026/entries/capability-approach/",
+    "verification": "Relevant primary page or accessible section inspected; not a complete literature comparison",
+    "type": "scholarly reference entry",
+    "locator": "Discussion of conversion factors",
+    "relevance": "Resources and actual functionings are mediated by personal, social and environmental conditions.",
+    "limits": "The capability approach has a broader evaluative and normative program; CTP borrows no mandatory account of desirable ends."
+  },
+  {
+    "id": "path",
+    "title": "Increasing Returns, Path Dependence, and the Study of Politics",
+    "url": "https://www.cambridge.org/core/journals/american-political-science-review/article/abs/increasing-returns-path-dependence-and-the-study-ofpolitics/AC2137B913363E33D97FC5CEC17CC75D",
+    "verification": "Publisher abstract and metadata verified; full-text unavailable",
+    "type": "reference or research document",
+    "locator": "Abstract (publisher page)",
+    "relevance": "Increasing returns can make historical timing, sequence and persistence consequential.",
+    "limits": "Only publisher abstract and metadata consulted; not a full-text review of the original argument."
+  },
+  {
+    "id": "definition",
+    "title": "Definitions",
+    "url": "https://plato.stanford.edu/entries/definitions/",
+    "verification": "Relevant primary page or accessible section inspected; not a complete literature comparison",
+    "type": "scholarly reference entry",
+    "locator": "§1 Some varieties of definition",
+    "relevance": "Differentiates varieties of definitions, including nominal and stipulative definitions.",
+    "limits": "CTP examines operational consequences of definitions, not simply their classification."
+  },
+  {
+    "id": "collective",
+    "title": "Social Epistemology",
+    "url": "https://plato.stanford.edu/entries/epistemology-social/",
+    "verification": "Relevant primary page or accessible section inspected; not a complete literature comparison",
+    "type": "scholarly reference entry",
+    "locator": "§3.1 Testimony",
+    "relevance": "Social epistemology examines reliance on other knowers, testimonial warrant and disagreement.",
+    "limits": "Independence, accountability and inclusion require inquiry-specific institutional arrangements."
+  },
+  {
+    "id": "sensitivity",
+    "title": "SAMO, About Sensitivity Analysis of Model Output",
+    "url": "https://sensitivityanalysis.org/about/",
+    "verification": "Relevant public association page directly checked; prior report link unavailable",
+    "type": "reference or research document",
+    "locator": "About SAMO",
+    "relevance": "Investigates how model input changes and uncertainties influence model outputs.",
+    "limits": "Comparative focus is supported by the published overview; practical design protocols and structural sensitivity need further sources."
+  },
+  {
+    "id": "tacit",
+    "title": "Knowledge How",
+    "url": "https://plato.stanford.edu/entries/knowledge-how/",
+    "verification": "Relevant primary page or accessible section inspected; not a complete literature comparison",
+    "type": "scholarly reference entry",
+    "locator": "§9.2 Intellectualism and Anti-Intellectualism About Skill",
+    "relevance": "Discusses competing accounts of how knowledge-how relates to skills and training.",
+    "limits": "Not every tacit skill can be fully articulated or represented by a written operation."
+  },
+  {
+    "id": "institution",
+    "title": "Social Institutions",
+    "url": "https://plato.stanford.edu/entries/social-institutions/",
+    "verification": "Relevant primary page or accessible section inspected; not a complete literature comparison",
+    "type": "scholarly reference entry",
+    "locator": "§1 Social Institutions: An Overview",
+    "relevance": "Institutions differ from simpler rules, norms and roles and admit competing explanations.",
+    "limits": "Formal rule descriptions alone do not establish actual behavior or authority."
+  },
+  {
+    "id": "learning",
+    "title": "5.1.1. What is experimental design?",
+    "url": "https://itl.nist.gov/div898/handbook/pri/section1/pri11.htm",
+    "verification": "Search result bibliographic identity and relevant excerpt inspected; full-text and exact locator review pending",
+    "type": "reference or research document"
+  }
+]

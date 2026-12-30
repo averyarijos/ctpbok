@@ -8,6 +8,10 @@ folder: introduction-to-the-critical-technical-pluralism-body-of-knowledge-ctpbo
 
 ## 17. Concluding statement
 
+![Consider Plurality of intellectual methods in relation to Need for rigorous integration; outcome: Open and disciplined inquiry.](images/v3-dev/method-17-concluding-statement.png)
+
+*Analytical aid: Consider Plurality of intellectual methods in relation to Need for rigorous integration; outcome: Open and disciplined inquiry.*
+
 The Critical Technical Pluralism Body of Knowledge represents an effort to make the conduct of thinking itself a systematic object of knowledge, development, application, and critical evaluation.
 
 It proceeds from the recognition that reality is complex, that knowledge is fallible, and that intellectual methods are heterogeneous. Existing conditions, moreover, do not exhaust the possibilities of material and social realization.

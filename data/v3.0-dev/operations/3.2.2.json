@@ -1,0 +1,127 @@
+{
+  "id": "3.2.2",
+  "name": "Test necessity by removal",
+  "domain_id": "3.0",
+  "component_id": "3.2",
+  "source": {
+    "edition": "2.0",
+    "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+    "path": "pages/3-0-analysis-of-actuality/3-2-functional-thinking.md",
+    "blob_sha": "e60779721299eb56db664ba7d52040d6f23a19c5",
+    "line_start": 97,
+    "line_end": 160,
+    "route": "3-2-functional-thinking.html#3-2-2-test-necessity-by-removal"
+  },
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "status": "draft normalized natural-language contract; formal semantics and author review pending",
+  "source_fields": {
+    "in_practice": "Imagine the activity suspended while the relevant requirement remains. What fails, after what delay, and for whom? Look for informal substitutes before concluding that an apparently dispensable activity served no function.",
+    "definition": "Test necessity by removal is the counterfactual operation that suspends an activity in imagination, or in a bounded reversible trial, while holding the independently stated requirement it serves fixed, and traces what fails, after what delay, and for whom, including the informal substitutes that might absorb the function. Its output is a verdict for each contribution: the function is unnecessary, the function is necessary but its present form is contingent, or the function is necessary in this form, for stated reasons, for now.",
+    "purpose": "Necessity is the most abused word in institutional argument: an activity is called necessary because it exists, its purpose matters, or removal feels risky — none showing this form is required. The removal test makes necessity traceable: suspend the activity while holding the requirement fixed, then follow consequences in time — what fails immediately, degrades slowly, is quietly absorbed by substitutes, or was never needed. It exposes dispensable activities and reveals load-bearing, often informal contributions before reform removes them by accident.\n\nWithin 3.2, this operation tests each contribution from 3.2.1 separately. Functions that prove necessary but contingent feed into 5.4, while unnecessary ones release resources with no substitute to design.",
+    "key_distinctions": "**•**\tNecessity of function: some provision must satisfy a requirement — errors caught, people housed, records kept — for specified parties under specified conditions.\n\n**•**\tNecessity of form: this activity or institution is the required way to satisfy it. The usual finding is that the first holds and the second does not.\n\n**•**\tRequirement: the condition remaining when the activity is suspended, stated independently of the activity or the test is circular.\n\n**•**\tInformal substitute: an unmandated practice — workaround, shadow record — already performing part of the function, masking the formal activity's redundancy or failure.\n\n**•**\tFailure delay: the interval between suspension and visible failure; long delays hide functions, because damage arrives after reform is declared successful.",
+    "applicability_guidance": "Use it before abolishing, automating, or outsourcing an activity, when a function must be rehoused, or when \"always done this way\" is the argument. Quick use is a thought experiment on one contribution; irreversible use warrants bounded, reversible suspension with monitoring (7.5), since imagination underestimates substitutes and delayed failures. Never rely on imagination alone where failure is dangerous — safety checks, legal safeguards; there it designs a monitored trial.",
+    "input_guidance": "(1) Contributions from 3.2.1, with beneficiary and evidence status. (2) The requirement each satisfies, stated without reference to the present activity. (3) Informal substitutes: who gets called when the formal route fails, what shadow records exist. (4) Horizons over which failure appears — daily operations, monthly reconciliation, annual audit. If substitutes and horizons are unknown, the test yields hypotheses, not a dispensability verdict.",
+    "procedure_guidance": "**1.**\tSelect one contribution and state its requirement independently: not \"the weekly report,\" but \"managers learn of shortages before shelves empty.\"\n\n**2.**\tSuspend the activity in imagination while the requirement remains, holding other arrangements — including informal ones — constant.\n\n**3.**\tTrace immediate effects: what stops, queues, or goes unnoticed in the first cycle, and for whom.\n\n**4.**\tTrace delayed effects across longer horizons: accumulated errors, lost records, eroded skills or trust, failures surfacing only at audit, renewal, or crisis.\n\n**5.**\tInventory informal substitutes that would absorb the function, priced honestly — whose unpaid time, contacts, or exposure. A function absorbed by invisible labor is transferred, not eliminated.\n\n**6.**\tDistinguish three verdicts per contribution: function unnecessary; function necessary but form contingent, with candidate substitutes; function necessary in this form, for stated reasons, for now.\n\n**7.**\tRecord what would be monitored, and for how long, under any real suspension, including the signal triggering reinstatement. Requirement must precede suspension and substitutes must precede verdict; trace effects with those who would experience failure, not only those managing the activity.",
+    "tools_and_techniques": "Section 10 recommends the removal thought experiment: withdraw the activity in imagination, preserving substitutes, checking what fails immediately and later. Walk it through concrete cases and calendar points, asking burden bearers what they would do. A reversible pilot suspension is stronger where failure is recoverable and monitoring real. The distortion is tidiness both ways — abolitionists imagine nothing fails, defenders everything; dated, party-specific failure claims discipline both.",
+    "output_and_quality_guidance": "The output is a verdict for each contribution — unnecessary, necessary but substitutable, or necessary in this form for now — together with the failure trace, a priced inventory of substitutes, and monitoring signals. It passes when each verdict names who is affected and after what delay. A negative result is strong only if delayed effects and substitutes were genuinely searched for.",
+    "worked_example": "A clinic considers replacing reminder calls with automated texts. Calls also let patients reschedule in the same conversation, surface transport or childcare obstacles, and reach patients whose phones receive texts unreliably.\n\nRemoval tracing, holding the requirement — attend or release slots in time — constant: texting preserves reminding; rescheduling becomes an inbound queue some never complete, wasting slots; obstacle-surfacing vanishes until non-attendance appears weeks later; receptionists informally call at-risk patients, absorbing the function as unrecorded labor. Reminding is substitutable; obstacle-surfacing is necessary and needs a designed, resourced form. The error caught: assuming \"reminders\" is all the activity does.",
+    "failure_modes_and_corrections": "In the circular requirement, need is defined as the activity itself, so removal fails by definition; state the requirement in outcome terms. In invisible absorption, a function is declared unnecessary because unnamed people perform it; inventory the substitutes and price them. In the short-horizon verdict, only immediate effects are checked, so audit-cycle or trust-erosion failures are missed; trace the longest relevant cycle. In checklist ritual, removal is run on every activity regardless of stakes; depth should follow irreversibility and who bears failure.",
+    "limits_and_handoffs": "The test establishes necessity relative to a stated requirement; it cannot validate the requirement itself, a normative and political question (4.7, 6.10), nor guarantee a substitute performs in practice (3.3, 7.5). Imagination cannot foresee adaptive responses, so consequential verdicts should graduate to monitored, reversible trials. Hand necessary-but-contingent functions to 5.4, and to 5.5 where substitutes require structural rearrangement, carrying the failure trace and substitute costs; never hand on \"dispensable\" without the horizons searched.",
+    "review_and_closure": "What fails if this stops, after what delay, and for whom? What informal substitute already performs part of it, at whose cost? Is the function necessary, and is this form?",
+    "completion_check": "The review is complete when each contribution has an independent requirement, dated failure trace, priced substitute inventory, and one of the three verdicts, with monitoring signals named for any trial. Reopen the inquiry when suspension produces failure outside the traced horizons, or an informal substitute withdraws and its function becomes visible by absence."
+  },
+  "procedure_steps": [
+    {
+      "number": 1,
+      "text": "Select one contribution and state its requirement independently: not \"the weekly report,\" but \"managers learn of shortages before shelves empty.\""
+    },
+    {
+      "number": 2,
+      "text": "Suspend the activity in imagination while the requirement remains, holding other arrangements — including informal ones — constant."
+    },
+    {
+      "number": 3,
+      "text": "Trace immediate effects: what stops, queues, or goes unnoticed in the first cycle, and for whom."
+    },
+    {
+      "number": 4,
+      "text": "Trace delayed effects across longer horizons: accumulated errors, lost records, eroded skills or trust, failures surfacing only at audit, renewal, or crisis."
+    },
+    {
+      "number": 5,
+      "text": "Inventory informal substitutes that would absorb the function, priced honestly — whose unpaid time, contacts, or exposure. A function absorbed by invisible labor is transferred, not eliminated."
+    },
+    {
+      "number": 6,
+      "text": "Distinguish three verdicts per contribution: function unnecessary; function necessary but form contingent, with candidate substitutes; function necessary in this form, for stated reasons, for now."
+    },
+    {
+      "number": 7,
+      "text": "Record what would be monitored, and for how long, under any real suspension, including the signal triggering reinstatement. Requirement must precede suspension and substitutes must precede verdict; trace effects with those who would experience failure, not only those managing the activity."
+    }
+  ],
+  "semantic_metadata": {
+    "question_types": [
+      "functional",
+      "comparative or discriminating inquiry"
+    ],
+    "applicable_objects": [
+      "Activity present",
+      "Activity removed with requirement retained"
+    ],
+    "required_inputs": [
+      "activity",
+      "retained performance requirement",
+      "credible removal scenario and substitutes"
+    ],
+    "optional_inputs": null,
+    "preconditions": [
+      "Use it before abolishing, automating, or outsourcing an activity, when a function must be rehoused, or when \"always done this way\" is the argument. Quick use is a thought experiment on one contribution; irreversible use warrants bounded, reversible suspension with monitoring (7.5), since imagination underestimates substitutes and delayed failures. Never rely on imagination alone where failure is dangerous — safety checks, legal safeguards; there it designs a monitored trial."
+    ],
+    "expected_outputs": [
+      "Necessary function and substitutes"
+    ],
+    "output_quality_criteria": [
+      "The output is a verdict for each contribution — unnecessary, necessary but substitutable, or necessary in this form for now — together with the failure trace, a priced inventory of substitutes, and monitoring signals. It passes when each verdict names who is affected and after what delay. A negative result is strong only if delayed effects and substitutes were genuinely searched for."
+    ],
+    "applicability_conditions": [
+      "Use it before abolishing, automating, or outsourcing an activity, when a function must be rehoused, or when \"always done this way\" is the argument. Quick use is a thought experiment on one contribution; irreversible use warrants bounded, reversible suspension with monitoring (7.5), since imagination underestimates substitutes and delayed failures. Never rely on imagination alone where failure is dangerous — safety checks, legal safeguards; there it designs a monitored trial."
+    ],
+    "exclusion_conditions": [
+      "The test establishes necessity relative to a stated requirement; it cannot validate the requirement itself, a normative and political question (4.7, 6.10), nor guarantee a substitute performs in practice (3.3, 7.5). Imagination cannot foresee adaptive responses, so consequential verdicts should graduate to monitored, reversible trials. Hand necessary-but-contingent functions to 5.4, and to 5.5 where substitutes require structural rearrangement, carrying the failure trace and substitute costs; never hand on \"dispensable\" without the horizons searched."
+    ],
+    "dependencies": null,
+    "complementary_operations": [],
+    "alternative_operations": null,
+    "handoff_conditions": [
+      "The test establishes necessity relative to a stated requirement; it cannot validate the requirement itself, a normative and political question (4.7, 6.10), nor guarantee a substitute performs in practice (3.3, 7.5). Imagination cannot foresee adaptive responses, so consequential verdicts should graduate to monitored, reversible trials. Hand necessary-but-contingent functions to 5.4, and to 5.5 where substitutes require structural rearrangement, carrying the failure trace and substitute costs; never hand on \"dispensable\" without the horizons searched."
+    ],
+    "epistemic_limitations": [
+      "The test establishes necessity relative to a stated requirement; it cannot validate the requirement itself, a normative and political question (4.7, 6.10), nor guarantee a substitute performs in practice (3.3, 7.5). Imagination cannot foresee adaptive responses, so consequential verdicts should graduate to monitored, reversible trials. Hand necessary-but-contingent functions to 5.4, and to 5.5 where substitutes require structural rearrangement, carrying the failure trace and substitute costs; never hand on \"dispensable\" without the horizons searched."
+    ],
+    "completion_criteria": [
+      "The review is complete when each contribution has an independent requirement, dated failure trace, priced substitute inventory, and one of the three verdicts, with monitoring signals named for any trial. Reopen the inquiry when suspension produces failure outside the traced horizons, or an informal substitute withdraws and its function becomes visible by absence."
+    ],
+    "reopening_conditions": null
+  },
+  "scholarly_provenance": [
+    {
+      "source_id": "counterfactual",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Test necessity by removal: Activity present; Activity removed with requirement retained; Necessary function and substitutes. Component-level rationale: Separates intended and actual function and tests necessity through removal; necessity is conditional on requirement and alternatives. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    },
+    {
+      "source_id": "causation",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Test necessity by removal: Activity present; Activity removed with requirement retained; Necessary function and substitutes. Component-level rationale: Separates intended and actual function and tests necessity through removal; necessity is conditional on requirement and alternatives. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    }
+  ],
+  "contract_review": {
+    "input_classification": "provisional information slots; missing evidence must remain explicit",
+    "criteria_form": "natural-language guidance; not machine predicates",
+    "execution_status": "not an executable operation"
+  }
+}

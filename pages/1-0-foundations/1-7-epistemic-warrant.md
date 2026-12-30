@@ -8,6 +8,8 @@ folder: 1-0-foundations
 
 ## 1.7 Epistemic warrant
 
+[Scholarly context and related literature](scholarly-reading-map.html#lineage-1-7).
+
 ![Figure 1.4   The log records answered calls. A claim about all attempts requires evidence that calls outside opening hours were captured too (§1.7).](images/figure-1-4.png)
 
 **Figure 1.4**   The log records answered calls. A claim about all attempts requires evidence that calls outside opening hours were captured too (§1.7).
@@ -35,6 +37,10 @@ Within Domain 1, this is where earlier work on concepts, evidence, and represent
 Use it whenever a single record, quotation, measurement, or testimony is about to justify an action affecting someone else — closing a case, denying a benefit, disciplining a worker, publishing a finding — because then an overstated warrant stops being an intellectual slip and becomes a decision someone else must live with. Its characteristic output is not certainty but a narrowed assertion: the strongest claim the remaining reasons suffice to support, with the surviving challenge named beside it.
 
 ### 1.7.1 Recover the observation
+
+![Event and observer access; Record and inclusion rule; Bounded observation plus exclusions.](images/v3-dev/method-1-7-1.png)
+
+*Analytical aid: Event and observer access; Record and inclusion rule; Bounded observation plus exclusions.*
 
 [**Quick reference  1.7.1**](10-1-foundations.html#table-10-1-7-epistemic-warrant-1-7)      /      [**Review questions**](1-7-epistemic-warrant.html#1-7-1-recover-the-observation)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 
@@ -98,6 +104,10 @@ Which part did anyone actually witness? What could not have left a trace here, a
 
 ### 1.7.2 Expose the interpretation
 
+![Recorded trace; Convention and contextual exceptions; Conditional interpretation.](images/v3-dev/method-1-7-2.png)
+
+*Analytical aid: Recorded trace; Convention and contextual exceptions; Conditional interpretation.*
+
 [**Quick reference  1.7.2**](10-1-foundations.html#table-10-1-7-epistemic-warrant-1-7)      /      [**Review questions**](1-7-epistemic-warrant.html#1-7-2-expose-the-interpretation)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 
 **In practice.**  Say how a trace acquires meaning. A timestamp becomes evidence of arrival only if the person who created it did so at the destination, so identify the convention at work and the circumstances in which it breaks down.
@@ -159,6 +169,10 @@ Neighboring traces support the capture reading. The evidence handed to inference
 How does this trace acquire its meaning, and who says so? What would the record look like if the claimed state of affairs had not obtained? Where does the convention break, and did any breakdown obtain here? Before closing, check that the convention is named, production has been examined or the assumption stated, a rival reading has been tested, breakdown conditions have been checked, and the interpretation is recorded with its conditions. Reopen the inquiry if the form, software, staffing, or incentives change.
 
 ### 1.7.3 Justify the inference
+
+![Consider Interpreted grounds and warrant in relation to Rebutter or undercutter; outcome: Narrow warranted conclusion.](images/v3-dev/method-1-7-3.png)
+
+*Analytical aid: Consider Interpreted grounds and warrant in relation to Rebutter or undercutter; outcome: Narrow warranted conclusion.*
 
 [**Quick reference  1.7.3**](10-1-foundations.html#table-10-1-7-epistemic-warrant-1-7)      /      [**Review questions**](1-7-epistemic-warrant.html#1-7-3-justify-the-inference)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 

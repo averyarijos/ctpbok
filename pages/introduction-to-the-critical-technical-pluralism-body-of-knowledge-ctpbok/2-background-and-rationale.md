@@ -8,6 +8,10 @@ folder: introduction-to-the-critical-technical-pluralism-body-of-knowledge-ctpbo
 
 ## 2. Background and rationale
 
+![Consider Specialized disciplinary methods in relation to Fragmented intellectual coordination; outcome: Integrated and revisable methodological reference.](images/v3-dev/method-2-background-and-rationale.png)
+
+*Analytical aid: Consider Specialized disciplinary methods in relation to Fragmented intellectual coordination; outcome: Integrated and revisable methodological reference.*
+
 Humanity has developed an extensive body of knowledge about how to conduct specialized activities. Engineering, project management, medicine, systems science, economics, philosophy, mathematics, and numerous other disciplines all possess established methods, conceptual frameworks, professional practices, and bodies of knowledge.
 
 By contrast, the intellectual operations through which people select, combine, interrogate, and apply these methods remain comparatively fragmented across disciplines and traditions.
@@ -20,6 +24,6 @@ Consider how this shows up in practice. An analyst may possess considerable tech
 
 These limitations arise not only from deficiencies in knowledge. They also arise from deficiencies in how inquiry itself is organized and conducted.
 
-The CTPBOK was developed in response to this methodological problem.
+The CTPBOK was developed in response to this methodological problem. Its theoretical genesis is explicated in [the Mode of Coordination and the origin of the CTPBOK](mode-of-coordination-and-the-origin-of-ctpbok.html): improved capacity to perform individual intellectual operations is not equivalent to improved coordination of inquiry as a whole.
 
 Its purpose is therefore to consolidate, organize, and operationalize intellectual practices into an integrated yet constitutively revisable reference, one that supports the disciplined exercise of judgment across heterogeneous contexts.

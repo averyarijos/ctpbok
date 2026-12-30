@@ -1,0 +1,121 @@
+{
+  "id": "8.5.2",
+  "name": "Test the contribution of CTP",
+  "domain_id": "8.0",
+  "component_id": "8.5",
+  "source": {
+    "edition": "2.0",
+    "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+    "path": "pages/8-0-meta-methodological-integration/8-5-reflexivity-and-meta-methodological-revision.md",
+    "blob_sha": "cf88ff03784b9ca64fd1e1751ca6845b753132cc",
+    "line_start": 89,
+    "line_end": 144,
+    "route": "8-5-reflexivity-and-meta-methodological-revision.html#8-5-2-test-the-contribution-of-ctp"
+  },
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "status": "draft normalized natural-language contract; formal semantics and author review pending",
+  "source_fields": {
+    "in_practice": "Compare the inquiry with a simpler approach. Identify a conclusion that changed, a previously excluded group, a rival explanation, or an avoidable error. If the additional distinctions altered nothing of consequence, consider omitting them next time.",
+    "definition": "Testing the contribution of CTP is the comparative operation that reconstructs an inquiry as a credible simpler approach — or the same inquiry with one operation removed — would have conducted it, and counts as contribution only consequential differences: a changed conclusion, an included group, a surfaced rival, or an avoided error, set against costs and false alarms. A single case shows contribution here, not in general, and favorable examples do not establish validated superiority, which belongs to 8.9.",
+    "purpose": "A methodology that cannot lose is not a methodology but a loyalty. CTP's distinctions — of uncertainty types, levels, mechanisms, objectives — cost time, attention, and sometimes participants' patience. Those costs are justified only where distinctions change something: a conclusion, an option, a group included, an error avoided. This operation enforces that accounting, reconstructing the inquiry as a simpler approach would have conducted it and comparing outcomes, so contribution is demonstrated rather than presumed.\n\nIt is 8.5.1's generalizing partner: that operation examines the analyst in one inquiry, this one the framework across inquiries, and accumulated results are the evidence for revising or retiring components. It applies with full force to this textbook elaboration: a thousand-word entry must show what it adds over the concise original, or stand as a candidate for the omission it describes.",
+    "key_distinctions": "The simpler approach is the credible alternative a skilled practitioner would actually use, not a straw version stripped of competence. A contribution is a consequential difference: a changed conclusion, an included group, a surfaced rival, or an avoided error. False alarms — distinctions flagged that mattered not at all — count against the framework, as do costs in time, burden, and displaced work. The component removal test operationalizes the comparison: it reconstructs the judgment without one operation and observes what changes.",
+    "applicability_guidance": "Use it after any substantial CTP inquiry, before recommending CTP to others, and whenever its use felt burdensome relative to stakes. Do not use it to avoid learning the framework: a simpler approach wielded by someone who has internalized CTP's distinctions does not prove them unnecessary, since comparison must control for what the practitioner absorbed. Nor claim general superiority from one favorable case; possibility is not prevalence.",
+    "input_guidance": "Three inputs are needed: (1) the reasoning as actually conducted, including which operations genuinely worked rather than merely being cited; (2) a specified simpler alternative, concrete enough to reconstruct its likely path; and (3) the outcome — conclusion, options, groups included, and errors caught or missed. Where the simpler path cannot be reconstructed credibly, limit the claim to removal tests on individual operations and state what remains unknowable about the full comparison.",
+    "procedure_guidance": "**1.**\tRecord which operations actually did work, distinct from those mentioned in the write-up.\n\n**2.**\tSpecify the simpler approach a competent practitioner would have used, with comparable time and skill.\n\n**3.**\tReconstruct the judgment under the simpler approach, or remove one component at a time, and identify what changes: conclusion, scope, options, included groups, errors.\n\n**4.**\t**Name contributions concretely, each tied to its operation.** \"Deeper understanding\" without a changed conclusion, rival, or decision is not yet a contribution.\n\n**5.**\tEnter debits equally concretely: hours, burdens, false alarms, displaced work, and errors the apparatus introduced, such as fragmenting a problem needing treatment whole.\n\n**6.**\t**Judge proportionality.** Real contribution at excessive cost argues for selective use; no contribution at any cost argues for omission next time.\n\n**7.**\tRecord the verdict where future design will see it, so the framework's local track record accumulates.",
+    "tools_and_techniques": "Section 10 recommends the component removal test: reconstructing the judgment without one operation and identifying any changed conclusion, missed objection, or saved effort. Its characteristic distortion is hindsight — once a distinction has revealed something, not seeing it is hard to reconstruct, so the test undervalues operations whose contribution was making something visible. Substitution rule: another tool is acceptable when it preserves the inference — fair comparison against a credible simpler path, costs included — and fits the setting better; a structured participant retrospective can substitute where records are thin, its hindsight limits stated.",
+    "output_and_quality_guidance": "The output is a specific contribution, or a reason to simplify, recorded per operation where possible. Three tests apply: the comparator was credible; contributions are consequential differences rather than restatements of effort; and costs and false alarms appear beside the gains.",
+    "worked_example": "Consider this elaboration project. The concise original states 8.4.2 in three sentences; the textbook entry expands it to roughly a thousand words. Removal test: what would a reader lose with only the original, which already contains trigger, watcher, and the deterioration warning? The elaboration earns its length only where it adds what the original leaves implicit — event triggers versus deterioration checks, threshold calibration against false alarms, trigger theater as a named failure, overruled minorities preserved as reopening conditions.\n\nIf a reader designing a real closure uses one of those to avoid a concrete error, the entry contributed. If readers extract the same practice from three sentences, it added cost without consequence and a future edition should shorten it. Across 143 operations, total cost — authorial effort, reader attention, delay before use, false alarms where template sections elaborate distinctions no inquiry turns on — must be set against conclusions actually changed.",
+    "failure_modes_and_corrections": "In the straw comparator, CTP is compared against carelessness rather than competent simpler practice. In contribution by assertion, depth is claimed without a changed conclusion. In survivor accounting, gains are recorded while false alarms and costs are forgotten.\n\nIn immunization, every null result is explained as misuse, so CTP can never lose. Checklist ritual and decorative numbering perform all domains because the manual lists them, citing numbers as rigor. And in elaboration as delay, analysis — or the manual itself — is expanded past the point where the marginal distinction changes anything.",
+    "limits_and_handoffs": "Single-case tests show contribution here, not in general; generalization requires 8.9's variation across cases and practitioners. Hindsight limits reconstruction, and some contributions — a group included whose absence would never have been noticed — are hard to count; admit that as uncertainty, not as hidden value. The strongest objection is that the test judges CTP in CTP's own categories, so framework-shaped blind spots survive it; external comparators in 8.9 are the answer. The output must not claim validated superiority from favorable examples.",
+    "review_and_closure": "What did the additional distinctions change? What did they cost, including false alarms? Should the taxonomy itself change?",
+    "completion_check": "The review is complete when actually-used operations are listed, a credible simpler path reconstructed, contributions and debits entered concretely, and a verdict on future use recorded. Reopening condition: a later inquiry of the same kind shows contribution where this test found none, or cost where it found value."
+  },
+  "procedure_steps": [
+    {
+      "number": 1,
+      "text": "Record which operations actually did work, distinct from those mentioned in the write-up."
+    },
+    {
+      "number": 2,
+      "text": "Specify the simpler approach a competent practitioner would have used, with comparable time and skill."
+    },
+    {
+      "number": 3,
+      "text": "Reconstruct the judgment under the simpler approach, or remove one component at a time, and identify what changes: conclusion, scope, options, included groups, errors."
+    },
+    {
+      "number": 4,
+      "text": "**Name contributions concretely, each tied to its operation.** \"Deeper understanding\" without a changed conclusion, rival, or decision is not yet a contribution."
+    },
+    {
+      "number": 5,
+      "text": "Enter debits equally concretely: hours, burdens, false alarms, displaced work, and errors the apparatus introduced, such as fragmenting a problem needing treatment whole."
+    },
+    {
+      "number": 6,
+      "text": "**Judge proportionality.** Real contribution at excessive cost argues for selective use; no contribution at any cost argues for omission next time."
+    },
+    {
+      "number": 7,
+      "text": "Record the verdict where future design will see it, so the framework's local track record accumulates."
+    }
+  ],
+  "semantic_metadata": {
+    "question_types": [
+      "reflexivity",
+      "comparative or discriminating inquiry"
+    ],
+    "applicable_objects": [
+      "CTP-assisted inquiry",
+      "Credible simpler approach"
+    ],
+    "required_inputs": [
+      "CTP-assisted inquiry",
+      "credible simpler comparator",
+      "outcomes and costs"
+    ],
+    "optional_inputs": null,
+    "preconditions": [
+      "Use it after any substantial CTP inquiry, before recommending CTP to others, and whenever its use felt burdensome relative to stakes. Do not use it to avoid learning the framework: a simpler approach wielded by someone who has internalized CTP's distinctions does not prove them unnecessary, since comparison must control for what the practitioner absorbed. Nor claim general superiority from one favorable case; possibility is not prevalence."
+    ],
+    "expected_outputs": [
+      "Incremental contribution and burden"
+    ],
+    "output_quality_criteria": [
+      "The output is a specific contribution, or a reason to simplify, recorded per operation where possible. Three tests apply: the comparator was credible; contributions are consequential differences rather than restatements of effort; and costs and false alarms appear beside the gains."
+    ],
+    "applicability_conditions": [
+      "Use it after any substantial CTP inquiry, before recommending CTP to others, and whenever its use felt burdensome relative to stakes. Do not use it to avoid learning the framework: a simpler approach wielded by someone who has internalized CTP's distinctions does not prove them unnecessary, since comparison must control for what the practitioner absorbed. Nor claim general superiority from one favorable case; possibility is not prevalence."
+    ],
+    "exclusion_conditions": [
+      "Single-case tests show contribution here, not in general; generalization requires 8.9's variation across cases and practitioners. Hindsight limits reconstruction, and some contributions — a group included whose absence would never have been noticed — are hard to count; admit that as uncertainty, not as hidden value. The strongest objection is that the test judges CTP in CTP's own categories, so framework-shaped blind spots survive it; external comparators in 8.9 are the answer. The output must not claim validated superiority from favorable examples."
+    ],
+    "dependencies": null,
+    "complementary_operations": [],
+    "alternative_operations": null,
+    "handoff_conditions": [
+      "Single-case tests show contribution here, not in general; generalization requires 8.9's variation across cases and practitioners. Hindsight limits reconstruction, and some contributions — a group included whose absence would never have been noticed — are hard to count; admit that as uncertainty, not as hidden value. The strongest objection is that the test judges CTP in CTP's own categories, so framework-shaped blind spots survive it; external comparators in 8.9 are the answer. The output must not claim validated superiority from favorable examples."
+    ],
+    "epistemic_limitations": [
+      "Single-case tests show contribution here, not in general; generalization requires 8.9's variation across cases and practitioners. Hindsight limits reconstruction, and some contributions — a group included whose absence would never have been noticed — are hard to count; admit that as uncertainty, not as hidden value. The strongest objection is that the test judges CTP in CTP's own categories, so framework-shaped blind spots survive it; external comparators in 8.9 are the answer. The output must not claim validated superiority from favorable examples."
+    ],
+    "completion_criteria": [
+      "The review is complete when actually-used operations are listed, a credible simpler path reconstructed, contributions and debits entered concretely, and a verdict on future use recorded. Reopening condition: a later inquiry of the same kind shows contribution where this test found none, or cost where it found value."
+    ],
+    "reopening_conditions": null
+  },
+  "scholarly_provenance": [
+    {
+      "source_id": "experiment",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Test the contribution of CTP: CTP-assisted inquiry; Credible simpler approach; Incremental contribution and burden. Component-level rationale: Analyst influence and incremental method contribution require reflexivity and comparative checks; self-evaluation is not independent validation. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    }
+  ],
+  "contract_review": {
+    "input_classification": "provisional information slots; missing evidence must remain explicit",
+    "criteria_form": "natural-language guidance; not machine predicates",
+    "execution_status": "not an executable operation"
+  }
+}

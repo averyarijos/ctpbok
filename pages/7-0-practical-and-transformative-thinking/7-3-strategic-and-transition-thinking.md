@@ -8,6 +8,8 @@ folder: 7-0-practical-and-transformative-thinking
 
 ## 7.3 Strategic and transition thinking
 
+[Scholarly context and related literature](scholarly-reading-map.html#lineage-7-3).
+
 ![Figure 7.3   Working from both dates exposes a gap in the transition plan while there is still time to adjust training or launch (§7.3).](images/figure-7-3.png)
 
 **Figure 7.3**   Working from both dates exposes a gap in the transition plan while there is still time to adjust training or launch (§7.3).
@@ -31,6 +33,10 @@ The component's central distinction is between a theoretically feasible destinat
 The component becomes central in institutional reform, ownership transitions, technology migrations, and any change whose implementation extends over time under contested agency. Within Domain 7 it connects capability (7.2), which supplies what each step requires, to experimentation (7.4–7.5), which tests whether steps do what the pathway assumes. Timing is itself a strategic variable: the same step can build leverage before a decision window, waste it after, or provoke opposition if taken before supporting capacity exists. The component therefore distinguishes sequence from schedule — order constrained by dependencies, dates constrained by lead times and windows — and treats feedback during transition as information that may require resequencing, not merely as deviation from a fixed plan.
 
 ### 7.3.1 Reason backward from the destination
+
+![Desired operating destination; Trace required dependencies backward; Present actions and unbridged gaps.](images/v3-dev/method-7-3-1.png)
+
+*Analytical aid: Desired operating destination; Trace required dependencies backward; Present actions and unbridged gaps.*
 
 [**Quick reference  7.3.1**](10-7-practical-and-transformative-thinking.html#table-10-7-3-strategic-and-transition-thinking-7-3)      /      [**Review questions**](7-3-strategic-and-transition-thinking.html#7-3-1-reason-backward-from-the-destination)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 
@@ -99,6 +105,10 @@ What must already be operating on the first day? Does every dependency trace to 
 **Completion check.**  The review is complete when chains, continuity requirements, and gaps are explicit. Reopen the inquiry when the destination changes, a gap closes or opens, or lead times shift.
 
 ### 7.3.2 Reason forward from present agency
+
+![Present agency and constraints; First action changes later options; Forward transition and path risks.](images/v3-dev/method-7-3-2.png)
+
+*Analytical aid: Present agency and constraints; First action changes later options; Forward transition and path risks.*
 
 [**Quick reference  7.3.2**](10-7-practical-and-transformative-thinking.html#table-10-7-3-strategic-and-transition-thinking-7-3)      /      [**Review questions**](7-3-strategic-and-transition-thinking.html#7-3-2-reason-forward-from-present-agency)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 

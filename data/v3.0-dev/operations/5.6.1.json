@@ -1,0 +1,132 @@
+{
+  "id": "5.6.1",
+  "name": "Classify the obstacle",
+  "domain_id": "5.0",
+  "component_id": "5.6",
+  "source": {
+    "edition": "2.0",
+    "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+    "path": "pages/5-0-analysis-of-possibility/5-6-modal-differentiation-and-possibility-frontier.md",
+    "blob_sha": "4a016f7dc3fff419e7d5afca5b4f5e7efbca8344",
+    "line_start": 37,
+    "line_end": 98,
+    "route": "5-6-modal-differentiation-and-possibility-frontier.html#5-6-1-classify-the-obstacle"
+  },
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "status": "draft normalized natural-language contract; formal semantics and author review pending",
+  "source_fields": {
+    "in_practice": "An internally coherent arrangement can lack a proven mechanism, a working mechanism can lack local resources, and a viable destination can lack a transition path. Identify the exact gap and the evidence needed to close it.",
+    "definition": "Classifying the obstacle assigns a proposal a verdict — established, blocked, or unexamined — at each of six levels, logical coherence, technical realizability, material feasibility, historical reachability, sustainable viability, and desirability, and records the decisive barrier's condition, evidence, and removal condition. No verdict at one level may be inferred from another, which is what separates classification from generation in 5.1 and 5.7 and from ranking in 6.0.",
+    "purpose": "\"That could never work\" may mean a proposal contradicts itself, no mechanism is known, resources are absent, the route from here is blocked, it would collapse once running, or the speaker objects to it. Each meaning demands a different response: redesign, research, resourcing, transition-building, reproduction planning, normative argument. Merged, proponents answer the weakest version and claim victory, opponents assert the strongest and claim refutation, and nobody learns what must change. Classification forces both sides to name the barrier and its evidence, converting adjectives into checkable claims.\n\nIt likewise protects impossible proposals from consuming resources and possible ones from burial by mislabeled obstacles. A prohibition is not a physical limit; opposition is not scarcity; scarcity this year is not scarcity under any budget. Locating the block shows where effort belongs and what failure at one level does not imply about others. It gates candidates from 5.1– 5.5 toward 6.5 evaluation and 7.3 transition work.",
+    "key_distinctions": "Six levels are held apart throughout. Logical coherence means no contradiction, with rules jointly satisfiable; technical realizability means a known or credibly designable mechanism performs the required operations; and material feasibility means resources, skills, sites, and time are obtainable in the relevant place and period.\n\nHistorical reachability means a transition path from the actual present, traversable by actual actors given law, power, and sequence, while sustainable viability means inputs — funding, staffing, legitimacy, and maintenance — are reproduced across cycles and shocks. Desirability, finally, means worth wanting under stated values and rights, which feasibility cannot supply. An obstacle blocks a level, opposition is resisting actors bearing mainly on reachability, and unexamined absence establishes nothing.",
+    "applicability_guidance": "Use it whenever possibility is asserted or denied consequentially: funding, policy, strategy, costly personal commitments. Triggers: \"unrealistic,\" \"no alternative,\" \"proven model,\" \"just political will.\" One line per candidate naming the decisive barrier suits quick screening; contested or expensive proposals need evidence and removal conditions per level. Do not generate alternatives here (5.1, 5.7) or rank desirable options (6.0). A level assigned without its blocking condition and removal evidence is labeling ritual, not knowledge.",
+    "input_guidance": "You need the proposal stated testably — components, mechanism, resources, and population — using 5.4 specifications and 5.5 architecture, since an unclassifiable slogan is itself a finding. You also need evidence per level covering rule consistency, mechanisms, local resources, present constraints, reproduction needs, and desirability values, together with any impossibility claim's source, scope, and observation.\n\nFinally, you need a time horizon, since feasibility and reachability are period-indexed. Missing evidence means unexamined, not failed; confusing absence of evidence with a barrier is the error prevented.",
+    "procedure_guidance": "**1.**\tState proposal, claim, claimant, and horizon, separating the proposal from partisan characterizations.\n\n**2.**\tTest coherence: can rules, roles, and resource claims hold jointly, or is one resource required twice, authority both concentrated and dispersed in the same respect?\n\n**3.**\tTest realizability: known mechanisms for every operation at required scale and reliability, or an unnamed process doing a step?\n\n**4.**\tTest feasibility locally: quantities, skills, sites, lead times, not national aggregates.\n\n**5.**\tTest reachability by tracing the path from the present: who must agree, what must pre-exist, whether early steps undermine later ones.\n\n**6.**\tTest viability: per-cycle consumption and replacement, including legitimacy and care, under plausible shock.\n\n**7.**\tJudge desirability separately under explicit values; feasibility must not smuggle endorsement, nor undesirability masquerade as impossibility.\n\n**8.**\tRecord the decisive barrier's condition, evidence, and removal condition. Earlier failure moots later tests, though cheap evidence gathering may parallel.",
+    "tools_and_techniques": "Section 10 recommends constraint classification: logical conflict, physical limit, technical gap, institutional bar, and political opposition tested separately.\n\nIts distortion is taxonomic comfort — categories substituting for evidence — so every classification carries condition and removal evidence. A level-by-level evidence table (verdict, evidence, gaps, removal condition) keeps claims distinct; a transition trace borrowing 5.5.2's discipline tests reachability concretely. Another tool is acceptable when it preserves the inference — distinct levels, evidence per level — and fits better.",
+    "output_and_quality_guidance": "The output is a modal classification: established, blocked, or unexamined per level, the decisive barrier with its condition and evidence, and what would move the verdict. It passes if no verdict is inferred from another level, opposition and prohibition are never reported as physical impossibility, and unexamined levels are labeled. A complete negative result — incoherence, or no mechanism known or credibly designable — releases resources toward 5.7, provided evidence, not unfamiliarity, grounds it.",
+    "worked_example": "Converting vacant offices into permanently affordable cooperative housing separates claims debate merged. Coherence holds once a contradiction over repair authorization is removed. Realizability holds for this building type, though daylight and plumbing limit qualifying floors. Feasibility holds phased — regional conversion capital exists, contractors are committed two years — not immediately. Reachability is the precise block: owners will not sell at financeable prices and no acquisition mechanism enables transfer.\n\nViability holds under stated assumptions, rents covering maintenance and reserves, legitimacy depending on governance surviving founders. Desirability is affirmative, secure affordable occupancy, provided nobody elsewhere is displaced. Effort redirects to an acquisition path; the reachability block cannot be misreported as technical impossibility. \"Unrealistic\" would have buried a coherent, desirable, viable destination behind an unnamed obstacle.",
+    "failure_modes_and_corrections": "In level collapse, any barrier is reported as impossibility simpliciter. Opposition is treated as physics, and its mirror, willpower voluntarism, treats scarcity as weak resolve. In pilot extrapolation, subsidized-trial realizability is read as scale feasibility, and in destination without path, end-state viability is assumed reachable. Desirability laundering presents value objections as feasibility findings, or feasibility as endorsement. The correction throughout is level, condition, evidence, and removal condition, every time.",
+    "limits_and_handoffs": "Classification locates barriers without removing them, ranking proposals, or choosing which to attack (5.6.2, 6.5, 7.3). Verdicts expire with place, period, and knowledge; date them. Levels interpenetrate — opposition affects resources, desirability legitimacy and viability — so record interactions rather than abandoning distinctions that reveal them. Handoff rule: verdicts travel intact; reachability-blocked must not arrive as \"infeasible,\" nor feasible as \"desirable.\"",
+    "review_and_closure": "At which level is this blocked, by what condition, on what evidence? Which levels are unexamined, not failed? What removes the barrier, supplied by whom? Is desirability argued on its own terms?",
+    "completion_check": "The review is complete when every level has an evidenced verdict or unexamined mark and the decisive barrier a removal condition. Reopen the inquiry when resources, rules, knowledge, or the present position change."
+  },
+  "procedure_steps": [
+    {
+      "number": 1,
+      "text": "State proposal, claim, claimant, and horizon, separating the proposal from partisan characterizations."
+    },
+    {
+      "number": 2,
+      "text": "Test coherence: can rules, roles, and resource claims hold jointly, or is one resource required twice, authority both concentrated and dispersed in the same respect?"
+    },
+    {
+      "number": 3,
+      "text": "Test realizability: known mechanisms for every operation at required scale and reliability, or an unnamed process doing a step?"
+    },
+    {
+      "number": 4,
+      "text": "Test feasibility locally: quantities, skills, sites, lead times, not national aggregates."
+    },
+    {
+      "number": 5,
+      "text": "Test reachability by tracing the path from the present: who must agree, what must pre-exist, whether early steps undermine later ones."
+    },
+    {
+      "number": 6,
+      "text": "Test viability: per-cycle consumption and replacement, including legitimacy and care, under plausible shock."
+    },
+    {
+      "number": 7,
+      "text": "Judge desirability separately under explicit values; feasibility must not smuggle endorsement, nor undesirability masquerade as impossibility."
+    },
+    {
+      "number": 8,
+      "text": "Record the decisive barrier's condition, evidence, and removal condition. Earlier failure moots later tests, though cheap evidence gathering may parallel."
+    }
+  ],
+  "semantic_metadata": {
+    "question_types": [
+      "modal-feasibility",
+      "comparative or discriminating inquiry"
+    ],
+    "applicable_objects": [
+      "Technical or logical obstacle",
+      "Resource, viability or transition obstacle"
+    ],
+    "required_inputs": [
+      "candidate arrangement",
+      "observed obstacle",
+      "logical, technical, resource and transition evidence"
+    ],
+    "optional_inputs": null,
+    "preconditions": [
+      "Use it whenever possibility is asserted or denied consequentially: funding, policy, strategy, costly personal commitments. Triggers: \"unrealistic,\" \"no alternative,\" \"proven model,\" \"just political will.\" One line per candidate naming the decisive barrier suits quick screening; contested or expensive proposals need evidence and removal conditions per level. Do not generate alternatives here (5.1, 5.7) or rank desirable options (6.0). A level assigned without its blocking condition and removal evidence is labeling ritual, not knowledge."
+    ],
+    "expected_outputs": [
+      "Classified limit and evidence needed"
+    ],
+    "output_quality_criteria": [
+      "The output is a modal classification: established, blocked, or unexamined per level, the decisive barrier with its condition and evidence, and what would move the verdict. It passes if no verdict is inferred from another level, opposition and prohibition are never reported as physical impossibility, and unexamined levels are labeled. A complete negative result — incoherence, or no mechanism known or credibly designable — releases resources toward 5.7, provided evidence, not unfamiliarity, grounds it."
+    ],
+    "applicability_conditions": [
+      "Use it whenever possibility is asserted or denied consequentially: funding, policy, strategy, costly personal commitments. Triggers: \"unrealistic,\" \"no alternative,\" \"proven model,\" \"just political will.\" One line per candidate naming the decisive barrier suits quick screening; contested or expensive proposals need evidence and removal conditions per level. Do not generate alternatives here (5.1, 5.7) or rank desirable options (6.0). A level assigned without its blocking condition and removal evidence is labeling ritual, not knowledge."
+    ],
+    "exclusion_conditions": [
+      "Classification locates barriers without removing them, ranking proposals, or choosing which to attack (5.6.2, 6.5, 7.3). Verdicts expire with place, period, and knowledge; date them. Levels interpenetrate — opposition affects resources, desirability legitimacy and viability — so record interactions rather than abandoning distinctions that reveal them. Handoff rule: verdicts travel intact; reachability-blocked must not arrive as \"infeasible,\" nor feasible as \"desirable.\""
+    ],
+    "dependencies": null,
+    "complementary_operations": [],
+    "alternative_operations": null,
+    "handoff_conditions": [
+      "Classification locates barriers without removing them, ranking proposals, or choosing which to attack (5.6.2, 6.5, 7.3). Verdicts expire with place, period, and knowledge; date them. Levels interpenetrate — opposition affects resources, desirability legitimacy and viability — so record interactions rather than abandoning distinctions that reveal them. Handoff rule: verdicts travel intact; reachability-blocked must not arrive as \"infeasible,\" nor feasible as \"desirable.\"",
+      "6.5.1: When material launch or continuity is the decisive obstacle, assess startup and recurring resource conditions."
+    ],
+    "epistemic_limitations": [
+      "Classification locates barriers without removing them, ranking proposals, or choosing which to attack (5.6.2, 6.5, 7.3). Verdicts expire with place, period, and knowledge; date them. Levels interpenetrate — opposition affects resources, desirability legitimacy and viability — so record interactions rather than abandoning distinctions that reveal them. Handoff rule: verdicts travel intact; reachability-blocked must not arrive as \"infeasible,\" nor feasible as \"desirable.\""
+    ],
+    "completion_criteria": [
+      "The review is complete when every level has an evidenced verdict or unexamined mark and the decisive barrier a removal condition. Reopen the inquiry when resources, rules, knowledge, or the present position change."
+    ],
+    "reopening_conditions": null
+  },
+  "scholarly_provenance": [
+    {
+      "source_id": "modal",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Classify the obstacle: Technical or logical obstacle; Resource, viability or transition obstacle; Classified limit and evidence needed. Component-level rationale: Distinguishes possibility, readiness, resources and transition; philosophical modality and practical feasibility use different tests. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    },
+    {
+      "source_id": "evaluation",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Classify the obstacle: Technical or logical obstacle; Resource, viability or transition obstacle; Classified limit and evidence needed. Component-level rationale: Distinguishes possibility, readiness, resources and transition; philosophical modality and practical feasibility use different tests. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    }
+  ],
+  "contract_review": {
+    "input_classification": "provisional information slots; missing evidence must remain explicit",
+    "criteria_form": "natural-language guidance; not machine predicates",
+    "execution_status": "not an executable operation"
+  }
+}

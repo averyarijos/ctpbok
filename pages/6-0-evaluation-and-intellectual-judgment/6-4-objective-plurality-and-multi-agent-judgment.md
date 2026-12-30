@@ -8,6 +8,12 @@ folder: 6-0-evaluation-and-intellectual-judgment
 
 ## 6.4 Objective plurality and multi-agent judgment
 
+[Scholarly context and related literature](scholarly-reading-map.html#lineage-6-4).
+
+![Consider 6.4.1 Map objectives by actor in relation to 6.4.2 Examine collective choice; outcome: Objective plurality and multi-agent judgment — complementary focus areas.](images/v3-dev/method-6-4-objective-plurality-and-multi-agent-judgment.png)
+
+*Analytical aid: Consider 6.4.1 Map objectives by actor in relation to 6.4.2 Examine collective choice; outcome: Objective plurality and multi-agent judgment — complementary focus areas.*
+
 **Where do participants’ goals conflict or overlap?**
 
 [**Quick reference   /   Table 10.6.4**](10-6-evaluation-and-intellectual-judgment.html#table-10-6-4-objective-plurality-and-multi-agent-judgment-6-4)     /     [**Objective plurality**](o-glossary-index.html#o-glossary-index)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
@@ -35,6 +41,10 @@ In Domain 6, 6.4 complements 6.3: normative reasoning asks whether criteria are 
 Pluralism here is disciplined, not relativist: objectives are mapped accurately, but mapping does not grant every objective equal weight or equal legitimacy — that judgment belongs to 6.3, made explicitly rather than by counting heads or averaging scores.
 
 ### 6.4.1 Map objectives by actor
+
+![Consider Actor's expressed preferences in relation to Dependence, standing and decision rights; outcome: Objectives and authority by actor.](images/v3-dev/method-6-4-1.png)
+
+*Analytical aid: Consider Actor's expressed preferences in relation to Dependence, standing and decision rights; outcome: Objectives and authority by actor.*
 
 [**Quick reference  6.4.1**](10-6-evaluation-and-intellectual-judgment.html#table-10-6-4-objective-plurality-and-multi-agent-judgment-6-4)      /      [**Review questions**](6-4-objective-plurality-and-multi-agent-judgment.html#6-4-1-map-objectives-by-actor)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 
@@ -99,6 +109,10 @@ Whose objectives are these, expressed or attributed? Where do preference, depend
 **Completion check.**  The review is complete when every aggregate claim traces to rows, absences are named, and parties have had a chance to correct their entries. Reopen the inquiry when a new party is affected, authority shifts, or stated preferences change under new conditions.
 
 ### 6.4.2 Examine collective choice
+
+![Consider Shared conflict under one choice rule in relation to Same conflict under alternative rule; outcome: Rule-dependent collective outcome.](images/v3-dev/method-6-4-2.png)
+
+*Analytical aid: Consider Shared conflict under one choice rule in relation to Same conflict under alternative rule; outcome: Rule-dependent collective outcome.*
 
 [**Quick reference  6.4.2**](10-6-evaluation-and-intellectual-judgment.html#table-10-6-4-objective-plurality-and-multi-agent-judgment-6-4)      /      [**Review questions**](6-4-objective-plurality-and-multi-agent-judgment.html#6-4-2-examine-collective-choice)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 

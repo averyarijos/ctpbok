@@ -1,0 +1,121 @@
+{
+  "id": "3.7.2",
+  "name": "Recurrence and accumulation",
+  "domain_id": "3.0",
+  "component_id": "3.7",
+  "source": {
+    "edition": "2.0",
+    "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+    "path": "pages/3-0-analysis-of-actuality/3-7-processual-and-temporal-thinking.md",
+    "blob_sha": "b93a36918e866483eb123a20256387a6ae007503",
+    "line_start": 101,
+    "line_end": 164,
+    "route": "3-7-processual-and-temporal-thinking.html#3-7-2-recurrence-and-accumulation"
+  },
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "status": "draft normalized natural-language contract; formal semantics and author review pending",
+  "source_fields": {
+    "in_practice": "Distinguish what arrives during a period from what remains at its end. A queue can keep growing while completions rise if arrivals rise faster, so look separately at new work, completed work and inherited obligations.",
+    "definition": "Recurrence-and-accumulation analysis is the accounting operation that separates, over successive periods, an inherited stock from arrivals, completions, other exits, and rework, in order to identify which term drives the closing balance and what sustained rates recovery would require. It explains the trajectory of what accumulates, not why arrivals or completions changed, which belongs to causal and relational analysis (3.6, 3.5).",
+    "purpose": "This operation addresses confusing flows with stocks: celebrating rising completions while the backlog grows, or condemning a team whose throughput rose but whose inherited obligations rose faster. Anything that accumulates — cases, repairs, debt, waiting patients, deferred maintenance — obeys an accounting identity: what remains equals what was inherited plus what arrived minus what left. Ignoring one term misattributes success and failure and aims remedies wrongly: speeding completions when arrivals are the problem, or restricting arrivals when the stock is mostly inherited.\n\nDone well, it shows which term drives the trajectory and what must change, by how much, for the stock to fall. It follows 3.7.1, whose lags explain slow flow responses, supplies 3.5.2 with the accumulation loops act on, and checks intervention claims in 7.3: a pilot raising completions without denting the stock has not solved the stated problem.",
+    "key_distinctions": "•\tA stock exists at a moment, such as a month-end backlog, whereas a flow is movement during a period, such as arrivals or completions. Comparing a rate with a level is the target error.\n\n•\tArrivals, completions, and inherited obligations are new work, work completed, and the opening balance. Track all three separately, because each has different causes and remedies.\n\n•\tOther exits include abandonment, expiry, reclassification, and transfer. Counting only completions overstates performance and hides where obligations went.\n\n•\tA surge is a one-period spike needing temporary capacity, whereas a repeated imbalance is a small persistent excess that compounds and needs structural change.\n\n•\tRework and recurrence occur when completed work returns, as with reopened cases or repeat repairs, so earlier completions generate new arrivals.",
+    "applicability_guidance": "Use it whenever a backlog, waiting list, debt, or caseload is at issue, throughput is offered as evidence of progress, or a clearance date is promised. One period suffices for a sanity check, while contested cases need several periods to separate trend from noise. It adds little where nothing accumulates, and it never substitutes for asking why arrivals rise or completions stall (3.6, 3.5).",
+    "input_guidance": "You need an opening balance, sourced and dated, and periodic arrivals and exits over enough periods to show a pattern, with completions separated from other exits. You also need definitions of arrival, completion, and reopening, any mid-series change in them, which breaks comparability, and capacity or demand changes in the window. Without the inherited stock, no claim about whether the current team is gaining ground is warranted, and that should be said.",
+    "procedure_guidance": "**1.**\t**Define the stock and its boundaries.** What is counted, where, and what entry and exit mean; boundaries decide whether transfers look like completions.\n\n**2.**\t**Establish the opening balance.** Record inherited obligations so current performance is not charged with the past.\n\n**3.**\t**Tabulate flows per period.** Arrivals, completions, other exits, and rework separately; do not net them yet.\n\n**4.**\t**Carry each closing balance forward.** Verify opening plus arrivals minus exits equals closing, which becomes the next opening. Discrepancies reveal uncounted flows or definition changes — investigate, do not adjust away.\n\n**5.**\t**Identify the driving term.** Arrivals, completions, inheritance, or rework; surge or repeated imbalance.\n\n**6.**\t**Compute recovery conditions.** What sustained change reaches the target by a given date, and whether it is within demonstrated capacity.\n\n**7.**\t**Check composition, not only size.** A stable stock can hide aging cases or a shifting mix. Steps 1–4 are strictly ordered: accounting closes before interpretation. Steps 5–7 iterate.",
+    "tools_and_techniques": "Section 10 recommends cumulative flow analysis, carrying each closing balance forward to expose repeated imbalances and surges. Its distortion is aggregate smoothness, hiding composition and age in one level. A stock-and-flow diagram complements it by drawing inflows, outflows, and rework loops to show where interventions could act, though it distorts by implying uniform flows. A period table may substitute if the identity is preserved and checked.",
+    "output_and_quality_guidance": "The result is an accumulation trajectory with its driving term and recovery conditions. It passes if the identity closes every period, definition breaks are flagged, and clearance claims show their arithmetic. A complete negative result, in which records cannot separate arrivals from inheritance, suspends performance claims until counting improves.",
+    "worked_example": "A housing association reports completions up from 400 to 460 per month as backlog progress. Accounting says otherwise: opening backlog 1,200; arrivals risen from 420 to 520 as older stock deteriorates; other exits negligible; 60 completions monthly return as repeat repairs. Net change is about +120 per month — the backlog grows faster despite record completions, and part of the completion flow regenerates arrivals.\n\nRecovery needs arrivals to fall (preventive work), completions sustained above roughly 580, or both; exhorting the repair team targets the one term already improving. Contrast: a benefits office whose backlog falls while completions dip, because a form redesign cut arrivals — flow-only reporting would condemn a working reform.",
+    "failure_modes_and_corrections": "Throughput triumphalism reports completions without arrivals or stock, while inherited-stock blame charges current actors with the opening balance. In vanishing exits, transfers or reclassifications are counted as completions. Surge misreading treats a repeated imbalance as temporary, or a spike as structural, and definition drift mid-series breaks comparability. The CTP misuse is immaculate accounting for a quantity no decision depends on.",
+    "limits_and_handoffs": "Accounting shows which term drives accumulation, not why, since rising arrivals may mean deterioration, better reporting, or lower thresholds (3.6, 3.8). Stocks also conceal distribution, so who waits longest belongs to 3.9 and 4.0. Hand rework loops to 3.5.2 and remedy design to 7.3. The output supports trajectory and required-rate claims, never by itself claims about effort or desert.",
+    "review_and_closure": "What arrived, was completed, was inherited, and remains? Which term drives change — surge or repeated imbalance? What sustained rates would recovery require?",
+    "completion_check": "The review is complete when the identity closes, flows are separated, the driving term is named, and recovery arithmetic is shown. Reopen the review if definitions change or actual stocks diverge from projection."
+  },
+  "procedure_steps": [
+    {
+      "number": 1,
+      "text": "**Define the stock and its boundaries.** What is counted, where, and what entry and exit mean; boundaries decide whether transfers look like completions."
+    },
+    {
+      "number": 2,
+      "text": "**Establish the opening balance.** Record inherited obligations so current performance is not charged with the past."
+    },
+    {
+      "number": 3,
+      "text": "**Tabulate flows per period.** Arrivals, completions, other exits, and rework separately; do not net them yet."
+    },
+    {
+      "number": 4,
+      "text": "**Carry each closing balance forward.** Verify opening plus arrivals minus exits equals closing, which becomes the next opening. Discrepancies reveal uncounted flows or definition changes — investigate, do not adjust away."
+    },
+    {
+      "number": 5,
+      "text": "**Identify the driving term.** Arrivals, completions, inheritance, or rework; surge or repeated imbalance."
+    },
+    {
+      "number": 6,
+      "text": "**Compute recovery conditions.** What sustained change reaches the target by a given date, and whether it is within demonstrated capacity."
+    },
+    {
+      "number": 7,
+      "text": "**Check composition, not only size.** A stable stock can hide aging cases or a shifting mix. Steps 1–4 are strictly ordered: accounting closes before interpretation. Steps 5–7 iterate."
+    }
+  ],
+  "semantic_metadata": {
+    "question_types": [
+      "temporal",
+      "comparative or discriminating inquiry"
+    ],
+    "applicable_objects": [
+      "Arrivals or additions per period",
+      "Completions or losses per period"
+    ],
+    "required_inputs": [
+      "stock at baseline",
+      "inflows and outflows",
+      "time window"
+    ],
+    "optional_inputs": null,
+    "preconditions": [
+      "Use it whenever a backlog, waiting list, debt, or caseload is at issue, throughput is offered as evidence of progress, or a clearance date is promised. One period suffices for a sanity check, while contested cases need several periods to separate trend from noise. It adds little where nothing accumulates, and it never substitutes for asking why arrivals rise or completions stall (3.6, 3.5)."
+    ],
+    "expected_outputs": [
+      "Accumulating or declining stock"
+    ],
+    "output_quality_criteria": [
+      "The result is an accumulation trajectory with its driving term and recovery conditions. It passes if the identity closes every period, definition breaks are flagged, and clearance claims show their arithmetic. A complete negative result, in which records cannot separate arrivals from inheritance, suspends performance claims until counting improves."
+    ],
+    "applicability_conditions": [
+      "Use it whenever a backlog, waiting list, debt, or caseload is at issue, throughput is offered as evidence of progress, or a clearance date is promised. One period suffices for a sanity check, while contested cases need several periods to separate trend from noise. It adds little where nothing accumulates, and it never substitutes for asking why arrivals rise or completions stall (3.6, 3.5)."
+    ],
+    "exclusion_conditions": [
+      "Accounting shows which term drives accumulation, not why, since rising arrivals may mean deterioration, better reporting, or lower thresholds (3.6, 3.8). Stocks also conceal distribution, so who waits longest belongs to 3.9 and 4.0. Hand rework loops to 3.5.2 and remedy design to 7.3. The output supports trajectory and required-rate claims, never by itself claims about effort or desert."
+    ],
+    "dependencies": null,
+    "complementary_operations": [],
+    "alternative_operations": null,
+    "handoff_conditions": [
+      "Accounting shows which term drives accumulation, not why, since rising arrivals may mean deterioration, better reporting, or lower thresholds (3.6, 3.8). Stocks also conceal distribution, so who waits longest belongs to 3.9 and 4.0. Hand rework loops to 3.5.2 and remedy design to 7.3. The output supports trajectory and required-rate claims, never by itself claims about effort or desert."
+    ],
+    "epistemic_limitations": [
+      "Accounting shows which term drives accumulation, not why, since rising arrivals may mean deterioration, better reporting, or lower thresholds (3.6, 3.8). Stocks also conceal distribution, so who waits longest belongs to 3.9 and 4.0. Hand rework loops to 3.5.2 and remedy design to 7.3. The output supports trajectory and required-rate claims, never by itself claims about effort or desert."
+    ],
+    "completion_criteria": [
+      "The review is complete when the identity closes, flows are separated, the driving term is named, and recovery arithmetic is shown. Reopen the review if definitions change or actual stocks diverge from projection."
+    ],
+    "reopening_conditions": null
+  },
+  "scholarly_provenance": [
+    {
+      "source_id": "feedback",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Recurrence and accumulation: Arrivals or additions per period; Completions or losses per period; Accumulating or declining stock. Component-level rationale: Temporal processes include feedback, accumulation and lag; a qualitative trace does not alone quantify a dynamic model. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    }
+  ],
+  "contract_review": {
+    "input_classification": "provisional information slots; missing evidence must remain explicit",
+    "criteria_form": "natural-language guidance; not machine predicates",
+    "execution_status": "not an executable operation"
+  }
+}

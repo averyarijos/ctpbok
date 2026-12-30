@@ -1,0 +1,127 @@
+{
+  "id": "3.6.2",
+  "name": "Rival explanations",
+  "domain_id": "3.0",
+  "component_id": "3.6",
+  "source": {
+    "edition": "2.0",
+    "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+    "path": "pages/3-0-analysis-of-actuality/3-6-causal-thinking.md",
+    "blob_sha": "6093ca8636c70be60a26485fdc0ffa9d29b6b909",
+    "line_start": 103,
+    "line_end": 170,
+    "route": "3-6-causal-thinking.html#3-6-2-rival-explanations"
+  },
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "status": "draft normalized natural-language contract; formal semantics and author review pending",
+  "source_fields": {
+    "in_practice": "Ask what else could generate the same pattern. Harder cases may both attract more reviewers and take longer, so compare similar cases and reconstruct the timing before attributing delay to the number of reviewers.",
+    "definition": "Rival-explanation analysis tests a specified causal account by constructing alternative mechanisms - including confounding, selection, and reverse causation - that could generate the same pattern, deriving observations on which they predict differently, and seeking independent variation or timing evidence to discriminate among them. Its output is a bounded judgment or an explicit statement of unresolved confounding, not proof that the surviving account is true.",
+    "purpose": "This operation addresses causal accounts that go wrong while feeling right: an explanation fits the pattern and the inquirer's prior theory, so it is accepted, when another fits the same pattern and implies different action. Harder cases attract more reviewers and take longer, whether or not reviewers cause delay; participants improve, whether from a program or because enrollees were already improving. Fit is weak evidence. The discipline: generate rivals, derive where they predict differently, look there.\n\nIt contests the account built in 3.6.1, whose specified roles give rivals something definite to rival. Outputs feed adjudication (6.8) and define what evidence is worth gathering (8.8). A claim's status changes from \"consistent with what we see\" to \"survived the strongest alternatives\" — or honestly has not.",
+    "key_distinctions": "•\tA rival explanation is an alternative generating process for the same pattern, specified as a mechanism with roles and timing rather than as a bare \"something else.\"\n\n•\tIn confounding, a third factor influences both the suspected cause and the outcome, producing association without the suspected path, as when case difficulty drives both reviewer count and duration.\n\n•\tSelection is confounding through who or what enters the observed set, so participants or cases differ systematically before the suspected cause acts.\n\n•\tIn reverse causation, the arrow runs backward, as when delay attracts reviewers. Timing reconstruction is the primary defense.\n\n•\tA discriminating observation is one that rivals predict differently. Evidence all rivals predict equally, however abundant, does not discriminate.\n\n•\tIndependent variation makes discrimination possible, because cases where suspected causes come apart allow their effects to be separated.",
+    "applicability_guidance": "Use it when a claim will guide consequential action or expenditure, when the evidence is association without comparison, or when an explanation aligns suspiciously with prior commitments. A quick use names the strongest rival and one discriminating observation, while a contested use builds the full matrix. Do not manufacture indefinite doubt, because once evidence discriminates, unspecified alternatives are obstruction. Where discrimination is unobtainable, bound the judgment rather than elaborating as delay.",
+    "input_guidance": "You need the leading account, specified by roles and timing (3.6.1), the pattern stated precisely in cases, periods, and measures, and candidate rivals such as selection, confounding, reverse causation, measurement changes, and dissenting accounts. You also need comparison cases with independent variation and timing fine enough to order cause and effect. Without comparisons, the claim remains a hypothesis, so size decisions accordingly.",
+    "procedure_guidance": "Generate rival explanations before deciding what evidence would distinguish them. Evaluate the explanations only after that test.\n\n**1.**\tState predictions beyond the suggesting pattern: where, in what order, and where absent.\n\n**2.**\tGenerate rivals as mechanisms, including confounding, selection, and reverse-causation accounts where applicable.\n\n**3.**\t**Steelman each rival.** State it as its best defender would. A rival constructed to lose discriminates nothing.\n\n**4.**\tDerive contrasting predictions: timing, distribution, response when a factor is absent.\n\n**5.**\tSeek independent variation: cases where suspected causes come apart.\n\n**6.**\t**Reconstruct timing.** Order suspected cause, outcome, and confounders. An effect preceding its supposed cause rearranges the account.\n\n**7.**\tAdjudicate or suspend (6.8), stating what decided it and what confounding remains.",
+    "tools_and_techniques": "Section 10 recommends the rival prediction matrix, with accounts as rows and observations as columns. It forces predictions before evidence is consulted, but its distortion is false symmetry, so attach plausibility notes. Matched comparison distorts when the confounder goes unmatched, while timing reconstruction (3.7.1) is often cheapest and should be tried first. By substitution, formats preserving advance predictions are acceptable, whereas alternative lists without contrasting predictions are not.",
+    "output_and_quality_guidance": "The output is either a discriminating observation with its bounded judgment or unresolved confounding with what would resolve it. It passes if a rival is specified as a mechanism, a disagreeing prediction was recorded before evidence was examined, timing was reconstructed, and verdict strength matches discrimination. A negative result caps the claim at hypothesis and redirects spending toward generating variation.",
+    "worked_example": "A training program finds more coaching attendance associated with completion and proposes a mandate. Rivals: selection (stable housing and transport raise both), reverse causation (falling behind stops attendance), instructor confounding.\n\nPredictions differ: if coaching causes completion, attendance induced by a schedule change should raise completion among comparable participants; if selection explains it, induced attendance among the unstably housed should not; if reverse causation dominates, attendance drops follow missed milestones. Suppose drops follow milestones and induced attendance gains nothing: the mandate loses its basis. Had induced attendance raised completion, the account would have survived its rivals.",
+    "failure_modes_and_corrections": "Fit is treated as proof, and straw rivals are built to lose. Confounder blindness misses the harder-cases problem, while retrofitted predictions require the matrix before lookup. Abundance replaces discrimination, theory-fit attribution needs symmetric scrutiny (4.0), and rival generation becomes delay.",
+    "limits_and_handoffs": "Survival is not proof, and conclusions remain revisable (8.5). Where independent variation cannot be created, output a bounded judgment and let 7.0 act under stated uncertainty. Practitioners' accounts enter as leading account and rivals alike, steelmanned. The handoff rule is that the verdict travels with its basis and unresolved confounding, because survival in one setting is not fact in another (3.8, 6.5).",
+    "review_and_closure": "What else could generate this pattern? Where do accounts predict differently, and what was observed?",
+    "completion_check": "The review is complete when contrasting predictions are on record, timing reconstructed, discriminating evidence sought, and judgment states its remaining confounding. Reopen the inquiry when a new rival brings a discriminating prediction, or when settings change enough that previously unavailable independent variation becomes observable in ordinary records."
+  },
+  "procedure_steps": [
+    {
+      "number": 1,
+      "text": "State predictions beyond the suggesting pattern: where, in what order, and where absent."
+    },
+    {
+      "number": 2,
+      "text": "Generate rivals as mechanisms, including confounding, selection, and reverse-causation accounts where applicable."
+    },
+    {
+      "number": 3,
+      "text": "**Steelman each rival.** State it as its best defender would. A rival constructed to lose discriminates nothing."
+    },
+    {
+      "number": 4,
+      "text": "Derive contrasting predictions: timing, distribution, response when a factor is absent."
+    },
+    {
+      "number": 5,
+      "text": "Seek independent variation: cases where suspected causes come apart."
+    },
+    {
+      "number": 6,
+      "text": "**Reconstruct timing.** Order suspected cause, outcome, and confounders. An effect preceding its supposed cause rearranges the account."
+    },
+    {
+      "number": 7,
+      "text": "Adjudicate or suspend (6.8), stating what decided it and what confounding remains."
+    }
+  ],
+  "semantic_metadata": {
+    "question_types": [
+      "causal",
+      "comparative or discriminating inquiry"
+    ],
+    "applicable_objects": [
+      "Favored explanation",
+      "Rival producing same pattern"
+    ],
+    "required_inputs": [
+      "favored explanation",
+      "rivals",
+      "timing, contrasts and evidence"
+    ],
+    "optional_inputs": null,
+    "preconditions": [
+      "Use it when a claim will guide consequential action or expenditure, when the evidence is association without comparison, or when an explanation aligns suspiciously with prior commitments. A quick use names the strongest rival and one discriminating observation, while a contested use builds the full matrix. Do not manufacture indefinite doubt, because once evidence discriminates, unspecified alternatives are obstruction. Where discrimination is unobtainable, bound the judgment rather than elaborating as delay."
+    ],
+    "expected_outputs": [
+      "Discriminating evidence"
+    ],
+    "output_quality_criteria": [
+      "The output is either a discriminating observation with its bounded judgment or unresolved confounding with what would resolve it. It passes if a rival is specified as a mechanism, a disagreeing prediction was recorded before evidence was examined, timing was reconstructed, and verdict strength matches discrimination. A negative result caps the claim at hypothesis and redirects spending toward generating variation."
+    ],
+    "applicability_conditions": [
+      "Use it when a claim will guide consequential action or expenditure, when the evidence is association without comparison, or when an explanation aligns suspiciously with prior commitments. A quick use names the strongest rival and one discriminating observation, while a contested use builds the full matrix. Do not manufacture indefinite doubt, because once evidence discriminates, unspecified alternatives are obstruction. Where discrimination is unobtainable, bound the judgment rather than elaborating as delay."
+    ],
+    "exclusion_conditions": [
+      "Survival is not proof, and conclusions remain revisable (8.5). Where independent variation cannot be created, output a bounded judgment and let 7.0 act under stated uncertainty. Practitioners' accounts enter as leading account and rivals alike, steelmanned. The handoff rule is that the verdict travels with its basis and unresolved confounding, because survival in one setting is not fact in another (3.8, 6.5)."
+    ],
+    "dependencies": null,
+    "complementary_operations": [],
+    "alternative_operations": null,
+    "handoff_conditions": [
+      "Survival is not proof, and conclusions remain revisable (8.5). Where independent variation cannot be created, output a bounded judgment and let 7.0 act under stated uncertainty. Practitioners' accounts enter as leading account and rivals alike, steelmanned. The handoff rule is that the verdict travels with its basis and unresolved confounding, because survival in one setting is not fact in another (3.8, 6.5)."
+    ],
+    "epistemic_limitations": [
+      "Survival is not proof, and conclusions remain revisable (8.5). Where independent variation cannot be created, output a bounded judgment and let 7.0 act under stated uncertainty. Practitioners' accounts enter as leading account and rivals alike, steelmanned. The handoff rule is that the verdict travels with its basis and unresolved confounding, because survival in one setting is not fact in another (3.8, 6.5)."
+    ],
+    "completion_criteria": [
+      "The review is complete when contrasting predictions are on record, timing reconstructed, discriminating evidence sought, and judgment states its remaining confounding. Reopen the inquiry when a new rival brings a discriminating prediction, or when settings change enough that previously unavailable independent variation becomes observable in ordinary records."
+    ],
+    "reopening_conditions": null
+  },
+  "scholarly_provenance": [
+    {
+      "source_id": "causation",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Rival explanations: Favored explanation; Rival producing same pattern; Discriminating evidence. Component-level rationale: Separates roles and proposes discriminating tests of rivals; interventionist and mechanistic accounts impose different evidential requirements. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    },
+    {
+      "source_id": "experimental",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Rival explanations: Favored explanation; Rival producing same pattern; Discriminating evidence. Component-level rationale: Separates roles and proposes discriminating tests of rivals; interventionist and mechanistic accounts impose different evidential requirements. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    }
+  ],
+  "contract_review": {
+    "input_classification": "provisional information slots; missing evidence must remain explicit",
+    "criteria_form": "natural-language guidance; not machine predicates",
+    "execution_status": "not an executable operation"
+  }
+}

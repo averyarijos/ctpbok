@@ -1,0 +1,127 @@
+{
+  "id": "8.2.1",
+  "name": "Build a connecting explanation",
+  "domain_id": "8.0",
+  "component_id": "8.2",
+  "source": {
+    "edition": "2.0",
+    "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+    "path": "pages/8-0-meta-methodological-integration/8-2-integration-across-levels-and-perspectives.md",
+    "blob_sha": "4c03aaf2b67a8a2fea4b0e7cfecf74ed152be872",
+    "line_start": 39,
+    "line_end": 96,
+    "route": "8-2-integration-across-levels-and-perspectives.html#8-2-1-build-a-connecting-explanation"
+  },
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "status": "draft normalized natural-language contract; formal semantics and author review pending",
+  "source_fields": {
+    "in_practice": "State the intermediate action linking two accounts. A funding rule changes which activities earn reimbursement; supervisors alter schedules in response; workers then have less time for unrecorded tasks. Each link needs its own support.",
+    "definition": "Building a connecting explanation is the integrative operation that states, link by link, the intermediate actions by which a condition at one level alters conduct or experience at another, with each link naming an actor, an action, and its prompting conditions and carrying its own evidential support. It differs from correlation across levels, which states no passage, and from reduction, which declares one level the real story; its characteristic output is located uncertainty — a chain whose weak or missing links are marked. Name each claim’s scope, modal status, level of mechanism and locus of effect; warrant the bridging relation before combining explanations.",
+    "purpose": "Accounts at different levels often both ring true yet explain nothing together, because the passage between them is assumed. A policy changes and outcomes change; between them, actors interpret, comply, evade, and adapt, and the explanation lives in that chain. This operation states the chain link by link, so each transition can be supported, challenged, or found missing. Juxtaposition becomes a mechanism that could be wrong at a specific joint.\n\nIt is 8.2's constructive half, paired with 8.2.2's boundary discipline, drawing on mechanisms (3.5) and dependency (3.0): who relies on whom, for what, under what conditions, is where steps hide. It hands off to 8.3 when rival chains conflict and to 7.0 for intervention. Its product is located uncertainty.",
+    "key_distinctions": "A connecting explanation states the intermediate actions by which a condition at one level alters conduct or experience at another. It differs from correlation across levels, where no passage is stated, and from reduction, which declares one level the real story. A link is one transition, specified by actor, action, and conditions, and a chain is only as strong as its least-supported link.\n\nTransmission, where a rule changes incentives and conduct follows, must also be distinguished from interpretation, where conduct follows actors' construal of the rule and may diverge from its intent. Finally, links run upward as well as downward: lower-level adaptations can alter the upper condition.",
+    "applicability_guidance": "Use it whenever explanation spans levels: policy to practice, market conditions to household decisions, organizational design to conduct, or the reverse. It is essential before intervening: interventions act on links, not levels in the abstract. Quick use sketches three or four links and marks the weakest; research use supports each link and tests rivals. Do not force chains where no causal or constitutive passage exists, and do not let chain-building substitute for establishing end points: an elegant mechanism between unestablished claims connects nothing.",
+    "input_guidance": "You need (1) the accounts, each at its level with scope and warrant; (2) the actors and dependencies between levels — who must do what differently for the upper condition to reach the lower outcome; (3) evidence for each transition, or its absence explicitly marked; and (4) conditions under which each link holds or breaks. If intermediate actors cannot be identified, call the connection a black box and state what observation would open it. An unmarked gap is a defect mistaken for support.",
+    "procedure_guidance": "**1.**\t**State each end point separately, at its level, with conditions.** Premature harmonizing of vocabularies hides the transitions needing statement.\n\n**2.**\tIdentify who transmits the effect: who encounters the upper condition, what it changes for them — incentives, information, time, authority, risk — and what they do differently.\n\n**3.**\t**Draft links naming actor, action, and prompting condition.** Prefer small checkable links; \"the culture shifted\" is a placeholder, not a link.\n\n**4.**\tAttach support per link: observation, records, testimony, or labeled inference. Support borrowed from the whole chain's plausibility is no support; mark it.\n\n**5.**\tCheck direction and feedback: whether lower-level adaptations alter the upper condition, and where delays, thresholds, or reversals sit.\n\n**6.**\tBuild a rival chain — different steps, or the outcome without the upper condition. If none can be imagined, the chain is being treated as definition, not explanation.\n\n**7.**\tMark gaps and what would fill each, converting the explanation into a targeted research agenda.",
+    "tools_and_techniques": "Section 10 recommends mechanism bridging: supply steps connecting individual action to institutional pattern and back, marking unsupported transitions. Its distortion is narrative smoothness — continuous telling feels like continuous support — so support is recorded per link, not per story.\n\nImplied companions: dependency mapping, process tracing within a case, and diagrams with arrows labeled by actor and condition. Substitution rule: another tool is acceptable when it preserves the inference — stated, separately supportable transitions — and fits the setting better; a links-and-evidence table beats diagrams inviting decorative arrows.",
+    "output_and_quality_guidance": "Output: an integrated explanation with exposed gaps — end points at their levels, links stated, support per link, rivals considered, gaps marked. It passes if a critic can name a link and the evidence that would break it, and if removing a link visibly weakens the connection. A chain surviving every finding is unfalsifiable, not robust. A complete negative result — end points established, passage unknown — is more useful than a fluent story, because it tells inquiry where to dig.",
+    "worked_example": "A city rewards bus operators for terminal on-time performance; later, drivers skip stops near route ends and passengers report being passed by. The chain: the rule changes what the operator is paid for; managers tighten adherence targets tied to depot evaluations; dispatchers press late drivers to recover time; drivers, unable to recover time in traffic, pass stops with few waiting passengers; those passengers meet unreliability where ridership is thinnest.\n\nEach link needs its support — contract, targets, dispatcher messages, driver testimony, passenger reports by stop and time — and the chain predicts absence where routes have slack, a check. Connecting rule directly to experience (\"performance pay made drivers careless\") blames the wrong link and designs the wrong remedy: discipline, rather than the contract or slack.",
+    "failure_modes_and_corrections": "In black-box leaps, end points are named and 'implementation' is gestured at between them. In narrative glue, story continuity is mistaken for link support. In single-link blame, the most visible, usually lowest-level, actor is treated as the chain's origin. In intent transmission, a rule's purpose is assumed to travel intact through every interpretation. The CTP-specific failure is level decoration — layers displayed with no transition among them, including in elaborations of CTP itself.",
+    "limits_and_handoffs": "Chains simplify branching, looping passages, and they transfer to new settings only together with their enabling conditions (8.4.1). Against infinite regress, proportionality answers: decompose until the links are checkable, then stop. Where a connection is constitutive rather than causal, do not force a causal story onto a definitional relation; 2.4 and 8.7 govern that boundary. Under the handoff rule, the chain licenses claims about the passage it supported, not about the end points' independent truth.",
+    "review_and_closure": "Who must do what differently for this condition to reach that outcome? Which link would we least like examined? Where should the effect be absent if the chain is right?",
+    "completion_check": "The review is complete when links carry support or marked gaps, a rival was considered, and feedback is addressed. Reopening condition: a broken link, a site where the passage differs, or intervention effects the chain did not predict. Where constitutive scope changes, record the boundary, mediation and warrant before extending the result."
+  },
+  "procedure_steps": [
+    {
+      "number": 1,
+      "text": "**State each end point separately, at its level, with conditions.** Premature harmonizing of vocabularies hides the transitions needing statement."
+    },
+    {
+      "number": 2,
+      "text": "Identify who transmits the effect: who encounters the upper condition, what it changes for them — incentives, information, time, authority, risk — and what they do differently."
+    },
+    {
+      "number": 3,
+      "text": "**Draft links naming actor, action, and prompting condition.** Prefer small checkable links; \"the culture shifted\" is a placeholder, not a link."
+    },
+    {
+      "number": 4,
+      "text": "Attach support per link: observation, records, testimony, or labeled inference. Support borrowed from the whole chain's plausibility is no support; mark it."
+    },
+    {
+      "number": 5,
+      "text": "Check direction and feedback: whether lower-level adaptations alter the upper condition, and where delays, thresholds, or reversals sit."
+    },
+    {
+      "number": 6,
+      "text": "Build a rival chain — different steps, or the outcome without the upper condition. If none can be imagined, the chain is being treated as definition, not explanation."
+    },
+    {
+      "number": 7,
+      "text": "Mark gaps and what would fill each, converting the explanation into a targeted research agenda."
+    }
+  ],
+  "semantic_metadata": {
+    "question_types": [
+      "integration",
+      "constructive or trace inquiry"
+    ],
+    "applicable_objects": [
+      "One level or perspective",
+      "Connecting action or mechanism"
+    ],
+    "required_inputs": [
+      "accounts at two levels or perspectives",
+      "relevant connecting action",
+      "scope and supporting evidence"
+    ],
+    "optional_inputs": null,
+    "preconditions": [
+      "Use it whenever explanation spans levels: policy to practice, market conditions to household decisions, organizational design to conduct, or the reverse. It is essential before intervening: interventions act on links, not levels in the abstract. Quick use sketches three or four links and marks the weakest; research use supports each link and tests rivals. Do not force chains where no causal or constitutive passage exists, and do not let chain-building substitute for establishing end points: an elegant mechanism between unestablished claims connects nothing."
+    ],
+    "expected_outputs": [
+      "Integrated explanation"
+    ],
+    "output_quality_criteria": [
+      "Output: an integrated explanation with exposed gaps — end points at their levels, links stated, support per link, rivals considered, gaps marked. It passes if a critic can name a link and the evidence that would break it, and if removing a link visibly weakens the connection. A chain surviving every finding is unfalsifiable, not robust. A complete negative result — end points established, passage unknown — is more useful than a fluent story, because it tells inquiry where to dig."
+    ],
+    "applicability_conditions": [
+      "Use it whenever explanation spans levels: policy to practice, market conditions to household decisions, organizational design to conduct, or the reverse. It is essential before intervening: interventions act on links, not levels in the abstract. Quick use sketches three or four links and marks the weakest; research use supports each link and tests rivals. Do not force chains where no causal or constitutive passage exists, and do not let chain-building substitute for establishing end points: an elegant mechanism between unestablished claims connects nothing."
+    ],
+    "exclusion_conditions": [
+      "Chains simplify branching, looping passages, and they transfer to new settings only together with their enabling conditions (8.4.1). Against infinite regress, proportionality answers: decompose until the links are checkable, then stop. Where a connection is constitutive rather than causal, do not force a causal story onto a definitional relation; 2.4 and 8.7 govern that boundary. Under the handoff rule, the chain licenses claims about the passage it supported, not about the end points' independent truth."
+    ],
+    "dependencies": null,
+    "complementary_operations": [],
+    "alternative_operations": null,
+    "handoff_conditions": [
+      "Chains simplify branching, looping passages, and they transfer to new settings only together with their enabling conditions (8.4.1). Against infinite regress, proportionality answers: decompose until the links are checkable, then stop. Where a connection is constitutive rather than causal, do not force a causal story onto a definitional relation; 2.4 and 8.7 govern that boundary. Under the handoff rule, the chain licenses claims about the passage it supported, not about the end points' independent truth."
+    ],
+    "epistemic_limitations": [
+      "Chains simplify branching, looping passages, and they transfer to new settings only together with their enabling conditions (8.4.1). Against infinite regress, proportionality answers: decompose until the links are checkable, then stop. Where a connection is constitutive rather than causal, do not force a causal story onto a definitional relation; 2.4 and 8.7 govern that boundary. Under the handoff rule, the chain licenses claims about the passage it supported, not about the end points' independent truth."
+    ],
+    "completion_criteria": [
+      "The review is complete when links carry support or marked gaps, a rival was considered, and feedback is addressed. Reopening condition: a broken link, a site where the passage differs, or intervention effects the chain did not predict. Where constitutive scope changes, record the boundary, mediation and warrant before extending the result."
+    ],
+    "reopening_conditions": null
+  },
+  "scholarly_provenance": [
+    {
+      "source_id": "complex",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Build a connecting explanation: One level or perspective; Connecting action or mechanism; Integrated explanation. Component-level rationale: Integrates different levels and situated accounts via warranted connecting processes while preserving scopes. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    },
+    {
+      "source_id": "systems",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Build a connecting explanation: One level or perspective; Connecting action or mechanism; Integrated explanation. Component-level rationale: Integrates different levels and situated accounts via warranted connecting processes while preserving scopes. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    }
+  ],
+  "contract_review": {
+    "input_classification": "provisional information slots; missing evidence must remain explicit",
+    "criteria_form": "natural-language guidance; not machine predicates",
+    "execution_status": "not an executable operation"
+  }
+}

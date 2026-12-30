@@ -1,0 +1,121 @@
+{
+  "id": "6.6.1",
+  "name": "Name the displaced alternative",
+  "domain_id": "6.0",
+  "component_id": "6.6",
+  "source": {
+    "edition": "2.0",
+    "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+    "path": "pages/6-0-evaluation-and-intellectual-judgment/6-6-trade-off-and-opportunity-reasoning.md",
+    "blob_sha": "1599510815b8130aa39a7168306b6d53d33d6c67",
+    "line_start": 29,
+    "line_end": 94,
+    "route": "6-6-trade-off-and-opportunity-reasoning.html#6-6-1-name-the-displaced-alternative"
+  },
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "status": "draft normalized natural-language contract; formal semantics and author review pending",
+  "source_fields": {
+    "in_practice": "Identify the best credible use of the same scarce capacity, because that is the real rival to any proposal. Two initiatives may have separate budgets yet compete for the same experienced organizer, and the opportunity cost lies in what that organizer could otherwise accomplish.",
+    "definition": "Naming the displaced alternative is the opportunity-cost operation that identifies the capacity a decision actually binds and the best credible alternative use of that same capacity, over the same period, that choosing would foreclose. Its characteristic output states the decision as this over that, with the rival's beneficiaries and the losers named; unlike testing whether the conflict persists (6.6.2), it establishes what the conflict is before asking whether redesign can dissolve it.",
+    "purpose": "Decisions are usually framed as an option versus nothing — fund this or leave the need unmet — which guarantees approval, since almost any worthwhile option beats nothing. The real comparison is the best other use of the same scarce capacity, often invisible because it lives in another budget or person's calendar. This operation drags that rival into the decision: the option may still win, but against a named alternative whose beneficiaries will not receive its benefits.\n\nWithin 6.6 it comes first: testing persistence (6.6.2) presupposes knowing what conflicts. It depends on 6.4 (whose objectives the rival serves) and 6.5 (credible costs), and hands 6.7 the losers' identities.",
+    "key_distinctions": "•\tScarce capacity is whatever actually binds, whether money, skilled time, attention, space, trust, or a seasonal window.\n\n•\tThe displaced alternative is the best credible use forgone: feasible and genuinely available, not a fantasy blocker or a straw rival.\n\n•\tOpportunity cost is that displaced value, reckoned incrementally over the same period, and it is distinct from both budget cost, which is expenditure, and sunk cost, which is already spent.\n\n•\tComplementarity is the opposite configuration, in which one use raises another's value; claimed complementarities need a mechanism, not just adjacency.\n\n•\tDominance means an option is at least as good on every objective and better on one, so check for it before agonizing over a trade-off.",
+    "applicability_guidance": "Use it when a decision commits capacity with other credible uses, when the case rests on comparison with inaction, when separate budgets mask a shared bottleneck, or when \"we can do both\" names nothing that expands. Quick use: one sentence naming the rival. Genuinely idle capacity has near-zero opportunity cost; saying so, after checking, is the complete result.",
+    "input_guidance": "You need (1) the capacity committed, in its binding form and period; (2) candidate alternatives, checked for credibility under 6.5; (3) the expected outcomes of the chosen option and the best alternative over the same period; and (4) the beneficiaries of each. Without outcome estimates, compare in concrete terms such as hours, cases, or milestones, state the uncertainty, and mark rankings as priority-based rather than measured.",
+    "procedure_guidance": "**1.**\t**Identify the binding capacity.** What runs out first — money, a named person's hours, attention, goodwill? Treat multiple constraints separately.\n\n**2.**\tList credible alternatives, including continuing current work; screen out fantasy or unavailable options.\n\n**3.**\tSelect the best displaced alternative under stated criteria; if ranking turns on contested priorities, carry two candidates.\n\n**4.**\t**Compare incrementally, same period.** Mismatched horizons manufacture false bargains.\n\n**5.**\tName who loses and whether they have other routes to the foregone benefits.\n\n**6.**\t**Check dominance and complementarity.** If dominant, stop; if complementary, specify the mechanism.\n\n**7.**\tRecord the choice as this over that.",
+    "tools_and_techniques": "Section 10 recommends opportunity cost analysis over a matched period; a capacity ledger (who is committed to what, until when) reveals constraints budgets hide. Its distortion is commensuration pressure — forcing unlike outcomes into one metric when the honest output is two descriptions plus an explicit priority. Substitutes must preserve a named credible rival with identified losers.",
+    "output_and_quality_guidance": "The output names the displaced alternative, contested capacity, matched-period comparison, and losers. Tests: the rival is credible, periods match, losers are named, and capacity is real, not merely budgeted. No credible rival — genuinely idle capacity, if idleness was checked — is a complete negative result licensing proceeding.",
+    "worked_example": "A tenants' organization can staff one new campaign. A citywide policy campaign, compared against doing nothing, easily wins. The displaced alternative: the same two organizers running a building-by-building repair campaign where relationships exist. Binding capacity is organizer time and resident trust, not separate grant lines. Over twelve months, uncertain diffuse gains compete with concrete repairs for named households lacking other remedies.\n\nThe policy campaign may still win — under an explicit priority, perhaps sequenced, not pretended simultaneous. Using an empty meeting room, by contrast, displaces nothing. Note what changed between the two cases: not the options' intrinsic merit, but whether a credible rival for the same capacity existed in the same period — which is why the capacity and the period must be named before any ranking begins.",
+    "failure_modes_and_corrections": "The nothing baseline compares an option against inaction, which flatters almost any proposal. The budget silo misses the shared people and attention that separate funding lines conceal.\n\nThe fantasy rival invokes an unavailable alternative to block any action, whereas the straw rival invents a weak one to ratify a foregone conclusion, and a period mismatch compares one option's year against another's quarter. CTP is misused when a displaced alternative is named decoratively in an appendix while the decision proceeds on the nothing baseline, or when rivals are generated endlessly to delay a choice whose real rival is already named.",
+    "limits_and_handoffs": "It cannot rank objectives; where the rival depends on contested priorities, it exposes that dependence (6.3, 6.4). Incommensurable values may legitimately yield a structured comparison plus stated priority, not one metric. Design-away is 6.6.2; bearer and remedy, 6.7. \"Opportunity cost considered\" never substitutes for naming the alternative.",
+    "review_and_closure": "What capacity actually binds? What is the best credible other use of it, in this period? Who loses that use's benefits, and what alternatives do they have? Are we comparing against the rival or against nothing?",
+    "completion_check": "The review is complete when the decision can be stated as choosing this over that, with losers named. Reopen the inquiry when capacity changes, a new credible rival appears, or the chosen option's timeline slips into another period's capacity."
+  },
+  "procedure_steps": [
+    {
+      "number": 1,
+      "text": "**Identify the binding capacity.** What runs out first — money, a named person's hours, attention, goodwill? Treat multiple constraints separately."
+    },
+    {
+      "number": 2,
+      "text": "List credible alternatives, including continuing current work; screen out fantasy or unavailable options."
+    },
+    {
+      "number": 3,
+      "text": "Select the best displaced alternative under stated criteria; if ranking turns on contested priorities, carry two candidates."
+    },
+    {
+      "number": 4,
+      "text": "**Compare incrementally, same period.** Mismatched horizons manufacture false bargains."
+    },
+    {
+      "number": 5,
+      "text": "Name who loses and whether they have other routes to the foregone benefits."
+    },
+    {
+      "number": 6,
+      "text": "**Check dominance and complementarity.** If dominant, stop; if complementary, specify the mechanism."
+    },
+    {
+      "number": 7,
+      "text": "Record the choice as this over that."
+    }
+  ],
+  "semantic_metadata": {
+    "question_types": [
+      "trade-off",
+      "comparative or discriminating inquiry"
+    ],
+    "applicable_objects": [
+      "Proposed use of scarce capability",
+      "Best credible displaced use"
+    ],
+    "required_inputs": [
+      "proposed use",
+      "scarce resources or capacity",
+      "best credible alternatives"
+    ],
+    "optional_inputs": null,
+    "preconditions": [
+      "Use it when a decision commits capacity with other credible uses, when the case rests on comparison with inaction, when separate budgets mask a shared bottleneck, or when \"we can do both\" names nothing that expands. Quick use: one sentence naming the rival. Genuinely idle capacity has near-zero opportunity cost; saying so, after checking, is the complete result."
+    ],
+    "expected_outputs": [
+      "Opportunity cost"
+    ],
+    "output_quality_criteria": [
+      "The output names the displaced alternative, contested capacity, matched-period comparison, and losers. Tests: the rival is credible, periods match, losers are named, and capacity is real, not merely budgeted. No credible rival — genuinely idle capacity, if idleness was checked — is a complete negative result licensing proceeding."
+    ],
+    "applicability_conditions": [
+      "Use it when a decision commits capacity with other credible uses, when the case rests on comparison with inaction, when separate budgets mask a shared bottleneck, or when \"we can do both\" names nothing that expands. Quick use: one sentence naming the rival. Genuinely idle capacity has near-zero opportunity cost; saying so, after checking, is the complete result."
+    ],
+    "exclusion_conditions": [
+      "It cannot rank objectives; where the rival depends on contested priorities, it exposes that dependence (6.3, 6.4). Incommensurable values may legitimately yield a structured comparison plus stated priority, not one metric. Design-away is 6.6.2; bearer and remedy, 6.7. \"Opportunity cost considered\" never substitutes for naming the alternative."
+    ],
+    "dependencies": null,
+    "complementary_operations": [],
+    "alternative_operations": null,
+    "handoff_conditions": [
+      "It cannot rank objectives; where the rival depends on contested priorities, it exposes that dependence (6.3, 6.4). Incommensurable values may legitimately yield a structured comparison plus stated priority, not one metric. Design-away is 6.6.2; bearer and remedy, 6.7. \"Opportunity cost considered\" never substitutes for naming the alternative."
+    ],
+    "epistemic_limitations": [
+      "It cannot rank objectives; where the rival depends on contested priorities, it exposes that dependence (6.3, 6.4). Incommensurable values may legitimately yield a structured comparison plus stated priority, not one metric. Design-away is 6.6.2; bearer and remedy, 6.7. \"Opportunity cost considered\" never substitutes for naming the alternative."
+    ],
+    "completion_criteria": [
+      "The review is complete when the decision can be stated as choosing this over that, with losers named. Reopen the inquiry when capacity changes, a new credible rival appears, or the chosen option's timeline slips into another period's capacity."
+    ],
+    "reopening_conditions": null
+  },
+  "scholarly_provenance": [
+    {
+      "source_id": "opportunity",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Name the displaced alternative: Proposed use of scarce capability; Best credible displaced use; Opportunity cost. Component-level rationale: Displaced alternatives and configuration-sensitive trade-offs require explicit scarcity and constraints; common monetary valuation is not always defensible. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    }
+  ],
+  "contract_review": {
+    "input_classification": "provisional information slots; missing evidence must remain explicit",
+    "criteria_form": "natural-language guidance; not machine predicates",
+    "execution_status": "not an executable operation"
+  }
+}

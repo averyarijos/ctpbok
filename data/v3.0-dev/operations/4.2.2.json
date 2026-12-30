@@ -1,0 +1,128 @@
+{
+  "id": "4.2.2",
+  "name": "Test for thresholds",
+  "domain_id": "4.0",
+  "component_id": "4.2",
+  "source": {
+    "edition": "2.0",
+    "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+    "path": "pages/4-0-critical-interrogation/4-2-constitutive-and-parametric-critique.md",
+    "blob_sha": "3f4bb2c8e69ead134a8c5f2cf6cb8aec71ab6c9c",
+    "line_start": 101,
+    "line_end": 164,
+    "route": "4-2-constitutive-and-parametric-critique.html#4-2-2-test-for-thresholds"
+  },
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "status": "draft normalized natural-language contract; formal semantics and author review pending",
+  "source_fields": {
+    "in_practice": "A rule can remain formally intact while a change in degree defeats its operation. A quorum set above the attendance members can sustain, for example, effectively transfers power to whoever acts when the assembly fails to meet.",
+    "definition": "Threshold testing is the comparative operation that varies a control variable across adjacent settings and checks the operating response against the defining relation (4.2.1), in order to locate the interval or zone where a formally intact rule stops operating. It also identifies who acts in the rule's place and whether reversal would restore prior behavior, so its output is a threshold statement with uncertainty and a monitoring tripwire, not a precise tipping point. Identify what can change without replacing the reference configuration, what would reconstitute it, and whose revision authority matters.",
+    "purpose": "The constitutive/parametric distinction (4.2.1) is insufficient alone, because parameters have ranges. Beyond some point, degree becomes kind: a quorum nobody can reach abolishes the assembly as effectively as repeal, formal rights untouched, power passing to whoever acts in its absence.\n\nThreshold analysis catches this transformation, privileged precisely because it never announces itself as structural change. It arrives by increments, each defensible as tuning, or without intent, through drift in what a parameter presupposes — attendance falls, caseloads rise — until a rule designed for one regime operates in another.\n\nIt complements 4.2.1 both ways: showing where variation stops preserving the defining relation, and that a formally unchanged rule may already have ceased to function, so restoration means changing a parameter, not reaffirming a principle. It draws on 4.1 and hands findings to 5.3 and 4.3. Its output is modest: a candidate threshold with an uncertainty interval, not a law of nature.",
+    "key_distinctions": "A threshold is a value or region of a control variable — quorum, caseload, class size — where the operating response changes qualitatively, so that the assembly stops meeting or oversight becomes nominal. A cliff is sharp, whereas a degradation zone erodes function without one breaking point, and confusing the two yields false alarm or false reassurance.\n\nHysteresis means that reversing the parameter does not restore prior behavior, because capacity or trust has been lost in the meantime. Thresholds can also be crossed from the environment side: the rule is unchanged, but sustainable attendance has fallen.",
+    "applicability_guidance": "Use it when a parameter has moved repeatedly one way, a rule operates as ritual or is routinely bypassed, small load increases cause disproportionate failure, or before approving \"minor\" changes to quorums, caseloads, ratios, deadlines, or cutoffs on which a defining relation depends. It adds little where responses are smooth and reversible. Never invoke vague catastrophism — \"a tipping point is near\" — without named variable and response. If the question is whether a feature is constitutive at any setting, 4.2.1 goes first.",
+    "input_guidance": "Per §10.4, you need a control variable and an operating response, each observable: \"sustainable attendance,\" for instance, must become checkable, as typical turnout with its variation, not best-case turnout. You also need the current setting and its history, the defining relation the rule serves (4.2.1) so that \"defeats operation\" has a criterion, and observations at differing settings from history, comparable cases, or trials.\n\nAverages mislead where worst periods govern, since a quorum met on average but missed in winter is missed when it matters. With only one setting ever observed, output a labeled conjecture and the observations that would test it.",
+    "procedure_guidance": "**1.**\tName rule, control variable, and response, tied to the defining relation: not \"the quorum rule\" but \"members deciding in assembly.\"\n\n**2.**\tSet the current setting against the sustainable range of what it presupposes, using typical and adverse values, not peak performance.\n\n**3.**\tCompare adjacent settings around the suspected break, via history, comparable cases, or small reversible variations. Threshold claims need contrast, not extrapolation.\n\n**4.**\tIdentify who acts when the rule fails — officers, staff, the most available, a fallback procedure. Naming the beneficiary is analysis, not gloss.\n\n**5.**\tTest reversibility: would restoring the setting restore behavior, or have membership, skills, and trust decayed? Hysteresis makes tuning errors structural.\n\n**6.**\tLocate the threshold as an interval with uncertainty and evidence for each bound; point estimates overclaim.\n\n**7.**\tSpecify monitoring: observable, frequency, warning level, pre-authorized adjustment. Without a tripwire, findings decay into one-time insights.",
+    "tools_and_techniques": "Section 10 recommends threshold search: compare adjacent settings around a suspected break; check whether reversal restores prior behavior. Its distortion is break-hunting — fitting a cliff to noisy degradation — so test the degradation-zone alternative.\n\nLoad-and-response sketching plots response against variable across the plausible range, forcing commitment to a shape; it distorts when sketch smoothness passes for data. Fallback tracing follows failure to whoever decides by default, distorting if the fallback is assumed illegitimate unexamined. Techniques contrasting behavior across settings and testing reversibility preserve the inference; describing only the current setting does not.",
+    "output_and_quality_guidance": "A threshold statement: variable, candidate threshold or zone with interval, response on each side, who acts beyond it, reversibility, tripwire. \"Defeat\" must be defined via the defining relation before detection, and location supported by adjacent-setting contrast. A complete negative result — no threshold in range, smooth reversible degradation — licenses confident tuning within the established range.",
+    "worked_example": "An advice service guarantees qualified-adviser review of every case; its defining relation is accountable professional judgment, not information delivery. Variable: cases per adviser weekly. Response: whether review engages case specifics. As caseload rises under funding pressure — no rule change — advisers approve summaries untested, then on pattern recognition; formally, all cases are still \"reviewed.\" Comparing busy and quiet periods suggests a degradation zone: error-catching largely vanishes beyond a caseload now routinely exceeded.\n\nFallback tracing shows intake categories and confident junior staff deciding unchecked. Reversal is partial, since departed experienced advisers will not automatically return. Past the zone, this is a different service, to be funded, staffed, or honestly renamed.",
+    "failure_modes_and_corrections": "Formalism verifies that the rule exists and pronounces the arrangement intact, so measure the operating response instead. Cliff invention announces precise tipping points from sparse data; use intervals. Average-case inputs miss seasonal failure, so use adverse-but-ordinary values.\n\nBeneficiary blindness omits who gains discretion when the rule fails. The reversibility assumption ignores hysteresis. Decorative threshold talk, finally, calls every concern a \"tipping point,\" which is CTP misused: the word requires a named variable, a defined response, and adjacent-setting contrast.",
+    "limits_and_handoffs": "Social thresholds are rarely sharp or stable, and announcing one can itself shift behavior, so outputs suit monitoring and cautious design rather than engraving. Against the objection that gradual degradation is a mere trade-off, 4.2.1 supplies the criterion: when the response no longer realizes the defining relation, identity is lost, however gradually. Safe-range design goes to 5.3, breakdown diagnosis to 4.3, and deliberately moved thresholds to 4.7 and 6.0. The handoff rule is to report the interval and the evidence, never a bare point.",
+    "review_and_closure": "At what setting does the rule stop operating, though it remains on the books? Who acts then? Would reversal restore what was lost? What warns before crossing?",
+    "completion_check": "The review is complete when variable and response are tied to the defining relation, adjacent settings contrasted, interval stated, fallback assessed, tripwire set. Reopen the inquiry when presupposed conditions drift, the setting moves again the same way, or fallback becomes routine. Where constitutive scope changes, record the boundary, mediation and warrant before extending the result."
+  },
+  "procedure_steps": [
+    {
+      "number": 1,
+      "text": "Name rule, control variable, and response, tied to the defining relation: not \"the quorum rule\" but \"members deciding in assembly.\""
+    },
+    {
+      "number": 2,
+      "text": "Set the current setting against the sustainable range of what it presupposes, using typical and adverse values, not peak performance."
+    },
+    {
+      "number": 3,
+      "text": "Compare adjacent settings around the suspected break, via history, comparable cases, or small reversible variations. Threshold claims need contrast, not extrapolation."
+    },
+    {
+      "number": 4,
+      "text": "Identify who acts when the rule fails — officers, staff, the most available, a fallback procedure. Naming the beneficiary is analysis, not gloss."
+    },
+    {
+      "number": 5,
+      "text": "Test reversibility: would restoring the setting restore behavior, or have membership, skills, and trust decayed? Hysteresis makes tuning errors structural."
+    },
+    {
+      "number": 6,
+      "text": "Locate the threshold as an interval with uncertainty and evidence for each bound; point estimates overclaim."
+    },
+    {
+      "number": 7,
+      "text": "Specify monitoring: observable, frequency, warning level, pre-authorized adjustment. Without a tripwire, findings decay into one-time insights."
+    }
+  ],
+  "semantic_metadata": {
+    "question_types": [
+      "constitutive-critique",
+      "constructive or trace inquiry"
+    ],
+    "applicable_objects": [
+      "Vary parameter within current rule",
+      "Locate functional threshold"
+    ],
+    "required_inputs": [
+      "current formal rule",
+      "adjustable parameter",
+      "functional requirement and threshold observations"
+    ],
+    "optional_inputs": null,
+    "preconditions": [
+      "Use it when a parameter has moved repeatedly one way, a rule operates as ritual or is routinely bypassed, small load increases cause disproportionate failure, or before approving \"minor\" changes to quorums, caseloads, ratios, deadlines, or cutoffs on which a defining relation depends. It adds little where responses are smooth and reversible. Never invoke vague catastrophism — \"a tipping point is near\" — without named variable and response. If the question is whether a feature is constitutive at any setting, 4.2.1 goes first."
+    ],
+    "expected_outputs": [
+      "Change in operation despite formal continuity"
+    ],
+    "output_quality_criteria": [
+      "A threshold statement: variable, candidate threshold or zone with interval, response on each side, who acts beyond it, reversibility, tripwire. \"Defeat\" must be defined via the defining relation before detection, and location supported by adjacent-setting contrast. A complete negative result — no threshold in range, smooth reversible degradation — licenses confident tuning within the established range."
+    ],
+    "applicability_conditions": [
+      "Use it when a parameter has moved repeatedly one way, a rule operates as ritual or is routinely bypassed, small load increases cause disproportionate failure, or before approving \"minor\" changes to quorums, caseloads, ratios, deadlines, or cutoffs on which a defining relation depends. It adds little where responses are smooth and reversible. Never invoke vague catastrophism — \"a tipping point is near\" — without named variable and response. If the question is whether a feature is constitutive at any setting, 4.2.1 goes first."
+    ],
+    "exclusion_conditions": [
+      "Social thresholds are rarely sharp or stable, and announcing one can itself shift behavior, so outputs suit monitoring and cautious design rather than engraving. Against the objection that gradual degradation is a mere trade-off, 4.2.1 supplies the criterion: when the response no longer realizes the defining relation, identity is lost, however gradually. Safe-range design goes to 5.3, breakdown diagnosis to 4.3, and deliberately moved thresholds to 4.7 and 6.0. The handoff rule is to report the interval and the evidence, never a bare point."
+    ],
+    "dependencies": null,
+    "complementary_operations": [],
+    "alternative_operations": null,
+    "handoff_conditions": [
+      "Social thresholds are rarely sharp or stable, and announcing one can itself shift behavior, so outputs suit monitoring and cautious design rather than engraving. Against the objection that gradual degradation is a mere trade-off, 4.2.1 supplies the criterion: when the response no longer realizes the defining relation, identity is lost, however gradually. Safe-range design goes to 5.3, breakdown diagnosis to 4.3, and deliberately moved thresholds to 4.7 and 6.0. The handoff rule is to report the interval and the evidence, never a bare point.",
+      "5.3.2: Where a functional threshold varies across other parameter settings, explore combinations."
+    ],
+    "epistemic_limitations": [
+      "Social thresholds are rarely sharp or stable, and announcing one can itself shift behavior, so outputs suit monitoring and cautious design rather than engraving. Against the objection that gradual degradation is a mere trade-off, 4.2.1 supplies the criterion: when the response no longer realizes the defining relation, identity is lost, however gradually. Safe-range design goes to 5.3, breakdown diagnosis to 4.3, and deliberately moved thresholds to 4.7 and 6.0. The handoff rule is to report the interval and the evidence, never a bare point."
+    ],
+    "completion_criteria": [
+      "The review is complete when variable and response are tied to the defining relation, adjacent settings contrasted, interval stated, fallback assessed, tripwire set. Reopen the inquiry when presupposed conditions drift, the setting moves again the same way, or fallback becomes routine. Where constitutive scope changes, record the boundary, mediation and warrant before extending the result."
+    ],
+    "reopening_conditions": null
+  },
+  "scholarly_provenance": [
+    {
+      "source_id": "sensitivity",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Test for thresholds: Vary parameter within current rule; Locate functional threshold; Change in operation despite formal continuity. Component-level rationale: Constitutive identity differs from parameter change; thresholds can alter function without formal reclassification. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    },
+    {
+      "source_id": "identity",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Test for thresholds: Vary parameter within current rule; Locate functional threshold; Change in operation despite formal continuity. Component-level rationale: Constitutive identity differs from parameter change; thresholds can alter function without formal reclassification. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    }
+  ],
+  "contract_review": {
+    "input_classification": "provisional information slots; missing evidence must remain explicit",
+    "criteria_form": "natural-language guidance; not machine predicates",
+    "execution_status": "not an executable operation"
+  }
+}

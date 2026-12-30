@@ -1,0 +1,127 @@
+{
+  "id": "3.7.1",
+  "name": "Order and delay",
+  "domain_id": "3.0",
+  "component_id": "3.7",
+  "source": {
+    "edition": "2.0",
+    "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+    "path": "pages/3-0-analysis-of-actuality/3-7-processual-and-temporal-thinking.md",
+    "blob_sha": "b93a36918e866483eb123a20256387a6ae007503",
+    "line_start": 37,
+    "line_end": 100,
+    "route": "3-7-processual-and-temporal-thinking.html#3-7-1-order-and-delay"
+  },
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "status": "draft normalized natural-language contract; formal semantics and author review pending",
+  "source_fields": {
+    "in_practice": "Reconstruct when a condition changed, when actors could observe it and when effects could reasonably appear. A training program can temporarily reduce output, for example, because experienced workers spend time teaching before new staff work independently.",
+    "definition": "Order-and-delay analysis reconstructs, for a specified change and attributed effect, when the condition changed, when actors could observe it, when it was recorded, and how long the intervening mechanism would need before an effect could reasonably appear. By separating decision, implementation, and exposure and marking uncertain orderings, it yields the earliest defensible evaluation date and constrains, but does not establish, causal attribution in 3.6.",
+    "purpose": "This operation addresses judging a change on the wrong clock. Interventions are declared failures during the interval when they predictably depress performance, credited with improvements that began earlier, or blamed for deteriorations already in motion; actors are faulted for not responding to information not yet available to them. Each error collapses three distinct moments — when something changed, when actors could observe it, and when effects could reasonably appear — into one date, usually a decision or announcement.\n\nDone well, it converts an argument about success into a checkable sequence with explicit lags, so evaluation waits for the right moment. It precedes causal attribution (3.6) — order first — and feeds 3.7.2, where delay often explains a still-growing stock.",
+    "key_distinctions": "•\tEvent time, observation time, and recording time mark when a condition changed, when actors could perceive it, and when it entered a record. Using the recording date as the event date manufactures false sequences.\n\n•\tDecision, implementation, and exposure are distinct: approving a change, putting it in place, and when its targets actually encounter it. Effects can only follow exposure.\n\n•\tWaiting is time spent untouched in a queue, whereas active work is time being worked on. Total elapsed time hides which dominates, and the remedies differ.\n\n•\tA delay is a lag before a process starts or an effect appears, while duration is how long the process takes. Shortening one does nothing for the other.\n\n•\tThe transient is the temporary pattern during adjustment, such as output dipping during training, whereas the steady state is the settled pattern. Judging the transient as the outcome is the target error.",
+    "applicability_guidance": "Use it when an evaluation date is contested, results look paradoxical (effort up, outcomes down), blame turns on who knew what when, or before setting a pilot's review point. Three dates and an expected lag suffice for low-stakes checks, while consequential judgments warrant full reconstruction. It adds little where timing is irrelevant, and it must not force parallel or feedback processes into one line, so mark simultaneity and hand loop structure to 3.5.2.",
+    "input_guidance": "You need dated events - decisions, start and exposure points, and observed changes - each sourced and typed as event, observation, or recording time. You also need the expected mechanism, plain enough to imply a lag for each link, who received what information when if responsibility is at issue, and pre-change baseline observations. Where only recording dates survive, state uncertainty as a range and mark undecidable orderings rather than choosing the convenient one.",
+    "procedure_guidance": "**1.**\t**State the claim being timed.** Name the change and the attributed effect; specify which outcome, for whom. Vague claims cannot be sequenced.\n\n**2.**\t**List events with three dates each.** When each occurred, when actors could observe it, and when it was recorded, with sources. Gaps between the three are findings.\n\n**3.**\t**Separate decision, implementation, and exposure.** If exposure was staggered across teams or sites, record the stagger; aggregate dates conceal it.\n\n**4.**\t**Derive the expected lag from the mechanism.** Assign each link a plausible duration, including predictable transients such as training dips. This yields the earliest date an effect could appear.\n\n**5.**\t**Mark parallel activity and waiting.** Note concurrent changes; decompose elapsed time into waiting and active work where records allow.\n\n**6.**\t**Compare observed changes against the expected window.** Changes before exposure cannot be effects; inside the transient they are ambiguous; after the lag they are candidates for attribution in 3.6.\n\n**7.**\t**Record uncertain orderings explicitly.** List alternatives and what each implies instead of silently resolving them. Order matters in steps 1–4: derive the lag before examining outcomes, or it will be fitted to them. Steps 5–7 can iterate.",
+    "tools_and_techniques": "Section 10 recommends timeline reconstruction: a dated, sourced sequence distinguishing occurrence from recording, waiting from active work, and parallel activity. Its distortion is false precision, a neat line implying unsupported certainty, countered by drawing uncertain events as ranges. A lag table supplements it with one row per mechanism link, its expected duration, and the observation confirming it elapsed. Substitute freely if the three-date distinction and visible uncertainty survive.",
+    "output_and_quality_guidance": "The result is an ordered sequence with identified delays, the earliest plausible effect date, and uncertain orderings listed. It passes if each date has a source, no effect is claimed before exposure plus lag, and transients are labeled. A complete negative result, in which records cannot establish whether change preceded outcome, validly suspends attribution.",
+    "worked_example": "A clinic introduces a triage protocol to cut waits; after six weeks average waits are worse and managers propose abandoning it. Reconstruction shows decision in week 0, training weeks 1–3 (experienced nurses teaching instead of triaging), full exposure only in week 4, and a mechanism needing several weeks of full operation before average waits — which include cases already waiting — can fall.\n\nWeek 6 sits inside the transient. The warranted judgment is not \"it works\" but \"not yet testable; measure after the lag, tracking new arrivals separately from the inherited queue.\" Contrast: a workplace credits an incentive scheme for rising output, but the timeline shows output rising two months before exposure, after an equipment repair — order alone dissolves the credit.",
+    "failure_modes_and_corrections": "In the announcement-date fallacy, effects are dated from decision rather than exposure, and in recording-time substitution, logging is treated as occurrence. Transient-as-verdict judges during the predictable dip, while a retrofitted lag is chosen after seeing results. Linear forcing flattens parallel or feedback processes into one chain, and the CTP misuse is decorative sequencing when no claim turns on timing.",
+    "limits_and_handoffs": "Sequence constrains causation without establishing it, and rivals fitting the same timeline are tested in 3.6. Dates no record preserves cannot be recovered, and lag estimates inherit the assumed mechanism's errors. Hand growing stocks to 3.7.2 and long-horizon formation to 3.8. \"Consistent with an effect after the expected lag\" is the strongest claim this operation alone supports.",
+    "review_and_closure": "When did the condition change, and when could each actor observe it? What must happen before an effect, and how long should it take? Is measurement inside a transient?",
+    "completion_check": "The review is complete when dates are sourced and typed, exposure and lag explicit, uncertain orderings listed, and the earliest defensible evaluation date stated. Reopen the review if new records shift a date across the exposure boundary, or the lag expires without the predicted change."
+  },
+  "procedure_steps": [
+    {
+      "number": 1,
+      "text": "**State the claim being timed.** Name the change and the attributed effect; specify which outcome, for whom. Vague claims cannot be sequenced."
+    },
+    {
+      "number": 2,
+      "text": "**List events with three dates each.** When each occurred, when actors could observe it, and when it was recorded, with sources. Gaps between the three are findings."
+    },
+    {
+      "number": 3,
+      "text": "**Separate decision, implementation, and exposure.** If exposure was staggered across teams or sites, record the stagger; aggregate dates conceal it."
+    },
+    {
+      "number": 4,
+      "text": "**Derive the expected lag from the mechanism.** Assign each link a plausible duration, including predictable transients such as training dips. This yields the earliest date an effect could appear."
+    },
+    {
+      "number": 5,
+      "text": "**Mark parallel activity and waiting.** Note concurrent changes; decompose elapsed time into waiting and active work where records allow."
+    },
+    {
+      "number": 6,
+      "text": "**Compare observed changes against the expected window.** Changes before exposure cannot be effects; inside the transient they are ambiguous; after the lag they are candidates for attribution in 3.6."
+    },
+    {
+      "number": 7,
+      "text": "**Record uncertain orderings explicitly.** List alternatives and what each implies instead of silently resolving them. Order matters in steps 1–4: derive the lag before examining outcomes, or it will be fitted to them. Steps 5–7 can iterate."
+    }
+  ],
+  "semantic_metadata": {
+    "question_types": [
+      "temporal",
+      "constructive or trace inquiry"
+    ],
+    "applicable_objects": [
+      "Change in condition",
+      "Visibility, lag and action"
+    ],
+    "required_inputs": [
+      "changes and events",
+      "times or sequence",
+      "lags and relevant observers"
+    ],
+    "optional_inputs": null,
+    "preconditions": [
+      "Use it when an evaluation date is contested, results look paradoxical (effort up, outcomes down), blame turns on who knew what when, or before setting a pilot's review point. Three dates and an expected lag suffice for low-stakes checks, while consequential judgments warrant full reconstruction. It adds little where timing is irrelevant, and it must not force parallel or feedback processes into one line, so mark simultaneity and hand loop structure to 3.5.2."
+    ],
+    "expected_outputs": [
+      "Timed consequences and uncertainty"
+    ],
+    "output_quality_criteria": [
+      "The result is an ordered sequence with identified delays, the earliest plausible effect date, and uncertain orderings listed. It passes if each date has a source, no effect is claimed before exposure plus lag, and transients are labeled. A complete negative result, in which records cannot establish whether change preceded outcome, validly suspends attribution."
+    ],
+    "applicability_conditions": [
+      "Use it when an evaluation date is contested, results look paradoxical (effort up, outcomes down), blame turns on who knew what when, or before setting a pilot's review point. Three dates and an expected lag suffice for low-stakes checks, while consequential judgments warrant full reconstruction. It adds little where timing is irrelevant, and it must not force parallel or feedback processes into one line, so mark simultaneity and hand loop structure to 3.5.2."
+    ],
+    "exclusion_conditions": [
+      "Sequence constrains causation without establishing it, and rivals fitting the same timeline are tested in 3.6. Dates no record preserves cannot be recovered, and lag estimates inherit the assumed mechanism's errors. Hand growing stocks to 3.7.2 and long-horizon formation to 3.8. \"Consistent with an effect after the expected lag\" is the strongest claim this operation alone supports."
+    ],
+    "dependencies": null,
+    "complementary_operations": [],
+    "alternative_operations": null,
+    "handoff_conditions": [
+      "Sequence constrains causation without establishing it, and rivals fitting the same timeline are tested in 3.6. Dates no record preserves cannot be recovered, and lag estimates inherit the assumed mechanism's errors. Hand growing stocks to 3.7.2 and long-horizon formation to 3.8. \"Consistent with an effect after the expected lag\" is the strongest claim this operation alone supports."
+    ],
+    "epistemic_limitations": [
+      "Sequence constrains causation without establishing it, and rivals fitting the same timeline are tested in 3.6. Dates no record preserves cannot be recovered, and lag estimates inherit the assumed mechanism's errors. Hand growing stocks to 3.7.2 and long-horizon formation to 3.8. \"Consistent with an effect after the expected lag\" is the strongest claim this operation alone supports."
+    ],
+    "completion_criteria": [
+      "The review is complete when dates are sourced and typed, exposure and lag explicit, uncertain orderings listed, and the earliest defensible evaluation date stated. Reopen the review if new records shift a date across the exposure boundary, or the lag expires without the predicted change."
+    ],
+    "reopening_conditions": null
+  },
+  "scholarly_provenance": [
+    {
+      "source_id": "feedback",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Order and delay: Change in condition; Visibility, lag and action; Timed consequences and uncertainty. Component-level rationale: Temporal processes include feedback, accumulation and lag; a qualitative trace does not alone quantify a dynamic model. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    },
+    {
+      "source_id": "path",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Order and delay: Change in condition; Visibility, lag and action; Timed consequences and uncertainty. Component-level rationale: Temporal processes include feedback, accumulation and lag; a qualitative trace does not alone quantify a dynamic model. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    }
+  ],
+  "contract_review": {
+    "input_classification": "provisional information slots; missing evidence must remain explicit",
+    "criteria_form": "natural-language guidance; not machine predicates",
+    "execution_status": "not an executable operation"
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "id": "5.4.2",
+  "name": "Identify residual differences",
+  "domain_id": "5.0",
+  "component_id": "5.4",
+  "source": {
+    "edition": "2.0",
+    "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+    "path": "pages/5-0-analysis-of-possibility/5-4-functional-equivalence-and-substitution.md",
+    "blob_sha": "7345585cd9d1754b7da2c323d0f2be9bd0b4c788",
+    "line_start": 83,
+    "line_end": 142,
+    "route": "5-4-functional-equivalence-and-substitution.html#5-4-2-identify-residual-differences"
+  },
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "status": "draft normalized natural-language contract; formal semantics and author review pending",
+  "source_fields": {
+    "in_practice": "Ask what the original arrangement supplied incidentally. A staffed desk may detect confusion, explain eligibility, and help someone complete a request, so decide which secondary functions must survive substitution and who will perform them.",
+    "definition": "Identifying residual differences is the operation that, for a candidate meeting or nearly meeting the 5.4.1 specification, inventories the consequential differences the specification does not capture — incidental functions, latent burdens, distributional and control differences, and divergence in exception and recovery — and classifies each as dispensable, compensable, constitutive, or disqualifying. Its output is a residual register and a bounded equivalence statement, not a weighing of whether the differences are worth accepting.",
+    "purpose": "Where 5.4.1 abstracts, this operation restores what abstraction set aside. Working arrangements supply more than their stated function: training newcomers, creating records, conferring legitimacy, absorbing conflict, detecting anomalies, offering somewhere to go when the routine path fails. Substitutes rarely reproduce that penumbra and introduce their own — new burdens, gatekeepers, failure modes, distributions of control. Uninventoried residuals surface after substitution as unexplained losses, usually borne by those least able to absorb them and misread as resistance to change.\n\nDone well, a binary verdict becomes a structured account of how far equivalence extends and which differences require judgment, compensation, or redesign. Some residuals are dispensable, some reassigned, some disqualifying, some proof the specification was incomplete. The operation bridges to 5.5, where reassigned functions need owners and interfaces, and 6.6, where surviving differences are weighed.",
+    "key_distinctions": "A residual difference is any consequential difference the specification does not capture or settle. Distinguish incidental functions supplied unasked, latent burdens imposed unannounced (form-filling or vigilance shifted onto users), and distributional differences where aggregates match but who gains, waits, or bears failure changes; control differences, by contrast, concern who can inspect, override, appeal, or shut the mechanism down. A difference is compensable if another actor can supply the missing function acceptably, and constitutive if losing it changes the activity's nature, in which case it returns to the specification. Throughout, distinguish routine operation from exception and recovery, where substitutes most often diverge.",
+    "applicability_guidance": "Use it after a candidate passes or nearly passes 5.4.1, and whenever a substitute is called \"the same, only cheaper, faster, or more democratic.\" It is essential when a human, relational incumbent meets an automated substitute, and vice versa. A short list with owners suffices for reversible, low-stakes swaps; irreversible removal of a service, role, or right warrants the full comparison with affected parties present. Do not use it as indefinite delay — weighing belongs to 6.6 — or before any specification exists, when every difference looks decisive.",
+    "input_guidance": "You need the frozen 5.4.1 specification with its assumptions, and candidates described concretely in staffing, hours, authority, records, and failure behavior. You also need incidental-work accounts from users and front-line workers, not managers alone; with only official descriptions, state that incidental functions are likely undercounted.\n\nAdd routine and exceptional cases across user groups, and an account of who currently absorbs failure — apologizes, retries, pays, goes without — since substitution moves that absorption silently. Mark judgments about merely proposed candidates as projected.",
+    "procedure_guidance": "**1.**\tList incidental functions by asking users and workers what else the arrangement does, what they would miss, what it quietly prevents.\n\n**2.**\tWalk one routine and one exceptional case per major user group through each candidate, narrating handoffs, records, remedies.\n\n**3.**\tRecord differences under burden, control, access, risk, record, legitimacy, recovery, noting bearers.\n\n**4.**\tClassify each as dispensable, compensable, constitutive, or disqualifying, with reasons; constitutive items revise the specification.\n\n**5.**\tName compensating actors and check capacity and willingness; an unnamed compensator is an unassigned loss.\n\n**6.**\tExamine the substitute's own incidental effects as carefully as the incumbent's.\n\n**7.**\tState bounded equivalence: for these users and cases, divergent on these dimensions, under these conditions.\n\n**8.**\tHand differences to 6.6 and 5.5, recording acceptances and reopening conditions. Inventory precedes classification; later steps iterate.",
+    "tools_and_techniques": "Section 10 recommends the equivalence test: running options through routine and exceptional cases, comparing residual burdens, control, and failure recovery.\n\nIts distortion is case-selection bias; draw cases from failure records and let affected parties challenge them. A residual register (difference, bearer, classification, compensator) keeps the inventory auditable; a burden-shift audit of minutes, costs, and vigilance exposes transfers aggregate savings conceal. Another tool is acceptable when it preserves the inference — a case-grounded inventory with bearers and owners — and fits better.",
+    "output_and_quality_guidance": "The output is a residual register plus a bounded equivalence statement. It passes if every incidental function has a disposition, compensable items have named plausible compensators, exceptional cases were walked, and qualifications survive. A complete negative result — no candidate equivalent once residuals count — legitimately redirects inquiry to redesigning the substitute or reforming the incumbent.",
+    "worked_example": "A warehouse replaces supervisor-arranged shift swaps with a self-service application. Against the specification — equal-grade exchanges with notice, coverage maintained — it passes and is faster. Residuals complicate matters. Supervisors incidentally knew who cared for a sick parent, who must avoid consecutive nights for health reasons, and who was pressured into undesirable shifts; they absorbed conflict and could refuse nominally voluntary swaps.\n\nThe application shifts vigilance onto workers, creates a management-visible record, and advantages those with newer phones and predictable lives. A named coordinator reviewing consecutive-night swaps compensates one residual; protection against coerced swaps is constitutive and returns to the specification. Conclusion: equivalent for routine voluntary swaps, divergent on coercion detection and record exposure, acceptable only with coordinator and data-retention limit. Speed-and-coverage accounting would have found coercion later, as a grievance.",
+    "failure_modes_and_corrections": "In nostalgia inflation, incumbent virtues were performed badly or only for some, while in novelty blindness only the incumbent's penumbra is inventoried. In unassigned compensation, a function is \"covered elsewhere\" by nobody named, and in aggregate equivalence equal averages conceal burdens moved to a minority. Residual maximalism makes every difference a veto. The correction throughout is symmetry, named bearers, and reasoned classification.",
+    "limits_and_handoffs": "This inventories differences without weighing them; worth belongs to 6.6, informed by 6.3 and 4.0. A clean register establishes nothing about logical coherence in detail, technical realizability, material feasibility, historical reachability, sustainable viability, or desirability — 5.6's distinct levels. Because incidental functions are indefinitely describable, proportionality and a stated stopping rule must close the inventory. Handoff rule: pass bearers and classifications intact, never compressed into \"broadly equivalent.\"",
+    "review_and_closure": "What did the original supply incidentally, for whom? What burdens, records, and controls does the substitute add? Where do candidates diverge in exception and recovery? Which residuals are dispensable, compensable, constitutive, disqualifying — decided by whom? Who performs surviving secondary functions?",
+    "completion_check": "The review is complete when the register covers the cases walked, compensators are named, and the statement is bounded. Reopen the inquiry when failure reveals an unlisted function or compensator capacity changes."
+  },
+  "procedure_steps": [
+    {
+      "number": 1,
+      "text": "List incidental functions by asking users and workers what else the arrangement does, what they would miss, what it quietly prevents."
+    },
+    {
+      "number": 2,
+      "text": "Walk one routine and one exceptional case per major user group through each candidate, narrating handoffs, records, remedies."
+    },
+    {
+      "number": 3,
+      "text": "Record differences under burden, control, access, risk, record, legitimacy, recovery, noting bearers."
+    },
+    {
+      "number": 4,
+      "text": "Classify each as dispensable, compensable, constitutive, or disqualifying, with reasons; constitutive items revise the specification."
+    },
+    {
+      "number": 5,
+      "text": "Name compensating actors and check capacity and willingness; an unnamed compensator is an unassigned loss."
+    },
+    {
+      "number": 6,
+      "text": "Examine the substitute's own incidental effects as carefully as the incumbent's."
+    },
+    {
+      "number": 7,
+      "text": "State bounded equivalence: for these users and cases, divergent on these dimensions, under these conditions."
+    },
+    {
+      "number": 8,
+      "text": "Hand differences to 6.6 and 5.5, recording acceptances and reopening conditions. Inventory precedes classification; later steps iterate."
+    }
+  ],
+  "semantic_metadata": {
+    "question_types": [
+      "functional-equivalence",
+      "comparative or discriminating inquiry"
+    ],
+    "applicable_objects": [
+      "Original primary and incidental services",
+      "Replacement services and omissions"
+    ],
+    "required_inputs": [
+      "original and replacement arrangements",
+      "primary and incidental functions",
+      "users and constraints"
+    ],
+    "optional_inputs": null,
+    "preconditions": [
+      "Use it after a candidate passes or nearly passes 5.4.1, and whenever a substitute is called \"the same, only cheaper, faster, or more democratic.\" It is essential when a human, relational incumbent meets an automated substitute, and vice versa. A short list with owners suffices for reversible, low-stakes swaps; irreversible removal of a service, role, or right warrants the full comparison with affected parties present. Do not use it as indefinite delay — weighing belongs to 6.6 — or before any specification exists, when every difference looks decisive."
+    ],
+    "expected_outputs": [
+      "Residual differences and mitigation"
+    ],
+    "output_quality_criteria": [
+      "The output is a residual register plus a bounded equivalence statement. It passes if every incidental function has a disposition, compensable items have named plausible compensators, exceptional cases were walked, and qualifications survive. A complete negative result — no candidate equivalent once residuals count — legitimately redirects inquiry to redesigning the substitute or reforming the incumbent."
+    ],
+    "applicability_conditions": [
+      "Use it after a candidate passes or nearly passes 5.4.1, and whenever a substitute is called \"the same, only cheaper, faster, or more democratic.\" It is essential when a human, relational incumbent meets an automated substitute, and vice versa. A short list with owners suffices for reversible, low-stakes swaps; irreversible removal of a service, role, or right warrants the full comparison with affected parties present. Do not use it as indefinite delay — weighing belongs to 6.6 — or before any specification exists, when every difference looks decisive."
+    ],
+    "exclusion_conditions": [
+      "This inventories differences without weighing them; worth belongs to 6.6, informed by 6.3 and 4.0. A clean register establishes nothing about logical coherence in detail, technical realizability, material feasibility, historical reachability, sustainable viability, or desirability — 5.6's distinct levels. Because incidental functions are indefinitely describable, proportionality and a stated stopping rule must close the inventory. Handoff rule: pass bearers and classifications intact, never compressed into \"broadly equivalent.\""
+    ],
+    "dependencies": null,
+    "complementary_operations": [],
+    "alternative_operations": null,
+    "handoff_conditions": [
+      "This inventories differences without weighing them; worth belongs to 6.6, informed by 6.3 and 4.0. A clean register establishes nothing about logical coherence in detail, technical realizability, material feasibility, historical reachability, sustainable viability, or desirability — 5.6's distinct levels. Because incidental functions are indefinitely describable, proportionality and a stated stopping rule must close the inventory. Handoff rule: pass bearers and classifications intact, never compressed into \"broadly equivalent.\""
+    ],
+    "epistemic_limitations": [
+      "This inventories differences without weighing them; worth belongs to 6.6, informed by 6.3 and 4.0. A clean register establishes nothing about logical coherence in detail, technical realizability, material feasibility, historical reachability, sustainable viability, or desirability — 5.6's distinct levels. Because incidental functions are indefinitely describable, proportionality and a stated stopping rule must close the inventory. Handoff rule: pass bearers and classifications intact, never compressed into \"broadly equivalent.\""
+    ],
+    "completion_criteria": [
+      "The review is complete when the register covers the cases walked, compensators are named, and the statement is bounded. Reopen the inquiry when failure reveals an unlisted function or compensator capacity changes."
+    ],
+    "reopening_conditions": null
+  },
+  "scholarly_provenance": [
+    {
+      "source_id": "arch",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Identify residual differences: Original primary and incidental services; Replacement services and omissions; Residual differences and mitigation. Component-level rationale: Substitution requires matching stated functions and conditions while noticing incidental services; equivalence depends on the performance criterion. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    },
+    {
+      "source_id": "designreq",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Identify residual differences: Original primary and incidental services; Replacement services and omissions; Residual differences and mitigation. Component-level rationale: Substitution requires matching stated functions and conditions while noticing incidental services; equivalence depends on the performance criterion. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    }
+  ],
+  "contract_review": {
+    "input_classification": "provisional information slots; missing evidence must remain explicit",
+    "criteria_form": "natural-language guidance; not machine predicates",
+    "execution_status": "not an executable operation"
+  }
+}

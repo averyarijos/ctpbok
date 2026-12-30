@@ -8,6 +8,8 @@ folder: 2-0-constitution-of-inquiry
 
 ## 2.4 Abstraction and analytical levels
 
+[Scholarly context and related literature](scholarly-reading-map.html#lineage-2-4).
+
 ![Figure 2.3   The shared specialist connects decisions made by separate teams to a system-wide delay. Identify that connection before moving between levels (§2.4).](images/figure-2-3.png)
 
 **Figure 2.3**   The shared specialist connects decisions made by separate teams to a system-wide delay. Identify that connection before moving between levels (§2.4).
@@ -37,6 +39,10 @@ The distinctions that carry the component are between the unit of observation (w
 Within Domain 2, this component follows boundary determination (2.3): once the scope is set, the grain within it must be chosen. It prepares construction and transfer of abstractions (2.7), which asks what a representation retains and excludes, and it hands forward to the analysis of structure and mechanism in Domain 3 (3.1, 3.5) and to integration across levels in 8.2. It becomes central whenever data arrive aggregated — dashboards, rates, averages — whenever a finding about a group is applied to its members, and whenever individually reasonable behavior produces a collectively perverse result.
 
 ### 2.4.1 Choose the unit
+
+![Consider Unit of claim in relation to Unit of observation; outcome: Defensible unit and scope.](images/v3-dev/method-2-4-1.png)
+
+*Analytical aid: Consider Unit of claim in relation to Unit of observation; outcome: Defensible unit and scope.*
 
 [**Quick reference  2.4.1**](10-2-constitution-of-inquiry.html#table-10-2-4-abstraction-and-analytical-levels-2-4)      /      [**Review questions**](2-4-abstraction-and-analytical-levels.html#2-4-1-choose-the-unit)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 
@@ -91,6 +97,10 @@ What entity is this claim about, and what was counted? What is the denominator, 
 **Completion check.**  The review is complete when claim entity, observed unit, and denominator are named together, repeats and missing units are checked, and the claim sits at the level the evidence supports. Reopen the inquiry when datasets merge, groupings change, or the finding is applied at a different level. Where constitutive scope changes, record the boundary, mediation and warrant before extending the result.
 
 ### 2.4.2 Explain the transition between levels
+
+![Lower-level activity; Connecting aggregation or mediation; Upper-level pattern and evidence.](images/v3-dev/method-2-4-2.png)
+
+*Analytical aid: Lower-level activity; Connecting aggregation or mediation; Upper-level pattern and evidence.*
 
 [**Quick reference  2.4.2**](10-2-constitution-of-inquiry.html#table-10-2-4-abstraction-and-analytical-levels-2-4)      /      [**Review questions**](2-4-abstraction-and-analytical-levels.html#2-4-2-explain-the-transition-between-levels)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 

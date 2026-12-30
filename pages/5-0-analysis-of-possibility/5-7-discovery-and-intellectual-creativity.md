@@ -8,6 +8,8 @@ folder: 5-0-analysis-of-possibility
 
 ## 5.7 Discovery and intellectual creativity
 
+[Scholarly context and related literature](scholarly-reading-map.html#lineage-5-7).
+
 ![Figure 5.4   Each question generates a candidate for investigation. Test the candidate against the conditions that made the original example work (§5.7).](images/figure-5-4.png)
 
 **Figure 5.4**   Each question generates a candidate for investigation. Test the candidate against the conditions that made the original example work (§5.7).
@@ -35,6 +37,10 @@ Within Domain 5, 5.7 is the extension component that keeps the others honest abo
 It is equally central in research settings, where the surprising observation is the datum, and in organizing and design settings, where the shared constant across proposals is often an inherited assumption about who may act. Used proportionately, it is brief: one well-worked surprise, one mapped analogy with its breaking point, or one newly created dimension can reopen a space that hours of variation within the frame could not.
 
 ### 5.7.1 Work from surprise
+
+![Consider Expected outcome in relation to Surprising observed outcome; outcome: Rival explanations within and beyond frame.](images/v3-dev/method-5-7-1.png)
+
+*Analytical aid: Consider Expected outcome in relation to Surprising observed outcome; outcome: Rival explanations within and beyond frame.*
 
 [**Quick reference  5.7.1**](10-5-analysis-of-possibility.html#table-10-5-7-discovery-and-intellectual-creativity-5-7)      /      [**Review questions**](5-7-discovery-and-intellectual-creativity.html#5-7-1-work-from-surprise)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 
@@ -99,6 +105,10 @@ What exactly did we expect, on what basis? Where does observation diverge? What 
 **Completion check.**  The review is complete when both hypotheses and a distinguishing observation are recorded with an owner and route to evidence; reopen when that observation arrives.
 
 ### 5.7.2 Transfer by analogy
+
+![Consider Source roles and dependencies in relation to Target roles and mismatch; outcome: Transferable mechanism and breakdown point.](images/v3-dev/method-5-7-2.png)
+
+*Analytical aid: Consider Source roles and dependencies in relation to Target roles and mismatch; outcome: Transferable mechanism and breakdown point.*
 
 [**Quick reference  5.7.2**](10-5-analysis-of-possibility.html#table-10-5-7-discovery-and-intellectual-creativity-5-7)      /      [**Review questions**](5-7-discovery-and-intellectual-creativity.html#5-7-2-transfer-by-analogy)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 
@@ -165,6 +175,10 @@ What structure does our problem share with a setting handling it better? Which r
 **Completion check.**  The review is complete when mapping, breaking point, recombination, and a refutable conjecture are recorded; reopen when trial evidence arrives.
 
 ### 5.7.3 Create a dimension of choice
+
+![Assumption shared by all proposals; Vary fixed dimension or unbundle right; New dimension of choice.](images/v3-dev/method-5-7-3.png)
+
+*Analytical aid: Assumption shared by all proposals; Vary fixed dimension or unbundle right; New dimension of choice.*
 
 [**Quick reference  5.7.3**](10-5-analysis-of-possibility.html#table-10-5-7-discovery-and-intellectual-creativity-5-7)      /      [**Review questions**](5-7-discovery-and-intellectual-creativity.html#5-7-3-create-a-dimension-of-choice)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 

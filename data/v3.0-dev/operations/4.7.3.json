@@ -1,0 +1,130 @@
+{
+  "id": "4.7.3",
+  "name": "Return the objective to those affected",
+  "domain_id": "4.0",
+  "component_id": "4.7",
+  "source": {
+    "edition": "2.0",
+    "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+    "path": "pages/4-0-critical-interrogation/4-7-formation-and-revision-of-objectives.md",
+    "blob_sha": "921970f0646efde5edc4d68956f6080da7d1fe5e",
+    "line_start": 175,
+    "line_end": 240,
+    "route": "4-7-formation-and-revision-of-objectives.html#4-7-3-return-the-objective-to-those-affected"
+  },
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "status": "draft normalized natural-language contract; formal semantics and author review pending",
+  "source_fields": {
+    "in_practice": "Provide a way to challenge the interpretation without penalty. Record who may amend the goal, who controls the performance indicator, and what happens when achievement of the indicator undermines the purpose.",
+    "definition": "Returning the objective is the authority-establishing operation that gives those affected a penalty-free route, with a feasible alternative available, to challenge an objective's purpose, interpretation of their interests, and performance indicator, and records who may amend the goal and control the indicator. Its output is an endorsed, revised, divided, or contested objective with dissent and a divergence procedure on record; it establishes standing, not that the resulting objective is just or feasible.",
+    "purpose": "Critique can itself become rule: the analyst declares what people really need, and the declaration governs as surely as the target it replaced. This operation prevents that substitution, returning the objective — interpretation, indicator, and underlying account of interests — to the people it describes, with a penalty-free challenge route and recorded amendment rights. The point is a real possibility of revision, division, or rejection, not consultation as decoration.\n\nIt completes 4.7: formation (4.7.1), varied conditions (4.7.2), then authority over what happens next. It neighbors 4.4, since amendment rights are leverage, and 6.10, since return does not settle justification — a majority may endorse what wrongs a minority. What it establishes is standing: whose interpretation counts, who can force reconsideration, whether the indicator answers to its purpose.",
+    "key_distinctions": "**•**\tChallenge without penalty: objecting costs nothing in service, standing, or employment, and is believed to cost nothing.\n\n**•**\tAmendment rights: who may propose, decide, or veto changes to the goal, by what procedure.\n\n**•**\tIndicator control: authority over the measure's definition, data, and revision — hence over what counts as success.\n\n**•**\tIndicator–purpose divergence occurs when achieving the measure undermines the purpose — faster processing that creates rework, higher uptake that excludes those hardest to reach.\n\n**•**\tAn endorsed objective survived challenge under credible conditions; a contested objective carries recorded dissent. Both are legitimate; false unanimity is not.",
+    "applicability_guidance": "Use it when an objective governs people who did not set it, when 4.7.1 or 4.7.2 has put its interpretation in doubt, when indicator and purpose diverge, and before a target is renewed or made consequential. In quick use, publish the objective, indicator, challenge route, and amendment owner. In contested use, hold a deliberative review, independently facilitated, with dissent recorded. In research use, repeat the return after experience with the revised objective.\n\nDo not stage return where speaking is unsafe and unprotectable, or to launder a decision already taken — if nothing can change, say so. Return does not replace judgment on absent or minority rights (6.10), which cannot be voted away in the room. For a personal objective, it shrinks to scheduled reconsideration with permission to revise.",
+    "input_guidance": "First, the objective, interpretation, indicator, and the 4.7.1–4.7.2 evidence, in the language those affected use. Second, a map of affected groups, including cost-bearers and those absent from the usual forums. Third, the current amendment and indicator-control arrangements, formal and informal. Fourth, a feasible alternative, since challenge without one forces a choice between the target and nothing. Fifth, protections: anonymity, independent facilitation, and anti-retaliation commitments. Unreached groups make any endorsement partial, so record who is missing.",
+    "procedure_guidance": "**1.**\tPresent objective, history, and evidence plainly, including ambiguity.\n\n**2.**\tInvite independent objections before the preferred interpretation, so dissent is unanchored.\n\n**3.**\tOffer a feasible alternative, costs stated as honestly as the incumbent's.\n\n**4.**\tSeparate three questions: is the purpose right, is the interpretation of our interests right, does the indicator serve the purpose?\n\n**5.**\tRecord who may amend the goal, who controls the indicator, and the procedure and timetable for reconsideration.\n\n**6.**\tSpecify what happens when the indicator undermines purpose: who suspends it, what replaces it.\n\n**7.**\tRecord endorsed, revised, divided, or contested, dissent in dissenters' terms, revisit date set.",
+    "tools_and_techniques": "Section 10 recommends deliberative review: invite independent objections, offer a feasible alternative, clarify who can revise the rule, record dissent. Its distortion is forum bias — the confident and already-organized speak for the affected — plus facilitation steering to consensus. Counter with separate sessions, anonymous channels, verbatim dissent.\n\nSupplements: amendment-rights register (formal rights may mask informal vetoes), indicator audit (past divergence may not predict gaming), private account collection from 4.7.2. Substitution rule: another tool is acceptable when it preserves the inference — penalty-free challenge that can actually amend, dissent recorded — and fits better. A satisfaction survey does not.",
+    "output_and_quality_guidance": "The result is an endorsed or contested objective, with amendment rights, dissent recorded, a divergence procedure, and a revisit date specified. It passes four tests: participants knew how to challenge and believed it safe; an alternative was genuinely available; the person's own account remains visible beside attributed interests; and the record claims no more agreement than occurred. Re-endorsement unchanged after challenge is success, not failed critique.",
+    "worked_example": "A housing repairs service targets closing requests within ten days, a target from a contractor payment formula. Tenants had stopped reporting multi-visit faults, since reopening reset the clock. On return, tenants — including non-reporters — separate purpose (a home that works) from indicator (closure speed) and name the divergence: fast closure by superficial fixes.\n\nThe objective becomes durable repair, measured by repeat-fault rate; closure time is reported, not targeted. A tenant panel may trigger indicator review; either side may suspend the measure if divergence recurs. Tenants preferring speed dissent on record. Contrast a clinic target patients re-endorse unchanged after seeing alternatives: critique closes, authority clarified.",
+    "failure_modes_and_corrections": "In consultation theatre, views are solicited after the decision has been taken. In a captured forum, the organized speak as \"the affected.\" Consensus pressure overstates agreement, and indicator fetishism defends the measure past the point where divergence has been shown. Misuse of CTP runs both ways: overriding the verdict by declaring participants manipulated, or treating endorsement under unchanged conditions as reflective proof, which mistakes accommodation for endorsement. Check the return's own conditions, then respect its outcome within 6.10's limits.",
+    "limits_and_handoffs": "Return establishes standing, not that the endorsed objective is just or feasible. The strongest objection is that people may endorse objectives formed under exposed constraints. Reply procedurally — improve the conditions, offer alternatives and experience, and revisit — without substituting the analyst's end. Absent and minority claims go to 6.10, feasibility to 5.0 and 6.5, and implementation to 7.5. Claim only the authority actually exercised.",
+    "review_and_closure": "Who can reject a proposed account of their own interests? Who may amend the goal and control the indicator? Check the following before closing: the presentation was intelligible; challenge was penalty-free; an alternative was offered; rights and dissent are recorded; and a revisit is set. Reopen the review if conditions change, if divergence recurs, or if endorsement preceded experience.",
+    "completion_check": null
+  },
+  "procedure_steps": [
+    {
+      "number": 1,
+      "text": "Present objective, history, and evidence plainly, including ambiguity."
+    },
+    {
+      "number": 2,
+      "text": "Invite independent objections before the preferred interpretation, so dissent is unanchored."
+    },
+    {
+      "number": 3,
+      "text": "Offer a feasible alternative, costs stated as honestly as the incumbent's."
+    },
+    {
+      "number": 4,
+      "text": "Separate three questions: is the purpose right, is the interpretation of our interests right, does the indicator serve the purpose?"
+    },
+    {
+      "number": 5,
+      "text": "Record who may amend the goal, who controls the indicator, and the procedure and timetable for reconsideration."
+    },
+    {
+      "number": 6,
+      "text": "Specify what happens when the indicator undermines purpose: who suspends it, what replaces it."
+    },
+    {
+      "number": 7,
+      "text": "Record endorsed, revised, divided, or contested, dissent in dissenters' terms, revisit date set."
+    }
+  ],
+  "semantic_metadata": {
+    "question_types": [
+      "objective-formation",
+      "comparative or discriminating inquiry"
+    ],
+    "applicable_objects": [
+      "Existing objective and authority",
+      "Affected parties' contestation"
+    ],
+    "required_inputs": [
+      "current objective",
+      "affected parties and authority",
+      "contest and revision mechanisms"
+    ],
+    "optional_inputs": null,
+    "preconditions": [
+      "Use it when an objective governs people who did not set it, when 4.7.1 or 4.7.2 has put its interpretation in doubt, when indicator and purpose diverge, and before a target is renewed or made consequential. In quick use, publish the objective, indicator, challenge route, and amendment owner. In contested use, hold a deliberative review, independently facilitated, with dissent recorded. In research use, repeat the return after experience with the revised objective.\n\nDo not stage return where speaking is unsafe and unprotectable, or to launder a decision already taken — if nothing can change, say so. Return does not replace judgment on absent or minority rights (6.10), which cannot be voted away in the room. For a personal objective, it shrinks to scheduled reconsideration with permission to revise."
+    ],
+    "expected_outputs": [
+      "Authorized revision and accountable criterion"
+    ],
+    "output_quality_criteria": [
+      "The result is an endorsed or contested objective, with amendment rights, dissent recorded, a divergence procedure, and a revisit date specified. It passes four tests: participants knew how to challenge and believed it safe; an alternative was genuinely available; the person's own account remains visible beside attributed interests; and the record claims no more agreement than occurred. Re-endorsement unchanged after challenge is success, not failed critique."
+    ],
+    "applicability_conditions": [
+      "Use it when an objective governs people who did not set it, when 4.7.1 or 4.7.2 has put its interpretation in doubt, when indicator and purpose diverge, and before a target is renewed or made consequential. In quick use, publish the objective, indicator, challenge route, and amendment owner. In contested use, hold a deliberative review, independently facilitated, with dissent recorded. In research use, repeat the return after experience with the revised objective.\n\nDo not stage return where speaking is unsafe and unprotectable, or to launder a decision already taken — if nothing can change, say so. Return does not replace judgment on absent or minority rights (6.10), which cannot be voted away in the room. For a personal objective, it shrinks to scheduled reconsideration with permission to revise."
+    ],
+    "exclusion_conditions": [
+      "Return establishes standing, not that the endorsed objective is just or feasible. The strongest objection is that people may endorse objectives formed under exposed constraints. Reply procedurally — improve the conditions, offer alternatives and experience, and revisit — without substituting the analyst's end. Absent and minority claims go to 6.10, feasibility to 5.0 and 6.5, and implementation to 7.5. Claim only the authority actually exercised."
+    ],
+    "dependencies": null,
+    "complementary_operations": [],
+    "alternative_operations": null,
+    "handoff_conditions": [
+      "Return establishes standing, not that the endorsed objective is just or feasible. The strongest objection is that people may endorse objectives formed under exposed constraints. Reply procedurally — improve the conditions, offer alternatives and experience, and revisit — without substituting the analyst's end. Absent and minority claims go to 6.10, feasibility to 5.0 and 6.5, and implementation to 7.5. Claim only the authority actually exercised."
+    ],
+    "epistemic_limitations": [
+      "Return establishes standing, not that the endorsed objective is just or feasible. The strongest objection is that people may endorse objectives formed under exposed constraints. Reply procedurally — improve the conditions, offer alternatives and experience, and revisit — without substituting the analyst's end. Absent and minority claims go to 6.10, feasibility to 5.0 and 6.5, and implementation to 7.5. Claim only the authority actually exercised."
+    ],
+    "completion_criteria": [
+      "Who can reject a proposed account of their own interests? Who may amend the goal and control the indicator? Check the following before closing: the presentation was intelligible; challenge was penalty-free; an alternative was offered; rights and dissent are recorded; and a revisit is set. Reopen the review if conditions change, if divergence recurs, or if endorsement preceded experience."
+    ],
+    "reopening_conditions": [
+      "Check the following before closing: the presentation was intelligible; challenge was penalty-free; an alternative was offered; rights and dissent are recorded; and a revisit is set.",
+      "Reopen the review if conditions change, if divergence recurs, or if endorsement preceded experience."
+    ]
+  },
+  "scholarly_provenance": [
+    {
+      "source_id": "stakeholders",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Return the objective to those affected: Existing objective and authority; Affected parties' contestation; Authorized revision and accountable criterion. Component-level rationale: Preferences and purposes can depend on available options and institutional conditions; procedure must distinguish elicitation from authority to revise. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    },
+    {
+      "source_id": "ethics",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Return the objective to those affected: Existing objective and authority; Affected parties' contestation; Authorized revision and accountable criterion. Component-level rationale: Preferences and purposes can depend on available options and institutional conditions; procedure must distinguish elicitation from authority to revise. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    }
+  ],
+  "contract_review": {
+    "input_classification": "provisional information slots; missing evidence must remain explicit",
+    "criteria_form": "natural-language guidance; not machine predicates",
+    "execution_status": "not an executable operation"
+  }
+}

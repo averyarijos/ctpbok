@@ -1,0 +1,129 @@
+{
+  "id": "1.1.1",
+  "name": "Object and description",
+  "domain_id": "1.0",
+  "component_id": "1.1",
+  "source": {
+    "edition": "2.0",
+    "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+    "path": "pages/1-0-foundations/1-1-ontological-orientation.md",
+    "blob_sha": "b87525be89951b5abfded37ce5324b8a989f01a7",
+    "line_start": 37,
+    "line_end": 94,
+    "route": "1-1-ontological-orientation.html#1-1-1-object-and-description"
+  },
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "status": "draft normalized natural-language contract; formal semantics and author review pending",
+  "source_fields": {
+    "in_practice": "Ask what would remain if everyone stopped using the category. A department might lose its official name while its staff continue to divide work in the same way, because that division does not depend on the name. A voting office is different: it depends partly on collective recognition of the authority it confers, so withdrawing that recognition would remove part of what the office is.",
+    "definition": "Object-and-description analysis distinguishes features that depend on recognition from those that would persist if people stopped using a category. Specify the object and the scope of the comparison. For each feature that would change or disappear, identify whose recognition sustains it. Identify the reference configuration in which the object is a particular, and the relations constituting it as a whole where relevant.",
+    "purpose": "A named unit invites sentences like \"the department decided\" or \"the community believes,\" in which the category does explanatory work no one has examined. The opposite failure dismisses a conferred status as merely verbal, as if a right depending on recognition were not a real constraint. This operation replaces both shortcuts with an account of which features persist without the label, which lapse, and which transform.\n\nLater operations inherit the object this one produces. Operation 1.1.2 needs to know what should persist, 1.3 what must be reproduced, and 2.2 whether a definition tracks practice, status, or both. Where the dispute is really about evidence, by contrast, keep this operation brief.",
+    "key_distinctions": "An object is what the inquiry is about, prior to any description of it, whereas a description selects some of its features and omits others. A category is a label with criteria for application, often carrying rights, funding, or stigma. Within an object, a recognition-dependent feature exists because relevant people treat it as existing — the authority to certify an election, or eligibility for a benefit — while an independently persisting feature continues without the label, as when people divide tasks or a building shelters occupants.\n\nTwo errors flank the distinction: reification treats the category as a self-acting entity, and deflation treats recognition-dependence as unreality. Most consequential objects are mixed; a tenancy, for example, is occupancy, legal status, payment relation, and home at once.",
+    "applicability_guidance": "Use it when a noun carries unexplained causal or moral weight, when abolishing a name is proposed as if that changed the practice, when membership or eligibility is contested, or when competent accounts describe the same named thing incompatibly. Scale to stakes: a quick pass sorts what remains and what lapses; a contested case names recognizers feature by feature. Do not use it to delay a decision whose object is settled, or instead of evidence about effects (6.2, 6.8).",
+    "input_guidance": "The inputs are the object and its competing names as they operate in documents, speech, and records; the features attributed to it; and an account of who recognizes the category and acts differently because of it. State the scope — recognition by whom, where, and when — and use the category as its users do, not as a dictionary defines it. If the recognizers cannot be observed, state what remains unknowable and proceed only under an explicit assumption about whose recognition counts.",
+    "procedure_guidance": "Set the label aside, then sort the features. Revisit the classification as you learn which features depend on recognition.\n\n**1.**\t**State names.** Record the category, rival or predecessor names, and where each appears — statute, chart, budget, speech. Where a name appears can reveal which rights or obligations depend on it.\n\n**2.**\t**List attributed features.** Powers, members, resources, obligations, effects — concretely enough that each could continue or cease.\n\n**3.**\t**Remove the category in thought.** Imagine everyone stops using and acting on the label, everything else initially unchanged. This is a thought experiment, not a proposal.\n\n**4.**\t**Sort by what remains.** Each feature persists unchanged, persists altered, or lapses. Task division persists; authority to bind an organization lapses; a waiting list persists as data but loses its ordering rule.\n\n**5.**\t**Identify who recognizes the category.** For features that disappear or change, say whose recognition sustains them and what those people would stop doing. \"Society\" cannot be located; a registrar, funder, or membership can.\n\n**6.**\t**Mark mixed cases.** Explain which features persist and which lapse. For example, a clinic losing its license may keep staff, equipment, and trust while losing the right to prescribe.\n\n**7.**\t**Record the distinction.** Write observed features separately from recognition-constituted ones, with scope. State which conclusions another analyst can draw from the record.",
+    "tools_and_techniques": "Section 10 recommends category removal: remove the label in thought and ask which practices or rights would cease if recognition ended. It is fast and discriminating; its distortion is imagining removal as instant, when recognition is withdrawn unevenly and people adapt. A feature inventory (persisting vs. recognition-dependent columns) helps with many properties but makes gradients look binary, so flag partial cases.\n\nRenaming history shows what survived earlier relabelings. Substitution is acceptable when it preserves the inference — separating what the label constitutes from what it describes — as when interviews with recognizers replace guessing.",
+    "output_and_quality_guidance": "Record which features would remain if the category disappeared, which would change and whose recognition sustains the difference. A second reader should be able to check each judgment against a specific example. Even if every feature falls into one group, explain the reasoning for each classification.",
+    "worked_example": "A city housing program, \"the voucher office,\" is blamed for slow placements. Attributed features: processing staff, authority to commit public funds to landlords, a ranked household list, landlord relationships, reputation. Abolish the office in thought. Skills and relationships persist in persons, though they dissipate without employment. Fund-committing authority lapses at once; no signature binds the city.\n\nThe list persists as data, but priority — constituted by program rules — lapses while need remains. Practically, a successor must reconstitute that authority explicitly; need plus skill does not place anyone. Contrast a workplace \"safety committee\" that never meets, named for an insurer: removal leaves only a document, deflation is warranted, and the operation catches crediting a label with an unenacted practice.",
+    "failure_modes_and_corrections": "In reification, reform targets the name while the practice it names continues unchanged. In deflation, a conferred status is dismissed as illusory, and its withdrawal then comes as a surprise. Recognizer vagueness replaces a locatable office with \"the system,\" which no one can be asked to act differently. Binary sorting forces mixed features into one column. And there is a characteristic CTP misuse: category removal as a ritual opening even where the object is uncontested and uncertainty lies elsewhere.",
+    "limits_and_handoffs": "This operation cannot settle whether a category should exist, whether its criteria are just, or whether its effects help; those questions belong to 4.0, 6.10, and 7.0. Indeterminacy is a real objection, but disagreement localized to a feature and a recognizer is still an advance over disagreement about a noun. Hand off to 2.2 for definition, to 3.5 where relations carry the object, and to 1.3 for reproduction. Above all, recognition-dependence implies neither fragility nor illegitimacy, so do not let the output claim more than the sorting established.",
+    "review_and_closure": "If people stopped using this category, what would remain? For each feature that would change, explain whose recognition matters and why. You can close the review when the account covers the consequential features, including those that depend only partly on recognition. Revisit the finding if the category changes, different people acquire authority to recognize it or events contradict the classification.",
+    "completion_check": null
+  },
+  "procedure_steps": [
+    {
+      "number": 1,
+      "text": "**State names.** Record the category, rival or predecessor names, and where each appears — statute, chart, budget, speech. Where a name appears can reveal which rights or obligations depend on it."
+    },
+    {
+      "number": 2,
+      "text": "**List attributed features.** Powers, members, resources, obligations, effects — concretely enough that each could continue or cease."
+    },
+    {
+      "number": 3,
+      "text": "**Remove the category in thought.** Imagine everyone stops using and acting on the label, everything else initially unchanged. This is a thought experiment, not a proposal."
+    },
+    {
+      "number": 4,
+      "text": "**Sort by what remains.** Each feature persists unchanged, persists altered, or lapses. Task division persists; authority to bind an organization lapses; a waiting list persists as data but loses its ordering rule."
+    },
+    {
+      "number": 5,
+      "text": "**Identify who recognizes the category.** For features that disappear or change, say whose recognition sustains them and what those people would stop doing. \"Society\" cannot be located; a registrar, funder, or membership can."
+    },
+    {
+      "number": 6,
+      "text": "**Mark mixed cases.** Explain which features persist and which lapse. For example, a clinic losing its license may keep staff, equipment, and trust while losing the right to prescribe."
+    },
+    {
+      "number": 7,
+      "text": "**Record the distinction.** Write observed features separately from recognition-constituted ones, with scope. State which conclusions another analyst can draw from the record."
+    }
+  ],
+  "semantic_metadata": {
+    "question_types": [
+      "ontological",
+      "comparative or discriminating inquiry"
+    ],
+    "applicable_objects": [
+      "Object and its properties",
+      "Descriptions and categories"
+    ],
+    "required_inputs": [
+      "object or phenomenon",
+      "category or description",
+      "observed properties"
+    ],
+    "optional_inputs": null,
+    "preconditions": [
+      "Use it when a noun carries unexplained causal or moral weight, when abolishing a name is proposed as if that changed the practice, when membership or eligibility is contested, or when competent accounts describe the same named thing incompatibly. Scale to stakes: a quick pass sorts what remains and what lapses; a contested case names recognizers feature by feature. Do not use it to delay a decision whose object is settled, or instead of evidence about effects (6.2, 6.8)."
+    ],
+    "expected_outputs": [
+      "What persists independently of classification?"
+    ],
+    "output_quality_criteria": [
+      "Record which features would remain if the category disappeared, which would change and whose recognition sustains the difference. A second reader should be able to check each judgment against a specific example. Even if every feature falls into one group, explain the reasoning for each classification."
+    ],
+    "applicability_conditions": [
+      "Use it when a noun carries unexplained causal or moral weight, when abolishing a name is proposed as if that changed the practice, when membership or eligibility is contested, or when competent accounts describe the same named thing incompatibly. Scale to stakes: a quick pass sorts what remains and what lapses; a contested case names recognizers feature by feature. Do not use it to delay a decision whose object is settled, or instead of evidence about effects (6.2, 6.8)."
+    ],
+    "exclusion_conditions": [
+      "This operation cannot settle whether a category should exist, whether its criteria are just, or whether its effects help; those questions belong to 4.0, 6.10, and 7.0. Indeterminacy is a real objection, but disagreement localized to a feature and a recognizer is still an advance over disagreement about a noun. Hand off to 2.2 for definition, to 3.5 where relations carry the object, and to 1.3 for reproduction. Above all, recognition-dependence implies neither fragility nor illegitimacy, so do not let the output claim more than the sorting established."
+    ],
+    "dependencies": null,
+    "complementary_operations": [],
+    "alternative_operations": null,
+    "handoff_conditions": [
+      "This operation cannot settle whether a category should exist, whether its criteria are just, or whether its effects help; those questions belong to 4.0, 6.10, and 7.0. Indeterminacy is a real objection, but disagreement localized to a feature and a recognizer is still an advance over disagreement about a noun. Hand off to 2.2 for definition, to 3.5 where relations carry the object, and to 1.3 for reproduction. Above all, recognition-dependence implies neither fragility nor illegitimacy, so do not let the output claim more than the sorting established."
+    ],
+    "epistemic_limitations": [
+      "This operation cannot settle whether a category should exist, whether its criteria are just, or whether its effects help; those questions belong to 4.0, 6.10, and 7.0. Indeterminacy is a real objection, but disagreement localized to a feature and a recognizer is still an advance over disagreement about a noun. Hand off to 2.2 for definition, to 3.5 where relations carry the object, and to 1.3 for reproduction. Above all, recognition-dependence implies neither fragility nor illegitimacy, so do not let the output claim more than the sorting established."
+    ],
+    "completion_criteria": [
+      "If people stopped using this category, what would remain? For each feature that would change, explain whose recognition matters and why. You can close the review when the account covers the consequential features, including those that depend only partly on recognition. Revisit the finding if the category changes, different people acquire authority to recognize it or events contradict the classification."
+    ],
+    "reopening_conditions": [
+      "Revisit the finding if the category changes, different people acquire authority to recognize it or events contradict the classification."
+    ]
+  },
+  "scholarly_provenance": [
+    {
+      "source_id": "realism",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Object and description: Object and its properties; Descriptions and categories; What persists independently of classification?. Component-level rationale: Distinguishes object from representation and makes criteria of persistence explicit; metaphysical debates do not uniquely determine inquiry classifications. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    },
+    {
+      "source_id": "definition",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Object and description: Object and its properties; Descriptions and categories; What persists independently of classification?. Component-level rationale: Distinguishes object from representation and makes criteria of persistence explicit; metaphysical debates do not uniquely determine inquiry classifications. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    }
+  ],
+  "contract_review": {
+    "input_classification": "provisional information slots; missing evidence must remain explicit",
+    "criteria_form": "natural-language guidance; not machine predicates",
+    "execution_status": "not an executable operation"
+  }
+}

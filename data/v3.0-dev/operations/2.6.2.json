@@ -1,0 +1,127 @@
+{
+  "id": "2.6.2",
+  "name": "Specify an adequate answer",
+  "domain_id": "2.0",
+  "component_id": "2.6",
+  "source": {
+    "edition": "2.0",
+    "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+    "path": "pages/2-0-constitution-of-inquiry/2-6-question-classification-and-analytical-purpose.md",
+    "blob_sha": "3b39b4eaf17b40daf5b8e550ed0c4e2e14f42113",
+    "line_start": 105,
+    "line_end": 172,
+    "route": "2-6-question-classification-and-analytical-purpose.html#2-6-2-specify-an-adequate-answer"
+  },
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "status": "draft normalized natural-language contract; formal semantics and author review pending",
+  "source_fields": {
+    "in_practice": "State what would settle this inquiry for its intended use. A descriptive account may identify a disparity, but a decision to change the procedure also requires a plausible account of how the change would affect it.",
+    "definition": "Specifying an adequate answer is the standard-setting operation that, for a typed question and a stated intended use, fixes in advance the form a settling answer would take, the evidence or reasons that could sustain or defeat it, the uncertainty the decision can tolerate given error costs and reversibility, and what even success would leave open. Its output is a specimen answer with sustaining conditions, known limits, and a revision condition; meeting that standard establishes the agreed kind and amount of justification, not a guaranteed right decision.",
+    "purpose": "Without a stated standard of adequacy, inquiry stops too early — disparity documented, remedy adopted as if description established cause and cure — or never stops, standards rising as findings become inconvenient until delay decides for the status quo. Specifying beforehand what would settle it makes both failures checkable.\n\nFollowing separation (2.6.1), this operation makes analytical purpose operational. Intended use determines whether description suffices, whether a mechanism is also required, whether a normative premise must be argued, and how much uncertainty a decision can tolerate. It informs operation selection (8.1) and economy (8.8) by identifying the decisive uncertainty whose closure settles the matter. Standards fixed before results are known cannot be quietly moved afterward by either side.",
+    "key_distinctions": "•\tAn adequate answer is one whose form, evidence, and residual uncertainty fit the intended use. Adequacy is therefore relative to use, not a matter of absolute rigor.\n\n•\tThe intended use is the decision or judgment the answer serves, who acts on it, and what an error would cost.\n\n•\tA standard of adequacy states explicit criteria — scope, precision, mechanism, rival-testing, authorization, or feasibility — as the question type requires.\n\n•\tKnown limits state in advance what success will not establish, as a guard against later overclaiming.\n\n•\tSettling means that further inquiry would not change the judgment at stake. It is distinct from certainty, and from exhausting curiosity.",
+    "applicability_guidance": "Use it before inquiry supporting decisions or responsibility, when implicit standards differ, or when post-result standard-moving is likely. Quick use: \"we act if X is shown to standard Y.\" Contested use: a specification negotiated by parties who must accept the outcome. It adds little to exploratory inquiry, though naming exploration prevents findings being conscripted into decisions. Build in a revision point for surprising findings.",
+    "input_guidance": "(1) The typed question from 2.6.1, since required answer form follows type. (2) Intended use and decision-maker: what changes depending on the answer. (3) Error costs in each direction, setting tolerable uncertainty. (4) Constraints of time, access, and resources. (5) Standards accepted for comparable decisions, so this one is neither invented nor selectively stricter. If use is disputed, surface that first; specifying adequacy for an unspecified use binds nobody. If use cannot be clarified, proceed under an explicit assumed use and label conclusions conditional on it.",
+    "procedure_guidance": "**1.**\t**State the question and type.** Causal and normative questions cannot share one adequacy standard.\n\n**2.**\tName the intended use concretely: decision, maker, timing, and what each possible answer leads to. Narrow \"inform policy\" until an answer could fail to serve it.\n\n**3.**\tDraft an example adequate answer — a specimen settling sentence with placeholders for findings. Parties nodding at abstract rigor discover disagreements here.\n\n**4.**\tSpecify sustaining and defeating conditions for each element: evidence, comparison, mechanism, principle, or authorization.\n\n**5.**\tSet uncertainty tolerance from error costs and reversibility, including what triggers more inquiry rather than action.\n\n**6.**\tRecord known limits: what even success will not establish, for later audit of claims.\n\n**7.**\tAgree and date the specification, with a stated condition for revising the specification itself.",
+    "tools_and_techniques": "Answer specification (§10) writes an example adequate answer and what evidence, reasons, or experience could sustain it. Its distortion is template capture — the specimen foreclosing differently shaped answers, including \"the question was misconceived\"; admit that as a specimen. A decision-threshold statement suits practical uses but can imply false precision. An error-cost table disciplines tolerance but distorts when costs to different parties are aggregated. Substitution must preserve specimen form, sustaining conditions, and stated limits.",
+    "output_and_quality_guidance": "The output is a standard of adequacy with known limits: a specimen, sustaining evidence, an uncertainty tolerance, and a revision condition. It passes when a third party could judge whether a delivered answer meets it, when it matches the question type, when the specimen, if sustained, would settle the use, and when the limits name a tempting overclaim that success will not support. A negative result is legitimate: if no obtainable answer could meet the decision's standard, the decision procedure should be changed rather than weaker evidence presented as sufficient.",
+    "worked_example": "Someone deciding whether to leave a job for retraining asks, \"Is it worth it?\" Components: descriptive (income, hours, health effects), causal (what the credential does for comparable people), interpretive (what current and imagined work mean to them), normative (endorsed trade-offs among income, security, meaning), practical (financing, timing, reversibility).\n\nAdequacy for a high-error-cost personal decision yields a specimen: \"Worth it if likely earnings cover costs under conservative assumptions, the work fits my values on direct exposure rather than imagination, and a reversible first step exists.\" Sustaining conditions: earnings evidence from comparable cases, not program marketing; shadowing or trial coursework before resigning; financing surviving delayed outcomes. Limits: future markets and preferences remain uncertain; the answer settles a decision, not a prediction. Contrast: \"what do graduates earn?\" needs only description; the full decision standard would be disproportionate.",
+    "failure_modes_and_corrections": "Standard drift moves the criteria after results are known, usually upward for unwelcome findings. The description-to-remedy leap treats a disparity as establishing both cause and cure. Precision theater demands exact figures where direction suffices, or accepts them where mechanism matters.\n\nAn unfalsifiable specification sets standards that nothing could meet or fail, use evasion leaves every answer permanently inadequate, and specification as delay elaborates standards after the decisive uncertainty has closed, violating economy (8.8). The correction is to ask whether the specimen, if sustained, would settle the use, and whether more is being demanded than that.",
+    "limits_and_handoffs": "Specification cannot manufacture agreement where values or decision legitimacy are disputed; it makes that dispute visible as the true blocker. The strongest objection — preset standards bias inquiry against discovery — is met by revision conditions and the \"question misconceived\" specimen; standards invented after results are worse.\n\nMeeting the standard does not guarantee a right decision, only the agreed kind and amount of justification. Hand execution to the domains question type requires, selection to 8.1, stopping to 8.4 and 8.8. A descriptive-standard answer must not travel as causal or normative.",
+    "review_and_closure": "What would settle this for its intended use? What form must the answer take, and what sustains or defeats it? How much uncertainty can the decision bear? What will success leave open?",
+    "completion_check": "The review is complete when use and maker are named, specimen drafted, conditions and limits recorded, revision stated. Reopen the inquiry when use changes, findings arrive in unanticipated form, or a party moves the standard after seeing results."
+  },
+  "procedure_steps": [
+    {
+      "number": 1,
+      "text": "**State the question and type.** Causal and normative questions cannot share one adequacy standard."
+    },
+    {
+      "number": 2,
+      "text": "Name the intended use concretely: decision, maker, timing, and what each possible answer leads to. Narrow \"inform policy\" until an answer could fail to serve it."
+    },
+    {
+      "number": 3,
+      "text": "Draft an example adequate answer — a specimen settling sentence with placeholders for findings. Parties nodding at abstract rigor discover disagreements here."
+    },
+    {
+      "number": 4,
+      "text": "Specify sustaining and defeating conditions for each element: evidence, comparison, mechanism, principle, or authorization."
+    },
+    {
+      "number": 5,
+      "text": "Set uncertainty tolerance from error costs and reversibility, including what triggers more inquiry rather than action."
+    },
+    {
+      "number": 6,
+      "text": "Record known limits: what even success will not establish, for later audit of claims."
+    },
+    {
+      "number": 7,
+      "text": "Agree and date the specification, with a stated condition for revising the specification itself."
+    }
+  ],
+  "semantic_metadata": {
+    "question_types": [
+      "question-classification",
+      "constructive or trace inquiry"
+    ],
+    "applicable_objects": [
+      "Intended use of inquiry",
+      "Warrant and resolution criteria"
+    ],
+    "required_inputs": [
+      "question and use",
+      "stakes and scope",
+      "criteria of adequacy"
+    ],
+    "optional_inputs": null,
+    "preconditions": [
+      "Use it before inquiry supporting decisions or responsibility, when implicit standards differ, or when post-result standard-moving is likely. Quick use: \"we act if X is shown to standard Y.\" Contested use: a specification negotiated by parties who must accept the outcome. It adds little to exploratory inquiry, though naming exploration prevents findings being conscripted into decisions. Build in a revision point for surprising findings."
+    ],
+    "expected_outputs": [
+      "Adequate answer specification"
+    ],
+    "output_quality_criteria": [
+      "The output is a standard of adequacy with known limits: a specimen, sustaining evidence, an uncertainty tolerance, and a revision condition. It passes when a third party could judge whether a delivered answer meets it, when it matches the question type, when the specimen, if sustained, would settle the use, and when the limits name a tempting overclaim that success will not support. A negative result is legitimate: if no obtainable answer could meet the decision's standard, the decision procedure should be changed rather than weaker evidence presented as sufficient."
+    ],
+    "applicability_conditions": [
+      "Use it before inquiry supporting decisions or responsibility, when implicit standards differ, or when post-result standard-moving is likely. Quick use: \"we act if X is shown to standard Y.\" Contested use: a specification negotiated by parties who must accept the outcome. It adds little to exploratory inquiry, though naming exploration prevents findings being conscripted into decisions. Build in a revision point for surprising findings."
+    ],
+    "exclusion_conditions": [
+      "Specification cannot manufacture agreement where values or decision legitimacy are disputed; it makes that dispute visible as the true blocker. The strongest objection — preset standards bias inquiry against discovery — is met by revision conditions and the \"question misconceived\" specimen; standards invented after results are worse.\n\nMeeting the standard does not guarantee a right decision, only the agreed kind and amount of justification. Hand execution to the domains question type requires, selection to 8.1, stopping to 8.4 and 8.8. A descriptive-standard answer must not travel as causal or normative."
+    ],
+    "dependencies": null,
+    "complementary_operations": [],
+    "alternative_operations": null,
+    "handoff_conditions": [
+      "Specification cannot manufacture agreement where values or decision legitimacy are disputed; it makes that dispute visible as the true blocker. The strongest objection — preset standards bias inquiry against discovery — is met by revision conditions and the \"question misconceived\" specimen; standards invented after results are worse.\n\nMeeting the standard does not guarantee a right decision, only the agreed kind and amount of justification. Hand execution to the domains question type requires, selection to 8.1, stopping to 8.4 and 8.8. A descriptive-standard answer must not travel as causal or normative."
+    ],
+    "epistemic_limitations": [
+      "Specification cannot manufacture agreement where values or decision legitimacy are disputed; it makes that dispute visible as the true blocker. The strongest objection — preset standards bias inquiry against discovery — is met by revision conditions and the \"question misconceived\" specimen; standards invented after results are worse.\n\nMeeting the standard does not guarantee a right decision, only the agreed kind and amount of justification. Hand execution to the domains question type requires, selection to 8.1, stopping to 8.4 and 8.8. A descriptive-standard answer must not travel as causal or normative."
+    ],
+    "completion_criteria": [
+      "The review is complete when use and maker are named, specimen drafted, conditions and limits recorded, revision stated. Reopen the inquiry when use changes, findings arrive in unanticipated form, or a party moves the standard after seeing results."
+    ],
+    "reopening_conditions": null
+  },
+  "scholarly_provenance": [
+    {
+      "source_id": "design",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Specify an adequate answer: Intended use of inquiry; Warrant and resolution criteria; Adequate answer specification. Component-level rationale: Distinguishes question types and adequacy criteria; philosophical argument classifications and design discovery are relevant but not exhaustive. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    },
+    {
+      "source_id": "argument",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Specify an adequate answer: Intended use of inquiry; Warrant and resolution criteria; Adequate answer specification. Component-level rationale: Distinguishes question types and adequacy criteria; philosophical argument classifications and design discovery are relevant but not exhaustive. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    }
+  ],
+  "contract_review": {
+    "input_classification": "provisional information slots; missing evidence must remain explicit",
+    "criteria_form": "natural-language guidance; not machine predicates",
+    "execution_status": "not an executable operation"
+  }
+}

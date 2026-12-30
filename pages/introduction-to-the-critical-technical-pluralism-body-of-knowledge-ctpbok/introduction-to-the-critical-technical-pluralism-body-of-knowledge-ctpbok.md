@@ -8,9 +8,14 @@ folder: introduction-to-the-critical-technical-pluralism-body-of-knowledge-ctpbo
 
 # Introduction to the Critical Technical Pluralism Body of Knowledge (CTPBOK)
 
+![Origin and methodological problem; CTP and the structured reference; Practical and AI-assisted inquiry with revisability.](images/v3-dev/method-introduction-to-the-critical-technical-pluralism-body-of-knowledge-ctpbok.png)
+
+*Analytical aid: Origin and methodological problem; CTP and the structured reference; Practical and AI-assisted inquiry with revisability.*
+
 This section is presented as the following articles, in order:
 
 - [1. Introduction](1-introduction.html)
+- [The Mode of Coordination and the origin of the CTPBOK](mode-of-coordination-and-the-origin-of-ctpbok.html)
 - [2. Background and rationale](2-background-and-rationale.html)
 - [3. The problem addressed by the CTPBOK](3-the-problem-addressed-by-the-ctpbok.html)
 - [4. What is Critical Technical Pluralism?](4-what-is-critical-technical-pluralism.html)

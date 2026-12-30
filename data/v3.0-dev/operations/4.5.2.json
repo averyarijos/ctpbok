@@ -1,0 +1,131 @@
+{
+  "id": "4.5.2",
+  "name": "Technical underdetermination",
+  "domain_id": "4.0",
+  "component_id": "4.5",
+  "source": {
+    "edition": "2.0",
+    "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+    "path": "pages/4-0-critical-interrogation/4-5-ideological-and-normative-critique.md",
+    "blob_sha": "8b402634b07f09cfd9f38f5b0094ce4d0081d751",
+    "line_start": 91,
+    "line_end": 152,
+    "route": "4-5-ideological-and-normative-critique.html#4-5-2-technical-underdetermination"
+  },
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "status": "draft normalized natural-language contract; formal semantics and author review pending",
+  "source_fields": {
+    "in_practice": "A critique of arbitrary supervision gives reasons to constrain discretion. It leaves open whether review boards, transparent rules, worker election, or shared control would do so. Derive the requirement, and investigate each mechanism separately.",
+    "definition": "Technical-underdetermination analysis derives, from a reconstructed critique, the institution-free requirement any acceptable arrangement must satisfy, then compares structurally different mechanisms for satisfying it and names the additional empirical, normative, or habitual assumptions that would select among them. It establishes what the normative commitment leaves open, including where discretion reappears in each mechanism; it does not imply that all mechanisms are equally good or finally rank them.",
+    "purpose": "Normative critique typically establishes that something is wrong and what any acceptable arrangement must achieve, while leaving the institutional form open. This operation names that gap and prevents rhetoric from closing it. Deriving the requirement explicitly, then investigating each mechanism on its own evidence, keeps moral clarity from masquerading as engineering knowledge.\n\nIt follows reconstruction (4.5.1): first state the standpoint and standard faithfully, then ask what that standard actually determines. It hands the requirement to alternative generation (5.1), evaluative comparison to 6.3, and any chosen mechanism to practice (7.0) as a fallible intervention.",
+    "key_distinctions": "A requirement is a condition any acceptable arrangement must satisfy, derived from the critique: discretion constrained, housing secure, decisions contestable. A mechanism is a concrete arrangement of rules, roles, incentives, information, and sanctions that might satisfy it. A design choice is a point where mechanisms meeting one requirement diverge: who decides, who appeals, what is transparent to whom, and how errors are corrected.\n\nTechnical underdetermination means that the normative commitment does not uniquely select a mechanism; it does not mean all mechanisms are equally good, or that evidence cannot discriminate among them. Distinguish a mechanism that contradicts the requirement from one that serves it imperfectly, and assumptions that genuinely select a mechanism from habits that merely make one feel natural.",
+    "applicability_guidance": "Use it when diagnosis arrives with remedy attached, slogans name an institution instead of a requirement, allies sharing a critique fracture over means, or opponents attack a mechanism as if refuting it refuted the injury. Quick use: list two mechanisms for one requirement. Full use: compare several on effectiveness, distribution, and failure modes.",
+    "input_guidance": "Begin with the critique in reconstructed form (4.5.1) and the proposed institution, if any. You also need the operating context — scale, available information, existing dependencies (3.0, 4.4), and who bears the costs of error — together with at least one structurally different mechanism serving the same requirement, since a renamed variant tests nothing. If performance evidence is unavailable, treat the mechanism as a hypothesis for 7.5 testing, not as established capacity.",
+    "procedure_guidance": "**1.**\t**Derive the requirement without naming any institution.** \"Constrain arbitrary supervision\" is a requirement; \"elect supervisors\" is one mechanism.\n\n**2.**\tCheck for smuggled mechanism: if the wording presupposes a particular owner or procedure, restate until rivals could in principle satisfy it — or record why they could not.\n\n**3.**\tGenerate at least two, preferably three, structurally different mechanisms, varying who decides, what is public, how contestation works, and how the mechanism self-corrects.\n\n**4.**\tTrace each mechanism's path from rule to outcome: information and motivation presupposed, and where discretion reappears inside it.\n\n**5.**\tName the additional assumptions selecting among mechanisms — about trust, expertise, scale, exit, acceptable error — marking each empirical, normative, or merely habitual.\n\n**6.**\tCompare on consequences the critique cares about, plus distribution: who gains voice, bears burden and risk, can appeal, and what happens on failure or capture.\n\n**7.**\tTest surviving mechanisms adversarially (4.6): hardest cases, alternative explanations of past successes, symmetric standards for favored and disfavored options.\n\n**8.**\tState a bounded choice: which mechanisms remain live, what evidence or value decision would select among them, what is decided now versus deferred.",
+    "tools_and_techniques": "Section 10 recommends means–ends comparison: design two different mechanisms serving the ideal; identify which additional assumptions select one. Its distortion is false equivalence — comparing mechanisms when one cannot operate at the required scale or under actual dependencies — so trace presuppositions (step 4).\n\nCompanions: requirement derivation and 4.3 failure-mode analysis. A design matrix (mechanisms by criteria) substitutes when options multiply, provided cells record evidence quality, not just scores. Any substitute must show which choices the commitment leaves open and what would close them.",
+    "output_and_quality_guidance": "The output is the set of design choices left open by the normative commitment, with the selecting assumptions named. It passes if the requirement is institution-free, if the mechanisms differ structurally, if discretion points and failure modes are located, and if the remaining decision is assigned to evidence, explicit value choice, or a test. A complete negative result, showing that the requirement does entail a narrow mechanism class, is equally valuable, provided the entailment is demonstrated rather than asserted.",
+    "worked_example": "Extend the source's housing illustration. A critique establishes housing insecurity as objectionable: arbitrary displacement, rent extraction without recourse, inability to plan a life. Derived requirement: secure tenure, predictable costs, contestable decisions by whoever controls the home. Mechanisms differ structurally. Tenant-protection law with rent regulation leaves ownership private, constraining discretion through rules and tribunals.\n\nPublic housing replaces the landlord with a public body whose allocation and eviction decisions must themselves be constrained. Resident cooperatives give occupants collective control but must solve finance, maintenance, entry for newcomers, and internal minorities. Each relocates discretion — to regulators, officials, cooperative majorities — and presupposes different state capacity, finance, and residents' time. The critique alone selects none; empirical claims and value choices about ownership and mobility do.",
+    "failure_modes_and_corrections": "Remedy smuggling presents a preferred institution as if it were the critique itself. False openness multiplies mechanisms that all share one unexamined presupposition. Mechanism romanticism probes rivals' failures while assuming the favored mechanism works as intended, and the symmetry of 4.6 corrects it.\n\nRequirement inflation states the requirement so expansively that only one mechanism survives, disguising a value choice as logic. Delay as virtue invokes underdetermination while the injury continues. Misuse of CTP includes citing 4.5.2 to block proposals without deriving a requirement or comparing mechanisms, turning a discipline into a debating veto.",
+    "limits_and_handoffs": "This operation cannot finally rank mechanisms, since ranking needs evidence (1.0, 6.8), explicit evaluative premises (6.3), and often trial (7.5). Nor can it justify the requirement itself. The strongest objection is that some mechanisms embody values constitutively — democratic control valued as a form, not only as an outcome — so separating requirement from mechanism distorts the commitment. An underdetermination finding establishes openness, never that the favored mechanism works.",
+    "review_and_closure": "Does the criticism establish a remedy's mechanism, or only the requirement? Which objective does it imply, stated institution-free? What assumptions select this mechanism over structurally different rivals? Where does discretion reappear in each?",
+    "completion_check": "The review is complete when the requirement is derived, two or more mechanisms traced and compared, selecting assumptions named, and the remaining choice explicitly assigned. Reopen the inquiry when a mechanism fails in practice, a new one becomes feasible, or those bearing the injury revise the requirement."
+  },
+  "procedure_steps": [
+    {
+      "number": 1,
+      "text": "**Derive the requirement without naming any institution.** \"Constrain arbitrary supervision\" is a requirement; \"elect supervisors\" is one mechanism."
+    },
+    {
+      "number": 2,
+      "text": "Check for smuggled mechanism: if the wording presupposes a particular owner or procedure, restate until rivals could in principle satisfy it — or record why they could not."
+    },
+    {
+      "number": 3,
+      "text": "Generate at least two, preferably three, structurally different mechanisms, varying who decides, what is public, how contestation works, and how the mechanism self-corrects."
+    },
+    {
+      "number": 4,
+      "text": "Trace each mechanism's path from rule to outcome: information and motivation presupposed, and where discretion reappears inside it."
+    },
+    {
+      "number": 5,
+      "text": "Name the additional assumptions selecting among mechanisms — about trust, expertise, scale, exit, acceptable error — marking each empirical, normative, or merely habitual."
+    },
+    {
+      "number": 6,
+      "text": "Compare on consequences the critique cares about, plus distribution: who gains voice, bears burden and risk, can appeal, and what happens on failure or capture."
+    },
+    {
+      "number": 7,
+      "text": "Test surviving mechanisms adversarially (4.6): hardest cases, alternative explanations of past successes, symmetric standards for favored and disfavored options."
+    },
+    {
+      "number": 8,
+      "text": "State a bounded choice: which mechanisms remain live, what evidence or value decision would select among them, what is decided now versus deferred."
+    }
+  ],
+  "semantic_metadata": {
+    "question_types": [
+      "normative-critique",
+      "comparative or discriminating inquiry"
+    ],
+    "applicable_objects": [
+      "Critique and normative constraint",
+      "Multiple mechanisms satisfying it"
+    ],
+    "required_inputs": [
+      "critique and normative constraint",
+      "candidate arrangements",
+      "technical requirements and conditions"
+    ],
+    "optional_inputs": null,
+    "preconditions": [
+      "Use it when diagnosis arrives with remedy attached, slogans name an institution instead of a requirement, allies sharing a critique fracture over means, or opponents attack a mechanism as if refuting it refuted the injury. Quick use: list two mechanisms for one requirement. Full use: compare several on effectiveness, distribution, and failure modes."
+    ],
+    "expected_outputs": [
+      "Underdetermined technical design space"
+    ],
+    "output_quality_criteria": [
+      "The output is the set of design choices left open by the normative commitment, with the selecting assumptions named. It passes if the requirement is institution-free, if the mechanisms differ structurally, if discretion points and failure modes are located, and if the remaining decision is assigned to evidence, explicit value choice, or a test. A complete negative result, showing that the requirement does entail a narrow mechanism class, is equally valuable, provided the entailment is demonstrated rather than asserted."
+    ],
+    "applicability_conditions": [
+      "Use it when diagnosis arrives with remedy attached, slogans name an institution instead of a requirement, allies sharing a critique fracture over means, or opponents attack a mechanism as if refuting it refuted the injury. Quick use: list two mechanisms for one requirement. Full use: compare several on effectiveness, distribution, and failure modes."
+    ],
+    "exclusion_conditions": [
+      "This operation cannot finally rank mechanisms, since ranking needs evidence (1.0, 6.8), explicit evaluative premises (6.3), and often trial (7.5). Nor can it justify the requirement itself. The strongest objection is that some mechanisms embody values constitutively — democratic control valued as a form, not only as an outcome — so separating requirement from mechanism distorts the commitment. An underdetermination finding establishes openness, never that the favored mechanism works."
+    ],
+    "dependencies": null,
+    "complementary_operations": [],
+    "alternative_operations": null,
+    "handoff_conditions": [
+      "This operation cannot finally rank mechanisms, since ranking needs evidence (1.0, 6.8), explicit evaluative premises (6.3), and often trial (7.5). Nor can it justify the requirement itself. The strongest objection is that some mechanisms embody values constitutively — democratic control valued as a form, not only as an outcome — so separating requirement from mechanism distorts the commitment. An underdetermination finding establishes openness, never that the favored mechanism works."
+    ],
+    "epistemic_limitations": [
+      "This operation cannot finally rank mechanisms, since ranking needs evidence (1.0, 6.8), explicit evaluative premises (6.3), and often trial (7.5). Nor can it justify the requirement itself. The strongest objection is that some mechanisms embody values constitutively — democratic control valued as a form, not only as an outcome — so separating requirement from mechanism distorts the commitment. An underdetermination finding establishes openness, never that the favored mechanism works."
+    ],
+    "completion_criteria": [
+      "The review is complete when the requirement is derived, two or more mechanisms traced and compared, selecting assumptions named, and the remaining choice explicitly assigned. Reopen the inquiry when a mechanism fails in practice, a new one becomes feasible, or those bearing the injury revise the requirement."
+    ],
+    "reopening_conditions": null
+  },
+  "scholarly_provenance": [
+    {
+      "source_id": "design",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Technical underdetermination: Critique and normative constraint; Multiple mechanisms satisfying it; Underdetermined technical design space. Component-level rationale: Reconstructs a critique and separates evaluative constraints from underdetermined technical arrangements; no particular doctrine is required. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    },
+    {
+      "source_id": "ethics",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Technical underdetermination: Critique and normative constraint; Multiple mechanisms satisfying it; Underdetermined technical design space. Component-level rationale: Reconstructs a critique and separates evaluative constraints from underdetermined technical arrangements; no particular doctrine is required. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    }
+  ],
+  "contract_review": {
+    "input_classification": "provisional information slots; missing evidence must remain explicit",
+    "criteria_form": "natural-language guidance; not machine predicates",
+    "execution_status": "not an executable operation"
+  }
+}

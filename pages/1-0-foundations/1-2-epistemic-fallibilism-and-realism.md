@@ -8,6 +8,12 @@ folder: 1-0-foundations
 
 ## 1.2 Epistemic fallibilism and realism
 
+[Scholarly context and related literature](scholarly-reading-map.html#lineage-1-2).
+
+![Consider 1.2.1 Degrees of warrant in relation to 1.2.2 Revision conditions; outcome: Epistemic fallibilism and realism — complementary focus areas.](images/v3-dev/method-1-2-epistemic-fallibilism-and-realism.png)
+
+*Analytical aid: Consider 1.2.1 Degrees of warrant in relation to 1.2.2 Revision conditions; outcome: Epistemic fallibilism and realism — complementary focus areas.*
+
 **What evidence could change the finding?**
 
 [**Quick reference   /   Table 10.1.2**](10-1-foundations.html#table-10-1-2-epistemic-fallibilism-and-realism-1-2)     /     [**Fallibilism**](f-glossary-index.html#f-glossary-index)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
@@ -31,6 +37,10 @@ The component governs wherever claims will be acted on, contested, or accumulate
 Its place in Domain 1 is alongside 1.1: that component disciplines what the object is taken to be, this one disciplines how strongly anything may be claimed about it. Neither settles substantive questions. A well-graded claim can still be false, and naming a revision condition does not guarantee anyone will honor it when the finding arrives; the component supplies the standard against which those failures can be recognized.
 
 ### 1.2.1 Degrees of warrant
+
+![Consider Observation confidence in relation to Explanation confidence; outcome: Separate warranted confidence levels.](images/v3-dev/method-1-2-1.png)
+
+*Analytical aid: Consider Observation confidence in relation to Explanation confidence; outcome: Separate warranted confidence levels.*
 
 [**Quick reference  1.2.1**](10-1-foundations.html#table-10-1-2-epistemic-fallibilism-and-realism-1-2)      /      [**Review questions**](1-2-epistemic-fallibilism-and-realism.html#1-2-1-degrees-of-warrant)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 
@@ -91,6 +101,10 @@ Which part is observation, which explanation? What trace supports each, and how 
 **Completion check.**  The review is complete when layers are graded with reasons and the restatement's limits are explicit. Reopen the inquiry when new traces arrive, provenance is questioned, or the claim is put to a use its grades cannot support.
 
 ### 1.2.2 Revision conditions
+
+![Current claim and support; Contrary finding and affected premise; Specific revision or reopening condition.](images/v3-dev/method-1-2-2.png)
+
+*Analytical aid: Current claim and support; Contrary finding and affected premise; Specific revision or reopening condition.*
 
 [**Quick reference  1.2.2**](10-1-foundations.html#table-10-1-2-epistemic-fallibilism-and-realism-1-2)      /      [**Review questions**](1-2-epistemic-fallibilism-and-realism.html#1-2-2-revision-conditions)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 

@@ -1,0 +1,127 @@
+{
+  "id": "7.5.1",
+  "name": "Specify the conjecture",
+  "domain_id": "7.0",
+  "component_id": "7.5",
+  "source": {
+    "edition": "2.0",
+    "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+    "path": "pages/7-0-practical-and-transformative-thinking/7-5-experimental-design-and-iterative-learning.md",
+    "blob_sha": "e07cf71244b10eeea4f4278479f4992d4be096bf",
+    "line_start": 35,
+    "line_end": 102,
+    "route": "7-5-experimental-design-and-iterative-learning.html#7-5-1-specify-the-conjecture"
+  },
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "status": "draft normalized natural-language contract; formal semantics and author review pending",
+  "source_fields": {
+    "in_practice": "Connect an intervention to an intermediate change and an outcome. Name the unit exposed, the comparison, the observation period, the smallest consequential improvement, and an adverse effect that could defeat the proposal.",
+    "definition": "Specifying the conjecture converts a proposed intervention into a testable prediction before exposure begins. It connects intervention, intermediate change, and outcome for a named unit against a stated comparison over an observation period, and fixes in advance the smallest consequential improvement and a defeating adverse effect, so that success, failure, and inconclusive results have agreed meanings.",
+    "purpose": "Experiments fail to teach most often because the conjecture was never specified tightly enough for results to bear on it. \"Earlier alerts will help\" can neither be confirmed nor refuted; almost any outcome fits it afterward, so the exercise buys anecdotes at experimental prices.\n\nSpecification makes a testable prediction: this intervention, on this unit, produces this intermediate change and then this outcome, by at least this much, within this period, against that alternative — and this adverse effect defeats the proposal regardless of the headline result. The smallest consequential improvement, named in advance, later distinguishes an effect too small to matter, evidence against a meaningful effect, and an inconclusive test. The defeating adverse effect, in turn, prevents success from being redefined around whatever improved.\n\nIt comes first in 7.5 because design (7.5.2) and interpretation (7.5.3) depend on it: adequacy and meaning are relative to criteria fixed beforehand.",
+    "key_distinctions": "•\tA conjecture connects intervention, intermediate change, and outcome, with unit, comparison, period, and magnitude specified. It is not a goal, which is a desire, or a single-link hypothesis.\n\n•\tThe unit exposed is who or what receives the intervention — a team, household, route, or week. It determines what comparison and assignment are possible.\n\n•\tThe smallest consequential improvement is the least effect that would justify the costs and risks. Smaller effects may be real yet still not warrant adoption.\n\n•\tA defeating adverse effect is a harm specified in advance that overrides headline success. It is the stop condition.\n\n•\tThe intermediate change makes the mechanism observable, so that a null outcome can be diagnosed (7.4.1).",
+    "applicability_guidance": "Use it before any prototype, pilot, or causal test that will inform a decision, and whenever advocates cannot state what would change their minds. The signals are shifting criteria, outcomes without magnitudes or periods, and adverse effects discussed only afterward. Proportionality applies: a cheap rehearsal needs a sentence, while a consequential pilot needs full specification agreed by later disputants. Do not make it a delaying ritual for genuinely exploratory learning, because exploration (5.7) may precede a specifiable conjecture, provided it is never later cited as a test.",
+    "input_guidance": "(1) The change as an intervention someone will actually deliver. (2) A baseline — current levels and ordinary variability — without which \"improvement\" is meaningless; if none exists, measuring one is the first task. (3) The mechanism story (Domain 3). (4) The decision informed, which sets the consequential magnitude. (5) Candidate adverse effects and their bearers. If variability is unknown, state the assumption behind the magnitudes; early results then partly measure it.",
+    "procedure_guidance": "**1.**\tState the intervention as delivered action: what changes, for whom, from when.\n\n**2.**\tConnect intervention → intermediate change → outcome, each link observable.\n\n**3.**\tName unit exposed, comparison, observation period.\n\n**4.**\tSet the smallest consequential improvement before results exist.\n\n**5.**\tName a defeating adverse effect, its bearer, and its stopping threshold.\n\n**6.**\tState each result's implication — expand, revise, repeat, abandon — so interpretation executes prior agreement, not fresh advocacy.\n\n**7.**\tRecord it where disputants can consult it; memory alone will diverge afterward.",
+    "tools_and_techniques": "Hypothesis specification (§10) structures the prediction and stop condition. Its distortion is false precision: magnitudes invented to fill the form. Prefer honest ranges tied to the decision — \"worth adopting only if missed visits fall by enough to offset the coordinator's cost\" — over spurious exactness. A mechanism diagram exposes unobservable links. A pre-agreed decision table (result range → action) prevents post hoc reinterpretation. Substitute formats that fix unit, comparison, magnitude, period, and stop condition before exposure begins.",
+    "output_and_quality_guidance": "The output is a testable prediction and a stop condition. The test is that a skeptic and an advocate, reading the specification, would agree on what result counts as success, failure, and inconclusive, and that the adverse-effect threshold names a bearer and a decision-maker. A complete negative result at this stage — the conjecture cannot yet be specified because the mechanism or baseline is unknown — correctly redirects effort to Domain 3 analysis or baseline measurement instead of a premature trial.",
+    "worked_example": "A home-care provider proposes earlier backup-crew alerts when visits overrun. Conjecture: a visit running fifteen minutes over triggers an alert (unit: crew-week), producing earlier dispatch (intermediate change, in timestamps) and fewer missed or severely late subsequent visits (outcome) versus current practice over eight weeks.\n\nConsequential improvement: enough reduction to justify coordinator time, agreed with the scheduler beforehand. Defeating effects: alert fatigue, or delay displaced onto unmeasured visits — either, at threshold, stops expansion regardless of headline figure. Small improvement, null, and harm thus have agreed meanings before the first alert — unlike \"try earlier alerts and see,\" where every outcome reads as encouragement.",
+    "failure_modes_and_corrections": "In goal-as-conjecture, the desired outcome is stated with no mechanism, unit, or magnitude. In moving criteria, the consequential threshold is adjusted after results, in whichever direction advocacy requires. In adverse-effect omission, benefits are specified precisely and harms not at all, so harms discovered later are treated as surprises rather than defeats.\n\nIn baseline absence, change is measured against an unmeasured past. In specification theater, the form is completed while the actual decision remains insensitive to any result; if nothing would change the decision, the exercise is not a test and should not borrow a test's authority.",
+    "limits_and_handoffs": "Specification cannot make a weak mechanism true; it exposes it to evidence. Nor can it settle whether the outcome is worth pursuing, which returns to 4.7 and 6.10, including who bears the cost of error. It may blind an exercise to unexpected benefits, so record those (7.4) without letting them retroactively become the criterion. The handoff rule is that the specification travels with design and results, and interpretation stays against the original criteria, with revisions marked.",
+    "review_and_closure": "What exactly would count as success, failure, and inconclusive — agreed in advance? What adverse effect defeats the proposal, and who bears it?",
+    "completion_check": "The review is complete when unit, comparison, period, consequential magnitude, and stop condition are recorded. Reopen only by explicit revision, never by silent drift after results are seen."
+  },
+  "procedure_steps": [
+    {
+      "number": 1,
+      "text": "State the intervention as delivered action: what changes, for whom, from when."
+    },
+    {
+      "number": 2,
+      "text": "Connect intervention → intermediate change → outcome, each link observable."
+    },
+    {
+      "number": 3,
+      "text": "Name unit exposed, comparison, observation period."
+    },
+    {
+      "number": 4,
+      "text": "Set the smallest consequential improvement before results exist."
+    },
+    {
+      "number": 5,
+      "text": "Name a defeating adverse effect, its bearer, and its stopping threshold."
+    },
+    {
+      "number": 6,
+      "text": "State each result's implication — expand, revise, repeat, abandon — so interpretation executes prior agreement, not fresh advocacy."
+    },
+    {
+      "number": 7,
+      "text": "Record it where disputants can consult it; memory alone will diverge afterward."
+    }
+  ],
+  "semantic_metadata": {
+    "question_types": [
+      "experimental-learning",
+      "constructive or trace inquiry"
+    ],
+    "applicable_objects": [
+      "Intervention and comparator",
+      "Expected intermediate mechanism and outcome"
+    ],
+    "required_inputs": [
+      "proposed intervention",
+      "comparison and mechanism",
+      "unit, period and outcome threshold"
+    ],
+    "optional_inputs": null,
+    "preconditions": [
+      "Use it before any prototype, pilot, or causal test that will inform a decision, and whenever advocates cannot state what would change their minds. The signals are shifting criteria, outcomes without magnitudes or periods, and adverse effects discussed only afterward. Proportionality applies: a cheap rehearsal needs a sentence, while a consequential pilot needs full specification agreed by later disputants. Do not make it a delaying ritual for genuinely exploratory learning, because exploration (5.7) may precede a specifiable conjecture, provided it is never later cited as a test."
+    ],
+    "expected_outputs": [
+      "Testable conjecture and threshold"
+    ],
+    "output_quality_criteria": [
+      "The output is a testable prediction and a stop condition. The test is that a skeptic and an advocate, reading the specification, would agree on what result counts as success, failure, and inconclusive, and that the adverse-effect threshold names a bearer and a decision-maker. A complete negative result at this stage — the conjecture cannot yet be specified because the mechanism or baseline is unknown — correctly redirects effort to Domain 3 analysis or baseline measurement instead of a premature trial."
+    ],
+    "applicability_conditions": [
+      "Use it before any prototype, pilot, or causal test that will inform a decision, and whenever advocates cannot state what would change their minds. The signals are shifting criteria, outcomes without magnitudes or periods, and adverse effects discussed only afterward. Proportionality applies: a cheap rehearsal needs a sentence, while a consequential pilot needs full specification agreed by later disputants. Do not make it a delaying ritual for genuinely exploratory learning, because exploration (5.7) may precede a specifiable conjecture, provided it is never later cited as a test."
+    ],
+    "exclusion_conditions": [
+      "Specification cannot make a weak mechanism true; it exposes it to evidence. Nor can it settle whether the outcome is worth pursuing, which returns to 4.7 and 6.10, including who bears the cost of error. It may blind an exercise to unexpected benefits, so record those (7.4) without letting them retroactively become the criterion. The handoff rule is that the specification travels with design and results, and interpretation stays against the original criteria, with revisions marked."
+    ],
+    "dependencies": null,
+    "complementary_operations": [],
+    "alternative_operations": null,
+    "handoff_conditions": [
+      "Specification cannot make a weak mechanism true; it exposes it to evidence. Nor can it settle whether the outcome is worth pursuing, which returns to 4.7 and 6.10, including who bears the cost of error. It may blind an exercise to unexpected benefits, so record those (7.4) without letting them retroactively become the criterion. The handoff rule is that the specification travels with design and results, and interpretation stays against the original criteria, with revisions marked."
+    ],
+    "epistemic_limitations": [
+      "Specification cannot make a weak mechanism true; it exposes it to evidence. Nor can it settle whether the outcome is worth pursuing, which returns to 4.7 and 6.10, including who bears the cost of error. It may blind an exercise to unexpected benefits, so record those (7.4) without letting them retroactively become the criterion. The handoff rule is that the specification travels with design and results, and interpretation stays against the original criteria, with revisions marked."
+    ],
+    "completion_criteria": [
+      "The review is complete when unit, comparison, period, consequential magnitude, and stop condition are recorded. Reopen only by explicit revision, never by silent drift after results are seen."
+    ],
+    "reopening_conditions": null
+  },
+  "scholarly_provenance": [
+    {
+      "source_id": "experimental",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Specify the conjecture: Intervention and comparator; Expected intermediate mechanism and outcome; Testable conjecture and threshold. Component-level rationale: Tests conjectures through appropriate learning designs and fidelity, outcome and mechanism evidence; experimental controls cannot suit every setting. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    },
+    {
+      "source_id": "experiment",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Specify the conjecture: Intervention and comparator; Expected intermediate mechanism and outcome; Testable conjecture and threshold. Component-level rationale: Tests conjectures through appropriate learning designs and fidelity, outcome and mechanism evidence; experimental controls cannot suit every setting. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    }
+  ],
+  "contract_review": {
+    "input_classification": "provisional information slots; missing evidence must remain explicit",
+    "criteria_form": "natural-language guidance; not machine predicates",
+    "execution_status": "not an executable operation"
+  }
+}

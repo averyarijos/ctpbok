@@ -8,6 +8,12 @@ folder: 8-0-meta-methodological-integration
 
 ## 8.6 Intersubjective and collective inquiry
 
+[Scholarly context and related literature](scholarly-reading-map.html#lineage-8-6).
+
+![Consider 8.6.1 Distribute the intellectual work in relation to 8.6.2 Protect independent observation / 8.6.3 Validate across boundaries; outcome: Intersubjective and collective inquiry — complementary focus areas.](images/v3-dev/method-8-6-intersubjective-and-collective-inquiry.png)
+
+*Analytical aid: Consider 8.6.1 Distribute the intellectual work in relation to 8.6.2 Protect independent observation / 8.6.3 Validate across boundaries; outcome: Intersubjective and collective inquiry — complementary focus areas.*
+
 **Who can challenge the findings, and whose account is missing?**
 
 [**Quick reference   /   Table 10.8.6**](10-8-meta-methodological-integration.html#table-10-8-6-intersubjective-and-collective-inquiry-8-6)     /     [**Collective inquiry**](c-glossary-index.html#c-glossary-index)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
@@ -31,6 +37,10 @@ The component becomes central wherever access, skill, and authority are unequall
 Its economy matters as much as its rigor: collective inquiry costs time, exposes speakers, and can manufacture legitimacy for a decision already made. Applied proportionately, it is not a requirement to consult everyone about everything. It is a discipline for knowing whose independent observation would change the judgment, protecting that observation long enough to matter, and keeping the resulting disagreement visible where it survives.
 
 ### 8.6.1 Distribute the intellectual work
+
+![Consider Access and competence of participants in relation to Independent roles and review needs; outcome: Distributed inquiry responsibilities.](images/v3-dev/method-8-6-1.png)
+
+*Analytical aid: Consider Access and competence of participants in relation to Independent roles and review needs; outcome: Distributed inquiry responsibilities.*
 
 [**Quick reference  8.6.1**](10-8-meta-methodological-integration.html#table-10-8-6-intersubjective-and-collective-inquiry-8-6)      /      [**Review questions**](8-6-intersubjective-and-collective-inquiry.html#8-6-1-distribute-the-intellectual-work)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 
@@ -99,6 +109,10 @@ Who knows something consequential without a recognized role? Whose evidence woul
 **Completion check.**  The review is complete when each sub-question has a position and check or recorded absence, protections are concrete, decision rights stated. Reopen the inquiry when a new position surfaces, protection fails, or reframing outgrows the roster.
 
 ### 8.6.2 Protect independent observation
+
+![Consider Independently collected accounts in relation to Shared deliberation and preferred hypothesis; outcome: Protected evidence and dissent.](images/v3-dev/method-8-6-2.png)
+
+*Analytical aid: Consider Independently collected accounts in relation to Shared deliberation and preferred hypothesis; outcome: Protected evidence and dissent.*
 
 [**Quick reference  8.6.2**](10-8-meta-methodological-integration.html#table-10-8-6-intersubjective-and-collective-inquiry-8-6)      /      [**Review questions**](8-6-intersubjective-and-collective-inquiry.html#8-6-2-protect-independent-observation)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 
@@ -169,6 +183,10 @@ Did agreement arise through convergence, persuasion, or dependence? Who could co
 What had participants heard before capture? The review is complete when first accounts are preserved, circulation recorded, divergence presented first, restatements corrected by proponents. Reopen the review if accounts were coordinated or exposed beforehand, or a private channel proves not private.
 
 ### 8.6.3 Validate across boundaries
+
+![Claim through source and handoffs; Return synthesis to participants; Corrected integration and minority findings.](images/v3-dev/method-8-6-3.png)
+
+*Analytical aid: Claim through source and handoffs; Return synthesis to participants; Corrected integration and minority findings.*
 
 [**Quick reference  8.6.3**](10-8-meta-methodological-integration.html#table-10-8-6-intersubjective-and-collective-inquiry-8-6)      /      [**Review questions**](8-6-intersubjective-and-collective-inquiry.html#8-6-3-validate-across-boundaries)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 

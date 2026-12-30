@@ -1,0 +1,9 @@
+digraph G {
+graph [rankdir=TB,bgcolor="white",pad="0.18",nodesep="0.25",ranksep="0.26"];
+node [shape=box,style="rounded,filled",color="#31586f",fillcolor="#edf5f9",fontname="DejaVu Sans",fontcolor="#17384e",fontsize=14,margin="0.17,0.11"];
+edge [color="#577384",arrowsize=0.65];
+a [label="3.9.1 Rules in use"];
+b [label="3.9.2 Strategic interaction"];
+c [label="Agent, institutional, and\ninterpretive thinking —\ncomplementary focus areas",fillcolor="#e2f4eb",color="#287451"];
+{rank=same;a;b;} a -> c; b -> c;
+}

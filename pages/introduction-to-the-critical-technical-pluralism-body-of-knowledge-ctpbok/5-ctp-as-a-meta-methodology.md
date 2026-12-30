@@ -8,6 +8,10 @@ folder: introduction-to-the-critical-technical-pluralism-body-of-knowledge-ctpbo
 
 ## 5. CTP as a meta-methodology
 
+![Question and purpose; Select, combine and interrogate methods; Proportionate warranted inquiry.](images/v3-dev/method-5-ctp-as-a-meta-methodology.png)
+
+*Analytical aid: Question and purpose; Select, combine and interrogate methods; Proportionate warranted inquiry.*
+
 A methodology establishes principles and practices for conducting a particular kind of inquiry. A meta-methodology operates at a further level of abstraction: it concerns how methodologies and intellectual operations are themselves selected, combined, evaluated, and revised.
 
 CTP is situated at this meta-methodological level.

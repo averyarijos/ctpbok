@@ -1,0 +1,121 @@
+{
+  "id": "6.4.2",
+  "name": "Examine collective choice",
+  "domain_id": "6.0",
+  "component_id": "6.4",
+  "source": {
+    "edition": "2.0",
+    "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+    "path": "pages/6-0-evaluation-and-intellectual-judgment/6-4-objective-plurality-and-multi-agent-judgment.md",
+    "blob_sha": "1438d0046b9a57b4d7a6eecafefcd0450b580ec1",
+    "line_start": 101,
+    "line_end": 166,
+    "route": "6-4-objective-plurality-and-multi-agent-judgment.html#6-4-2-examine-collective-choice"
+  },
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "status": "draft normalized natural-language contract; formal semantics and author review pending",
+  "source_fields": {
+    "in_practice": "Compare how voting, bargaining, delegation, and veto rights handle the same disagreement, because identical parties reach different outcomes under each. Ask who sets the agenda, who is absent, and what remedy remains for a group that repeatedly loses.",
+    "definition": "Examining collective choice is the procedure-comparison operation that runs the same mapped disagreement through alternative decision rules — voting, bargaining, delegation, consent, and veto — and traces how each distributes standing, loss, and remedy. Its characteristic output is a defended choice of rule, or an explicit suspension, with absences, agenda control, and the position of persistent losers stated; unlike mapping objectives (6.4.1), it asks not what is wanted but by what right a resolution binds those who did not want it.",
+    "purpose": "When objectives conflict, some procedure decides — explicitly, or by default through hierarchy, market power, or agenda control. Procedures are not neutral: identical parties reach different outcomes under voting, bargaining, delegation, or veto, each distributing standing and loss differently. This operation compares rules against the mapped disagreement so the rule choice is examined, not inherited invisibly. It follows 6.4.1's map and respects 6.3's limits — orderly override of a binding limit is not legitimized by orderliness — feeding Domain 7 design and 6.8 adjudication.",
+    "key_distinctions": "•\tAggregation rules, such as voting or scoring, are sensitive to the franchise, the agenda order, and how options are packaged.\n\n•\tBargaining is direct negotiation, and its outcomes track power and outside options as much as merits.\n\n•\tDelegation gives authority to a representative body, which raises questions of mandate, recall, and drift.\n\n•\tConsent and veto rights protect minorities by allowing them to block, at the price of status-quo bias.\n\n•\tAgenda control determines what is decided, in what order, and bundled how, and it often outweighs the vote itself.\n\n•\tPersistent losers are a group that loses repeatedly under a rule, and they test whether the procedure offers remedy or merely repetition.",
+    "applicability_guidance": "Use it when contested decisions need a mechanism, existing outcomes are challenged as illegitimate, or before constituting committees and referenda. Triggers: repeat losers, consultation disputes, outcomes flipping when options are rebundled. Quick use tests two rules on paper; full use involves parties in choosing the rule. Skip only genuinely uncontested, low-stakes authority — verifying silence is not absence.",
+    "input_guidance": "You need (1) the 6.4.1 map, current and sourced; (2) the candidate procedures, including the de facto one, specified by franchise, agenda, thresholds, vetoes, and appeals; (3) the binding limits from 6.3.2; and (4) a history of wins, losses, and withdrawn participation. Without that history, say so, because legitimacy cannot be assessed from a rule's text alone.",
+    "procedure_guidance": "**1.**\tState the disagreement in mapped terms; refuse procedure talk about unmapped decisions.\n\n**2.**\tSpecify each rule completely, including the status quo rule in force.\n\n**3.**\tRun identical positions through each rule; record divergent outcomes as findings.\n\n**4.**\tIdentify absences, attributed-only objectives, and loss-bearers under each.\n\n**5.**\tApply the persistent-loser test: compensation, rotation, reserved rights, exit, appeal, revision — or none, stated plainly.\n\n**6.**\tCheck against 6.3.2 limits and agenda manipulation by reordering or rebundling.\n\n**7.**\tRecord the rule choice with grounds, dissent, and who chose it.",
+    "tools_and_techniques": "Rule comparison applies alternative procedures to identical positions, inspecting outcomes, agenda effects, exclusions. Its distortion is formalism — paper rules bend under real power — so pair it with participation history and 4.4. Complements: agenda audits, loser-history reviews. Abstract advocacy for a rule is no substitute.",
+    "output_and_quality_guidance": "The output states outcomes by rule, the distribution of loss, absences, remedies for losers, and open authority questions, ending in a defended choice or an explicit suspension. It passes if readers can see whether outcomes reflect the parties' objectives or merely the procedural structure. A negative result — no available rule is legitimate — redirects work to constituting one rather than forcing a decision.",
+    "worked_example": "Tenants and a housing provider dispute charges and repairs. Majority voting favors low charges now; future tenants are unrepresented and a minority block needing repairs loses annually. Bargaining tracks outside options: the provider can defer, tenants cannot exit.\n\nDelegation to a joint committee — published mandate, reserved seats for that block, reserve floor — changes outcome and standing. A provider veto protects solvency but makes tenant votes advisory, which comparison forces into the open. The result is defended as a specific rule, not \"the tenants decided.\" Contrast a research team: voting, delegation, and consensus select differently, and naming that prevents misreading the outcome as purely scientific.",
+    "failure_modes_and_corrections": "Procedure neutrality treats the inherited rule as the natural way decisions happen, and franchise blindness counts votes without asking who had none. Agenda invisibility debates the motion while ignoring who bundled it. Majority laundering presents a bare majority overriding a binding limit or a persistent minority as \"the collective will,\" while consensus coercion uses unanimity rules under power asymmetry to produce silenced assent. Rule shopping selects the procedure after seeing which one yields the preferred outcome, then defends it as principled.",
+    "limits_and_handoffs": "This operation compares procedures; it cannot by itself confer legitimacy, which also depends on 6.3's criteria and on whether parties accept the rule's authority — a question partly empirical, partly normative. Objection: endless procedural comparison delays decisions.\n\nReply: proportionality governs — quick paper comparison for ordinary stakes, fuller examination where losses are concentrated or irreversible. A further caution: parties may accept a rule's outcome while rejecting its authority, or accept the authority while contesting this application of it; the comparison should record which, since the remedies differ — rule revision in the first case, appeal or correction in the second. Hand the chosen rule to Domain 7 for implementation design, and never report a rule-dependent outcome as simply what the parties wanted.",
+    "review_and_closure": "How would the same disagreement fare under voting, bargaining, delegation, and veto? Who sets the agenda, who is absent, and what remedy remains for repeat losers?",
+    "completion_check": "The review is complete when outcomes by rule are compared, absences and loss distribution are stated, and the rule choice carries grounds and dissent. Reopen the inquiry when participation collapses, the same group keeps losing, or agenda control changes hands."
+  },
+  "procedure_steps": [
+    {
+      "number": 1,
+      "text": "State the disagreement in mapped terms; refuse procedure talk about unmapped decisions."
+    },
+    {
+      "number": 2,
+      "text": "Specify each rule completely, including the status quo rule in force."
+    },
+    {
+      "number": 3,
+      "text": "Run identical positions through each rule; record divergent outcomes as findings."
+    },
+    {
+      "number": 4,
+      "text": "Identify absences, attributed-only objectives, and loss-bearers under each."
+    },
+    {
+      "number": 5,
+      "text": "Apply the persistent-loser test: compensation, rotation, reserved rights, exit, appeal, revision — or none, stated plainly."
+    },
+    {
+      "number": 6,
+      "text": "Check against 6.3.2 limits and agenda manipulation by reordering or rebundling."
+    },
+    {
+      "number": 7,
+      "text": "Record the rule choice with grounds, dissent, and who chose it."
+    }
+  ],
+  "semantic_metadata": {
+    "question_types": [
+      "collective-choice",
+      "comparative or discriminating inquiry"
+    ],
+    "applicable_objects": [
+      "Shared conflict under one choice rule",
+      "Same conflict under alternative rule"
+    ],
+    "required_inputs": [
+      "shared disagreement",
+      "available choice rules",
+      "authority, representation and potential outcomes"
+    ],
+    "optional_inputs": null,
+    "preconditions": [
+      "Use it when contested decisions need a mechanism, existing outcomes are challenged as illegitimate, or before constituting committees and referenda. Triggers: repeat losers, consultation disputes, outcomes flipping when options are rebundled. Quick use tests two rules on paper; full use involves parties in choosing the rule. Skip only genuinely uncontested, low-stakes authority — verifying silence is not absence."
+    ],
+    "expected_outputs": [
+      "Rule-dependent collective outcome"
+    ],
+    "output_quality_criteria": [
+      "The output states outcomes by rule, the distribution of loss, absences, remedies for losers, and open authority questions, ending in a defended choice or an explicit suspension. It passes if readers can see whether outcomes reflect the parties' objectives or merely the procedural structure. A negative result — no available rule is legitimate — redirects work to constituting one rather than forcing a decision."
+    ],
+    "applicability_conditions": [
+      "Use it when contested decisions need a mechanism, existing outcomes are challenged as illegitimate, or before constituting committees and referenda. Triggers: repeat losers, consultation disputes, outcomes flipping when options are rebundled. Quick use tests two rules on paper; full use involves parties in choosing the rule. Skip only genuinely uncontested, low-stakes authority — verifying silence is not absence."
+    ],
+    "exclusion_conditions": [
+      "This operation compares procedures; it cannot by itself confer legitimacy, which also depends on 6.3's criteria and on whether parties accept the rule's authority — a question partly empirical, partly normative. Objection: endless procedural comparison delays decisions.\n\nReply: proportionality governs — quick paper comparison for ordinary stakes, fuller examination where losses are concentrated or irreversible. A further caution: parties may accept a rule's outcome while rejecting its authority, or accept the authority while contesting this application of it; the comparison should record which, since the remedies differ — rule revision in the first case, appeal or correction in the second. Hand the chosen rule to Domain 7 for implementation design, and never report a rule-dependent outcome as simply what the parties wanted."
+    ],
+    "dependencies": null,
+    "complementary_operations": [],
+    "alternative_operations": null,
+    "handoff_conditions": [
+      "This operation compares procedures; it cannot by itself confer legitimacy, which also depends on 6.3's criteria and on whether parties accept the rule's authority — a question partly empirical, partly normative. Objection: endless procedural comparison delays decisions.\n\nReply: proportionality governs — quick paper comparison for ordinary stakes, fuller examination where losses are concentrated or irreversible. A further caution: parties may accept a rule's outcome while rejecting its authority, or accept the authority while contesting this application of it; the comparison should record which, since the remedies differ — rule revision in the first case, appeal or correction in the second. Hand the chosen rule to Domain 7 for implementation design, and never report a rule-dependent outcome as simply what the parties wanted."
+    ],
+    "epistemic_limitations": [
+      "This operation compares procedures; it cannot by itself confer legitimacy, which also depends on 6.3's criteria and on whether parties accept the rule's authority — a question partly empirical, partly normative. Objection: endless procedural comparison delays decisions.\n\nReply: proportionality governs — quick paper comparison for ordinary stakes, fuller examination where losses are concentrated or irreversible. A further caution: parties may accept a rule's outcome while rejecting its authority, or accept the authority while contesting this application of it; the comparison should record which, since the remedies differ — rule revision in the first case, appeal or correction in the second. Hand the chosen rule to Domain 7 for implementation design, and never report a rule-dependent outcome as simply what the parties wanted."
+    ],
+    "completion_criteria": [
+      "The review is complete when outcomes by rule are compared, absences and loss distribution are stated, and the rule choice carries grounds and dissent. Reopen the inquiry when participation collapses, the same group keeps losing, or agenda control changes hands."
+    ],
+    "reopening_conditions": null
+  },
+  "scholarly_provenance": [
+    {
+      "source_id": "socialchoice",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Examine collective choice: Shared conflict under one choice rule; Same conflict under alternative rule; Rule-dependent collective outcome. Component-level rationale: Collective outcomes depend on preference aggregation and authority; formal voting results do not independently legitimate rules. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    }
+  ],
+  "contract_review": {
+    "input_classification": "provisional information slots; missing evidence must remain explicit",
+    "criteria_form": "natural-language guidance; not machine predicates",
+    "execution_status": "not an executable operation"
+  }
+}

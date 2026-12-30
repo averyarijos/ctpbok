@@ -1,0 +1,131 @@
+{
+  "id": "6.9.1",
+  "name": "Diagnose the source",
+  "domain_id": "6.0",
+  "component_id": "6.9",
+  "source": {
+    "edition": "2.0",
+    "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+    "path": "pages/6-0-evaluation-and-intellectual-judgment/6-9-uncertainty-ignorance-and-adaptive-judgment.md",
+    "blob_sha": "779af34c71d4a01d6366a0a39d566490024fc6af",
+    "line_start": 37,
+    "line_end": 104,
+    "route": "6-9-uncertainty-ignorance-and-adaptive-judgment.html#6-9-1-diagnose-the-source"
+  },
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "status": "draft normalized natural-language contract; formal semantics and author review pending",
+  "source_fields": {
+    "in_practice": "Distinguish fluctuating demand from missing records, imprecise measurement, disputed categories, and doubt about causal structure. More observations may refine a demand estimate while leaving a contested definition of adequate service untouched.",
+    "definition": "Diagnosing the source is the classification operation that, relative to a stated decision and commitment point, inventories each material unsettled element separately and assigns it a source — variability, missingness, measurement imprecision, disputed category, causal-structure doubt, or unformulated possibility — together with a judgment of whether inquiry could reduce it in time.\n\nIts characteristic output is an inventory in which each row states what would reduce the uncertainty, whether that can happen before commitment, and what follows if it does not; it neither supplies the response, which is 6.9.2's work, nor settles disputed definitions or probabilities.",
+    "purpose": "This operation addresses the failure of treating every unsettled matter as a shortage of data. When a forecast is unstable, teams commission more observations; when records are missing, they average harder; when a category is contested, they count its instances more precisely. Diagnosis comes first because the remedy, its cost, and even the meaning of success differ by source. Done well, it converts a diffuse \"we are unsure\" into an inventory in which each uncertainty has a source, a reducibility judgment, and a deadline after which learning no longer helps.\n\nWithin the component, 6.9.1 is gatekeeper for 6.9.2 and 6.9.3.",
+    "key_distinctions": "•\tVariability is genuine difference across events or cases, present even under perfect observation. Its nearest neighbor is measurement error, difference introduced by the instrument.\n\n•\tMissingness means records are absent, incomplete, or delayed. It is dangerous when absence correlates with the outcome, so that the observed set misrepresents the whole.\n\n•\tMeasurement imprecision means the instrument, coding, or proxy adds noise or bias. A proxy can be precise and still measure the wrong thing.\n\n•\tDisputed categories are disagreements over what counts as an instance — adequate service, a completed repair, an eligible household. Counting cannot settle a definition.\n\n•\tCausal-structure doubt is uncertainty about which mechanisms produce the outcome, not merely about parameter values within an agreed model.\n\n•\tReducibility in time asks whether inquiry could reduce the uncertainty before commitment, given resources and access. It is distinct from reducibility in principle.",
+    "applicability_guidance": "Use it whenever a decision document invokes uncertainty generically, parties propose incompatible remedies for the same unsettlement, a range or probability appears without provenance, or more data collection is proposed. Do not use it as a delaying ritual where uncertainty is immaterial: if every plausible resolution supports the same action, record that and proceed. Where the dispute is purely evaluative, diagnosis should say so and hand off to 6.10, rather than dressing a value conflict as a data gap.",
+    "input_guidance": "You need (1) the uncertain result — the estimate or claim, with its source, period, and population; (2) the data history: how records were produced, by whom, and the known gaps, delays, and definition changes; (3) the decision and horizon: what must be decided, by when, and what then becomes irreversible; (4) the category definitions in use, including rivals held by affected parties; and (5) the assumed causal account, stated plainly enough to be doubted. Where inputs are unavailable, state which sources cannot be distinguished; downstream probabilities must carry that as an explicit assumption.",
+    "procedure_guidance": "**1.**\tState the decision and commitment point first; uncertainty is material only relative to a choice. List what each plausible resolution would change.\n\n**2.**\tInventory unsettled elements one by one, resisting compound entries such as \"demand uncertainty\" that bundle fluctuation, missingness, and definition.\n\n**3.**\tClassify each element: variability, missingness, measurement, category dispute, causal doubt, or unformulated possibility.\n\n**4.**\tApply the counterfactual test: would excellent information of the proposed kind remove this unsettlement? If not, it is not epistemic in the relevant sense.\n\n**5.**\tJudge reducibility in time: what could be learned, by whom, at what cost, before commitment — and what would still vary afterward.\n\n**6.**\tCheck whether missingness correlates with outcome, and whether definition changes are masquerading as trends.\n\n**7.**\tRecord disagreements about classification itself; a contested diagnosis is deep uncertainty, not a clerical problem.\n\n8.\tSet aside, by name, uncertainties that are immaterial because the action is the same across their range. Order matters at the start (decision before inventory) and at the end (materiality filtering prevents the inventory becoming an excuse for inaction); the middle steps iterate.",
+    "tools_and_techniques": "Section 10 recommends an uncertainty inventory: one row per unsettled element, with columns for source, evidence, reducibility, owner, and deadline. Its strength is forcing separation; its characteristic distortion is false completeness, since tidy rows look exhaustive while unformulated possibilities have no row. Any substitute must preserve the separation of sources; a narrative that blends them fails the inference the tool supports.",
+    "output_and_quality_guidance": "The output is uncertainty classified by source and reducibility, tied to a decision horizon. It passes if a reader can tell, row by row, what would reduce each uncertainty, whether that can happen in time, and what follows if it is not reduced. A complete negative result is legitimate: \"these sources cannot be distinguished with available records, so no single estimate is warranted\" is a finding. The output must never carry a probability its rows do not support.",
+    "worked_example": "A housing repairs service calls average completion time \"uncertain\" and proposes a larger sample. Diagnosis separates the bundle. Call volume genuinely fluctuates weekly (variability); a fifth of jobs lack closure timestamps, concentrated in one contractor's work (missingness correlated with outcome); \"completion\" means first visit to one team and verified fix to another (disputed category); and whether delays cause repeat calls or repeat calls cause recorded delays is unsettled (causal doubt). A larger sample refines none of these except, marginally, the first. Effort therefore redirects: audit the contractor's missing closures, settle or dual-report the definition, and meet volume with slack rather than prediction.",
+    "failure_modes_and_corrections": "In data hunger, observation is prescribed for every source. In precision theater, an interval is narrowed around a contested definition. In missingness blindness, available records are averaged as if absence were random. In probability laundering, numbers are assigned to deep uncertainty so that it can enter a calculation. In checklist ritual, the inventory is completed without asking what each row changes. Each failure presents as rigor; the correction is to reconnect the row to the decision and the deadline.",
+    "limits_and_handoffs": "Diagnosis cannot settle which definition of adequate service should govern, nor supply probabilities where models are disputed; it locates those disputes for 6.10 and 6.9.2. The standing objection is that classification embeds theory — one observer's variability is another's unmodeled mechanism — so record contested classifications rather than forcing consensus. Hand off the inventory with disagreements intact, and never let a tidy table claim more settledness than the classification earned.",
+    "review_and_closure": "What could we learn before commitment? What would still vary with excellent information? Which rows are disputes about meaning rather than data shortages?",
+    "completion_check": "The review is complete when every material uncertainty has a source, reducibility judgment, and consequence if unresolved, and immaterial ones are set aside by name. Reopen the inquiry when a new source appears, a definition changes, or the commitment point moves."
+  },
+  "procedure_steps": [
+    {
+      "number": 1,
+      "text": "State the decision and commitment point first; uncertainty is material only relative to a choice. List what each plausible resolution would change."
+    },
+    {
+      "number": 2,
+      "text": "Inventory unsettled elements one by one, resisting compound entries such as \"demand uncertainty\" that bundle fluctuation, missingness, and definition."
+    },
+    {
+      "number": 3,
+      "text": "Classify each element: variability, missingness, measurement, category dispute, causal doubt, or unformulated possibility."
+    },
+    {
+      "number": 4,
+      "text": "Apply the counterfactual test: would excellent information of the proposed kind remove this unsettlement? If not, it is not epistemic in the relevant sense."
+    },
+    {
+      "number": 5,
+      "text": "Judge reducibility in time: what could be learned, by whom, at what cost, before commitment — and what would still vary afterward."
+    },
+    {
+      "number": 6,
+      "text": "Check whether missingness correlates with outcome, and whether definition changes are masquerading as trends."
+    },
+    {
+      "number": 7,
+      "text": "Record disagreements about classification itself; a contested diagnosis is deep uncertainty, not a clerical problem."
+    },
+    {
+      "number": 8,
+      "text": "Set aside, by name, uncertainties that are immaterial because the action is the same across their range. Order matters at the start (decision before inventory) and at the end (materiality filtering prevents the inventory becoming an excuse for inaction); the middle steps iterate."
+    }
+  ],
+  "semantic_metadata": {
+    "question_types": [
+      "uncertainty",
+      "comparative or discriminating inquiry"
+    ],
+    "applicable_objects": [
+      "Variation or reducible missing data",
+      "Ambiguity or structural ignorance"
+    ],
+    "required_inputs": [
+      "current decision or explanation",
+      "unknowns",
+      "available observations and structural assumptions"
+    ],
+    "optional_inputs": null,
+    "preconditions": [
+      "Use it whenever a decision document invokes uncertainty generically, parties propose incompatible remedies for the same unsettlement, a range or probability appears without provenance, or more data collection is proposed. Do not use it as a delaying ritual where uncertainty is immaterial: if every plausible resolution supports the same action, record that and proceed. Where the dispute is purely evaluative, diagnosis should say so and hand off to 6.10, rather than dressing a value conflict as a data gap."
+    ],
+    "expected_outputs": [
+      "Uncertainty diagnosis"
+    ],
+    "output_quality_criteria": [
+      "The output is uncertainty classified by source and reducibility, tied to a decision horizon. It passes if a reader can tell, row by row, what would reduce each uncertainty, whether that can happen in time, and what follows if it is not reduced. A complete negative result is legitimate: \"these sources cannot be distinguished with available records, so no single estimate is warranted\" is a finding. The output must never carry a probability its rows do not support."
+    ],
+    "applicability_conditions": [
+      "Use it whenever a decision document invokes uncertainty generically, parties propose incompatible remedies for the same unsettlement, a range or probability appears without provenance, or more data collection is proposed. Do not use it as a delaying ritual where uncertainty is immaterial: if every plausible resolution supports the same action, record that and proceed. Where the dispute is purely evaluative, diagnosis should say so and hand off to 6.10, rather than dressing a value conflict as a data gap."
+    ],
+    "exclusion_conditions": [
+      "Diagnosis cannot settle which definition of adequate service should govern, nor supply probabilities where models are disputed; it locates those disputes for 6.10 and 6.9.2. The standing objection is that classification embeds theory — one observer's variability is another's unmodeled mechanism — so record contested classifications rather than forcing consensus. Hand off the inventory with disagreements intact, and never let a tidy table claim more settledness than the classification earned."
+    ],
+    "dependencies": null,
+    "complementary_operations": [],
+    "alternative_operations": null,
+    "handoff_conditions": [
+      "Diagnosis cannot settle which definition of adequate service should govern, nor supply probabilities where models are disputed; it locates those disputes for 6.10 and 6.9.2. The standing objection is that classification embeds theory — one observer's variability is another's unmodeled mechanism — so record contested classifications rather than forcing consensus. Hand off the inventory with disagreements intact, and never let a tidy table claim more settledness than the classification earned."
+    ],
+    "epistemic_limitations": [
+      "Diagnosis cannot settle which definition of adequate service should govern, nor supply probabilities where models are disputed; it locates those disputes for 6.10 and 6.9.2. The standing objection is that classification embeds theory — one observer's variability is another's unmodeled mechanism — so record contested classifications rather than forcing consensus. Hand off the inventory with disagreements intact, and never let a tidy table claim more settledness than the classification earned."
+    ],
+    "completion_criteria": [
+      "The review is complete when every material uncertainty has a source, reducibility judgment, and consequence if unresolved, and immaterial ones are set aside by name. Reopen the inquiry when a new source appears, a definition changes, or the commitment point moves."
+    ],
+    "reopening_conditions": null
+  },
+  "scholarly_provenance": [
+    {
+      "source_id": "robust",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Diagnose the source: Variation or reducible missing data; Ambiguity or structural ignorance; Uncertainty diagnosis. Component-level rationale: Different forms of uncertainty require different responses; probabilities should not be manufactured when structure or knowledge is unclear. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    },
+    {
+      "source_id": "decision",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Diagnose the source: Variation or reducible missing data; Ambiguity or structural ignorance; Uncertainty diagnosis. Component-level rationale: Different forms of uncertainty require different responses; probabilities should not be manufactured when structure or knowledge is unclear. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    }
+  ],
+  "contract_review": {
+    "input_classification": "provisional information slots; missing evidence must remain explicit",
+    "criteria_form": "natural-language guidance; not machine predicates",
+    "execution_status": "not an executable operation"
+  }
+}

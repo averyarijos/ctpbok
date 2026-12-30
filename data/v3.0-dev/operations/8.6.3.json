@@ -1,0 +1,133 @@
+{
+  "id": "8.6.3",
+  "name": "Validate across boundaries",
+  "domain_id": "8.0",
+  "component_id": "8.6",
+  "source": {
+    "edition": "2.0",
+    "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+    "path": "pages/8-0-meta-methodological-integration/8-6-intersubjective-and-collective-inquiry.md",
+    "blob_sha": "d280c4b22624c515e09beb7b524859c3ef7d1404",
+    "line_start": 171,
+    "line_end": 240,
+    "route": "8-6-intersubjective-and-collective-inquiry.html#8-6-3-validate-across-boundaries"
+  },
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "status": "draft normalized natural-language contract; formal semantics and author review pending",
+  "source_fields": {
+    "in_practice": "Trace a disputed claim from its source through each handoff. Return the synthesis for correction. Record minority conclusions, their evidence and what would reopen them. Distinguish the person accountable for a decision from those entitled to question its grounds.",
+    "definition": "Validating across boundaries is the audit operation that traces a synthesis's disputed claims from source through each handoff, returns the synthesis to contributors for correction of how their positions are represented, and preserves minority conclusions with their evidence and reopening conditions. It establishes fidelity to sources and dissent, and separates decision accountability from standing to question, without itself settling whether the faithfully carried claims are true (6.8).",
+    "purpose": "Claims change as they travel. A resident's “I was told to take it or leave it” becomes a handler's note, a code, a category, a chart, and finally a finding about “declined offers” — each handoff reasonable, the endpoint unrecognizable to the source. Qualifications drop and minority readings are averaged away. This operation audits that journey in both directions, tracing claims forward from source to synthesis and returning the synthesis to contributors for correction, so collective judgment remains answerable to the positions that supplied its evidence.\n\nIt closes 8.6, handing corrected claims and preserved dissent to adjudication (6.8) and closure (8.4), and separates deciding from being entitled to question a decision's grounds.",
+    "key_distinctions": "**•**\tA handoff is any transfer — speech to note, note to code, code to aggregate, aggregate to finding — where meaning can shift; each needs its own fidelity check.\n\n**•**\tCorrection by contributors differs from approval: participants certify that their position is represented accurately, not that the conclusion is right.\n\n**•**\tA minority conclusion is a reasoned position with evidence and reopening conditions, not a footnote acknowledging “some disagreed.”\n\n**•**\tAccountability for a decision (one named owner) differs from standing to question (distributed, and not extinguished by the decision).",
+    "applicability_guidance": "Use it when a synthesis will be acted on or cited as collectively reached, claims crossed boundaries, or dissent existed. Quick use: return a one-page summary and ask what misrepresents contributors. Skip elaborate tracing for claims that never left one position, and do not return syntheses for correction where return itself endangers contributors — use representatives or aggregated checks, and record the substitution.",
+    "input_guidance": "Bring the synthesis in near-final form, with its claims enumerated rather than embedded in prose. For disputed claims, assemble the source material: initial accounts (8.6.2), records, coding rules, and aggregation choices. List the contributors by position, including who has left or cannot safely be recontacted. If sources are unavailable, because records were destroyed or participants are unreachable, mark the affected claims as untraceable and weaken them; do not reconstruct provenance from memory and present it as a trace.",
+    "procedure_guidance": "**1.**\t**Enumerate the synthesis's claims.** List each consequential assertion separately; prose hides claims that tracing would catch.\n\n**2.**\t**Trace disputed claims to source.** Follow each through every handoff, noting where wording, scope, certainty, or population changed.\n\n**3.**\t**Check transformations against rules.** Was recoding licensed by the coding scheme? Did aggregation mix populations the claim now treats as one?\n\n**4.**\t**Return the synthesis for correction.** Contributors mark misrepresentation of their position, missing qualifications, and conclusions they do not recognize as following from their evidence.\n\n**5.**\t**Adjudicate corrections openly.** Accept, or give evidence-based reasons; factual disputes go to 6.8.\n\n**6.**\tRecord minority conclusions fully: position, evidence, reasoning, and what finding would reopen or vindicate them.\n\n**7.**\t**Name the decision owner and questioners' standing.** State who decides, who may still question grounds afterward, and through what route.\n\n**8.**\tRestrict identifying detail where the record could expose vulnerable speakers, noting any resulting limit on independent scrutiny.",
+    "tools_and_techniques": "Cross-review (§10) — contributors and an outside reader checking the synthesis against sources — is primary; its distortion is collegial softening, reviewers correcting tone rather than claims. A claim-provenance table makes tracing inspectable but implies untraced claims are sound.\n\nOutside reconstruction tests representation, unless the outsider shares the sponsor's framing. Substitution rule: another tool is acceptable when it preserves the inference — that the synthesis faithfully carries its sources and dissent — and fits better; a read-back in a small team may preserve it without formal tables.",
+    "output_and_quality_guidance": "The output is a corrected synthesis, a provenance record for disputed claims, and minority conclusions with evidence and reopening conditions. It names decision accountability while preserving standing to question, and states limits where identifying detail was withheld.\n\nThree tests apply: can each participant recognize their position, can a reader follow a disputed claim from source to finding, and does dissent survive in a form its holders endorse? A complete negative result, in which the synthesis cannot be validated because sources or contributors are unreachable and claims are therefore downgraded or withdrawn, is preferable to unvalidated collective authority.",
+    "worked_example": "A hospital reviews delayed discharges. The synthesis concludes families “decline” offered care packages, delaying discharge. Tracing that claim: a daughter said she could not accept a package starting before her leave began; the coordinator noted “family not ready”; coding converted this to “declined”; aggregation merged such cases with outright refusals; the finding acquired a motive no source stated.\n\nReturned for correction, family representatives reject the characterization, ward staff note packages are offered before assessments finish, and a minority of coordinators maintain that some families do delay strategically — recorded with their evidence and the observation that would settle it. The corrected synthesis distinguishes timing mismatch from refusal, assigns the discharge-policy decision to a named director, and preserves families' standing to question individual cases.",
+    "failure_modes_and_corrections": "Correction as courtesy returns the synthesis after the decision, when nothing can change; return it while correction still has consequences. In consensus laundering, minority views are summarized by the majority; holders must approve their own statement. Provenance theatre attaches citations without checking transformations, so trace meaning, not just references.\n\nExposure through transparency leaves verbatim records identifying vulnerable speakers; restrict the detail and declare the resulting limit on scrutiny. Accountability blur says 'the group decided' where one person held authority, or uses decision ownership to silence later questions. CTP misuse traces every trivial claim to display rigor while the one load-bearing claim goes unchecked; trace by consequence (8.8).",
+    "limits_and_handoffs": "Validation establishes fidelity, not truth: a synthesis can faithfully carry false accounts, which 6.8 and further evidence must address. Preserved dissent does not prevent decision: voting may authorize action while causal assumptions remain disputed. Handoff rule: the validated synthesis carries only the warrant its sources and checks supply; closure (8.4) must not upgrade it.",
+    "review_and_closure": "Can each participant recognize their position in the synthesis? Where did each disputed claim change meaning? What would reopen the minority conclusion?",
+    "completion_check": "The review is complete when claims are traced, corrections adjudicated with reasons, dissent recorded in holders' terms, and decision ownership separated from standing to question. Reopen the inquiry when a contributor shows misrepresentation, a handoff error surfaces, or the minority's stated condition occurs."
+  },
+  "procedure_steps": [
+    {
+      "number": 1,
+      "text": "**Enumerate the synthesis's claims.** List each consequential assertion separately; prose hides claims that tracing would catch."
+    },
+    {
+      "number": 2,
+      "text": "**Trace disputed claims to source.** Follow each through every handoff, noting where wording, scope, certainty, or population changed."
+    },
+    {
+      "number": 3,
+      "text": "**Check transformations against rules.** Was recoding licensed by the coding scheme? Did aggregation mix populations the claim now treats as one?"
+    },
+    {
+      "number": 4,
+      "text": "**Return the synthesis for correction.** Contributors mark misrepresentation of their position, missing qualifications, and conclusions they do not recognize as following from their evidence."
+    },
+    {
+      "number": 5,
+      "text": "**Adjudicate corrections openly.** Accept, or give evidence-based reasons; factual disputes go to 6.8."
+    },
+    {
+      "number": 6,
+      "text": "Record minority conclusions fully: position, evidence, reasoning, and what finding would reopen or vindicate them."
+    },
+    {
+      "number": 7,
+      "text": "**Name the decision owner and questioners' standing.** State who decides, who may still question grounds afterward, and through what route."
+    },
+    {
+      "number": 8,
+      "text": "Restrict identifying detail where the record could expose vulnerable speakers, noting any resulting limit on independent scrutiny."
+    }
+  ],
+  "semantic_metadata": {
+    "question_types": [
+      "collective-inquiry",
+      "constructive or trace inquiry"
+    ],
+    "applicable_objects": [
+      "Claim through source and handoffs",
+      "Return synthesis to participants"
+    ],
+    "required_inputs": [
+      "disputed claim and handoff chain",
+      "source evidence and synthesis",
+      "participant correction"
+    ],
+    "optional_inputs": null,
+    "preconditions": [
+      "Use it when a synthesis will be acted on or cited as collectively reached, claims crossed boundaries, or dissent existed. Quick use: return a one-page summary and ask what misrepresents contributors. Skip elaborate tracing for claims that never left one position, and do not return syntheses for correction where return itself endangers contributors — use representatives or aggregated checks, and record the substitution."
+    ],
+    "expected_outputs": [
+      "Corrected integration and minority findings"
+    ],
+    "output_quality_criteria": [
+      "The output is a corrected synthesis, a provenance record for disputed claims, and minority conclusions with evidence and reopening conditions. It names decision accountability while preserving standing to question, and states limits where identifying detail was withheld.\n\nThree tests apply: can each participant recognize their position, can a reader follow a disputed claim from source to finding, and does dissent survive in a form its holders endorse? A complete negative result, in which the synthesis cannot be validated because sources or contributors are unreachable and claims are therefore downgraded or withdrawn, is preferable to unvalidated collective authority."
+    ],
+    "applicability_conditions": [
+      "Use it when a synthesis will be acted on or cited as collectively reached, claims crossed boundaries, or dissent existed. Quick use: return a one-page summary and ask what misrepresents contributors. Skip elaborate tracing for claims that never left one position, and do not return syntheses for correction where return itself endangers contributors — use representatives or aggregated checks, and record the substitution."
+    ],
+    "exclusion_conditions": [
+      "Validation establishes fidelity, not truth: a synthesis can faithfully carry false accounts, which 6.8 and further evidence must address. Preserved dissent does not prevent decision: voting may authorize action while causal assumptions remain disputed. Handoff rule: the validated synthesis carries only the warrant its sources and checks supply; closure (8.4) must not upgrade it."
+    ],
+    "dependencies": null,
+    "complementary_operations": [],
+    "alternative_operations": null,
+    "handoff_conditions": [
+      "Validation establishes fidelity, not truth: a synthesis can faithfully carry false accounts, which 6.8 and further evidence must address. Preserved dissent does not prevent decision: voting may authorize action while causal assumptions remain disputed. Handoff rule: the validated synthesis carries only the warrant its sources and checks supply; closure (8.4) must not upgrade it."
+    ],
+    "epistemic_limitations": [
+      "Validation establishes fidelity, not truth: a synthesis can faithfully carry false accounts, which 6.8 and further evidence must address. Preserved dissent does not prevent decision: voting may authorize action while causal assumptions remain disputed. Handoff rule: the validated synthesis carries only the warrant its sources and checks supply; closure (8.4) must not upgrade it."
+    ],
+    "completion_criteria": [
+      "The review is complete when claims are traced, corrections adjudicated with reasons, dissent recorded in holders' terms, and decision ownership separated from standing to question. Reopen the inquiry when a contributor shows misrepresentation, a handoff error surfaces, or the minority's stated condition occurs."
+    ],
+    "reopening_conditions": [
+      "What would reopen the minority conclusion?"
+    ]
+  },
+  "scholarly_provenance": [
+    {
+      "source_id": "collective",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Validate across boundaries: Claim through source and handoffs; Return synthesis to participants; Corrected integration and minority findings. Component-level rationale: Distributes intellectual labor, protects independent observations and validates handoffs; shared agreement may share failure modes. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    },
+    {
+      "source_id": "w3c-prov-dm-2013",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Validate across boundaries: Claim through source and handoffs; Return synthesis to participants; Corrected integration and minority findings. Component-level rationale: Distributes intellectual labor, protects independent observations and validates handoffs; shared agreement may share failure modes. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    }
+  ],
+  "contract_review": {
+    "input_classification": "provisional information slots; missing evidence must remain explicit",
+    "criteria_form": "natural-language guidance; not machine predicates",
+    "execution_status": "not an executable operation"
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "id": "4.6.1",
+  "name": "Seek the hardest case",
+  "domain_id": "4.0",
+  "component_id": "4.6",
+  "source": {
+    "edition": "2.0",
+    "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+    "path": "pages/4-0-critical-interrogation/4-6-epistemological-critique-and-adversarial-testing.md",
+    "blob_sha": "59ffd7c7511c2a777727e11f4900e243fa1d7345",
+    "line_start": 33,
+    "line_end": 92,
+    "route": "4-6-epistemological-critique-and-adversarial-testing.html#4-6-1-seek-the-hardest-case"
+  },
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "status": "draft normalized natural-language contract; formal semantics and author review pending",
+  "source_fields": {
+    "in_practice": "Choose a case where the favored account should perform well, and look for failure there. If greater discretion is expected to improve response under stable conditions, investigate a well-resourced team where discretion increased and response deteriorated.",
+    "definition": "Seeking the hardest case is the adversarial negative-case operation that tests a favored account where its own stated success conditions are best satisfied, with failure specified in advance, and investigates whether the claimed mechanism operated, was blocked, or was reversed. Its bounded output is refutation as stated, a mechanism-derived scope restriction, or an unresolved anomaly; a single case does not establish base rates or defeat a probabilistic claim.",
+    "purpose": "Confirming instances are cheap; almost any account can collect cases that fit, especially when advocates select them. This operation reverses the search: identify where the favored account's own logic predicts success most confidently — favorable conditions, competent implementation, ample resources — and examine whether success occurred.\n\nIt takes claims reconstructed in 4.5 and assumptions surfaced in 4.1, and produces material adjudication (6.8) can weigh: refutation, justified scope restriction, or unresolved anomaly.",
+    "key_distinctions": "A hardest case is one where the account's stated success conditions are best satisfied, not merely a dramatic failure. A counterexample is incompatible with the claim as stated, whereas a negative case does not fit and demands explanation, whether or not it strictly refutes the claim.\n\nAn anomaly is a negative case not yet resolved into refutation, scope restriction, or measurement error. A scope restriction narrows the claim's domain and is legitimate only when derived from the mechanism, not invented for each failure. Alternative hypotheses explain the same patterns by different mechanisms. Throughout, distinguish failure of the account from failure of implementation, measurement, or presupposed conditions, since hardest-case design separates these rather than blurring them.",
+    "applicability_guidance": "Use it when a favored explanation guides consequential decisions, supporting evidence is mainly selected successes, anomalies accumulate as isolated exceptions, or before scaling an intervention that worked once. Quick use: one well-chosen negative case. Full use: systematic negative-case search across the claimed domain. Do not use single cases against probabilistic claims, where rates are the test.",
+    "input_guidance": "Begin with the preferred account stated precisely enough to derive predictions: its mechanism, its scope conditions, and what success looks like. You also need anomalous cases, or means to search for them in records advocates did not select, including favorable-condition cases. Finally, establish how the evidence was generated: who recorded outcomes, with what incentives, and what would go unrecorded. If interested parties control the records and negative cases cannot be found, narrow the conclusions and state what remains unknowable.",
+    "procedure_guidance": "**1.**\tState the account, mechanism, and scope conditions; derive where it should perform best. If it makes no discriminating prediction, record untestability as a finding, not a pass.\n\n**2.**\tSpecify in advance what failure would look like there, before inspecting outcomes, preventing success from being redefined to fit whatever occurred.\n\n**3.**\tSearch for favorable-condition cases, including sources advocates did not select; document the search so its thoroughness can be checked.\n\n**4.**\tSelect the hardest case — favorable conditions, competent implementation, apparent failure — and verify conditions genuinely held. An only-apparently favorable case tests nothing.\n\n**5.**\tInvestigate in depth: what happened, through what process, and whether the claimed mechanism operated, was absent, blocked, or reversed.\n\n**6.**\tFormulate the strongest objection the case supports and the strongest reply; test whether the reply uses a scope condition stated in advance or invented for this case.\n\n**7.**\tConsider alternative hypotheses explaining both successes and this failure; one accounting for the whole pattern competes seriously, however uncongenial.\n\n**8.**\tIssue a bounded result — refutation as stated, justified scope restriction with new boundaries, or unresolved anomaly — recording what evidence would resolve an open anomaly.",
+    "tools_and_techniques": "Section 10 recommends negative case analysis: select a case where the account should work especially well but appears to fail; test the strongest objection. Its distortion is anecdotal overreach — one vivid failure against a claim whose scope or probabilistic form it does not touch — guarded by steps 1–2 fixing what the case can show. Companions: counterexample search and evidence-generation scrutiny; process tracing substitutes when outcomes are ambiguous. Any substitute must keep the test adversarial toward the favored account.",
+    "output_and_quality_guidance": "The output is a refutation, a justified scope restriction, or an unresolved anomaly, with the case evidence and the strongest reply considered. It passes if favorable conditions were verified, if failure criteria were specified in advance, if the best defense was tested, and if any restriction is derived from the mechanism. A complete negative result — no failure found under a documented, thorough search — genuinely strengthens the account, provided the search's thoroughness, rather than advocates' selection, explains the absence.",
+    "worked_example": "A tenants' organization holds that door-knocking conversations, not leaflets or social media, build durable participation (illustrative). Best performance is predicted in a stable building: long-tenured residents, trained canvassers, concrete grievance. The hardest case is thus not a transient building where canvassing predictably struggles, but a stable one where thorough canvassing occurred and participation collapsed after one meeting.\n\nInvestigation finds warm conversations and sincere commitments, but meeting times conflicted with shift work and no childcare existed. An alternative hypothesis — participation is constrained less by persuasion than by material attendance costs — explains this failure and earlier successes where meetings happened to fit schedules. Bounded result: a scope restriction. Canvassing builds willingness, converting to participation only when attendance costs are addressed. The account survives, narrowed and more useful.",
+    "failure_modes_and_corrections": "Soft-case testing examines the account only where success is unsurprising or failure excusable. Anecdotal refutation overturns a probabilistic claim with a single case. Ad hoc rescue adds a scope condition for each anomaly until the account predicts nothing.\n\nThe implementation alibi blames execution for failures and credits the account for successes, which verified favorable conditions correct. Motivated skepticism aims hard cases only at rivals. Misuse of CTP includes theatrical adversarial testing, in which a token, easily answered objection is staged while the consequential claim proceeds untested, or citing 4.6.1 as rigor performed rather than risk taken.",
+    "limits_and_handoffs": "A hardest case cannot establish base rates or average comparative performance, or settle embedded normative disputes; those belong to comparative inquiry, 6.8, and 4.5 respectively. The standing objection is that complex social accounts rarely specify conditions precisely enough for decisive cases, so negative cases underdetermine revision. A survived hard test therefore strengthens warrant within the tested scope only, never beyond the conditions actually examined.",
+    "review_and_closure": "What is the strongest plausible objection? Where should this account perform best, and what happened there? Which evidence would reverse my judgment? Is each scope restriction mechanism-derived or invented?",
+    "completion_check": "The review is complete when conditions and failure criteria were pre-specified, a hardest case investigated in depth, strongest reply and an alternative hypothesis tested, and the result issued in bounded form. Reopen the inquiry when negative cases accumulate past credible individual explanation, or the account extends beyond tested conditions."
+  },
+  "procedure_steps": [
+    {
+      "number": 1,
+      "text": "State the account, mechanism, and scope conditions; derive where it should perform best. If it makes no discriminating prediction, record untestability as a finding, not a pass."
+    },
+    {
+      "number": 2,
+      "text": "Specify in advance what failure would look like there, before inspecting outcomes, preventing success from being redefined to fit whatever occurred."
+    },
+    {
+      "number": 3,
+      "text": "Search for favorable-condition cases, including sources advocates did not select; document the search so its thoroughness can be checked."
+    },
+    {
+      "number": 4,
+      "text": "Select the hardest case — favorable conditions, competent implementation, apparent failure — and verify conditions genuinely held. An only-apparently favorable case tests nothing."
+    },
+    {
+      "number": 5,
+      "text": "Investigate in depth: what happened, through what process, and whether the claimed mechanism operated, was absent, blocked, or reversed."
+    },
+    {
+      "number": 6,
+      "text": "Formulate the strongest objection the case supports and the strongest reply; test whether the reply uses a scope condition stated in advance or invented for this case."
+    },
+    {
+      "number": 7,
+      "text": "Consider alternative hypotheses explaining both successes and this failure; one accounting for the whole pattern competes seriously, however uncongenial."
+    },
+    {
+      "number": 8,
+      "text": "Issue a bounded result — refutation as stated, justified scope restriction with new boundaries, or unresolved anomaly — recording what evidence would resolve an open anomaly."
+    }
+  ],
+  "semantic_metadata": {
+    "question_types": [
+      "adversarial-test",
+      "constructive or trace inquiry"
+    ],
+    "applicable_objects": [
+      "Favored account and strong prediction",
+      "Hard but appropriate test case"
+    ],
+    "required_inputs": [
+      "favored account",
+      "prior prediction",
+      "hard appropriate case and outcome evidence"
+    ],
+    "optional_inputs": null,
+    "preconditions": [
+      "Use it when a favored explanation guides consequential decisions, supporting evidence is mainly selected successes, anomalies accumulate as isolated exceptions, or before scaling an intervention that worked once. Quick use: one well-chosen negative case. Full use: systematic negative-case search across the claimed domain. Do not use single cases against probabilistic claims, where rates are the test."
+    ],
+    "expected_outputs": [
+      "Surviving claim or consequential counterexample"
+    ],
+    "output_quality_criteria": [
+      "The output is a refutation, a justified scope restriction, or an unresolved anomaly, with the case evidence and the strongest reply considered. It passes if favorable conditions were verified, if failure criteria were specified in advance, if the best defense was tested, and if any restriction is derived from the mechanism. A complete negative result — no failure found under a documented, thorough search — genuinely strengthens the account, provided the search's thoroughness, rather than advocates' selection, explains the absence."
+    ],
+    "applicability_conditions": [
+      "Use it when a favored explanation guides consequential decisions, supporting evidence is mainly selected successes, anomalies accumulate as isolated exceptions, or before scaling an intervention that worked once. Quick use: one well-chosen negative case. Full use: systematic negative-case search across the claimed domain. Do not use single cases against probabilistic claims, where rates are the test."
+    ],
+    "exclusion_conditions": [
+      "A hardest case cannot establish base rates or average comparative performance, or settle embedded normative disputes; those belong to comparative inquiry, 6.8, and 4.5 respectively. The standing objection is that complex social accounts rarely specify conditions precisely enough for decisive cases, so negative cases underdetermine revision. A survived hard test therefore strengthens warrant within the tested scope only, never beyond the conditions actually examined."
+    ],
+    "dependencies": null,
+    "complementary_operations": [],
+    "alternative_operations": null,
+    "handoff_conditions": [
+      "A hardest case cannot establish base rates or average comparative performance, or settle embedded normative disputes; those belong to comparative inquiry, 6.8, and 4.5 respectively. The standing objection is that complex social accounts rarely specify conditions precisely enough for decisive cases, so negative cases underdetermine revision. A survived hard test therefore strengthens warrant within the tested scope only, never beyond the conditions actually examined."
+    ],
+    "epistemic_limitations": [
+      "A hardest case cannot establish base rates or average comparative performance, or settle embedded normative disputes; those belong to comparative inquiry, 6.8, and 4.5 respectively. The standing objection is that complex social accounts rarely specify conditions precisely enough for decisive cases, so negative cases underdetermine revision. A survived hard test therefore strengthens warrant within the tested scope only, never beyond the conditions actually examined."
+    ],
+    "completion_criteria": [
+      "The review is complete when conditions and failure criteria were pre-specified, a hardest case investigated in depth, strongest reply and an alternative hypothesis tested, and the result issued in bounded form. Reopen the inquiry when negative cases accumulate past credible individual explanation, or the account extends beyond tested conditions."
+    ],
+    "reopening_conditions": null
+  },
+  "scholarly_provenance": [
+    {
+      "source_id": "argument",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Seek the hardest case: Favored account and strong prediction; Hard but appropriate test case; Surviving claim or consequential counterexample. Component-level rationale: Tests favorable claims with hard cases and symmetry of evidential standards; no single counterexample invalidates all scope. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    },
+    {
+      "source_id": "experimental",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Seek the hardest case: Favored account and strong prediction; Hard but appropriate test case; Surviving claim or consequential counterexample. Component-level rationale: Tests favorable claims with hard cases and symmetry of evidential standards; no single counterexample invalidates all scope. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    }
+  ],
+  "contract_review": {
+    "input_classification": "provisional information slots; missing evidence must remain explicit",
+    "criteria_form": "natural-language guidance; not machine predicates",
+    "execution_status": "not an executable operation"
+  }
+}

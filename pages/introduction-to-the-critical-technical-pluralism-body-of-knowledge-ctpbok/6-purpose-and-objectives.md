@@ -8,6 +8,10 @@ folder: introduction-to-the-critical-technical-pluralism-body-of-knowledge-ctpbo
 
 ## 6. Purpose and objectives
 
+![Consider Fragmented methodological knowledge in relation to Reusable intellectual operations; outcome: Structured reference for heterogeneous purposes.](images/v3-dev/method-6-purpose-and-objectives.png)
+
+*Analytical aid: Consider Fragmented methodological knowledge in relation to Reusable intellectual operations; outcome: Structured reference for heterogeneous purposes.*
+
 The overarching purpose of the CTPBOK is to improve the quality of thinking, analysis, judgment, and practical inquiry.
 
 That purpose is pursued as a methodological reference: by organizing and integrating methodological knowledge so practitioners can select and combine forms of thinking contextually. It is not pursued by prescribing a universal methodology or a mandatory sequence, and demonstrated improvement in performance is not a prerequisite for the reference's standing (see “The CTPBOK as a Methodological Reference,” above).

@@ -8,6 +8,8 @@ folder: 6-0-evaluation-and-intellectual-judgment
 
 ## 6.8 Epistemic adjudication
 
+[Scholarly context and related literature](scholarly-reading-map.html#lineage-6-8).
+
 ![Figure 6.4   The records establish a change in reported complaints. Evidence about access to reporting would help distinguish the explanations (§6.8).](images/figure-6-4.png)
 
 **Figure 6.4**   The records establish a change in reported complaints. Evidence about access to reporting would help distinguish the explanations (§6.8).
@@ -39,6 +41,10 @@ Adjudication is where CTP's pluralism pays its debt to discrimination — method
 Within Domain 6, adjudication follows warrant-tracing in 1.7 and conflict location in 8.3, and precedes uncertainty management in 6.9: first establish what evidence discriminates, then decide how to act on what remains unresolved. It becomes central whenever rival explanations drive different interventions, whenever evidence is abundant but inconclusive because it does not discriminate, and whenever a decision-maker is offered a choice between authorities rather than between claims.
 
 ### 6.8.1 Align the claims
+
+![Consider Claim A restated fairly in relation to Claim B under matched definitions; outcome: Exact disagreement or scope distinction.](images/v3-dev/method-6-8-1.png)
+
+*Analytical aid: Consider Claim A restated fairly in relation to Claim B under matched definitions; outcome: Exact disagreement or scope distinction.*
 
 [**Quick reference  6.8.1**](10-6-evaluation-and-intellectual-judgment.html#table-10-6-8-epistemic-adjudication-6-8)      /      [**Review questions**](6-8-epistemic-adjudication.html#6-8-1-align-the-claims)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 
@@ -116,6 +122,10 @@ Would advocates accept these restatements? Are outcome, population, period, comp
 
 ### 6.8.2 Weigh discriminating evidence
 
+![Consider Evidence expected under account A in relation to Evidence expected under account B; outcome: Discriminating support and residual doubt.](images/v3-dev/method-6-8-2.png)
+
+*Analytical aid: Consider Evidence expected under account A in relation to Evidence expected under account B; outcome: Discriminating support and residual doubt.*
+
 [**Quick reference  6.8.2**](10-6-evaluation-and-intellectual-judgment.html#table-10-6-8-epistemic-adjudication-6-8)      /      [**Review questions**](6-8-epistemic-adjudication.html#6-8-2-weigh-discriminating-evidence)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 
 **In practice.**  Ask how expected each observation would be under each account. Consider the reliability of its production, selection into the record, independence, and relevance. A fact both rivals strongly expect can be secure yet contribute little to choosing between them.
@@ -187,6 +197,10 @@ What does each rival predict that the other struggles to explain? Are confirmati
 **Completion check.**  The review is complete when predictions preceded inspection where feasible, observations were tested under both rivals, discounts stated, and favoring versus non-discriminating evidence separated. Reopen the inquiry on discriminating observations, provenance changes, or new rivals.
 
 ### 6.8.3 Issue a bounded judgment
+
+![Consider Relative support and scope in relation to Strongest surviving objection; outcome: Prefer, combine, delimit or suspend.](images/v3-dev/method-6-8-3.png)
+
+*Analytical aid: Consider Relative support and scope in relation to Strongest surviving objection; outcome: Prefer, combine, delimit or suspend.*
 
 [**Quick reference  6.8.3**](10-6-evaluation-and-intellectual-judgment.html#table-10-6-8-epistemic-adjudication-6-8)      /      [**Review questions**](6-8-epistemic-adjudication.html#6-8-3-issue-a-bounded-judgment)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 

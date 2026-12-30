@@ -1,0 +1,117 @@
+{
+  "id": "6.1.2",
+  "name": "Judge independence",
+  "domain_id": "6.0",
+  "component_id": "6.1",
+  "source": {
+    "edition": "2.0",
+    "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+    "path": "pages/6-0-evaluation-and-intellectual-judgment/6-1-evidential-and-epistemic-judgment.md",
+    "blob_sha": "19c78a371ba9b580b0e8d08b4fe03cb366780af1",
+    "line_start": 97,
+    "line_end": 160,
+    "route": "6-1-evidential-and-epistemic-judgment.html#6-1-2-judge-independence"
+  },
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "status": "draft normalized natural-language contract; formal semantics and author review pending",
+  "source_fields": {
+    "in_practice": "Three reports based on the same file share that file's omissions, so their agreement adds little. Seek instead a source with a different route to the phenomenon, and compare the records with direct observation and with accounts from people who left before a record was created.",
+    "definition": "Judging independence is the source-comparison operation that groups apparently separate supports for a claim by their shared failure points — a common file, witness, instrument, or selection process — in order to count distinct evidence streams rather than documents. Its characteristic output is confidence restated per stream, with each stream's omissions named and a different-kind route sought; unlike tracing (6.1.1), it works horizontally across sources rather than down a single chain.",
+    "purpose": "Corroboration is the ordinary engine of confidence. The failure here is counterfeit corroboration: reports that look independent but descend from one file, witness, instrument, or selection process, so agreement adds bulk without warrant. Shared omissions look like confirmed absences; shared errors acquire the authority of consensus. A dashboard, briefing, and press release may all restate one extract.\n\nJudging independence converts a pile of sources into a count of distinct evidence streams, so confidence tracks diversity of routes, not number of documents. It follows tracing (6.1.1) and feeds adjudication (6.8), where rivals are weighed by discriminating evidence, not volume. It also disciplines pluralism: several voices repeating one source are, evidentially, one voice.",
+    "key_distinctions": "•\tIndependence of route differs from independence of opinion: sources are independent when their access, selection, and recording share no common failure point, even if the people involved agree.\n\n•\tCorroboration is agreement across different routes, whereas repetition is the same route cited again; only the first raises confidence much.\n\n•\tA shared omission differs from a shared error, because a common file transmits both what it got wrong and what it never captured, and the second is harder to notice.\n\n•\tTriangulation combines routes with different weaknesses so that each covers the others' blind spots; it is a design choice, not a count of three.\n\n•\tExit testimony consists of accounts from people who left before a record was created, or because no record was created for them.",
+    "applicability_guidance": "Use it whenever confidence rests on \"multiple sources,\" reports agree suspiciously completely, a finding arrives through layers of summaries, or before treating consensus as settling a disagreement. A quick version groups sources by origin in minutes. It adds little where one observation settles the matter, or disagreement is normative — there 6.3 governs.",
+    "input_guidance": "You need (1) supporting reports in earliest form; (2) each history — author, data, instrument, commissioning body, citations; (3) each selection process; (4) who is absent from all sources: leavers, non-respondents, excluded groups; and (5) a different-kind route: observation, physical trace, unrelated record system, or exit testimony. If histories are unavailable, independence is unestablished and agreement should move confidence only slightly.",
+    "procedure_guidance": "Map the consequences of shared origins before assigning weights to the sources.\n\n**1.**\tList supporting sources per decisive claim, stripped of presentation — a chart, a quote, and a paragraph may be one source in three costumes.\n\n**2.**\tTrace each to its origin (6.1.1): file, witness, instrument, sample. Note every node where chains merge.\n\n**3.**\t**Group by shared failure point.** Sources sharing a file, witness, instrument, or selection process form one stream for claims depending on that node, however independent their commentary.\n\n**4.**\tName each stream's blind spots: who never enters, what is never recorded, what the instrument cannot register.\n\n**5.**\tSeek a different route — observation, an unrelated record system, physical traces, accounts from those who left. Prefer the route whose blind spots least overlap existing streams.\n\n**6.**\t**Re-weigh.** Restate confidence per distinct stream and its coverage. Genuine convergence across routes may raise it; repetition must not.",
+    "tools_and_techniques": "Section 10 recommends the source dependency map: a diagram or table grouping reports sharing a file, witness, or selection process, with independent routes marked. A matrix — sources as rows; origin, selection, omissions as columns — serves where a diagram is impractical. Its distortion is binary thinking: independence is graded and claim-specific, since two sources may be independent for one claim and entangled for another. Annotate by claim. Any substitute is acceptable if shared failure points become visible before confidence is assigned.",
+    "output_and_quality_guidance": "The output is a set of distinct evidence streams with their shared failure risks named, and confidence stated per stream rather than per document. It passes if removing one underlying file shows exactly which reports fall with it, each stream's omissions are stated, and a different-kind route was sought or its absence justified. A negative result — all support collapses to one stream, so the claim is single-sourced — is valid and often decisive.",
+    "worked_example": "A safety committee is told three reviews confirm a new shift pattern has not increased fatigue-related incidents. Mapping shows all three draw on one incident system, two citing the first review's summary rather than the raw log: one stream, not three. Its omission is structural — incidents count only when a supervisor files a report, and agency staff, disproportionately on the new pattern, sit in a separate system nobody consulted. A different route: the occupational-health nurse's visit log, kept for another purpose, plus accounts from two agency workers who left.\n\nThese reveal presentations the incident system never captured, converting false consensus into a well-defined disagreement and a discriminating next step — compare health-visit rates across patterns, agency staff included. Had the reviews independently used log, health visits, and observation and converged, confidence would rightly have risen.",
+    "failure_modes_and_corrections": "Counting citations as corroboration mistakes repetition for support. Diversity theater varies format while selection and data stay shared; dismissing testimony as anecdote while treating one file as objective applies unequal standards; independence as purity rejects interested sources instead of checking shared failure points; ritual mapping draws the diagram, then weighs by document count anyway.",
+    "limits_and_handoffs": "Independence raises confidence without guaranteeing truth, because distinct routes can still share a deeper assumption, such as what counts as an incident; that residue belongs to 4.0 and 1.8. Nor can the operation manufacture a route that does not exist, so honest single-sourced confidence, plainly labeled, is sometimes the output. Hand the streams to 6.8 and 6.9, and never let \"multiple reports\" travel downstream when the map shows one stream.",
+    "review_and_closure": "If the underlying file were wrong, which reports would fall together? What route does each source actually have? Who left before a record was created, and have they been heard? What would a source with opposite blind spots show?",
+    "completion_check": "The review is complete when sources are grouped by shared failure point, omissions are named, a different-kind route was sought or its absence justified, and confidence is restated per stream. Reopen the review if a genuinely different route appears or a presumed-independent source proves entangled."
+  },
+  "procedure_steps": [
+    {
+      "number": 1,
+      "text": "List supporting sources per decisive claim, stripped of presentation — a chart, a quote, and a paragraph may be one source in three costumes."
+    },
+    {
+      "number": 2,
+      "text": "Trace each to its origin (6.1.1): file, witness, instrument, sample. Note every node where chains merge."
+    },
+    {
+      "number": 3,
+      "text": "**Group by shared failure point.** Sources sharing a file, witness, instrument, or selection process form one stream for claims depending on that node, however independent their commentary."
+    },
+    {
+      "number": 4,
+      "text": "Name each stream's blind spots: who never enters, what is never recorded, what the instrument cannot register."
+    },
+    {
+      "number": 5,
+      "text": "Seek a different route — observation, an unrelated record system, physical traces, accounts from those who left. Prefer the route whose blind spots least overlap existing streams."
+    },
+    {
+      "number": 6,
+      "text": "**Re-weigh.** Restate confidence per distinct stream and its coverage. Genuine convergence across routes may raise it; repetition must not."
+    }
+  ],
+  "semantic_metadata": {
+    "question_types": [
+      "evidential-judgment",
+      "comparative or discriminating inquiry"
+    ],
+    "applicable_objects": [
+      "Reports sharing source or failure mode",
+      "Independent route to phenomenon"
+    ],
+    "required_inputs": [
+      "evidential reports or streams",
+      "underlying sources",
+      "shared omissions or vulnerabilities"
+    ],
+    "optional_inputs": null,
+    "preconditions": [
+      "Use it whenever confidence rests on \"multiple sources,\" reports agree suspiciously completely, a finding arrives through layers of summaries, or before treating consensus as settling a disagreement. A quick version groups sources by origin in minutes. It adds little where one observation settles the matter, or disagreement is normative — there 6.3 governs."
+    ],
+    "expected_outputs": [
+      "Distinct evidence streams"
+    ],
+    "output_quality_criteria": [
+      "The output is a set of distinct evidence streams with their shared failure risks named, and confidence stated per stream rather than per document. It passes if removing one underlying file shows exactly which reports fall with it, each stream's omissions are stated, and a different-kind route was sought or its absence justified. A negative result — all support collapses to one stream, so the claim is single-sourced — is valid and often decisive."
+    ],
+    "applicability_conditions": [
+      "Use it whenever confidence rests on \"multiple sources,\" reports agree suspiciously completely, a finding arrives through layers of summaries, or before treating consensus as settling a disagreement. A quick version groups sources by origin in minutes. It adds little where one observation settles the matter, or disagreement is normative — there 6.3 governs."
+    ],
+    "exclusion_conditions": [
+      "Independence raises confidence without guaranteeing truth, because distinct routes can still share a deeper assumption, such as what counts as an incident; that residue belongs to 4.0 and 1.8. Nor can the operation manufacture a route that does not exist, so honest single-sourced confidence, plainly labeled, is sometimes the output. Hand the streams to 6.8 and 6.9, and never let \"multiple reports\" travel downstream when the map shows one stream."
+    ],
+    "dependencies": null,
+    "complementary_operations": [],
+    "alternative_operations": null,
+    "handoff_conditions": [
+      "Independence raises confidence without guaranteeing truth, because distinct routes can still share a deeper assumption, such as what counts as an incident; that residue belongs to 4.0 and 1.8. Nor can the operation manufacture a route that does not exist, so honest single-sourced confidence, plainly labeled, is sometimes the output. Hand the streams to 6.8 and 6.9, and never let \"multiple reports\" travel downstream when the map shows one stream."
+    ],
+    "epistemic_limitations": [
+      "Independence raises confidence without guaranteeing truth, because distinct routes can still share a deeper assumption, such as what counts as an incident; that residue belongs to 4.0 and 1.8. Nor can the operation manufacture a route that does not exist, so honest single-sourced confidence, plainly labeled, is sometimes the output. Hand the streams to 6.8 and 6.9, and never let \"multiple reports\" travel downstream when the map shows one stream."
+    ],
+    "completion_criteria": [
+      "The review is complete when sources are grouped by shared failure point, omissions are named, a different-kind route was sought or its absence justified, and confidence is restated per stream. Reopen the review if a genuinely different route appears or a presumed-independent source proves entangled."
+    ],
+    "reopening_conditions": null
+  },
+  "scholarly_provenance": [
+    {
+      "source_id": "cochrane-ch4",
+      "relation_type": "conceptual_affinity",
+      "verification_status": "verified",
+      "rationale": "Collating reports by underlying study offers a concrete comparison for avoiding duplicated evidence. CTP generalizes the assessment to shared failure points and potentially deeper correlated errors."
+    }
+  ],
+  "contract_review": {
+    "input_classification": "provisional information slots; missing evidence must remain explicit",
+    "criteria_form": "natural-language guidance; not machine predicates",
+    "execution_status": "not an executable operation"
+  }
+}

@@ -6,7 +6,7 @@
     <span class="folder-title">{{ folder.title }}</span>
     <ul>
       {% for item in folder.folderitems %}
-      <li><a href="{{ item.url | remove_first: '/' }}"{% if page.url == item.url %} class="active"{% endif %}>{{ item.title }}</a></li>
+      <li><a href="{{ item.url | remove_first: '/' }}"{% if page.url == item.url %} class="active" aria-current="page"{% endif %}>{{ item.title }}</a></li>
       {% endfor %}
     </ul>
   </li>

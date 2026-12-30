@@ -1,0 +1,127 @@
+{
+  "id": "3.10.3",
+  "name": "Attend to form",
+  "domain_id": "3.0",
+  "component_id": "3.10",
+  "source": {
+    "edition": "2.0",
+    "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+    "path": "pages/3-0-analysis-of-actuality/3-10-meaning-experience-and-aesthetic-judgment.md",
+    "blob_sha": "c19271352c73e64186bdc4a931c67f2ad270e225",
+    "line_start": 177,
+    "line_end": 246,
+    "route": "3-10-meaning-experience-and-aesthetic-judgment.html#3-10-3-attend-to-form"
+  },
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "status": "draft normalized natural-language contract; formal semantics and author review pending",
+  "source_fields": {
+    "in_practice": "Compare two presentations of similar content. Describe what a pause, a line break, the arrangement of seats or the sound of a door makes perceptible, and leave room for delight, estrangement or ambiguity even where no useful function follows.",
+    "definition": "Attend-to-form is the aesthetic operation that compares presentations whose content is held similar enough to attribute differences in attention, feeling, perceptibility, and standing to features such as pace, pause, sequence, layout, and sound, with responses attributed to specified people in a stated setting. It can find delight, estrangement, or ambiguity with no useful function, and it does not by itself decide whether a form should change.",
+    "purpose": "Content is never encountered bare. The same announcement arrives as a dense letter or a spoken message with pauses; the same meeting convenes in rows or in a circle. Treating these as identical because their content matches misses what form does: it directs attention, sets tempo, distributes standing, and makes some things perceptible while others pass unnoticed.\n\nDone well, this operation yields an account of how form shapes experience, specifying whose response it describes. It completes the component — description (3.10.1), reading (3.10.2), then form — and guards a boundary: delight, estrangement, or ambiguity need not justify themselves by a useful function.",
+    "key_distinctions": "•\tForm is pace, sequence, layout, sound, texture, and spatial arrangement: how content is presented, as distinct from what is said.\n\n•\tHolding content similar is the comparison's discipline, because the nearer the content, the more confidently a difference can be attributed to form.\n\n•\tPerceptibility is what a form makes noticeable or easy to overlook, such as a deadline, a hesitation, or a person at the edge of the room.\n\n•\tTempo and pause concern where presentation hurries, dwells, or falls silent, and what that rhythm does to expectation.\n\n•\tStanding is whom the arrangement positions as speaker, audience, supplicant, or judge, before anyone speaks.\n\n•\tAn aesthetic response, such as delight, estrangement, boredom, unease, or ambiguity, is reported as someone's response, not as a property everyone must share.",
+    "applicability_guidance": "Use it when similar content in different presentations produces different responses, or when designing materials, rooms, or rituals. A quick use compares two versions, while a contested use gathers responses from differently positioned people. Do not use it to aestheticize away material questions, because a beautifully arranged meeting can still exclude, or to claim effects on people never asked.",
+    "input_guidance": "First, two presentations of similar content, or one and a deliberate variation. Second, each form described concretely: sequence, pace, layout, sound, seating. Third, responses from specified people, in their terms (3.10.1), not an assumed universal audience. Fourth, setting and occasion. If only the analyst's response is available, label it; how the form lands for others remains unknowable.",
+    "procedure_guidance": "Describe the features before evaluating them. Where possible, vary one feature at a time so its effect is easier to identify.\n\n**1.**\tEstablish that the content is similar enough to compare, and note remaining content differences honestly.\n\n**2.**\tDescribe each form concretely: what comes first, where pauses fall, how space or page is arranged, what sounds mark transitions.\n\n**3.**\tRecord responses — your own and others', attributed — including delight, estrangement, and ambiguity, without forcing a function onto them.\n\n**4.**\tIdentify what each form makes perceptible and what it lets pass: which detail, person, or implication becomes salient or disappears.\n\n**5.**\tAsk whose standing the arrangement enacts, and whether that matches the occasion's stated purpose.\n\n**6.**\tTest by variation: change pace, sequence, layout, or sound in imagination or in fact, and describe how attention and feeling differ.\n\n**7.**\tState the account with its scope: this form, these respondents, this setting — and what would need checking elsewhere.",
+    "tools_and_techniques": "Section 10 recommends close aesthetic comparison: change pace, sound, layout, or sequence in the comparison and describe how attention and feeling differ. Its distortion is connoisseurship, the analyst's cultivated response standing in for everyone's.\n\nSide-by-side presentation, reading aloud, walking the room, and sketching the arrangement all slow perception enough to notice form. Substitution is acceptable when it still holds content similar while varying form and attributes responses to specified people, whereas an engagement metric does not, since it records behavior while discarding what the form made perceptible.",
+    "output_and_quality_guidance": "The output accounts for how form shapes experience and whose response it describes. It passes if content similarity is established rather than assumed, formal features are described concretely rather than as vague impressions of tone, and responses are attributed with disagreement preserved. A complete negative result, in which form made no discernible difference to these respondents or its effect was delight with no useful function, is a finding. Ambiguity left standing is not incompleteness.",
+    "worked_example": "A tenants' meeting is held twice on the same proposal. First, chairs face officials at a table; residents speak into a microphone under a time limit. Then chairs form a circle, the proposal is read aloud with pauses, and discussion begins in pairs. Content is near-identical; experience is not. The first form makes official standing perceptible and hesitation a public exposure; residents describe rehearsing sentences and abandoning them.\n\nThe second makes neighbors' reactions perceptible, and pauses let implications land — one resident notices a deadline she had skimmed in print. Neither is simply better: the circle's intimacy estranges a resident who preferred the microphone's distance. That dissent is preserved, not averaged away.",
+    "failure_modes_and_corrections": "Content reduction treats matching propositions as matching presentations. Functionalism admits a formal effect only if it improves a measured outcome, discarding delight and estrangement. Universal audience generalizes the analyst's response to everyone. Form as manipulation assumes every arrangement is a calculated instrument, missing inherited convention and accident. The CTP-specific error is praising attention to form while writing reports whose own form buries the finding.",
+    "limits_and_handoffs": "Aesthetic response varies with history, culture, disability, and position; an account from some respondents does not estimate prevalence, and explaining why a form was chosen requires evidence about its makers (3.9). Whether a form should change is a judgment involving values and consequences beyond this operation, passing to Domain 6 and practical design in Domains 5 and 7. Never let an account of what form made perceptible harden into a claim about what everyone felt, or a requirement that beauty earn its keep.",
+    "review_and_closure": "What does this pause, break, arrangement, or sound make perceptible? Whose response is being described, and who responded otherwise? What matters here even if no measured outcome changes?",
+    "completion_check": "The review is complete when content similarity is established, forms are concretely described, responses are attributed with dissent preserved, and scope is stated. Reopen the inquiry when the form changes, new respondents encounter it, or a detail resists the prevailing account of its effect."
+  },
+  "procedure_steps": [
+    {
+      "number": 1,
+      "text": "Establish that the content is similar enough to compare, and note remaining content differences honestly."
+    },
+    {
+      "number": 2,
+      "text": "Describe each form concretely: what comes first, where pauses fall, how space or page is arranged, what sounds mark transitions."
+    },
+    {
+      "number": 3,
+      "text": "Record responses — your own and others', attributed — including delight, estrangement, and ambiguity, without forcing a function onto them."
+    },
+    {
+      "number": 4,
+      "text": "Identify what each form makes perceptible and what it lets pass: which detail, person, or implication becomes salient or disappears."
+    },
+    {
+      "number": 5,
+      "text": "Ask whose standing the arrangement enacts, and whether that matches the occasion's stated purpose."
+    },
+    {
+      "number": 6,
+      "text": "Test by variation: change pace, sequence, layout, or sound in imagination or in fact, and describe how attention and feeling differ."
+    },
+    {
+      "number": 7,
+      "text": "State the account with its scope: this form, these respondents, this setting — and what would need checking elsewhere."
+    }
+  ],
+  "semantic_metadata": {
+    "question_types": [
+      "experiential-interpretive",
+      "comparative or discriminating inquiry"
+    ],
+    "applicable_objects": [
+      "Similar content in form A",
+      "Similar content in form B"
+    ],
+    "required_inputs": [
+      "forms or presentations",
+      "similar content",
+      "perceptual experience and context"
+    ],
+    "optional_inputs": null,
+    "preconditions": [
+      "Use it when similar content in different presentations produces different responses, or when designing materials, rooms, or rituals. A quick use compares two versions, while a contested use gathers responses from differently positioned people. Do not use it to aestheticize away material questions, because a beautifully arranged meeting can still exclude, or to claim effects on people never asked."
+    ],
+    "expected_outputs": [
+      "How presentation changes experience"
+    ],
+    "output_quality_criteria": [
+      "The output accounts for how form shapes experience and whose response it describes. It passes if content similarity is established rather than assumed, formal features are described concretely rather than as vague impressions of tone, and responses are attributed with disagreement preserved. A complete negative result, in which form made no discernible difference to these respondents or its effect was delight with no useful function, is a finding. Ambiguity left standing is not incompleteness."
+    ],
+    "applicability_conditions": [
+      "Use it when similar content in different presentations produces different responses, or when designing materials, rooms, or rituals. A quick use compares two versions, while a contested use gathers responses from differently positioned people. Do not use it to aestheticize away material questions, because a beautifully arranged meeting can still exclude, or to claim effects on people never asked."
+    ],
+    "exclusion_conditions": [
+      "Aesthetic response varies with history, culture, disability, and position; an account from some respondents does not estimate prevalence, and explaining why a form was chosen requires evidence about its makers (3.9). Whether a form should change is a judgment involving values and consequences beyond this operation, passing to Domain 6 and practical design in Domains 5 and 7. Never let an account of what form made perceptible harden into a claim about what everyone felt, or a requirement that beauty earn its keep."
+    ],
+    "dependencies": null,
+    "complementary_operations": [],
+    "alternative_operations": null,
+    "handoff_conditions": [
+      "Aesthetic response varies with history, culture, disability, and position; an account from some respondents does not estimate prevalence, and explaining why a form was chosen requires evidence about its makers (3.9). Whether a form should change is a judgment involving values and consequences beyond this operation, passing to Domain 6 and practical design in Domains 5 and 7. Never let an account of what form made perceptible harden into a claim about what everyone felt, or a requirement that beauty earn its keep."
+    ],
+    "epistemic_limitations": [
+      "Aesthetic response varies with history, culture, disability, and position; an account from some respondents does not estimate prevalence, and explaining why a form was chosen requires evidence about its makers (3.9). Whether a form should change is a judgment involving values and consequences beyond this operation, passing to Domain 6 and practical design in Domains 5 and 7. Never let an account of what form made perceptible harden into a claim about what everyone felt, or a requirement that beauty earn its keep."
+    ],
+    "completion_criteria": [
+      "The review is complete when content similarity is established, forms are concretely described, responses are attributed with dissent preserved, and scope is stated. Reopen the inquiry when the form changes, new respondents encounter it, or a detail resists the prevailing account of its effect."
+    ],
+    "reopening_conditions": null
+  },
+  "scholarly_provenance": [
+    {
+      "source_id": "aesthetic",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Attend to form: Similar content in form A; Similar content in form B; How presentation changes experience. Component-level rationale: First-person description, part-whole interpretation and perceptual form offer distinct insights; experience does not establish population prevalence. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    },
+    {
+      "source_id": "phenom",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Attend to form: Similar content in form A; Similar content in form B; How presentation changes experience. Component-level rationale: First-person description, part-whole interpretation and perceptual form offer distinct insights; experience does not establish population prevalence. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    }
+  ],
+  "contract_review": {
+    "input_classification": "provisional information slots; missing evidence must remain explicit",
+    "criteria_form": "natural-language guidance; not machine predicates",
+    "execution_status": "not an executable operation"
+  }
+}

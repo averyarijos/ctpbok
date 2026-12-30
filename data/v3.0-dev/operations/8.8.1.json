@@ -1,0 +1,129 @@
+{
+  "id": "8.8.1",
+  "name": "Locate the decision boundary",
+  "domain_id": "8.0",
+  "component_id": "8.8",
+  "source": {
+    "edition": "2.0",
+    "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+    "path": "pages/8-0-meta-methodological-integration/8-8-methodological-economy-and-closure.md",
+    "blob_sha": "d291c0fc400b112f723de4d257ccfc28d630b461",
+    "line_start": 33,
+    "line_end": 94,
+    "route": "8-8-methodological-economy-and-closure.html#8-8-1-locate-the-decision-boundary"
+  },
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "status": "draft normalized natural-language contract; formal semantics and author review pending",
+  "source_fields": {
+    "in_practice": "Name the current choice, the nearest credible alternative and the unresolved premise that separates them. For explanatory work, identify the finding that would change the account's scope or central mechanism.",
+    "definition": "Locating the decision boundary identifies, between a current choice and its nearest credible alternative, the unresolved premise whose plausible resolutions fall on both sides of the point where preference switches — or, for explanatory work, the finding that would force revision of the account's scope or central mechanism. Its output is a boundary statement naming the pivotal unknown in observable terms, together with obligations that stand outside the boundary; it shows what could matter, not which option is right.",
+    "purpose": "Inquiries accumulate questions because each is interesting or answerable, not because answers would alter anything. Locating the boundary reverses the order: from a live choice or account, ask what would have to differ to choose or explain otherwise.\n\nIt sits at the entrance to 8.8. It gives 8.8.2 something definite to compare and disciplines earlier domains: a distinction (2.0), mechanism (3.0), or criterion (6.0) earns attention when crossing the boundary turns on it, and can be deferred when it does not.",
+    "key_distinctions": "The current choice is what would happen if inquiry stopped now, including doing nothing. The nearest credible alternative, by contrast, is the strongest rival a reasonable party could actually adopt, not a straw option.\n\nThe decision boundary is the point where preference switches between them. A pivotal unknown is an unresolved premise whose plausible resolutions fall on both sides of that boundary, while, for explanation, a scope-changing finding is one that forces revision of scope or mechanism. A minimum obligation stands apart from both: it can require inquiry even when no choice would change.",
+    "applicability_guidance": "Use it when next inquiries are disputed or designs outgrow questions. For this manual: name current practice, the concise original plus examples as alternative, and whether fuller entries reduce misuse enough to justify reading time. Do not use it to foreclose inquiry owed for accountability or repair; bound that work by its stated purpose instead. If no choice or account yet has a rival, constitute the inquiry under 2.0 first. Scale the record to the stakes.",
+    "input_guidance": "Five things are needed. First, the pending decision or claim, its owner, its deadline, and the consequence of deciding nothing. Second, a credible alternative, costed as fairly as the current choice. Third, each option's premises, marked by their current support. Fourth, the criteria of comparison, including whose interests count. Fifth, the obligations and constraints: duties, promises, safety requirements, and real deadlines. If the alternative or the criteria are unavailable, proceed under an explicit assumption; defensibility then remains unknowable.",
+    "procedure_guidance": "**1.**\tState the current choice in one sentence, including continuing as things are, who implements it, and by when.\n\n**2.**\tName and steelman the nearest credible alternative, ideally in its proponents' terms.\n\n**3.**\tList the premises on which the options diverge, separating facts from values; they are resolved by different operations.\n\n**4.**\t**Vary each divergent premise across its plausible range.** Premises that never switch the preference, however uncertain, are not pivotal for this decision.\n\n**5.**\tIdentify the smallest credible change in evidence, cost, risk, or priority that crosses the boundary, in units the inquiry can observe.\n\n**6.**\tFor explanation, name the finding forcing revision of mechanism or scope.\n\n**7.**\tCheck whose harm or knowledge only-pivotal inquiry would leave unexamined; record owed inquiry separately.\n\n**8.**\tWrite the boundary with assumptions and a date or event for relocating it.",
+    "tools_and_techniques": "The switching test (§10.8.8) varies one unresolved premise at a time across its credible range and observes whether choice or account changes; it needs no probabilities, but can miss interactions, so vary consequential pairs together. A premise inventory tabulates premises and switching status. Rival reconstruction has proponents argue each option. For explanation, a scope stress-test asks what population, period, or mechanism adverse findings would force the account to surrender. Substitution must preserve the inference and fit the setting; premise-varying discussion can replace a table, a vote cannot.",
+    "output_and_quality_guidance": "A short boundary statement: current choice, nearest alternative, pivotal unknown or scope-changing finding, switching point, obligations outside the boundary, assumptions.\n\nIt passes when readers can tell which findings would matter and proponents recognize their position. A complete negative result—no accessible finding would switch the choice and no obligation requires more inquiry—honestly establishes that further investigation for this decision has no value, and hands to 8.8.3. If every premise is pivotal because criteria are contested, the output is a defined normative disagreement for 6.0 and 8.3, not larger data collection.",
+    "worked_example": "A housing provider must replace a building's heating system this year or repair it and revisit in three years. Staff propose studies of energy prices, tenant satisfaction, contractor capacity, and climate projections. The current choice is repair, capital being committed elsewhere; the nearest alternative is replacement financed by deferring another project. Varying divergent premises: satisfaction scores and climate projections, within plausible ranges, refine rationales without switching the choice.\n\nFailure risk switches it—if inspection shows a credible midwinter breakdown risk repair cannot mitigate, replacement wins despite cost. The pivotal unknown is the condition of specific components; the next inquiry is a targeted engineering inspection, not four general studies. Tenants reporting prior outages are separately owed an account. Likewise, if no finding would switch a reader to this elaborated edition, it has no decision value for them.",
+    "failure_modes_and_corrections": "The straw alternative makes the boundary trivially distant; let its proponents state it. Boundary capture defines harm outside the options; record such exclusions explicitly. Precision theater measures a non-pivotal quantity ever more exactly because it is measurable.\n\nPremise smuggling hides a value judgment in a factual premise, making a normative dispute look technical. The CTP misuse is citing component numbers as if relevance were thereby established, decorative numbering instead of a boundary. Every correction returns to one question: what would have to be different to act or explain otherwise?",
+    "limits_and_handoffs": "A boundary is only as good as its options and criteria; it cannot validate them. If the objective was formed under restricted access or unequal power, 4.7 and 8.5 must interrogate it before economy optimizes within it. The strongest objection is that decision-centered economy undervalues knowledge whose use is unforeseeable—basic understanding, historical record, testimony for a future claim.\n\nHand the pivotal unknown to 8.8.2, contested criteria to 6.0, and a no-switch finding to 8.8.3. Never let a boundary statement claim unexamined questions are unimportant; it establishes only that they do not govern this choice, under these criteria, now.",
+    "review_and_closure": "What would we do differently if this premise resolved the other way? Is the alternative one a reasonable party would choose? Which uncertainty is pivotal, which merely large? What inquiry is owed regardless? Done for now requires: choice and alternative fairly named; divergent premises listed; switching point observable; obligations recorded; assumptions dated. **Reopen the inquiry when** a new alternative becomes credible, criteria change, an obligation surfaces, or evidence approaches the switching point.",
+    "completion_check": null
+  },
+  "procedure_steps": [
+    {
+      "number": 1,
+      "text": "State the current choice in one sentence, including continuing as things are, who implements it, and by when."
+    },
+    {
+      "number": 2,
+      "text": "Name and steelman the nearest credible alternative, ideally in its proponents' terms."
+    },
+    {
+      "number": 3,
+      "text": "List the premises on which the options diverge, separating facts from values; they are resolved by different operations."
+    },
+    {
+      "number": 4,
+      "text": "**Vary each divergent premise across its plausible range.** Premises that never switch the preference, however uncertain, are not pivotal for this decision."
+    },
+    {
+      "number": 5,
+      "text": "Identify the smallest credible change in evidence, cost, risk, or priority that crosses the boundary, in units the inquiry can observe."
+    },
+    {
+      "number": 6,
+      "text": "For explanation, name the finding forcing revision of mechanism or scope."
+    },
+    {
+      "number": 7,
+      "text": "Check whose harm or knowledge only-pivotal inquiry would leave unexamined; record owed inquiry separately."
+    },
+    {
+      "number": 8,
+      "text": "Write the boundary with assumptions and a date or event for relocating it."
+    }
+  ],
+  "semantic_metadata": {
+    "question_types": [
+      "method-economy",
+      "comparative or discriminating inquiry"
+    ],
+    "applicable_objects": [
+      "Current choice",
+      "Nearest credible alternative"
+    ],
+    "required_inputs": [
+      "current choice or explanation",
+      "nearest alternative",
+      "unresolved separating premise"
+    ],
+    "optional_inputs": null,
+    "preconditions": [
+      "Use it when next inquiries are disputed or designs outgrow questions. For this manual: name current practice, the concise original plus examples as alternative, and whether fuller entries reduce misuse enough to justify reading time. Do not use it to foreclose inquiry owed for accountability or repair; bound that work by its stated purpose instead. If no choice or account yet has a rival, constitute the inquiry under 2.0 first. Scale the record to the stakes."
+    ],
+    "expected_outputs": [
+      "Unresolved premise at decision boundary"
+    ],
+    "output_quality_criteria": [
+      "A short boundary statement: current choice, nearest alternative, pivotal unknown or scope-changing finding, switching point, obligations outside the boundary, assumptions.\n\nIt passes when readers can tell which findings would matter and proponents recognize their position. A complete negative result—no accessible finding would switch the choice and no obligation requires more inquiry—honestly establishes that further investigation for this decision has no value, and hands to 8.8.3. If every premise is pivotal because criteria are contested, the output is a defined normative disagreement for 6.0 and 8.3, not larger data collection."
+    ],
+    "applicability_conditions": [
+      "Use it when next inquiries are disputed or designs outgrow questions. For this manual: name current practice, the concise original plus examples as alternative, and whether fuller entries reduce misuse enough to justify reading time. Do not use it to foreclose inquiry owed for accountability or repair; bound that work by its stated purpose instead. If no choice or account yet has a rival, constitute the inquiry under 2.0 first. Scale the record to the stakes."
+    ],
+    "exclusion_conditions": [
+      "A boundary is only as good as its options and criteria; it cannot validate them. If the objective was formed under restricted access or unequal power, 4.7 and 8.5 must interrogate it before economy optimizes within it. The strongest objection is that decision-centered economy undervalues knowledge whose use is unforeseeable—basic understanding, historical record, testimony for a future claim.\n\nHand the pivotal unknown to 8.8.2, contested criteria to 6.0, and a no-switch finding to 8.8.3. Never let a boundary statement claim unexamined questions are unimportant; it establishes only that they do not govern this choice, under these criteria, now."
+    ],
+    "dependencies": null,
+    "complementary_operations": [
+      "8.1.1"
+    ],
+    "alternative_operations": null,
+    "handoff_conditions": [
+      "A boundary is only as good as its options and criteria; it cannot validate them. If the objective was formed under restricted access or unequal power, 4.7 and 8.5 must interrogate it before economy optimizes within it. The strongest objection is that decision-centered economy undervalues knowledge whose use is unforeseeable—basic understanding, historical record, testimony for a future claim.\n\nHand the pivotal unknown to 8.8.2, contested criteria to 6.0, and a no-switch finding to 8.8.3. Never let a boundary statement claim unexamined questions are unimportant; it establishes only that they do not govern this choice, under these criteria, now."
+    ],
+    "epistemic_limitations": [
+      "A boundary is only as good as its options and criteria; it cannot validate them. If the objective was formed under restricted access or unequal power, 4.7 and 8.5 must interrogate it before economy optimizes within it. The strongest objection is that decision-centered economy undervalues knowledge whose use is unforeseeable—basic understanding, historical record, testimony for a future claim.\n\nHand the pivotal unknown to 8.8.2, contested criteria to 6.0, and a no-switch finding to 8.8.3. Never let a boundary statement claim unexamined questions are unimportant; it establishes only that they do not govern this choice, under these criteria, now."
+    ],
+    "completion_criteria": [
+      "What would we do differently if this premise resolved the other way? Is the alternative one a reasonable party would choose? Which uncertainty is pivotal, which merely large? What inquiry is owed regardless? Done for now requires: choice and alternative fairly named; divergent premises listed; switching point observable; obligations recorded; assumptions dated. **Reopen the inquiry when** a new alternative becomes credible, criteria change, an obligation surfaces, or evidence approaches the switching point."
+    ],
+    "reopening_conditions": [
+      "**Reopen the inquiry when** a new alternative becomes credible, criteria change, an obligation surfaces, or evidence approaches the switching point."
+    ]
+  },
+  "scholarly_provenance": [
+    {
+      "source_id": "decision",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Locate the decision boundary: Current choice; Nearest credible alternative; Unresolved premise at decision boundary. Component-level rationale: Compares expected contribution of additional inquiry with time, burden and opportunity cost; independent obligations can override pure economy. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    }
+  ],
+  "contract_review": {
+    "input_classification": "provisional information slots; missing evidence must remain explicit",
+    "criteria_form": "natural-language guidance; not machine predicates",
+    "execution_status": "not an executable operation"
+  }
+}

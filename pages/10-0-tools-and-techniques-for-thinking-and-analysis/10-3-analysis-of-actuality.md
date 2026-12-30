@@ -8,6 +8,10 @@ folder: 10-0-tools-and-techniques-for-thinking-and-analysis
 
 ## 10.3 Analysis of actuality
 
+![Consider Structure, mechanisms and material capacity in relation to Causes, dependencies, history and meaning; outcome: Select tools to investigate actual conditions.](images/v3-dev/method-10-3-analysis-of-actuality.png)
+
+*Analytical aid: Consider Structure, mechanisms and material capacity in relation to Causes, dependencies, history and meaning; outcome: Select tools to investigate actual conditions.*
+
 3.X Integrated use. Input — accounts, records, resources, and events within the chosen scope, with provenance and boundary stated, plus at least one real instance that can be followed end to end. Process — trace how activities, dependencies, historical conditions, and interpretations combine; then seek a case that interrupts the proposed sequence and revise the account around it. Output — a situated explanation or description in which observed and inferred links are distinguished, exclusions are named, and the decisive uncertainty is carried forward explicitly.
 
 **Review.**  Can someone follow a real instance through the account? Take unsupported assumptions to 4.1 and competing causes to 6.8.

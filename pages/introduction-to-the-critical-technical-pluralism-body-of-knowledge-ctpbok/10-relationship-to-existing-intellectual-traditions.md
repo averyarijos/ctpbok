@@ -8,6 +8,10 @@ folder: introduction-to-the-critical-technical-pluralism-body-of-knowledge-ctpbo
 
 ## 10. Relationship to existing intellectual traditions
 
+![Consider Disciplinary traditions and methods in relation to Complementary and conflicting contributions; outcome: Revisable synthesis without method supremacy.](images/v3-dev/method-10-relationship-to-existing-intellectual-traditions.png)
+
+*Analytical aid: Consider Disciplinary traditions and methods in relation to Complementary and conflicting contributions; outcome: Revisable synthesis without method supremacy.*
+
 Critical Technical Pluralism draws upon a broad range of intellectual traditions, and maintains methodological openness toward them, including:
 
 - Philosophy and epistemology.

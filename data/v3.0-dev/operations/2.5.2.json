@@ -1,0 +1,127 @@
+{
+  "id": "2.5.2",
+  "name": "Interpretation as a cause",
+  "domain_id": "2.0",
+  "component_id": "2.5",
+  "source": {
+    "edition": "2.0",
+    "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+    "path": "pages/2-0-constitution-of-inquiry/2-5-standpoint-and-interpretive-inquiry.md",
+    "blob_sha": "afafc012c34f18cbf7ece7272323fb5336c560aa",
+    "line_start": 105,
+    "line_end": 170,
+    "route": "2-5-standpoint-and-interpretive-inquiry.html#2-5-2-interpretation-as-a-cause"
+  },
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "status": "draft normalized natural-language contract; formal semantics and author review pending",
+  "source_fields": {
+    "in_practice": "Find out what a rule means to the people who must act under it. If staff interpret a recommendation as mandatory, for example, that belief may organize conduct even when the written policy permits discretion.",
+    "definition": "Interpretation-as-a-cause analysis is the explanatory operation that traces the operative meaning actors assigned to a rule, metric, or signal — what it required, permitted, threatened, or promised — from its formation before action through the decision points where it selected among real alternatives. It distinguishes that prior interpretation from formal meaning and later rationalization, tests it against rivals such as incentives, workload, and direct orders, and outputs a bounded, plausible mechanism rather than a verdict on motive or legitimacy.",
+    "purpose": "Rules and metrics do not act directly; people act on what they take them to mean. Guidance permitting discretion can produce rigid compliance if deviation seems punishable; an empowerment invitation can produce absence if read as cover for a decision already made. Reading only the formal text mispredicts conduct and prescribes clearer wording when the problem is precedent or distrust of review. Interpretation is therefore treated as a candidate cause, with a mechanism's evidentiary discipline.\n\nIt follows 2.5.1: first who could observe what, then what the situation meant to actors. It informs causal analysis (Domain 6) and connects to lived experience (3.9, 3.10) and power (4.4): whose reading becomes authoritative — accountability or surveillance — is partly who can enforce it.",
+    "key_distinctions": "•\tAn interpretation is the practical meaning an actor assigns: what a rule requires, permits, threatens, or promises. It should be distinguished from intended meaning and from later justification.\n\n•\tBelief, expectation, and precaution are different grounds for complying: because compliance seems mandatory, because sanctions are expected regardless, or as a precaution under uncertainty. Each implies a different remedy.\n\n•\tFraming is the terms in which others present a situation. It invites a particular interpretation without determining it.\n\n•\tThe operative meaning is the interpretation actually organizing conduct in a setting, which may differ across units under one policy.\n\n•\tA rationalization is an account produced after action to justify it. Separating prior interpretation from later narrative is therefore the central evidentiary task.",
+    "applicability_guidance": "Use it when conduct diverges from policy, identical rules yield different practice, reform changes wording but not behavior, or non-participation is blamed on apathy without evidence. Quick use: ask what a rule requires and what deviation would bring. Contested use: trace interpretations before assigning responsibility. It adds little where constraints or incentives determine behavior under every interpretation; do not psychologize structure.",
+    "input_guidance": "(1) The formal text or signal, its intended meaning and author. (2) Actors' accounts of what it means, gathered close to action, noting unprompted vocabulary. (3) The action sequence: what was done, when, and what alternatives were visibly available. (4) The review environment — how deviations were actually treated, since precedent teaches operative meaning. (5) Variation across units or periods under the same text. When only retrospective accounts exist, mark the interpretation as inferred from conduct and precedent, and state what observation would confirm or refute it.",
+    "procedure_guidance": "**1.**\tFix the formal meaning: what the text says, what discretion it permits, what authors intended. Without this baseline, divergence is invisible.\n\n**2.**\t**Elicit operative meanings by position.** What does the rule require of you? What happens if you depart? Record differences; do not average them.\n\n**3.**\tLocate formation in time — training, a sanctioned colleague, a supervisor's remark — relative to the conduct explained. Interpretations documented only afterward are weak evidence.\n\n**4.**\tTrace interpretation into action: decision points where it selected among alternatives — the referral not made, exception not granted, meeting not attended.\n\n**5.**\tTest rivals: incentives, workload, resources, habit, direct orders. Would conduct differ if interpretation differed, rivals held constant? Seek cases where it did.\n\n**6.**\t**Check variation across settings.** Conduct tracking interpretation rather than text strengthens the claim; uniform conduct despite differing interpretations weakens it.\n\n**7.**\tState the bounded claim: whose interpretation, of what, organized which conduct, through what expectation, with what rival remaining.",
+    "tools_and_techniques": "Interpretive process tracing (§10) locates when a belief formed and what action followed, checking whether action preceded the stated belief. Its distortion is narrative smoothness — a well-told sequence feels causal when merely chronological; actively seek the rival sequence.\n\nScenario probes (hypothetical cases) reveal operative meaning without requiring confession, but stated responses may be more rule-bound than practice. Precedent review examines how deviations were treated; it can over-weight memorable sanctions. Substitution must preserve temporal ordering and a rival test.",
+    "output_and_quality_guidance": "The output is a plausible role for meaning in action, stated together with its rival explanation (§10), not a claim about what people 'really thought.' It passes when the interpretation is evidenced independently of the conduct it explains, its formation precedes the action, a rival has been tested, and variation or a counterfactual is specified. A negative result, in which workload or sanctions fully explain the conduct, is valuable because it redirects the remedy from communication to structure.",
+    "worked_example": "A tenants' campaign finds building captains rarely use its discretionary hardship fund, though written criteria permit flexible grants. Captains call it, unprompted, \"for real emergencies only,\" expecting to be second-guessed. Tracing formation: at launch a coordinator praised a captain who refused a borderline request as \"protecting the fund\"; no grant was ever praised. Decision points show captains declining proposals they privately judged merited.\n\nRivals fail: the fund is not depleted, effort is small, and in one building where a flexible grant was celebrated, captains use it regularly — conduct tracks interpretation under identical text. Remedy: change what gets praised and reviewed, not the criteria. Contrast: had captains cited this meaning only after an audit criticized underspending, following frequent proposals, timing would mark it as rationalization.",
+    "failure_modes_and_corrections": "Textualism assumes that written meaning is operative meaning, while mind-reading asserts motives without timing or independent evidence. Post-hoc capture accepts retrospective justification as a cause. Interpretive inflation credits meaning where constraints suffice, yielding communication campaigns aimed at structural problems, and the single-meaning assumption misses simultaneous operative meanings. Decorative invocation names 'framing' without tracing any decision it changed. In each case, the correction is to return to sequence, variation, and rivals.",
+    "limits_and_handoffs": "Interpretations are inferred from language, timing, precedent, and conduct; label the inference's strength. The strongest objection — actors may not know or may misreport their reasons — is answered by triangulation, not trust. This operation cannot settle whether an interpretation is justified (Domain 6) or the arrangement legitimate (4.4). Hand mechanism-testing to 6.8, lived experience to 3.9–3.10, redesign of signals and review to Domain 7. A plausible mechanism is not a motive verdict.",
+    "review_and_closure": "What does this rule mean to those acting under it? When did that meaning form, and what taught it? Which decisions did it select among real alternatives? What rival explains the same conduct?",
+    "completion_check": "The review is complete when formal and operative meanings are distinguished, formation is timed, a rival is tested, and the claim is bounded by position. Reopen the inquiry when conduct changes without textual change or a new precedent resets expectations."
+  },
+  "procedure_steps": [
+    {
+      "number": 1,
+      "text": "Fix the formal meaning: what the text says, what discretion it permits, what authors intended. Without this baseline, divergence is invisible."
+    },
+    {
+      "number": 2,
+      "text": "**Elicit operative meanings by position.** What does the rule require of you? What happens if you depart? Record differences; do not average them."
+    },
+    {
+      "number": 3,
+      "text": "Locate formation in time — training, a sanctioned colleague, a supervisor's remark — relative to the conduct explained. Interpretations documented only afterward are weak evidence."
+    },
+    {
+      "number": 4,
+      "text": "Trace interpretation into action: decision points where it selected among alternatives — the referral not made, exception not granted, meeting not attended."
+    },
+    {
+      "number": 5,
+      "text": "Test rivals: incentives, workload, resources, habit, direct orders. Would conduct differ if interpretation differed, rivals held constant? Seek cases where it did."
+    },
+    {
+      "number": 6,
+      "text": "**Check variation across settings.** Conduct tracking interpretation rather than text strengthens the claim; uniform conduct despite differing interpretations weakens it."
+    },
+    {
+      "number": 7,
+      "text": "State the bounded claim: whose interpretation, of what, organized which conduct, through what expectation, with what rival remaining."
+    }
+  ],
+  "semantic_metadata": {
+    "question_types": [
+      "interpretive",
+      "constructive or trace inquiry"
+    ],
+    "applicable_objects": [
+      "Rule or shared sign",
+      "Meaning as interpreted by actors"
+    ],
+    "required_inputs": [
+      "rule or sign",
+      "actors' interpretations",
+      "observed conduct"
+    ],
+    "optional_inputs": null,
+    "preconditions": [
+      "Use it when conduct diverges from policy, identical rules yield different practice, reform changes wording but not behavior, or non-participation is blamed on apathy without evidence. Quick use: ask what a rule requires and what deviation would bring. Contested use: trace interpretations before assigning responsibility. It adds little where constraints or incentives determine behavior under every interpretation; do not psychologize structure."
+    ],
+    "expected_outputs": [
+      "Conduct shaped by meaning"
+    ],
+    "output_quality_criteria": [
+      "The output is a plausible role for meaning in action, stated together with its rival explanation (§10), not a claim about what people 'really thought.' It passes when the interpretation is evidenced independently of the conduct it explains, its formation precedes the action, a rival has been tested, and variation or a counterfactual is specified. A negative result, in which workload or sanctions fully explain the conduct, is valuable because it redirects the remedy from communication to structure."
+    ],
+    "applicability_conditions": [
+      "Use it when conduct diverges from policy, identical rules yield different practice, reform changes wording but not behavior, or non-participation is blamed on apathy without evidence. Quick use: ask what a rule requires and what deviation would bring. Contested use: trace interpretations before assigning responsibility. It adds little where constraints or incentives determine behavior under every interpretation; do not psychologize structure."
+    ],
+    "exclusion_conditions": [
+      "Interpretations are inferred from language, timing, precedent, and conduct; label the inference's strength. The strongest objection — actors may not know or may misreport their reasons — is answered by triangulation, not trust. This operation cannot settle whether an interpretation is justified (Domain 6) or the arrangement legitimate (4.4). Hand mechanism-testing to 6.8, lived experience to 3.9–3.10, redesign of signals and review to Domain 7. A plausible mechanism is not a motive verdict."
+    ],
+    "dependencies": null,
+    "complementary_operations": [],
+    "alternative_operations": null,
+    "handoff_conditions": [
+      "Interpretations are inferred from language, timing, precedent, and conduct; label the inference's strength. The strongest objection — actors may not know or may misreport their reasons — is answered by triangulation, not trust. This operation cannot settle whether an interpretation is justified (Domain 6) or the arrangement legitimate (4.4). Hand mechanism-testing to 6.8, lived experience to 3.9–3.10, redesign of signals and review to Domain 7. A plausible mechanism is not a motive verdict."
+    ],
+    "epistemic_limitations": [
+      "Interpretations are inferred from language, timing, precedent, and conduct; label the inference's strength. The strongest objection — actors may not know or may misreport their reasons — is answered by triangulation, not trust. This operation cannot settle whether an interpretation is justified (Domain 6) or the arrangement legitimate (4.4). Hand mechanism-testing to 6.8, lived experience to 3.9–3.10, redesign of signals and review to Domain 7. A plausible mechanism is not a motive verdict."
+    ],
+    "completion_criteria": [
+      "The review is complete when formal and operative meanings are distinguished, formation is timed, a rival is tested, and the claim is bounded by position. Reopen the inquiry when conduct changes without textual change or a new precedent resets expectations."
+    ],
+    "reopening_conditions": null
+  },
+  "scholarly_provenance": [
+    {
+      "source_id": "hermeneutics",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Interpretation as a cause: Rule or shared sign; Meaning as interpreted by actors; Conduct shaped by meaning. Component-level rationale: Situated access and interpreted meaning affect understanding and conduct; one standpoint does not determine every relevant fact. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    },
+    {
+      "source_id": "institution",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Interpretation as a cause: Rule or shared sign; Meaning as interpreted by actors; Conduct shaped by meaning. Component-level rationale: Situated access and interpreted meaning affect understanding and conduct; one standpoint does not determine every relevant fact. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    }
+  ],
+  "contract_review": {
+    "input_classification": "provisional information slots; missing evidence must remain explicit",
+    "criteria_form": "natural-language guidance; not machine predicates",
+    "execution_status": "not an executable operation"
+  }
+}

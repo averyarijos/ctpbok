@@ -1,0 +1,123 @@
+{
+  "id": "1.8.3",
+  "name": "Practice metacognition",
+  "domain_id": "1.0",
+  "component_id": "1.8",
+  "source": {
+    "edition": "2.0",
+    "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+    "path": "pages/1-0-foundations/1-8-the-knowing-subject.md",
+    "blob_sha": "fbf132497b404f7812a4c02db924bf01634b92bc",
+    "line_start": 163,
+    "line_end": 226,
+    "route": "1-8-the-knowing-subject.html#1-8-3-practice-metacognition"
+  },
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "status": "draft normalized natural-language contract; formal semantics and author review pending",
+  "source_fields": {
+    "in_practice": "Record an expectation and the cue behind it before learning the outcome. Afterward, distinguish an overlooked cue from an unforeseeable event, and look for occasions on which familiarity produced excessive confidence.",
+    "definition": "Practicing metacognition records one's own expectation, the cue it rests on, and stated confidence before the outcome is known, across a run of comparable judgments, and then scores the outcomes unrevised to diagnose misses as overlooked cues or unforeseeable events. Its output is a calibration pattern — where confidence is earned and where familiarity inflates it — together with a specific revision to practice, rather than a verdict on a single judgment.",
+    "purpose": "The knowing subject's persistent defect is misjudged ignorance: confidence tracking familiarity and fluency rather than accuracy. Once an outcome is known, memory rewrites the prior expectation, and the lesson is false humility or false assurance. This operation interrupts the rewrite: record expectation, cue, and confidence before learning the outcome, then compare honestly. Across a run, patterns appear no single post-mortem shows: where confidence is earned, which cues mislead, where familiarity inflates assurance.\n\nMetacognition turns the lens on the inquirer, applying 1.8.1 and 1.8.2 to oneself in advance. In that way it maintains the framework as a whole, because every output is a bounded subject's judgment, and this operation monitors how reliable that judgment is.",
+    "key_distinctions": "•\tAn expectation is a prediction specific enough to be wrong, recorded before the outcome is known, and it is distinct from a hope, a plan, or a vague sense.\n\n•\tA cue is the feature the expectation rests on, the signal being trusted; recording it, and not just the prediction, is what enables later diagnosis.\n\n•\tCalibration is the match between stated confidence and actual hit rate across many comparable judgments, and it is distinct from single-case accuracy, since a calibrated judge is wrong about as often as they said they would be.\n\n•\tAn overlooked cue differs from an unforeseeable event: the first is a miss from an available, unattended signal and teaches one to attend differently, while the second is a miss no reasonable attention could catch and teaches one to widen uncertainty.",
+    "applicability_guidance": "Use it for recurring judgments with arriving feedback: estimates, forecasts, assessments, turnout predictions, personal decisions. It is especially indicated where familiarity is high, because confidence inflates fastest there. A one-line record suffices routinely. It adds little for one-off judgments without feedback, where no pattern can form, and must not become confessional ritual: the point is discrimination, not performed humility. Others' judgments belong to 1.8.1 and 1.8.2; metacognition begins at home.",
+    "input_guidance": "The input is a stream of comparable judgments, since calibration is a property of a run rather than of a single case. For each judgment, record the expectation, the cue, confidence on a consistent scale, and the date, all before the outcome is known and not quietly editable afterward. Then record the outcome, scored right, wrong, or unresolved, and review the set periodically. Record unresolved expectations too, since many of them diagnose the judgments chosen, and keep entries made after outcomes are known out of the calibration set, however instructive they feel.",
+    "procedure_guidance": "Record the prediction before the outcome is known so that others can compare the two.\n\n**1.**\tAt judgment time, record the expectation in checkable form: what will happen, by when, within what range.\n\n**2.**\tRecord the cue trusted and what would change your mind, while both are honestly available.\n\n**3.**\tState confidence on your consistent scale, resisting rounding toward certainty when the situation feels familiar; note the familiarity itself.\n\n**4.**\tWhen the outcome arrives, record it against the expectation without revising the original. Score right, wrong, or unresolved.\n\n**5.**\tDiagnose each miss: overlooked cue, named specifically, or genuinely unforeseeable? \"Should have known\" is not a cue.\n\n**6.**\tReview the run: confidence against hit rate by domain, cue type, and familiarity, seeking confident misses' shared cues.\n\n**7.**\tRevise practice — a cue to watch, a domain where confidence is discounted, a check added — and record the revision so its effect can be assessed next run.",
+    "tools_and_techniques": "Section 10 recommends the calibration journal: predictions, cues, confidence, and outcomes reviewed for patterns of error. Fixing expectations in advance defeats retrospective rewriting. Its distortions are selection and scale drift; counter by recording every judgment of a defined class and anchoring confidence to frequencies. A substitute is a prediction line in documents where judgments already live. Any tool must preserve before-and-after separation and accumulate a comparable run; a journal reconstructed from memory preserves neither.",
+    "output_and_quality_guidance": "A pattern of error and a revised cue to watch: \"my high-confidence timeline estimates are right half the time when they depend on another team's queue; the overlooked cue is their backlog.\" It passes when specific enough to change the next judgment — a confidence discount, a check added, a cue demoted — and when it also identifies where confidence is well calibrated, since knowing where to trust yourself matters too. A negative result — run too small, selected, or unresolved for a pattern — should be reported, not mined for story. Vivid entries with no counts and no revision fail.",
+    "worked_example": "A project coordinator, noticing her projects \"always\" slip, records timeline estimates with cues and confidence. Over twenty-three estimates, high-confidence estimates for her own team are usually right; at the same confidence, those depending on another department's queue are right half the time. The confident misses share a cue structure — she trusted that department's stated turnaround, a familiar fluent number, and overlooked their current backlog, visible in a shared tracker she rarely opened.\n\nNot unforeseeable: the cue was available, crowded out by familiarity. Her revision caps confidence on queue-dependent estimates until the backlog is checked; confident misses largely vanish. Contrast turnout halved by a transit strike: the lesson is irreducible variance — widen the range — not scanning for strikes before every meeting.",
+    "failure_modes_and_corrections": "Recording or editing expectations after outcomes are known converts the journal into a memoir of having been right. Vague expectations that cannot be wrong cannot calibrate anything. Reviewing single vivid misses instead of the run mistakes salience for pattern.\n\nDiagnosing every miss as an overlooked cue, or every miss as unforeseeable, forces one lesson on unlike failures. Selective recording confines the journal to domains of strength. Treating calibration as a character trait rather than a domain-specific pattern overgeneralizes the run. And ritual journaling is never reviewed, or is reviewed with nothing changed as a result.",
+    "limits_and_handoffs": "Metacognition cannot supply missing access (1.8.1), lacking expertise (1.8.2), or a fix for arrangements that hide cues. Self-monitoring is itself bias-prone, which is why records must be fixed in advance and reviewed in aggregate. Where miscalibration traces to a misleading environmental cue, such as a dashboard or a stated turnaround, hand off to 1.7.2 and 3.0. Twenty judgments describe a tendency rather than a trait, so claim no more than the run supports.",
+    "review_and_closure": "What do I expect, what cue am I trusting, and how confident am I — written before I know? Was that miss an overlooked cue or an unforeseeable event? Where has familiarity produced excessive confidence, and what changes at the next judgment? Before closing, check that expectations were recorded in advance with their cues and confidence, outcomes were scored unrevised, misses were diagnosed by kind, the run was reviewed, and at least one practice revision was adopted. Reopen the inquiry when domain, role, or cue environment shifts enough that past calibration may not describe present judgment.",
+    "completion_check": null
+  },
+  "procedure_steps": [
+    {
+      "number": 1,
+      "text": "At judgment time, record the expectation in checkable form: what will happen, by when, within what range."
+    },
+    {
+      "number": 2,
+      "text": "Record the cue trusted and what would change your mind, while both are honestly available."
+    },
+    {
+      "number": 3,
+      "text": "State confidence on your consistent scale, resisting rounding toward certainty when the situation feels familiar; note the familiarity itself."
+    },
+    {
+      "number": 4,
+      "text": "When the outcome arrives, record it against the expectation without revising the original. Score right, wrong, or unresolved."
+    },
+    {
+      "number": 5,
+      "text": "Diagnose each miss: overlooked cue, named specifically, or genuinely unforeseeable? \"Should have known\" is not a cue."
+    },
+    {
+      "number": 6,
+      "text": "Review the run: confidence against hit rate by domain, cue type, and familiarity, seeking confident misses' shared cues."
+    },
+    {
+      "number": 7,
+      "text": "Revise practice — a cue to watch, a domain where confidence is discounted, a check added — and record the revision so its effect can be assessed next run."
+    }
+  ],
+  "semantic_metadata": {
+    "question_types": [
+      "situated-epistemic",
+      "comparative or discriminating inquiry"
+    ],
+    "applicable_objects": [
+      "Prior expectation and cue",
+      "Observed outcome"
+    ],
+    "required_inputs": [
+      "expectation",
+      "reasons and cues",
+      "observed outcome"
+    ],
+    "optional_inputs": null,
+    "preconditions": [
+      "Use it for recurring judgments with arriving feedback: estimates, forecasts, assessments, turnout predictions, personal decisions. It is especially indicated where familiarity is high, because confidence inflates fastest there. A one-line record suffices routinely. It adds little for one-off judgments without feedback, where no pattern can form, and must not become confessional ritual: the point is discrimination, not performed humility. Others' judgments belong to 1.8.1 and 1.8.2; metacognition begins at home."
+    ],
+    "expected_outputs": [
+      "Calibrate judgment and identify overlooked cues"
+    ],
+    "output_quality_criteria": [
+      "A pattern of error and a revised cue to watch: \"my high-confidence timeline estimates are right half the time when they depend on another team's queue; the overlooked cue is their backlog.\" It passes when specific enough to change the next judgment — a confidence discount, a check added, a cue demoted — and when it also identifies where confidence is well calibrated, since knowing where to trust yourself matters too. A negative result — run too small, selected, or unresolved for a pattern — should be reported, not mined for story. Vivid entries with no counts and no revision fail."
+    ],
+    "applicability_conditions": [
+      "Use it for recurring judgments with arriving feedback: estimates, forecasts, assessments, turnout predictions, personal decisions. It is especially indicated where familiarity is high, because confidence inflates fastest there. A one-line record suffices routinely. It adds little for one-off judgments without feedback, where no pattern can form, and must not become confessional ritual: the point is discrimination, not performed humility. Others' judgments belong to 1.8.1 and 1.8.2; metacognition begins at home."
+    ],
+    "exclusion_conditions": [
+      "Metacognition cannot supply missing access (1.8.1), lacking expertise (1.8.2), or a fix for arrangements that hide cues. Self-monitoring is itself bias-prone, which is why records must be fixed in advance and reviewed in aggregate. Where miscalibration traces to a misleading environmental cue, such as a dashboard or a stated turnaround, hand off to 1.7.2 and 3.0. Twenty judgments describe a tendency rather than a trait, so claim no more than the run supports."
+    ],
+    "dependencies": null,
+    "complementary_operations": [],
+    "alternative_operations": null,
+    "handoff_conditions": [
+      "Metacognition cannot supply missing access (1.8.1), lacking expertise (1.8.2), or a fix for arrangements that hide cues. Self-monitoring is itself bias-prone, which is why records must be fixed in advance and reviewed in aggregate. Where miscalibration traces to a misleading environmental cue, such as a dashboard or a stated turnaround, hand off to 1.7.2 and 3.0. Twenty judgments describe a tendency rather than a trait, so claim no more than the run supports."
+    ],
+    "epistemic_limitations": [
+      "Metacognition cannot supply missing access (1.8.1), lacking expertise (1.8.2), or a fix for arrangements that hide cues. Self-monitoring is itself bias-prone, which is why records must be fixed in advance and reviewed in aggregate. Where miscalibration traces to a misleading environmental cue, such as a dashboard or a stated turnaround, hand off to 1.7.2 and 3.0. Twenty judgments describe a tendency rather than a trait, so claim no more than the run supports."
+    ],
+    "completion_criteria": [
+      "What do I expect, what cue am I trusting, and how confident am I — written before I know? Was that miss an overlooked cue or an unforeseeable event? Where has familiarity produced excessive confidence, and what changes at the next judgment? Before closing, check that expectations were recorded in advance with their cues and confidence, outcomes were scored unrevised, misses were diagnosed by kind, the run was reviewed, and at least one practice revision was adopted. Reopen the inquiry when domain, role, or cue environment shifts enough that past calibration may not describe present judgment."
+    ],
+    "reopening_conditions": [
+      "Reopen the inquiry when domain, role, or cue environment shifts enough that past calibration may not describe present judgment."
+    ]
+  },
+  "scholarly_provenance": [
+    {
+      "source_id": "metacog",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Practice metacognition: Prior expectation and cue; Observed outcome; Calibrate judgment and identify overlooked cues. Component-level rationale: Situated access, learned discrimination and reflection on one's judgment are complementary; individual metacognition does not remove structural blind spots. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    }
+  ],
+  "contract_review": {
+    "input_classification": "provisional information slots; missing evidence must remain explicit",
+    "criteria_form": "natural-language guidance; not machine predicates",
+    "execution_status": "not an executable operation"
+  }
+}

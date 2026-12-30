@@ -1,0 +1,127 @@
+{
+  "id": "7.3.1",
+  "name": "Reason backward from the destination",
+  "domain_id": "7.0",
+  "component_id": "7.3",
+  "source": {
+    "edition": "2.0",
+    "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+    "path": "pages/7-0-practical-and-transformative-thinking/7-3-strategic-and-transition-thinking.md",
+    "blob_sha": "e7d25adaed45f219b00529c53bb7d139b00f8e38",
+    "line_start": 33,
+    "line_end": 100,
+    "route": "7-3-strategic-and-transition-thinking.html#7-3-1-reason-backward-from-the-destination"
+  },
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "status": "draft normalized natural-language contract; formal semantics and author review pending",
+  "source_fields": {
+    "in_practice": "Identify what must already be operating on the first day of the new arrangement. Trace each dependency back to an action available today. An unsupported step marks a gap in reachability.",
+    "definition": "Reasoning backward from the destination is the reachability operation that starts from what must already be operating on the first ordinary day of a new arrangement and traces each dependency backward, with lead times and continuity requirements, to an action available today. Where a chain cannot be supported, it marks a named reachability gap; it states necessary conditions rather than predicting that actors will take the steps, which is the work of 7.3.2.",
+    "purpose": "Destination designs usually specify principle and structure — who decides, who owns, how resources flow — but not the first ordinary day, when named people must perform named tasks under real constraints. Backward reasoning forces that specification, then works in reverse: each operating requirement implies prerequisites, which imply earlier ones, until the chain reaches actions available today or breaks.\n\nWhere it breaks, the destination is not yet reachable, however desirable. This prevents a destination from being mistaken for a plan, and reveals continuity requirements that forward enthusiasm forgets until they are interrupted.\n\nIt pairs with 7.3.2: backward reasoning establishes what the path must contain, while forward reasoning establishes whether present agency can walk it. It consumes the capability account from 7.2, since most prerequisites are capabilities, authorities, or resources needed by particular dates.",
+    "key_distinctions": "•\tFirst-day operation is the concrete performance required immediately. It must be distinguished from the mature form that many designs describe instead.\n\n•\tA prerequisite chain traces dependencies backward, with each link stating what must already exist. The chain is only as strong as its least-supported link.\n\n•\tA reachability gap is a step that no available action supports. Naming it makes impracticality a specific problem to solve, resequence, or concede.\n\n•\tA continuity requirement is a function that must not lapse — payroll, care, safety, or legal compliance — and therefore constrains sequencing.\n\n•\tA milestone is an intermediate state defined by what is operating, not by what has been announced.",
+    "applicability_guidance": "Use it when a destination has been designed or advocated and the question shifts to how it could come about, when a timeline is proposed, or when first-day operation involves people not yet identified or prepared.\n\nThe signals are a first step that is the destination itself, long blank middles, and the phrase \"and then it scales.\" Proportionality applies: a small change needs a short chain, an institutional transition a full trace. Do not use it where no destination is provisionally specified, because backward reasoning needs a terminus; generating alternatives belongs to Domain 5. Nor is the chain a prediction: it states necessary conditions, not a forecast.",
+    "input_guidance": "(1) The destination as an operating arrangement: functions, performers, authority, and resources on an ordinary day. If it exists only as principles, operationalize it first — or record that it cannot yet be operationalized, which is itself a finding. (2) The present configuration, for the chain's near end. (3) The capability account from 7.2: mobilizable, buildable with lead times, or unobtainable. (4) Continuity requirements and hard legal, financial, and safety constraints. Trace contested variants separately; averaging them produces a path to nowhere.",
+    "procedure_guidance": "**1.**\tDescribe the first ordinary day: who does what, with what authority, using which systems, serving whom.\n\n**2.**\tList everything operating that morning — staffed roles, legal instruments, finance, infrastructure, relationships, information.\n\n**3.**\tFor each item, ask what must have happened before it could exist; repeat backward, attaching lead times.\n\n**4.**\tMark continuity requirements, and where a sequence would interrupt them.\n\n**5.**\tContinue each chain to an action available today, or mark the break as a reachability gap with its missing support.\n\n**6.**\tCheck chains against each other: prerequisites compete for people, funds, attention; the longest sets the earliest honest date.\n\n**7.**\tPresent milestones as operating states, gaps as named problems, earliest date as a consequence of the chains — not an aspiration they must fit.",
+    "tools_and_techniques": "Backcasting (§10) works backward from a desired operating state through prerequisites to achievable intermediate conditions. Its distortion is chain linearity: presenting one sequence as the only route, when prerequisites often admit substitutes; at each link, ask what else could satisfy it. A dependency chart with lead times suits complex cases, and a first-day rehearsal, walking the opening morning hour by hour, catches gaps that structural diagrams miss. Any method that forces first-day specificity and traces dependencies to present actions preserves the inference.",
+    "output_and_quality_guidance": "The output is milestones, dependencies, and continuity requirements, with reachability gaps explicitly marked. The tests are these: every milestone is a verifiable operating state; every chain ends in a present action or an admitted gap; and continuity is accounted for at each intermediate state. A complete negative result — a destination unreachable by any supported chain — is among the most valuable outputs, because it redirects effort toward building support, choosing an intermediate destination, or revising the destination, rather than spending commitment on an unsupported path.",
+    "worked_example": "A city proposes transferring a municipal housing portfolio to resident ownership. First-day operation requires a legal entity holding title and signing contracts; rent collection and arrears processes; repair dispatch; insurance; lender-satisfying accounting; and governance making binding decisions.\n\nTracing backward: the entity requires incorporation and officers, requiring prepared residents, requiring recruitment and training with lead times from 7.2.2; accounting requires hired capacity or a fiscal sponsor, neither committed; insurance premiums must be budgeted from rents first reliably collected. Repairs and rent collection cannot lapse meanwhile. The chain breaks at finance — no lender has agreed to terms rents can service. That gap becomes the first problem, ahead of the announced transfer date. Contrast discovering prerequisites after the ceremony, in public, under pressure.",
+    "failure_modes_and_corrections": "In destination-as-plan, the design is treated as its own implementation. In ceremony sequencing, visible milestones are scheduled before invisible prerequisites. In chain compression, lead times are shortened to fit an announced date, converting a reachability problem into future failure. In continuity blindness, essential functions are interrupted and the new arrangement's legitimacy is spent on the resulting harm. In single-route rigidity, one chain is defended when a substitute prerequisite would close the gap; backcasting states necessities, not loyalties.",
+    "limits_and_handoffs": "Backward reasoning cannot show that actors will take the steps; willingness, incentive, and power belong to 7.3.2 and Domain 4. It presupposes a destination stable enough to trace from, so where the path reveals that the destination should be revised, rerun the operation rather than defending it. The handoff rule is that milestones carry their prerequisite chains and gaps, so a date is never quoted without the conditions making it honest.",
+    "review_and_closure": "What must already be operating on the first day? Does every dependency trace to an action available today? What must never lapse?",
+    "completion_check": "The review is complete when chains, continuity requirements, and gaps are explicit. Reopen the inquiry when the destination changes, a gap closes or opens, or lead times shift."
+  },
+  "procedure_steps": [
+    {
+      "number": 1,
+      "text": "Describe the first ordinary day: who does what, with what authority, using which systems, serving whom."
+    },
+    {
+      "number": 2,
+      "text": "List everything operating that morning — staffed roles, legal instruments, finance, infrastructure, relationships, information."
+    },
+    {
+      "number": 3,
+      "text": "For each item, ask what must have happened before it could exist; repeat backward, attaching lead times."
+    },
+    {
+      "number": 4,
+      "text": "Mark continuity requirements, and where a sequence would interrupt them."
+    },
+    {
+      "number": 5,
+      "text": "Continue each chain to an action available today, or mark the break as a reachability gap with its missing support."
+    },
+    {
+      "number": 6,
+      "text": "Check chains against each other: prerequisites compete for people, funds, attention; the longest sets the earliest honest date."
+    },
+    {
+      "number": 7,
+      "text": "Present milestones as operating states, gaps as named problems, earliest date as a consequence of the chains — not an aspiration they must fit."
+    }
+  ],
+  "semantic_metadata": {
+    "question_types": [
+      "transition",
+      "constructive or trace inquiry"
+    ],
+    "applicable_objects": [
+      "Desired operating destination",
+      "Trace required dependencies backward"
+    ],
+    "required_inputs": [
+      "destination configuration",
+      "needed capabilities and relations",
+      "current feasible actions"
+    ],
+    "optional_inputs": null,
+    "preconditions": [
+      "Use it when a destination has been designed or advocated and the question shifts to how it could come about, when a timeline is proposed, or when first-day operation involves people not yet identified or prepared.\n\nThe signals are a first step that is the destination itself, long blank middles, and the phrase \"and then it scales.\" Proportionality applies: a small change needs a short chain, an institutional transition a full trace. Do not use it where no destination is provisionally specified, because backward reasoning needs a terminus; generating alternatives belongs to Domain 5. Nor is the chain a prediction: it states necessary conditions, not a forecast."
+    ],
+    "expected_outputs": [
+      "Present actions and unbridged gaps"
+    ],
+    "output_quality_criteria": [
+      "The output is milestones, dependencies, and continuity requirements, with reachability gaps explicitly marked. The tests are these: every milestone is a verifiable operating state; every chain ends in a present action or an admitted gap; and continuity is accounted for at each intermediate state. A complete negative result — a destination unreachable by any supported chain — is among the most valuable outputs, because it redirects effort toward building support, choosing an intermediate destination, or revising the destination, rather than spending commitment on an unsupported path."
+    ],
+    "applicability_conditions": [
+      "Use it when a destination has been designed or advocated and the question shifts to how it could come about, when a timeline is proposed, or when first-day operation involves people not yet identified or prepared.\n\nThe signals are a first step that is the destination itself, long blank middles, and the phrase \"and then it scales.\" Proportionality applies: a small change needs a short chain, an institutional transition a full trace. Do not use it where no destination is provisionally specified, because backward reasoning needs a terminus; generating alternatives belongs to Domain 5. Nor is the chain a prediction: it states necessary conditions, not a forecast."
+    ],
+    "exclusion_conditions": [
+      "Backward reasoning cannot show that actors will take the steps; willingness, incentive, and power belong to 7.3.2 and Domain 4. It presupposes a destination stable enough to trace from, so where the path reveals that the destination should be revised, rerun the operation rather than defending it. The handoff rule is that milestones carry their prerequisite chains and gaps, so a date is never quoted without the conditions making it honest."
+    ],
+    "dependencies": null,
+    "complementary_operations": [],
+    "alternative_operations": null,
+    "handoff_conditions": [
+      "Backward reasoning cannot show that actors will take the steps; willingness, incentive, and power belong to 7.3.2 and Domain 4. It presupposes a destination stable enough to trace from, so where the path reveals that the destination should be revised, rerun the operation rather than defending it. The handoff rule is that milestones carry their prerequisite chains and gaps, so a date is never quoted without the conditions making it honest."
+    ],
+    "epistemic_limitations": [
+      "Backward reasoning cannot show that actors will take the steps; willingness, incentive, and power belong to 7.3.2 and Domain 4. It presupposes a destination stable enough to trace from, so where the path reveals that the destination should be revised, rerun the operation rather than defending it. The handoff rule is that milestones carry their prerequisite chains and gaps, so a date is never quoted without the conditions making it honest."
+    ],
+    "completion_criteria": [
+      "The review is complete when chains, continuity requirements, and gaps are explicit. Reopen the inquiry when the destination changes, a gap closes or opens, or lead times shift."
+    ],
+    "reopening_conditions": null
+  },
+  "scholarly_provenance": [
+    {
+      "source_id": "org",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Reason backward from the destination: Desired operating destination; Trace required dependencies backward; Present actions and unbridged gaps. Component-level rationale: Backward dependencies and forward feasible actions expose transition gaps; the desired destination may be revised. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    },
+    {
+      "source_id": "arch",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Reason backward from the destination: Desired operating destination; Trace required dependencies backward; Present actions and unbridged gaps. Component-level rationale: Backward dependencies and forward feasible actions expose transition gaps; the desired destination may be revised. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    }
+  ],
+  "contract_review": {
+    "input_classification": "provisional information slots; missing evidence must remain explicit",
+    "criteria_form": "natural-language guidance; not machine predicates",
+    "execution_status": "not an executable operation"
+  }
+}

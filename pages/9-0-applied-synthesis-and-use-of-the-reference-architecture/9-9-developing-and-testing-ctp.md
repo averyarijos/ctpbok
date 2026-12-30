@@ -8,6 +8,10 @@ folder: 9-0-applied-synthesis-and-use-of-the-reference-architecture
 
 ## 9.9 Developing and testing CTP
 
+![Consider Proposed CTP contribution in relation to Credible alternative and observations; outcome: Test limits and incremental benefit.](images/v3-dev/method-9-9-developing-and-testing-ctp.png)
+
+*Analytical aid: Consider Proposed CTP contribution in relation to Credible alternative and observations; outcome: Test limits and incremental benefit.*
+
 **Application.**  Comparative test. Give two analysts the same case, evidence, time and decision question. Have one use CTP and the other use an established approach suited to the problem. Ask reviewers who do not know which approach produced each account to identify specific omissions, unsupported claims, feasible alternatives and reasons the recommendation might fail. Repeat across different problems and vary who uses each approach to reduce the influence of individual skill.
 
 Evidence of contribution. Record where a component exposed a consequential dependency, corrected an inference or changed a decision. Also record time spent, duplicated effort, false leads and cases in which the simpler inquiry reached an equally defensible judgment. Where practical, revisit predictions after implementation.

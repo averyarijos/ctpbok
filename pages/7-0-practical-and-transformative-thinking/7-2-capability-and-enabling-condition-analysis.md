@@ -8,6 +8,8 @@ folder: 7-0-practical-and-transformative-thinking
 
 ## 7.2 Capability and enabling-condition analysis
 
+[Scholarly context and related literature](scholarly-reading-map.html#lineage-7-2).
+
 ![Figure 7.2   A field test can reveal missing permissions that an inventory of equipment would overlook (§7.2).](images/figure-7-2.png)
 
 **Figure 7.2**   A field test can reveal missing permissions that an inventory of equipment would overlook (§7.2).
@@ -31,6 +33,10 @@ The central distinction is between a resource and a capability: a resource is a 
 Within the domain it mediates between commitment (7.1) and transition (7.3): it tells 7.1 whether the chosen step is performable at its chosen scale, and tells 7.3 which prerequisites must be sequenced first because they take longest to build. Distinguish latent capacity, never yet exercised, from demonstrated capacity under ordinary load; only the second can be scheduled with confidence. Capability is perishable: skills decay without practice, relationships cool, mandates lapse, and key holders leave, so an inventory has a date and must be refreshed when the timetable slips. Some enabling conditions are complements rather than substitutes— authority without staff time, or equipment without maintenance, yields little—so the binding constraint is the scarcest complement, not the average level of resources.
 
 ### 7.2.1 Distinguish possession from mobilization
+
+![Consider Nominal resources in relation to Authority, availability and access; outcome: Mobilizable capacity.](images/v3-dev/method-7-2-1.png)
+
+*Analytical aid: Consider Nominal resources in relation to Authority, availability and access; outcome: Mobilizable capacity.*
 
 [**Quick reference  7.2.1**](10-7-practical-and-transformative-thinking.html#table-10-7-2-capability-and-enabling-condition-analysis-7-2)      /      [**Review questions**](7-2-capability-and-enabling-condition-analysis.html#7-2-1-distinguish-possession-from-mobilization)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 
@@ -97,6 +103,10 @@ Who can commit each resource, and have they? What displaces commitment? What is 
 **Completion check.**  The review is complete when every requirement is classified, committer named or gap admitted. Reopen the inquiry when holders, mandates, timetables change, or demonstrations fail at new points.
 
 ### 7.2.2 Build missing capacity
+
+![Capability gap; Practice, instruction and feedback; Independent performance criterion.](images/v3-dev/method-7-2-2.png)
+
+*Analytical aid: Capability gap; Practice, instruction and feedback; Independent performance criterion.*
 
 [**Quick reference  7.2.2**](10-7-practical-and-transformative-thinking.html#table-10-7-2-capability-and-enabling-condition-analysis-7-2)      /      [**Review questions**](7-2-capability-and-enabling-condition-analysis.html#7-2-2-build-missing-capacity)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 

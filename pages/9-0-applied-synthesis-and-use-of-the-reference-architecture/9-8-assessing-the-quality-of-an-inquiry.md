@@ -8,6 +8,10 @@ folder: 9-0-applied-synthesis-and-use-of-the-reference-architecture
 
 ## 9.8 Assessing the quality of an inquiry
 
+![Consider Evidence, logic and scope in relation to Relevance, trade-offs and practical use; outcome: Quality judgment and limitations.](images/v3-dev/method-9-8-assessing-the-quality-of-an-inquiry.png)
+
+*Analytical aid: Consider Evidence, logic and scope in relation to Relevance, trade-offs and practical use; outcome: Quality judgment and limitations.*
+
 **Application.**  Conceptual adequacy. A reader can tell when the central claim applies and when it does not. Test this by asking another person to classify a difficult case and explain the result.
 
 Explanatory adequacy. A reader can follow the proposed mechanism and identify the least supported link. If removing that link leaves the conclusion unchanged, determine whether the mechanism actually explains the outcome.

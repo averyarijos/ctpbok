@@ -8,6 +8,8 @@ folder: 8-0-meta-methodological-integration
 
 ## 8.9 Methodological validation
 
+[Scholarly context and related literature](scholarly-reading-map.html#lineage-8-9).
+
 ![Figure 8.5   The quality of a reference and its effect on user performance are separate questions. Specify which one the comparison addresses (§§8.9, 9.11).](images/figure-8-5.png)
 
 **Figure 8.5**   The quality of a reference and its effect on user performance are separate questions. Specify which one the comparison addresses (§§8.9, 9.11).
@@ -35,6 +37,10 @@ No component is more directly implicated by this elaboration. That 900–1,100-w
 Until then, the elaboration's honest status is a hypothesis with costs already incurred. Within Domain 8.0, 8.9 completes the arc from selection (8.1) through economy (8.8): it asks whether the apparatus, or any part, earns its keep, and supplies evidence by which 8.5 can revise or retire components rather than merely regret them. A favorable case demonstrates possibility; validation is what generalization requires. It also protects practitioners and participants from methods whose benefits exist mainly in their advocates' accounts, and protects good methods from dismissal based on a single unrepresentative failure.
 
 ### 8.9.1 Make a limited claim
+
+![Users, tasks and comparator; Expected gain and disconfirming failure; Limited testable method claim.](images/v3-dev/method-8-9-1.png)
+
+*Analytical aid: Users, tasks and comparator; Expected gain and disconfirming failure; Limited testable method claim.*
 
 [**Quick reference  8.9.1**](10-8-meta-methodological-integration.html#table-10-8-9-methodological-validation-8-9)      /      [**Review questions**](8-9-methodological-validation.html#8-9-1-make-a-limited-claim)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 
@@ -98,6 +104,10 @@ For whom, at what, against what, and in how much time is improvement expected? W
 
 ### 8.9.2 Separate method from practitioner
 
+![Consider Multiple practitioners and cases in relation to Counterbalanced design and blind review; outcome: Method contribution vs practitioner effect.](images/v3-dev/method-8-9-2.png)
+
+*Analytical aid: Consider Multiple practitioners and cases in relation to Counterbalanced design and blind review; outcome: Method contribution vs practitioner effect.*
+
 [**Quick reference  8.9.2**](10-8-meta-methodological-integration.html#table-10-8-9-methodological-validation-8-9)      /      [**Review questions**](8-9-methodological-validation.html#8-9-2-separate-method-from-practitioner)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 
 **In practice.**  Vary analysts and cases, counterbalance order and use fresh problems to limit carryover. Record which operations participants actually used. Have reviewers assess anonymized arguments against criteria defined independently of CTP vocabulary.
@@ -159,6 +169,10 @@ Label leakage lets reviewers reward a favored style or vocabulary. Fidelity blin
 Could better analysts, easier cases, or favorable order explain the difference? Were training and time comparable? Which operations were actually used? Could reviewers recognize the method? Check for balanced allocation; fresh cases including the no-difference and might-mislead kinds; carryover addressed; fidelity captured; masked, independent scoring with disagreement preserved; and disaggregation. Reopen the inquiry when confounds surface, disagreement exposes criterion problems, or aggregates conceal concentrated effects.
 
 ### 8.9.3 Test contribution and cost
+
+![Consider Full method in relation to Method with target component omitted; outcome: Marginal benefit, errors and cost.](images/v3-dev/method-8-9-3.png)
+
+*Analytical aid: Consider Full method in relation to Method with target component omitted; outcome: Marginal benefit, errors and cost.*
 
 [**Quick reference  8.9.3**](10-8-meta-methodological-integration.html#table-10-8-9-methodological-validation-8-9)      /      [**Review questions**](8-9-methodological-validation.html#8-9-3-test-contribution-and-cost)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 

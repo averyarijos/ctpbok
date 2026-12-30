@@ -8,6 +8,8 @@ folder: 4-0-critical-interrogation
 
 ## 4.7 Formation and revision of objectives
 
+[Scholarly context and related literature](scholarly-reading-map.html#lineage-4-7).
+
 ![Figure 4.4   Compare the date the ticket closed with the date the household regained heat. A gap reveals where the target can diverge from the need (§4.7).](images/figure-4-4.png)
 
 **Figure 4.4**   Compare the date the ticket closed with the date the household regained heat. A gap reveals where the target can diverge from the need (§4.7).
@@ -35,6 +37,10 @@ This component becomes central wherever a stated objective appears fixed in 3.2,
 Within Domain 4.0, 4.7 is the point at which critique turns from assumptions, structures, constraints, power, and standpoints (4.1–4.6) to the end itself — not to replace it with the critic's preferred end, but to establish whether the end, as currently formulated and measured, is one its supposed bearers can recognize, contest, and revise. Its characteristic output is therefore often a narrower or divided objective, a contested objective with amendment rights recorded, or a suspended inference from observed choice to endorsement — not a newly decreed goal.
 
 ### 4.7.1 Trace the history of the end
+
+![Formation of initial objective; Options, rewards, constraints and history; Conditions shaping the end.](images/v3-dev/method-4-7-1.png)
+
+*Analytical aid: Formation of initial objective; Options, rewards, constraints and history; Conditions shaping the end.*
 
 [**Quick reference  4.7.1**](10-4-critical-interrogation.html#table-10-4-7-formation-and-revision-of-objectives-4-7)      /      [**Review questions**](4-7-formation-and-revision-of-objectives.html#4-7-1-trace-the-history-of-the-end)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 
@@ -106,6 +112,10 @@ Who named this problem, and what other names were available? Which alternatives 
 
 ### 4.7.2 Vary the choice conditions
 
+![Consider Preference under present conditions in relation to Preference under changed choice conditions; outcome: Preference stability or adaptation.](images/v3-dev/method-4-7-2.png)
+
+*Analytical aid: Consider Preference under present conditions in relation to Preference under changed choice conditions; outcome: Preference stability or adaptation.*
+
 [**Quick reference  4.7.2**](10-4-critical-interrogation.html#table-10-4-7-formation-and-revision-of-objectives-4-7)      /      [**Review questions**](4-7-formation-and-revision-of-objectives.html#4-7-2-vary-the-choice-conditions)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 
 **In practice.**  Ask how preferences change when an option becomes credible, a penalty disappears, or people gain experience with an alternative. Distinguish a changed belief about means from a revision of the end itself.
@@ -173,6 +183,10 @@ Other failure modes include novelty capture, gratitude bias, and asymmetric rete
 Which options were too costly to request? What penalty attaches to choosing, or to declining? What would confirm the original inference? Check the following before closing: the inference and its conditions are stated; the variation has been run or its infeasibility recorded; uptake and accounts are compared; and ambiguity is named. Reopen the review if conditions change or an excluded group is identified.
 
 ### 4.7.3 Return the objective to those affected
+
+![Consider Existing objective and authority in relation to Affected parties' contestation; outcome: Authorized revision and accountable criterion.](images/v3-dev/method-4-7-3.png)
+
+*Analytical aid: Consider Existing objective and authority in relation to Affected parties' contestation; outcome: Authorized revision and accountable criterion.*
 
 [**Quick reference  4.7.3**](10-4-critical-interrogation.html#table-10-4-7-formation-and-revision-of-objectives-4-7)      /      [**Review questions**](4-7-formation-and-revision-of-objectives.html#4-7-3-return-the-objective-to-those-affected)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 

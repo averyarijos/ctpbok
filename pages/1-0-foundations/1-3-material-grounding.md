@@ -8,6 +8,8 @@ folder: 1-0-foundations
 
 ## 1.3 Material grounding
 
+[Scholarly context and related literature](scholarly-reading-map.html#lineage-1-3).
+
 ![Figure 1.2   A count of machines overstates capacity when trained operators are scarce. Include the work that keeps both staff and equipment available (§1.3).](images/figure-1-2.png)
 
 **Figure 1.2**   A count of machines overstates capacity when trained operators are scarce. Include the work that keeps both staff and equipment available (§1.3).
@@ -39,6 +41,10 @@ Within Domain 1, this component sits between epistemic fallibilism (1.2), which 
 It becomes central for access, implementation, feasibility, and durability — housing, health, workplaces, public services, organizing, technology — and whenever official description and lived experience diverge. Its outputs hand forward to dependency analysis (3.4), feasibility classification (5.6), and intervention design (7.0).
 
 ### 1.3.1 Conditions of exercise
+
+![Formal entitlement; Access, time, resources, permission; Actual capability to exercise entitlement.](images/v3-dev/method-1-3-1.png)
+
+*Analytical aid: Formal entitlement; Access, time, resources, permission; Actual capability to exercise entitlement.*
 
 [**Quick reference  1.3.1**](10-1-foundations.html#table-10-1-3-material-grounding-1-3)      /      [**Review questions**](1-3-material-grounding.html#1-3-1-conditions-of-exercise)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 
@@ -101,6 +107,10 @@ What is promised, and to whom? What must an ordinary day supply? Where does the 
 **Completion check.**  The review is complete when the sequence is walked in order, conditions carry evidence or flagged assumptions, the first unmet dependency is named, and the entitlement is restated in qualified form. Reopen the inquiry when entitlement, setting, or covered population changes, or uptake contradicts the trace.
 
 ### 1.3.2 Reproduction of capacity
+
+![Resources consumed in use; Renewal, labor and replenishment; Sustainable or eroding capacity.](images/v3-dev/method-1-3-2.png)
+
+*Analytical aid: Resources consumed in use; Renewal, labor and replenishment; Sustainable or eroding capacity.*
 
 [**Quick reference  1.3.2**](10-1-foundations.html#table-10-1-3-material-grounding-1-3)      /      [**Review questions**](1-3-material-grounding.html#1-3-2-reproduction-of-capacity)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 

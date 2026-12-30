@@ -1,0 +1,128 @@
+{
+  "id": "3.1.1",
+  "name": "Decompose by relation",
+  "domain_id": "3.0",
+  "component_id": "3.1",
+  "source": {
+    "edition": "2.0",
+    "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+    "path": "pages/3-0-analysis-of-actuality/3-1-structural-thinking.md",
+    "blob_sha": "1807a05d4e977d603fb1bfd88b402c08eaecb7d4",
+    "line_start": 37,
+    "line_end": 98,
+    "route": "3-1-structural-thinking.html#3-1-1-decompose-by-relation"
+  },
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "status": "draft normalized natural-language contract; formal semantics and author review pending",
+  "source_fields": {
+    "in_practice": "Choose a relation relevant to the outcome. Reporting lines reveal authority, while handoffs reveal how work moves. Compare the two when a person carries responsibility for an outcome but cannot direct the work on which it depends.",
+    "definition": "Decompose by relation is the structural operation that, for a bounded outcome, maps elements at a fixed grain through one typed relation at a time — authority, handoff, information, funding, or another specified connection — using traced instances to distinguish the practiced arrangement from the formal one. Its characteristic output is one or more single-relation maps, the mismatches between them, and a narrow claim about which relation generates which capacity or constraint; varying a connection to test that claim belongs to reconstruction (3.1.2). Specify the reference totality, grain, boundary and relation type; allow overlapping participation and relevant external links.",
+    "purpose": "Most structural descriptions fail by mixing relations: reporting lines, information flows, and budget approvals drawn as identical arrows explain nothing, because no single claim follows. Decomposing by one relation forces the analyst to say which connection allegedly generates the outcome; every line must be an evidenced instance of it or be removed. Done well, delay becomes a property of a queue between positions, not of slow people, and unaccountability a gap between authority and handoff relations, not a character trait.\n\nWithin 3.1, this operation goes first, supplying what reconstruction (3.1.2) then tests; decomposition on its own is only an inventory. It also precedes causal claims (3.6), because those claims need an arrangement stated relation by relation.",
+    "key_distinctions": "**•**\tElement: a constituent treated as a unit — role, team, machine, rule. Elements are chosen; state the grain and keep it constant.\n\n**•**\tRelation: a typed connection — directs, hands off to, informs, funds, approves, depends on. Untyped \"links\" are not yet structure.\n\n**•**\tAuthority relation: who may direct, veto, or reassign whose work, distinct from influence, expertise, or seniority.\n\n**•**\tHandoff relation: where work, information, or custody passes between elements, including what must accompany the transfer for it to count as complete.\n\n**•**\t**Formal vs.** practiced arrangement: the relation as prescribed versus as actually enacted. Either may be operative; the gap between them is itself a finding.",
+    "applicability_guidance": "Use it when an outcome recurs across occupants, responsibility sits where control does not, work stalls at boundaries, or before redesign. Quick use maps one relation; contested use maps several separately and compares them. Do not use it to ask what an activity is for (3.2), whether a mechanism works (3.3), or what the arrangement means (3.9–3.10).",
+    "input_guidance": "(1) A bounded outcome and perimeter. (2) An element list at a stated grain, with scope and date. (3) Transaction evidence — cases, tickets, referrals — showing the relation operating. (4) The formal account (chart, procedure), kept separate from practiced evidence. Without transaction evidence the output maps prescribed structure only; treat claims about actual behavior as unestablished.",
+    "procedure_guidance": "**1.**\tState outcome and candidate relation in one sentence: \"Repair completion time, traced through handoffs.\" Two candidate relations mean two maps, never one merged diagram.\n\n**2.**\t**Fix elements and grain, preferring roles over persons.** Note multiple occupancy, which collapses relations the map would otherwise show.\n\n**3.**\tTrace real instances end to end, recording each transfer, its direction, and what accompanied it. Prescribed routes are hypotheses until a case travels them.\n\n**4.**\tDraw or tabulate only that relation, labeling direction and, where evidenced, frequency and delay. Mark missing, duplicated, and one-way connections; absences are structural facts.\n\n**5.**\tRepeat for a second relation — typically authority against handoffs — when the first leaves the outcome unexplained.\n\n**6.**\tCompare maps at points of friction: responsibility without control, handoffs nobody can compel acceptance of, information arriving after the decision it should inform.\n\n**7.**\tState the structural claim narrowly — which relation, between which elements, generates which capacity or constraint, for which cases — and hand it to 3.1.2. Outcome and relation must precede tracing, and comparison must follow separate maps; steps 3–4 may iterate as tracing revises the element list.",
+    "tools_and_techniques": "Section 10 recommends the relationship map: elements as nodes, one typed relation as directed, frequency-annotated edges. Prefer a matrix for small element sets, since empty cells force the question whether a connection is absent or unexamined; prefer a flow diagram when sequence matters. Its distortion is visual tidiness — maps reward symmetry and omit informal routes that look like noise. Annotate evidence quality on the map. A transaction-log analysis is an acceptable substitute when it preserves the typed-relation inference.",
+    "output_and_quality_guidance": "The output is one or more single-relation maps, a narrow structural claim, and a list of mismatches between relations. It passes when every edge points to evidence, when a reader can say what the relation's absence would look like, and when formal and practiced arrangements are not silently averaged together. A complete negative result — the traced relation does not pattern with the outcome — legitimately redirects inquiry to another relation or component.",
+    "worked_example": "A housing association's repairs take weeks despite adequate trades staff. Authority mapping shows a repairs manager accountable for completion while contractors report to procurement. Handoff mapping from job tickets shows requests looping tenant–call center–surveyor–call center–contractor, with only the surveyor authorized to accept completion, visiting only on complaint. Delay sits in the scheduling loop and unowned completion decision, not trades work — so hiring operatives, the staffing diagnosis, adds capacity where there is no constraint.",
+    "failure_modes_and_corrections": "In chart literalism, the organization chart is treated as the structure itself; trace cases instead. In relation soup, authority, information, and goodwill are mixed in one diagram; keep one relation per map. In element drift, the analysis shifts between persons, teams, and departments mid-map; fix the grain and hold it. In checklist ritual, every relation is mapped because the component lists several; the outcome selects the relation, and unused maps are delay, not rigor.",
+    "limits_and_handoffs": "A map shows arrangement, not motive, meaning, or mechanism; people may comply with, evade, or reinterpret the structure (3.9–3.10), and whether it produces its effect requires 3.3 and 3.6. The objection that structure is an analyst's imposition on fluid practice is answered by practiced-relation evidence and the rearrangement test (3.1.2), not by a neater diagram. Never let the map carry more than decomposition established: \"arranged thus,\" not yet \"therefore caused.\"",
+    "review_and_closure": "Which relation, if changed, would change the outcome? Where do responsibility and control separate? Which connections are prescribed but untraveled, or traveled but unprescribed?",
+    "completion_check": "The review is complete when outcome and relation are stated, grain is fixed, edges are evidenced from instances, formal and practiced arrangements are distinguished, and mismatches are listed. Reopen the inquiry when a traced case travels a route the map does not contain. Where constitutive scope changes, record the boundary, mediation and warrant before extending the result."
+  },
+  "procedure_steps": [
+    {
+      "number": 1,
+      "text": "State outcome and candidate relation in one sentence: \"Repair completion time, traced through handoffs.\" Two candidate relations mean two maps, never one merged diagram."
+    },
+    {
+      "number": 2,
+      "text": "**Fix elements and grain, preferring roles over persons.** Note multiple occupancy, which collapses relations the map would otherwise show."
+    },
+    {
+      "number": 3,
+      "text": "Trace real instances end to end, recording each transfer, its direction, and what accompanied it. Prescribed routes are hypotheses until a case travels them."
+    },
+    {
+      "number": 4,
+      "text": "Draw or tabulate only that relation, labeling direction and, where evidenced, frequency and delay. Mark missing, duplicated, and one-way connections; absences are structural facts."
+    },
+    {
+      "number": 5,
+      "text": "Repeat for a second relation — typically authority against handoffs — when the first leaves the outcome unexplained."
+    },
+    {
+      "number": 6,
+      "text": "Compare maps at points of friction: responsibility without control, handoffs nobody can compel acceptance of, information arriving after the decision it should inform."
+    },
+    {
+      "number": 7,
+      "text": "State the structural claim narrowly — which relation, between which elements, generates which capacity or constraint, for which cases — and hand it to 3.1.2. Outcome and relation must precede tracing, and comparison must follow separate maps; steps 3–4 may iterate as tracing revises the element list."
+    }
+  ],
+  "semantic_metadata": {
+    "question_types": [
+      "structural",
+      "constructive or trace inquiry"
+    ],
+    "applicable_objects": [
+      "Whole and outcome of interest",
+      "Decompose by relevant relations"
+    ],
+    "required_inputs": [
+      "system or whole",
+      "outcome and boundary",
+      "relevant element relations"
+    ],
+    "optional_inputs": null,
+    "preconditions": [
+      "Use it when an outcome recurs across occupants, responsibility sits where control does not, work stalls at boundaries, or before redesign. Quick use maps one relation; contested use maps several separately and compares them. Do not use it to ask what an activity is for (3.2), whether a mechanism works (3.3), or what the arrangement means (3.9–3.10)."
+    ],
+    "expected_outputs": [
+      "Relation-specific structure map"
+    ],
+    "output_quality_criteria": [
+      "The output is one or more single-relation maps, a narrow structural claim, and a list of mismatches between relations. It passes when every edge points to evidence, when a reader can say what the relation's absence would look like, and when formal and practiced arrangements are not silently averaged together. A complete negative result — the traced relation does not pattern with the outcome — legitimately redirects inquiry to another relation or component."
+    ],
+    "applicability_conditions": [
+      "Use it when an outcome recurs across occupants, responsibility sits where control does not, work stalls at boundaries, or before redesign. Quick use maps one relation; contested use maps several separately and compares them. Do not use it to ask what an activity is for (3.2), whether a mechanism works (3.3), or what the arrangement means (3.9–3.10)."
+    ],
+    "exclusion_conditions": [
+      "A map shows arrangement, not motive, meaning, or mechanism; people may comply with, evade, or reinterpret the structure (3.9–3.10), and whether it produces its effect requires 3.3 and 3.6. The objection that structure is an analyst's imposition on fluid practice is answered by practiced-relation evidence and the rearrangement test (3.1.2), not by a neater diagram. Never let the map carry more than decomposition established: \"arranged thus,\" not yet \"therefore caused.\""
+    ],
+    "dependencies": null,
+    "complementary_operations": [],
+    "alternative_operations": null,
+    "handoff_conditions": [
+      "A map shows arrangement, not motive, meaning, or mechanism; people may comply with, evade, or reinterpret the structure (3.9–3.10), and whether it produces its effect requires 3.3 and 3.6. The objection that structure is an analyst's imposition on fluid practice is answered by practiced-relation evidence and the rearrangement test (3.1.2), not by a neater diagram. Never let the map carry more than decomposition established: \"arranged thus,\" not yet \"therefore caused.\"",
+      "3.5.1: When a mapped relationship represents reliance for a capability, specify dependency, conditions and substitutes."
+    ],
+    "epistemic_limitations": [
+      "A map shows arrangement, not motive, meaning, or mechanism; people may comply with, evade, or reinterpret the structure (3.9–3.10), and whether it produces its effect requires 3.3 and 3.6. The objection that structure is an analyst's imposition on fluid practice is answered by practiced-relation evidence and the rearrangement test (3.1.2), not by a neater diagram. Never let the map carry more than decomposition established: \"arranged thus,\" not yet \"therefore caused.\""
+    ],
+    "completion_criteria": [
+      "The review is complete when outcome and relation are stated, grain is fixed, edges are evidenced from instances, formal and practiced arrangements are distinguished, and mismatches are listed. Reopen the inquiry when a traced case travels a route the map does not contain. Where constitutive scope changes, record the boundary, mediation and warrant before extending the result."
+    ],
+    "reopening_conditions": null
+  },
+  "scholarly_provenance": [
+    {
+      "source_id": "systems",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Decompose by relation: Whole and outcome of interest; Decompose by relevant relations; Relation-specific structure map. Component-level rationale: Decomposition by relationships and reassembly are system-architecture practices; chosen grain changes the structures visible. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    },
+    {
+      "source_id": "arch",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Decompose by relation: Whole and outcome of interest; Decompose by relevant relations; Relation-specific structure map. Component-level rationale: Decomposition by relationships and reassembly are system-architecture practices; chosen grain changes the structures visible. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    }
+  ],
+  "contract_review": {
+    "input_classification": "provisional information slots; missing evidence must remain explicit",
+    "criteria_form": "natural-language guidance; not machine predicates",
+    "execution_status": "not an executable operation"
+  }
+}

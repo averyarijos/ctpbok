@@ -8,6 +8,8 @@ folder: 4-0-critical-interrogation
 
 ## 4.4 Power and dependency critique
 
+[Scholarly context and related literature](scholarly-reading-map.html#lineage-4-4).
+
 ![Figure 4.3   The time needed to qualify a substitute gives the current supplier leverage when the contract comes up for renewal (§4.4).](images/figure-4-3.png)
 
 **Figure 4.3**   The time needed to qualify a substitute gives the current supplier leverage when the contract comes up for renewal (§4.4).
@@ -35,6 +37,10 @@ Within Domain 4.0, this component takes up what 4.3 exposes — collisions resol
 It becomes central in bargaining, employment, supply relationships, gatekeeping, and funding dependence — wherever formal equality (a contract, a vote, a consultation) may coexist with unequal capacity to refuse, exit, or set the agenda. Its restraint is as important as its reach: not all power is coercion, not all asymmetry illegitimate, and coordination genuinely requires some decisions to bind others. The job is to make asymmetry and its use visible and specific, so legitimacy is judged on evidence rather than on the word "power."
 
 ### 4.4.1 Locate leverage
+
+![Consider Actor A's refusal cost and alternatives in relation to Actor B's refusal cost and alternatives; outcome: Asymmetry of leverage.](images/v3-dev/method-4-4-1.png)
+
+*Analytical aid: Consider Actor A's refusal cost and alternatives in relation to Actor B's refusal cost and alternatives; outcome: Asymmetry of leverage.*
 
 [**Quick reference  4.4.1**](10-4-critical-interrogation.html#table-10-4-4-power-and-dependency-critique-4-4)      /      [**Review questions**](4-4-power-and-dependency-critique.html#4-4-1-locate-leverage)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 
@@ -91,6 +97,10 @@ Individualizing dependence misses collective alternatives, or else assumes an or
 Who depends on whom, for what, and how critically? What would refusal cost each side, and how quickly would it bite? Which alternatives are verified as credible, and which are only paper options? What would collective organization change? What is the strongest legitimate account of the asymmetry? Check the following before closing: the scope is specified; dependencies are inventoried both ways; costs and timing are compared; alternatives are verified; collective options are assessed; and the steelman is recorded. Reopen the review if alternatives enter or exit, if reserves or deadlines shift, if collective organization forms or collapses, or if decision rights change hands.
 
 ### 4.4.2 Trace the exercise of power
+
+![Consider Capacity to exercise leverage in relation to Evidence of sanctions or excluded options; outcome: Bounded finding about exercised power.](images/v3-dev/method-4-4-2.png)
+
+*Analytical aid: Consider Capacity to exercise leverage in relation to Evidence of sanctions or excluded options; outcome: Bounded finding about exercised power.*
 
 [**Quick reference  4.4.2**](10-4-critical-interrogation.html#table-10-4-4-power-and-dependency-critique-4-4)      /      [**Review questions**](4-4-power-and-dependency-critique.html#4-4-2-trace-the-exercise-of-power)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 

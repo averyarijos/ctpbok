@@ -8,6 +8,8 @@ folder: 2-0-constitution-of-inquiry
 
 ## 2.8 Representation and modeling
 
+[Scholarly context and related literature](scholarly-reading-map.html#lineage-2-8).
+
 ![Figure 2.4   A model can follow its specification exactly and still miss a part of the experience that matters to users (§2.8).](images/figure-2-4.png)
 
 **Figure 2.4**   A model can follow its specification exactly and still miss a part of the experience that matters to users (§2.8).
@@ -39,6 +41,10 @@ This component is central whenever a representation carries an argument: a forec
 Its standing rule is that adequacy is relative to an intended inference, never a property of the representation alone. The same totals model that legitimately supports a labor budget may be prohibited from supporting a punctuality promise, and stating that prohibition is part of the operation, not an afterthought.
 
 ### 2.8.1 Choose the form
+
+![Consider Target question and phenomenon in relation to Candidate representations; outcome: Form suited to question and loss limits.](images/v3-dev/method-2-8-1.png)
+
+*Analytical aid: Consider Target question and phenomenon in relation to Candidate representations; outcome: Form suited to question and loss limits.*
 
 [**Quick reference  2.8.1**](10-2-constitution-of-inquiry.html#table-10-2-8-representation-and-modeling-2-8)      /      [**Review questions**](2-8-representation-and-modeling.html#2-8-1-choose-the-form)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 
@@ -106,6 +112,10 @@ Which result will someone act on? What can this form not express, and could that
 
 ### 2.8.2 Verify the construction
 
+![Specification and model; Hand trace, units and extremes; Verified construction or corrected error.](images/v3-dev/method-2-8-2.png)
+
+*Analytical aid: Specification and model; Hand trace, units and extremes; Verified construction or corrected error.*
+
 [**Quick reference  2.8.2**](10-2-constitution-of-inquiry.html#table-10-2-8-representation-and-modeling-2-8)      /      [**Review questions**](2-8-representation-and-modeling.html#2-8-2-verify-the-construction)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 
 **In practice.**  Trace one case by hand, inspect units and boundary rules, and check extreme cases against the specification. A model that assigns the same crew to simultaneous visits, for example, violates its own capacity assumption even if its average looks plausible.
@@ -171,6 +181,10 @@ Can one case be traced by hand to the same result? Do units and boundaries survi
 **Completion check.**  The review is complete when tested cases, defects, and untested regions are listed. Reopen after any change to formulas, categories, or data feeds, however small it looks.
 
 ### 2.8.3 Validate and stress the inference
+
+![Consider Expected behavior and held-out evidence in relation to Plausible parameter and structural changes; outcome: Validated scope and sensitivity.](images/v3-dev/method-2-8-3.png)
+
+*Analytical aid: Consider Expected behavior and held-out evidence in relation to Plausible parameter and structural changes; outcome: Validated scope and sensitivity.*
 
 [**Quick reference  2.8.3**](10-2-constitution-of-inquiry.html#table-10-2-8-representation-and-modeling-2-8)      /      [**Review questions**](2-8-representation-and-modeling.html#2-8-3-validate-and-stress-the-inference)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 

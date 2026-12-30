@@ -1,4 +1,4 @@
-name: Deploy CTPBOK v2.0 site to GitHub Pages
+name: Deploy CTPBOK site to GitHub Pages
 on:
   push:
     branches: [main]

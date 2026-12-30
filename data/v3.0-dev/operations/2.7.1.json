@@ -1,0 +1,131 @@
+{
+  "id": "2.7.1",
+  "name": "Construct by contrast",
+  "domain_id": "2.0",
+  "component_id": "2.7",
+  "source": {
+    "edition": "2.0",
+    "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+    "path": "pages/2-0-constitution-of-inquiry/2-7-construction-and-transfer-of-abstractions.md",
+    "blob_sha": "62c4b081d4c7c4d7310c811fde6d1fe2da93d1e1",
+    "line_start": 39,
+    "line_end": 104,
+    "route": "2-7-construction-and-transfer-of-abstractions.html#2-7-1-construct-by-contrast"
+  },
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "status": "draft normalized natural-language contract; formal semantics and author review pending",
+  "source_fields": {
+    "in_practice": "Select two materially different cases that should count as alike and one near neighbor that should fall outside the category, then identify the relation that does the explanatory work. Revise the category if only its familiar name survives that test.",
+    "definition": "Constructing by contrast is the category-building operation that, relative to a stated inference, compares two materially different cases that should count as alike with a near neighbor that should fall outside, in order to isolate the explanatory relation present in the positives and absent, weaker, or differently configured in the neighbor. The relation must be statable without the category label, and the output is a candidate abstraction stated as that relation plus scope conditions and deliberate exclusions, not yet a validated causal claim.",
+    "purpose": "Categories usually arrive pre-assembled, inherited from administrative practice, professional habit, or ordinary language: \"small business,\" \"high-risk patient,\" \"dependent supplier,\" \"affordable housing.\" The failure this operation addresses is category capture by name — reasoning proceeds as though sharing a label established sharing a mechanism, and differences that would change the appropriate action are treated as noise. Constructing by contrast reverses the direction of work.\n\nIt sits early in inquiry, after a level has been chosen (2.4) and before exclusions are audited (2.7.2) or the category is formalized in a model (2.8). Done well, it changes what a category is: not a container sorted by resemblance, but a claim about a relation, with stated scope and deliberate exclusions a later user can inspect and contest.",
+    "key_distinctions": "•\tMaterially different cases differ in surface features — size, sector, setting, history — while allegedly sharing the relation of interest. If the two positive cases are near-identical, the contrast tests nothing.\n\n•\tA near neighbor resembles the positive cases on the features the label suggests but lacks the relation that supposedly does the work. It is the most informative case in the set.\n\n•\tThe explanatory relation is the connection that, if present, makes the same inference or intervention appropriate. It must be statable without using the category name.\n\n•\tResemblance is similarity across many features, whereas relevance is similarity in the one relation the inference depends on. The operation trades the first for the second.",
+    "applicability_guidance": "Use it when a category will carry an inference across settings, when members of a category respond differently to the same intervention, or when a dispute turns on whether some case 'really counts.'",
+    "input_guidance": "Three cases are required: two positives that differ materially, and one near neighbor that should fall outside. The intended inference is also required — what conclusion or action the category must support — since relevance is relative to purpose.",
+    "procedure_guidance": "**1.**\tState the inference the category must support, in one sentence, before selecting cases.\n\n**2.**\tChoose two positive cases that differ as much as possible in surface features while plausibly sharing the relation.\n\n**3.**\tChoose a near neighbor: a case the familiar label would include, or nearly include, that should be excluded if the category is to do its intended work.\n\n**4.**\t**List candidate relations present in both positives.** Discard any that merely restate the label (\"both are dependent because both depend\").\n\n**5.**\t**Test each candidate against the near neighbor.** The surviving relation should be absent, weaker, or differently configured there.\n\n**6.**\tState the revised category as a relation plus scope conditions: cases count when this relation holds, under these conditions, for this inference.\n\n**7.**\tSearch for a fourth case that satisfies the relation but where the inference would clearly fail, or that lacks the relation yet needs the same treatment. Revise or narrow scope accordingly.\n\n**8.**\tRecord what the category now excludes that the old label included, since exclusions are where downstream users will be surprised. Order matters at the start — inference before cases — but steps 4–7 iterate; each failed candidate improves the next contrast.",
+    "tools_and_techniques": "Section 10 recommends the contrast set: the three-case arrangement itself, used as an instrument. A two-by-two table (relation present/absent against inference holds/fails) helps once more cases accumulate. Any substitute is acceptable if it forces a relation to be named and exposed to a case that could refute it.",
+    "output_and_quality_guidance": "The output is a candidate abstraction: a named relation, its scope conditions, the contrast set that produced it, and a list of deliberate exclusions.\n\nIt passes if a reader can classify a new case without asking the author, if the relation can be stated without the category label, and if the near neighbor's exclusion follows from the relation rather than from stipulation. A legitimate negative result is the finding that no single relation covers the positives — the category splits into two, or survives only as an administrative convenience with no inferential license. That is progress, not failure.",
+    "worked_example": "A housing agency classifies units as \"affordable\" when rent is below a fixed share of area median income, and uses the count to judge whether its program meets local need. Contrast construction selects two units that should count as alike for the inference \"a low-wage household can actually live here\": a modest apartment near frequent bus service, and a cheaper unit in a shared house near the same corridor. Materially different — different tenure, size, and rent — yet both leave a household able to reach work without a car.\n\nThe near neighbor is a unit below the rent threshold at the urban edge, where reaching the same jobs requires owning and running a car. The relation doing the work is not rent level but residual capacity: what remains of income and time after housing and the transport the location compels. The revised category counts a unit as affordable-for-this-purpose when housing plus compelled transport leaves enough for other necessities, within a stated commute bound. The agency's count falls, but the remaining number now supports the inference it was always asked to carry.",
+    "failure_modes_and_corrections": "The first failure is choosing two positives that are clones, so that any feature passes the test; the second is choosing a straw near neighbor that nobody would include. A third names a relation that is only the label in disguise, and a fourth treats the first surviving relation as final rather than as a candidate for 2.7.2. The CTP-specific misuse, finally, performs the contrast ritual to decorate a category already decided, with cases selected to applaud it.",
+    "limits_and_handoffs": "Contrast alone cannot settle how much of the relation is enough, because thresholds need measurement and judgment (6.0). Nor can it validate that the relation causes the outcome; it can only show that the relation organizes cases coherently, while causal warrant belongs to 3.6 and related operations.",
+    "review_and_closure": "What relation, stated without the label, unites the positives? Why is the near neighbor out? What new case would embarrass this category?",
+    "completion_check": "The review is complete when the relation, scope, and exclusions are written and a fourth-case search has been attempted. Reopen the inquiry when a case satisfying the relation needs different treatment, or when the inference the category must support changes."
+  },
+  "procedure_steps": [
+    {
+      "number": 1,
+      "text": "State the inference the category must support, in one sentence, before selecting cases."
+    },
+    {
+      "number": 2,
+      "text": "Choose two positive cases that differ as much as possible in surface features while plausibly sharing the relation."
+    },
+    {
+      "number": 3,
+      "text": "Choose a near neighbor: a case the familiar label would include, or nearly include, that should be excluded if the category is to do its intended work."
+    },
+    {
+      "number": 4,
+      "text": "**List candidate relations present in both positives.** Discard any that merely restate the label (\"both are dependent because both depend\")."
+    },
+    {
+      "number": 5,
+      "text": "**Test each candidate against the near neighbor.** The surviving relation should be absent, weaker, or differently configured there."
+    },
+    {
+      "number": 6,
+      "text": "State the revised category as a relation plus scope conditions: cases count when this relation holds, under these conditions, for this inference."
+    },
+    {
+      "number": 7,
+      "text": "Search for a fourth case that satisfies the relation but where the inference would clearly fail, or that lacks the relation yet needs the same treatment. Revise or narrow scope accordingly."
+    },
+    {
+      "number": 8,
+      "text": "Record what the category now excludes that the old label included, since exclusions are where downstream users will be surprised. Order matters at the start — inference before cases — but steps 4–7 iterate; each failed candidate improves the next contrast."
+    }
+  ],
+  "semantic_metadata": {
+    "question_types": [
+      "abstraction",
+      "comparative or discriminating inquiry"
+    ],
+    "applicable_objects": [
+      "Distinct cases sharing relation",
+      "Near-neighbor lacking relation"
+    ],
+    "required_inputs": [
+      "target concept or purpose",
+      "contrasting cases",
+      "near-neighbor"
+    ],
+    "optional_inputs": null,
+    "preconditions": [
+      "Use it when a category will carry an inference across settings, when members of a category respond differently to the same intervention, or when a dispute turns on whether some case 'really counts.'"
+    ],
+    "expected_outputs": [
+      "Abstraction founded on contrast"
+    ],
+    "output_quality_criteria": [
+      "The output is a candidate abstraction: a named relation, its scope conditions, the contrast set that produced it, and a list of deliberate exclusions.\n\nIt passes if a reader can classify a new case without asking the author, if the relation can be stated without the category label, and if the near neighbor's exclusion follows from the relation rather than from stipulation. A legitimate negative result is the finding that no single relation covers the positives — the category splits into two, or survives only as an administrative convenience with no inferential license. That is progress, not failure."
+    ],
+    "applicability_conditions": [
+      "Use it when a category will carry an inference across settings, when members of a category respond differently to the same intervention, or when a dispute turns on whether some case 'really counts.'"
+    ],
+    "exclusion_conditions": [
+      "Contrast alone cannot settle how much of the relation is enough, because thresholds need measurement and judgment (6.0). Nor can it validate that the relation causes the outcome; it can only show that the relation organizes cases coherently, while causal warrant belongs to 3.6 and related operations."
+    ],
+    "dependencies": null,
+    "complementary_operations": [],
+    "alternative_operations": null,
+    "handoff_conditions": [
+      "Contrast alone cannot settle how much of the relation is enough, because thresholds need measurement and judgment (6.0). Nor can it validate that the relation causes the outcome; it can only show that the relation organizes cases coherently, while causal warrant belongs to 3.6 and related operations."
+    ],
+    "epistemic_limitations": [
+      "Contrast alone cannot settle how much of the relation is enough, because thresholds need measurement and judgment (6.0). Nor can it validate that the relation causes the outcome; it can only show that the relation organizes cases coherently, while causal warrant belongs to 3.6 and related operations."
+    ],
+    "completion_criteria": [
+      "The review is complete when the relation, scope, and exclusions are written and a fourth-case search has been attempted. Reopen the inquiry when a case satisfying the relation needs different treatment, or when the inference the category must support changes."
+    ],
+    "reopening_conditions": null
+  },
+  "scholarly_provenance": [
+    {
+      "source_id": "concept",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Construct by contrast: Distinct cases sharing relation; Near-neighbor lacking relation; Abstraction founded on contrast. Component-level rationale: Constructs abstractions through shared relations, restores excluded features and links levels; idealization requires a defensible purpose. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    },
+    {
+      "source_id": "abstraction",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Construct by contrast: Distinct cases sharing relation; Near-neighbor lacking relation; Abstraction founded on contrast. Component-level rationale: Constructs abstractions through shared relations, restores excluded features and links levels; idealization requires a defensible purpose. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    }
+  ],
+  "contract_review": {
+    "input_classification": "provisional information slots; missing evidence must remain explicit",
+    "criteria_form": "natural-language guidance; not machine predicates",
+    "execution_status": "not an executable operation"
+  }
+}

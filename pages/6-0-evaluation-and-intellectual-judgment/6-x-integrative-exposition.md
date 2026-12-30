@@ -8,6 +8,10 @@ folder: 6-0-evaluation-and-intellectual-judgment
 
 ## 6.X Integrative exposition
 
+![Consider Evidence, comparison and uncertainty in relation to Norms, feasibility, trade-offs and incidence; outcome: Bounded intellectual judgment.](images/v3-dev/method-6-x-integrative-exposition.png)
+
+*Analytical aid: Consider Evidence, comparison and uncertainty in relation to Norms, feasibility, trade-offs and incidence; outcome: Bounded intellectual judgment.*
+
 How to use this exposition.  The integrative text below is preserved from the Final edition. Work the components in the order the disagreement demands, not numerically: a legitimacy objection (6.10) can invalidate a comparison (6.2) however clean its evidence (6.1), and a distributional finding (6.7) can reopen criteria (6.3) that looked settled.
 
 Constitutive evaluation. Compare whole-network continuity, cost and access alongside differentiated clinic and patient effects. A favorable aggregate can coexist with a deteriorating position for a particular group; a favorable local result can be achieved by exporting a burden. Trace the transfer, report uncertainty about the distribution, and distinguish feasibility from acceptability (§6.4–6.7). Preserve conflicting objectives rather than silently selecting a scale of priority.

@@ -1,0 +1,121 @@
+{
+  "id": "3.10.1",
+  "name": "Describe before explaining",
+  "domain_id": "3.0",
+  "component_id": "3.10",
+  "source": {
+    "edition": "2.0",
+    "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+    "path": "pages/3-0-analysis-of-actuality/3-10-meaning-experience-and-aesthetic-judgment.md",
+    "blob_sha": "c19271352c73e64186bdc4a931c67f2ad270e225",
+    "line_start": 41,
+    "line_end": 108,
+    "route": "3-10-meaning-experience-and-aesthetic-judgment.html#3-10-1-describe-before-explaining"
+  },
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "status": "draft normalized natural-language contract; formal semantics and author review pending",
+  "source_fields": {
+    "in_practice": "Invite an account of a particular occasion in the person's own terms. Follow changes in bodily orientation, expectation, time and attention, and distinguish what the person said from what the interpreter supplied.",
+    "definition": "Describe-before-explaining is the phenomenological operation that secures an account of one particular occasion in the narrator's own terms, following changes in bodily orientation, expectation, time, and attention while marking every category the interpreter supplied. It establishes how that occasion felt to that person, within the limits of memory and language; explaining others' motives or estimating prevalence requires further evidence.",
+    "purpose": "This operation addresses a common loss: experience is explained before it is described, so the explanation replaces the evidence. Asked why a wait felt unbearable, an inquiry may collect opinions and causes while never learning how the occasion unfolded — where the person stood, what they expected, when time thickened, what attention kept returning to. Interpretation then works on the analyst's categories, not the person's account.\n\nDone well, it produces a situated description: a particular occasion in the narrator's own terms, interpretive additions marked. It comes first because 3.10.2 and 3.10.3 need something faithful to read and compare, and it disciplines 3.9: meanings are not to be imputed from incentives when they can be described.",
+    "key_distinctions": "•\tDescription renders how the occasion appeared and mattered to the person, in sequence. It is distinct from explanation of why it happened.\n\n•\tFirst-person authority is the person's distinctive standing over how an event felt to them. It does not extend to others' motives or to prevalence.\n\n•\tA particular occasion is one bounded episode, not a general view. Generalities may follow, but they are not the description.\n\n•\tBodily orientation covers posture, position, readiness, and fatigue: how the body was disposed toward what might happen.\n\n•\tExpectation and attention concern what the person anticipated, watched or listened for, and how that changed across the occasion.\n\n•\tAn interpreter's addition is any category the analyst supplies, and it is legitimate only when marked and separable.",
+    "applicability_guidance": "Use it when experience itself is in question, when measured proxies and reported burden diverge, or when testimony will later be interpreted or contested. A quick use elicits one occasion briefly, while a contested use gathers discordant accounts of the same setting. Do not use it as a substitute for counting where prevalence is the question, or press anyone to revisit an occasion unwillingly.",
+    "input_guidance": "First, a person willing to describe a particular occasion, with consent about use and return for correction. Second, an occasion-anchored prompt: not \"how is the service?\" but \"take me through last Tuesday, from when you arrived.\" Third, a means of preserving the person's words, distinguishing quotation from paraphrase. Fourth, contextual facts — times, procedures — kept separate. If only secondhand accounts exist, say so; how the occasion felt then remains partly unknowable, and the description is reported, not given.",
+    "procedure_guidance": "Let the narrator describe the experience in their own order. Ask about causes only after the account is clear.\n\n**1.**\tInvite one particular occasion and establish its bounds: where it begins and ends for the narrator, which may differ from the official schedule.\n\n**2.**\tFollow the sequence in the person's own terms, prompting for what happened next rather than why. Note their words for key moments verbatim where possible.\n\n**3.**\tAttend to bodily orientation, expectation, time, and attention as they change: where the person positioned themselves, what they listened for, when waiting altered.\n\n**4.**\tAsk about turning points and details that resist summary — a sound, a phrase, a look — without supplying an interpretation of them.\n\n**5.**\tSeparate the record into what the person said, what you observed, and what you inferred. Mark every addition.\n\n**6.**\t**Offer the description back for correction where appropriate.** Correction belongs to the narrator; disagreement about interpretation is recorded, not argued away.\n\n**7.**\tState what the description does and does not support: how this occasion felt to this person, not yet why others acted or how common the experience is.",
+    "tools_and_techniques": "Section 10 recommends the phenomenological interview, inviting description of sequence, sensations, and shifts of attention while keeping the narrator's words separate from commentary. Its distortion is prompting that steers toward expected themes, countered by sparse, occasion-anchored prompts. A two-column record, said and supplied, enforces the central distinction. Substitution is acceptable when it still elicits a particular occasion in the person's terms, whereas a satisfaction scale does not.",
+    "output_and_quality_guidance": "The output is a situated description with interpretive additions marked. It passes if a reader can tell which words are the narrator's, one occasion is rendered rather than a general opinion, and bodily orientation, expectation, time, and attention appear as they changed. A complete negative result is possible, because the person may find the occasion unremarkable or language may fail them, and preserving that flatness or failure, rather than manufacturing significance, is fidelity. Language that resists paraphrase stays intact.",
+    "worked_example": "A home-care service asks why some clients find a one-hour visit window burdensome. One client, describing last Thursday, recounts dressing early, sitting by the door because the knock is faint, television off, unable to start anything that could not be dropped: not an hour of leisure but of readiness.\n\nAnother describes the same window as quiet reading time, confident of hearing the bell. Neither account corrects the other, and neither establishes prevalence. Together they show that \"an hour at home\" names different experiences depending on sound, posture, and risk of losing the visit — a finding elapsed minutes could not supply.",
+    "failure_modes_and_corrections": "Premature explanation asks why before what, and collects the narrator's theory instead of their experience. Category substitution rewrites the account in professional vocabulary, losing the terms in which it mattered. Overextension treats authority over how an event felt as authority over motives or prevalence. Forced significance presses every detail into meaning. The CTP-specific error is performing description as a preliminary ritual, then discarding it when metrics arrive.",
+    "limits_and_handoffs": "A description is not transparent access: memory selects, language shapes, the interview is itself an occasion. Participants may later change their interpretation; that change is data, not inconsistency. Explaining motives or estimating prevalence requires further evidence — 3.10.2, 3.9, Domain 6. Never let a situated description carry a population claim it did not establish.",
+    "review_and_closure": "What was it like to inhabit this occasion? Where was attention, and when did it shift? Which words are the narrator's, and which did the interpreter supply?",
+    "completion_check": "The review is complete when one occasion is rendered in the person's terms, additions are marked, correction has been offered where appropriate, and the boundary of the claim is stated. Reopen the inquiry when the narrator revises their account, a discordant description appears, or a detail resists the prevailing interpretation."
+  },
+  "procedure_steps": [
+    {
+      "number": 1,
+      "text": "Invite one particular occasion and establish its bounds: where it begins and ends for the narrator, which may differ from the official schedule."
+    },
+    {
+      "number": 2,
+      "text": "Follow the sequence in the person's own terms, prompting for what happened next rather than why. Note their words for key moments verbatim where possible."
+    },
+    {
+      "number": 3,
+      "text": "Attend to bodily orientation, expectation, time, and attention as they change: where the person positioned themselves, what they listened for, when waiting altered."
+    },
+    {
+      "number": 4,
+      "text": "Ask about turning points and details that resist summary — a sound, a phrase, a look — without supplying an interpretation of them."
+    },
+    {
+      "number": 5,
+      "text": "Separate the record into what the person said, what you observed, and what you inferred. Mark every addition."
+    },
+    {
+      "number": 6,
+      "text": "**Offer the description back for correction where appropriate.** Correction belongs to the narrator; disagreement about interpretation is recorded, not argued away."
+    },
+    {
+      "number": 7,
+      "text": "State what the description does and does not support: how this occasion felt to this person, not yet why others acted or how common the experience is."
+    }
+  ],
+  "semantic_metadata": {
+    "question_types": [
+      "experiential-interpretive",
+      "constructive or trace inquiry"
+    ],
+    "applicable_objects": [
+      "Lived occasion in own terms",
+      "Attention, experience and concrete detail"
+    ],
+    "required_inputs": [
+      "lived episode",
+      "participant's accessible description",
+      "conditions of experience"
+    ],
+    "optional_inputs": null,
+    "preconditions": [
+      "Use it when experience itself is in question, when measured proxies and reported burden diverge, or when testimony will later be interpreted or contested. A quick use elicits one occasion briefly, while a contested use gathers discordant accounts of the same setting. Do not use it as a substitute for counting where prevalence is the question, or press anyone to revisit an occasion unwillingly."
+    ],
+    "expected_outputs": [
+      "Description prior to explanation"
+    ],
+    "output_quality_criteria": [
+      "The output is a situated description with interpretive additions marked. It passes if a reader can tell which words are the narrator's, one occasion is rendered rather than a general opinion, and bodily orientation, expectation, time, and attention appear as they changed. A complete negative result is possible, because the person may find the occasion unremarkable or language may fail them, and preserving that flatness or failure, rather than manufacturing significance, is fidelity. Language that resists paraphrase stays intact."
+    ],
+    "applicability_conditions": [
+      "Use it when experience itself is in question, when measured proxies and reported burden diverge, or when testimony will later be interpreted or contested. A quick use elicits one occasion briefly, while a contested use gathers discordant accounts of the same setting. Do not use it as a substitute for counting where prevalence is the question, or press anyone to revisit an occasion unwillingly."
+    ],
+    "exclusion_conditions": [
+      "A description is not transparent access: memory selects, language shapes, the interview is itself an occasion. Participants may later change their interpretation; that change is data, not inconsistency. Explaining motives or estimating prevalence requires further evidence — 3.10.2, 3.9, Domain 6. Never let a situated description carry a population claim it did not establish."
+    ],
+    "dependencies": null,
+    "complementary_operations": [],
+    "alternative_operations": null,
+    "handoff_conditions": [
+      "A description is not transparent access: memory selects, language shapes, the interview is itself an occasion. Participants may later change their interpretation; that change is data, not inconsistency. Explaining motives or estimating prevalence requires further evidence — 3.10.2, 3.9, Domain 6. Never let a situated description carry a population claim it did not establish."
+    ],
+    "epistemic_limitations": [
+      "A description is not transparent access: memory selects, language shapes, the interview is itself an occasion. Participants may later change their interpretation; that change is data, not inconsistency. Explaining motives or estimating prevalence requires further evidence — 3.10.2, 3.9, Domain 6. Never let a situated description carry a population claim it did not establish."
+    ],
+    "completion_criteria": [
+      "The review is complete when one occasion is rendered in the person's terms, additions are marked, correction has been offered where appropriate, and the boundary of the claim is stated. Reopen the inquiry when the narrator revises their account, a discordant description appears, or a detail resists the prevailing interpretation."
+    ],
+    "reopening_conditions": null
+  },
+  "scholarly_provenance": [
+    {
+      "source_id": "phenom",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Describe before explaining: Lived occasion in own terms; Attention, experience and concrete detail; Description prior to explanation. Component-level rationale: First-person description, part-whole interpretation and perceptual form offer distinct insights; experience does not establish population prevalence. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    }
+  ],
+  "contract_review": {
+    "input_classification": "provisional information slots; missing evidence must remain explicit",
+    "criteria_form": "natural-language guidance; not machine predicates",
+    "execution_status": "not an executable operation"
+  }
+}

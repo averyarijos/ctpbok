@@ -1,0 +1,127 @@
+{
+  "id": "6.10.2",
+  "name": "Specify the force of the claim",
+  "domain_id": "6.0",
+  "component_id": "6.10",
+  "source": {
+    "edition": "2.0",
+    "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+    "path": "pages/6-0-evaluation-and-intellectual-judgment/6-10-meta-ethics-of-evaluation.md",
+    "blob_sha": "5971bdb669794d06a621f993e603d5f02c91798c",
+    "line_start": 107,
+    "line_end": 174,
+    "route": "6-10-meta-ethics-of-evaluation.html#6-10-2-specify-the-force-of-the-claim"
+  },
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "status": "draft normalized natural-language contract; formal semantics and author review pending",
+  "source_fields": {
+    "in_practice": "For a right, name its holder, the corresponding duty, its bearer, and the available remedy. For a consequence, name whose welfare counts and how burdens are compared. For an obligation arising from a relationship, explain what created it and when it ends.",
+    "definition": "Specifying the force of a claim translates an evaluative claim, with its grounds already identified, into an assessable structure: for a right, its holder, corresponding duty, duty-bearer, and remedy on breach; for a consequence claim, whose welfare counts, how burdens are compared, and whether the claim operates as a threshold or a tradeable quantity; and for a relational obligation, what created it, what it requires, and when it ends — with exceptions and distribution traced in each case. Its characteristic output is specific obligations and disputed limits; it makes force assessable without proving the claim exists or that imposing it is legitimate.",
+    "purpose": "Evaluative claims are often strongest in rhetoric where they are vaguest in structure. This operation converts claims into structures with holders, bearers, remedies, and comparison rules, so that their real force — what they actually require, of whom, and at whose cost — can be assessed rather than applauded.\n\nIt follows grounds (6.10.1) because structure depends on claim type, and it precedes authority (6.10.3) because one cannot ask who may impose a duty before knowing what the duty is.",
+    "key_distinctions": "•\tA right and its corresponding duty form a pair: a claim held by someone against a bearer who must act or refrain. A right with no bearer is an aspiration wearing legal dress.\n\n•\tA remedy is what happens when the duty is breached — correction, compensation, appeal, sanction. Force without remedy is exhortation.\n\n•\tA threshold differs from a tradeable quantity: the question is whether the claim blocks aggregate trade-offs or enters them as a weight. That choice is itself evaluative and must be defended (6.6).\n\n•\tWelfare scope asks whose welfare counts in a consequence claim — present parties only, absent parties, future people — and whose is silently excluded.\n\n•\tA burden comparison rule states how burdens on different people are compared: totals, worst-off priority, equal shares, need. Different rules rank the same policy differently.\n\n•\tA relational obligation is a duty arising from a relationship — promise, role, dependency, care — with an origin and, usually, an end condition.\n\n•\tAn exception and its price specify the circumstances suspending the claim, who may invoke them, and what is owed afterward.",
+    "applicability_guidance": "Use it whenever rights, obligations, or net benefits are invoked to settle a decision, when a policy's winners are named but its burden-bearers are not, or when an exception is proposed. Do not use specification as a filibuster against claims whose structure is already clear, and do not demand legal precision from moral claims — the point is assessable force, not juridical form. Where specification reveals that the claim was purely expressive, return it to 6.10.1 rather than inflating it.",
+    "input_guidance": "You need (1) the claim with its grounds from 6.10.1; (2) the affected parties, including absent and future ones, and how each is affected; (3) existing rules, promises, or roles that might create or limit duties; (4) the available remedies and who controls them; and (5) any aggregate calculation in use, with its welfare scope and comparison rule. Where a bearer or remedy is missing, state the gap; do not invent an institution.",
+    "procedure_guidance": "**1.**\tClassify the claim's structure: right, consequence, relational obligation, or mixture.\n\n**2.**\tFor a right, name holder, duty, bearer, and remedy; note any element missing.\n\n**3.**\tFor a consequence, name whose welfare counts, whose does not, and the burden comparison rule.\n\n**4.**\tFor a relational obligation, state what created it, what it requires, and when it ends.\n\n**5.**\tDecide explicitly whether the claim operates as threshold or tradeable quantity, and defend the choice.\n\n**6.**\tSpecify exceptions: triggering conditions, who may invoke them, what is owed afterward.\n\n**7.**\tTrace distribution: list who gains, who bears, and whether bearers are those least able to refuse.\n\n8.\tRecord disputed limits — the elements parties contest — rather than resolving them by drafting. Classification precedes specification, and distribution tracing (step 7) often forces revision of earlier steps, which is the operation working as intended.",
+    "tools_and_techniques": "Section 10 recommends rights and duties mapping: a table of claimant, duty bearer, required action, exceptions, and remedy, extended for aggregate claims by welfare scope and comparison rule. Its strength is exposing missing bearers and remedies; its distortion is juridical narrowing, since relationships of care or dependency forced into claim-and-duty rows may lose what makes them binding. Keep a narrative note beside the map where the structure strains. Substitutes must preserve distributional explicitness: no aggregate without named bearers.",
+    "output_and_quality_guidance": "The output is specific obligations and disputed limits. It passes if a burden-bearer could read it and learn what is required of them, what they may demand, and what recourse exists — and if a dissenter can locate exactly which element they contest. A complete negative result is a claim that cannot be specified without inventing bearers or remedies; that result properly demotes it from decision-settling force to a consideration among others, with the demotion stated openly.",
+    "worked_example": "A city proposes consolidating advice centers, citing net benefit: shorter queues overall and lower cost. Specification asks whose welfare counts — current users only, or also residents deterred by longer travel who never appear in queue data? It asks how burdens compare: total hours saved against concentrated travel burdens on a few neighborhoods with poor transport? A rival claim asserts residents' right to accessible service, and mapping asks after its holder (all residents, or those with mobility limits?), its bearer (the city, a contractor?), and its remedy (appeal, transport provision, a reopening trigger?). A relational obligation also appears: a center promised to a neighborhood during an earlier redevelopment — created by that commitment, and ending when, on what terms? The proposal may still proceed, but now its distributional choice is visible and contestable.",
+    "failure_modes_and_corrections": "In bearerless rights, claims are addressed to nobody. In aggregate fog, net benefit is asserted with unnamed losers. In threshold by stealth, a preference is treated as non-negotiable without defending it, or a right as tradeable without admitting it.\n\nIn exception creep, emergencies are invoked until the exception governs. In remedy theater, appeal routes are controlled by the body appealed against. And in comparison-rule burial, totals are chosen because they flatter the proposal. Each error hides distribution; the correction is always to name holders, bearers, and rules.",
+    "limits_and_handoffs": "Specification cannot prove that a right exists or that a comparison rule is just; it makes force assessable and hands contested premises back to grounds (6.10.1) and authorization to 6.10.3. Never let a completed map claim legitimacy: a perfectly specified imposition may still be one nobody was authorized to impose.",
+    "review_and_closure": "Who holds this, who bears it, what happens on breach? Whose welfare counts, and how are burdens compared? Is this a threshold or a tradeable quantity, and who defended that choice? **You can stop when** obligations, exceptions, remedies, and disputed limits are explicit and distribution is traced. **Reopen the inquiry when** parties, remedies, or comparison rules change.",
+    "completion_check": null
+  },
+  "procedure_steps": [
+    {
+      "number": 1,
+      "text": "Classify the claim's structure: right, consequence, relational obligation, or mixture."
+    },
+    {
+      "number": 2,
+      "text": "For a right, name holder, duty, bearer, and remedy; note any element missing."
+    },
+    {
+      "number": 3,
+      "text": "For a consequence, name whose welfare counts, whose does not, and the burden comparison rule."
+    },
+    {
+      "number": 4,
+      "text": "For a relational obligation, state what created it, what it requires, and when it ends."
+    },
+    {
+      "number": 5,
+      "text": "Decide explicitly whether the claim operates as threshold or tradeable quantity, and defend the choice."
+    },
+    {
+      "number": 6,
+      "text": "Specify exceptions: triggering conditions, who may invoke them, what is owed afterward."
+    },
+    {
+      "number": 7,
+      "text": "Trace distribution: list who gains, who bears, and whether bearers are those least able to refuse."
+    },
+    {
+      "number": 8,
+      "text": "Record disputed limits — the elements parties contest — rather than resolving them by drafting. Classification precedes specification, and distribution tracing (step 7) often forces revision of earlier steps, which is the operation working as intended."
+    }
+  ],
+  "semantic_metadata": {
+    "question_types": [
+      "metaethical",
+      "comparative or discriminating inquiry"
+    ],
+    "applicable_objects": [
+      "Right, duty or consequence",
+      "Holder, bearer, affected parties and remedy"
+    ],
+    "required_inputs": [
+      "right, obligation or consequence",
+      "holder, bearer and affected parties",
+      "remedy and criteria"
+    ],
+    "optional_inputs": null,
+    "preconditions": [
+      "Use it whenever rights, obligations, or net benefits are invoked to settle a decision, when a policy's winners are named but its burden-bearers are not, or when an exception is proposed. Do not use specification as a filibuster against claims whose structure is already clear, and do not demand legal precision from moral claims — the point is assessable force, not juridical form. Where specification reveals that the claim was purely expressive, return it to 6.10.1 rather than inflating it."
+    ],
+    "expected_outputs": [
+      "Specified normative force"
+    ],
+    "output_quality_criteria": [
+      "The output is specific obligations and disputed limits. It passes if a burden-bearer could read it and learn what is required of them, what they may demand, and what recourse exists — and if a dissenter can locate exactly which element they contest. A complete negative result is a claim that cannot be specified without inventing bearers or remedies; that result properly demotes it from decision-settling force to a consideration among others, with the demotion stated openly."
+    ],
+    "applicability_conditions": [
+      "Use it whenever rights, obligations, or net benefits are invoked to settle a decision, when a policy's winners are named but its burden-bearers are not, or when an exception is proposed. Do not use specification as a filibuster against claims whose structure is already clear, and do not demand legal precision from moral claims — the point is assessable force, not juridical form. Where specification reveals that the claim was purely expressive, return it to 6.10.1 rather than inflating it."
+    ],
+    "exclusion_conditions": [
+      "Specification cannot prove that a right exists or that a comparison rule is just; it makes force assessable and hands contested premises back to grounds (6.10.1) and authorization to 6.10.3. Never let a completed map claim legitimacy: a perfectly specified imposition may still be one nobody was authorized to impose."
+    ],
+    "dependencies": null,
+    "complementary_operations": [],
+    "alternative_operations": null,
+    "handoff_conditions": [
+      "Specification cannot prove that a right exists or that a comparison rule is just; it makes force assessable and hands contested premises back to grounds (6.10.1) and authorization to 6.10.3. Never let a completed map claim legitimacy: a perfectly specified imposition may still be one nobody was authorized to impose."
+    ],
+    "epistemic_limitations": [
+      "Specification cannot prove that a right exists or that a comparison rule is just; it makes force assessable and hands contested premises back to grounds (6.10.1) and authorization to 6.10.3. Never let a completed map claim legitimacy: a perfectly specified imposition may still be one nobody was authorized to impose."
+    ],
+    "completion_criteria": [
+      "Who holds this, who bears it, what happens on breach? Whose welfare counts, and how are burdens compared? Is this a threshold or a tradeable quantity, and who defended that choice? **You can stop when** obligations, exceptions, remedies, and disputed limits are explicit and distribution is traced. **Reopen the inquiry when** parties, remedies, or comparison rules change."
+    ],
+    "reopening_conditions": [
+      "**Reopen the inquiry when** parties, remedies, or comparison rules change."
+    ]
+  },
+  "scholarly_provenance": [
+    {
+      "source_id": "ethics",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Specify the force of the claim: Right, duty or consequence; Holder, bearer, affected parties and remedy; Specified normative force. Component-level rationale: Separates the grounds, force and authority of normative propositions; comparative analysis does not presuppose a moral theory. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    }
+  ],
+  "contract_review": {
+    "input_classification": "provisional information slots; missing evidence must remain explicit",
+    "criteria_form": "natural-language guidance; not machine predicates",
+    "execution_status": "not an executable operation"
+  }
+}

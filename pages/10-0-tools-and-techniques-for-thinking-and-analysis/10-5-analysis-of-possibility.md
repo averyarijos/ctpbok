@@ -8,6 +8,10 @@ folder: 10-0-tools-and-techniques-for-thinking-and-analysis
 
 ## 10.5 Analysis of possibility
 
+![Consider Counterfactual and alternative generation in relation to Parameters, substitutes and frontier constraints; outcome: Select tools for feasible possibilities.](images/v3-dev/method-10-5-analysis-of-possibility.png)
+
+*Analytical aid: Consider Counterfactual and alternative generation in relation to Parameters, substitutes and frontier constraints; outcome: Select tools for feasible possibilities.*
+
 5.X Integrated use. Input — a required function, an obstacle, and a baseline. Process — separate functions, vary conditions, combine alternatives, and test internal consistency. Output — distinct possibilities, with their prerequisites, excluded combinations, and unresolved feasibility questions.
 
 **Review.**  At least one alternative should differ in mechanism or authority if the question concerns structural change. Take viable candidates to 6.5.

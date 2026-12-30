@@ -8,12 +8,13 @@
 <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
+<a href="#content" class="skip-link">Skip to main content</a>
 {% include topnav.html %}
 <div class="container">
   <nav id="sidebar" aria-label="Table of contents">
     {% include sidebar.html %}
   </nav>
-  <main id="content">
+  <main id="content" tabindex="-1">
     {{ content }}
   </main>
 </div>

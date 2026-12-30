@@ -8,6 +8,12 @@ folder: 3-0-analysis-of-actuality
 
 ## 3.9 Agent, institutional, and interpretive thinking
 
+[Scholarly context and related literature](scholarly-reading-map.html#lineage-3-9).
+
+![Consider 3.9.1 Rules in use in relation to 3.9.2 Strategic interaction; outcome: Agent, institutional, and interpretive thinking — complementary focus areas.](images/v3-dev/method-3-9-agent-institutional-and-interpretive-thinking.png)
+
+*Analytical aid: Consider 3.9.1 Rules in use in relation to 3.9.2 Strategic interaction; outcome: Agent, institutional, and interpretive thinking — complementary focus areas.*
+
 **What can each participant actually choose to do?**
 
 [**Quick reference   /   Table 10.3.9**](10-3-analysis-of-actuality.html#table-10-3-9-agent-institutional-and-interpretive-thinking-3-9)     /     [**Agency**](a-glossary-index.html#a-glossary-index)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
@@ -35,6 +41,10 @@ This component becomes central when compliance varies, when reform changes the t
 Within Domain 3 it sits between historical explanation (3.8), which asks how an arrangement arrived and persists, and meaning and experience (3.10), which asks how a situation is inhabited and understood. It hands its actor-and-rule map to critical interrogation of power and objectives, to the design of alternatives, and to judgment about rival explanations, rather than settling those questions itself.
 
 ### 3.9.1 Rules in use
+
+![Consider Formal rule in relation to Actual interpretation and exception; outcome: Operative institutional rule.](images/v3-dev/method-3-9-1.png)
+
+*Analytical aid: Consider Formal rule in relation to Actual interpretation and exception; outcome: Operative institutional rule.*
 
 [**Quick reference  3.9.1**](10-3-analysis-of-actuality.html#table-10-3-9-agent-institutional-and-interpretive-thinking-3-9)      /      [**Review questions**](3-9-agent-institutional-and-interpretive-thinking.html#3-9-1-rules-in-use)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 
@@ -103,6 +113,10 @@ Who interpreted the rule, and whose reading would be final? Who can grant an exc
 **Completion check.**  The review is complete when difficult and routine cases are compared, exceptions are patterned or shown rare, decision rights are mapped as exercised, unknowns are recorded, and the operative rule fits two sentences and predicts a new case. Reopen the inquiry when leadership, workload, or text changes, or a predicted exception is refused.
 
 ### 3.9.2 Strategic interaction
+
+![One actor's choice; Changed incentives of other actors; Strategic response and collective outcome.](images/v3-dev/method-3-9-2.png)
+
+*Analytical aid: One actor's choice; Changed incentives of other actors; Strategic response and collective outcome.*
 
 [**Quick reference  3.9.2**](10-3-analysis-of-actuality.html#table-10-3-9-agent-institutional-and-interpretive-thinking-3-9)      /      [**Review questions**](3-9-agent-institutional-and-interpretive-thinking.html#3-9-2-strategic-interaction)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 

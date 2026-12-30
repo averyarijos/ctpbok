@@ -1,0 +1,128 @@
+{
+  "id": "6.3.2",
+  "name": "Set limits on compensation",
+  "domain_id": "6.0",
+  "component_id": "6.3",
+  "source": {
+    "edition": "2.0",
+    "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+    "path": "pages/6-0-evaluation-and-intellectual-judgment/6-3-normative-reasoning-and-objective-constitution.md",
+    "blob_sha": "dcba046b86209a2ec0244b6ad783e4a67c5660d9",
+    "line_start": 103,
+    "line_end": 168,
+    "route": "6-3-normative-reasoning-and-objective-constitution.html#6-3-2-set-limits-on-compensation"
+  },
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "status": "draft normalized natural-language contract; formal semantics and author review pending",
+  "source_fields": {
+    "in_practice": "Some losses may be acceptable in return for other gains, but others may violate a commitment that the decision makers treat as binding. For each such limit, state who established it, how it can be contested, and which alternatives it excludes.",
+    "definition": "Setting limits on compensation is the criteria-partitioning operation that classifies each criterion, in light of who gains and who bears loss, as tradeable, compensable or consent-required, or a binding limit that no gain elsewhere offsets. Its characteristic output is that partition, with each limit's source, contest route, excluded alternatives, and recorded dissent; unlike distinguishing ends from indicators (6.3.1), it governs what may legitimately be exchanged, and it precedes the pricing of trade-offs among the tradeable criteria in 6.6.",
+    "purpose": "Every scoring system and weighted criterion quietly asserts that losses in one column can be made good by gains in another. Sometimes that is reasonable; sometimes it converts a right, safety floor, or promise into a price.\n\nThis operation tests the assertion criterion by criterion: which losses are tradeable, which need bearers' consent, and which are binding limits excluding any alternative that crosses them. It follows 6.3.1 (limits attach to ends, not proxies) and precedes 6.6 and 6.2, legitimate only inside the space it leaves open. Its partly negative output — excluded alternatives — prevents aggregate benefit laundering a violation.",
+    "key_distinctions": "•\tA tradeable criterion is one where more of one good may offset less of another, at a rate someone must defend.\n\n•\tA compensable loss is acceptable only if its bearers actually receive compensation they judge adequate, not if winners could compensate them in principle.\n\n•\tA binding limit is a threshold no gain offsets, so crossing it disqualifies the alternative or demands a different kind of justification.\n\n•\tA consent requirement makes a loss permissible only with the bearers' informed agreement.\n\n•\tThe source of a limit may be law, a rights claim, a commitment, a professional standard, or a preference, and each source is differently contestable.",
+    "applicability_guidance": "Use it before any aggregation affecting identifiable groups. Triggers: benefits and burdens falling on different people, \"acceptable losses\" language, criteria mixing rights with cost. Quick use sorts criteria into three columns; contested use requires loss-bearers present or represented. Skip purely technical choices with no distributional incidence.",
+    "input_guidance": "You need (1) the criteria surviving 6.3.1, stated independently of their indicators; (2) benefits and burdens by group, including worst cases and not only averages; (3) candidate limits and their sources, such as duties, commitments, rights claims, and promises; and (4) the authority facts: who may set or waive a limit, and who was absent. Without distributional information, record incidence as unknown, because aggregates alone cannot support a compensation judgment.",
+    "procedure_guidance": "**1.**\tList criteria and, for each, name who gains and who loses under the leading alternatives. Refuse a list stated only in aggregates.\n\n**2.**\tAsk directly: would any gain elsewhere make this loss acceptable, and to whom?\n\n**3.**\tSort into tradeable, consent-required, binding; record disagreement rather than averaging it into a weight.\n\n**4.**\tFor each binding limit, state source, who established it, contest route, and excluded alternatives. A limit nobody chose and nobody may contest is a red flag.\n\n**5.**\tTest a difficult exception — overwhelming gains, emergency — and decide whether the limit holds, bends under stated conditions, or was a mislabeled preference.\n\n**6.**\tCheck symmetry: binding protection for the powerful, tradeable losses for others, needs justification.\n\n**7.**\tRecord dissent with grounds, so aggregation cannot present contested limits as consensus.",
+    "tools_and_techniques": "Threshold deliberation questions where compensation stops, using exceptions to test whether limits are real. Its distortion is hypothetical inflation — everything declared non-negotiable when nothing is at stake; counter with concrete alternatives and costs. Complements: a criteria-sorting matrix and distributional tables by group. Substitutes must force the per-criterion question and preserve dissent.",
+    "output_and_quality_guidance": "The output is a partitioned criteria set: tradeable terms defended, consent requirements stated, binding limits given with source and contest route, exclusions named, and dissent recorded. It passes if readers can tell which losses no score redeems, and who decided. Negative results are also possible: a supposed limit may prove to be mere preference, or no legitimate authority may exist to set it, which hands the question to 6.4 rather than to weighting.",
+    "worked_example": "A city redesigns bus service: faster trunk routes, fewer outlying stops. Cost and average travel time sort as tradeable. Coverage loss where many residents lack cars is compensable only with replacement service they judge usable, not system-wide speed. Step-free access is binding — sourced in accessibility policy, contestable through review, excluding the cheapest redesign.\n\nThe exception test, a construction detour, yields a stated condition: time-limited, equivalent accessible transport provided. Contrast workplace scheduling, where deliberation reveals minimum notice is a commitment, not a weighted preference, and the model is rebuilt around that floor.",
+    "failure_modes_and_corrections": "Weighting as evasion assigns a large weight to a right, which still prices it. Hypothetical compensation counts gains as offsetting losses for which nobody is actually compensated, and limit proliferation declares every criterion binding, which paralyzes choice and usually collapses at the first hard case.\n\nAuthority laundering presents an analyst's or executive's preference as an external constraint, or a genuine constraint as mere preference when it becomes inconvenient. Ritual deliberation sorts the criteria only after the preferred alternative is chosen, so the limits are drawn around it.",
+    "limits_and_handoffs": "This operation cannot manufacture legitimacy: it can expose who set a limit and how it may be contested, but whether that authority is justified belongs to 6.4 and 4.x. Objection: binding limits are rigid and block beneficial change. Reply: the procedure includes exception tests and contest routes; what it blocks is silent, unowned violation. Hand tradeable criteria to 6.6, excluded alternatives stay excluded in 6.2 comparisons, and never report an aggregate score for an alternative that crosses a binding limit as if the score answered the objection.",
+    "review_and_closure": "Which losses could no gain redeem, and who says so? Who bears each loss, and did they consent or receive actual compensation? How can each limit be contested, and what does it exclude?",
+    "completion_check": "The review is complete when criteria are partitioned with sources, exceptions tested, and dissent recorded. Reopen the inquiry when a new group bears the loss, a limit's source changes, or an exception is invoked in practice."
+  },
+  "procedure_steps": [
+    {
+      "number": 1,
+      "text": "List criteria and, for each, name who gains and who loses under the leading alternatives. Refuse a list stated only in aggregates."
+    },
+    {
+      "number": 2,
+      "text": "Ask directly: would any gain elsewhere make this loss acceptable, and to whom?"
+    },
+    {
+      "number": 3,
+      "text": "Sort into tradeable, consent-required, binding; record disagreement rather than averaging it into a weight."
+    },
+    {
+      "number": 4,
+      "text": "For each binding limit, state source, who established it, contest route, and excluded alternatives. A limit nobody chose and nobody may contest is a red flag."
+    },
+    {
+      "number": 5,
+      "text": "Test a difficult exception — overwhelming gains, emergency — and decide whether the limit holds, bends under stated conditions, or was a mislabeled preference."
+    },
+    {
+      "number": 6,
+      "text": "Check symmetry: binding protection for the powerful, tradeable losses for others, needs justification."
+    },
+    {
+      "number": 7,
+      "text": "Record dissent with grounds, so aggregation cannot present contested limits as consensus."
+    }
+  ],
+  "semantic_metadata": {
+    "question_types": [
+      "normative-criteria",
+      "comparative or discriminating inquiry"
+    ],
+    "applicable_objects": [
+      "Compensable losses",
+      "Binding constraints or noncompensable losses"
+    ],
+    "required_inputs": [
+      "criteria and consequences",
+      "affected parties and authority",
+      "binding constraints and compensable preferences"
+    ],
+    "optional_inputs": null,
+    "preconditions": [
+      "Use it before any aggregation affecting identifiable groups. Triggers: benefits and burdens falling on different people, \"acceptable losses\" language, criteria mixing rights with cost. Quick use sorts criteria into three columns; contested use requires loss-bearers present or represented. Skip purely technical choices with no distributional incidence."
+    ],
+    "expected_outputs": [
+      "Permitted trade-off boundary"
+    ],
+    "output_quality_criteria": [
+      "The output is a partitioned criteria set: tradeable terms defended, consent requirements stated, binding limits given with source and contest route, exclusions named, and dissent recorded. It passes if readers can tell which losses no score redeems, and who decided. Negative results are also possible: a supposed limit may prove to be mere preference, or no legitimate authority may exist to set it, which hands the question to 6.4 rather than to weighting."
+    ],
+    "applicability_conditions": [
+      "Use it before any aggregation affecting identifiable groups. Triggers: benefits and burdens falling on different people, \"acceptable losses\" language, criteria mixing rights with cost. Quick use sorts criteria into three columns; contested use requires loss-bearers present or represented. Skip purely technical choices with no distributional incidence."
+    ],
+    "exclusion_conditions": [
+      "This operation cannot manufacture legitimacy: it can expose who set a limit and how it may be contested, but whether that authority is justified belongs to 6.4 and 4.x. Objection: binding limits are rigid and block beneficial change. Reply: the procedure includes exception tests and contest routes; what it blocks is silent, unowned violation. Hand tradeable criteria to 6.6, excluded alternatives stay excluded in 6.2 comparisons, and never report an aggregate score for an alternative that crosses a binding limit as if the score answered the objection."
+    ],
+    "dependencies": null,
+    "complementary_operations": [],
+    "alternative_operations": null,
+    "handoff_conditions": [
+      "This operation cannot manufacture legitimacy: it can expose who set a limit and how it may be contested, but whether that authority is justified belongs to 6.4 and 4.x. Objection: binding limits are rigid and block beneficial change. Reply: the procedure includes exception tests and contest routes; what it blocks is silent, unowned violation. Hand tradeable criteria to 6.6, excluded alternatives stay excluded in 6.2 comparisons, and never report an aggregate score for an alternative that crosses a binding limit as if the score answered the objection.",
+      "1.5.2: Use standing and justification record when determining whether a constraint is binding."
+    ],
+    "epistemic_limitations": [
+      "This operation cannot manufacture legitimacy: it can expose who set a limit and how it may be contested, but whether that authority is justified belongs to 6.4 and 4.x. Objection: binding limits are rigid and block beneficial change. Reply: the procedure includes exception tests and contest routes; what it blocks is silent, unowned violation. Hand tradeable criteria to 6.6, excluded alternatives stay excluded in 6.2 comparisons, and never report an aggregate score for an alternative that crosses a binding limit as if the score answered the objection."
+    ],
+    "completion_criteria": [
+      "The review is complete when criteria are partitioned with sources, exceptions tested, and dissent recorded. Reopen the inquiry when a new group bears the loss, a limit's source changes, or an exception is invoked in practice."
+    ],
+    "reopening_conditions": null
+  },
+  "scholarly_provenance": [
+    {
+      "source_id": "ethics",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Set limits on compensation: Compensable losses; Binding constraints or noncompensable losses; Permitted trade-off boundary. Component-level rationale: Separates indicators from ends and binding limits from compensable losses; economic valuation alone cannot settle rights. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    },
+    {
+      "source_id": "policy",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Set limits on compensation: Compensable losses; Binding constraints or noncompensable losses; Permitted trade-off boundary. Component-level rationale: Separates indicators from ends and binding limits from compensable losses; economic valuation alone cannot settle rights. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    }
+  ],
+  "contract_review": {
+    "input_classification": "provisional information slots; missing evidence must remain explicit",
+    "criteria_form": "natural-language guidance; not machine predicates",
+    "execution_status": "not an executable operation"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "id": "3.5.2",
+  "name": "Feedback and emergence",
+  "domain_id": "3.0",
+  "component_id": "3.5",
+  "source": {
+    "edition": "2.0",
+    "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+    "path": "pages/3-0-analysis-of-actuality/3-5-relational-and-systemic-thinking.md",
+    "blob_sha": "d7cad3f31eeb8c9d39b4711f1de2842d150964d3",
+    "line_start": 103,
+    "line_end": 170,
+    "route": "3-5-relational-and-systemic-thinking.html#3-5-2-feedback-and-emergence"
+  },
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "status": "draft normalized natural-language contract; formal semantics and author review pending",
+  "source_fields": {
+    "in_practice": "Trace a consequence back to a condition that helped produce it. Delays prompt status inquiries, which consume processing time and lengthen delays. Look for a counteracting response, such as automatic updates, and check whether it arrives soon enough to matter.",
+    "definition": "Feedback and emergence is the dynamic tracing operation that follows a consequence through dependency relations back to a condition that helped produce it, classifying each loop as amplifying or counteracting, inserting the delays before effects and corrections become operative, and deriving the pattern of behavior over time that the loops predict. Its output is a candidate mechanism, not a demonstrated cause (3.6.2); an effect that merely propagates outward and stops is not feedback. Track upward, downward and lateral consequences through identifiable feedback, emergence or other mediation; do not presume reciprocity.",
+    "purpose": "This operation addresses outcomes that persist or worsen despite competent local effort, where each participant behaves understandably and nobody chose the aggregate result. Linear accounts predict removing the originating cause restores normalcy, yet the outcome regenerates because its consequences feed back into its conditions. Tracing the loop explains why backlogs survive their surges — and finds leverage: interrupting a loop is often cheaper than enlarging capacity.\n\nIt takes the relations mapped in 3.5.1 and asks how effects travel through them and return, which is where productive interdependence shows its dynamic character. Its outputs hand off to 3.6, which must establish that a traced loop operates, and to 3.7, which supplies stocks, flows, and delays.",
+    "key_distinctions": "**•**\tA feedback loop exists when a consequence alters a condition that helped produce it. A chain that propagates outward and stops is not feedback.\n\n**•**\tAn amplifying loop makes a change produce more of itself: delay prompts inquiries, inquiries consume capacity, reduced capacity lengthens delay.\n\n**•**\tA counteracting loop pushes back: delay triggers automatic updates, updates reduce inquiries. Success depends on strength and timing.\n\n**•**\t**A delay is the lag before an effect becomes visible or operative.** Delays make corrections overshoot, arrive too late, or address a condition that no longer obtains.\n\n**•**\tEmergence is collective behavior not inferable from isolated attributes, arising from the configuration, not intention.\n\n**•**\tPropagation is travel of an effect through dependency relations; it becomes feedback only when the effect returns to alter its source.",
+    "applicability_guidance": "Use it when an outcome recurs after its apparent cause is removed, when responses worsen the problem, when behavior oscillates, or before intervening where effects will propagate. Quick use traces one loop and checks timing; contested use must show the loop in observed sequences. Not a universal solvent: some persistence is just a remaining background condition (3.6.1), and \"the system\" without a traced loop explains nothing.",
+    "input_guidance": "(1) The outcome over time, not a snapshot of it. (2) The dependency relations through which effects could travel (3.5.1). (3) Timings: how long steps take, when effects become visible, and when responses take effect. (4) Participants' actual responses, which are usually the loop's moving parts. (5) Existing counteracting mechanisms and their effect. Without timing data, state a candidate mechanism awaiting temporal evidence; the diagram is not the finding.",
+    "procedure_guidance": "Trace the outcome over time, identify the feedback loop, and check the timing before attributing a change to an intervention.\n\n1.\tDescribe behavior over time — growing, oscillating, stuck, or relapsing — because the shape is evidence about loop type.\n\n2.\tTrace a consequence back to a condition that helped produce it, and ask whether the effect alters that condition.\n\n**3.**\t**Close the loop explicitly.** Each link should be a dependency relation with a direction and a mechanism; an unspecified link is a gap in the account.\n\n**4.**\t**Classify each loop.** Mark amplifying and counteracting loops separately, because observed behavior reflects their relative strength.\n\n5.\tInsert the delays, including perception lags, and ask whether counteracting responses arrive soon enough to matter.\n\n6.\tDerive the predicted pattern — growth, oscillation, or recovery after a lag — and compare it with what is observed.\n\n7.\tLocate leverage, tracing what else a change would propagate to before recommending it.",
+    "tools_and_techniques": "Section 10 recommends the feedback loop diagram: arrows marked for amplification or correction, delays annotated. Its distortion is plausibility — a closed diagram feels proven when only proposed — so pair it with the predicted-pattern check and a behavior-over-time sketch. Use stock-and-flow (3.7.2) when quantities accumulate. Substitution rule: verbal accounts preserving direction, classification, and delays are acceptable; diagrams without delays are not.",
+    "output_and_quality_guidance": "The output is a candidate mechanism: the loops, their classification, the delays, the predicted pattern, and the observation that would test it. It passes when links are specified relations rather than arrows labeled as influences, when delays are quantified or marked unknown, when the prediction could be disappointed, and when counteracting responses were sought. A negative result — a loop shown not to close — redirects inquiry to background conditions.",
+    "worked_example": "A benefits office falls behind on renewals. Applicants, hearing nothing, call for status; calls consume caseworker time; processing slows; delays lengthen; more call. Tracing calls back to silence closes an amplifying loop whose moving part is reasonable behavior by people relying on the office for an otherwise unavailable capability.\n\nAutomated confirmation is the counteracting response, but timing decides its value: arriving after applicants call, or with slipping dates, it reduces nothing. Leverage is immediate, credible status information while capacity recovers. Contrast: if applications permanently exceeded staffing, persistence would need no loop and messages would not shorten the queue — a different predicted pattern.",
+    "failure_modes_and_corrections": "Emergence as incantation invokes system behavior without a return path, so nothing has been traced. Diagram as proof mistakes a proposed loop for a demonstrated one. Ignoring delays leads to blaming participants when corrections seem to fail but arrived too late. Single-loop accounts miss the counteracting loop. Attributing intention, as in saying the system wants something, blocks mechanism search. Symptom-link intervention displaces the effect. Loop-hunting as ritual in one-off events finds feedback whether or not a consequence returned.",
+    "limits_and_handoffs": "A traced loop is a candidate mechanism, not a demonstrated cause (3.6.2), and whether the configuration should be preserved or exited requires 4.0 and 7.0. Diagrams oversimplify, so trace the decision-relevant loops and record the boundary (2.3). The handoff rule is that the loop remains a candidate until its predicted pattern is observed across at least one full cycle of the delays involved, not merely at a single favorable moment.",
+    "review_and_closure": "What consequence alters its own condition, through which relations? Which loops amplify or counteract, with what delays?",
+    "completion_check": "The review is complete when a loop is closed or shown not to close, delays annotated, prediction compared with observation, leverage carrying propagation effects. Reopen the inquiry when behavior departs from prediction. Where constitutive scope changes, record the boundary, mediation and warrant before extending the result."
+  },
+  "procedure_steps": [
+    {
+      "number": 1,
+      "text": "Describe behavior over time — growing, oscillating, stuck, or relapsing — because the shape is evidence about loop type."
+    },
+    {
+      "number": 2,
+      "text": "Trace a consequence back to a condition that helped produce it, and ask whether the effect alters that condition."
+    },
+    {
+      "number": 3,
+      "text": "**Close the loop explicitly.** Each link should be a dependency relation with a direction and a mechanism; an unspecified link is a gap in the account."
+    },
+    {
+      "number": 4,
+      "text": "**Classify each loop.** Mark amplifying and counteracting loops separately, because observed behavior reflects their relative strength."
+    },
+    {
+      "number": 5,
+      "text": "Insert the delays, including perception lags, and ask whether counteracting responses arrive soon enough to matter."
+    },
+    {
+      "number": 6,
+      "text": "Derive the predicted pattern — growth, oscillation, or recovery after a lag — and compare it with what is observed."
+    },
+    {
+      "number": 7,
+      "text": "Locate leverage, tracing what else a change would propagate to before recommending it."
+    }
+  ],
+  "semantic_metadata": {
+    "question_types": [
+      "relational-systemic",
+      "constructive or trace inquiry"
+    ],
+    "applicable_objects": [
+      "Initial condition and effect",
+      "Feedback to producing condition"
+    ],
+    "required_inputs": [
+      "initial consequence and condition",
+      "candidate feedback links",
+      "temporal evidence"
+    ],
+    "optional_inputs": null,
+    "preconditions": [
+      "Use it when an outcome recurs after its apparent cause is removed, when responses worsen the problem, when behavior oscillates, or before intervening where effects will propagate. Quick use traces one loop and checks timing; contested use must show the loop in observed sequences. Not a universal solvent: some persistence is just a remaining background condition (3.6.1), and \"the system\" without a traced loop explains nothing."
+    ],
+    "expected_outputs": [
+      "Emergent pattern and counteracting loop"
+    ],
+    "output_quality_criteria": [
+      "The output is a candidate mechanism: the loops, their classification, the delays, the predicted pattern, and the observation that would test it. It passes when links are specified relations rather than arrows labeled as influences, when delays are quantified or marked unknown, when the prediction could be disappointed, and when counteracting responses were sought. A negative result — a loop shown not to close — redirects inquiry to background conditions."
+    ],
+    "applicability_conditions": [
+      "Use it when an outcome recurs after its apparent cause is removed, when responses worsen the problem, when behavior oscillates, or before intervening where effects will propagate. Quick use traces one loop and checks timing; contested use must show the loop in observed sequences. Not a universal solvent: some persistence is just a remaining background condition (3.6.1), and \"the system\" without a traced loop explains nothing."
+    ],
+    "exclusion_conditions": [
+      "A traced loop is a candidate mechanism, not a demonstrated cause (3.6.2), and whether the configuration should be preserved or exited requires 4.0 and 7.0. Diagrams oversimplify, so trace the decision-relevant loops and record the boundary (2.3). The handoff rule is that the loop remains a candidate until its predicted pattern is observed across at least one full cycle of the delays involved, not merely at a single favorable moment."
+    ],
+    "dependencies": null,
+    "complementary_operations": [],
+    "alternative_operations": null,
+    "handoff_conditions": [
+      "A traced loop is a candidate mechanism, not a demonstrated cause (3.6.2), and whether the configuration should be preserved or exited requires 4.0 and 7.0. Diagrams oversimplify, so trace the decision-relevant loops and record the boundary (2.3). The handoff rule is that the loop remains a candidate until its predicted pattern is observed across at least one full cycle of the delays involved, not merely at a single favorable moment.",
+      "3.1.2: Where feedback changes arrangement or capability, revise the structural reconstruction."
+    ],
+    "epistemic_limitations": [
+      "A traced loop is a candidate mechanism, not a demonstrated cause (3.6.2), and whether the configuration should be preserved or exited requires 4.0 and 7.0. Diagrams oversimplify, so trace the decision-relevant loops and record the boundary (2.3). The handoff rule is that the loop remains a candidate until its predicted pattern is observed across at least one full cycle of the delays involved, not merely at a single favorable moment."
+    ],
+    "completion_criteria": [
+      "The review is complete when a loop is closed or shown not to close, delays annotated, prediction compared with observation, leverage carrying propagation effects. Reopen the inquiry when behavior departs from prediction. Where constitutive scope changes, record the boundary, mediation and warrant before extending the result."
+    ],
+    "reopening_conditions": null
+  },
+  "scholarly_provenance": [
+    {
+      "source_id": "feedback",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Feedback and emergence: Initial condition and effect; Feedback to producing condition; Emergent pattern and counteracting loop. Component-level rationale: Dependency and feedback relate organized parts and outcomes; explicit dependency semantics extend general systems vocabulary. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    },
+    {
+      "source_id": "systems",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Feedback and emergence: Initial condition and effect; Feedback to producing condition; Emergent pattern and counteracting loop. Component-level rationale: Dependency and feedback relate organized parts and outcomes; explicit dependency semantics extend general systems vocabulary. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    }
+  ],
+  "contract_review": {
+    "input_classification": "provisional information slots; missing evidence must remain explicit",
+    "criteria_form": "natural-language guidance; not machine predicates",
+    "execution_status": "not an executable operation"
+  }
+}

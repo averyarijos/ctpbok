@@ -1,0 +1,2147 @@
+[
+  {
+    "id": "1.1.1",
+    "name": "Object and description",
+    "component_id": "1.1",
+    "path": "operations/1.1.1.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/1-0-foundations/1-1-ontological-orientation.md",
+      "blob_sha": "b87525be89951b5abfded37ce5324b8a989f01a7",
+      "line_start": 37,
+      "line_end": 94,
+      "route": "1-1-ontological-orientation.html#1-1-1-object-and-description"
+    }
+  },
+  {
+    "id": "1.1.2",
+    "name": "Identity through change",
+    "component_id": "1.1",
+    "path": "operations/1.1.2.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/1-0-foundations/1-1-ontological-orientation.md",
+      "blob_sha": "b87525be89951b5abfded37ce5324b8a989f01a7",
+      "line_start": 95,
+      "line_end": 154,
+      "route": "1-1-ontological-orientation.html#1-1-2-identity-through-change"
+    }
+  },
+  {
+    "id": "1.2.1",
+    "name": "Degrees of warrant",
+    "component_id": "1.2",
+    "path": "operations/1.2.1.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/1-0-foundations/1-2-epistemic-fallibilism-and-realism.md",
+      "blob_sha": "184109411df3178197613334e4471ad2254b8315",
+      "line_start": 33,
+      "line_end": 92,
+      "route": "1-2-epistemic-fallibilism-and-realism.html#1-2-1-degrees-of-warrant"
+    }
+  },
+  {
+    "id": "1.2.2",
+    "name": "Revision conditions",
+    "component_id": "1.2",
+    "path": "operations/1.2.2.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/1-0-foundations/1-2-epistemic-fallibilism-and-realism.md",
+      "blob_sha": "184109411df3178197613334e4471ad2254b8315",
+      "line_start": 93,
+      "line_end": 150,
+      "route": "1-2-epistemic-fallibilism-and-realism.html#1-2-2-revision-conditions"
+    }
+  },
+  {
+    "id": "1.3.1",
+    "name": "Conditions of exercise",
+    "component_id": "1.3",
+    "path": "operations/1.3.1.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/1-0-foundations/1-3-material-grounding.md",
+      "blob_sha": "75ccd4d0313c519e1d32e90f3aa4de1312d2b9be",
+      "line_start": 41,
+      "line_end": 102,
+      "route": "1-3-material-grounding.html#1-3-1-conditions-of-exercise"
+    }
+  },
+  {
+    "id": "1.3.2",
+    "name": "Reproduction of capacity",
+    "component_id": "1.3",
+    "path": "operations/1.3.2.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/1-0-foundations/1-3-material-grounding.md",
+      "blob_sha": "75ccd4d0313c519e1d32e90f3aa4de1312d2b9be",
+      "line_start": 103,
+      "line_end": 164,
+      "route": "1-3-material-grounding.html#1-3-2-reproduction-of-capacity"
+    }
+  },
+  {
+    "id": "1.4.1",
+    "name": "Admission of perspectives",
+    "component_id": "1.4",
+    "path": "operations/1.4.1.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/1-0-foundations/1-4-pluralism-and-non-monism.md",
+      "blob_sha": "5c76ddd6d4371e5c90b9a8a3a3ec4db2cd414800",
+      "line_start": 41,
+      "line_end": 100,
+      "route": "1-4-pluralism-and-non-monism.html#1-4-1-admission-of-perspectives"
+    }
+  },
+  {
+    "id": "1.4.2",
+    "name": "Discrimination among claims",
+    "component_id": "1.4",
+    "path": "operations/1.4.2.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/1-0-foundations/1-4-pluralism-and-non-monism.md",
+      "blob_sha": "5c76ddd6d4371e5c90b9a8a3a3ec4db2cd414800",
+      "line_start": 101,
+      "line_end": 162,
+      "route": "1-4-pluralism-and-non-monism.html#1-4-2-discrimination-among-claims"
+    }
+  },
+  {
+    "id": "1.5.1",
+    "name": "The evaluative premise",
+    "component_id": "1.5",
+    "path": "operations/1.5.1.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/1-0-foundations/1-5-normative-transparency.md",
+      "blob_sha": "2865955accca887c41aed57539c17f6417cc2547",
+      "line_start": 33,
+      "line_end": 94,
+      "route": "1-5-normative-transparency.html#1-5-1-the-evaluative-premise"
+    }
+  },
+  {
+    "id": "1.5.2",
+    "name": "Standing and justification",
+    "component_id": "1.5",
+    "path": "operations/1.5.2.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/1-0-foundations/1-5-normative-transparency.md",
+      "blob_sha": "2865955accca887c41aed57539c17f6417cc2547",
+      "line_start": 95,
+      "line_end": 160,
+      "route": "1-5-normative-transparency.html#1-5-2-standing-and-justification"
+    }
+  },
+  {
+    "id": "1.6.1",
+    "name": "Purpose and capability",
+    "component_id": "1.6",
+    "path": "operations/1.6.1.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/1-0-foundations/1-6-technical-rationality-and-intellectual-autonomy.md",
+      "blob_sha": "f43f7d63e096797c8c3eb3522525dc2794d6779a",
+      "line_start": 33,
+      "line_end": 96,
+      "route": "1-6-technical-rationality-and-intellectual-autonomy.html#1-6-1-purpose-and-capability"
+    }
+  },
+  {
+    "id": "1.6.2",
+    "name": "Independence of judgment",
+    "component_id": "1.6",
+    "path": "operations/1.6.2.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/1-0-foundations/1-6-technical-rationality-and-intellectual-autonomy.md",
+      "blob_sha": "f43f7d63e096797c8c3eb3522525dc2794d6779a",
+      "line_start": 97,
+      "line_end": 160,
+      "route": "1-6-technical-rationality-and-intellectual-autonomy.html#1-6-2-independence-of-judgment"
+    }
+  },
+  {
+    "id": "1.7.1",
+    "name": "Recover the observation",
+    "component_id": "1.7",
+    "path": "operations/1.7.1.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/1-0-foundations/1-7-epistemic-warrant.md",
+      "blob_sha": "29bbda12ad6816f2cccdd476b0002f20bac251a7",
+      "line_start": 37,
+      "line_end": 98,
+      "route": "1-7-epistemic-warrant.html#1-7-1-recover-the-observation"
+    }
+  },
+  {
+    "id": "1.7.2",
+    "name": "Expose the interpretation",
+    "component_id": "1.7",
+    "path": "operations/1.7.2.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/1-0-foundations/1-7-epistemic-warrant.md",
+      "blob_sha": "29bbda12ad6816f2cccdd476b0002f20bac251a7",
+      "line_start": 99,
+      "line_end": 160,
+      "route": "1-7-epistemic-warrant.html#1-7-2-expose-the-interpretation"
+    }
+  },
+  {
+    "id": "1.7.3",
+    "name": "Justify the inference",
+    "component_id": "1.7",
+    "path": "operations/1.7.3.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/1-0-foundations/1-7-epistemic-warrant.md",
+      "blob_sha": "29bbda12ad6816f2cccdd476b0002f20bac251a7",
+      "line_start": 161,
+      "line_end": 222,
+      "route": "1-7-epistemic-warrant.html#1-7-3-justify-the-inference"
+    }
+  },
+  {
+    "id": "1.8.1",
+    "name": "Locate access",
+    "component_id": "1.8",
+    "path": "operations/1.8.1.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/1-0-foundations/1-8-the-knowing-subject.md",
+      "blob_sha": "fbf132497b404f7812a4c02db924bf01634b92bc",
+      "line_start": 33,
+      "line_end": 96,
+      "route": "1-8-the-knowing-subject.html#1-8-1-locate-access"
+    }
+  },
+  {
+    "id": "1.8.2",
+    "name": "Elicit tacit expertise",
+    "component_id": "1.8",
+    "path": "operations/1.8.2.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/1-0-foundations/1-8-the-knowing-subject.md",
+      "blob_sha": "fbf132497b404f7812a4c02db924bf01634b92bc",
+      "line_start": 97,
+      "line_end": 162,
+      "route": "1-8-the-knowing-subject.html#1-8-2-elicit-tacit-expertise"
+    }
+  },
+  {
+    "id": "1.8.3",
+    "name": "Practice metacognition",
+    "component_id": "1.8",
+    "path": "operations/1.8.3.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/1-0-foundations/1-8-the-knowing-subject.md",
+      "blob_sha": "fbf132497b404f7812a4c02db924bf01634b92bc",
+      "line_start": 163,
+      "line_end": 226,
+      "route": "1-8-the-knowing-subject.html#1-8-3-practice-metacognition"
+    }
+  },
+  {
+    "id": "2.1.1",
+    "name": "Recover the discrepancy",
+    "component_id": "2.1",
+    "path": "operations/2.1.1.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/2-0-constitution-of-inquiry/2-1-problematization.md",
+      "blob_sha": "38f34e1c1a0e74b51c9e0ce990193618a5155808",
+      "line_start": 41,
+      "line_end": 104,
+      "route": "2-1-problematization.html#2-1-1-recover-the-discrepancy"
+    }
+  },
+  {
+    "id": "2.1.2",
+    "name": "Competing formulations",
+    "component_id": "2.1",
+    "path": "operations/2.1.2.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/2-0-constitution-of-inquiry/2-1-problematization.md",
+      "blob_sha": "38f34e1c1a0e74b51c9e0ce990193618a5155808",
+      "line_start": 105,
+      "line_end": 166,
+      "route": "2-1-problematization.html#2-1-2-competing-formulations"
+    }
+  },
+  {
+    "id": "2.2.1",
+    "name": "Boundary cases",
+    "component_id": "2.2",
+    "path": "operations/2.2.1.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/2-0-constitution-of-inquiry/2-2-conceptual-analysis.md",
+      "blob_sha": "91411bbda1c34d809d0ce3c2b2f69a0f2a464e81",
+      "line_start": 39,
+      "line_end": 100,
+      "route": "2-2-conceptual-analysis.html#2-2-1-boundary-cases"
+    }
+  },
+  {
+    "id": "2.2.2",
+    "name": "Consequences of definition",
+    "component_id": "2.2",
+    "path": "operations/2.2.2.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/2-0-constitution-of-inquiry/2-2-conceptual-analysis.md",
+      "blob_sha": "91411bbda1c34d809d0ce3c2b2f69a0f2a464e81",
+      "line_start": 101,
+      "line_end": 162,
+      "route": "2-2-conceptual-analysis.html#2-2-2-consequences-of-definition"
+    }
+  },
+  {
+    "id": "2.3.1",
+    "name": "Locate exclusions",
+    "component_id": "2.3",
+    "path": "operations/2.3.1.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/2-0-constitution-of-inquiry/2-3-boundary-determination.md",
+      "blob_sha": "2bdc7b1fb0f0e0790fb1d5dd4b8ec699eacb72e2",
+      "line_start": 43,
+      "line_end": 96,
+      "route": "2-3-boundary-determination.html#2-3-1-locate-exclusions"
+    }
+  },
+  {
+    "id": "2.3.2",
+    "name": "Check sensitivity to scope",
+    "component_id": "2.3",
+    "path": "operations/2.3.2.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/2-0-constitution-of-inquiry/2-3-boundary-determination.md",
+      "blob_sha": "2bdc7b1fb0f0e0790fb1d5dd4b8ec699eacb72e2",
+      "line_start": 97,
+      "line_end": 154,
+      "route": "2-3-boundary-determination.html#2-3-2-check-sensitivity-to-scope"
+    }
+  },
+  {
+    "id": "2.4.1",
+    "name": "Choose the unit",
+    "component_id": "2.4",
+    "path": "operations/2.4.1.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/2-0-constitution-of-inquiry/2-4-abstraction-and-analytical-levels.md",
+      "blob_sha": "96ad06c80bc76379c46b134f7b85bb6f065045de",
+      "line_start": 39,
+      "line_end": 92,
+      "route": "2-4-abstraction-and-analytical-levels.html#2-4-1-choose-the-unit"
+    }
+  },
+  {
+    "id": "2.4.2",
+    "name": "Explain the transition between levels",
+    "component_id": "2.4",
+    "path": "operations/2.4.2.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/2-0-constitution-of-inquiry/2-4-abstraction-and-analytical-levels.md",
+      "blob_sha": "96ad06c80bc76379c46b134f7b85bb6f065045de",
+      "line_start": 93,
+      "line_end": 148,
+      "route": "2-4-abstraction-and-analytical-levels.html#2-4-2-explain-the-transition-between-levels"
+    }
+  },
+  {
+    "id": "2.5.1",
+    "name": "Access and blind spots",
+    "component_id": "2.5",
+    "path": "operations/2.5.1.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/2-0-constitution-of-inquiry/2-5-standpoint-and-interpretive-inquiry.md",
+      "blob_sha": "afafc012c34f18cbf7ece7272323fb5336c560aa",
+      "line_start": 39,
+      "line_end": 104,
+      "route": "2-5-standpoint-and-interpretive-inquiry.html#2-5-1-access-and-blind-spots"
+    }
+  },
+  {
+    "id": "2.5.2",
+    "name": "Interpretation as a cause",
+    "component_id": "2.5",
+    "path": "operations/2.5.2.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/2-0-constitution-of-inquiry/2-5-standpoint-and-interpretive-inquiry.md",
+      "blob_sha": "afafc012c34f18cbf7ece7272323fb5336c560aa",
+      "line_start": 105,
+      "line_end": 170,
+      "route": "2-5-standpoint-and-interpretive-inquiry.html#2-5-2-interpretation-as-a-cause"
+    }
+  },
+  {
+    "id": "2.6.1",
+    "name": "Separate the questions",
+    "component_id": "2.6",
+    "path": "operations/2.6.1.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/2-0-constitution-of-inquiry/2-6-question-classification-and-analytical-purpose.md",
+      "blob_sha": "3b39b4eaf17b40daf5b8e550ed0c4e2e14f42113",
+      "line_start": 37,
+      "line_end": 104,
+      "route": "2-6-question-classification-and-analytical-purpose.html#2-6-1-separate-the-questions"
+    }
+  },
+  {
+    "id": "2.6.2",
+    "name": "Specify an adequate answer",
+    "component_id": "2.6",
+    "path": "operations/2.6.2.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/2-0-constitution-of-inquiry/2-6-question-classification-and-analytical-purpose.md",
+      "blob_sha": "3b39b4eaf17b40daf5b8e550ed0c4e2e14f42113",
+      "line_start": 105,
+      "line_end": 172,
+      "route": "2-6-question-classification-and-analytical-purpose.html#2-6-2-specify-an-adequate-answer"
+    }
+  },
+  {
+    "id": "2.7.1",
+    "name": "Construct by contrast",
+    "component_id": "2.7",
+    "path": "operations/2.7.1.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/2-0-constitution-of-inquiry/2-7-construction-and-transfer-of-abstractions.md",
+      "blob_sha": "62c4b081d4c7c4d7310c811fde6d1fe2da93d1e1",
+      "line_start": 39,
+      "line_end": 104,
+      "route": "2-7-construction-and-transfer-of-abstractions.html#2-7-1-construct-by-contrast"
+    }
+  },
+  {
+    "id": "2.7.2",
+    "name": "Restore an exclusion",
+    "component_id": "2.7",
+    "path": "operations/2.7.2.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/2-0-constitution-of-inquiry/2-7-construction-and-transfer-of-abstractions.md",
+      "blob_sha": "62c4b081d4c7c4d7310c811fde6d1fe2da93d1e1",
+      "line_start": 105,
+      "line_end": 172,
+      "route": "2-7-construction-and-transfer-of-abstractions.html#2-7-2-restore-an-exclusion"
+    }
+  },
+  {
+    "id": "2.7.3",
+    "name": "Connect levels",
+    "component_id": "2.7",
+    "path": "operations/2.7.3.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/2-0-constitution-of-inquiry/2-7-construction-and-transfer-of-abstractions.md",
+      "blob_sha": "62c4b081d4c7c4d7310c811fde6d1fe2da93d1e1",
+      "line_start": 173,
+      "line_end": 238,
+      "route": "2-7-construction-and-transfer-of-abstractions.html#2-7-3-connect-levels"
+    }
+  },
+  {
+    "id": "2.8.1",
+    "name": "Choose the form",
+    "component_id": "2.8",
+    "path": "operations/2.8.1.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/2-0-constitution-of-inquiry/2-8-representation-and-modeling.md",
+      "blob_sha": "4f48daa4c4e3735b91afa62885126deb1d16fc4c",
+      "line_start": 41,
+      "line_end": 106,
+      "route": "2-8-representation-and-modeling.html#2-8-1-choose-the-form"
+    }
+  },
+  {
+    "id": "2.8.2",
+    "name": "Verify the construction",
+    "component_id": "2.8",
+    "path": "operations/2.8.2.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/2-0-constitution-of-inquiry/2-8-representation-and-modeling.md",
+      "blob_sha": "4f48daa4c4e3735b91afa62885126deb1d16fc4c",
+      "line_start": 107,
+      "line_end": 172,
+      "route": "2-8-representation-and-modeling.html#2-8-2-verify-the-construction"
+    }
+  },
+  {
+    "id": "2.8.3",
+    "name": "Validate and stress the inference",
+    "component_id": "2.8",
+    "path": "operations/2.8.3.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/2-0-constitution-of-inquiry/2-8-representation-and-modeling.md",
+      "blob_sha": "4f48daa4c4e3735b91afa62885126deb1d16fc4c",
+      "line_start": 173,
+      "line_end": 242,
+      "route": "2-8-representation-and-modeling.html#2-8-3-validate-and-stress-the-inference"
+    }
+  },
+  {
+    "id": "3.1.1",
+    "name": "Decompose by relation",
+    "component_id": "3.1",
+    "path": "operations/3.1.1.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/3-0-analysis-of-actuality/3-1-structural-thinking.md",
+      "blob_sha": "1807a05d4e977d603fb1bfd88b402c08eaecb7d4",
+      "line_start": 37,
+      "line_end": 98,
+      "route": "3-1-structural-thinking.html#3-1-1-decompose-by-relation"
+    }
+  },
+  {
+    "id": "3.1.2",
+    "name": "Reconstruct the whole",
+    "component_id": "3.1",
+    "path": "operations/3.1.2.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/3-0-analysis-of-actuality/3-1-structural-thinking.md",
+      "blob_sha": "1807a05d4e977d603fb1bfd88b402c08eaecb7d4",
+      "line_start": 99,
+      "line_end": 162,
+      "route": "3-1-structural-thinking.html#3-1-2-reconstruct-the-whole"
+    }
+  },
+  {
+    "id": "3.2.1",
+    "name": "Purpose, contribution and beneficiary",
+    "component_id": "3.2",
+    "path": "operations/3.2.1.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/3-0-analysis-of-actuality/3-2-functional-thinking.md",
+      "blob_sha": "e60779721299eb56db664ba7d52040d6f23a19c5",
+      "line_start": 33,
+      "line_end": 96,
+      "route": "3-2-functional-thinking.html#3-2-1-purpose-contribution-and-beneficiary"
+    }
+  },
+  {
+    "id": "3.2.2",
+    "name": "Test necessity by removal",
+    "component_id": "3.2",
+    "path": "operations/3.2.2.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/3-0-analysis-of-actuality/3-2-functional-thinking.md",
+      "blob_sha": "e60779721299eb56db664ba7d52040d6f23a19c5",
+      "line_start": 97,
+      "line_end": 160,
+      "route": "3-2-functional-thinking.html#3-2-2-test-necessity-by-removal"
+    }
+  },
+  {
+    "id": "3.3.1",
+    "name": "Trace an operation",
+    "component_id": "3.3",
+    "path": "operations/3.3.1.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/3-0-analysis-of-actuality/3-3-technical-and-mechanism-oriented-thinking.md",
+      "blob_sha": "bbffcfab0d3060a379e10d00a562829a9be31b9d",
+      "line_start": 37,
+      "line_end": 102,
+      "route": "3-3-technical-and-mechanism-oriented-thinking.html#3-3-1-trace-an-operation"
+    }
+  },
+  {
+    "id": "3.3.2",
+    "name": "Look for a missing link",
+    "component_id": "3.3",
+    "path": "operations/3.3.2.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/3-0-analysis-of-actuality/3-3-technical-and-mechanism-oriented-thinking.md",
+      "blob_sha": "bbffcfab0d3060a379e10d00a562829a9be31b9d",
+      "line_start": 103,
+      "line_end": 170,
+      "route": "3-3-technical-and-mechanism-oriented-thinking.html#3-3-2-look-for-a-missing-link"
+    }
+  },
+  {
+    "id": "3.4.1",
+    "name": "Distinguish stock from usable capacity",
+    "component_id": "3.4",
+    "path": "operations/3.4.1.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/3-0-analysis-of-actuality/3-4-material-thinking.md",
+      "blob_sha": "4034fe3db311163fb7f1d528324fd441f809cecf",
+      "line_start": 35,
+      "line_end": 98,
+      "route": "3-4-material-thinking.html#3-4-1-distinguish-stock-from-usable-capacity"
+    }
+  },
+  {
+    "id": "3.4.2",
+    "name": "Account for renewal",
+    "component_id": "3.4",
+    "path": "operations/3.4.2.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/3-0-analysis-of-actuality/3-4-material-thinking.md",
+      "blob_sha": "4034fe3db311163fb7f1d528324fd441f809cecf",
+      "line_start": 99,
+      "line_end": 162,
+      "route": "3-4-material-thinking.html#3-4-2-account-for-renewal"
+    }
+  },
+  {
+    "id": "3.5.1",
+    "name": "Dependency as an elementary relation",
+    "component_id": "3.5",
+    "path": "operations/3.5.1.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/3-0-analysis-of-actuality/3-5-relational-and-systemic-thinking.md",
+      "blob_sha": "d7cad3f31eeb8c9d39b4711f1de2842d150964d3",
+      "line_start": 35,
+      "line_end": 102,
+      "route": "3-5-relational-and-systemic-thinking.html#3-5-1-dependency-as-an-elementary-relation"
+    }
+  },
+  {
+    "id": "3.5.2",
+    "name": "Feedback and emergence",
+    "component_id": "3.5",
+    "path": "operations/3.5.2.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/3-0-analysis-of-actuality/3-5-relational-and-systemic-thinking.md",
+      "blob_sha": "d7cad3f31eeb8c9d39b4711f1de2842d150964d3",
+      "line_start": 103,
+      "line_end": 170,
+      "route": "3-5-relational-and-systemic-thinking.html#3-5-2-feedback-and-emergence"
+    }
+  },
+  {
+    "id": "3.6.1",
+    "name": "Causal roles",
+    "component_id": "3.6",
+    "path": "operations/3.6.1.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/3-0-analysis-of-actuality/3-6-causal-thinking.md",
+      "blob_sha": "6093ca8636c70be60a26485fdc0ffa9d29b6b909",
+      "line_start": 33,
+      "line_end": 102,
+      "route": "3-6-causal-thinking.html#3-6-1-causal-roles"
+    }
+  },
+  {
+    "id": "3.6.2",
+    "name": "Rival explanations",
+    "component_id": "3.6",
+    "path": "operations/3.6.2.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/3-0-analysis-of-actuality/3-6-causal-thinking.md",
+      "blob_sha": "6093ca8636c70be60a26485fdc0ffa9d29b6b909",
+      "line_start": 103,
+      "line_end": 170,
+      "route": "3-6-causal-thinking.html#3-6-2-rival-explanations"
+    }
+  },
+  {
+    "id": "3.7.1",
+    "name": "Order and delay",
+    "component_id": "3.7",
+    "path": "operations/3.7.1.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/3-0-analysis-of-actuality/3-7-processual-and-temporal-thinking.md",
+      "blob_sha": "b93a36918e866483eb123a20256387a6ae007503",
+      "line_start": 37,
+      "line_end": 100,
+      "route": "3-7-processual-and-temporal-thinking.html#3-7-1-order-and-delay"
+    }
+  },
+  {
+    "id": "3.7.2",
+    "name": "Recurrence and accumulation",
+    "component_id": "3.7",
+    "path": "operations/3.7.2.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/3-0-analysis-of-actuality/3-7-processual-and-temporal-thinking.md",
+      "blob_sha": "b93a36918e866483eb123a20256387a6ae007503",
+      "line_start": 101,
+      "line_end": 164,
+      "route": "3-7-processual-and-temporal-thinking.html#3-7-2-recurrence-and-accumulation"
+    }
+  },
+  {
+    "id": "3.8.1",
+    "name": "Recover the branch point",
+    "component_id": "3.8",
+    "path": "operations/3.8.1.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/3-0-analysis-of-actuality/3-8-historical-and-contextual-thinking.md",
+      "blob_sha": "e2f8ee54555d7b4c79d2e4a0bbfbc296671741bf",
+      "line_start": 33,
+      "line_end": 96,
+      "route": "3-8-historical-and-contextual-thinking.html#3-8-1-recover-the-branch-point"
+    }
+  },
+  {
+    "id": "3.8.2",
+    "name": "Explain persistence",
+    "component_id": "3.8",
+    "path": "operations/3.8.2.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/3-0-analysis-of-actuality/3-8-historical-and-contextual-thinking.md",
+      "blob_sha": "e2f8ee54555d7b4c79d2e4a0bbfbc296671741bf",
+      "line_start": 97,
+      "line_end": 162,
+      "route": "3-8-historical-and-contextual-thinking.html#3-8-2-explain-persistence"
+    }
+  },
+  {
+    "id": "3.9.1",
+    "name": "Rules in use",
+    "component_id": "3.9",
+    "path": "operations/3.9.1.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/3-0-analysis-of-actuality/3-9-agent-institutional-and-interpretive-thinking.md",
+      "blob_sha": "36a66ee8d47af96cc50776158c125f6539134f56",
+      "line_start": 37,
+      "line_end": 104,
+      "route": "3-9-agent-institutional-and-interpretive-thinking.html#3-9-1-rules-in-use"
+    }
+  },
+  {
+    "id": "3.9.2",
+    "name": "Strategic interaction",
+    "component_id": "3.9",
+    "path": "operations/3.9.2.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/3-0-analysis-of-actuality/3-9-agent-institutional-and-interpretive-thinking.md",
+      "blob_sha": "36a66ee8d47af96cc50776158c125f6539134f56",
+      "line_start": 105,
+      "line_end": 172,
+      "route": "3-9-agent-institutional-and-interpretive-thinking.html#3-9-2-strategic-interaction"
+    }
+  },
+  {
+    "id": "3.10.1",
+    "name": "Describe before explaining",
+    "component_id": "3.10",
+    "path": "operations/3.10.1.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/3-0-analysis-of-actuality/3-10-meaning-experience-and-aesthetic-judgment.md",
+      "blob_sha": "c19271352c73e64186bdc4a931c67f2ad270e225",
+      "line_start": 41,
+      "line_end": 108,
+      "route": "3-10-meaning-experience-and-aesthetic-judgment.html#3-10-1-describe-before-explaining"
+    }
+  },
+  {
+    "id": "3.10.2",
+    "name": "Move between part and whole",
+    "component_id": "3.10",
+    "path": "operations/3.10.2.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/3-0-analysis-of-actuality/3-10-meaning-experience-and-aesthetic-judgment.md",
+      "blob_sha": "c19271352c73e64186bdc4a931c67f2ad270e225",
+      "line_start": 109,
+      "line_end": 176,
+      "route": "3-10-meaning-experience-and-aesthetic-judgment.html#3-10-2-move-between-part-and-whole"
+    }
+  },
+  {
+    "id": "3.10.3",
+    "name": "Attend to form",
+    "component_id": "3.10",
+    "path": "operations/3.10.3.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/3-0-analysis-of-actuality/3-10-meaning-experience-and-aesthetic-judgment.md",
+      "blob_sha": "c19271352c73e64186bdc4a931c67f2ad270e225",
+      "line_start": 177,
+      "line_end": 246,
+      "route": "3-10-meaning-experience-and-aesthetic-judgment.html#3-10-3-attend-to-form"
+    }
+  },
+  {
+    "id": "4.1.1",
+    "name": "Recover the hidden premise",
+    "component_id": "4.1",
+    "path": "operations/4.1.1.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/4-0-critical-interrogation/4-1-assumption-analysis.md",
+      "blob_sha": "d49b2f2c4b4465fa6388d637e4f4fdc70ffa5ea9",
+      "line_start": 39,
+      "line_end": 100,
+      "route": "4-1-assumption-analysis.html#4-1-1-recover-the-hidden-premise"
+    }
+  },
+  {
+    "id": "4.1.2",
+    "name": "Vary the premise",
+    "component_id": "4.1",
+    "path": "operations/4.1.2.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/4-0-critical-interrogation/4-1-assumption-analysis.md",
+      "blob_sha": "d49b2f2c4b4465fa6388d637e4f4fdc70ffa5ea9",
+      "line_start": 101,
+      "line_end": 160,
+      "route": "4-1-assumption-analysis.html#4-1-2-vary-the-premise"
+    }
+  },
+  {
+    "id": "4.2.1",
+    "name": "Identify the defining relation",
+    "component_id": "4.2",
+    "path": "operations/4.2.1.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/4-0-critical-interrogation/4-2-constitutive-and-parametric-critique.md",
+      "blob_sha": "3f4bb2c8e69ead134a8c5f2cf6cb8aec71ab6c9c",
+      "line_start": 37,
+      "line_end": 100,
+      "route": "4-2-constitutive-and-parametric-critique.html#4-2-1-identify-the-defining-relation"
+    }
+  },
+  {
+    "id": "4.2.2",
+    "name": "Test for thresholds",
+    "component_id": "4.2",
+    "path": "operations/4.2.2.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/4-0-critical-interrogation/4-2-constitutive-and-parametric-critique.md",
+      "blob_sha": "3f4bb2c8e69ead134a8c5f2cf6cb8aec71ab6c9c",
+      "line_start": 101,
+      "line_end": 164,
+      "route": "4-2-constitutive-and-parametric-critique.html#4-2-2-test-for-thresholds"
+    }
+  },
+  {
+    "id": "4.3.1",
+    "name": "Diagnose the tension",
+    "component_id": "4.3",
+    "path": "operations/4.3.1.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/4-0-critical-interrogation/4-3-contradiction-constraint-and-failure-analysis.md",
+      "blob_sha": "5aea2a50d4689eae7cc025077eaa4376e0c3e221",
+      "line_start": 31,
+      "line_end": 90,
+      "route": "4-3-contradiction-constraint-and-failure-analysis.html#4-3-1-diagnose-the-tension"
+    }
+  },
+  {
+    "id": "4.3.2",
+    "name": "Identify a self-undermining tendency",
+    "component_id": "4.3",
+    "path": "operations/4.3.2.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/4-0-critical-interrogation/4-3-contradiction-constraint-and-failure-analysis.md",
+      "blob_sha": "5aea2a50d4689eae7cc025077eaa4376e0c3e221",
+      "line_start": 91,
+      "line_end": 146,
+      "route": "4-3-contradiction-constraint-and-failure-analysis.html#4-3-2-identify-a-self-undermining-tendency"
+    }
+  },
+  {
+    "id": "4.4.1",
+    "name": "Locate leverage",
+    "component_id": "4.4",
+    "path": "operations/4.4.1.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/4-0-critical-interrogation/4-4-power-and-dependency-critique.md",
+      "blob_sha": "dee03e201ceae702556fd89a2e9d2a98f1fbd518",
+      "line_start": 37,
+      "line_end": 92,
+      "route": "4-4-power-and-dependency-critique.html#4-4-1-locate-leverage"
+    }
+  },
+  {
+    "id": "4.4.2",
+    "name": "Trace the exercise of power",
+    "component_id": "4.4",
+    "path": "operations/4.4.2.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/4-0-critical-interrogation/4-4-power-and-dependency-critique.md",
+      "blob_sha": "dee03e201ceae702556fd89a2e9d2a98f1fbd518",
+      "line_start": 93,
+      "line_end": 152,
+      "route": "4-4-power-and-dependency-critique.html#4-4-2-trace-the-exercise-of-power"
+    }
+  },
+  {
+    "id": "4.5.1",
+    "name": "Reconstruct the standpoint",
+    "component_id": "4.5",
+    "path": "operations/4.5.1.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/4-0-critical-interrogation/4-5-ideological-and-normative-critique.md",
+      "blob_sha": "8b402634b07f09cfd9f38f5b0094ce4d0081d751",
+      "line_start": 33,
+      "line_end": 90,
+      "route": "4-5-ideological-and-normative-critique.html#4-5-1-reconstruct-the-standpoint"
+    }
+  },
+  {
+    "id": "4.5.2",
+    "name": "Technical underdetermination",
+    "component_id": "4.5",
+    "path": "operations/4.5.2.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/4-0-critical-interrogation/4-5-ideological-and-normative-critique.md",
+      "blob_sha": "8b402634b07f09cfd9f38f5b0094ce4d0081d751",
+      "line_start": 91,
+      "line_end": 152,
+      "route": "4-5-ideological-and-normative-critique.html#4-5-2-technical-underdetermination"
+    }
+  },
+  {
+    "id": "4.6.1",
+    "name": "Seek the hardest case",
+    "component_id": "4.6",
+    "path": "operations/4.6.1.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/4-0-critical-interrogation/4-6-epistemological-critique-and-adversarial-testing.md",
+      "blob_sha": "59ffd7c7511c2a777727e11f4900e243fa1d7345",
+      "line_start": 33,
+      "line_end": 92,
+      "route": "4-6-epistemological-critique-and-adversarial-testing.html#4-6-1-seek-the-hardest-case"
+    }
+  },
+  {
+    "id": "4.6.2",
+    "name": "Apply symmetry",
+    "component_id": "4.6",
+    "path": "operations/4.6.2.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/4-0-critical-interrogation/4-6-epistemological-critique-and-adversarial-testing.md",
+      "blob_sha": "59ffd7c7511c2a777727e11f4900e243fa1d7345",
+      "line_start": 93,
+      "line_end": 154,
+      "route": "4-6-epistemological-critique-and-adversarial-testing.html#4-6-2-apply-symmetry"
+    }
+  },
+  {
+    "id": "4.7.1",
+    "name": "Trace the history of the end",
+    "component_id": "4.7",
+    "path": "operations/4.7.1.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/4-0-critical-interrogation/4-7-formation-and-revision-of-objectives.md",
+      "blob_sha": "921970f0646efde5edc4d68956f6080da7d1fe5e",
+      "line_start": 37,
+      "line_end": 106,
+      "route": "4-7-formation-and-revision-of-objectives.html#4-7-1-trace-the-history-of-the-end"
+    }
+  },
+  {
+    "id": "4.7.2",
+    "name": "Vary the choice conditions",
+    "component_id": "4.7",
+    "path": "operations/4.7.2.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/4-0-critical-interrogation/4-7-formation-and-revision-of-objectives.md",
+      "blob_sha": "921970f0646efde5edc4d68956f6080da7d1fe5e",
+      "line_start": 107,
+      "line_end": 174,
+      "route": "4-7-formation-and-revision-of-objectives.html#4-7-2-vary-the-choice-conditions"
+    }
+  },
+  {
+    "id": "4.7.3",
+    "name": "Return the objective to those affected",
+    "component_id": "4.7",
+    "path": "operations/4.7.3.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/4-0-critical-interrogation/4-7-formation-and-revision-of-objectives.md",
+      "blob_sha": "921970f0646efde5edc4d68956f6080da7d1fe5e",
+      "line_start": 175,
+      "line_end": 240,
+      "route": "4-7-formation-and-revision-of-objectives.html#4-7-3-return-the-objective-to-those-affected"
+    }
+  },
+  {
+    "id": "5.1.1",
+    "name": "Generate alternatives by separation",
+    "component_id": "5.1",
+    "path": "operations/5.1.1.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/5-0-analysis-of-possibility/5-1-possibilistic-thinking.md",
+      "blob_sha": "3c2f917d67d6f975d2411c3d15cbb568a78d0aec",
+      "line_start": 41,
+      "line_end": 104,
+      "route": "5-1-possibilistic-thinking.html#5-1-1-generate-alternatives-by-separation"
+    }
+  },
+  {
+    "id": "5.1.2",
+    "name": "Change the conditions of choice",
+    "component_id": "5.1",
+    "path": "operations/5.1.2.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/5-0-analysis-of-possibility/5-1-possibilistic-thinking.md",
+      "blob_sha": "3c2f917d67d6f975d2411c3d15cbb568a78d0aec",
+      "line_start": 105,
+      "line_end": 168,
+      "route": "5-1-possibilistic-thinking.html#5-1-2-change-the-conditions-of-choice"
+    }
+  },
+  {
+    "id": "5.2.1",
+    "name": "Construct a credible alternative history",
+    "component_id": "5.2",
+    "path": "operations/5.2.1.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/5-0-analysis-of-possibility/5-2-counterfactual-thinking.md",
+      "blob_sha": "ea5dcbcbdcafec41abc17d982a56a68e215c26ba",
+      "line_start": 41,
+      "line_end": 108,
+      "route": "5-2-counterfactual-thinking.html#5-2-1-construct-a-credible-alternative-history"
+    }
+  },
+  {
+    "id": "5.2.2",
+    "name": "Check the comparison",
+    "component_id": "5.2",
+    "path": "operations/5.2.2.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/5-0-analysis-of-possibility/5-2-counterfactual-thinking.md",
+      "blob_sha": "ea5dcbcbdcafec41abc17d982a56a68e215c26ba",
+      "line_start": 109,
+      "line_end": 176,
+      "route": "5-2-counterfactual-thinking.html#5-2-2-check-the-comparison"
+    }
+  },
+  {
+    "id": "5.3.1",
+    "name": "Vary a dimension",
+    "component_id": "5.3",
+    "path": "operations/5.3.1.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/5-0-analysis-of-possibility/5-3-parametric-and-configurational-thinking.md",
+      "blob_sha": "3fe084027ef01cf20a8174d7bccd3975f7e92c4f",
+      "line_start": 35,
+      "line_end": 100,
+      "route": "5-3-parametric-and-configurational-thinking.html#5-3-1-vary-a-dimension"
+    }
+  },
+  {
+    "id": "5.3.2",
+    "name": "Test combinations",
+    "component_id": "5.3",
+    "path": "operations/5.3.2.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/5-0-analysis-of-possibility/5-3-parametric-and-configurational-thinking.md",
+      "blob_sha": "3fe084027ef01cf20a8174d7bccd3975f7e92c4f",
+      "line_start": 101,
+      "line_end": 168,
+      "route": "5-3-parametric-and-configurational-thinking.html#5-3-2-test-combinations"
+    }
+  },
+  {
+    "id": "5.4.1",
+    "name": "Specify the performance requirement",
+    "component_id": "5.4",
+    "path": "operations/5.4.1.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/5-0-analysis-of-possibility/5-4-functional-equivalence-and-substitution.md",
+      "blob_sha": "7345585cd9d1754b7da2c323d0f2be9bd0b4c788",
+      "line_start": 33,
+      "line_end": 82,
+      "route": "5-4-functional-equivalence-and-substitution.html#5-4-1-specify-the-performance-requirement"
+    }
+  },
+  {
+    "id": "5.4.2",
+    "name": "Identify residual differences",
+    "component_id": "5.4",
+    "path": "operations/5.4.2.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/5-0-analysis-of-possibility/5-4-functional-equivalence-and-substitution.md",
+      "blob_sha": "7345585cd9d1754b7da2c323d0f2be9bd0b4c788",
+      "line_start": 83,
+      "line_end": 142,
+      "route": "5-4-functional-equivalence-and-substitution.html#5-4-2-identify-residual-differences"
+    }
+  },
+  {
+    "id": "5.5.1",
+    "name": "Design the handoff",
+    "component_id": "5.5",
+    "path": "operations/5.5.1.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/5-0-analysis-of-possibility/5-5-architectural-and-design-thinking.md",
+      "blob_sha": "351e22bf223b574ba8efe94f4c3b0db5af26b354",
+      "line_start": 33,
+      "line_end": 96,
+      "route": "5-5-architectural-and-design-thinking.html#5-5-1-design-the-handoff"
+    }
+  },
+  {
+    "id": "5.5.2",
+    "name": "Walk through an exception",
+    "component_id": "5.5",
+    "path": "operations/5.5.2.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/5-0-analysis-of-possibility/5-5-architectural-and-design-thinking.md",
+      "blob_sha": "351e22bf223b574ba8efe94f4c3b0db5af26b354",
+      "line_start": 97,
+      "line_end": 156,
+      "route": "5-5-architectural-and-design-thinking.html#5-5-2-walk-through-an-exception"
+    }
+  },
+  {
+    "id": "5.6.1",
+    "name": "Classify the obstacle",
+    "component_id": "5.6",
+    "path": "operations/5.6.1.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/5-0-analysis-of-possibility/5-6-modal-differentiation-and-possibility-frontier.md",
+      "blob_sha": "4a016f7dc3fff419e7d5afca5b4f5e7efbca8344",
+      "line_start": 37,
+      "line_end": 98,
+      "route": "5-6-modal-differentiation-and-possibility-frontier.html#5-6-1-classify-the-obstacle"
+    }
+  },
+  {
+    "id": "5.6.2",
+    "name": "Interrogate the frontier",
+    "component_id": "5.6",
+    "path": "operations/5.6.2.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/5-0-analysis-of-possibility/5-6-modal-differentiation-and-possibility-frontier.md",
+      "blob_sha": "4a016f7dc3fff419e7d5afca5b4f5e7efbca8344",
+      "line_start": 99,
+      "line_end": 160,
+      "route": "5-6-modal-differentiation-and-possibility-frontier.html#5-6-2-interrogate-the-frontier"
+    }
+  },
+  {
+    "id": "5.7.1",
+    "name": "Work from surprise",
+    "component_id": "5.7",
+    "path": "operations/5.7.1.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/5-0-analysis-of-possibility/5-7-discovery-and-intellectual-creativity.md",
+      "blob_sha": "06fcf797bc256ef8ac21336105014deff8d835b4",
+      "line_start": 37,
+      "line_end": 100,
+      "route": "5-7-discovery-and-intellectual-creativity.html#5-7-1-work-from-surprise"
+    }
+  },
+  {
+    "id": "5.7.2",
+    "name": "Transfer by analogy",
+    "component_id": "5.7",
+    "path": "operations/5.7.2.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/5-0-analysis-of-possibility/5-7-discovery-and-intellectual-creativity.md",
+      "blob_sha": "06fcf797bc256ef8ac21336105014deff8d835b4",
+      "line_start": 101,
+      "line_end": 166,
+      "route": "5-7-discovery-and-intellectual-creativity.html#5-7-2-transfer-by-analogy"
+    }
+  },
+  {
+    "id": "5.7.3",
+    "name": "Create a dimension of choice",
+    "component_id": "5.7",
+    "path": "operations/5.7.3.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/5-0-analysis-of-possibility/5-7-discovery-and-intellectual-creativity.md",
+      "blob_sha": "06fcf797bc256ef8ac21336105014deff8d835b4",
+      "line_start": 167,
+      "line_end": 232,
+      "route": "5-7-discovery-and-intellectual-creativity.html#5-7-3-create-a-dimension-of-choice"
+    }
+  },
+  {
+    "id": "6.1.1",
+    "name": "Trace the evidence",
+    "component_id": "6.1",
+    "path": "operations/6.1.1.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/6-0-evaluation-and-intellectual-judgment/6-1-evidential-and-epistemic-judgment.md",
+      "blob_sha": "19c78a371ba9b580b0e8d08b4fe03cb366780af1",
+      "line_start": 33,
+      "line_end": 96,
+      "route": "6-1-evidential-and-epistemic-judgment.html#6-1-1-trace-the-evidence"
+    }
+  },
+  {
+    "id": "6.1.2",
+    "name": "Judge independence",
+    "component_id": "6.1",
+    "path": "operations/6.1.2.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/6-0-evaluation-and-intellectual-judgment/6-1-evidential-and-epistemic-judgment.md",
+      "blob_sha": "19c78a371ba9b580b0e8d08b4fe03cb366780af1",
+      "line_start": 97,
+      "line_end": 160,
+      "route": "6-1-evidential-and-epistemic-judgment.html#6-1-2-judge-independence"
+    }
+  },
+  {
+    "id": "6.2.1",
+    "name": "Establish a fair baseline",
+    "component_id": "6.2",
+    "path": "operations/6.2.1.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/6-0-evaluation-and-intellectual-judgment/6-2-comparative-and-contextual-judgment.md",
+      "blob_sha": "702a45035460a50cba3499685e4bb6b8381dc607",
+      "line_start": 35,
+      "line_end": 98,
+      "route": "6-2-comparative-and-contextual-judgment.html#6-2-1-establish-a-fair-baseline"
+    }
+  },
+  {
+    "id": "6.2.2",
+    "name": "Assess transferability",
+    "component_id": "6.2",
+    "path": "operations/6.2.2.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/6-0-evaluation-and-intellectual-judgment/6-2-comparative-and-contextual-judgment.md",
+      "blob_sha": "702a45035460a50cba3499685e4bb6b8381dc607",
+      "line_start": 99,
+      "line_end": 164,
+      "route": "6-2-comparative-and-contextual-judgment.html#6-2-2-assess-transferability"
+    }
+  },
+  {
+    "id": "6.3.1",
+    "name": "Distinguish ends from indicators",
+    "component_id": "6.3",
+    "path": "operations/6.3.1.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/6-0-evaluation-and-intellectual-judgment/6-3-normative-reasoning-and-objective-constitution.md",
+      "blob_sha": "dcba046b86209a2ec0244b6ad783e4a67c5660d9",
+      "line_start": 39,
+      "line_end": 102,
+      "route": "6-3-normative-reasoning-and-objective-constitution.html#6-3-1-distinguish-ends-from-indicators"
+    }
+  },
+  {
+    "id": "6.3.2",
+    "name": "Set limits on compensation",
+    "component_id": "6.3",
+    "path": "operations/6.3.2.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/6-0-evaluation-and-intellectual-judgment/6-3-normative-reasoning-and-objective-constitution.md",
+      "blob_sha": "dcba046b86209a2ec0244b6ad783e4a67c5660d9",
+      "line_start": 103,
+      "line_end": 168,
+      "route": "6-3-normative-reasoning-and-objective-constitution.html#6-3-2-set-limits-on-compensation"
+    }
+  },
+  {
+    "id": "6.4.1",
+    "name": "Map objectives by actor",
+    "component_id": "6.4",
+    "path": "operations/6.4.1.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/6-0-evaluation-and-intellectual-judgment/6-4-objective-plurality-and-multi-agent-judgment.md",
+      "blob_sha": "1438d0046b9a57b4d7a6eecafefcd0450b580ec1",
+      "line_start": 37,
+      "line_end": 100,
+      "route": "6-4-objective-plurality-and-multi-agent-judgment.html#6-4-1-map-objectives-by-actor"
+    }
+  },
+  {
+    "id": "6.4.2",
+    "name": "Examine collective choice",
+    "component_id": "6.4",
+    "path": "operations/6.4.2.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/6-0-evaluation-and-intellectual-judgment/6-4-objective-plurality-and-multi-agent-judgment.md",
+      "blob_sha": "1438d0046b9a57b4d7a6eecafefcd0450b580ec1",
+      "line_start": 101,
+      "line_end": 166,
+      "route": "6-4-objective-plurality-and-multi-agent-judgment.html#6-4-2-examine-collective-choice"
+    }
+  },
+  {
+    "id": "6.5.1",
+    "name": "Distinguish launch from continuity",
+    "component_id": "6.5",
+    "path": "operations/6.5.1.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/6-0-evaluation-and-intellectual-judgment/6-5-feasibility-viability-and-robustness-reasoning.md",
+      "blob_sha": "ba7efbc95de67b3d412f4d2473928d5808c1e7f0",
+      "line_start": 29,
+      "line_end": 94,
+      "route": "6-5-feasibility-viability-and-robustness-reasoning.html#6-5-1-distinguish-launch-from-continuity"
+    }
+  },
+  {
+    "id": "6.5.2",
+    "name": "Stress the arrangement",
+    "component_id": "6.5",
+    "path": "operations/6.5.2.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/6-0-evaluation-and-intellectual-judgment/6-5-feasibility-viability-and-robustness-reasoning.md",
+      "blob_sha": "ba7efbc95de67b3d412f4d2473928d5808c1e7f0",
+      "line_start": 95,
+      "line_end": 166,
+      "route": "6-5-feasibility-viability-and-robustness-reasoning.html#6-5-2-stress-the-arrangement"
+    }
+  },
+  {
+    "id": "6.6.1",
+    "name": "Name the displaced alternative",
+    "component_id": "6.6",
+    "path": "operations/6.6.1.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/6-0-evaluation-and-intellectual-judgment/6-6-trade-off-and-opportunity-reasoning.md",
+      "blob_sha": "1599510815b8130aa39a7168306b6d53d33d6c67",
+      "line_start": 29,
+      "line_end": 94,
+      "route": "6-6-trade-off-and-opportunity-reasoning.html#6-6-1-name-the-displaced-alternative"
+    }
+  },
+  {
+    "id": "6.6.2",
+    "name": "Test whether the conflict persists",
+    "component_id": "6.6",
+    "path": "operations/6.6.2.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/6-0-evaluation-and-intellectual-judgment/6-6-trade-off-and-opportunity-reasoning.md",
+      "blob_sha": "1599510815b8130aa39a7168306b6d53d33d6c67",
+      "line_start": 95,
+      "line_end": 164,
+      "route": "6-6-trade-off-and-opportunity-reasoning.html#6-6-2-test-whether-the-conflict-persists"
+    }
+  },
+  {
+    "id": "6.7.1",
+    "name": "Follow incidence",
+    "component_id": "6.7",
+    "path": "operations/6.7.1.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/6-0-evaluation-and-intellectual-judgment/6-7-distributional-and-consequence-analysis.md",
+      "blob_sha": "58acb648317269011d6012c56899229832a2277b",
+      "line_start": 39,
+      "line_end": 108,
+      "route": "6-7-distributional-and-consequence-analysis.html#6-7-1-follow-incidence"
+    }
+  },
+  {
+    "id": "6.7.2",
+    "name": "Examine exposure and remedy",
+    "component_id": "6.7",
+    "path": "operations/6.7.2.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/6-0-evaluation-and-intellectual-judgment/6-7-distributional-and-consequence-analysis.md",
+      "blob_sha": "58acb648317269011d6012c56899229832a2277b",
+      "line_start": 109,
+      "line_end": 182,
+      "route": "6-7-distributional-and-consequence-analysis.html#6-7-2-examine-exposure-and-remedy"
+    }
+  },
+  {
+    "id": "6.8.1",
+    "name": "Align the claims",
+    "component_id": "6.8",
+    "path": "operations/6.8.1.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/6-0-evaluation-and-intellectual-judgment/6-8-epistemic-adjudication.md",
+      "blob_sha": "9bbc1c38f4eb2c8e2cb377cc070207b01f45c01d",
+      "line_start": 41,
+      "line_end": 116,
+      "route": "6-8-epistemic-adjudication.html#6-8-1-align-the-claims"
+    }
+  },
+  {
+    "id": "6.8.2",
+    "name": "Weigh discriminating evidence",
+    "component_id": "6.8",
+    "path": "operations/6.8.2.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/6-0-evaluation-and-intellectual-judgment/6-8-epistemic-adjudication.md",
+      "blob_sha": "9bbc1c38f4eb2c8e2cb377cc070207b01f45c01d",
+      "line_start": 117,
+      "line_end": 188,
+      "route": "6-8-epistemic-adjudication.html#6-8-2-weigh-discriminating-evidence"
+    }
+  },
+  {
+    "id": "6.8.3",
+    "name": "Issue a bounded judgment",
+    "component_id": "6.8",
+    "path": "operations/6.8.3.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/6-0-evaluation-and-intellectual-judgment/6-8-epistemic-adjudication.md",
+      "blob_sha": "9bbc1c38f4eb2c8e2cb377cc070207b01f45c01d",
+      "line_start": 189,
+      "line_end": 264,
+      "route": "6-8-epistemic-adjudication.html#6-8-3-issue-a-bounded-judgment"
+    }
+  },
+  {
+    "id": "6.9.1",
+    "name": "Diagnose the source",
+    "component_id": "6.9",
+    "path": "operations/6.9.1.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/6-0-evaluation-and-intellectual-judgment/6-9-uncertainty-ignorance-and-adaptive-judgment.md",
+      "blob_sha": "779af34c71d4a01d6366a0a39d566490024fc6af",
+      "line_start": 37,
+      "line_end": 104,
+      "route": "6-9-uncertainty-ignorance-and-adaptive-judgment.html#6-9-1-diagnose-the-source"
+    }
+  },
+  {
+    "id": "6.9.2",
+    "name": "Match the response",
+    "component_id": "6.9",
+    "path": "operations/6.9.2.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/6-0-evaluation-and-intellectual-judgment/6-9-uncertainty-ignorance-and-adaptive-judgment.md",
+      "blob_sha": "779af34c71d4a01d6366a0a39d566490024fc6af",
+      "line_start": 105,
+      "line_end": 174,
+      "route": "6-9-uncertainty-ignorance-and-adaptive-judgment.html#6-9-2-match-the-response"
+    }
+  },
+  {
+    "id": "6.9.3",
+    "name": "Prepare for surprise",
+    "component_id": "6.9",
+    "path": "operations/6.9.3.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/6-0-evaluation-and-intellectual-judgment/6-9-uncertainty-ignorance-and-adaptive-judgment.md",
+      "blob_sha": "779af34c71d4a01d6366a0a39d566490024fc6af",
+      "line_start": 175,
+      "line_end": 248,
+      "route": "6-9-uncertainty-ignorance-and-adaptive-judgment.html#6-9-3-prepare-for-surprise"
+    }
+  },
+  {
+    "id": "6.10.1",
+    "name": "Identify the grounds",
+    "component_id": "6.10",
+    "path": "operations/6.10.1.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/6-0-evaluation-and-intellectual-judgment/6-10-meta-ethics-of-evaluation.md",
+      "blob_sha": "5971bdb669794d06a621f993e603d5f02c91798c",
+      "line_start": 35,
+      "line_end": 106,
+      "route": "6-10-meta-ethics-of-evaluation.html#6-10-1-identify-the-grounds"
+    }
+  },
+  {
+    "id": "6.10.2",
+    "name": "Specify the force of the claim",
+    "component_id": "6.10",
+    "path": "operations/6.10.2.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/6-0-evaluation-and-intellectual-judgment/6-10-meta-ethics-of-evaluation.md",
+      "blob_sha": "5971bdb669794d06a621f993e603d5f02c91798c",
+      "line_start": 107,
+      "line_end": 174,
+      "route": "6-10-meta-ethics-of-evaluation.html#6-10-2-specify-the-force-of-the-claim"
+    }
+  },
+  {
+    "id": "6.10.3",
+    "name": "Interrogate authority",
+    "component_id": "6.10",
+    "path": "operations/6.10.3.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/6-0-evaluation-and-intellectual-judgment/6-10-meta-ethics-of-evaluation.md",
+      "blob_sha": "5971bdb669794d06a621f993e603d5f02c91798c",
+      "line_start": 175,
+      "line_end": 248,
+      "route": "6-10-meta-ethics-of-evaluation.html#6-10-3-interrogate-authority"
+    }
+  },
+  {
+    "id": "7.1.1",
+    "name": "Match commitment to evidence",
+    "component_id": "7.1",
+    "path": "operations/7.1.1.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/7-0-practical-and-transformative-thinking/7-1-practical-judgment-and-intervention.md",
+      "blob_sha": "83a7a7e539c1b3b681538d6c3ba0716d28f1a3c3",
+      "line_start": 33,
+      "line_end": 98,
+      "route": "7-1-practical-judgment-and-intervention.html#7-1-1-match-commitment-to-evidence"
+    }
+  },
+  {
+    "id": "7.1.2",
+    "name": "Include the consequences of waiting",
+    "component_id": "7.1",
+    "path": "operations/7.1.2.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/7-0-practical-and-transformative-thinking/7-1-practical-judgment-and-intervention.md",
+      "blob_sha": "83a7a7e539c1b3b681538d6c3ba0716d28f1a3c3",
+      "line_start": 99,
+      "line_end": 164,
+      "route": "7-1-practical-judgment-and-intervention.html#7-1-2-include-the-consequences-of-waiting"
+    }
+  },
+  {
+    "id": "7.2.1",
+    "name": "Distinguish possession from mobilization",
+    "component_id": "7.2",
+    "path": "operations/7.2.1.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/7-0-practical-and-transformative-thinking/7-2-capability-and-enabling-condition-analysis.md",
+      "blob_sha": "51505255ff5469b337c8d0bf1073d7316d7ce4d5",
+      "line_start": 33,
+      "line_end": 98,
+      "route": "7-2-capability-and-enabling-condition-analysis.html#7-2-1-distinguish-possession-from-mobilization"
+    }
+  },
+  {
+    "id": "7.2.2",
+    "name": "Build missing capacity",
+    "component_id": "7.2",
+    "path": "operations/7.2.2.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/7-0-practical-and-transformative-thinking/7-2-capability-and-enabling-condition-analysis.md",
+      "blob_sha": "51505255ff5469b337c8d0bf1073d7316d7ce4d5",
+      "line_start": 99,
+      "line_end": 170,
+      "route": "7-2-capability-and-enabling-condition-analysis.html#7-2-2-build-missing-capacity"
+    }
+  },
+  {
+    "id": "7.3.1",
+    "name": "Reason backward from the destination",
+    "component_id": "7.3",
+    "path": "operations/7.3.1.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/7-0-practical-and-transformative-thinking/7-3-strategic-and-transition-thinking.md",
+      "blob_sha": "e7d25adaed45f219b00529c53bb7d139b00f8e38",
+      "line_start": 33,
+      "line_end": 100,
+      "route": "7-3-strategic-and-transition-thinking.html#7-3-1-reason-backward-from-the-destination"
+    }
+  },
+  {
+    "id": "7.3.2",
+    "name": "Reason forward from present agency",
+    "component_id": "7.3",
+    "path": "operations/7.3.2.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/7-0-practical-and-transformative-thinking/7-3-strategic-and-transition-thinking.md",
+      "blob_sha": "e7d25adaed45f219b00529c53bb7d139b00f8e38",
+      "line_start": 101,
+      "line_end": 170,
+      "route": "7-3-strategic-and-transition-thinking.html#7-3-2-reason-forward-from-present-agency"
+    }
+  },
+  {
+    "id": "7.4.1",
+    "name": "Distinguish implementation from theory",
+    "component_id": "7.4",
+    "path": "operations/7.4.1.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/7-0-practical-and-transformative-thinking/7-4-experimental-adaptive-and-reproductive-thinking.md",
+      "blob_sha": "9fe56d4ada051fd43ae66530d701949d35161ce7",
+      "line_start": 29,
+      "line_end": 98,
+      "route": "7-4-experimental-adaptive-and-reproductive-thinking.html#7-4-1-distinguish-implementation-from-theory"
+    }
+  },
+  {
+    "id": "7.4.2",
+    "name": "Test reproduction after support ends",
+    "component_id": "7.4",
+    "path": "operations/7.4.2.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/7-0-practical-and-transformative-thinking/7-4-experimental-adaptive-and-reproductive-thinking.md",
+      "blob_sha": "9fe56d4ada051fd43ae66530d701949d35161ce7",
+      "line_start": 99,
+      "line_end": 170,
+      "route": "7-4-experimental-adaptive-and-reproductive-thinking.html#7-4-2-test-reproduction-after-support-ends"
+    }
+  },
+  {
+    "id": "7.5.1",
+    "name": "Specify the conjecture",
+    "component_id": "7.5",
+    "path": "operations/7.5.1.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/7-0-practical-and-transformative-thinking/7-5-experimental-design-and-iterative-learning.md",
+      "blob_sha": "e07cf71244b10eeea4f4278479f4992d4be096bf",
+      "line_start": 35,
+      "line_end": 102,
+      "route": "7-5-experimental-design-and-iterative-learning.html#7-5-1-specify-the-conjecture"
+    }
+  },
+  {
+    "id": "7.5.2",
+    "name": "Choose a learning design",
+    "component_id": "7.5",
+    "path": "operations/7.5.2.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/7-0-practical-and-transformative-thinking/7-5-experimental-design-and-iterative-learning.md",
+      "blob_sha": "e07cf71244b10eeea4f4278479f4992d4be096bf",
+      "line_start": 103,
+      "line_end": 174,
+      "route": "7-5-experimental-design-and-iterative-learning.html#7-5-2-choose-a-learning-design"
+    }
+  },
+  {
+    "id": "7.5.3",
+    "name": "Interpret before expanding",
+    "component_id": "7.5",
+    "path": "operations/7.5.3.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/7-0-practical-and-transformative-thinking/7-5-experimental-design-and-iterative-learning.md",
+      "blob_sha": "e07cf71244b10eeea4f4278479f4992d4be096bf",
+      "line_start": 175,
+      "line_end": 242,
+      "route": "7-5-experimental-design-and-iterative-learning.html#7-5-3-interpret-before-expanding"
+    }
+  },
+  {
+    "id": "8.1.1",
+    "name": "Identify the decisive uncertainty",
+    "component_id": "8.1",
+    "path": "operations/8.1.1.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/8-0-meta-methodological-integration/8-1-selection-of-intellectual-operations.md",
+      "blob_sha": "9972e2ed950482008fc4505f41c67c3b496f4026",
+      "line_start": 39,
+      "line_end": 96,
+      "route": "8-1-selection-of-intellectual-operations.html#8-1-1-identify-the-decisive-uncertainty"
+    }
+  },
+  {
+    "id": "8.1.2",
+    "name": "Know when to switch",
+    "component_id": "8.1",
+    "path": "operations/8.1.2.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/8-0-meta-methodological-integration/8-1-selection-of-intellectual-operations.md",
+      "blob_sha": "9972e2ed950482008fc4505f41c67c3b496f4026",
+      "line_start": 97,
+      "line_end": 156,
+      "route": "8-1-selection-of-intellectual-operations.html#8-1-2-know-when-to-switch"
+    }
+  },
+  {
+    "id": "8.2.1",
+    "name": "Build a connecting explanation",
+    "component_id": "8.2",
+    "path": "operations/8.2.1.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/8-0-meta-methodological-integration/8-2-integration-across-levels-and-perspectives.md",
+      "blob_sha": "4c03aaf2b67a8a2fea4b0e7cfecf74ed152be872",
+      "line_start": 39,
+      "line_end": 96,
+      "route": "8-2-integration-across-levels-and-perspectives.html#8-2-1-build-a-connecting-explanation"
+    }
+  },
+  {
+    "id": "8.2.2",
+    "name": "Preserve differences in scope",
+    "component_id": "8.2",
+    "path": "operations/8.2.2.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/8-0-meta-methodological-integration/8-2-integration-across-levels-and-perspectives.md",
+      "blob_sha": "4c03aaf2b67a8a2fea4b0e7cfecf74ed152be872",
+      "line_start": 97,
+      "line_end": 156,
+      "route": "8-2-integration-across-levels-and-perspectives.html#8-2-2-preserve-differences-in-scope"
+    }
+  },
+  {
+    "id": "8.3.1",
+    "name": "Find the exact point of conflict",
+    "component_id": "8.3",
+    "path": "operations/8.3.1.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/8-0-meta-methodological-integration/8-3-resolution-of-methodological-conflict.md",
+      "blob_sha": "649fe26eaf6b1a5f639f9131c39e1bd6f6e5ec6a",
+      "line_start": 37,
+      "line_end": 90,
+      "route": "8-3-resolution-of-methodological-conflict.html#8-3-1-find-the-exact-point-of-conflict"
+    }
+  },
+  {
+    "id": "8.3.2",
+    "name": "Choose a way to adjudicate",
+    "component_id": "8.3",
+    "path": "operations/8.3.2.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/8-0-meta-methodological-integration/8-3-resolution-of-methodological-conflict.md",
+      "blob_sha": "649fe26eaf6b1a5f639f9131c39e1bd6f6e5ec6a",
+      "line_start": 91,
+      "line_end": 146,
+      "route": "8-3-resolution-of-methodological-conflict.html#8-3-2-choose-a-way-to-adjudicate"
+    }
+  },
+  {
+    "id": "8.4.1",
+    "name": "State the narrowest warranted conclusion",
+    "component_id": "8.4",
+    "path": "operations/8.4.1.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/8-0-meta-methodological-integration/8-4-synthesis-and-provisional-closure.md",
+      "blob_sha": "72c6e94eea8fcd85f0db8a3b0769747666783742",
+      "line_start": 37,
+      "line_end": 92,
+      "route": "8-4-synthesis-and-provisional-closure.html#8-4-1-state-the-narrowest-warranted-conclusion"
+    }
+  },
+  {
+    "id": "8.4.2",
+    "name": "Set a reopening condition",
+    "component_id": "8.4",
+    "path": "operations/8.4.2.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/8-0-meta-methodological-integration/8-4-synthesis-and-provisional-closure.md",
+      "blob_sha": "72c6e94eea8fcd85f0db8a3b0769747666783742",
+      "line_start": 93,
+      "line_end": 150,
+      "route": "8-4-synthesis-and-provisional-closure.html#8-4-2-set-a-reopening-condition"
+    }
+  },
+  {
+    "id": "8.5.1",
+    "name": "Examine the analyst’s influence",
+    "component_id": "8.5",
+    "path": "operations/8.5.1.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/8-0-meta-methodological-integration/8-5-reflexivity-and-meta-methodological-revision.md",
+      "blob_sha": "cf88ff03784b9ca64fd1e1751ca6845b753132cc",
+      "line_start": 33,
+      "line_end": 88,
+      "route": "8-5-reflexivity-and-meta-methodological-revision.html#8-5-1-examine-the-analysts-influence"
+    }
+  },
+  {
+    "id": "8.5.2",
+    "name": "Test the contribution of CTP",
+    "component_id": "8.5",
+    "path": "operations/8.5.2.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/8-0-meta-methodological-integration/8-5-reflexivity-and-meta-methodological-revision.md",
+      "blob_sha": "cf88ff03784b9ca64fd1e1751ca6845b753132cc",
+      "line_start": 89,
+      "line_end": 144,
+      "route": "8-5-reflexivity-and-meta-methodological-revision.html#8-5-2-test-the-contribution-of-ctp"
+    }
+  },
+  {
+    "id": "8.6.1",
+    "name": "Distribute the intellectual work",
+    "component_id": "8.6",
+    "path": "operations/8.6.1.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/8-0-meta-methodological-integration/8-6-intersubjective-and-collective-inquiry.md",
+      "blob_sha": "d280c4b22624c515e09beb7b524859c3ef7d1404",
+      "line_start": 33,
+      "line_end": 100,
+      "route": "8-6-intersubjective-and-collective-inquiry.html#8-6-1-distribute-the-intellectual-work"
+    }
+  },
+  {
+    "id": "8.6.2",
+    "name": "Protect independent observation",
+    "component_id": "8.6",
+    "path": "operations/8.6.2.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/8-0-meta-methodological-integration/8-6-intersubjective-and-collective-inquiry.md",
+      "blob_sha": "d280c4b22624c515e09beb7b524859c3ef7d1404",
+      "line_start": 101,
+      "line_end": 170,
+      "route": "8-6-intersubjective-and-collective-inquiry.html#8-6-2-protect-independent-observation"
+    }
+  },
+  {
+    "id": "8.6.3",
+    "name": "Validate across boundaries",
+    "component_id": "8.6",
+    "path": "operations/8.6.3.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/8-0-meta-methodological-integration/8-6-intersubjective-and-collective-inquiry.md",
+      "blob_sha": "d280c4b22624c515e09beb7b524859c3ef7d1404",
+      "line_start": 171,
+      "line_end": 240,
+      "route": "8-6-intersubjective-and-collective-inquiry.html#8-6-3-validate-across-boundaries"
+    }
+  },
+  {
+    "id": "8.7.1",
+    "name": "Combine contributions",
+    "component_id": "8.7",
+    "path": "operations/8.7.1.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/8-0-meta-methodological-integration/8-7-methodological-interoperability.md",
+      "blob_sha": "0d74523f4898d287c9ab7620155df99ee04fa948",
+      "line_start": 33,
+      "line_end": 100,
+      "route": "8-7-methodological-interoperability.html#8-7-1-combine-contributions"
+    }
+  },
+  {
+    "id": "8.7.2",
+    "name": "Transfer or replace",
+    "component_id": "8.7",
+    "path": "operations/8.7.2.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/8-0-meta-methodological-integration/8-7-methodological-interoperability.md",
+      "blob_sha": "0d74523f4898d287c9ab7620155df99ee04fa948",
+      "line_start": 101,
+      "line_end": 170,
+      "route": "8-7-methodological-interoperability.html#8-7-2-transfer-or-replace"
+    }
+  },
+  {
+    "id": "8.7.3",
+    "name": "Manage conflict",
+    "component_id": "8.7",
+    "path": "operations/8.7.3.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/8-0-meta-methodological-integration/8-7-methodological-interoperability.md",
+      "blob_sha": "0d74523f4898d287c9ab7620155df99ee04fa948",
+      "line_start": 171,
+      "line_end": 240,
+      "route": "8-7-methodological-interoperability.html#8-7-3-manage-conflict"
+    }
+  },
+  {
+    "id": "8.8.1",
+    "name": "Locate the decision boundary",
+    "component_id": "8.8",
+    "path": "operations/8.8.1.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/8-0-meta-methodological-integration/8-8-methodological-economy-and-closure.md",
+      "blob_sha": "d291c0fc400b112f723de4d257ccfc28d630b461",
+      "line_start": 33,
+      "line_end": 94,
+      "route": "8-8-methodological-economy-and-closure.html#8-8-1-locate-the-decision-boundary"
+    }
+  },
+  {
+    "id": "8.8.2",
+    "name": "Compare the next inquiries",
+    "component_id": "8.8",
+    "path": "operations/8.8.2.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/8-0-meta-methodological-integration/8-8-methodological-economy-and-closure.md",
+      "blob_sha": "d291c0fc400b112f723de4d257ccfc28d630b461",
+      "line_start": 95,
+      "line_end": 158,
+      "route": "8-8-methodological-economy-and-closure.html#8-8-2-compare-the-next-inquiries"
+    }
+  },
+  {
+    "id": "8.8.3",
+    "name": "Close proportionately",
+    "component_id": "8.8",
+    "path": "operations/8.8.3.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/8-0-meta-methodological-integration/8-8-methodological-economy-and-closure.md",
+      "blob_sha": "d291c0fc400b112f723de4d257ccfc28d630b461",
+      "line_start": 159,
+      "line_end": 218,
+      "route": "8-8-methodological-economy-and-closure.html#8-8-3-close-proportionately"
+    }
+  },
+  {
+    "id": "8.9.1",
+    "name": "Make a limited claim",
+    "component_id": "8.9",
+    "path": "operations/8.9.1.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/8-0-meta-methodological-integration/8-9-methodological-validation.md",
+      "blob_sha": "e3da311292c1a838c25980740bdecccfd9d27686",
+      "line_start": 37,
+      "line_end": 98,
+      "route": "8-9-methodological-validation.html#8-9-1-make-a-limited-claim"
+    }
+  },
+  {
+    "id": "8.9.2",
+    "name": "Separate method from practitioner",
+    "component_id": "8.9",
+    "path": "operations/8.9.2.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/8-0-meta-methodological-integration/8-9-methodological-validation.md",
+      "blob_sha": "e3da311292c1a838c25980740bdecccfd9d27686",
+      "line_start": 99,
+      "line_end": 160,
+      "route": "8-9-methodological-validation.html#8-9-2-separate-method-from-practitioner"
+    }
+  },
+  {
+    "id": "8.9.3",
+    "name": "Test contribution and cost",
+    "component_id": "8.9",
+    "path": "operations/8.9.3.json",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/8-0-meta-methodological-integration/8-9-methodological-validation.md",
+      "blob_sha": "e3da311292c1a838c25980740bdecccfd9d27686",
+      "line_start": 161,
+      "line_end": 220,
+      "route": "8-9-methodological-validation.html#8-9-3-test-contribution-and-cost"
+    }
+  }
+]

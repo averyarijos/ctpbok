@@ -1,0 +1,2363 @@
+[
+  {
+    "id": "1.1",
+    "name": "Ontological orientation",
+    "domain_id": "1.0",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/1-0-foundations/1-1-ontological-orientation.md",
+      "blob_sha": "b87525be89951b5abfded37ce5324b8a989f01a7",
+      "line_start": 9,
+      "line_end": 167,
+      "route": "1-1-ontological-orientation.html#1-1-ontological-orientation"
+    },
+    "operation_ids": [
+      "1.1.1",
+      "1.1.2"
+    ],
+    "status": "source-extracted; comparative lineage candidate",
+    "scholarly_provenance": [
+      {
+        "source_id": "realism",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Distinguishes object from representation and makes criteria of persistence explicit; metaphysical debates do not uniquely determine inquiry classifications.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "identity",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Distinguishes object from representation and makes criteria of persistence explicit; metaphysical debates do not uniquely determine inquiry classifications.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "definition",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Distinguishes object from representation and makes criteria of persistence explicit; metaphysical debates do not uniquely determine inquiry classifications.",
+        "verification_status": "candidate"
+      }
+    ]
+  },
+  {
+    "id": "1.2",
+    "name": "Epistemic fallibilism and realism",
+    "domain_id": "1.0",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/1-0-foundations/1-2-epistemic-fallibilism-and-realism.md",
+      "blob_sha": "184109411df3178197613334e4471ad2254b8315",
+      "line_start": 9,
+      "line_end": 163,
+      "route": "1-2-epistemic-fallibilism-and-realism.html#1-2-epistemic-fallibilism-and-realism"
+    },
+    "operation_ids": [
+      "1.2.1",
+      "1.2.2"
+    ],
+    "status": "source-extracted; comparative lineage candidate",
+    "scholarly_provenance": [
+      {
+        "source_id": "fallibilism",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Relates justified belief and fallible inquiry to calibrated confidence and explicit revision triggers; does not assume a single epistemology.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "pragmatism",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Relates justified belief and fallible inquiry to calibrated confidence and explicit revision triggers; does not assume a single epistemology.",
+        "verification_status": "candidate"
+      }
+    ]
+  },
+  {
+    "id": "1.3",
+    "name": "Material grounding",
+    "domain_id": "1.0",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/1-0-foundations/1-3-material-grounding.md",
+      "blob_sha": "75ccd4d0313c519e1d32e90f3aa4de1312d2b9be",
+      "line_start": 9,
+      "line_end": 177,
+      "route": "1-3-material-grounding.html#1-3-material-grounding"
+    },
+    "operation_ids": [
+      "1.3.1",
+      "1.3.2"
+    ],
+    "status": "source-extracted; comparative lineage candidate",
+    "scholarly_provenance": [
+      {
+        "source_id": "capability",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Distinguishes nominal resources and entitlements from their actual exercise and renewal; capability theory's normative evaluative commitments are not prerequisites.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "systems",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Distinguishes nominal resources and entitlements from their actual exercise and renewal; capability theory's normative evaluative commitments are not prerequisites.",
+        "verification_status": "candidate"
+      }
+    ]
+  },
+  {
+    "id": "1.4",
+    "name": "Pluralism and non-monism",
+    "domain_id": "1.0",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/1-0-foundations/1-4-pluralism-and-non-monism.md",
+      "blob_sha": "5c76ddd6d4371e5c90b9a8a3a3ec4db2cd414800",
+      "line_start": 9,
+      "line_end": 175,
+      "route": "1-4-pluralism-and-non-monism.html#1-4-pluralism-and-non-monism"
+    },
+    "operation_ids": [
+      "1.4.1",
+      "1.4.2"
+    ],
+    "status": "source-extracted; comparative lineage candidate",
+    "scholarly_provenance": [
+      {
+        "source_id": "pluralism",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Methodological diversity is conditioned on relevance and incompatible claims require discrimination; pluralism is not indiscriminate affirmation.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "argument",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Methodological diversity is conditioned on relevance and incompatible claims require discrimination; pluralism is not indiscriminate affirmation.",
+        "verification_status": "candidate"
+      }
+    ]
+  },
+  {
+    "id": "1.5",
+    "name": "Normative transparency",
+    "domain_id": "1.0",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/1-0-foundations/1-5-normative-transparency.md",
+      "blob_sha": "2865955accca887c41aed57539c17f6417cc2547",
+      "line_start": 9,
+      "line_end": 173,
+      "route": "1-5-normative-transparency.html#1-5-normative-transparency"
+    },
+    "operation_ids": [
+      "1.5.1",
+      "1.5.2"
+    ],
+    "status": "source-extracted; comparative lineage candidate",
+    "scholarly_provenance": [
+      {
+        "source_id": "ethics",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Makes action-guiding premises and the standing to contest them explicit; neither descriptive analysis nor stakeholder elicitation settles normative legitimacy.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "stakeholders",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Makes action-guiding premises and the standing to contest them explicit; neither descriptive analysis nor stakeholder elicitation settles normative legitimacy.",
+        "verification_status": "candidate"
+      }
+    ]
+  },
+  {
+    "id": "1.6",
+    "name": "Technical rationality and intellectual autonomy",
+    "domain_id": "1.0",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/1-0-foundations/1-6-technical-rationality-and-intellectual-autonomy.md",
+      "blob_sha": "f43f7d63e096797c8c3eb3522525dc2794d6779a",
+      "line_start": 9,
+      "line_end": 173,
+      "route": "1-6-technical-rationality-and-intellectual-autonomy.html#1-6-technical-rationality-and-intellectual-autonomy"
+    },
+    "operation_ids": [
+      "1.6.1",
+      "1.6.2"
+    ],
+    "status": "source-extracted; comparative lineage candidate",
+    "scholarly_provenance": [
+      {
+        "source_id": "designreq",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Separates capability and performance requirements from their ends and authority; technical requirements do not independently justify purposes.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "ethics",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Separates capability and performance requirements from their ends and authority; technical requirements do not independently justify purposes.",
+        "verification_status": "candidate"
+      }
+    ]
+  },
+  {
+    "id": "1.7",
+    "name": "Epistemic warrant",
+    "domain_id": "1.0",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/1-0-foundations/1-7-epistemic-warrant.md",
+      "blob_sha": "29bbda12ad6816f2cccdd476b0002f20bac251a7",
+      "line_start": 9,
+      "line_end": 235,
+      "route": "1-7-epistemic-warrant.html#1-7-epistemic-warrant"
+    },
+    "operation_ids": [
+      "1.7.1",
+      "1.7.2",
+      "1.7.3"
+    ],
+    "status": "source-extracted; comparative lineage candidate",
+    "scholarly_provenance": [
+      {
+        "source_id": "w3c-prov-dm-2013",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Differentiates provenance, interpretation and inferential warrant in the same chain; neither provenance nor argument layout guarantees truth.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "purdue-toulmin",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Differentiates provenance, interpretation and inferential warrant in the same chain; neither provenance nor argument layout guarantees truth.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "hermeneutics",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Differentiates provenance, interpretation and inferential warrant in the same chain; neither provenance nor argument layout guarantees truth.",
+        "verification_status": "candidate"
+      }
+    ]
+  },
+  {
+    "id": "1.8",
+    "name": "The knowing subject",
+    "domain_id": "1.0",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/1-0-foundations/1-8-the-knowing-subject.md",
+      "blob_sha": "fbf132497b404f7812a4c02db924bf01634b92bc",
+      "line_start": 9,
+      "line_end": 239,
+      "route": "1-8-the-knowing-subject.html#1-8-the-knowing-subject"
+    },
+    "operation_ids": [
+      "1.8.1",
+      "1.8.2",
+      "1.8.3"
+    ],
+    "status": "source-extracted; comparative lineage candidate",
+    "scholarly_provenance": [
+      {
+        "source_id": "feminist",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Situated access, learned discrimination and reflection on one's judgment are complementary; individual metacognition does not remove structural blind spots.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "tacit",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Situated access, learned discrimination and reflection on one's judgment are complementary; individual metacognition does not remove structural blind spots.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "metacog",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Situated access, learned discrimination and reflection on one's judgment are complementary; individual metacognition does not remove structural blind spots.",
+        "verification_status": "candidate"
+      }
+    ]
+  },
+  {
+    "id": "2.1",
+    "name": "Problematization",
+    "domain_id": "2.0",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/2-0-constitution-of-inquiry/2-1-problematization.md",
+      "blob_sha": "38f34e1c1a0e74b51c9e0ce990193618a5155808",
+      "line_start": 9,
+      "line_end": 179,
+      "route": "2-1-problematization.html#2-1-problematization"
+    },
+    "operation_ids": [
+      "2.1.1",
+      "2.1.2"
+    ],
+    "status": "source-extracted; comparative lineage candidate",
+    "scholarly_provenance": [
+      {
+        "source_id": "design",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Problem discovery and stakeholder divergence precede remedy selection; CTP permits recursive reformulation rather than prescribing a design phase.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "stakeholders",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Problem discovery and stakeholder divergence precede remedy selection; CTP permits recursive reformulation rather than prescribing a design phase.",
+        "verification_status": "candidate"
+      }
+    ]
+  },
+  {
+    "id": "2.2",
+    "name": "Conceptual analysis",
+    "domain_id": "2.0",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/2-0-constitution-of-inquiry/2-2-conceptual-analysis.md",
+      "blob_sha": "91411bbda1c34d809d0ce3c2b2f69a0f2a464e81",
+      "line_start": 9,
+      "line_end": 175,
+      "route": "2-2-conceptual-analysis.html#2-2-conceptual-analysis"
+    },
+    "operation_ids": [
+      "2.2.1",
+      "2.2.2"
+    ],
+    "status": "source-extracted; comparative lineage candidate",
+    "scholarly_provenance": [
+      {
+        "source_id": "concept",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Conceptual tests and competing definitions reveal boundary conditions and consequences; not every concept admits necessary and sufficient conditions.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "definition",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Conceptual tests and competing definitions reveal boundary conditions and consequences; not every concept admits necessary and sufficient conditions.",
+        "verification_status": "candidate"
+      }
+    ]
+  },
+  {
+    "id": "2.3",
+    "name": "Boundary determination",
+    "domain_id": "2.0",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/2-0-constitution-of-inquiry/2-3-boundary-determination.md",
+      "blob_sha": "2bdc7b1fb0f0e0790fb1d5dd4b8ec699eacb72e2",
+      "line_start": 9,
+      "line_end": 167,
+      "route": "2-3-boundary-determination.html#2-3-boundary-determination"
+    },
+    "operation_ids": [
+      "2.3.1",
+      "2.3.2"
+    ],
+    "status": "source-extracted; comparative lineage candidate",
+    "scholarly_provenance": [
+      {
+        "source_id": "systems",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Boundary and context affect measured consequences and assessed costs; the wider system is not automatically the appropriate scope for every question.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "policy",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Boundary and context affect measured consequences and assessed costs; the wider system is not automatically the appropriate scope for every question.",
+        "verification_status": "candidate"
+      }
+    ]
+  },
+  {
+    "id": "2.4",
+    "name": "Abstraction and analytical levels",
+    "domain_id": "2.0",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/2-0-constitution-of-inquiry/2-4-abstraction-and-analytical-levels.md",
+      "blob_sha": "96ad06c80bc76379c46b134f7b85bb6f065045de",
+      "line_start": 9,
+      "line_end": 161,
+      "route": "2-4-abstraction-and-analytical-levels.html#2-4-abstraction-and-analytical-levels"
+    },
+    "operation_ids": [
+      "2.4.1",
+      "2.4.2"
+    ],
+    "status": "source-extracted; comparative lineage candidate",
+    "scholarly_provenance": [
+      {
+        "source_id": "systems",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Links unit and level of observation to mechanisms of aggregation and mediation; relations across levels require evidence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "complex",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Links unit and level of observation to mechanisms of aggregation and mediation; relations across levels require evidence.",
+        "verification_status": "candidate"
+      }
+    ]
+  },
+  {
+    "id": "2.5",
+    "name": "Standpoint and interpretive inquiry",
+    "domain_id": "2.0",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/2-0-constitution-of-inquiry/2-5-standpoint-and-interpretive-inquiry.md",
+      "blob_sha": "afafc012c34f18cbf7ece7272323fb5336c560aa",
+      "line_start": 9,
+      "line_end": 183,
+      "route": "2-5-standpoint-and-interpretive-inquiry.html#2-5-standpoint-and-interpretive-inquiry"
+    },
+    "operation_ids": [
+      "2.5.1",
+      "2.5.2"
+    ],
+    "status": "source-extracted; comparative lineage candidate",
+    "scholarly_provenance": [
+      {
+        "source_id": "feminist",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Situated access and interpreted meaning affect understanding and conduct; one standpoint does not determine every relevant fact.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "hermeneutics",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Situated access and interpreted meaning affect understanding and conduct; one standpoint does not determine every relevant fact.",
+        "verification_status": "candidate"
+      }
+    ]
+  },
+  {
+    "id": "2.6",
+    "name": "Question classification and analytical purpose",
+    "domain_id": "2.0",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/2-0-constitution-of-inquiry/2-6-question-classification-and-analytical-purpose.md",
+      "blob_sha": "3b39b4eaf17b40daf5b8e550ed0c4e2e14f42113",
+      "line_start": 9,
+      "line_end": 185,
+      "route": "2-6-question-classification-and-analytical-purpose.html#2-6-question-classification-and-analytical-purpose"
+    },
+    "operation_ids": [
+      "2.6.1",
+      "2.6.2"
+    ],
+    "status": "source-extracted; comparative lineage candidate",
+    "scholarly_provenance": [
+      {
+        "source_id": "argument",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Distinguishes question types and adequacy criteria; philosophical argument classifications and design discovery are relevant but not exhaustive.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "ethics",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Distinguishes question types and adequacy criteria; philosophical argument classifications and design discovery are relevant but not exhaustive.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "design",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Distinguishes question types and adequacy criteria; philosophical argument classifications and design discovery are relevant but not exhaustive.",
+        "verification_status": "candidate"
+      }
+    ]
+  },
+  {
+    "id": "2.7",
+    "name": "Construction and transfer of abstractions",
+    "domain_id": "2.0",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/2-0-constitution-of-inquiry/2-7-construction-and-transfer-of-abstractions.md",
+      "blob_sha": "62c4b081d4c7c4d7310c811fde6d1fe2da93d1e1",
+      "line_start": 9,
+      "line_end": 251,
+      "route": "2-7-construction-and-transfer-of-abstractions.html#2-7-construction-and-transfer-of-abstractions"
+    },
+    "operation_ids": [
+      "2.7.1",
+      "2.7.2",
+      "2.7.3"
+    ],
+    "status": "source-extracted; comparative lineage candidate",
+    "scholarly_provenance": [
+      {
+        "source_id": "abstraction",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Constructs abstractions through shared relations, restores excluded features and links levels; idealization requires a defensible purpose.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "concept",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Constructs abstractions through shared relations, restores excluded features and links levels; idealization requires a defensible purpose.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "systems",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Constructs abstractions through shared relations, restores excluded features and links levels; idealization requires a defensible purpose.",
+        "verification_status": "candidate"
+      }
+    ]
+  },
+  {
+    "id": "2.8",
+    "name": "Representation and modeling",
+    "domain_id": "2.0",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/2-0-constitution-of-inquiry/2-8-representation-and-modeling.md",
+      "blob_sha": "4f48daa4c4e3735b91afa62885126deb1d16fc4c",
+      "line_start": 9,
+      "line_end": 255,
+      "route": "2-8-representation-and-modeling.html#2-8-representation-and-modeling"
+    },
+    "operation_ids": [
+      "2.8.1",
+      "2.8.2",
+      "2.8.3"
+    ],
+    "status": "source-extracted; comparative lineage candidate",
+    "scholarly_provenance": [
+      {
+        "source_id": "models",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Representation, construction verification and inference validation have different tests; model adequacy is purpose-specific.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "validation",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Representation, construction verification and inference validation have different tests; model adequacy is purpose-specific.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "sensitivity",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Representation, construction verification and inference validation have different tests; model adequacy is purpose-specific.",
+        "verification_status": "candidate"
+      }
+    ]
+  },
+  {
+    "id": "3.1",
+    "name": "Structural thinking",
+    "domain_id": "3.0",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/3-0-analysis-of-actuality/3-1-structural-thinking.md",
+      "blob_sha": "1807a05d4e977d603fb1bfd88b402c08eaecb7d4",
+      "line_start": 9,
+      "line_end": 175,
+      "route": "3-1-structural-thinking.html#3-1-structural-thinking"
+    },
+    "operation_ids": [
+      "3.1.1",
+      "3.1.2"
+    ],
+    "status": "source-extracted; comparative lineage candidate",
+    "scholarly_provenance": [
+      {
+        "source_id": "systems",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Decomposition by relationships and reassembly are system-architecture practices; chosen grain changes the structures visible.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "arch",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Decomposition by relationships and reassembly are system-architecture practices; chosen grain changes the structures visible.",
+        "verification_status": "candidate"
+      }
+    ]
+  },
+  {
+    "id": "3.2",
+    "name": "Functional thinking",
+    "domain_id": "3.0",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/3-0-analysis-of-actuality/3-2-functional-thinking.md",
+      "blob_sha": "e60779721299eb56db664ba7d52040d6f23a19c5",
+      "line_start": 9,
+      "line_end": 173,
+      "route": "3-2-functional-thinking.html#3-2-functional-thinking"
+    },
+    "operation_ids": [
+      "3.2.1",
+      "3.2.2"
+    ],
+    "status": "source-extracted; comparative lineage candidate",
+    "scholarly_provenance": [
+      {
+        "source_id": "designreq",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Separates intended and actual function and tests necessity through removal; necessity is conditional on requirement and alternatives.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "counterfactual",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Separates intended and actual function and tests necessity through removal; necessity is conditional on requirement and alternatives.",
+        "verification_status": "candidate"
+      }
+    ]
+  },
+  {
+    "id": "3.3",
+    "name": "Technical and mechanism-oriented thinking",
+    "domain_id": "3.0",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/3-0-analysis-of-actuality/3-3-technical-and-mechanism-oriented-thinking.md",
+      "blob_sha": "bbffcfab0d3060a379e10d00a562829a9be31b9d",
+      "line_start": 9,
+      "line_end": 183,
+      "route": "3-3-technical-and-mechanism-oriented-thinking.html#3-3-technical-and-mechanism-oriented-thinking"
+    },
+    "operation_ids": [
+      "3.3.1",
+      "3.3.2"
+    ],
+    "status": "source-extracted; comparative lineage candidate",
+    "scholarly_provenance": [
+      {
+        "source_id": "complex",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Mechanistic explanation and functional architecture suggest tracing inputs, transformations and missing links; mere process description need not establish causation.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "arch",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Mechanistic explanation and functional architecture suggest tracing inputs, transformations and missing links; mere process description need not establish causation.",
+        "verification_status": "candidate"
+      }
+    ]
+  },
+  {
+    "id": "3.4",
+    "name": "Material thinking",
+    "domain_id": "3.0",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/3-0-analysis-of-actuality/3-4-material-thinking.md",
+      "blob_sha": "4034fe3db311163fb7f1d528324fd441f809cecf",
+      "line_start": 9,
+      "line_end": 175,
+      "route": "3-4-material-thinking.html#3-4-material-thinking"
+    },
+    "operation_ids": [
+      "3.4.1",
+      "3.4.2"
+    ],
+    "status": "source-extracted; comparative lineage candidate",
+    "scholarly_provenance": [
+      {
+        "source_id": "capability",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Resources become usable capacity under enabling conditions and renewal; availability must be defined in context.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "systems",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Resources become usable capacity under enabling conditions and renewal; availability must be defined in context.",
+        "verification_status": "candidate"
+      }
+    ]
+  },
+  {
+    "id": "3.5",
+    "name": "Relational and systemic thinking",
+    "domain_id": "3.0",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/3-0-analysis-of-actuality/3-5-relational-and-systemic-thinking.md",
+      "blob_sha": "d7cad3f31eeb8c9d39b4711f1de2842d150964d3",
+      "line_start": 9,
+      "line_end": 183,
+      "route": "3-5-relational-and-systemic-thinking.html#3-5-relational-and-systemic-thinking"
+    },
+    "operation_ids": [
+      "3.5.1",
+      "3.5.2"
+    ],
+    "status": "source-extracted; comparative lineage candidate",
+    "scholarly_provenance": [
+      {
+        "source_id": "systems",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Dependency and feedback relate organized parts and outcomes; explicit dependency semantics extend general systems vocabulary.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "complex",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Dependency and feedback relate organized parts and outcomes; explicit dependency semantics extend general systems vocabulary.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "feedback",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Dependency and feedback relate organized parts and outcomes; explicit dependency semantics extend general systems vocabulary.",
+        "verification_status": "candidate"
+      }
+    ]
+  },
+  {
+    "id": "3.6",
+    "name": "Causal thinking",
+    "domain_id": "3.0",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/3-0-analysis-of-actuality/3-6-causal-thinking.md",
+      "blob_sha": "6093ca8636c70be60a26485fdc0ffa9d29b6b909",
+      "line_start": 9,
+      "line_end": 183,
+      "route": "3-6-causal-thinking.html#3-6-causal-thinking"
+    },
+    "operation_ids": [
+      "3.6.1",
+      "3.6.2"
+    ],
+    "status": "source-extracted; comparative lineage candidate",
+    "scholarly_provenance": [
+      {
+        "source_id": "complex",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Separates roles and proposes discriminating tests of rivals; interventionist and mechanistic accounts impose different evidential requirements.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "causation",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Separates roles and proposes discriminating tests of rivals; interventionist and mechanistic accounts impose different evidential requirements.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "experimental",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Separates roles and proposes discriminating tests of rivals; interventionist and mechanistic accounts impose different evidential requirements.",
+        "verification_status": "candidate"
+      }
+    ]
+  },
+  {
+    "id": "3.7",
+    "name": "Processual and temporal thinking",
+    "domain_id": "3.0",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/3-0-analysis-of-actuality/3-7-processual-and-temporal-thinking.md",
+      "blob_sha": "b93a36918e866483eb123a20256387a6ae007503",
+      "line_start": 9,
+      "line_end": 177,
+      "route": "3-7-processual-and-temporal-thinking.html#3-7-processual-and-temporal-thinking"
+    },
+    "operation_ids": [
+      "3.7.1",
+      "3.7.2"
+    ],
+    "status": "source-extracted; comparative lineage candidate",
+    "scholarly_provenance": [
+      {
+        "source_id": "feedback",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Temporal processes include feedback, accumulation and lag; a qualitative trace does not alone quantify a dynamic model.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "systems",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Temporal processes include feedback, accumulation and lag; a qualitative trace does not alone quantify a dynamic model.",
+        "verification_status": "candidate"
+      }
+    ]
+  },
+  {
+    "id": "3.8",
+    "name": "Historical and contextual thinking",
+    "domain_id": "3.0",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/3-0-analysis-of-actuality/3-8-historical-and-contextual-thinking.md",
+      "blob_sha": "e2f8ee54555d7b4c79d2e4a0bbfbc296671741bf",
+      "line_start": 9,
+      "line_end": 175,
+      "route": "3-8-historical-and-contextual-thinking.html#3-8-historical-and-contextual-thinking"
+    },
+    "operation_ids": [
+      "3.8.1",
+      "3.8.2"
+    ],
+    "status": "source-extracted; comparative lineage candidate",
+    "scholarly_provenance": [
+      {
+        "source_id": "path",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Historical sequence and persistence can depend on path-dependent mechanisms; no necessary destiny follows from a branch point.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "identity",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Historical sequence and persistence can depend on path-dependent mechanisms; no necessary destiny follows from a branch point.",
+        "verification_status": "candidate"
+      }
+    ]
+  },
+  {
+    "id": "3.9",
+    "name": "Agent, institutional, and interpretive thinking",
+    "domain_id": "3.0",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/3-0-analysis-of-actuality/3-9-agent-institutional-and-interpretive-thinking.md",
+      "blob_sha": "36a66ee8d47af96cc50776158c125f6539134f56",
+      "line_start": 9,
+      "line_end": 185,
+      "route": "3-9-agent-institutional-and-interpretive-thinking.html#3-9-agent-institutional-and-interpretive-thinking"
+    },
+    "operation_ids": [
+      "3.9.1",
+      "3.9.2"
+    ],
+    "status": "source-extracted; comparative lineage candidate",
+    "scholarly_provenance": [
+      {
+        "source_id": "institution",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Institutional rules and strategic interdependence illuminate actual authority and interaction; formal equilibrium is not presumed.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "game",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Institutional rules and strategic interdependence illuminate actual authority and interaction; formal equilibrium is not presumed.",
+        "verification_status": "candidate"
+      }
+    ]
+  },
+  {
+    "id": "3.10",
+    "name": "Meaning, experience and aesthetic judgment",
+    "domain_id": "3.0",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/3-0-analysis-of-actuality/3-10-meaning-experience-and-aesthetic-judgment.md",
+      "blob_sha": "c19271352c73e64186bdc4a931c67f2ad270e225",
+      "line_start": 9,
+      "line_end": 259,
+      "route": "3-10-meaning-experience-and-aesthetic-judgment.html#3-10-meaning-experience-and-aesthetic-judgment"
+    },
+    "operation_ids": [
+      "3.10.1",
+      "3.10.2",
+      "3.10.3"
+    ],
+    "status": "source-extracted; comparative lineage candidate",
+    "scholarly_provenance": [
+      {
+        "source_id": "phenom",
+        "relation_type": "conceptual_affinity",
+        "rationale": "First-person description, part-whole interpretation and perceptual form offer distinct insights; experience does not establish population prevalence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "hermeneutics",
+        "relation_type": "conceptual_affinity",
+        "rationale": "First-person description, part-whole interpretation and perceptual form offer distinct insights; experience does not establish population prevalence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "aesthetic",
+        "relation_type": "conceptual_affinity",
+        "rationale": "First-person description, part-whole interpretation and perceptual form offer distinct insights; experience does not establish population prevalence.",
+        "verification_status": "candidate"
+      }
+    ]
+  },
+  {
+    "id": "4.1",
+    "name": "Assumption analysis",
+    "domain_id": "4.0",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/4-0-critical-interrogation/4-1-assumption-analysis.md",
+      "blob_sha": "d49b2f2c4b4465fa6388d637e4f4fdc70ffa5ea9",
+      "line_start": 9,
+      "line_end": 173,
+      "route": "4-1-assumption-analysis.html#4-1-assumption-analysis"
+    },
+    "operation_ids": [
+      "4.1.1",
+      "4.1.2"
+    ],
+    "status": "source-extracted; comparative lineage candidate",
+    "scholarly_provenance": [
+      {
+        "source_id": "argument",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Recovers tacit premises and tests their importance; argument analysis is extended to assumptions embedded in designs and institutions.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "purdue-toulmin",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Recovers tacit premises and tests their importance; argument analysis is extended to assumptions embedded in designs and institutions.",
+        "verification_status": "candidate"
+      }
+    ]
+  },
+  {
+    "id": "4.2",
+    "name": "Constitutive and parametric critique",
+    "domain_id": "4.0",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/4-0-critical-interrogation/4-2-constitutive-and-parametric-critique.md",
+      "blob_sha": "3f4bb2c8e69ead134a8c5f2cf6cb8aec71ab6c9c",
+      "line_start": 9,
+      "line_end": 177,
+      "route": "4-2-constitutive-and-parametric-critique.html#4-2-constitutive-and-parametric-critique"
+    },
+    "operation_ids": [
+      "4.2.1",
+      "4.2.2"
+    ],
+    "status": "source-extracted; comparative lineage candidate",
+    "scholarly_provenance": [
+      {
+        "source_id": "identity",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Constitutive identity differs from parameter change; thresholds can alter function without formal reclassification.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "sensitivity",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Constitutive identity differs from parameter change; thresholds can alter function without formal reclassification.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "concept",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Constitutive identity differs from parameter change; thresholds can alter function without formal reclassification.",
+        "verification_status": "candidate"
+      }
+    ]
+  },
+  {
+    "id": "4.3",
+    "name": "Contradiction, constraint, and failure analysis",
+    "domain_id": "4.0",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/4-0-critical-interrogation/4-3-contradiction-constraint-and-failure-analysis.md",
+      "blob_sha": "5aea2a50d4689eae7cc025077eaa4376e0c3e221",
+      "line_start": 9,
+      "line_end": 159,
+      "route": "4-3-contradiction-constraint-and-failure-analysis.html#4-3-contradiction-constraint-and-failure-analysis"
+    },
+    "operation_ids": [
+      "4.3.1",
+      "4.3.2"
+    ],
+    "status": "source-extracted; comparative lineage candidate",
+    "scholarly_provenance": [
+      {
+        "source_id": "systems",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Conflicting requirements and feedback that erodes enabling conditions are system mechanisms; tension alone does not prove systemic collapse.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "feedback",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Conflicting requirements and feedback that erodes enabling conditions are system mechanisms; tension alone does not prove systemic collapse.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "complex",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Conflicting requirements and feedback that erodes enabling conditions are system mechanisms; tension alone does not prove systemic collapse.",
+        "verification_status": "candidate"
+      }
+    ]
+  },
+  {
+    "id": "4.4",
+    "name": "Power and dependency critique",
+    "domain_id": "4.0",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/4-0-critical-interrogation/4-4-power-and-dependency-critique.md",
+      "blob_sha": "dee03e201ceae702556fd89a2e9d2a98f1fbd518",
+      "line_start": 9,
+      "line_end": 165,
+      "route": "4-4-power-and-dependency-critique.html#4-4-power-and-dependency-critique"
+    },
+    "operation_ids": [
+      "4.4.1",
+      "4.4.2"
+    ],
+    "status": "source-extracted; comparative lineage candidate",
+    "scholarly_provenance": [
+      {
+        "source_id": "power",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Dependence and constrained options bear on leverage; distinguish capacity, observed exercise and normative judgment.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "institution",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Dependence and constrained options bear on leverage; distinguish capacity, observed exercise and normative judgment.",
+        "verification_status": "candidate"
+      }
+    ]
+  },
+  {
+    "id": "4.5",
+    "name": "Ideological and normative critique",
+    "domain_id": "4.0",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/4-0-critical-interrogation/4-5-ideological-and-normative-critique.md",
+      "blob_sha": "8b402634b07f09cfd9f38f5b0094ce4d0081d751",
+      "line_start": 9,
+      "line_end": 165,
+      "route": "4-5-ideological-and-normative-critique.html#4-5-ideological-and-normative-critique"
+    },
+    "operation_ids": [
+      "4.5.1",
+      "4.5.2"
+    ],
+    "status": "source-extracted; comparative lineage candidate",
+    "scholarly_provenance": [
+      {
+        "source_id": "critical",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Reconstructs a critique and separates evaluative constraints from underdetermined technical arrangements; no particular doctrine is required.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "ethics",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Reconstructs a critique and separates evaluative constraints from underdetermined technical arrangements; no particular doctrine is required.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "design",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Reconstructs a critique and separates evaluative constraints from underdetermined technical arrangements; no particular doctrine is required.",
+        "verification_status": "candidate"
+      }
+    ]
+  },
+  {
+    "id": "4.6",
+    "name": "Epistemological critique and adversarial testing",
+    "domain_id": "4.0",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/4-0-critical-interrogation/4-6-epistemological-critique-and-adversarial-testing.md",
+      "blob_sha": "59ffd7c7511c2a777727e11f4900e243fa1d7345",
+      "line_start": 9,
+      "line_end": 167,
+      "route": "4-6-epistemological-critique-and-adversarial-testing.html#4-6-epistemological-critique-and-adversarial-testing"
+    },
+    "operation_ids": [
+      "4.6.1",
+      "4.6.2"
+    ],
+    "status": "source-extracted; comparative lineage candidate",
+    "scholarly_provenance": [
+      {
+        "source_id": "argument",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Tests favorable claims with hard cases and symmetry of evidential standards; no single counterexample invalidates all scope.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "experimental",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Tests favorable claims with hard cases and symmetry of evidential standards; no single counterexample invalidates all scope.",
+        "verification_status": "candidate"
+      }
+    ]
+  },
+  {
+    "id": "4.7",
+    "name": "Formation and revision of objectives",
+    "domain_id": "4.0",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/4-0-critical-interrogation/4-7-formation-and-revision-of-objectives.md",
+      "blob_sha": "921970f0646efde5edc4d68956f6080da7d1fe5e",
+      "line_start": 9,
+      "line_end": 251,
+      "route": "4-7-formation-and-revision-of-objectives.html#4-7-formation-and-revision-of-objectives"
+    },
+    "operation_ids": [
+      "4.7.1",
+      "4.7.2",
+      "4.7.3"
+    ],
+    "status": "source-extracted; comparative lineage candidate",
+    "scholarly_provenance": [
+      {
+        "source_id": "choice",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Preferences and purposes can depend on available options and institutional conditions; procedure must distinguish elicitation from authority to revise.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "stakeholders",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Preferences and purposes can depend on available options and institutional conditions; procedure must distinguish elicitation from authority to revise.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "institution",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Preferences and purposes can depend on available options and institutional conditions; procedure must distinguish elicitation from authority to revise.",
+        "verification_status": "candidate"
+      }
+    ]
+  },
+  {
+    "id": "5.1",
+    "name": "Possibilistic thinking",
+    "domain_id": "5.0",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/5-0-analysis-of-possibility/5-1-possibilistic-thinking.md",
+      "blob_sha": "3c2f917d67d6f975d2411c3d15cbb568a78d0aec",
+      "line_start": 9,
+      "line_end": 181,
+      "route": "5-1-possibilistic-thinking.html#5-1-possibilistic-thinking"
+    },
+    "operation_ids": [
+      "5.1.1",
+      "5.1.2"
+    ],
+    "status": "source-extracted; comparative lineage candidate",
+    "scholarly_provenance": [
+      {
+        "source_id": "design",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Recombines functions and alters enabling conditions to generate options; conceivable configurations are not necessarily feasible.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "arch",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Recombines functions and alters enabling conditions to generate options; conceivable configurations are not necessarily feasible.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "capability",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Recombines functions and alters enabling conditions to generate options; conceivable configurations are not necessarily feasible.",
+        "verification_status": "candidate"
+      }
+    ]
+  },
+  {
+    "id": "5.2",
+    "name": "Counterfactual thinking",
+    "domain_id": "5.0",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/5-0-analysis-of-possibility/5-2-counterfactual-thinking.md",
+      "blob_sha": "ea5dcbcbdcafec41abc17d982a56a68e215c26ba",
+      "line_start": 9,
+      "line_end": 189,
+      "route": "5-2-counterfactual-thinking.html#5-2-counterfactual-thinking"
+    },
+    "operation_ids": [
+      "5.2.1",
+      "5.2.2"
+    ],
+    "status": "source-extracted; comparative lineage candidate",
+    "scholarly_provenance": [
+      {
+        "source_id": "counterfactual",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Alternative histories require controlled departures and credible comparisons; metaphysical alternatives and empirical counterfactual identification differ.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "causation",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Alternative histories require controlled departures and credible comparisons; metaphysical alternatives and empirical counterfactual identification differ.",
+        "verification_status": "candidate"
+      }
+    ]
+  },
+  {
+    "id": "5.3",
+    "name": "Parametric and configurational thinking",
+    "domain_id": "5.0",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/5-0-analysis-of-possibility/5-3-parametric-and-configurational-thinking.md",
+      "blob_sha": "3fe084027ef01cf20a8174d7bccd3975f7e92c4f",
+      "line_start": 9,
+      "line_end": 181,
+      "route": "5-3-parametric-and-configurational-thinking.html#5-3-parametric-and-configurational-thinking"
+    },
+    "operation_ids": [
+      "5.3.1",
+      "5.3.2"
+    ],
+    "status": "source-extracted; comparative lineage candidate",
+    "scholarly_provenance": [
+      {
+        "source_id": "sensitivity",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Parameter variation and interactions are tested independently and jointly; changes may also alter the model structure.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "experimental",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Parameter variation and interactions are tested independently and jointly; changes may also alter the model structure.",
+        "verification_status": "candidate"
+      }
+    ]
+  },
+  {
+    "id": "5.4",
+    "name": "Functional equivalence and substitution",
+    "domain_id": "5.0",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/5-0-analysis-of-possibility/5-4-functional-equivalence-and-substitution.md",
+      "blob_sha": "7345585cd9d1754b7da2c323d0f2be9bd0b4c788",
+      "line_start": 9,
+      "line_end": 155,
+      "route": "5-4-functional-equivalence-and-substitution.html#5-4-functional-equivalence-and-substitution"
+    },
+    "operation_ids": [
+      "5.4.1",
+      "5.4.2"
+    ],
+    "status": "source-extracted; comparative lineage candidate",
+    "scholarly_provenance": [
+      {
+        "source_id": "designreq",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Substitution requires matching stated functions and conditions while noticing incidental services; equivalence depends on the performance criterion.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "arch",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Substitution requires matching stated functions and conditions while noticing incidental services; equivalence depends on the performance criterion.",
+        "verification_status": "candidate"
+      }
+    ]
+  },
+  {
+    "id": "5.5",
+    "name": "Architectural and design thinking",
+    "domain_id": "5.0",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/5-0-analysis-of-possibility/5-5-architectural-and-design-thinking.md",
+      "blob_sha": "351e22bf223b574ba8efe94f4c3b0db5af26b354",
+      "line_start": 9,
+      "line_end": 169,
+      "route": "5-5-architectural-and-design-thinking.html#5-5-architectural-and-design-thinking"
+    },
+    "operation_ids": [
+      "5.5.1",
+      "5.5.2"
+    ],
+    "status": "source-extracted; comparative lineage candidate",
+    "scholarly_provenance": [
+      {
+        "source_id": "arch",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Interfaces, responsibilities and exception scenarios connect architecture to usable outcomes; structural diagrams alone do not ensure reliable handoffs.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "designreq",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Interfaces, responsibilities and exception scenarios connect architecture to usable outcomes; structural diagrams alone do not ensure reliable handoffs.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "stakeholders",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Interfaces, responsibilities and exception scenarios connect architecture to usable outcomes; structural diagrams alone do not ensure reliable handoffs.",
+        "verification_status": "candidate"
+      }
+    ]
+  },
+  {
+    "id": "5.6",
+    "name": "Modal differentiation and possibility frontier",
+    "domain_id": "5.0",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/5-0-analysis-of-possibility/5-6-modal-differentiation-and-possibility-frontier.md",
+      "blob_sha": "4a016f7dc3fff419e7d5afca5b4f5e7efbca8344",
+      "line_start": 9,
+      "line_end": 173,
+      "route": "5-6-modal-differentiation-and-possibility-frontier.html#5-6-modal-differentiation-and-possibility-frontier"
+    },
+    "operation_ids": [
+      "5.6.1",
+      "5.6.2"
+    ],
+    "status": "source-extracted; comparative lineage candidate",
+    "scholarly_provenance": [
+      {
+        "source_id": "modal",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Distinguishes possibility, readiness, resources and transition; philosophical modality and practical feasibility use different tests.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "evaluation",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Distinguishes possibility, readiness, resources and transition; philosophical modality and practical feasibility use different tests.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "capability",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Distinguishes possibility, readiness, resources and transition; philosophical modality and practical feasibility use different tests.",
+        "verification_status": "candidate"
+      }
+    ]
+  },
+  {
+    "id": "5.7",
+    "name": "Discovery and intellectual creativity",
+    "domain_id": "5.0",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/5-0-analysis-of-possibility/5-7-discovery-and-intellectual-creativity.md",
+      "blob_sha": "06fcf797bc256ef8ac21336105014deff8d835b4",
+      "line_start": 9,
+      "line_end": 245,
+      "route": "5-7-discovery-and-intellectual-creativity.html#5-7-discovery-and-intellectual-creativity"
+    },
+    "operation_ids": [
+      "5.7.1",
+      "5.7.2",
+      "5.7.3"
+    ],
+    "status": "source-extracted; comparative lineage candidate",
+    "scholarly_provenance": [
+      {
+        "source_id": "creativity",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Surprise, analogical mapping and altering fixed choices generate alternatives; novelty does not establish value or viability.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "analogy",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Surprise, analogical mapping and altering fixed choices generate alternatives; novelty does not establish value or viability.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "design",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Surprise, analogical mapping and altering fixed choices generate alternatives; novelty does not establish value or viability.",
+        "verification_status": "candidate"
+      }
+    ]
+  },
+  {
+    "id": "6.1",
+    "name": "Evidential and epistemic judgment",
+    "domain_id": "6.0",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/6-0-evaluation-and-intellectual-judgment/6-1-evidential-and-epistemic-judgment.md",
+      "blob_sha": "19c78a371ba9b580b0e8d08b4fe03cb366780af1",
+      "line_start": 9,
+      "line_end": 173,
+      "route": "6-1-evidential-and-epistemic-judgment.html#6-1-evidential-and-epistemic-judgment"
+    },
+    "operation_ids": [
+      "6.1.1",
+      "6.1.2"
+    ],
+    "status": "source-extracted; comparative lineage candidate",
+    "scholarly_provenance": [
+      {
+        "source_id": "w3c-prov-dm-2013",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Reviews chains and independence across evidence streams; system-review rules are domain-sensitive and provenance alone cannot settle reliability.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "cochrane-ch4",
+        "relation_type": "conceptual_affinity",
+        "verification_status": "verified",
+        "rationale": "The systematic-review discipline of distinguishing studies from reports exemplifies the difference between documents and underlying independent evidence. Domain-specific rules do not transfer automatically to arbitrary inquiries."
+      }
+    ]
+  },
+  {
+    "id": "6.2",
+    "name": "Comparative and contextual judgment",
+    "domain_id": "6.0",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/6-0-evaluation-and-intellectual-judgment/6-2-comparative-and-contextual-judgment.md",
+      "blob_sha": "702a45035460a50cba3499685e4bb6b8381dc607",
+      "line_start": 9,
+      "line_end": 177,
+      "route": "6-2-comparative-and-contextual-judgment.html#6-2-comparative-and-contextual-judgment"
+    },
+    "operation_ids": [
+      "6.2.1",
+      "6.2.2"
+    ],
+    "status": "source-extracted; comparative lineage candidate",
+    "scholarly_provenance": [
+      {
+        "source_id": "policy",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Requires fair baselines and contextual transfer conditions; comparisons cannot erase relevant institutional or material differences.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "experiment",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Requires fair baselines and contextual transfer conditions; comparisons cannot erase relevant institutional or material differences.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "validation",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Requires fair baselines and contextual transfer conditions; comparisons cannot erase relevant institutional or material differences.",
+        "verification_status": "candidate"
+      }
+    ]
+  },
+  {
+    "id": "6.3",
+    "name": "Normative reasoning and objective constitution",
+    "domain_id": "6.0",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/6-0-evaluation-and-intellectual-judgment/6-3-normative-reasoning-and-objective-constitution.md",
+      "blob_sha": "dcba046b86209a2ec0244b6ad783e4a67c5660d9",
+      "line_start": 9,
+      "line_end": 181,
+      "route": "6-3-normative-reasoning-and-objective-constitution.html#6-3-normative-reasoning-and-objective-constitution"
+    },
+    "operation_ids": [
+      "6.3.1",
+      "6.3.2"
+    ],
+    "status": "source-extracted; comparative lineage candidate",
+    "scholarly_provenance": [
+      {
+        "source_id": "ethics",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Separates indicators from ends and binding limits from compensable losses; economic valuation alone cannot settle rights.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "policy",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Separates indicators from ends and binding limits from compensable losses; economic valuation alone cannot settle rights.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "designreq",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Separates indicators from ends and binding limits from compensable losses; economic valuation alone cannot settle rights.",
+        "verification_status": "candidate"
+      }
+    ]
+  },
+  {
+    "id": "6.4",
+    "name": "Objective plurality and multi-agent judgment",
+    "domain_id": "6.0",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/6-0-evaluation-and-intellectual-judgment/6-4-objective-plurality-and-multi-agent-judgment.md",
+      "blob_sha": "1438d0046b9a57b4d7a6eecafefcd0450b580ec1",
+      "line_start": 9,
+      "line_end": 179,
+      "route": "6-4-objective-plurality-and-multi-agent-judgment.html#6-4-objective-plurality-and-multi-agent-judgment"
+    },
+    "operation_ids": [
+      "6.4.1",
+      "6.4.2"
+    ],
+    "status": "source-extracted; comparative lineage candidate",
+    "scholarly_provenance": [
+      {
+        "source_id": "socialchoice",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Collective outcomes depend on preference aggregation and authority; formal voting results do not independently legitimate rules.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "stakeholders",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Collective outcomes depend on preference aggregation and authority; formal voting results do not independently legitimate rules.",
+        "verification_status": "candidate"
+      }
+    ]
+  },
+  {
+    "id": "6.5",
+    "name": "Feasibility, viability, and robustness reasoning",
+    "domain_id": "6.0",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/6-0-evaluation-and-intellectual-judgment/6-5-feasibility-viability-and-robustness-reasoning.md",
+      "blob_sha": "ba7efbc95de67b3d412f4d2473928d5808c1e7f0",
+      "line_start": 9,
+      "line_end": 179,
+      "route": "6-5-feasibility-viability-and-robustness-reasoning.html#6-5-feasibility-viability-and-robustness-reasoning"
+    },
+    "operation_ids": [
+      "6.5.1",
+      "6.5.2"
+    ],
+    "status": "source-extracted; comparative lineage candidate",
+    "scholarly_provenance": [
+      {
+        "source_id": "risk",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Separates startup readiness, continuity and stress performance; readiness ratings are not lifecycle viability guarantees.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "evaluation",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Separates startup readiness, continuity and stress performance; readiness ratings are not lifecycle viability guarantees.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "robust",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Separates startup readiness, continuity and stress performance; readiness ratings are not lifecycle viability guarantees.",
+        "verification_status": "candidate"
+      }
+    ]
+  },
+  {
+    "id": "6.6",
+    "name": "Trade-off and opportunity reasoning",
+    "domain_id": "6.0",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/6-0-evaluation-and-intellectual-judgment/6-6-trade-off-and-opportunity-reasoning.md",
+      "blob_sha": "1599510815b8130aa39a7168306b6d53d33d6c67",
+      "line_start": 9,
+      "line_end": 175,
+      "route": "6-6-trade-off-and-opportunity-reasoning.html#6-6-trade-off-and-opportunity-reasoning"
+    },
+    "operation_ids": [
+      "6.6.1",
+      "6.6.2"
+    ],
+    "status": "source-extracted; comparative lineage candidate",
+    "scholarly_provenance": [
+      {
+        "source_id": "opportunity",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Displaced alternatives and configuration-sensitive trade-offs require explicit scarcity and constraints; common monetary valuation is not always defensible.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "policy",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Displaced alternatives and configuration-sensitive trade-offs require explicit scarcity and constraints; common monetary valuation is not always defensible.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "sensitivity",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Displaced alternatives and configuration-sensitive trade-offs require explicit scarcity and constraints; common monetary valuation is not always defensible.",
+        "verification_status": "candidate"
+      }
+    ]
+  },
+  {
+    "id": "6.7",
+    "name": "Distributional and consequence analysis",
+    "domain_id": "6.0",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/6-0-evaluation-and-intellectual-judgment/6-7-distributional-and-consequence-analysis.md",
+      "blob_sha": "58acb648317269011d6012c56899229832a2277b",
+      "line_start": 9,
+      "line_end": 195,
+      "route": "6-7-distributional-and-consequence-analysis.html#6-7-distributional-and-consequence-analysis"
+    },
+    "operation_ids": [
+      "6.7.1",
+      "6.7.2"
+    ],
+    "status": "source-extracted; comparative lineage candidate",
+    "scholarly_provenance": [
+      {
+        "source_id": "policy",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Traces who receives costs or benefits and differentiates exposure from remedy; aggregated totals may conceal incidence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "capability",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Traces who receives costs or benefits and differentiates exposure from remedy; aggregated totals may conceal incidence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "risk",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Traces who receives costs or benefits and differentiates exposure from remedy; aggregated totals may conceal incidence.",
+        "verification_status": "candidate"
+      }
+    ]
+  },
+  {
+    "id": "6.8",
+    "name": "Epistemic adjudication",
+    "domain_id": "6.0",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/6-0-evaluation-and-intellectual-judgment/6-8-epistemic-adjudication.md",
+      "blob_sha": "9bbc1c38f4eb2c8e2cb377cc070207b01f45c01d",
+      "line_start": 9,
+      "line_end": 277,
+      "route": "6-8-epistemic-adjudication.html#6-8-epistemic-adjudication"
+    },
+    "operation_ids": [
+      "6.8.1",
+      "6.8.2",
+      "6.8.3"
+    ],
+    "status": "source-extracted; comparative lineage candidate",
+    "scholarly_provenance": [
+      {
+        "source_id": "argument",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Aligns competing claims, tests discriminating evidence and qualifies judgments; evidential comparison need not force a winner.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "causation",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Aligns competing claims, tests discriminating evidence and qualifies judgments; evidential comparison need not force a winner.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "fallibilism",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Aligns competing claims, tests discriminating evidence and qualifies judgments; evidential comparison need not force a winner.",
+        "verification_status": "candidate"
+      }
+    ]
+  },
+  {
+    "id": "6.9",
+    "name": "Uncertainty, ignorance and adaptive judgment",
+    "domain_id": "6.0",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/6-0-evaluation-and-intellectual-judgment/6-9-uncertainty-ignorance-and-adaptive-judgment.md",
+      "blob_sha": "779af34c71d4a01d6366a0a39d566490024fc6af",
+      "line_start": 9,
+      "line_end": 261,
+      "route": "6-9-uncertainty-ignorance-and-adaptive-judgment.html#6-9-uncertainty-ignorance-and-adaptive-judgment"
+    },
+    "operation_ids": [
+      "6.9.1",
+      "6.9.2",
+      "6.9.3"
+    ],
+    "status": "source-extracted; comparative lineage candidate",
+    "scholarly_provenance": [
+      {
+        "source_id": "decision",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Different forms of uncertainty require different responses; probabilities should not be manufactured when structure or knowledge is unclear.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "robust",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Different forms of uncertainty require different responses; probabilities should not be manufactured when structure or knowledge is unclear.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "risk",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Different forms of uncertainty require different responses; probabilities should not be manufactured when structure or knowledge is unclear.",
+        "verification_status": "candidate"
+      }
+    ]
+  },
+  {
+    "id": "6.10",
+    "name": "Meta-ethics of evaluation",
+    "domain_id": "6.0",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/6-0-evaluation-and-intellectual-judgment/6-10-meta-ethics-of-evaluation.md",
+      "blob_sha": "5971bdb669794d06a621f993e603d5f02c91798c",
+      "line_start": 9,
+      "line_end": 261,
+      "route": "6-10-meta-ethics-of-evaluation.html#6-10-meta-ethics-of-evaluation"
+    },
+    "operation_ids": [
+      "6.10.1",
+      "6.10.2",
+      "6.10.3"
+    ],
+    "status": "source-extracted; comparative lineage candidate",
+    "scholarly_provenance": [
+      {
+        "source_id": "ethics",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Separates the grounds, force and authority of normative propositions; comparative analysis does not presuppose a moral theory.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "socialchoice",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Separates the grounds, force and authority of normative propositions; comparative analysis does not presuppose a moral theory.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "power",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Separates the grounds, force and authority of normative propositions; comparative analysis does not presuppose a moral theory.",
+        "verification_status": "candidate"
+      }
+    ]
+  },
+  {
+    "id": "7.1",
+    "name": "Practical judgment and intervention",
+    "domain_id": "7.0",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/7-0-practical-and-transformative-thinking/7-1-practical-judgment-and-intervention.md",
+      "blob_sha": "83a7a7e539c1b3b681538d6c3ba0716d28f1a3c3",
+      "line_start": 9,
+      "line_end": 177,
+      "route": "7-1-practical-judgment-and-intervention.html#7-1-practical-judgment-and-intervention"
+    },
+    "operation_ids": [
+      "7.1.1",
+      "7.1.2"
+    ],
+    "status": "source-extracted; comparative lineage candidate",
+    "scholarly_provenance": [
+      {
+        "source_id": "decision",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Commitment and delay assessed against stakes, uncertainty and reversibility; not all obligations may be traded off.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "policy",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Commitment and delay assessed against stakes, uncertainty and reversibility; not all obligations may be traded off.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "risk",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Commitment and delay assessed against stakes, uncertainty and reversibility; not all obligations may be traded off.",
+        "verification_status": "candidate"
+      }
+    ]
+  },
+  {
+    "id": "7.2",
+    "name": "Capability and enabling-condition analysis",
+    "domain_id": "7.0",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/7-0-practical-and-transformative-thinking/7-2-capability-and-enabling-condition-analysis.md",
+      "blob_sha": "51505255ff5469b337c8d0bf1073d7316d7ce4d5",
+      "line_start": 9,
+      "line_end": 183,
+      "route": "7-2-capability-and-enabling-condition-analysis.html#7-2-capability-and-enabling-condition-analysis"
+    },
+    "operation_ids": [
+      "7.2.1",
+      "7.2.2"
+    ],
+    "status": "source-extracted; comparative lineage candidate",
+    "scholarly_provenance": [
+      {
+        "source_id": "capability",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Possession differs from authorized mobilization and developed competence; instruction alone is not a demonstrated capability.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "tacit",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Possession differs from authorized mobilization and developed competence; instruction alone is not a demonstrated capability.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "org",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Possession differs from authorized mobilization and developed competence; instruction alone is not a demonstrated capability.",
+        "verification_status": "candidate"
+      }
+    ]
+  },
+  {
+    "id": "7.3",
+    "name": "Strategic and transition thinking",
+    "domain_id": "7.0",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/7-0-practical-and-transformative-thinking/7-3-strategic-and-transition-thinking.md",
+      "blob_sha": "e7d25adaed45f219b00529c53bb7d139b00f8e38",
+      "line_start": 9,
+      "line_end": 183,
+      "route": "7-3-strategic-and-transition-thinking.html#7-3-strategic-and-transition-thinking"
+    },
+    "operation_ids": [
+      "7.3.1",
+      "7.3.2"
+    ],
+    "status": "source-extracted; comparative lineage candidate",
+    "scholarly_provenance": [
+      {
+        "source_id": "org",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Backward dependencies and forward feasible actions expose transition gaps; the desired destination may be revised.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "path",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Backward dependencies and forward feasible actions expose transition gaps; the desired destination may be revised.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "arch",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Backward dependencies and forward feasible actions expose transition gaps; the desired destination may be revised.",
+        "verification_status": "candidate"
+      }
+    ]
+  },
+  {
+    "id": "7.4",
+    "name": "Experimental, adaptive, and reproductive thinking",
+    "domain_id": "7.0",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/7-0-practical-and-transformative-thinking/7-4-experimental-adaptive-and-reproductive-thinking.md",
+      "blob_sha": "9fe56d4ada051fd43ae66530d701949d35161ce7",
+      "line_start": 9,
+      "line_end": 183,
+      "route": "7-4-experimental-adaptive-and-reproductive-thinking.html#7-4-experimental-adaptive-and-reproductive-thinking"
+    },
+    "operation_ids": [
+      "7.4.1",
+      "7.4.2"
+    ],
+    "status": "source-extracted; comparative lineage candidate",
+    "scholarly_provenance": [
+      {
+        "source_id": "experiment",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Differentiates delivered change from theoretical mechanism and normal reproduction from exceptional support; a successful pilot may not generalize.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "validation",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Differentiates delivered change from theoretical mechanism and normal reproduction from exceptional support; a successful pilot may not generalize.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "systems",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Differentiates delivered change from theoretical mechanism and normal reproduction from exceptional support; a successful pilot may not generalize.",
+        "verification_status": "candidate"
+      }
+    ]
+  },
+  {
+    "id": "7.5",
+    "name": "Experimental design and iterative learning",
+    "domain_id": "7.0",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/7-0-practical-and-transformative-thinking/7-5-experimental-design-and-iterative-learning.md",
+      "blob_sha": "e07cf71244b10eeea4f4278479f4992d4be096bf",
+      "line_start": 9,
+      "line_end": 255,
+      "route": "7-5-experimental-design-and-iterative-learning.html#7-5-experimental-design-and-iterative-learning"
+    },
+    "operation_ids": [
+      "7.5.1",
+      "7.5.2",
+      "7.5.3"
+    ],
+    "status": "source-extracted; comparative lineage candidate",
+    "scholarly_provenance": [
+      {
+        "source_id": "experimental",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Tests conjectures through appropriate learning designs and fidelity, outcome and mechanism evidence; experimental controls cannot suit every setting.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "experiment",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Tests conjectures through appropriate learning designs and fidelity, outcome and mechanism evidence; experimental controls cannot suit every setting.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "validation",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Tests conjectures through appropriate learning designs and fidelity, outcome and mechanism evidence; experimental controls cannot suit every setting.",
+        "verification_status": "candidate"
+      }
+    ]
+  },
+  {
+    "id": "8.1",
+    "name": "Selection of intellectual operations",
+    "domain_id": "8.0",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/8-0-meta-methodological-integration/8-1-selection-of-intellectual-operations.md",
+      "blob_sha": "9972e2ed950482008fc4505f41c67c3b496f4026",
+      "line_start": 9,
+      "line_end": 169,
+      "route": "8-1-selection-of-intellectual-operations.html#8-1-selection-of-intellectual-operations"
+    },
+    "operation_ids": [
+      "8.1.1",
+      "8.1.2"
+    ],
+    "status": "source-extracted; comparative lineage candidate",
+    "scholarly_provenance": [
+      {
+        "source_id": "pragmatism",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Selects a relevant inquiry operation based on uncertainty, not habit; choice and switching remain contextual.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "pluralism",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Selects a relevant inquiry operation based on uncertainty, not habit; choice and switching remain contextual.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "decision",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Selects a relevant inquiry operation based on uncertainty, not habit; choice and switching remain contextual.",
+        "verification_status": "candidate"
+      }
+    ]
+  },
+  {
+    "id": "8.2",
+    "name": "Integration across levels and perspectives",
+    "domain_id": "8.0",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/8-0-meta-methodological-integration/8-2-integration-across-levels-and-perspectives.md",
+      "blob_sha": "4c03aaf2b67a8a2fea4b0e7cfecf74ed152be872",
+      "line_start": 9,
+      "line_end": 169,
+      "route": "8-2-integration-across-levels-and-perspectives.html#8-2-integration-across-levels-and-perspectives"
+    },
+    "operation_ids": [
+      "8.2.1",
+      "8.2.2"
+    ],
+    "status": "source-extracted; comparative lineage candidate",
+    "scholarly_provenance": [
+      {
+        "source_id": "systems",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Integrates different levels and situated accounts via warranted connecting processes while preserving scopes.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "complex",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Integrates different levels and situated accounts via warranted connecting processes while preserving scopes.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "feminist",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Integrates different levels and situated accounts via warranted connecting processes while preserving scopes.",
+        "verification_status": "candidate"
+      }
+    ]
+  },
+  {
+    "id": "8.3",
+    "name": "Resolution of methodological conflict",
+    "domain_id": "8.0",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/8-0-meta-methodological-integration/8-3-resolution-of-methodological-conflict.md",
+      "blob_sha": "649fe26eaf6b1a5f639f9131c39e1bd6f6e5ec6a",
+      "line_start": 9,
+      "line_end": 159,
+      "route": "8-3-resolution-of-methodological-conflict.html#8-3-resolution-of-methodological-conflict"
+    },
+    "operation_ids": [
+      "8.3.1",
+      "8.3.2"
+    ],
+    "status": "source-extracted; comparative lineage candidate",
+    "scholarly_provenance": [
+      {
+        "source_id": "pluralism",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Diagnoses conflicting claims, terms, methods or priorities and selects apt resolution; normative disputes are not reducible to experiments.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "argument",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Diagnoses conflicting claims, terms, methods or priorities and selects apt resolution; normative disputes are not reducible to experiments.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "ethics",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Diagnoses conflicting claims, terms, methods or priorities and selects apt resolution; normative disputes are not reducible to experiments.",
+        "verification_status": "candidate"
+      }
+    ]
+  },
+  {
+    "id": "8.4",
+    "name": "Synthesis and provisional closure",
+    "domain_id": "8.0",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/8-0-meta-methodological-integration/8-4-synthesis-and-provisional-closure.md",
+      "blob_sha": "72c6e94eea8fcd85f0db8a3b0769747666783742",
+      "line_start": 9,
+      "line_end": 163,
+      "route": "8-4-synthesis-and-provisional-closure.html#8-4-synthesis-and-provisional-closure"
+    },
+    "operation_ids": [
+      "8.4.1",
+      "8.4.2"
+    ],
+    "status": "source-extracted; comparative lineage candidate",
+    "scholarly_provenance": [
+      {
+        "source_id": "fallibilism",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Provisional closure and explicit revision conditions discipline synthesis without claiming certainty.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "pragmatism",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Provisional closure and explicit revision conditions discipline synthesis without claiming certainty.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "argument",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Provisional closure and explicit revision conditions discipline synthesis without claiming certainty.",
+        "verification_status": "candidate"
+      }
+    ]
+  },
+  {
+    "id": "8.5",
+    "name": "Reflexivity and meta-methodological revision",
+    "domain_id": "8.0",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/8-0-meta-methodological-integration/8-5-reflexivity-and-meta-methodological-revision.md",
+      "blob_sha": "cf88ff03784b9ca64fd1e1751ca6845b753132cc",
+      "line_start": 9,
+      "line_end": 157,
+      "route": "8-5-reflexivity-and-meta-methodological-revision.html#8-5-reflexivity-and-meta-methodological-revision"
+    },
+    "operation_ids": [
+      "8.5.1",
+      "8.5.2"
+    ],
+    "status": "source-extracted; comparative lineage candidate",
+    "scholarly_provenance": [
+      {
+        "source_id": "metacog",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Analyst influence and incremental method contribution require reflexivity and comparative checks; self-evaluation is not independent validation.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "feminist",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Analyst influence and incremental method contribution require reflexivity and comparative checks; self-evaluation is not independent validation.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "experiment",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Analyst influence and incremental method contribution require reflexivity and comparative checks; self-evaluation is not independent validation.",
+        "verification_status": "candidate"
+      }
+    ]
+  },
+  {
+    "id": "8.6",
+    "name": "Intersubjective and collective inquiry",
+    "domain_id": "8.0",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/8-0-meta-methodological-integration/8-6-intersubjective-and-collective-inquiry.md",
+      "blob_sha": "d280c4b22624c515e09beb7b524859c3ef7d1404",
+      "line_start": 9,
+      "line_end": 253,
+      "route": "8-6-intersubjective-and-collective-inquiry.html#8-6-intersubjective-and-collective-inquiry"
+    },
+    "operation_ids": [
+      "8.6.1",
+      "8.6.2",
+      "8.6.3"
+    ],
+    "status": "source-extracted; comparative lineage candidate",
+    "scholarly_provenance": [
+      {
+        "source_id": "collective",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Distributes intellectual labor, protects independent observations and validates handoffs; shared agreement may share failure modes.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "feminist",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Distributes intellectual labor, protects independent observations and validates handoffs; shared agreement may share failure modes.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "cochrane-ch4",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Distributes intellectual labor, protects independent observations and validates handoffs; shared agreement may share failure modes.",
+        "verification_status": "candidate"
+      }
+    ]
+  },
+  {
+    "id": "8.7",
+    "name": "Methodological interoperability",
+    "domain_id": "8.0",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/8-0-meta-methodological-integration/8-7-methodological-interoperability.md",
+      "blob_sha": "0d74523f4898d287c9ab7620155df99ee04fa948",
+      "line_start": 9,
+      "line_end": 253,
+      "route": "8-7-methodological-interoperability.html#8-7-methodological-interoperability"
+    },
+    "operation_ids": [
+      "8.7.1",
+      "8.7.2",
+      "8.7.3"
+    ],
+    "status": "source-extracted; comparative lineage candidate",
+    "scholarly_provenance": [
+      {
+        "source_id": "pluralism",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Distinguishes complementarity, translation, substitution and conflict; common representations can lose meaning.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "models",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Distinguishes complementarity, translation, substitution and conflict; common representations can lose meaning.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "designreq",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Distinguishes complementarity, translation, substitution and conflict; common representations can lose meaning.",
+        "verification_status": "candidate"
+      }
+    ]
+  },
+  {
+    "id": "8.8",
+    "name": "Methodological economy and closure",
+    "domain_id": "8.0",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/8-0-meta-methodological-integration/8-8-methodological-economy-and-closure.md",
+      "blob_sha": "d291c0fc400b112f723de4d257ccfc28d630b461",
+      "line_start": 9,
+      "line_end": 231,
+      "route": "8-8-methodological-economy-and-closure.html#8-8-methodological-economy-and-closure"
+    },
+    "operation_ids": [
+      "8.8.1",
+      "8.8.2",
+      "8.8.3"
+    ],
+    "status": "source-extracted; comparative lineage candidate",
+    "scholarly_provenance": [
+      {
+        "source_id": "decision",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Compares expected contribution of additional inquiry with time, burden and opportunity cost; independent obligations can override pure economy.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "opportunity",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Compares expected contribution of additional inquiry with time, burden and opportunity cost; independent obligations can override pure economy.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "policy",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Compares expected contribution of additional inquiry with time, burden and opportunity cost; independent obligations can override pure economy.",
+        "verification_status": "candidate"
+      }
+    ]
+  },
+  {
+    "id": "8.9",
+    "name": "Methodological validation",
+    "domain_id": "8.0",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/8-0-meta-methodological-integration/8-9-methodological-validation.md",
+      "blob_sha": "e3da311292c1a838c25980740bdecccfd9d27686",
+      "line_start": 9,
+      "line_end": 231,
+      "route": "8-9-methodological-validation.html#8-9-methodological-validation"
+    },
+    "operation_ids": [
+      "8.9.1",
+      "8.9.2",
+      "8.9.3"
+    ],
+    "status": "source-extracted; comparative lineage candidate",
+    "scholarly_provenance": [
+      {
+        "source_id": "experimental",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Formulates bounded claims, controls practitioner variation and compares component contribution and cost; tests require execution, not just protocol.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "experiment",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Formulates bounded claims, controls practitioner variation and compares component contribution and cost; tests require execution, not just protocol.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "validation",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Formulates bounded claims, controls practitioner variation and compares component contribution and cost; tests require execution, not just protocol.",
+        "verification_status": "candidate"
+      }
+    ]
+  }
+]

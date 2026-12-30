@@ -8,6 +8,10 @@ folder: 10-0-tools-and-techniques-for-thinking-and-analysis
 
 ## 10.7 Practical and transformative thinking
 
+![Consider Intervention and capacity gaps in relation to Transition, pilots and reproduction; outcome: Select action and learning tools.](images/v3-dev/method-10-7-practical-and-transformative-thinking.png)
+
+*Analytical aid: Consider Intervention and capacity gaps in relation to Transition, pilots and reproduction; outcome: Select action and learning tools.*
+
 7.X Integrated use. Input — a justified aim, present capabilities, and a decision horizon. Process — choose a proportionate commitment, trace the transition, and test delivery, effects, and continuity. Output — an executable action or a justified deferral, with authority, safeguards, learning criteria, and recovery arrangements.
 
 Review.  Can the responsible party act in time and undo foreseeable harm? Return any capability gaps to 7.2.

@@ -1,0 +1,127 @@
+{
+  "id": "7.3.2",
+  "name": "Reason forward from present agency",
+  "domain_id": "7.0",
+  "component_id": "7.3",
+  "source": {
+    "edition": "2.0",
+    "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+    "path": "pages/7-0-practical-and-transformative-thinking/7-3-strategic-and-transition-thinking.md",
+    "blob_sha": "e7d25adaed45f219b00529c53bb7d139b00f8e38",
+    "line_start": 101,
+    "line_end": 170,
+    "route": "7-3-strategic-and-transition-thinking.html#7-3-2-reason-forward-from-present-agency"
+  },
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "status": "draft normalized natural-language contract; formal semantics and author review pending",
+  "source_fields": {
+    "in_practice": "Ask what the first action changes about the next. A temporary administrator may preserve continuity while gaining an interest in delaying transfer. Specify who controls the handover and what happens if it stalls.",
+    "definition": "Reasoning forward from present agency is the transition operation that starts from what identifiable actors can do now and traces how each candidate first move changes options, constituencies, dependencies, and incentives for the next step. It specifies handover control and stall provisions for intermediate states, distinguishing a step that advances a reachable pathway from one that merely produces immediate output or creates lock-in.",
+    "purpose": "Backward reasoning can certify a path that nobody present can or will walk. Forward reasoning starts instead from actual agency: existing actors, resources, authority, and incentives. It asks what each available first move does to the conditions for the next. Its concern is endogeneity: interventions change the situation they intervene in. A temporary administrator preserves continuity while acquiring an interest in permanence; a pilot creates defenders and opponents; a first concession alters bargaining positions.\n\nSteps are not neutral progress; they redistribute power, create constituencies, and open or close options. Done well, this operation chooses first moves for what they make possible next, specifies handover control, and states what happens if the process stalls, because who benefits from a stall is a design question.\n\nIt completes 7.3.1: the backward chain says what must happen, forward reasoning says what present actors will do, and where they diverge lies the real transition problem. It draws on power and dependency analysis (4.4, 3.5) and feeds commitment choice in 7.1.",
+    "key_distinctions": "•\tPresent agency is what identifiable actors can do now, with real authority, resources, and incentives. It is not the agency a plan wishes existed.\n\n•\tIntermediate-state politics are the interests, constituencies, and veto points that transitional arrangements create. Intermediate states are configurations, not corridors.\n\n•\tHandover control specifies who decides that a stage is complete, by what criteria, and what happens if they decline to hand over.\n\n•\tLock-in occurs when early choices raise the costs of later alternatives until the path cannot practically be left. It can serve a transition, or it can trap one.\n\n•\tA stall is a halt at an intermediate state. Design should state who benefits from it and what counteracts it.",
+    "applicability_guidance": "Use it when choosing first steps, designing transitional arrangements, or appointing temporary authorities, and whenever a backward chain assumes cooperation that incentives do not support. The signals are temporary arrangements without sunset or handover criteria, actors named as categories (\"the community,\" \"management\") rather than parties with interests, and surprise at beneficiaries resisting a pilot's conclusion.\n\nProportionality applies: a reversible step among aligned actors needs a brief trace, while a contested transition needs actor-by-actor incentive analysis and stall provisions. Do not use it as a counsel of despair: limited agency is a finding about sequencing and capability building, not a verdict that nothing can change, and 7.2 exists because agency can be built.",
+    "input_guidance": "(1) The backward chain from 7.3.1. (2) Present actors — their authority, resources, incentives, and likely responses to each candidate first move — including opponents and the indifferent. (3) Candidate first actions actually available. (4) Handover points: where control passes, who judges readiness, and what criteria apply. Where incentives are unknown, say so and treat early steps partly as probes revealing them, sized under 7.1 so information is bought cheaply.",
+    "procedure_guidance": "**1.**\tInventory present agency: who can act, with what, what each gains or loses from proceeding, stalling, failing.\n\n**2.**\tTrace each candidate first move: options opened/closed, constituencies created, dependencies formed, opponents mobilized/demobilized.\n\n**3.**\tExamine intermediate states as configurations: who holds power, what they will defend, whether permanence by default is possible.\n\n**4.**\tSpecify handover control: deciding party, criteria, timetable, consequence of refusal or deferral.\n\n**5.**\tDesign stall provisions: sunsets, default transfers, escalating delay costs, routes bypassing blocked handover.\n\n**6.**\tCompare forward account with backward chain; name divergences (missing capability, adverse incentive, absent authority) and assign each to building, negotiation, or redesign.\n\n**7.**\tChoose the first move for its effect on the possibility space, not only output; record expected responses.",
+    "tools_and_techniques": "Forward scenario planning (§10) traces responses and option changes from an available first move. Its distortion is narrative capture: a vivid scenario mistaken for a forecast. Trace several scenarios, including a stall, and mark the observations that would distinguish them early.\n\nAn actor–incentive table (gains from proceeding, stalling, or failing, plus veto capacity) exposes handover risks compactly. Sunset and default clauses are design tools, but specifying them during analysis makes stall provisions real. Substitute methods that keep agency, incentives, and handover control explicit.",
+    "output_and_quality_guidance": "The output is a reachable next step with handover control, stall provisions, and the unresolved transition gap stated. The tests are these: the first move is performable by named actors now; each temporary arrangement has a controller, criteria, and a consequence for non-handover; and a stall is described and priced. A complete negative result — no first move advances the transition without unacceptable lock-in — redirects effort to capability building or destination revision, which is preferable to a step that forecloses the path it meant to open.",
+    "worked_example": "A newly incorporated cooperative grocery needs a manager before member governance can hire one; the backward chain requires member-elected oversight before full financial transfer. A temporary administrator from a supporting nonprofit preserves continuity, but controls information to members, builds supplier relationships in their own name, and faces renewal rewarding indispensability. Stall benefits administrator and nonprofit metrics; members bear delayed self-governance.\n\nThe design therefore specifies a fixed term with transfer as default, member access to financial records from day one, supplier contracts in the cooperative's name, a member committee judging readiness against published criteria, and an independent bookkeeping route if handover is disputed. So constrained, the first move builds conditions for its own ending. Contrast the unconstrained appointment, discovered two years later as the permanent arrangement nobody chose.",
+    "failure_modes_and_corrections": "In corridor thinking, intermediate states are treated as neutral passages rather than configurations with politics. In temporary permanence, arrangements are created without sunsets, criteria, or default transfer. In actor abstraction, categories stand in for parties with incentives. In first-step myopia, a move is chosen for immediate output while the options it destroys are ignored. In stall surprise, no provision is made for the commonest outcome, because momentum was assumed.",
+    "limits_and_handoffs": "Scenarios forecast responses that actors may conceal or change; they are hypotheses for 7.4 to test, not predictions. Forward reasoning cannot manufacture agency where none exists: that is the building work of 7.2, often the true first step. Incentive analysis can curdle into cynicism, and the corrective is empirical: trace, observe, revise. The handoff rule is that the first step travels with expected responses and stall provisions, so deviations are read against stated expectations rather than rationalized.",
+    "review_and_closure": "What does the first action change about the next? Who controls each handover, by what criteria, and what if it stalls? Which intermediate state could become permanent?",
+    "completion_check": "The review is complete when next step, handover control, and stall provisions are specified. Reopen the inquiry when actors respond unexpectedly, handover is contested, or an intermediate state hardens."
+  },
+  "procedure_steps": [
+    {
+      "number": 1,
+      "text": "Inventory present agency: who can act, with what, what each gains or loses from proceeding, stalling, failing."
+    },
+    {
+      "number": 2,
+      "text": "Trace each candidate first move: options opened/closed, constituencies created, dependencies formed, opponents mobilized/demobilized."
+    },
+    {
+      "number": 3,
+      "text": "Examine intermediate states as configurations: who holds power, what they will defend, whether permanence by default is possible."
+    },
+    {
+      "number": 4,
+      "text": "Specify handover control: deciding party, criteria, timetable, consequence of refusal or deferral."
+    },
+    {
+      "number": 5,
+      "text": "Design stall provisions: sunsets, default transfers, escalating delay costs, routes bypassing blocked handover."
+    },
+    {
+      "number": 6,
+      "text": "Compare forward account with backward chain; name divergences (missing capability, adverse incentive, absent authority) and assign each to building, negotiation, or redesign."
+    },
+    {
+      "number": 7,
+      "text": "Choose the first move for its effect on the possibility space, not only output; record expected responses."
+    }
+  ],
+  "semantic_metadata": {
+    "question_types": [
+      "transition",
+      "constructive or trace inquiry"
+    ],
+    "applicable_objects": [
+      "Present agency and constraints",
+      "First action changes later options"
+    ],
+    "required_inputs": [
+      "current agency and constraints",
+      "available actions",
+      "effects on subsequent options"
+    ],
+    "optional_inputs": null,
+    "preconditions": [
+      "Use it when choosing first steps, designing transitional arrangements, or appointing temporary authorities, and whenever a backward chain assumes cooperation that incentives do not support. The signals are temporary arrangements without sunset or handover criteria, actors named as categories (\"the community,\" \"management\") rather than parties with interests, and surprise at beneficiaries resisting a pilot's conclusion.\n\nProportionality applies: a reversible step among aligned actors needs a brief trace, while a contested transition needs actor-by-actor incentive analysis and stall provisions. Do not use it as a counsel of despair: limited agency is a finding about sequencing and capability building, not a verdict that nothing can change, and 7.2 exists because agency can be built."
+    ],
+    "expected_outputs": [
+      "Forward transition and path risks"
+    ],
+    "output_quality_criteria": [
+      "The output is a reachable next step with handover control, stall provisions, and the unresolved transition gap stated. The tests are these: the first move is performable by named actors now; each temporary arrangement has a controller, criteria, and a consequence for non-handover; and a stall is described and priced. A complete negative result — no first move advances the transition without unacceptable lock-in — redirects effort to capability building or destination revision, which is preferable to a step that forecloses the path it meant to open."
+    ],
+    "applicability_conditions": [
+      "Use it when choosing first steps, designing transitional arrangements, or appointing temporary authorities, and whenever a backward chain assumes cooperation that incentives do not support. The signals are temporary arrangements without sunset or handover criteria, actors named as categories (\"the community,\" \"management\") rather than parties with interests, and surprise at beneficiaries resisting a pilot's conclusion.\n\nProportionality applies: a reversible step among aligned actors needs a brief trace, while a contested transition needs actor-by-actor incentive analysis and stall provisions. Do not use it as a counsel of despair: limited agency is a finding about sequencing and capability building, not a verdict that nothing can change, and 7.2 exists because agency can be built."
+    ],
+    "exclusion_conditions": [
+      "Scenarios forecast responses that actors may conceal or change; they are hypotheses for 7.4 to test, not predictions. Forward reasoning cannot manufacture agency where none exists: that is the building work of 7.2, often the true first step. Incentive analysis can curdle into cynicism, and the corrective is empirical: trace, observe, revise. The handoff rule is that the first step travels with expected responses and stall provisions, so deviations are read against stated expectations rather than rationalized."
+    ],
+    "dependencies": null,
+    "complementary_operations": [],
+    "alternative_operations": null,
+    "handoff_conditions": [
+      "Scenarios forecast responses that actors may conceal or change; they are hypotheses for 7.4 to test, not predictions. Forward reasoning cannot manufacture agency where none exists: that is the building work of 7.2, often the true first step. Incentive analysis can curdle into cynicism, and the corrective is empirical: trace, observe, revise. The handoff rule is that the first step travels with expected responses and stall provisions, so deviations are read against stated expectations rather than rationalized."
+    ],
+    "epistemic_limitations": [
+      "Scenarios forecast responses that actors may conceal or change; they are hypotheses for 7.4 to test, not predictions. Forward reasoning cannot manufacture agency where none exists: that is the building work of 7.2, often the true first step. Incentive analysis can curdle into cynicism, and the corrective is empirical: trace, observe, revise. The handoff rule is that the first step travels with expected responses and stall provisions, so deviations are read against stated expectations rather than rationalized."
+    ],
+    "completion_criteria": [
+      "The review is complete when next step, handover control, and stall provisions are specified. Reopen the inquiry when actors respond unexpectedly, handover is contested, or an intermediate state hardens."
+    ],
+    "reopening_conditions": null
+  },
+  "scholarly_provenance": [
+    {
+      "source_id": "path",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Reason forward from present agency: Present agency and constraints; First action changes later options; Forward transition and path risks. Component-level rationale: Backward dependencies and forward feasible actions expose transition gaps; the desired destination may be revised. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    },
+    {
+      "source_id": "org",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Reason forward from present agency: Present agency and constraints; First action changes later options; Forward transition and path risks. Component-level rationale: Backward dependencies and forward feasible actions expose transition gaps; the desired destination may be revised. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    }
+  ],
+  "contract_review": {
+    "input_classification": "provisional information slots; missing evidence must remain explicit",
+    "criteria_form": "natural-language guidance; not machine predicates",
+    "execution_status": "not an executable operation"
+  }
+}

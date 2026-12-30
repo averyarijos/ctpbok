@@ -1,0 +1,127 @@
+{
+  "id": "1.6.2",
+  "name": "Independence of judgment",
+  "domain_id": "1.0",
+  "component_id": "1.6",
+  "source": {
+    "edition": "2.0",
+    "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+    "path": "pages/1-0-foundations/1-6-technical-rationality-and-intellectual-autonomy.md",
+    "blob_sha": "f43f7d63e096797c8c3eb3522525dc2794d6779a",
+    "line_start": 97,
+    "line_end": 160,
+    "route": "1-6-technical-rationality-and-intellectual-autonomy.html#1-6-2-independence-of-judgment"
+  },
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "status": "draft normalized natural-language contract; formal semantics and author review pending",
+  "source_fields": {
+    "in_practice": "Examine the preferred ends as critically as the proposed means. If the only way to meet a speed target destroys the time needed for careful work, reopen the target, the work design, and the authority that set it, rather than simply working more ingeniously within them.",
+    "definition": "Independence-of-judgment analysis forms a judgment from evidence and stated standards before engaging a sponsor's or one's own preferred end, then subjects that end, the authority that set it, and the pressures surrounding the inquiry to the same scrutiny applied to the means, stating grounds for reopening the end and a condition for reinstating it. It licenses examination and honest reporting, not authority to override ends that were legitimately set.",
+    "purpose": "Technical competence is easily conscripted: accepting a sponsor's end as fixed produces better ways of achieving something perhaps not worth achieving. Independence of judgment refuses this confinement — target, objective, and problem framing receive the scrutiny applied to techniques, extending to the authority that set them. Paradigm: meeting a speed target by destroying careful work calls for reopening the target, not greater ingenuity.\n\nIndependence protects inquiry in both directions. Against sponsors, it preserves the answer that the question itself was wrong; against the inquirer's own commitments, it requires favored ends to survive the same examination. It follows 1.6.1 and 1.5, and it hands off to 4.5, 4.7, and 8.5.",
+    "key_distinctions": "•\tA preferred end is the outcome a sponsor or the inquirer wants supported, and it is distinct from both the stated objective and the underlying concern, which the objective may serve badly.\n\n•\tIndependence of judgment means concluding from evidence and standards with pressures disclosed; it is not neutrality or contrarianism, both of which are defined by the sponsor's position.\n\n•\tPressure is influence other than evidence, such as funding, access, loyalty, or deadline; undisclosed pressures, rather than pressures as such, are the danger.\n\n•\tReopening means returning a settled end to question on stated grounds, with a reinstatement condition, and it is distinct from refusal.\n\n•\tAuthority to set ends is the standing (1.5.2) by which a preferred end becomes the assignment.",
+    "applicability_guidance": "Use it when inquiry is framed by a party with a preferred answer, when achieving a target requires sacrificing its purpose, or when acceptable conclusions preceded evidence. Quick use: write judgment before reading the preferred answer, then compare. Institutional use needs protections — reopening terms, disclosed pressures, dissent channel. Where ends were legitimately set (1.5.2) with no destructive trade-off, note that and proceed.",
+    "input_guidance": "(1) The preferred end as stated, with target and deadline. (2) Evidence on means and ends, kept distinct. (3) Terms of inquiry — admissible conclusions, fate of unwelcome findings. (4) A pressures inventory. (5) Standards from 1.5. An unstated but palpable preferred answer is recorded as inferred, and means-only scoping is a finding, not a silent boundary.",
+    "procedure_guidance": "**1.**\tForm a judgment first, before the preferred answer in detail — a baseline against which drift can be measured.\n\n**2.**\t**State the preferred end exactly, with author and authority.** Vague ends cannot be examined; exact ones can.\n\n**3.**\tApply the means test to the end: what it presupposes, what achieving it costs, what it excludes, what evidence would show it misconceived.\n\n**4.**\t**Check destructive compliance.** If meeting the end destroys what it protects, reopen target, work design, and authority, in widening order.\n\n**5.**\tRecover the underlying concern; a different objective may serve it better, reformulating the sponsor's own aim.\n\n**6.**\t**Compare and disclose.** Where conclusions differ, identify whether evidence, standards, or pressure explains it.\n\n**7.**\tState the reopening condition — what would change or reinstate the end. Without it, independence is temperament, not method.",
+    "tools_and_techniques": "Section 10 recommends independent review: judgment before the preferred answer, reasons compared afterward, exposing anchoring. Its distortion is theatrical independence — distance performed, sponsored conclusion delivered; the written baseline makes drift checkable. A pressures inventory complements or, in solo work, substitutes, provided the baseline is recorded first.",
+    "output_and_quality_guidance": "Independent conclusion, comparison with the preferred answer, disclosed pressures, and any reopening grounds with reinstatement condition. It passes if readers can tell what evidence compelled and where pressure might have operated. A negative result — conclusions fixed in advance — reported plainly is success, not failure.",
+    "worked_example": "A researcher is asked how to cut appointment length; the circulating preferred answer is shorter slots, more patients. Judging first from evidence — rushed-consultation complaints, repeat visits — length is not obviously the binding problem. The preferred end, stated exactly, is a throughput target presupposing slack rather than excess demand. Destructive compliance: hitting it cuts listening time, whose absence generates repeat visits, increasing the demand it was meant to absorb.\n\nThe underlying concern — timely care that resolves problems — yields another objective: fewer repeats, protected complex-case time, throughput as consequence. Output discloses contract-renewal dependence; evidence of genuine slack would reinstate the target. Contrast a savings target meetable only by abandoning the training it was for: self-applied, the operation reopens it.",
+    "failure_modes_and_corrections": "Means-only competence optimizes brilliantly inside a framing nobody has examined. Performative independence makes a conspicuous show of distance while quietly delivering the preferred answer. Substitution replaces the sponsor's end with one's own unexamined end and calls the exchange independence. Pressure denial claims a purity that commissioned inquiry does not possess, and thereby prevents the disclosure readers need. And permanent reopening treats every settled end as suspect in every task, converting a discipline into delay.",
+    "limits_and_handoffs": "Independence confers no authority to override legitimately set ends, only to examine them and report honestly. The objection that reopening ends costs access and influence is not dismissed; it requires that any compromise be disclosed rather than renamed as agreement. Hand off to 4.5, 4.7, 1.5.2, and 8.5. The output licenses claims about evidence and standards, never a claim of freedom from pressure.",
+    "review_and_closure": "What is the preferred end, who set it, by what authority? Did I judge first? Does the target destroy what it protects? Are pressures disclosed?",
+    "completion_check": "The review is complete when conclusion, comparison, pressures, and reopening condition are written. Reopen the inquiry when target, terms, or funding changes."
+  },
+  "procedure_steps": [
+    {
+      "number": 1,
+      "text": "Form a judgment first, before the preferred answer in detail — a baseline against which drift can be measured."
+    },
+    {
+      "number": 2,
+      "text": "**State the preferred end exactly, with author and authority.** Vague ends cannot be examined; exact ones can."
+    },
+    {
+      "number": 3,
+      "text": "Apply the means test to the end: what it presupposes, what achieving it costs, what it excludes, what evidence would show it misconceived."
+    },
+    {
+      "number": 4,
+      "text": "**Check destructive compliance.** If meeting the end destroys what it protects, reopen target, work design, and authority, in widening order."
+    },
+    {
+      "number": 5,
+      "text": "Recover the underlying concern; a different objective may serve it better, reformulating the sponsor's own aim."
+    },
+    {
+      "number": 6,
+      "text": "**Compare and disclose.** Where conclusions differ, identify whether evidence, standards, or pressure explains it."
+    },
+    {
+      "number": 7,
+      "text": "State the reopening condition — what would change or reinstate the end. Without it, independence is temperament, not method."
+    }
+  ],
+  "semantic_metadata": {
+    "question_types": [
+      "technical-normative",
+      "comparative or discriminating inquiry"
+    ],
+    "applicable_objects": [
+      "Given ends and constraints",
+      "Consequences of available means"
+    ],
+    "required_inputs": [
+      "proposed ends and means",
+      "constraints",
+      "consequences and alternatives"
+    ],
+    "optional_inputs": null,
+    "preconditions": [
+      "Use it when inquiry is framed by a party with a preferred answer, when achieving a target requires sacrificing its purpose, or when acceptable conclusions preceded evidence. Quick use: write judgment before reading the preferred answer, then compare. Institutional use needs protections — reopening terms, disclosed pressures, dissent channel. Where ends were legitimately set (1.5.2) with no destructive trade-off, note that and proceed."
+    ],
+    "expected_outputs": [
+      "Retain or reopen ends and means"
+    ],
+    "output_quality_criteria": [
+      "Independent conclusion, comparison with the preferred answer, disclosed pressures, and any reopening grounds with reinstatement condition. It passes if readers can tell what evidence compelled and where pressure might have operated. A negative result — conclusions fixed in advance — reported plainly is success, not failure."
+    ],
+    "applicability_conditions": [
+      "Use it when inquiry is framed by a party with a preferred answer, when achieving a target requires sacrificing its purpose, or when acceptable conclusions preceded evidence. Quick use: write judgment before reading the preferred answer, then compare. Institutional use needs protections — reopening terms, disclosed pressures, dissent channel. Where ends were legitimately set (1.5.2) with no destructive trade-off, note that and proceed."
+    ],
+    "exclusion_conditions": [
+      "Independence confers no authority to override legitimately set ends, only to examine them and report honestly. The objection that reopening ends costs access and influence is not dismissed; it requires that any compromise be disclosed rather than renamed as agreement. Hand off to 4.5, 4.7, 1.5.2, and 8.5. The output licenses claims about evidence and standards, never a claim of freedom from pressure."
+    ],
+    "dependencies": null,
+    "complementary_operations": [],
+    "alternative_operations": null,
+    "handoff_conditions": [
+      "Independence confers no authority to override legitimately set ends, only to examine them and report honestly. The objection that reopening ends costs access and influence is not dismissed; it requires that any compromise be disclosed rather than renamed as agreement. Hand off to 4.5, 4.7, 1.5.2, and 8.5. The output licenses claims about evidence and standards, never a claim of freedom from pressure."
+    ],
+    "epistemic_limitations": [
+      "Independence confers no authority to override legitimately set ends, only to examine them and report honestly. The objection that reopening ends costs access and influence is not dismissed; it requires that any compromise be disclosed rather than renamed as agreement. Hand off to 4.5, 4.7, 1.5.2, and 8.5. The output licenses claims about evidence and standards, never a claim of freedom from pressure."
+    ],
+    "completion_criteria": [
+      "The review is complete when conclusion, comparison, pressures, and reopening condition are written. Reopen the inquiry when target, terms, or funding changes."
+    ],
+    "reopening_conditions": null
+  },
+  "scholarly_provenance": [
+    {
+      "source_id": "ethics",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Independence of judgment: Given ends and constraints; Consequences of available means; Retain or reopen ends and means. Component-level rationale: Separates capability and performance requirements from their ends and authority; technical requirements do not independently justify purposes. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    },
+    {
+      "source_id": "designreq",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Independence of judgment: Given ends and constraints; Consequences of available means; Retain or reopen ends and means. Component-level rationale: Separates capability and performance requirements from their ends and authority; technical requirements do not independently justify purposes. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    }
+  ],
+  "contract_review": {
+    "input_classification": "provisional information slots; missing evidence must remain explicit",
+    "criteria_form": "natural-language guidance; not machine predicates",
+    "execution_status": "not an executable operation"
+  }
+}

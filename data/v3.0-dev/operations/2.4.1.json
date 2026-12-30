@@ -1,0 +1,115 @@
+{
+  "id": "2.4.1",
+  "name": "Choose the unit",
+  "domain_id": "2.0",
+  "component_id": "2.4",
+  "source": {
+    "edition": "2.0",
+    "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+    "path": "pages/2-0-constitution-of-inquiry/2-4-abstraction-and-analytical-levels.md",
+    "blob_sha": "96ad06c80bc76379c46b134f7b85bb6f065045de",
+    "line_start": 39,
+    "line_end": 92,
+    "route": "2-4-abstraction-and-analytical-levels.html#2-4-1-choose-the-unit"
+  },
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "status": "draft normalized natural-language contract; formal semantics and author review pending",
+  "source_fields": {
+    "in_practice": "Name the entity about which the claim is made and the unit actually observed. A survey of meetings, for example, may show frequent opportunities to speak while saying little about how many distinct people exercised them.",
+    "definition": "Choosing the unit is the alignment audit that compares the entity a claim is about with the unit actually observed or counted, together with the denominator that turns counts into rates and the treatment of repeats and missing units. Where the two diverge, it requires the claim, the evidence, or an explicit bridge with stated assumptions to change, and its output is a defensible claim at the level the evidence supports; explaining a transition between levels (2.4.2) begins only once those levels are named. Record a unit’s relative role (whole, constituent, or both in different relations) and the level of the asserted property.",
+    "purpose": "Many errors are unit errors before they are anything else: count events and claim something about people, count people and claim something about households, average over organizations and claim something about workers. The numbers can be accurate while the inference is false, because the entity in the evidence is not the entity in the conclusion. This operation names the two side by side, early enough to correct data collection, sampling, and denominators rather than explain them away.\n\nDone well, it changes what gets counted: a participation study counts distinct speakers and their distribution, not speaking opportunities; a service evaluation counts people served, treating repeat visits as intensity rather than reach. It follows boundary determination (2.3), which sets who is inside the scope, and precedes mechanism claims (3.1), since a mechanism must be located at a level before it can be traced.",
+    "key_distinctions": "The unit of observation is what was counted, such as meetings, visits, transactions, or responses, whereas the unit of analysis is what the claim describes, such as members, patients, households, or organizations. The denominator turns a count into a rate, and choosing it is choosing a claim, since incidents per employee, per hour, and per shift tell different stories.\n\nRepeat counting inflates apparent reach when the same unit recurs, and coarse aggregation conceals finer distribution in averages. A collective unit such as a team may be treated as one actor or as a set of members, but a claim must pick one treatment and keep it.",
+    "applicability_guidance": "Use it whenever evidence and conclusion could concern different entities: surveys describing organizations, administrative records describing people, group averages applied to individuals, event counts read as prevalence. A quick inquiry names both units and the denominator in one sentence; research or contested evaluation audits the chain from record to claim. It adds little when observation and claim transparently share a unit.",
+    "input_guidance": "The intended claim with its entity explicit — not \"participation rose\" but \"the share of members who spoke at least once rose.\" The records as collected, with their unit, identifiers, and known exclusions. The denominator population and its source. Whether repeats can be identified; if not, reach and distribution remain unknowable and only volume claims are defensible. Where the ideal unit cannot be observed, state the assumption linking observed to claimed unit and mark every conclusion depending on it.",
+    "procedure_guidance": "**1.**\tWrite the claim with its entity named; a sentence without an entity does not yet know what it is about.\n\n**2.**\tName the unit in the records, including how repeats and missing units arise.\n\n**3.**\tCompare the two: where they match, record the denominator; where they differ, change the claim, change the evidence, or build an explicit bridge with stated assumptions.\n\n4.\tCheck repeats: can distinct entities be identified, and what share of the count is recurrence? 5.\n\nCheck missing units: who in the claimed population never appears, and does that bias the claim or only limit its scope? 6. Restate the defensible claim at the level the evidence supports, with the denominator attached.",
+    "tools_and_techniques": "Section 10 recommends the unit-of-analysis audit: distinguish the unit counted from the unit described; check repeats and missing units, in a short table revisited before reporting. Its distortion is formalism: the table can be correct while the prose drifts, so audit the final sentences too. A denominator check recomputes rates on alternative bases; disaggregation tests whether an average describes anyone. Substitutes must preserve the inference that evidence and claim concern the same entity, or that the gap is explicit.",
+    "output_and_quality_guidance": "The output is a defensible unit, denominator, and level of inference, stated in the finding rather than buried in a methods note. Every percentage's base can be named; distinct entities are not claimed where only events were counted; the population covered and omitted is clear. A narrowed claim — volume instead of reach, meetings instead of members — is a complete negative result, with the stronger claim listed as requiring different data. Publishing the strong claim on weak units is the failure.",
+    "worked_example": "Researchers studying a community organization's democracy survey its meetings, find frequent speaking opportunities, and initially report broad participation. The audit names the mismatch: unit observed, the meeting; claim, about members. Reworking records by distinct speaker shows a small, stable minority exercising most opportunities and many members never speaking in the period.\n\nTwo claims at proper levels replace one: meetings reliably provide opportunities, and participation is concentrated — the second, invisible at meeting level, being the one relevant to democratic aims. Contrast a clinic counting appointments to claim expanded access, where volume rises through repeat visits while distinct patients served is flat: only the volume claim survives.",
+    "failure_modes_and_corrections": "The ecological fallacy infers individual behavior from group data, whereas the atomistic fallacy infers group properties from individuals while ignoring structure. Denominator drift changes the base between comparisons, and repeat inflation reads events as people. Average-person reasoning treats a mean as a typical member under a skewed distribution. CTP misuse cites 2.4.1 while leaving the headline at the wrong level, or audits so elaborately that a simple aligned count is delayed past usefulness.",
+    "limits_and_handoffs": "Choosing the unit cannot decide which level matters most; that depends on the question (2.6) and where the mechanism operates (3.1). Nor can it repair records whose unit is unfixable — only narrow the claim. That units are constructed does not make them arbitrary: evidence disciplines the choice, because some units cannot carry some claims.\n\nHand aligned units to 2.4.2 when claims cross levels, to 2.7 when the abstraction itself needs scrutiny, and to 8.2 when levels must be integrated. Never describe an entity finer or broader than the unit observed unless the bridge is stated and defended.",
+    "review_and_closure": "What entity is this claim about, and what was counted? What is the denominator, and who is missing from it? How much of the count is recurrence?",
+    "completion_check": "The review is complete when claim entity, observed unit, and denominator are named together, repeats and missing units are checked, and the claim sits at the level the evidence supports. Reopen the inquiry when datasets merge, groupings change, or the finding is applied at a different level. Where constitutive scope changes, record the boundary, mediation and warrant before extending the result."
+  },
+  "procedure_steps": [
+    {
+      "number": 1,
+      "text": "Write the claim with its entity named; a sentence without an entity does not yet know what it is about."
+    },
+    {
+      "number": 2,
+      "text": "Name the unit in the records, including how repeats and missing units arise."
+    },
+    {
+      "number": 3,
+      "text": "Compare the two: where they match, record the denominator; where they differ, change the claim, change the evidence, or build an explicit bridge with stated assumptions."
+    },
+    {
+      "number": 4,
+      "text": "Check repeats: can distinct entities be identified, and what share of the count is recurrence? 5."
+    }
+  ],
+  "semantic_metadata": {
+    "question_types": [
+      "level-of-abstraction",
+      "comparative or discriminating inquiry"
+    ],
+    "applicable_objects": [
+      "Unit of claim",
+      "Unit of observation"
+    ],
+    "required_inputs": [
+      "claim",
+      "observed unit",
+      "intended level and population"
+    ],
+    "optional_inputs": null,
+    "preconditions": [
+      "Use it whenever evidence and conclusion could concern different entities: surveys describing organizations, administrative records describing people, group averages applied to individuals, event counts read as prevalence. A quick inquiry names both units and the denominator in one sentence; research or contested evaluation audits the chain from record to claim. It adds little when observation and claim transparently share a unit."
+    ],
+    "expected_outputs": [
+      "Defensible unit and scope"
+    ],
+    "output_quality_criteria": [
+      "The output is a defensible unit, denominator, and level of inference, stated in the finding rather than buried in a methods note. Every percentage's base can be named; distinct entities are not claimed where only events were counted; the population covered and omitted is clear. A narrowed claim — volume instead of reach, meetings instead of members — is a complete negative result, with the stronger claim listed as requiring different data. Publishing the strong claim on weak units is the failure."
+    ],
+    "applicability_conditions": [
+      "Use it whenever evidence and conclusion could concern different entities: surveys describing organizations, administrative records describing people, group averages applied to individuals, event counts read as prevalence. A quick inquiry names both units and the denominator in one sentence; research or contested evaluation audits the chain from record to claim. It adds little when observation and claim transparently share a unit."
+    ],
+    "exclusion_conditions": [
+      "Choosing the unit cannot decide which level matters most; that depends on the question (2.6) and where the mechanism operates (3.1). Nor can it repair records whose unit is unfixable — only narrow the claim. That units are constructed does not make them arbitrary: evidence disciplines the choice, because some units cannot carry some claims.\n\nHand aligned units to 2.4.2 when claims cross levels, to 2.7 when the abstraction itself needs scrutiny, and to 8.2 when levels must be integrated. Never describe an entity finer or broader than the unit observed unless the bridge is stated and defended."
+    ],
+    "dependencies": null,
+    "complementary_operations": [],
+    "alternative_operations": null,
+    "handoff_conditions": [
+      "Choosing the unit cannot decide which level matters most; that depends on the question (2.6) and where the mechanism operates (3.1). Nor can it repair records whose unit is unfixable — only narrow the claim. That units are constructed does not make them arbitrary: evidence disciplines the choice, because some units cannot carry some claims.\n\nHand aligned units to 2.4.2 when claims cross levels, to 2.7 when the abstraction itself needs scrutiny, and to 8.2 when levels must be integrated. Never describe an entity finer or broader than the unit observed unless the bridge is stated and defended."
+    ],
+    "epistemic_limitations": [
+      "Choosing the unit cannot decide which level matters most; that depends on the question (2.6) and where the mechanism operates (3.1). Nor can it repair records whose unit is unfixable — only narrow the claim. That units are constructed does not make them arbitrary: evidence disciplines the choice, because some units cannot carry some claims.\n\nHand aligned units to 2.4.2 when claims cross levels, to 2.7 when the abstraction itself needs scrutiny, and to 8.2 when levels must be integrated. Never describe an entity finer or broader than the unit observed unless the bridge is stated and defended."
+    ],
+    "completion_criteria": [
+      "The review is complete when claim entity, observed unit, and denominator are named together, repeats and missing units are checked, and the claim sits at the level the evidence supports. Reopen the inquiry when datasets merge, groupings change, or the finding is applied at a different level. Where constitutive scope changes, record the boundary, mediation and warrant before extending the result."
+    ],
+    "reopening_conditions": null
+  },
+  "scholarly_provenance": [
+    {
+      "source_id": "systems",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Choose the unit: Unit of claim; Unit of observation; Defensible unit and scope. Component-level rationale: Links unit and level of observation to mechanisms of aggregation and mediation; relations across levels require evidence. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    },
+    {
+      "source_id": "models",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Choose the unit: Unit of claim; Unit of observation; Defensible unit and scope. Component-level rationale: Links unit and level of observation to mechanisms of aggregation and mediation; relations across levels require evidence. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    }
+  ],
+  "contract_review": {
+    "input_classification": "provisional information slots; missing evidence must remain explicit",
+    "criteria_form": "natural-language guidance; not machine predicates",
+    "execution_status": "not an executable operation"
+  }
+}

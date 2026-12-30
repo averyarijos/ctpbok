@@ -8,6 +8,8 @@ folder: 6-0-evaluation-and-intellectual-judgment
 
 ## 6.3 Normative reasoning and objective constitution
 
+[Scholarly context and related literature](scholarly-reading-map.html#lineage-6-3).
+
 ![Figure 6.2   Compare both completed visits and original bookings. The gap between the rates shows how the choice of denominator affects the finding (§6.3).](images/figure-6-2.png)
 
 **Figure 6.2**   Compare both completed visits and original bookings. The gap between the rates shows how the choice of denominator affects the finding (§6.3).
@@ -37,6 +39,10 @@ Within Domain 6, this component supplies standards neighbors then use: comparati
 Objective plurality (6.4) is the necessary complement — 6.3 asks what should matter and whether criteria are legitimate, 6.4 whose objectives these are and how conflicts resolve. A criterion can be widely shared and still illegitimate, or defensible yet imposed on people who had no part in constituting it. Pluralism here is not equivalence of claims: premises are made explicit, distributional consequences stated rather than averaged away, and force and authorization examined alongside content.
 
 ### 6.3.1 Distinguish ends from indicators
+
+![Consider Reported indicator in relation to Intended end and affected outcome; outcome: Alignment or proxy failure.](images/v3-dev/method-6-3-1.png)
+
+*Analytical aid: Consider Reported indicator in relation to Intended end and affected outcome; outcome: Alignment or proxy failure.*
 
 [**Quick reference  6.3.1**](10-6-evaluation-and-intellectual-judgment.html#table-10-6-3-normative-reasoning-and-objective-constitution-6-3)      /      [**Review questions**](6-3-normative-reasoning-and-objective-constitution.html#6-3-1-distinguish-ends-from-indicators)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 
@@ -101,6 +107,10 @@ Why does this number matter, and to whom? How could it improve while the end wor
 **Completion check.**  The review is complete when the end is stated independently, the cheapest perverse improvement is named, and a balancing check or scope limit is attached. Reopen the inquiry when incentives change, the indicator improves unexpectedly fast, or the excluded become visible through complaints.
 
 ### 6.3.2 Set limits on compensation
+
+![Consider Compensable losses in relation to Binding constraints or noncompensable losses; outcome: Permitted trade-off boundary.](images/v3-dev/method-6-3-2.png)
+
+*Analytical aid: Consider Compensable losses in relation to Binding constraints or noncompensable losses; outcome: Permitted trade-off boundary.*
 
 [**Quick reference  6.3.2**](10-6-evaluation-and-intellectual-judgment.html#table-10-6-3-normative-reasoning-and-objective-constitution-6-3)      /      [**Review questions**](6-3-normative-reasoning-and-objective-constitution.html#6-3-2-set-limits-on-compensation)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 

@@ -8,6 +8,10 @@ folder: introduction-to-the-critical-technical-pluralism-body-of-knowledge-ctpbo
 
 ## 4. What is Critical Technical Pluralism?
 
+![Consider Complementary perspectives in relation to Conflicting or incomplete claims; outcome: Critical, context-sensitive methodological judgment.](images/v3-dev/method-4-what-is-critical-technical-pluralism.png)
+
+*Analytical aid: Consider Complementary perspectives in relation to Conflicting or incomplete claims; outcome: Critical, context-sensitive methodological judgment.*
+
 Critical Technical Pluralism is a meta-methodology of thinking and analysis. It is concerned with how intellectual operations are selected, applied, integrated, evaluated, and revised in context.
 
 Its designation reflects three mutually constraining methodological commitments.

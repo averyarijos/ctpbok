@@ -8,6 +8,10 @@ folder: 10-0-tools-and-techniques-for-thinking-and-analysis
 
 ## 10.4 Critical interrogation
 
+![Consider Assumptions and constraints in relation to Power, objectives and adversarial tests; outcome: Select tools for consequential critique.](images/v3-dev/method-10-4-critical-interrogation.png)
+
+*Analytical aid: Consider Assumptions and constraints in relation to Power, objectives and adversarial tests; outcome: Select tools for consequential critique.*
+
 4.X Integrated use. Input — an explanation, governing rule, or objective. Process — recover assumptions, test constraints, and examine who can define, veto, or alter the arrangement. Output — an account of which limits bind, whose interests are served, and what remains contestable.
 
 Review.  Identify the evidence that would defeat the critique. Then carry a changeable condition into 5.1.

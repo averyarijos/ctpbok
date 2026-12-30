@@ -8,6 +8,8 @@ folder: 6-0-evaluation-and-intellectual-judgment
 
 ## 6.7 Distributional and consequence analysis
 
+[Scholarly context and related literature](scholarly-reading-map.html#lineage-6-7).
+
 ![Figure 6.3   Before reporting a net saving, account for the work that residents and helpers now perform outside the service (§6.7).](images/figure-6-3.png)
 
 **Figure 6.3**   Before reporting a net saving, account for the work that residents and helpers now perform outside the service (§6.7).
@@ -37,6 +39,10 @@ Underlying all three is an evaluative premise to be made explicit: how much weig
 The component becomes central whenever justification is stated in totals — savings, output, efficiency — while effects are uneven; whenever an analytical boundary coincides suspiciously with where costs stop being counted; and whenever affected parties differ sharply in capacity to absorb loss or be heard. Within Domain 6 it follows 6.6, which names what a trade-off surrenders, by asking by whom, and feeds 6.8 and 6.9 by clarifying which consequences judgment must weigh and which uncertainties matter because of who bears them.
 
 ### 6.7.1 Follow incidence
+
+![Initial cost or benefit; Transmission through relationships; Ultimate incidence by group and time.](images/v3-dev/method-6-7-1.png)
+
+*Analytical aid: Initial cost or benefit; Transmission through relationships; Ultimate incidence by group and time.*
 
 [**Quick reference  6.7.1**](10-6-evaluation-and-intellectual-judgment.html#table-10-6-7-distributional-and-consequence-analysis-6-7)      /      [**Review questions**](6-7-distributional-and-consequence-analysis.html#6-7-1-follow-incidence)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 
@@ -107,6 +113,10 @@ Who benefits, who pays, and when? Are costs displaced outside the boundary? Whos
 **Completion check.**  The review is complete when boundary is stated, gainers and losers named by position, transfers followed to settlement, currencies and timing explicit, gaps recorded. Reopen the inquiry when pass-through evidence arrives, a hidden group surfaces, or the baseline changes. Where constitutive scope changes, record the boundary, mediation and warrant before extending the result.
 
 ### 6.7.2 Examine exposure and remedy
+
+![Consider Exposure and severity in relation to Ability to detect, contest and recover; outcome: Risk with remedy assessment.](images/v3-dev/method-6-7-2.png)
+
+*Analytical aid: Consider Exposure and severity in relation to Ability to detect, contest and recover; outcome: Risk with remedy assessment.*
 
 [**Quick reference  6.7.2**](10-6-evaluation-and-intellectual-judgment.html#table-10-6-7-distributional-and-consequence-analysis-6-7)      /      [**Review questions**](6-7-distributional-and-consequence-analysis.html#6-7-2-examine-exposure-and-remedy)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 

@@ -1,0 +1,127 @@
+{
+  "id": "8.5.1",
+  "name": "Examine the analyst’s influence",
+  "domain_id": "8.0",
+  "component_id": "8.5",
+  "source": {
+    "edition": "2.0",
+    "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+    "path": "pages/8-0-meta-methodological-integration/8-5-reflexivity-and-meta-methodological-revision.md",
+    "blob_sha": "cf88ff03784b9ca64fd1e1751ca6845b753132cc",
+    "line_start": 33,
+    "line_end": 88,
+    "route": "8-5-reflexivity-and-meta-methodological-revision.html#8-5-1-examine-the-analysts-influence"
+  },
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "status": "draft normalized natural-language contract; formal semantics and author review pending",
+  "source_fields": {
+    "in_practice": "Ask how the investigator's access, vocabulary, and audience shaped the evidence. A study commissioned by management may hear little about retaliation if participants expect their testimony to reach supervisors.",
+    "definition": "Examining the analyst's influence is the reflexive operation that predicts, from an inquiry's commissioning, access path, imposed vocabulary, and expected audience, which topics, groups, and experiences its evidence will systematically miss or bend, then tests the obtained record against those predictions and attaches a corrective check to each located distortion. It claims only a located possible distortion, not the undistorted truth, and it does not refute a finding merely because of who produced it.",
+    "purpose": "Evidence does not arrive unshaped. Who admitted the analyst, who funded the work, which words the questions used, and who will read the answers filter what gets said, recorded, and believed. This operation makes the filter an object of inquiry, so absences in the evidence — the topic nobody raised, the group nobody reached — are read as possible products of design rather than facts about the world. Silence about retaliation in a management-commissioned study is evidence about the study before it is evidence about retaliation.\n\nIt supplies the particular case 8.5.2 generalizes: if analysts systematically cannot see certain things from certain positions, the framework's procedures may need revision, not just the analyst's intentions.",
+    "key_distinctions": "Access is who and what the analyst could reach, and on whose permission. Vocabulary is the set of terms the inquiry supplied, which makes some experiences easy to report and others nearly unsayable. Audience is who participants expect to read their testimony, which shapes candor independently of the analyst's intentions.\n\nPositionality is the analyst's location relative to the subject — insider, outsider, employee, advocate — understood as a condition of observation, not a confession. Finally, distortion bends evidence in a direction that can be estimated and corrected, whereas blindness keeps whole classes of evidence out of the record, which then looks complete.",
+    "applicability_guidance": "Use it whenever evidence comes through people with something at stake in their answers, a sponsor has an interest in the outcome, or findings align suspiciously well with the commissioning party's preferences. Do not use it as ritual self-flagellation changing nothing in the design; a reflexive statement without a corrective check is decoration. Nor dismiss findings wholesale because the analyst had a position — that evades discrimination rather than practicing it.",
+    "input_guidance": "Three inputs are needed: (1) the commissioning and funding arrangements, and what the sponsor expects to receive; (2) the access path — who granted entry, who was reachable, and who declined; and (3) the instruments and the vocabulary they impose. In secondary analysis, where the original filter cannot be inspected, state what cannot be known and widen uncertainty accordingly, rather than treating the record as unmediated.",
+    "procedure_guidance": "**1.**\tWrite the reflexive memo early, not after: sponsor, access path, imposed vocabulary, expected audience, the analyst's own stake.\n\n**2.**\tPredict the filter's effects concretely: topics participants would rationally avoid, groups the access path misses, experiences the vocabulary cannot express.\n\n**3.**\t**Compare evidence obtained against those predictions.** Absences matching predicted blind spots are reported as design products, not findings.\n\n**4.**\tSeek a contrasting account from a differently positioned source — different sponsor, access, or terms.\n\n**5.**\tApply symmetric scrutiny to favored and disfavored accounts alike.\n\n**6.**\tAttach a corrective check to each distortion: protected testimony channels, vocabulary drawn from participants' terms, independent elicitation before group discussion (8.6.2), or explicit qualification of the conclusion.\n\n**7.**\tRecord what could not be corrected and carry it into synthesis (8.4) as a stated limitation with a reopening condition.",
+    "tools_and_techniques": "Section 10 recommends the reflexive memo: a written comparison of how access, incentives, language, and the analyst's presence shaped the evidence, paired with a contrasting account. Its characteristic distortion is confessional drift — the memo becomes about the analyst's feelings rather than identifiable effects on evidence, and corrects nothing. Require each memo claim to name a predicted or observed effect and a check. Substitution rule: another tool is acceptable when it preserves the inference — making the filter's effects explicit and checkable — and fits the setting better; a recorded debrief with a differently positioned colleague can substitute in fast-moving work.",
+    "output_and_quality_guidance": "The output is a named possible distortion with a corrective check, or a reasoned finding that specified filter effects were looked for and not found. Three tests apply: the memo predicts effects specific enough to be wrong; absences are interpreted rather than ignored; and at least one design or reporting decision changed as a result.",
+    "worked_example": "A researcher engaged by a city housing department evaluates a tenant-support program, interviewing participants in department offices with a questionnaire built on service-delivery terms: satisfaction, responsiveness, case resolution. Interviews are uniformly positive; complaints about caseworker conduct are absent. The memo written beforehand predicted exactly this: participants dependent on the department, interviewed on its premises in its vocabulary, would rationally avoid criticizing it. The absence is read as a design product.\n\nCorrective checks move interviews to a tenant association's rooms, replace satisfaction items with open questions in participants' terms, and guarantee individual testimony will not reach the department. Complaints about conduct now appear, alongside genuine appreciation for particular workers — a more complicated, more credible record. The same discipline applies here: entries written to a fixed template at commissioned length will tend to find distinctions worth elaborating whether or not any inquiry needs them, and that tendency must be checked, not merely acknowledged.",
+    "failure_modes_and_corrections": "In confession without correction, positionality is declared and the design is left unchanged. In asymmetric reflexivity, opponents' incentives are dissected while one's own are exempted. In dismissal by origin, a finding is treated as refuted because of who produced it. In checklist ritual, a boilerplate reflexivity paragraph appears in every report. Decorative numbering cites 8.5.1 with no memo, prediction, or check in existence. And in elaboration as delay, reflexive inquiry is extended to postpone a judgment that could be made under stated limitations.",
+    "limits_and_handoffs": "Analysts cannot fully observe their own filter from inside it; contrasting accounts and collective inquiry (8.6) exist because self-examination has a ceiling. Reflexivity also cannot settle whether a distortion changed the conclusion — that requires 8.5.2 and 8.9. The standing objection is relativism: that every account is merely positioned. The reply is that positioned accounts can still be discriminated against each other and against records. The output claims only a located possible distortion, not the undistorted truth.",
+    "review_and_closure": "What has my framework made difficult to see? Who could not speak safely here, and about what? Did I apply comparable scrutiny to my own side?",
+    "completion_check": "The review is complete when the memo names predicted effects, absences are interpreted against them, a contrasting account was sought, and each distortion carries a check or stated limitation. Reopening condition: a source shows an effect the memo did not predict, or a corrective check introduced a new filter."
+  },
+  "procedure_steps": [
+    {
+      "number": 1,
+      "text": "Write the reflexive memo early, not after: sponsor, access path, imposed vocabulary, expected audience, the analyst's own stake."
+    },
+    {
+      "number": 2,
+      "text": "Predict the filter's effects concretely: topics participants would rationally avoid, groups the access path misses, experiences the vocabulary cannot express."
+    },
+    {
+      "number": 3,
+      "text": "**Compare evidence obtained against those predictions.** Absences matching predicted blind spots are reported as design products, not findings."
+    },
+    {
+      "number": 4,
+      "text": "Seek a contrasting account from a differently positioned source — different sponsor, access, or terms."
+    },
+    {
+      "number": 5,
+      "text": "Apply symmetric scrutiny to favored and disfavored accounts alike."
+    },
+    {
+      "number": 6,
+      "text": "Attach a corrective check to each distortion: protected testimony channels, vocabulary drawn from participants' terms, independent elicitation before group discussion (8.6.2), or explicit qualification of the conclusion."
+    },
+    {
+      "number": 7,
+      "text": "Record what could not be corrected and carry it into synthesis (8.4) as a stated limitation with a reopening condition."
+    }
+  ],
+  "semantic_metadata": {
+    "question_types": [
+      "reflexivity",
+      "comparative or discriminating inquiry"
+    ],
+    "applicable_objects": [
+      "Investigator access, framing and audience",
+      "Evidence obscured or newly elicited"
+    ],
+    "required_inputs": [
+      "investigator and context",
+      "research access and framing",
+      "possible missing evidence"
+    ],
+    "optional_inputs": null,
+    "preconditions": [
+      "Use it whenever evidence comes through people with something at stake in their answers, a sponsor has an interest in the outcome, or findings align suspiciously well with the commissioning party's preferences. Do not use it as ritual self-flagellation changing nothing in the design; a reflexive statement without a corrective check is decoration. Nor dismiss findings wholesale because the analyst had a position — that evades discrimination rather than practicing it."
+    ],
+    "expected_outputs": [
+      "Reflexive limits and correction"
+    ],
+    "output_quality_criteria": [
+      "The output is a named possible distortion with a corrective check, or a reasoned finding that specified filter effects were looked for and not found. Three tests apply: the memo predicts effects specific enough to be wrong; absences are interpreted rather than ignored; and at least one design or reporting decision changed as a result."
+    ],
+    "applicability_conditions": [
+      "Use it whenever evidence comes through people with something at stake in their answers, a sponsor has an interest in the outcome, or findings align suspiciously well with the commissioning party's preferences. Do not use it as ritual self-flagellation changing nothing in the design; a reflexive statement without a corrective check is decoration. Nor dismiss findings wholesale because the analyst had a position — that evades discrimination rather than practicing it."
+    ],
+    "exclusion_conditions": [
+      "Analysts cannot fully observe their own filter from inside it; contrasting accounts and collective inquiry (8.6) exist because self-examination has a ceiling. Reflexivity also cannot settle whether a distortion changed the conclusion — that requires 8.5.2 and 8.9. The standing objection is relativism: that every account is merely positioned. The reply is that positioned accounts can still be discriminated against each other and against records. The output claims only a located possible distortion, not the undistorted truth."
+    ],
+    "dependencies": null,
+    "complementary_operations": [],
+    "alternative_operations": null,
+    "handoff_conditions": [
+      "Analysts cannot fully observe their own filter from inside it; contrasting accounts and collective inquiry (8.6) exist because self-examination has a ceiling. Reflexivity also cannot settle whether a distortion changed the conclusion — that requires 8.5.2 and 8.9. The standing objection is relativism: that every account is merely positioned. The reply is that positioned accounts can still be discriminated against each other and against records. The output claims only a located possible distortion, not the undistorted truth."
+    ],
+    "epistemic_limitations": [
+      "Analysts cannot fully observe their own filter from inside it; contrasting accounts and collective inquiry (8.6) exist because self-examination has a ceiling. Reflexivity also cannot settle whether a distortion changed the conclusion — that requires 8.5.2 and 8.9. The standing objection is relativism: that every account is merely positioned. The reply is that positioned accounts can still be discriminated against each other and against records. The output claims only a located possible distortion, not the undistorted truth."
+    ],
+    "completion_criteria": [
+      "The review is complete when the memo names predicted effects, absences are interpreted against them, a contrasting account was sought, and each distortion carries a check or stated limitation. Reopening condition: a source shows an effect the memo did not predict, or a corrective check introduced a new filter."
+    ],
+    "reopening_conditions": null
+  },
+  "scholarly_provenance": [
+    {
+      "source_id": "feminist",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Examine the analyst’s influence: Investigator access, framing and audience; Evidence obscured or newly elicited; Reflexive limits and correction. Component-level rationale: Analyst influence and incremental method contribution require reflexivity and comparative checks; self-evaluation is not independent validation. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    },
+    {
+      "source_id": "metacog",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Examine the analyst’s influence: Investigator access, framing and audience; Evidence obscured or newly elicited; Reflexive limits and correction. Component-level rationale: Analyst influence and incremental method contribution require reflexivity and comparative checks; self-evaluation is not independent validation. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    }
+  ],
+  "contract_review": {
+    "input_classification": "provisional information slots; missing evidence must remain explicit",
+    "criteria_form": "natural-language guidance; not machine predicates",
+    "execution_status": "not an executable operation"
+  }
+}

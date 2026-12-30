@@ -8,6 +8,8 @@ folder: 6-0-evaluation-and-intellectual-judgment
 
 ## 6.1 Evidential and epistemic judgment
 
+[Scholarly context and related literature](scholarly-reading-map.html#lineage-6-1).
+
 ![Figure 6.1   Three reports based on one register repeat its omissions. A survey and an audit add independent support only to the extent that they can reveal errors the register misses (§§6.1.1–6.1.2).](images/figure-6-1.png)
 
 **Figure 6.1**   Three reports based on one register repeat its omissions. A survey and an audit add independent support only to the extent that they can reveal errors the register misses (§§6.1.1–6.1.2).
@@ -31,6 +33,10 @@ Seeing a full waiting room establishes that the room was full when someone obser
 Use this component when the answer depends on what the records establish. If the choice is inexpensive and easy to reverse, concentrate on the one claim that would change the decision. For a consequential decision, trace every claim on which the conclusion depends and document gaps that could affect it.
 
 ### 6.1.1 Trace the evidence
+
+![Decisive claim and evidence; Production, selection and transformation chain; Traceable evidence register.](images/v3-dev/method-6-1-1.png)
+
+*Analytical aid: Decisive claim and evidence; Production, selection and transformation chain; Traceable evidence register.*
 
 [**Quick reference  6.1.1**](10-6-evaluation-and-intellectual-judgment.html#table-10-6-1-evidential-and-epistemic-judgment-6-1)      /      [**Review questions**](6-1-evidential-and-epistemic-judgment.html#6-1-1-trace-the-evidence)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 
@@ -95,6 +101,10 @@ The warranted claim shrinks to: recorded complaints fell, under changed rules, a
 Can you follow each decisive claim to an observation or identify where the trail ends? Explain how selection and subsequent changes affected the record. Consider who is missing and what could explain their absence. You can close the review when the revised claim reflects those limits and you can name evidence that would weaken it. Reopen the review if recording rules change or you locate a previously missing group.
 
 ### 6.1.2 Judge independence
+
+![Consider Reports sharing source or failure mode in relation to Independent route to phenomenon; outcome: Distinct evidence streams.](images/v3-dev/method-6-1-2.png)
+
+*Analytical aid: Consider Reports sharing source or failure mode in relation to Independent route to phenomenon; outcome: Distinct evidence streams.*
 
 [**Quick reference  6.1.2**](10-6-evaluation-and-intellectual-judgment.html#table-10-6-1-evidential-and-epistemic-judgment-6-1)      /      [**Review questions**](6-1-evidential-and-epistemic-judgment.html#6-1-2-judge-independence)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 

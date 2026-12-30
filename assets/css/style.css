@@ -42,3 +42,20 @@ img{max-width:100%;height:auto;display:block;margin:1rem auto}
 
 /* Layout renders page.title; hide the identical first heading in article body */
 .post-content > h1:first-child,.post-content > h2:first-child{display:none}
+
+/* v3 reference accessibility and mobile layout */
+:root{--header-height:52px}
+#sidebar{top:var(--header-height);height:calc(100vh - var(--header-height));overscroll-behavior:contain}
+html{scroll-padding-top:calc(var(--header-height) + 1rem)}
+.skip-link{position:absolute;left:.75rem;top:-6rem;z-index:20;background:#fff;padding:.5rem 1rem;border:2px solid #0366d6;border-radius:.25rem}
+.skip-link:focus{top:.5rem}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #d88900;outline-offset:3px}
+#sidebar .active:focus-visible{outline-color:#142d40}
+.post-content img{max-width:100%;height:auto}
+@media(max-width:900px){
+  #sidebar{width:min(320px,92vw);top:var(--header-height)}
+  .topnav{gap:.55rem}
+  .search-form input{min-width:0;max-width:100%}
+  .post-header{flex-wrap:wrap}
+  .post-title{font-size:1.65rem}
+}

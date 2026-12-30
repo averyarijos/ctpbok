@@ -8,6 +8,12 @@ folder: 3-0-analysis-of-actuality
 
 ## 3.2 Functional thinking
 
+[Scholarly context and related literature](scholarly-reading-map.html#lineage-3-2).
+
+![Consider 3.2.1 Purpose, contribution and beneficiary in relation to 3.2.2 Test necessity by removal; outcome: Functional thinking — complementary focus areas.](images/v3-dev/method-3-2-functional-thinking.png)
+
+*Analytical aid: Consider 3.2.1 Purpose, contribution and beneficiary in relation to 3.2.2 Test necessity by removal; outcome: Functional thinking — complementary focus areas.*
+
 **What effect does this arrangement produce, and for whom?**
 
 [**Quick reference   /   Table 10.3.2**](10-3-analysis-of-actuality.html#table-10-3-2-functional-thinking-3-2)     /     [**Function**](f-glossary-index.html#f-glossary-index)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
@@ -31,6 +37,10 @@ The component depends on distinctions between function and form, purpose and eff
 In Domain 3 it follows structural thinking: 3.1 establishes how elements are arranged, 3.2 asks what that arrangement accomplishes and whether it must. It hands forward to 3.3, which examines the mechanisms by which functions are actually performed, and to 5.4, where separated functions can be recombined into alternative forms. Its named limits govern the whole component: avoid teleology, avoid inferring purpose from benefit, and never confuse the fact that something works with the judgment that it should.
 
 ### 3.2.1 Purpose, contribution and beneficiary
+
+![Consider Intended purpose in relation to Actual contribution and beneficiary; outcome: Distinct functional account.](images/v3-dev/method-3-2-1.png)
+
+*Analytical aid: Consider Intended purpose in relation to Actual contribution and beneficiary; outcome: Distinct functional account.*
 
 [**Quick reference  3.2.1**](10-3-analysis-of-actuality.html#table-10-3-2-functional-thinking-3-2)      /      [**Review questions**](3-2-functional-thinking.html#3-2-1-purpose-contribution-and-beneficiary)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 
@@ -95,6 +105,10 @@ What was this meant to do, what does it recurrently do, and for whom — separat
 **Completion check.**  The review is complete when purpose is sourced, contributions carry independent evidence or are marked asserted, beneficiaries and burden bearers are named, and side effects are recorded. Reopen the inquiry when a defense cites a contribution the table lacks, or a burdened group reports an effect no record captured.
 
 ### 3.2.2 Test necessity by removal
+
+![Consider Activity present in relation to Activity removed with requirement retained; outcome: Necessary function and substitutes.](images/v3-dev/method-3-2-2.png)
+
+*Analytical aid: Consider Activity present in relation to Activity removed with requirement retained; outcome: Necessary function and substitutes.*
 
 [**Quick reference  3.2.2**](10-3-analysis-of-actuality.html#table-10-3-2-functional-thinking-3-2)      /      [**Review questions**](3-2-functional-thinking.html#3-2-2-test-necessity-by-removal)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 

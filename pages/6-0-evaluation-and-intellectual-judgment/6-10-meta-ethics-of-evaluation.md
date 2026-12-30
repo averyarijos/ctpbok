@@ -8,6 +8,12 @@ folder: 6-0-evaluation-and-intellectual-judgment
 
 ## 6.10 Meta-ethics of evaluation
 
+[Scholarly context and related literature](scholarly-reading-map.html#lineage-6-10).
+
+![Consider 6.10.1 Identify the grounds in relation to 6.10.2 Specify the force of the claim / 6.10.3 Interrogate authority; outcome: Meta-ethics of evaluation — complementary focus areas.](images/v3-dev/method-6-10-meta-ethics-of-evaluation.png)
+
+*Analytical aid: Consider 6.10.1 Identify the grounds in relation to 6.10.2 Specify the force of the claim / 6.10.3 Interrogate authority; outcome: Meta-ethics of evaluation — complementary focus areas.*
+
 **What kind of reasons could justify this value judgment?**
 
 [**Quick reference   /   Table 10.6.10**](10-6-evaluation-and-intellectual-judgment.html#table-10-6-10-meta-ethics-of-evaluation-6-10)     /     [**Meta-ethics**](m-glossary-index.html#m-glossary-index)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
@@ -33,6 +39,10 @@ The component becomes central wherever 6.3 identifies competing standards and 6.
 Within Domain 6 it closes the movement from comparison (6.8) and uncertainty (6.9) to the question both presuppose: by what right does the resulting judgment bind? It hands to practical thinking (7.0) only those commitments whose grounds, force, and authority have been stated — including, where they survive, the disputed premises that deliberation did not dissolve.
 
 ### 6.10.1 Identify the grounds
+
+![Consider Normative claim in relation to Possible grounds of its authority; outcome: Explicit meta-ethical grounds and limits.](images/v3-dev/method-6-10-1.png)
+
+*Analytical aid: Consider Normative claim in relation to Possible grounds of its authority; outcome: Explicit meta-ethical grounds and limits.*
 
 [**Quick reference  6.10.1**](10-6-evaluation-and-intellectual-judgment.html#table-10-6-10-meta-ethics-of-evaluation-6-10)      /      [**Review questions**](6-10-meta-ethics-of-evaluation.html#6-10-1-identify-the-grounds)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 
@@ -106,6 +116,10 @@ Why should this reason bind a dissenter? What criticism would the speaker recogn
 
 ### 6.10.2 Specify the force of the claim
 
+![Consider Right, duty or consequence in relation to Holder, bearer, affected parties and remedy; outcome: Specified normative force.](images/v3-dev/method-6-10-2.png)
+
+*Analytical aid: Consider Right, duty or consequence in relation to Holder, bearer, affected parties and remedy; outcome: Specified normative force.*
+
 [**Quick reference  6.10.2**](10-6-evaluation-and-intellectual-judgment.html#table-10-6-10-meta-ethics-of-evaluation-6-10)      /      [**Review questions**](6-10-meta-ethics-of-evaluation.html#6-10-2-specify-the-force-of-the-claim)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 
 **In practice.**  For a right, name its holder, the corresponding duty, its bearer, and the available remedy. For a consequence, name whose welfare counts and how burdens are compared. For an obligation arising from a relationship, explain what created it and when it ends.
@@ -173,6 +187,10 @@ In exception creep, emergencies are invoked until the exception governs. In reme
 Who holds this, who bears it, what happens on breach? Whose welfare counts, and how are burdens compared? Is this a threshold or a tradeable quantity, and who defended that choice? **You can stop when** obligations, exceptions, remedies, and disputed limits are explicit and distribution is traced. **Reopen the inquiry when** parties, remedies, or comparison rules change.
 
 ### 6.10.3 Interrogate authority
+
+![Consider Agreement on desired outcome in relation to Authority, representation, appeal and refusal; outcome: Justification of authority.](images/v3-dev/method-6-10-3.png)
+
+*Analytical aid: Consider Agreement on desired outcome in relation to Authority, representation, appeal and refusal; outcome: Justification of authority.*
 
 [**Quick reference  6.10.3**](10-6-evaluation-and-intellectual-judgment.html#table-10-6-10-meta-ethics-of-evaluation-6-10)      /      [**Review questions**](6-10-meta-ethics-of-evaluation.html#6-10-3-interrogate-authority)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 

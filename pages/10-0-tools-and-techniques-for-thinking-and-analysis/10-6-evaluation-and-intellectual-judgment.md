@@ -8,6 +8,10 @@ folder: 10-0-tools-and-techniques-for-thinking-and-analysis
 
 ## 10.6 Evaluation and intellectual judgment
 
+![Consider Evidence, criteria and uncertainty in relation to Trade-offs, feasibility and consequences; outcome: Select tools to support judgment.](images/v3-dev/method-10-6-evaluation-and-intellectual-judgment.png)
+
+*Analytical aid: Consider Evidence, criteria and uncertainty in relation to Trade-offs, feasibility and consequences; outcome: Select tools to support judgment.*
+
 6.X Integrated use. Input — rival claims, candidate actions, affected parties, and standards. Process — compare evidence and consequences, expose value premises, stress uncertainties, and preserve legitimate dissent. Output — a conditional judgment, ranked options where justified, or a precise reason to suspend judgment.
 
 Review.  Would changing one disputed priority reverse the result? If so, carry that condition into 7.1, or reopen 6.3.

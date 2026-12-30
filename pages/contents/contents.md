@@ -14,6 +14,8 @@ folder: contents
 
 [**Introduction to the CTPBOK**](introduction-to-the-critical-technical-pluralism-body-of-knowledge-ctpbok.html#introduction-to-the-critical-technical-pluralism-body-of-knowledge-ctpbok)	7
 
+[The Mode of Coordination and the origin of the CTPBOK](mode-of-coordination-and-the-origin-of-ctpbok.html) — new web section
+
 [**How to use this reference**](how-to-use-this-reference.html#how-to-use-this-reference)	21
 
 [**Worked example  /  What counts as better service?**](what-counts-as-better-service.html#what-counts-as-better-service)	23

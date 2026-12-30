@@ -1,0 +1,127 @@
+{
+  "id": "6.4.1",
+  "name": "Map objectives by actor",
+  "domain_id": "6.0",
+  "component_id": "6.4",
+  "source": {
+    "edition": "2.0",
+    "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+    "path": "pages/6-0-evaluation-and-intellectual-judgment/6-4-objective-plurality-and-multi-agent-judgment.md",
+    "blob_sha": "1438d0046b9a57b4d7a6eecafefcd0450b580ec1",
+    "line_start": 37,
+    "line_end": 100,
+    "route": "6-4-objective-plurality-and-multi-agent-judgment.html#6-4-1-map-objectives-by-actor"
+  },
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "status": "draft normalized natural-language contract; formal semantics and author review pending",
+  "source_fields": {
+    "in_practice": "Separate a person's stated preference, practical dependence, and authority to decide, because the three routinely diverge. Current residents may favor low charges, future residents need maintained buildings, and staff need workable schedules, and no single average expresses these positions.",
+    "definition": "Mapping objectives by actor records, for each affected, deciding, implementing, or blocking party, its stated preference, practical dependence, authority to decide, and minimum acceptable result as separate facts, marking objectives as expressed or attributed. Its characteristic output is a sourced map of shared, complementary, and conflicting objectives with absences named; unlike examining collective choice (6.4.2), it establishes what is wanted and by whom before any procedure resolves the disagreement.",
+    "purpose": "Aggregate language — \"stakeholders support,\" \"the community needs\" — conceals who wants what, who depends on what, who can block, and who is absent. This operation builds that structure before aggregation, negotiation, or voting, converting \"mixed views\" into compatibilities to build on, conflicts to resolve, and absences to remedy. Without it, the most audible party's objectives pose as everyone's. It precedes 6.4.2, which needs to know whose preferences a procedure processes, and disciplines 6.3: legitimacy looks different when criteria were set by parties bearing none of their costs.",
+    "key_distinctions": "•\tA stated preference is what an actor expresses, in a setting that may reward some expressions and punish others.\n\n•\tPractical dependence is what the actor needs the arrangement to keep providing, whether or not they articulate it.\n\n•\tAuthority to decide is the power to choose, veto, set agendas, or exit, and it is distinct from both preference and dependence.\n\n•\tExpressed objectives are parties' own statements, whereas attributed objectives are interests assigned by an analyst; attribution must be labeled and corrigible.\n\n•\tA minimum acceptable result is the floor below which an actor will resist, exit, or withdraw cooperation, where such a floor exists; a veto enforces it.",
+    "applicability_guidance": "Use it when decisions affect parties differently, \"stakeholder\" appears without names, or before designing consultation or voting. Triggers: surprise resistance after apparent consensus; benefits and burdens landing on different groups. Quick use is a one-page matrix; contested use requires direct elicitation. Skip elaborate mapping where one actor decides and bears consequences, or a current documented map exists.",
+    "input_guidance": "You need (1) the actor set — affected, deciding, implementing, blocking — with future and absent parties flagged; (2) stated priorities from parties' own statements, source and setting noted; (3) dependence evidence: what each stands to lose; and (4) authority facts: rights, vetoes, agenda control, exit. Unconsultable parties' objectives are recorded as attributed, basis stated, dependent conclusions provisional.",
+    "procedure_guidance": "**1.**\tEnumerate actors by role, resisting catch-alls like \"the community\" until internal differences are checked.\n\n**2.**\tRecord preference, dependence, and authority in separate columns; divergences are findings.\n\n**3.**\tRecord minimum acceptable results and vetoes, declared versus inferred.\n\n**4.**\tMark objectives expressed or attributed, with source; absent parties' entries carry explicit uncertainty.\n\n5.\tCompare the objectives across actors, sorting them into shared, complementary, resource-contingent, and persistent conflicts.\n\n**6.**\tCheck gaps: consequence-bearers without rows, proxies with their own interests, preferences elicited under distortion.\n\n**7.**\tPresent the map back where feasible; rejection by its subjects is data about the mapping.",
+    "tools_and_techniques": "The objective matrix — actors as rows; preference, dependence, authority, floor, source as columns — forces the separation aggregate language merges. Its distortion is false precision and freezing, so date it and keep entries revisable. Complements: dependency tracing (3.x), authority mapping. Sentiment-scored stakeholder lists are not substitutes.",
+    "output_and_quality_guidance": "The output is the map plus a short reading of it: areas of agreement, structured conflicts, missing representation, and objectives resting on attribution. It passes if no aggregate claim in the analysis lacks a row-level basis, and if a reader can identify who loses under each leading option. A complete negative result is discovering that the actor set cannot responsibly be enumerated, because affected parties are unknown or unreachable; the output is then that finding, with decisions flagged as taken under unmapped plurality rather than false consensus.",
+    "worked_example": "A housing cooperative weighs raising charges to fund a roof. The matrix separates fixed-income residents (no increase; housing stability; one vote each), long-stay residents (fund now; building condition), maintenance staff (predictable workload; employment; no vote, real implementation power), the lender (reserve adequacy; repayment; covenants that can compel action), and future residents (attributed: sound building; no voice).\n\nThe two-sided argument is five-sided, and covenants quietly bound the vote. Contrast clinic hours: apparent alignment dissolves once evening access, sustainable rotas, and budget authority are separated.",
+    "failure_modes_and_corrections": "The average actor reports mean satisfaction across parties experiencing opposite outcomes. Ventriloquism fills absent parties' rows with the analyst's own objectives, unlabeled, and preference literalism treats preferences elicited under constraint — fear of eviction, or of an employer — as free expressions.\n\nAuthority blindness maps wants while ignoring who can veto or set the agenda, producing a map of wishes. A frozen map reuses last year's matrix after parties, dependencies, or covenants have changed, and decorative mapping produces the matrix for the report while the decision proceeds on aggregate claims.",
+    "limits_and_handoffs": "Mapping does not resolve conflict or rank objectives; it hands structured disagreement to 6.4.2 for procedure and to 6.3 for legitimacy judgments. Objection: actors' objectives are fluid and strategic, so maps mislead. Reply: that argues for dating, sourcing, and revising maps, not for aggregating blindly. Never let the map carry a consensus claim it does not show: \"most rows favor\" is not \"stakeholders agree,\" and attributed objectives must remain labeled in every downstream use.",
+    "review_and_closure": "Whose objectives are these, expressed or attributed? Where do preference, dependence, and authority diverge? Who is missing, and who loses under each option?",
+    "completion_check": "The review is complete when every aggregate claim traces to rows, absences are named, and parties have had a chance to correct their entries. Reopen the inquiry when a new party is affected, authority shifts, or stated preferences change under new conditions."
+  },
+  "procedure_steps": [
+    {
+      "number": 1,
+      "text": "Enumerate actors by role, resisting catch-alls like \"the community\" until internal differences are checked."
+    },
+    {
+      "number": 2,
+      "text": "Record preference, dependence, and authority in separate columns; divergences are findings."
+    },
+    {
+      "number": 3,
+      "text": "Record minimum acceptable results and vetoes, declared versus inferred."
+    },
+    {
+      "number": 4,
+      "text": "Mark objectives expressed or attributed, with source; absent parties' entries carry explicit uncertainty."
+    },
+    {
+      "number": 5,
+      "text": "Compare the objectives across actors, sorting them into shared, complementary, resource-contingent, and persistent conflicts."
+    },
+    {
+      "number": 6,
+      "text": "Check gaps: consequence-bearers without rows, proxies with their own interests, preferences elicited under distortion."
+    },
+    {
+      "number": 7,
+      "text": "Present the map back where feasible; rejection by its subjects is data about the mapping."
+    }
+  ],
+  "semantic_metadata": {
+    "question_types": [
+      "collective-choice",
+      "comparative or discriminating inquiry"
+    ],
+    "applicable_objects": [
+      "Actor's expressed preferences",
+      "Dependence, standing and decision rights"
+    ],
+    "required_inputs": [
+      "actors and preferences",
+      "practical dependencies",
+      "standing and decision rights"
+    ],
+    "optional_inputs": null,
+    "preconditions": [
+      "Use it when decisions affect parties differently, \"stakeholder\" appears without names, or before designing consultation or voting. Triggers: surprise resistance after apparent consensus; benefits and burdens landing on different groups. Quick use is a one-page matrix; contested use requires direct elicitation. Skip elaborate mapping where one actor decides and bears consequences, or a current documented map exists."
+    ],
+    "expected_outputs": [
+      "Objectives and authority by actor"
+    ],
+    "output_quality_criteria": [
+      "The output is the map plus a short reading of it: areas of agreement, structured conflicts, missing representation, and objectives resting on attribution. It passes if no aggregate claim in the analysis lacks a row-level basis, and if a reader can identify who loses under each leading option. A complete negative result is discovering that the actor set cannot responsibly be enumerated, because affected parties are unknown or unreachable; the output is then that finding, with decisions flagged as taken under unmapped plurality rather than false consensus."
+    ],
+    "applicability_conditions": [
+      "Use it when decisions affect parties differently, \"stakeholder\" appears without names, or before designing consultation or voting. Triggers: surprise resistance after apparent consensus; benefits and burdens landing on different groups. Quick use is a one-page matrix; contested use requires direct elicitation. Skip elaborate mapping where one actor decides and bears consequences, or a current documented map exists."
+    ],
+    "exclusion_conditions": [
+      "Mapping does not resolve conflict or rank objectives; it hands structured disagreement to 6.4.2 for procedure and to 6.3 for legitimacy judgments. Objection: actors' objectives are fluid and strategic, so maps mislead. Reply: that argues for dating, sourcing, and revising maps, not for aggregating blindly. Never let the map carry a consensus claim it does not show: \"most rows favor\" is not \"stakeholders agree,\" and attributed objectives must remain labeled in every downstream use."
+    ],
+    "dependencies": null,
+    "complementary_operations": [],
+    "alternative_operations": null,
+    "handoff_conditions": [
+      "Mapping does not resolve conflict or rank objectives; it hands structured disagreement to 6.4.2 for procedure and to 6.3 for legitimacy judgments. Objection: actors' objectives are fluid and strategic, so maps mislead. Reply: that argues for dating, sourcing, and revising maps, not for aggregating blindly. Never let the map carry a consensus claim it does not show: \"most rows favor\" is not \"stakeholders agree,\" and attributed objectives must remain labeled in every downstream use."
+    ],
+    "epistemic_limitations": [
+      "Mapping does not resolve conflict or rank objectives; it hands structured disagreement to 6.4.2 for procedure and to 6.3 for legitimacy judgments. Objection: actors' objectives are fluid and strategic, so maps mislead. Reply: that argues for dating, sourcing, and revising maps, not for aggregating blindly. Never let the map carry a consensus claim it does not show: \"most rows favor\" is not \"stakeholders agree,\" and attributed objectives must remain labeled in every downstream use."
+    ],
+    "completion_criteria": [
+      "The review is complete when every aggregate claim traces to rows, absences are named, and parties have had a chance to correct their entries. Reopen the inquiry when a new party is affected, authority shifts, or stated preferences change under new conditions."
+    ],
+    "reopening_conditions": null
+  },
+  "scholarly_provenance": [
+    {
+      "source_id": "stakeholders",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Map objectives by actor: Actor's expressed preferences; Dependence, standing and decision rights; Objectives and authority by actor. Component-level rationale: Collective outcomes depend on preference aggregation and authority; formal voting results do not independently legitimate rules. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    },
+    {
+      "source_id": "socialchoice",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Map objectives by actor: Actor's expressed preferences; Dependence, standing and decision rights; Objectives and authority by actor. Component-level rationale: Collective outcomes depend on preference aggregation and authority; formal voting results do not independently legitimate rules. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    }
+  ],
+  "contract_review": {
+    "input_classification": "provisional information slots; missing evidence must remain explicit",
+    "criteria_form": "natural-language guidance; not machine predicates",
+    "execution_status": "not an executable operation"
+  }
+}

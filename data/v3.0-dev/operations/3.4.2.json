@@ -1,0 +1,127 @@
+{
+  "id": "3.4.2",
+  "name": "Account for renewal",
+  "domain_id": "3.0",
+  "component_id": "3.4",
+  "source": {
+    "edition": "2.0",
+    "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+    "path": "pages/3-0-analysis-of-actuality/3-4-material-thinking.md",
+    "blob_sha": "4034fe3db311163fb7f1d528324fd441f809cecf",
+    "line_start": 99,
+    "line_end": 162,
+    "route": "3-4-material-thinking.html#3-4-2-account-for-renewal"
+  },
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "status": "draft normalized natural-language contract; formal semantics and author review pending",
+  "source_fields": {
+    "in_practice": "Trace what operation consumes or degrades and how quickly it is restored. A service may sustain throughput by postponing training, drawing down supplies, or deferring repairs. Identify when the resulting obligation comes due.",
+    "definition": "Account for renewal is the temporal accounting operation that compares what operation consumes or degrades in each period with the rate and lead time at which each item is restored, across the interval over which the two must balance for capacity to persist. It inventories deferred obligations with their ages, identifies which obligation comes due first and in what form, and determines whether current throughput is being sustained by drawing down stocks rather than by renewal.",
+    "purpose": "Throughput is easy to fake without lying: borrow from the future. A service holds its numbers by consuming stocks, deferring maintenance and training, and letting experienced staff absorb gaps. Each period looks successful until the accumulated obligation arrives as apparently uncaused failure. This operation makes the borrowing visible while it is still a choice.\n\nIt is the temporal counterpart to 3.4.1: that operation asks what capacity exists in a period, while this one asks whether that capacity reproduces itself or is being spent. It feeds feasibility (5.6) and judgment (6.5), and it disciplines mechanism claims (3.3) that depend on stocks repeated operation exhausts.",
+    "key_distinctions": "**•**\tConsumption: inputs used up by operation — supplies, fuel, funds, staff hours. Degradation: capacity worn, expired, or outdated — equipment, skills, calibration, trust.\n\n**•**\tRenewal: restoration of what operation consumed or degraded, by replenishment, repair, training, or recruitment. Renewal has a rate and a lead time; both matter.\n\n**•**\tDrawdown: meeting current output from stock faster than renewal replaces it. Legitimate as a bridge; dangerous when mistaken for a steady state.\n\n**•**\tDeferred obligation: maintenance, training, or replenishment postponed past its due point, accumulating as future cost or failure risk.\n\n**•**\tRenewal interval: the period over which consumption and restoration must balance for capacity to persist.",
+    "applicability_guidance": "Use it when throughput holds while breakdowns or staff exits rise, or running costs are described only at launch. Quick use: one critical stock, rates compared, due date estimated. Full use: all complements from 3.4.1 tracked across the interval. Skip one-off operations; and reserves exist to be spent in genuine emergencies, with the obligation then named.",
+    "input_guidance": "(1) What operation consumes and degrades per period, including human capacity. (2) Opening stocks and the usable share of each (3.4.1). (3) Replenishment sources, with their rates and lead times. (4) Deferred items still outstanding. (5) The horizon over which the balance is struck. Unknown rates are themselves a finding, because they mean sustainability is being asserted without evidence.",
+    "procedure_guidance": "**1.**\tList what one period of operation consumes and degrades, complement by complement, including skills, attention, and goodwill where they are load-bearing.\n\n**2.**\tFor each item, record opening stock, consumption rate, and renewal source with its rate and lead time.\n\n**3.**\tProject the balance across the renewal interval: opening stock plus inflows, less use and losses. Note where any item crosses zero or its safe minimum.\n\n**4.**\tInventory deferred obligations separately, with age; deferral often hides inside apparently adequate stocks.\n\n**5.**\tIdentify which item comes due first and what failure or cost its due date brings — reduced capacity, closure, safety risk, emergency purchase.\n\n**6.**\tCheck whether current throughput depends on drawdown: rerun the projection with renewal held to its demonstrated rate, not its promised one.\n\n**7.**\tState the renewal requirement plainly: what must be replenished, repaired, or trained, by when, to sustain stated capacity.",
+    "tools_and_techniques": "Section 10 recommends the stock-flow balance: opening stock plus inflows less use and losses across the interval. Its distortion is smoothness — average rates hide lumpy consumption — so test against peak periods. A deferred-obligation register keeps postponement dated and visible; a runway calculation (stock over net drawdown) gives the due date starkly. Substitutes must compare rates over time, not photograph stocks.",
+    "output_and_quality_guidance": "The output is the projected shortfall, its timing, and the required replenishment, per §10. It passes if consumption and renewal rates are stated with their sources, if the first due date is identified, if deferred obligations are listed with their ages, and if the projection uses demonstrated renewal rates. A complete negative result — renewal matches consumption across the interval, with margin — licenses a sustainability claim for that interval and those rates, and no longer. An output that cannot name a due date because rates are unknown must say so rather than imply permanence.",
+    "worked_example": "A clinic sustains appointments for a year while sterilizer servicing is twice postponed, consumables are drawn from an emergency buffer, and two nurses' training lapses. Accounting shows the buffer exhausting in about two months; overdue servicing risks a breakdown closing the clinic; lapsed training shrinks usable capacity (3.4.1) though headcount holds. Throughput was borrowed, obligations due together. Contrast a service dipping throughput to complete servicing: lower numbers now, capacity that reproduces itself.",
+    "failure_modes_and_corrections": "Reporting throughput without its drawdown makes borrowing from the future read as performance. Counting budget allocated as renewal accomplished, before delivery, repair, or training occurs, mistakes intention for restoration. Averaging rates over calm periods misses peak consumption.\n\nTreating staff endurance as a renewable input with no degradation spends people as if they did not wear. Deferring the same item repeatedly, because each deferral looks small, lets the obligation accumulate. Renewal accounting as ritual records the borrowing without rescheduling anything.",
+    "limits_and_handoffs": "Projections inherit the uncertainty of their rates, so present due dates as estimates (6.9). The operation does not decide what throughput is worth what drawdown; that judgment belongs to 6.0 and 7.0. One objection is that use can build capacity as staff learn, so check for that before netting pure consumption. Hand shortfalls to 5.6 and 7.2, and recurring drawdown to 4.0, and claim sustainability only across the interval examined.",
+    "review_and_closure": "What does the phenomenon consume and reproduce? Which dependencies are scarce or fragile, and who supplies them? When does the deferred obligation come due, and in what form?",
+    "completion_check": "The review is complete when consumption and renewal rates are stated per complement, the first due date is named, deferred items carry ages, and required replenishment is specified. Reopen the inquiry when rates change, a due date passes unmet, or throughput is raised — higher output rewrites every balance."
+  },
+  "procedure_steps": [
+    {
+      "number": 1,
+      "text": "List what one period of operation consumes and degrades, complement by complement, including skills, attention, and goodwill where they are load-bearing."
+    },
+    {
+      "number": 2,
+      "text": "For each item, record opening stock, consumption rate, and renewal source with its rate and lead time."
+    },
+    {
+      "number": 3,
+      "text": "Project the balance across the renewal interval: opening stock plus inflows, less use and losses. Note where any item crosses zero or its safe minimum."
+    },
+    {
+      "number": 4,
+      "text": "Inventory deferred obligations separately, with age; deferral often hides inside apparently adequate stocks."
+    },
+    {
+      "number": 5,
+      "text": "Identify which item comes due first and what failure or cost its due date brings — reduced capacity, closure, safety risk, emergency purchase."
+    },
+    {
+      "number": 6,
+      "text": "Check whether current throughput depends on drawdown: rerun the projection with renewal held to its demonstrated rate, not its promised one."
+    },
+    {
+      "number": 7,
+      "text": "State the renewal requirement plainly: what must be replenished, repaired, or trained, by when, to sustain stated capacity."
+    }
+  ],
+  "semantic_metadata": {
+    "question_types": [
+      "material-capacity",
+      "constructive or trace inquiry"
+    ],
+    "applicable_objects": [
+      "Operation and resource depletion",
+      "Replenishment and renewal rates"
+    ],
+    "required_inputs": [
+      "activity and resource stock",
+      "consumption and recovery",
+      "time horizon"
+    ],
+    "optional_inputs": null,
+    "preconditions": [
+      "Use it when throughput holds while breakdowns or staff exits rise, or running costs are described only at launch. Quick use: one critical stock, rates compared, due date estimated. Full use: all complements from 3.4.1 tracked across the interval. Skip one-off operations; and reserves exist to be spent in genuine emergencies, with the obligation then named."
+    ],
+    "expected_outputs": [
+      "Reproduction balance"
+    ],
+    "output_quality_criteria": [
+      "The output is the projected shortfall, its timing, and the required replenishment, per §10. It passes if consumption and renewal rates are stated with their sources, if the first due date is identified, if deferred obligations are listed with their ages, and if the projection uses demonstrated renewal rates. A complete negative result — renewal matches consumption across the interval, with margin — licenses a sustainability claim for that interval and those rates, and no longer. An output that cannot name a due date because rates are unknown must say so rather than imply permanence."
+    ],
+    "applicability_conditions": [
+      "Use it when throughput holds while breakdowns or staff exits rise, or running costs are described only at launch. Quick use: one critical stock, rates compared, due date estimated. Full use: all complements from 3.4.1 tracked across the interval. Skip one-off operations; and reserves exist to be spent in genuine emergencies, with the obligation then named."
+    ],
+    "exclusion_conditions": [
+      "Projections inherit the uncertainty of their rates, so present due dates as estimates (6.9). The operation does not decide what throughput is worth what drawdown; that judgment belongs to 6.0 and 7.0. One objection is that use can build capacity as staff learn, so check for that before netting pure consumption. Hand shortfalls to 5.6 and 7.2, and recurring drawdown to 4.0, and claim sustainability only across the interval examined."
+    ],
+    "dependencies": null,
+    "complementary_operations": [],
+    "alternative_operations": null,
+    "handoff_conditions": [
+      "Projections inherit the uncertainty of their rates, so present due dates as estimates (6.9). The operation does not decide what throughput is worth what drawdown; that judgment belongs to 6.0 and 7.0. One objection is that use can build capacity as staff learn, so check for that before netting pure consumption. Hand shortfalls to 5.6 and 7.2, and recurring drawdown to 4.0, and claim sustainability only across the interval examined."
+    ],
+    "epistemic_limitations": [
+      "Projections inherit the uncertainty of their rates, so present due dates as estimates (6.9). The operation does not decide what throughput is worth what drawdown; that judgment belongs to 6.0 and 7.0. One objection is that use can build capacity as staff learn, so check for that before netting pure consumption. Hand shortfalls to 5.6 and 7.2, and recurring drawdown to 4.0, and claim sustainability only across the interval examined."
+    ],
+    "completion_criteria": [
+      "The review is complete when consumption and renewal rates are stated per complement, the first due date is named, deferred items carry ages, and required replenishment is specified. Reopen the inquiry when rates change, a due date passes unmet, or throughput is raised — higher output rewrites every balance."
+    ],
+    "reopening_conditions": null
+  },
+  "scholarly_provenance": [
+    {
+      "source_id": "systems",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Account for renewal: Operation and resource depletion; Replenishment and renewal rates; Reproduction balance. Component-level rationale: Resources become usable capacity under enabling conditions and renewal; availability must be defined in context. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    },
+    {
+      "source_id": "feedback",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Account for renewal: Operation and resource depletion; Replenishment and renewal rates; Reproduction balance. Component-level rationale: Resources become usable capacity under enabling conditions and renewal; availability must be defined in context. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    }
+  ],
+  "contract_review": {
+    "input_classification": "provisional information slots; missing evidence must remain explicit",
+    "criteria_form": "natural-language guidance; not machine predicates",
+    "execution_status": "not an executable operation"
+  }
+}

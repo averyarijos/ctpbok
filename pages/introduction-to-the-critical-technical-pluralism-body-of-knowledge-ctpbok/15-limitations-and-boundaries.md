@@ -8,6 +8,10 @@ folder: introduction-to-the-critical-technical-pluralism-body-of-knowledge-ctpbo
 
 ## 15. Limitations and boundaries
 
+![Consider Reference guidance and method repertoire in relation to Domain knowledge, evidence and judgment; outcome: CTPBOK cannot guarantee correct outcomes.](images/v3-dev/method-15-limitations-and-boundaries.png)
+
+*Analytical aid: Consider Reference guidance and method repertoire in relation to Domain knowledge, evidence and judgment; outcome: CTPBOK cannot guarantee correct outcomes.*
+
 The CTPBOK does not constitute a universal algorithm for discovering truth, resolving disagreement, or determining correct action.
 
 It cannot independently supply missing evidence, resolve all normative conflicts, or eliminate uncertainty. Nor can it substitute for disciplinary competence, or guarantee successful practical transformation.

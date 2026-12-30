@@ -8,6 +8,10 @@ folder: introduction-to-the-critical-technical-pluralism-body-of-knowledge-ctpbo
 
 ## 7. Structure of the CTPBOK
 
+![8 domains of inquiry; 64 analytical components; 143 intellectual operations.](images/v3-dev/method-7-structure-of-the-ctpbok.png)
+
+*Analytical aid: 8 domains of inquiry; 64 analytical components; 143 intellectual operations.*
+
 The Reference Edition organizes its methodological content into eight domains, 64 analytical components, and 143 intellectual operations. These are supplemented by integrative applications, tools and techniques, professional practice guidance, and reusable analytical worksheets.
 
 The eight domains collectively address the principal dimensions of inquiry. The modal and constitutive dimensions traverse all eight domains; they are not additional domains, ordered stages, or mandatory classifications.

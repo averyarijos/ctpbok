@@ -1,7 +1,7 @@
-# CTPBOK v2.0 — documentation Jekyll site (original layouts; no third-party theme code copied)
+# CTPBOK Version 3.0 web edition — documentation Jekyll site (original layouts; no third-party theme code copied)
 title: Critical Technical Pluralism Body of Knowledge
 site_title: CTPBOK
-description: "The Critical Technical Pluralism Body of Knowledge (CTPBOK), Reference Edition Version 2.0 — a standardized methodological reference system for thinking and analysis."
+description: "The Critical Technical Pluralism Body of Knowledge (CTPBOK), Version 3.0 web edition — a standardized methodological reference system for thinking and analysis."
 author: Avery Rijos
 repository: averyarijos/ctpbok
 url: https://averyarijos.github.io
@@ -31,6 +31,7 @@ exclude:
   - .bundle
   - tools
   - BUILD-REPORT.md
+  - CHECKPOINT-README.md
   - README.md
   - CONTRIBUTING.md
   - LICENSE

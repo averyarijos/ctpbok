@@ -8,6 +8,12 @@ folder: 6-0-evaluation-and-intellectual-judgment
 
 ## 6.2 Comparative and contextual judgment
 
+[Scholarly context and related literature](scholarly-reading-map.html#lineage-6-2).
+
+![Consider 6.2.1 Establish a fair baseline in relation to 6.2.2 Assess transferability; outcome: Comparative and contextual judgment — complementary focus areas.](images/v3-dev/method-6-2-comparative-and-contextual-judgment.png)
+
+*Analytical aid: Consider 6.2.1 Establish a fair baseline in relation to 6.2.2 Assess transferability; outcome: Comparative and contextual judgment — complementary focus areas.*
+
 **Are the alternatives being judged on the same basis?**
 
 [**Quick reference   /   Table 10.6.2**](10-6-evaluation-and-intellectual-judgment.html#table-10-6-2-comparative-and-contextual-judgment-6-2)     /     [**Comparability**](c-glossary-index.html#c-glossary-index)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
@@ -33,6 +39,10 @@ And comparison is never value-free: the criteria chosen — speed, cost, equity,
 Within Domain 6, this component consumes the traced, independence-checked evidence of 6.1 and supplies disciplined contrasts to adjudication (6.8) and to practical judgment in Domain 7. It becomes central in procurement, service redesign, policy borrowing, organizational reform, and any "what works" claim. Pluralism here means retaining several arrangements and their conditions in view; it does not mean declaring them equivalent when a fair comparison discriminates among them.
 
 ### 6.2.1 Establish a fair baseline
+
+![Consider Alternative A under stated conditions in relation to Alternative B under matched conditions; outcome: Fair comparator and qualified differences.](images/v3-dev/method-6-2-1.png)
+
+*Analytical aid: Consider Alternative A under stated conditions in relation to Alternative B under matched conditions; outcome: Fair comparator and qualified differences.*
 
 [**Quick reference  6.2.1**](10-6-evaluation-and-intellectual-judgment.html#table-10-6-2-comparative-and-contextual-judgment-6-2)      /      [**Review questions**](6-2-comparative-and-contextual-judgment.html#6-2-1-establish-a-fair-baseline)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 
@@ -97,6 +107,10 @@ Are the cases genuinely comparable? Is an actual arrangement being compared with
 **Completion check.**  The review is complete when terms are aligned, resources and maturity explicit, improved incumbent costed, projections labeled, and residual imbalance recorded with its likely direction. Reopen the review if workloads, populations, or resource envelopes change materially.
 
 ### 6.2.2 Assess transferability
+
+![Consider Origin context and mechanism in relation to Target context and enabling conditions; outcome: Transfer limits and adaptation.](images/v3-dev/method-6-2-2.png)
+
+*Analytical aid: Consider Origin context and mechanism in relation to Target context and enabling conditions; outcome: Transfer limits and adaptation.*
 
 [**Quick reference  6.2.2**](10-6-evaluation-and-intellectual-judgment.html#table-10-6-2-comparative-and-contextual-judgment-6-2)      /      [**Review questions**](6-2-comparative-and-contextual-judgment.html#6-2-2-assess-transferability)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 

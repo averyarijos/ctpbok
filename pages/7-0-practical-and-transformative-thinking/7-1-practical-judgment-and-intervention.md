@@ -8,6 +8,8 @@ folder: 7-0-practical-and-transformative-thinking
 
 ## 7.1 Practical judgment and intervention
 
+[Scholarly context and related literature](scholarly-reading-map.html#lineage-7-1).
+
 ![Figure 7.1   A decision to wait also affects residents. Include those consequences when deciding how much evidence to require before acting (§7.1).](images/figure-7-1.png)
 
 **Figure 7.1**   A decision to wait also affects residents. Include those consequences when deciding how much evidence to require before acting (§7.1).
@@ -31,6 +33,10 @@ The distinctions the component depends on are easily blurred under pressure. Urg
 Within Domain 7 it is the gatekeeper: 7.2 asks whether the chosen action can be performed, 7.3 whether it lies on a reachable path, and 7.4–7.5 how its results will be read, but 7.1 decides whether and how strongly to commit at all. It also distinguishes confidence in a claim from exposure under it: two parties may share the same evidence assessment yet rationally choose different step sizes because they bear different costs of error, control different reversal mechanisms, or face different consequences from delay. Making those asymmetries explicit prevents a prudence dispute being misread as a factual one and identifies what could settle it: a smaller step, credible reversal, interim protection, or evidence on the decisive uncertainty.
 
 ### 7.1.1 Match commitment to evidence
+
+![Consider Evidential warrant and uncertainty in relation to Consequence, reversibility and cost of delay; outcome: Proportionate commitment.](images/v3-dev/method-7-1-1.png)
+
+*Analytical aid: Consider Evidential warrant and uncertainty in relation to Consequence, reversibility and cost of delay; outcome: Proportionate commitment.*
 
 [**Quick reference  7.1.1**](10-7-practical-and-transformative-thinking.html#table-10-7-1-practical-judgment-and-intervention-7-1)      /      [**Review questions**](7-1-practical-judgment-and-intervention.html#7-1-1-match-commitment-to-evidence)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 
@@ -97,6 +103,10 @@ Smallest need-meeting step? Who reverses it in practice, leaving what residue? W
 **Completion check.**  The review is complete when commitment, limit, reverser, and enlargement criteria are recorded. Reopen the inquiry on material evidence change, decaying reversibility, or the review date.
 
 ### 7.1.2 Include the consequences of waiting
+
+![Consider Act now in relation to Wait under plausible developments; outcome: Cost of waiting and learning value.](images/v3-dev/method-7-1-2.png)
+
+*Analytical aid: Consider Act now in relation to Wait under plausible developments; outcome: Cost of waiting and learning value.*
 
 [**Quick reference  7.1.2**](10-7-practical-and-transformative-thinking.html#table-10-7-1-practical-judgment-and-intervention-7-1)      /      [**Review questions**](7-1-practical-judgment-and-intervention.html#7-1-2-include-the-consequences-of-waiting)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 

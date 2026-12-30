@@ -1,0 +1,132 @@
+{
+  "id": "6.8.3",
+  "name": "Issue a bounded judgment",
+  "domain_id": "6.0",
+  "component_id": "6.8",
+  "source": {
+    "edition": "2.0",
+    "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+    "path": "pages/6-0-evaluation-and-intellectual-judgment/6-8-epistemic-adjudication.md",
+    "blob_sha": "9bbc1c38f4eb2c8e2cb377cc070207b01f45c01d",
+    "line_start": 189,
+    "line_end": 264,
+    "route": "6-8-epistemic-adjudication.html#6-8-3-issue-a-bounded-judgment"
+  },
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "status": "draft normalized natural-language contract; formal semantics and author review pending",
+  "source_fields": {
+    "in_practice": "Prefer an account, divide their scope, combine compatible mechanisms, or suspend judgment. Identify the strongest surviving objection, the evidence that could reverse the ranking, and the practical consequence of remaining undecided.",
+    "definition": "Issuing a bounded judgment is the closing operation of adjudication that converts an aligned comparison and a discounted evidence balance into one of four verdict forms — prefer one account, divide their scope, combine compatible mechanisms, or suspend judgment — within a stated scope and criterion. It is distinguished by what must travel with the verdict: the strongest surviving objection, recognizable reversal conditions, the priced consequence of remaining undecided, and preserved dissent; it settles relative support, not truth or the action to take.",
+    "purpose": "Adjudication that never concludes is sophisticated indecision, and deferred decisions default to whoever acts first, the status quo, or the loudest account. The two extremes are verdicts stronger than the evidence, which convert a provisional ranking into settled fact, and indefinite suspension, which withholds judgment though the evidence discriminates enough for the purpose.\n\nBounded judgment threads between them: what the comparison established, on which questions, and within what limits; preferring, dividing scope, combining, or suspending; and stated revision conditions that give future evidence entry without overthrowing dogma.\n\nDone well, non-participants can use the judgment: what to believe for now, what remains contested, what would change the ranking, and what acting under uncertainty costs. Pricing the remaining undecidedness is what distinguishes practical adjudication from pure epistemology, because where rivals imply different interventions, suspension selects inaction's intervention. The operation consumes 6.8.1 and 6.8.2 and hands bounded conclusions to uncertainty management (6.9), action under disagreement (7.0), and synthesis (8.2), where dissent is preserved in the record.",
+    "key_distinctions": "•\tTo prefer is to judge one account better supported within a stated scope. The judgment is comparative and revisable, not declared truth.\n\n•\tTo divide scope is to judge that each account holds in a different region. The boundary is part of the judgment — a finding, not a compromise.\n\n•\tTo combine is to judge compatible mechanisms jointly operative. The combination needs its own predictions, not inherited evidence alone.\n\n•\tTo suspend is to judge discrimination insufficient given the stakes and error costs. It is a reasoned judgment with reversal conditions, not the absence of one.\n\n•\tThe strongest surviving objection is the best undissolved argument against the judgment. It shows successors where to push.\n\n•\tA reversal condition is evidence that would change the ranking, stated specifically enough to recognize on arrival.",
+    "applicability_guidance": "Use it when adjudication informs decisions, claims, allocations, or the next inquiry; when informal rankings need bounds; and when suspension needs its reasons tested. For quick use, the verdict form, scope, objection, and reversal condition fit in a paragraph; for contested use, preserve dissent, state criterion dependence, and price indecision.\n\nNever use it before alignment and weighing, except as a confessed provisional placeholder, and never force it where questions were misaligned. Minor reversible choices need no tribunal, but irreversible commitments must not rest on unexamined preference.",
+    "input_guidance": "You need (1) the aligned claims, frame, criterion, and any certified scope divisions; (2) the discounted evidence balance; (3) the strongest objections, in their advocates' best form; (4) the decision context: the action at stake, both errors' costs, reversibility, and delay costs; and (5) criterion sensitivity from 6.8.1. Without a decision context, issue the epistemic judgment and state that recommendation awaits the error costs; never silently assume symmetric costs, which is itself an evaluative premise.",
+    "procedure_guidance": "**1.**\tRestate aligned question and criterion; judgment answers that, no other. Overclaiming begins by forgetting this.\n\n**2.**\tChoose verdict form — prefer, divide, combine, suspend — justifying rejection of others: suspension against indecision, preference against overreach.\n\n**3.**\tState scope: outcome, population, period, and where judgment does not extend. Limits are conclusion, not footnotes.\n\n**4.**\tName the strongest surviving objection; fold any region where the preferred account may fail into scope limits.\n\n**5.**\tState reversal conditions specific enough to recognize.\n\n**6.**\tPrice undecidedness: what inaction selects and costs, whether robust action exists; if preferring, the cost if wrong.\n\n**7.**\tCheck criterion dependence: if another legitimate criterion reverses order, report judgment as criterion-relative, naming whose criterion governs.\n\n8.\tRecord dissent with its basis, so that synthesis receives structured disagreement rather than false consensus. Verdict form precedes objection, whose force depends on the claim; reversal conditions precede pricing indecision, since the value of waiting depends on obtainable evidence.",
+    "tools_and_techniques": "The named tool is reasoned adjudication: preferring, combining, partitioning, or suspending, while stating where the judgment changes and what would reverse it. Its characteristic distortion is verdict theater — a confident form lending unsupported authority — so every element must trace to the weighing, with gaps appearing as suspension or limits, not rhetoric.\n\nComplements include judgment records for later challenge, a search for robust action acceptable under either account, and error-cost comparison to decide how much discrimination suffices. The substitution rule is that any format choosing among the four forms, stating bounds and reversal conditions, and preserving dissent is acceptable.",
+    "output_and_quality_guidance": "The output is a bounded conclusion: form, scope, criterion, objection, reversal conditions, the consequence of undecidedness, and dissent. It passes when exactly what is claimed, and where it stops, is visible; when the judgment stays within the aligned frame; when suspension is argued rather than assumed; when reversal is recognizable; and when indecision is priced where action depends on the ranking.\n\nSuspension with reasons, a separating observation, and robust interim action is successful adjudication. Failure is confidence untraceable to discriminating evidence, or suspension that hides default decisions.",
+    "worked_example": "Continuing illustratively, weighing favored bottleneck for where delay materializes, while optimism remained plausible on plan realism and records were too unreliable to test the latter. The judgment therefore divides scope: it prefers bottleneck as the proximate cause of completion delay over two years, delay concentrating at review in audited records, while optimism is neither confirmed nor refuted on plan quality, a distinct question the records cannot separate. The strongest objection is that concentration may reflect logging practice, with audited projects differing systematically.\n\nThe reversal condition is to add reviewer capacity while holding estimation constant — delay at review falls or it does not — rechecking whether assignments also changed. Undecidedness is priced as well: estimation reform is cheap and reversible, so acting on both in their divided scopes is robust, whereas hiring specialists is expensive and staged pending the contrast. Dissent — that unrealistic plans create the queues — is recorded with its settling observation: queues under independently validated estimates.",
+    "failure_modes_and_corrections": "In verdict overreach, a preference is announced as general vindication. In compromise splitting, scope is divided without evidence for the boundaries; division must be earned by discriminating observations, not diplomacy. Other failures include suspension as evasion, objection burial — naming weak objections while strong ones hide — irreversible framing without reversal conditions, and criterion concealment. Tribunal ritual for trivial rankings is a further failure, because it spends credibility that hard cases need.",
+    "limits_and_handoffs": "Judgment settles relative support, not truth or action; acting under uncertainty belongs to 6.9 and 7.0, informed by the error costs priced here but not chosen here. Against the objection that verdicts impose closure, note that suspension and scope division are themselves verdicts, dissent survives, and reversal conditions keep inquiry structured-open; only unstructured openness defaulting to power or inertia is refused. Hand the record to 8.2 and to whoever acts, with bounds, objection, and reversal condition attached.",
+    "review_and_closure": "Which verdict form does the balance support, why not others? What is the strongest surviving objection? What would reverse ranking, and what does undecidedness cost? Would another criterion reverse order?",
+    "completion_check": "The review is complete when form, scope, criterion, objection, reversal conditions, and dissent are recorded and indecision priced. Reopen the inquiry when reversal conditions are met, criteria legitimately contested, or new accounts re-partition scope."
+  },
+  "procedure_steps": [
+    {
+      "number": 1,
+      "text": "Restate aligned question and criterion; judgment answers that, no other. Overclaiming begins by forgetting this."
+    },
+    {
+      "number": 2,
+      "text": "Choose verdict form — prefer, divide, combine, suspend — justifying rejection of others: suspension against indecision, preference against overreach."
+    },
+    {
+      "number": 3,
+      "text": "State scope: outcome, population, period, and where judgment does not extend. Limits are conclusion, not footnotes."
+    },
+    {
+      "number": 4,
+      "text": "Name the strongest surviving objection; fold any region where the preferred account may fail into scope limits."
+    },
+    {
+      "number": 5,
+      "text": "State reversal conditions specific enough to recognize."
+    },
+    {
+      "number": 6,
+      "text": "Price undecidedness: what inaction selects and costs, whether robust action exists; if preferring, the cost if wrong."
+    },
+    {
+      "number": 7,
+      "text": "Check criterion dependence: if another legitimate criterion reverses order, report judgment as criterion-relative, naming whose criterion governs."
+    },
+    {
+      "number": 8,
+      "text": "Record dissent with its basis, so that synthesis receives structured disagreement rather than false consensus. Verdict form precedes objection, whose force depends on the claim; reversal conditions precede pricing indecision, since the value of waiting depends on obtainable evidence."
+    }
+  ],
+  "semantic_metadata": {
+    "question_types": [
+      "epistemic-adjudication",
+      "comparative or discriminating inquiry"
+    ],
+    "applicable_objects": [
+      "Relative support and scope",
+      "Strongest surviving objection"
+    ],
+    "required_inputs": [
+      "compared evidence and scopes",
+      "surviving objections",
+      "revision conditions"
+    ],
+    "optional_inputs": null,
+    "preconditions": [
+      "Use it when adjudication informs decisions, claims, allocations, or the next inquiry; when informal rankings need bounds; and when suspension needs its reasons tested. For quick use, the verdict form, scope, objection, and reversal condition fit in a paragraph; for contested use, preserve dissent, state criterion dependence, and price indecision.\n\nNever use it before alignment and weighing, except as a confessed provisional placeholder, and never force it where questions were misaligned. Minor reversible choices need no tribunal, but irreversible commitments must not rest on unexamined preference."
+    ],
+    "expected_outputs": [
+      "Prefer, combine, delimit or suspend"
+    ],
+    "output_quality_criteria": [
+      "The output is a bounded conclusion: form, scope, criterion, objection, reversal conditions, the consequence of undecidedness, and dissent. It passes when exactly what is claimed, and where it stops, is visible; when the judgment stays within the aligned frame; when suspension is argued rather than assumed; when reversal is recognizable; and when indecision is priced where action depends on the ranking.\n\nSuspension with reasons, a separating observation, and robust interim action is successful adjudication. Failure is confidence untraceable to discriminating evidence, or suspension that hides default decisions."
+    ],
+    "applicability_conditions": [
+      "Use it when adjudication informs decisions, claims, allocations, or the next inquiry; when informal rankings need bounds; and when suspension needs its reasons tested. For quick use, the verdict form, scope, objection, and reversal condition fit in a paragraph; for contested use, preserve dissent, state criterion dependence, and price indecision.\n\nNever use it before alignment and weighing, except as a confessed provisional placeholder, and never force it where questions were misaligned. Minor reversible choices need no tribunal, but irreversible commitments must not rest on unexamined preference."
+    ],
+    "exclusion_conditions": [
+      "Judgment settles relative support, not truth or action; acting under uncertainty belongs to 6.9 and 7.0, informed by the error costs priced here but not chosen here. Against the objection that verdicts impose closure, note that suspension and scope division are themselves verdicts, dissent survives, and reversal conditions keep inquiry structured-open; only unstructured openness defaulting to power or inertia is refused. Hand the record to 8.2 and to whoever acts, with bounds, objection, and reversal condition attached."
+    ],
+    "dependencies": null,
+    "complementary_operations": [],
+    "alternative_operations": null,
+    "handoff_conditions": [
+      "Judgment settles relative support, not truth or action; acting under uncertainty belongs to 6.9 and 7.0, informed by the error costs priced here but not chosen here. Against the objection that verdicts impose closure, note that suspension and scope division are themselves verdicts, dissent survives, and reversal conditions keep inquiry structured-open; only unstructured openness defaulting to power or inertia is refused. Hand the record to 8.2 and to whoever acts, with bounds, objection, and reversal condition attached.",
+      "8.4.1: When rival claims have been assessed, carry qualified judgment and surviving objections into synthesis."
+    ],
+    "epistemic_limitations": [
+      "Judgment settles relative support, not truth or action; acting under uncertainty belongs to 6.9 and 7.0, informed by the error costs priced here but not chosen here. Against the objection that verdicts impose closure, note that suspension and scope division are themselves verdicts, dissent survives, and reversal conditions keep inquiry structured-open; only unstructured openness defaulting to power or inertia is refused. Hand the record to 8.2 and to whoever acts, with bounds, objection, and reversal condition attached."
+    ],
+    "completion_criteria": [
+      "The review is complete when form, scope, criterion, objection, reversal conditions, and dissent are recorded and indecision priced. Reopen the inquiry when reversal conditions are met, criteria legitimately contested, or new accounts re-partition scope."
+    ],
+    "reopening_conditions": null
+  },
+  "scholarly_provenance": [
+    {
+      "source_id": "fallibilism",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Issue a bounded judgment: Relative support and scope; Strongest surviving objection; Prefer, combine, delimit or suspend. Component-level rationale: Aligns competing claims, tests discriminating evidence and qualifies judgments; evidential comparison need not force a winner. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    },
+    {
+      "source_id": "argument",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Issue a bounded judgment: Relative support and scope; Strongest surviving objection; Prefer, combine, delimit or suspend. Component-level rationale: Aligns competing claims, tests discriminating evidence and qualifies judgments; evidential comparison need not force a winner. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    }
+  ],
+  "contract_review": {
+    "input_classification": "provisional information slots; missing evidence must remain explicit",
+    "criteria_form": "natural-language guidance; not machine predicates",
+    "execution_status": "not an executable operation"
+  }
+}

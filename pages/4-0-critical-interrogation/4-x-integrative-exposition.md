@@ -8,6 +8,10 @@ folder: 4-0-critical-interrogation
 
 ## 4.X Integrative exposition
 
+![Consider Assumptions, thresholds, conflicts in relation to Power, norms and adversarial challenge; outcome: Critical account of limitations and contingency.](images/v3-dev/method-4-x-integrative-exposition.png)
+
+*Analytical aid: Consider Assumptions, thresholds, conflicts in relation to Power, norms and adversarial challenge; outcome: Critical account of limitations and contingency.*
+
 Domain 4.0 makes one critical pass over an explanation, governing rule, or objective, but its seven components interrogate different joints of the same object. Assumption analysis (4.1) recovers hidden premises and tests dependence on them. Constitutive and parametric critique (4.2) asks whether a proposed change alters a parameter or the defining relation itself. Contradiction, constraint, and failure analysis (4.3) locates incompatible demands and self-undermining tendencies. Power and dependency critique (4.4) locates leverage and traces its exercise. Ideological and normative critique (4.5) reconstructs standpoints and separates ideals from the institutions claimed to follow from them. Epistemological critique and adversarial testing (4.6) seeks the hardest case and applies symmetry.
 
 Constitutive critique. A shared referral protocol may coordinate the network while prohibiting a clinic from adapting to a local need. Test the claimed necessity of the common rule (§4.1–4.2), determine whose dependency sustains it (§4.4), and ask whether the target belongs to the collective, its members or an external authority (§4.7). Criticize the appropriate level: local discretion is not inherently liberating and common rules are not inherently oppressive. Compare credible counterexamples and ask what authority can revise the rule.

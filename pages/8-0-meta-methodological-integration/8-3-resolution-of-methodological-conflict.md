@@ -8,6 +8,8 @@ folder: 8-0-meta-methodological-integration
 
 ## 8.3 Resolution of methodological conflict
 
+[Scholarly context and related literature](scholarly-reading-map.html#lineage-8-3).
+
 ![Figure 8.3   Establish where the accounts diverge before seeking more evidence. A dispute over priorities can persist after the facts are agreed (§8.3).](images/figure-8-3.png)
 
 **Figure 8.3**   Establish where the accounts diverge before seeking more evidence. A dispute over priorities can persist after the facts are agreed (§8.3).
@@ -35,6 +37,10 @@ The distinctions it depends on are those between apparent and genuine conflict, 
 Within Domain 8.0 it sits between integration (8.2), which relates accounts addressing different dimensions, and synthesis (8.4), which must incorporate whatever conflict remains. It draws on symmetric critique (4.6) and on the discrimination of claims in 6.1–6.4, and its output — a precisely located conflict, a chosen resolution route, or a justified continuing disagreement — is the input that keeps later closure honest.
 
 ### 8.3.1 Find the exact point of conflict
+
+![Consider Claim A with exact scope in relation to Claim B with same definitions and comparison; outcome: Actual conflict or compatibility.](images/v3-dev/method-8-3-1.png)
+
+*Analytical aid: Consider Claim A with exact scope in relation to Claim B with same definitions and comparison; outcome: Actual conflict or compatibility.*
 
 [**Quick reference  8.3.1**](10-8-meta-methodological-integration.html#table-10-8-3-resolution-of-methodological-conflict-8-3)      /      [**Review questions**](8-3-resolution-of-methodological-conflict.html#8-3-1-find-the-exact-point-of-conflict)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 
@@ -89,6 +95,10 @@ What exact proposition is in dispute? Are the claims genuinely incompatible once
 The review is complete when both claims are restated on shared slots or the impossibility is demonstrated, the earliest divergence is named and classified, and the residue passes to 8.3.2 as a typed conflict. Reopening condition: a proponent shows the restatement distorted their claim, or an earlier divergence comes to light.
 
 ### 8.3.2 Choose a way to adjudicate
+
+![Diagnosed conflict type; Empirical, conceptual or normative resolution; Appropriate adjudication method.](images/v3-dev/method-8-3-2.png)
+
+*Analytical aid: Diagnosed conflict type; Empirical, conceptual or normative resolution; Appropriate adjudication method.*
 
 [**Quick reference  8.3.2**](10-8-meta-methodological-integration.html#table-10-8-3-resolution-of-methodological-conflict-8-3)      /      [**Review questions**](8-3-resolution-of-methodological-conflict.html#8-3-2-choose-a-way-to-adjudicate)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 

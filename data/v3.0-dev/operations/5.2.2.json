@@ -1,0 +1,127 @@
+{
+  "id": "5.2.2",
+  "name": "Check the comparison",
+  "domain_id": "5.0",
+  "component_id": "5.2",
+  "source": {
+    "edition": "2.0",
+    "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+    "path": "pages/5-0-analysis-of-possibility/5-2-counterfactual-thinking.md",
+    "blob_sha": "ea5dcbcbdcafec41abc17d982a56a68e215c26ba",
+    "line_start": 109,
+    "line_end": 176,
+    "route": "5-2-counterfactual-thinking.html#5-2-2-check-the-comparison"
+  },
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "status": "draft normalized natural-language contract; formal semantics and author review pending",
+  "source_fields": {
+    "in_practice": "Explain why the proposed alternative is credible. Use a comparable site, a temporary interruption, or a documented earlier procedure where possible, and state the differences that could defeat the analogy.",
+    "definition": "Checking the comparison tests a counterfactual trajectory's load-bearing links against observed anchors — a comparable site, a temporary interruption, or a documented earlier procedure — after purging consequences retained from the original event. Its output is a contrast with a graded credibility and named defeaters, which distinguishes it from constructing the trajectory in 5.2.1 and from weighing rivals in 6.2 and 6.8.",
+    "purpose": "An alternative history can be consistent and still wrong. Construction (5.2.1) ensures the trajectory follows from its alteration, not that its mechanisms and magnitudes are the ones that would have operated. This operation supplies the warrant: what in the observed world—a comparable site, a temporary interruption, an earlier procedure —supports the counterfactual? Each anchor converts speculation into observation.\n\nChecking also purges the commonest construction error—retaining consequences of the original event in the alternative, so the alteration is credited or blamed for effects that would not have survived its removal. The output is a contrast with graded credibility and named defeaters, usable in judgment (6.2, 6.8) at the strength it has earned.",
+    "key_distinctions": "**•**\tA comparable site actually operated under the alternative condition; its value depends on similarity in the mechanisms that matter, not surface resemblance.\n\n**•**\tA temporary interruption—outage, suspension, pilot pause—shows what happens when a condition lapses, though short-run adaptation may differ from permanent absence.\n\n**•**\tA documented earlier procedure anchors the alternative in the same setting's history, at the price of everything else that has since changed.\n\n**•**\tA defeater is a difference between anchor and target that could break the analogy; naming defeaters is part of the result.\n\n**•**\tRetained consequences are effects of the original event accidentally carried into the alternative, where the alteration would have removed them.",
+    "applicability_guidance": "Use it whenever a counterfactual will bear weight or its trajectory contains speculative links an anchor could test. A quick use purges retained consequences and names one defeater; a contested use maps the best anchor mechanism by mechanism. Do not manufacture an anchor where none exists—the output is then coherence-only. The aim is calibrated credibility, not proof.",
+    "input_guidance": "You need (1) the trajectory from 5.2.1 with speculative links marked; (2) candidate anchors with documentation of their conditions and outcomes; (3) respects in which anchor and target differ, especially mechanism-relevant ones—scale, population, incentives, surrounding rules; and (4) outcome measures defined identically across both histories. If anchor records are thin, state what remains unknowable and which links stay untested. If the only anchor differs in a mechanism-central respect, proceed under explicit assumption or downgrade the claim; never silently treat it as comparable.",
+    "procedure_guidance": "**1.**\tList load-bearing links—the mechanisms and magnitudes the conclusion depends on. Checking effort belongs there.\n\n**2.**\t**Purge retained consequences.** Scan for effects presupposing the original event: a safeguard's benefits kept after removing the safeguard. Remove or re-derive each.\n\n**3.**\tFind the best anchor, whose mechanism-relevant conditions match most closely; document why it was chosen over alternatives.\n\n**4.**\t**Map similarities and differences.** For each load-bearing link: does the anchor support it, contradict it, or stay silent? Which differences could defeat the analogy?\n\n**5.**\t**Test magnitudes, not only directions.** An anchor may confirm errors rise without a check while showing they rise less than assumed; adjust the outcome.\n\n**6.**\tGrade credibility in plain terms—well anchored, partially anchored, coherence-only— attached to the specific outcome claim.\n\n**7.**\tRecord remaining speculative links and what observation would test each.",
+    "tools_and_techniques": "Section 10 recommends the counterfactual consistency check: remove accidentally retained consequences and compare with a similar observed case where possible. A link-by-link table—trajectory claim, anchor evidence, defeater—keeps the audit inspectable. Its distortion is anchor shopping: choosing the case because it agrees with the desired conclusion. Counter it by fixing selection criteria before examining outcomes and reporting anchors that cut the other way. Where no anchor exists, a sensitivity sketch—how large a mechanism error would reverse the conclusion—may substitute.",
+    "output_and_quality_guidance": "Output: a credible contrast—the alternative outcome, credibility grade, supporting anchor, defeaters, and remaining speculative links. It passes when retained consequences are purged, load-bearing links are confronted with observation or explicitly left untested, and a skeptic can see what would change the conclusion. A complete negative result shows the comparison cannot be made credible—anchors differ in defeating respects, or the trajectory collapses once retained consequences are removed—suspending the dependent claim.",
+    "worked_example": "A school district credits a new attendance-outreach program with improved attendance and proposes expanding it. The counterfactual claims attendance would have stayed flat without the program. Load-bearing links: outreach must reach absent students' households, and contact must change attendance rather than coincide with other causes. A neighboring district is a comparable site, but it also changed bus routes that year—a defeater for transport-related absences. A staffing-gap pause helps: attendance among previously contacted students dipped while overall attendance held, supporting the mechanism but not the full magnitude.\n\nRetained consequences are purged: the counterfactual had assumed the program's data system would still flag absences without the program funding it. The credible contrast is narrower— plausible improvement among contacted households, magnitude uncertain, expansion justified as a monitored trial rather than proven success.",
+    "failure_modes_and_corrections": "In anchor shopping, the comparison flattering the conclusion is selected, so fix criteria in advance. In surface analogy, visible features match while the mechanism that matters differs. Retained consequences smuggle the original event's effects into its absence.\n\nDirection without magnitude treats \"errors would rise\" as settling \"enough to matter,\" and binary verdicts declare the counterfactual true or false instead of grading it. Finally, checking as delay demands impossible anchors to avoid deciding; state the coherence-only grade and let judgment proceed at that strength.",
+    "limits_and_handoffs": "Checking cannot convert a counterfactual into an observation; every anchor differs from its target, and long-horizon adaptation may escape all anchors. The strongest objection is that defeaters can be multiplied until no comparison survives.\n\nThe reply is proportionality: defeaters matter when they engage load-bearing mechanisms, and the grade—not a veto—is the output. Hand the graded contrast to 6.2 and 6.8. If checking reveals the alteration was misspecified, return to 5.2.1 rather than patching here. Never cite the alternative outcome without its grade and principal defeater.",
+    "review_and_closure": "What site, interruption, or earlier procedure anchors this alternative? Which consequences of the original event have I retained? Which differences could defeat the analogy, and do they engage load-bearing mechanisms? What grade has the comparison earned?",
+    "completion_check": "The review is complete when retained consequences are purged, anchors mapped or their absence declared, defeaters named, and credibility graded. Reopen the inquiry when a new anchor appears or records revise the observed history."
+  },
+  "procedure_steps": [
+    {
+      "number": 1,
+      "text": "List load-bearing links—the mechanisms and magnitudes the conclusion depends on. Checking effort belongs there."
+    },
+    {
+      "number": 2,
+      "text": "**Purge retained consequences.** Scan for effects presupposing the original event: a safeguard's benefits kept after removing the safeguard. Remove or re-derive each."
+    },
+    {
+      "number": 3,
+      "text": "Find the best anchor, whose mechanism-relevant conditions match most closely; document why it was chosen over alternatives."
+    },
+    {
+      "number": 4,
+      "text": "**Map similarities and differences.** For each load-bearing link: does the anchor support it, contradict it, or stay silent? Which differences could defeat the analogy?"
+    },
+    {
+      "number": 5,
+      "text": "**Test magnitudes, not only directions.** An anchor may confirm errors rise without a check while showing they rise less than assumed; adjust the outcome."
+    },
+    {
+      "number": 6,
+      "text": "Grade credibility in plain terms—well anchored, partially anchored, coherence-only— attached to the specific outcome claim."
+    },
+    {
+      "number": 7,
+      "text": "Record remaining speculative links and what observation would test each."
+    }
+  ],
+  "semantic_metadata": {
+    "question_types": [
+      "counterfactual",
+      "comparative or discriminating inquiry"
+    ],
+    "applicable_objects": [
+      "Actual case",
+      "Comparable counterfactual basis"
+    ],
+    "required_inputs": [
+      "counterfactual proposal",
+      "comparison evidence",
+      "relevant differences and assumptions"
+    ],
+    "optional_inputs": null,
+    "preconditions": [
+      "Use it whenever a counterfactual will bear weight or its trajectory contains speculative links an anchor could test. A quick use purges retained consequences and names one defeater; a contested use maps the best anchor mechanism by mechanism. Do not manufacture an anchor where none exists—the output is then coherence-only. The aim is calibrated credibility, not proof."
+    ],
+    "expected_outputs": [
+      "Credible comparison and residual differences"
+    ],
+    "output_quality_criteria": [
+      "Output: a credible contrast—the alternative outcome, credibility grade, supporting anchor, defeaters, and remaining speculative links. It passes when retained consequences are purged, load-bearing links are confronted with observation or explicitly left untested, and a skeptic can see what would change the conclusion. A complete negative result shows the comparison cannot be made credible—anchors differ in defeating respects, or the trajectory collapses once retained consequences are removed—suspending the dependent claim."
+    ],
+    "applicability_conditions": [
+      "Use it whenever a counterfactual will bear weight or its trajectory contains speculative links an anchor could test. A quick use purges retained consequences and names one defeater; a contested use maps the best anchor mechanism by mechanism. Do not manufacture an anchor where none exists—the output is then coherence-only. The aim is calibrated credibility, not proof."
+    ],
+    "exclusion_conditions": [
+      "Checking cannot convert a counterfactual into an observation; every anchor differs from its target, and long-horizon adaptation may escape all anchors. The strongest objection is that defeaters can be multiplied until no comparison survives.\n\nThe reply is proportionality: defeaters matter when they engage load-bearing mechanisms, and the grade—not a veto—is the output. Hand the graded contrast to 6.2 and 6.8. If checking reveals the alteration was misspecified, return to 5.2.1 rather than patching here. Never cite the alternative outcome without its grade and principal defeater."
+    ],
+    "dependencies": null,
+    "complementary_operations": [],
+    "alternative_operations": null,
+    "handoff_conditions": [
+      "Checking cannot convert a counterfactual into an observation; every anchor differs from its target, and long-horizon adaptation may escape all anchors. The strongest objection is that defeaters can be multiplied until no comparison survives.\n\nThe reply is proportionality: defeaters matter when they engage load-bearing mechanisms, and the grade—not a veto—is the output. Hand the graded contrast to 6.2 and 6.8. If checking reveals the alteration was misspecified, return to 5.2.1 rather than patching here. Never cite the alternative outcome without its grade and principal defeater."
+    ],
+    "epistemic_limitations": [
+      "Checking cannot convert a counterfactual into an observation; every anchor differs from its target, and long-horizon adaptation may escape all anchors. The strongest objection is that defeaters can be multiplied until no comparison survives.\n\nThe reply is proportionality: defeaters matter when they engage load-bearing mechanisms, and the grade—not a veto—is the output. Hand the graded contrast to 6.2 and 6.8. If checking reveals the alteration was misspecified, return to 5.2.1 rather than patching here. Never cite the alternative outcome without its grade and principal defeater."
+    ],
+    "completion_criteria": [
+      "The review is complete when retained consequences are purged, anchors mapped or their absence declared, defeaters named, and credibility graded. Reopen the inquiry when a new anchor appears or records revise the observed history."
+    ],
+    "reopening_conditions": null
+  },
+  "scholarly_provenance": [
+    {
+      "source_id": "causation",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Check the comparison: Actual case; Comparable counterfactual basis; Credible comparison and residual differences. Component-level rationale: Alternative histories require controlled departures and credible comparisons; metaphysical alternatives and empirical counterfactual identification differ. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    },
+    {
+      "source_id": "experiment",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Check the comparison: Actual case; Comparable counterfactual basis; Credible comparison and residual differences. Component-level rationale: Alternative histories require controlled departures and credible comparisons; metaphysical alternatives and empirical counterfactual identification differ. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    }
+  ],
+  "contract_review": {
+    "input_classification": "provisional information slots; missing evidence must remain explicit",
+    "criteria_form": "natural-language guidance; not machine predicates",
+    "execution_status": "not an executable operation"
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "id": "3.3.2",
+  "name": "Look for a missing link",
+  "domain_id": "3.0",
+  "component_id": "3.3",
+  "source": {
+    "edition": "2.0",
+    "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+    "path": "pages/3-0-analysis-of-actuality/3-3-technical-and-mechanism-oriented-thinking.md",
+    "blob_sha": "bbffcfab0d3060a379e10d00a562829a9be31b9d",
+    "line_start": 103,
+    "line_end": 170,
+    "route": "3-3-technical-and-mechanism-oriented-thinking.html#3-3-2-look-for-a-missing-link"
+  },
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "status": "draft normalized natural-language contract; formal semantics and author review pending",
+  "source_fields": {
+    "in_practice": "If detection improves while correction does not, examine the passage from notice to action. An alert cannot repair a fault when its recipient lacks access, time, or authority. Look for acknowledged alerts followed by stalled work.",
+    "definition": "Look for a missing link is the diagnostic operation that compares an expected chain of observable intermediate events with a failed instance and locates the first expected event that did not occur. It discriminates between a missing link, a weak link that occurs slowly or unreliably, and an observation gap in which the event may have occurred unrecorded, and it names the capacity to act — access, time, authority, information, or means — that was absent at the breakpoint.",
+    "purpose": "Many interventions strengthen one end of a chain — better sensors, faster notification — while the fault persists. The usual inference is that people are not trying, or more detection is needed. This operation tests another hypothesis: a transition from notice to correction does not occur because nobody there holds the access, time, authority, or information the next step requires. Failure then lies in organization, not motivation.\n\nIt is the diagnostic counterpart to 3.3.1: given an expected chain and a failed instance, find the first expected intermediate event that did not happen. Anchoring there — rather than on the most salient or blameworthy point — keeps inquiry sequential and distinguishes an absent link from one that operated unrecorded.",
+    "key_distinctions": "**•**\tDetection, acknowledgment, correction: noticing a condition; registering that it was noticed; changing the condition. Each is a separate transition with separate requirements; success at one implies nothing about the next.\n\n**•**\tMissing link: an expected intermediate event that did not occur in this instance. Distinct from a weak link, which occurs but slowly or unreliably, and from an observation gap, where it may have occurred unrecorded.\n\n**•**\tBreakpoint: the earliest point where the actual sequence departs from the expected chain. Later failures may be consequences, not causes.\n\n**•**\tCapacity to act: the conjunction of access, time, authority, information, and means at the point of action. Missing any one can nullify the rest.\n\n**•**\tStalled work: acknowledged, nominally owned tasks that do not advance — the visible residue of a missing link downstream of acknowledgment.",
+    "applicability_guidance": "Use it when an input metric improves while the outcome does not, or alerts accumulate without corrections. Quick use: one failed instance, first missing event named. Contested use: several instances, checking whether the breakpoint recurs — recurrence indicates organization, not accident. Do not use it before an expected chain exists (trace first, 3.3.1), or to assign blame where the link's requirements were never supplied.",
+    "input_guidance": "(1) A proposed chain of intermediate events, drawn from a trace, a procedure, or a theory of change. (2) A failed instance, in which the trigger occurred but the outcome did not. (3) Records at each transition, with their coverage limits stated. (4) The requirements each transition presupposes. If the records cannot show whether an event occurred, name that input gap explicitly; the output then specifies a discriminating check.",
+    "procedure_guidance": "**1.**\tWrite the expected chain as observable events, not intentions: \"alert acknowledged; fault isolated; repair assigned.\"\n\n**2.**\t**Select a failed instance where the trigger demonstrably occurred.** Confirm the outcome genuinely did not follow, rather than following late or elsewhere.\n\n**3.**\tWalk the chain in order; stop at the first event that did not occur, resisting later, more visible failures.\n\n**4.**\tTest the observation-gap alternative: could the event have occurred unrecorded? Look for downstream traces it would have left.\n\n**5.**\tAt the breakpoint, inventory capacity to act: which of access, time, authority, information, or means was lacking.\n\n**6.**\tCheck whether the link was ever designed — assigned, resourced, and owned — or merely assumed between two designed segments.\n\n**7.**\tExamine acknowledged-but-stalled cases nearby; a pile of them corroborates a structural breakpoint over individual failure.\n\n**8.**\tState the finding as missing link, weak link, or observation gap, with the discriminating check that would confirm or refute it.",
+    "tools_and_techniques": "Section 10 recommends breakpoint analysis: locate the first expected event that did not occur, checking whether it went unrecorded. Its distortion is false precision — the \"first missing\" event may be the first unrecorded one; step 4 guards against this. An alert-to-action audit times each passage from alert to correction; a requirements checklist prevents defaulting to motivation. Substitutes must check events in sequence, not sample by salience.",
+    "output_and_quality_guidance": "The output names the missing link or observation gap and a discriminating check, per §10. It passes if the chain is observable, the breakpoint is the first departure, the absent requirement is identified, and the check could return the answer that the link operated. If every expected event occurred and yet the outcome failed, then the chain itself is wrong, and inquiry returns to 3.3.1 or 3.6.",
+    "worked_example": "A warehouse installs temperature sensors on cold-storage units; alerts reach a supervisor within minutes, yet spoilage continues. In a failed instance, detection, alert, and acknowledgment were prompt, but no stock moved for six hours. The supervisor had no authority to order emergency transport, no spare unit that night, and no technician on call.\n\nAcknowledged alerts followed by stalled work filled the log: the missing link was an authorized, resourced correction step, not detection. Contrast a site where alerts routed to an unmonitored inbox — same outcome, breakpoint two transitions earlier, different remedy.",
+    "failure_modes_and_corrections": "Strengthening detection again because it is measurable leaves correction unowned. Reading acknowledgment as action mistakes registering a signal for changing the condition. Jumping to the final failure and blaming its nearest person skips the earlier breakpoint.\n\nTreating an unrecorded event as absent confuses an observation gap with a missing link. Assuming a link exists because adjacent segments are well designed leaves the passage between them unexamined. Checklist ritual names a missing link in every inquiry, whether or not a chain and failed instance were examined.",
+    "limits_and_handoffs": "The operation locates the break; it does not explain why the link was never built (3.4, 4.0) or whether the outcome is worth producing (3.2, 6.0). Objection: mechanisms branch, so one expected chain can misrepresent variation; allow alternative routes and check whether any was taken. Hand off to 7.2, 3.4, and 3.5, claiming only this link, in these instances, under these conditions.",
+    "review_and_closure": "Where does notice stop becoming action? Who receives the signal, and what can they actually do? What pile of acknowledged, stalled work has accumulated, and since when?",
+    "completion_check": "The review is complete when the expected chain is observable, the first missing event is identified or an observation gap is declared with its discriminating check, and the absent requirement is named. Reopen the inquiry when the link is supplied and outcomes still fail — the breakpoint has moved, or the chain was wrong."
+  },
+  "procedure_steps": [
+    {
+      "number": 1,
+      "text": "Write the expected chain as observable events, not intentions: \"alert acknowledged; fault isolated; repair assigned.\""
+    },
+    {
+      "number": 2,
+      "text": "**Select a failed instance where the trigger demonstrably occurred.** Confirm the outcome genuinely did not follow, rather than following late or elsewhere."
+    },
+    {
+      "number": 3,
+      "text": "Walk the chain in order; stop at the first event that did not occur, resisting later, more visible failures."
+    },
+    {
+      "number": 4,
+      "text": "Test the observation-gap alternative: could the event have occurred unrecorded? Look for downstream traces it would have left."
+    },
+    {
+      "number": 5,
+      "text": "At the breakpoint, inventory capacity to act: which of access, time, authority, information, or means was lacking."
+    },
+    {
+      "number": 6,
+      "text": "Check whether the link was ever designed — assigned, resourced, and owned — or merely assumed between two designed segments."
+    },
+    {
+      "number": 7,
+      "text": "Examine acknowledged-but-stalled cases nearby; a pile of them corroborates a structural breakpoint over individual failure."
+    },
+    {
+      "number": 8,
+      "text": "State the finding as missing link, weak link, or observation gap, with the discriminating check that would confirm or refute it."
+    }
+  ],
+  "semantic_metadata": {
+    "question_types": [
+      "mechanistic",
+      "constructive or trace inquiry"
+    ],
+    "applicable_objects": [
+      "Observed break in process",
+      "Missing authority, access, resource or action"
+    ],
+    "required_inputs": [
+      "observed failure",
+      "expected mechanism",
+      "candidate missing connection and evidence"
+    ],
+    "optional_inputs": null,
+    "preconditions": [
+      "Use it when an input metric improves while the outcome does not, or alerts accumulate without corrections. Quick use: one failed instance, first missing event named. Contested use: several instances, checking whether the breakpoint recurs — recurrence indicates organization, not accident. Do not use it before an expected chain exists (trace first, 3.3.1), or to assign blame where the link's requirements were never supplied."
+    ],
+    "expected_outputs": [
+      "Identified missing causal link"
+    ],
+    "output_quality_criteria": [
+      "The output names the missing link or observation gap and a discriminating check, per §10. It passes if the chain is observable, the breakpoint is the first departure, the absent requirement is identified, and the check could return the answer that the link operated. If every expected event occurred and yet the outcome failed, then the chain itself is wrong, and inquiry returns to 3.3.1 or 3.6."
+    ],
+    "applicability_conditions": [
+      "Use it when an input metric improves while the outcome does not, or alerts accumulate without corrections. Quick use: one failed instance, first missing event named. Contested use: several instances, checking whether the breakpoint recurs — recurrence indicates organization, not accident. Do not use it before an expected chain exists (trace first, 3.3.1), or to assign blame where the link's requirements were never supplied."
+    ],
+    "exclusion_conditions": [
+      "The operation locates the break; it does not explain why the link was never built (3.4, 4.0) or whether the outcome is worth producing (3.2, 6.0). Objection: mechanisms branch, so one expected chain can misrepresent variation; allow alternative routes and check whether any was taken. Hand off to 7.2, 3.4, and 3.5, claiming only this link, in these instances, under these conditions."
+    ],
+    "dependencies": null,
+    "complementary_operations": [],
+    "alternative_operations": null,
+    "handoff_conditions": [
+      "The operation locates the break; it does not explain why the link was never built (3.4, 4.0) or whether the outcome is worth producing (3.2, 6.0). Objection: mechanisms branch, so one expected chain can misrepresent variation; allow alternative routes and check whether any was taken. Hand off to 7.2, 3.4, and 3.5, claiming only this link, in these instances, under these conditions."
+    ],
+    "epistemic_limitations": [
+      "The operation locates the break; it does not explain why the link was never built (3.4, 4.0) or whether the outcome is worth producing (3.2, 6.0). Objection: mechanisms branch, so one expected chain can misrepresent variation; allow alternative routes and check whether any was taken. Hand off to 7.2, 3.4, and 3.5, claiming only this link, in these instances, under these conditions."
+    ],
+    "completion_criteria": [
+      "The review is complete when the expected chain is observable, the first missing event is identified or an observation gap is declared with its discriminating check, and the absent requirement is named. Reopen the inquiry when the link is supplied and outcomes still fail — the breakpoint has moved, or the chain was wrong."
+    ],
+    "reopening_conditions": null
+  },
+  "scholarly_provenance": [
+    {
+      "source_id": "complex",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Look for a missing link: Observed break in process; Missing authority, access, resource or action; Identified missing causal link. Component-level rationale: Mechanistic explanation and functional architecture suggest tracing inputs, transformations and missing links; mere process description need not establish causation. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    }
+  ],
+  "contract_review": {
+    "input_classification": "provisional information slots; missing evidence must remain explicit",
+    "criteria_form": "natural-language guidance; not machine predicates",
+    "execution_status": "not an executable operation"
+  }
+}

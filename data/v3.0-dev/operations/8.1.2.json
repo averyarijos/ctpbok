@@ -1,0 +1,127 @@
+{
+  "id": "8.1.2",
+  "name": "Know when to switch",
+  "domain_id": "8.0",
+  "component_id": "8.1",
+  "source": {
+    "edition": "2.0",
+    "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+    "path": "pages/8-0-meta-methodological-integration/8-1-selection-of-intellectual-operations.md",
+    "blob_sha": "9972e2ed950482008fc4505f41c67c3b496f4026",
+    "line_start": 97,
+    "line_end": 156,
+    "route": "8-1-selection-of-intellectual-operations.html#8-1-2-know-when-to-switch"
+  },
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "status": "draft normalized natural-language contract; formal semantics and author review pending",
+  "source_fields": {
+    "in_practice": "Change the mode of inquiry when it stops addressing the obstacle. A dispute over the meaning of access, for example, may become empirical once the parties distinguish eligibility, successful entry, and continued use, at which point counting can take over from clarification.",
+    "definition": "Knowing when to switch is the monitoring operation that re-tests, at milestones, whether the incumbent mode of inquiry still addresses the obstacle that now blocks judgment, by naming the question that mode cannot answer and comparing continuing against switching, supplementing, or stopping. It is distinguished from deepening, which pursues the same question with better evidence, and from evasion, which leaves a mode because its answer is turning unwelcome.",
+    "purpose": "Inquiry has momentum: a well-chosen method generates its own questions, standards of completeness, and constituency, so continuing feels like rigor after the obstacle has moved. This operation asks whether the current mode still works on what blocks judgment, or merely refines answers to a question that no longer decides anything. Switching is not inconsistency; where obstacles change character as they are worked on, refusing to switch is — loyalty to a tool over loyalty to the problem.\n\nIt pairs with 8.1.1 as monitor to selector, borders 8.8 (one legitimate outcome is stopping), and 8.5 (attachment to a favored discipline is often the analyst's). Done well, transitions are intelligible: the limitation encountered, what the new mode gains, what remains unresolved. Findings are neither discarded nor restarted from zero.",
+    "key_distinctions": "A mode of inquiry is a family of operations sharing a kind of question: conceptual, causal, interpretive, normative, or material-strategic. Switching changes the kind of question being asked; deepening pursues the same question with better evidence; and supplementing adds a parallel line alongside the first. A method may also have failed, in that it cannot answer its own question, or it may have succeeded and exhausted its relevance — it answered, and the obstacle now lies elsewhere.\n\nThat second trigger is the commoner and the less recognized. Both must be distinguished from switching to escape a result: leaving as an unwelcome answer approaches is evasion, not selection.",
+    "applicability_guidance": "Several triggers call for it: findings accumulate without narrowing disagreement; new results are accepted by all parties yet change no position; the questions have become internal to the method; or clarification has converted the dispute into another kind, as with access.\n\nReview at milestones, not continuously, because constant switching prevents any mode from reaching paying depth. Do not switch because progress is intrinsically slow, because a rival mode is fashionable, or because the likely answer is inconvenient. Where modes address different dimensions simultaneously, supplement or integrate (8.2) instead of switching.",
+    "input_guidance": "You need (1) the original selection rationale; (2) what the current mode has established, narrowed, or failed to move; (3) the blocking question restated fresh; and (4) the candidate alternative, its likely contribution, and its cost in time, access, and displaced work. If the original rationale was never recorded, reconstruct it and mark it as reconstruction; reviews against a fictional plan acquit the present method. If no alternative is concrete, continue to a stated checkpoint rather than switch into vagueness.",
+    "procedure_guidance": "**1.**\t**Restate the obstacle as it now stands.** If unchanged since selection, ask whether nothing was learned or the framing was insulated from findings.\n\n**2.**\t**Inventory what the incumbent delivered against that obstacle.** Credit real progress; caricaturing it weakens the case for switching.\n\n**3.**\t**Name the question it cannot answer.** \"More data\" is not a name; \"no entry count settles whether unsupervised entry is access\" is.\n\n**4.**\tTest for evasion: did the impulse arise before or after results' direction was visible, and would it arise if results were welcome? Record the answer.\n\n**5.**\tCompare candidate contribution and cost against continuing, including what continuing preserves: comparability, participant trust, a nearly complete evidentiary chain.\n\n**6.**\tDecide — continue, switch, supplement, or stop — for obstacle-based reasons, not methodological prestige. Stopping is success when the decisive uncertainty is resolved or irreducible in time.\n\n**7.**\tIf switching, write the handoff: findings carried forward with scope, questions abandoned and why, what must not be re-litigated without new grounds.",
+    "tools_and_techniques": "Section 10 recommends the method review: name the question the method cannot answer; compare another approach's likely contribution and cost. Its distortion is bureaucratic — calendar-scheduled reviews become ritual certifying switching was considered. Implied companions: the stall diagnostic (are findings changing any position?), checkpoints agreed at selection, and 8.5.2's contribution test.\n\nSubstitution rule: another tool is acceptable when it preserves the inference — explicit incumbent-versus-candidate comparison against the current obstacle — and fits the setting better. A written exchange among disagreeing parties often is more useful than a matrix hiding disagreement in weights.",
+    "output_and_quality_guidance": "Output: a reasoned decision to continue, switch, supplement, or stop, with a handoff record if the mode changes. It passes if a reader can identify the obstacle, the incumbent's unanswerable question, and why the chosen course is more useful than alternatives, including doing less. General virtues of the new method do not justify a switch. A negative result — incumbent still matched — counts only if it names the next review trigger; otherwise \"continue\" is inertia with a signature.",
+    "worked_example": "Tenants and a housing authority dispute \"access\" to repairs reporting. Tenants say access is poor; the authority shows most online reports logged the same day. Exchanged statistics change nothing, because the parties mean different things. Review names the unanswerable question: logging speed cannot settle whether tenants unable to use the online form, or deterred by past non-response, have access.\n\nInquiry switches to conceptual and interpretive work distinguishing eligibility, successful entry, and continued use. The dispute then becomes empirical elsewhere: entry failures concentrate among tenants without stable internet, and continued use collapses after a first unanswered report. Counting resumes, counting the right events. Supplementing indefinitely would have missed that the obstacle was semantic; switching to testimony alone would have lost valid logging-speed evidence within its scope.",
+    "failure_modes_and_corrections": "In method loyalty, team, funding, or identity invested in the mode keeps it running. In novelty switching, the inquiry changes at each difficulty and reaches no depth. In evasion switching, it leaves as the answer turns unwelcome. In restart amnesia, no handoff is written, so settled questions reopen. The CTP-specific failure is treating the domain list as an itinerary to display pluralism — switching as checklist ritual, the opposite of switching because the obstacle moved.",
+    "limits_and_handoffs": "Reviewers have stakes in the incumbent mode, and the evasion test relies on self-report, so where stakes are high, 8.6's distribution of challenge is the corrective. Switching also has real costs — comparability, retraining, and participant fatigue — and the new obstacle may itself be misdiagnosed. The operation judges fit to the present obstacle, not a mode's truth. Under the handoff rule, findings from an abandoned mode keep exactly their earned scope, neither upgraded nor voided.",
+    "review_and_closure": "What question can our approach not answer, precisely? Are findings changing any position, including ours? Would we switch if results favored us?",
+    "completion_check": "The review is complete when the decision and its obstacle-based reason are recorded, with a handoff note if the mode changes. Reopening condition: the next milestone, a stall, or clarification converting the dispute's kind."
+  },
+  "procedure_steps": [
+    {
+      "number": 1,
+      "text": "**Restate the obstacle as it now stands.** If unchanged since selection, ask whether nothing was learned or the framing was insulated from findings."
+    },
+    {
+      "number": 2,
+      "text": "**Inventory what the incumbent delivered against that obstacle.** Credit real progress; caricaturing it weakens the case for switching."
+    },
+    {
+      "number": 3,
+      "text": "**Name the question it cannot answer.** \"More data\" is not a name; \"no entry count settles whether unsupervised entry is access\" is."
+    },
+    {
+      "number": 4,
+      "text": "Test for evasion: did the impulse arise before or after results' direction was visible, and would it arise if results were welcome? Record the answer."
+    },
+    {
+      "number": 5,
+      "text": "Compare candidate contribution and cost against continuing, including what continuing preserves: comparability, participant trust, a nearly complete evidentiary chain."
+    },
+    {
+      "number": 6,
+      "text": "Decide — continue, switch, supplement, or stop — for obstacle-based reasons, not methodological prestige. Stopping is success when the decisive uncertainty is resolved or irreducible in time."
+    },
+    {
+      "number": 7,
+      "text": "If switching, write the handoff: findings carried forward with scope, questions abandoned and why, what must not be re-litigated without new grounds."
+    }
+  ],
+  "semantic_metadata": {
+    "question_types": [
+      "method-selection",
+      "comparative or discriminating inquiry"
+    ],
+    "applicable_objects": [
+      "Current operation's contribution",
+      "Changed obstacle or question"
+    ],
+    "required_inputs": [
+      "current operation and output",
+      "changed uncertainty or obstacle",
+      "eligible alternatives"
+    ],
+    "optional_inputs": null,
+    "preconditions": [
+      "Several triggers call for it: findings accumulate without narrowing disagreement; new results are accepted by all parties yet change no position; the questions have become internal to the method; or clarification has converted the dispute into another kind, as with access.\n\nReview at milestones, not continuously, because constant switching prevents any mode from reaching paying depth. Do not switch because progress is intrinsically slow, because a rival mode is fashionable, or because the likely answer is inconvenient. Where modes address different dimensions simultaneously, supplement or integrate (8.2) instead of switching."
+    ],
+    "expected_outputs": [
+      "Continue, switch or stop"
+    ],
+    "output_quality_criteria": [
+      "Output: a reasoned decision to continue, switch, supplement, or stop, with a handoff record if the mode changes. It passes if a reader can identify the obstacle, the incumbent's unanswerable question, and why the chosen course is more useful than alternatives, including doing less. General virtues of the new method do not justify a switch. A negative result — incumbent still matched — counts only if it names the next review trigger; otherwise \"continue\" is inertia with a signature."
+    ],
+    "applicability_conditions": [
+      "Several triggers call for it: findings accumulate without narrowing disagreement; new results are accepted by all parties yet change no position; the questions have become internal to the method; or clarification has converted the dispute into another kind, as with access.\n\nReview at milestones, not continuously, because constant switching prevents any mode from reaching paying depth. Do not switch because progress is intrinsically slow, because a rival mode is fashionable, or because the likely answer is inconvenient. Where modes address different dimensions simultaneously, supplement or integrate (8.2) instead of switching."
+    ],
+    "exclusion_conditions": [
+      "Reviewers have stakes in the incumbent mode, and the evasion test relies on self-report, so where stakes are high, 8.6's distribution of challenge is the corrective. Switching also has real costs — comparability, retraining, and participant fatigue — and the new obstacle may itself be misdiagnosed. The operation judges fit to the present obstacle, not a mode's truth. Under the handoff rule, findings from an abandoned mode keep exactly their earned scope, neither upgraded nor voided."
+    ],
+    "dependencies": null,
+    "complementary_operations": [],
+    "alternative_operations": null,
+    "handoff_conditions": [
+      "Reviewers have stakes in the incumbent mode, and the evasion test relies on self-report, so where stakes are high, 8.6's distribution of challenge is the corrective. Switching also has real costs — comparability, retraining, and participant fatigue — and the new obstacle may itself be misdiagnosed. The operation judges fit to the present obstacle, not a mode's truth. Under the handoff rule, findings from an abandoned mode keep exactly their earned scope, neither upgraded nor voided."
+    ],
+    "epistemic_limitations": [
+      "Reviewers have stakes in the incumbent mode, and the evasion test relies on self-report, so where stakes are high, 8.6's distribution of challenge is the corrective. Switching also has real costs — comparability, retraining, and participant fatigue — and the new obstacle may itself be misdiagnosed. The operation judges fit to the present obstacle, not a mode's truth. Under the handoff rule, findings from an abandoned mode keep exactly their earned scope, neither upgraded nor voided."
+    ],
+    "completion_criteria": [
+      "The review is complete when the decision and its obstacle-based reason are recorded, with a handoff note if the mode changes. Reopening condition: the next milestone, a stall, or clarification converting the dispute's kind."
+    ],
+    "reopening_conditions": null
+  },
+  "scholarly_provenance": [
+    {
+      "source_id": "pragmatism",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Know when to switch: Current operation's contribution; Changed obstacle or question; Continue, switch or stop. Component-level rationale: Selects a relevant inquiry operation based on uncertainty, not habit; choice and switching remain contextual. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    },
+    {
+      "source_id": "pluralism",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Know when to switch: Current operation's contribution; Changed obstacle or question; Continue, switch or stop. Component-level rationale: Selects a relevant inquiry operation based on uncertainty, not habit; choice and switching remain contextual. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    }
+  ],
+  "contract_review": {
+    "input_classification": "provisional information slots; missing evidence must remain explicit",
+    "criteria_form": "natural-language guidance; not machine predicates",
+    "execution_status": "not an executable operation"
+  }
+}

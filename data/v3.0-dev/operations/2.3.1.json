@@ -1,0 +1,117 @@
+{
+  "id": "2.3.1",
+  "name": "Locate exclusions",
+  "domain_id": "2.0",
+  "component_id": "2.3",
+  "source": {
+    "edition": "2.0",
+    "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+    "path": "pages/2-0-constitution-of-inquiry/2-3-boundary-determination.md",
+    "blob_sha": "2bdc7b1fb0f0e0790fb1d5dd4b8ec699eacb72e2",
+    "line_start": 43,
+    "line_end": 96,
+    "route": "2-3-boundary-determination.html#2-3-1-locate-exclusions"
+  },
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "status": "draft normalized natural-language contract; formal semantics and author review pending",
+  "source_fields": {
+    "in_practice": "Follow one important flow across the proposed boundary. A shorter intake interview, for example, may transfer documentation work to applicants, and that work should be included when judging total effort even if the agency cannot measure it directly.",
+    "definition": "Locating exclusions is the prospective boundary audit that traces important flows of work, cost, risk, waiting, information, or care across a proposed boundary and inventories the groups, activities, dependencies, and delayed effects placed outside it. Each exclusion is classified as deliberately out of scope, relevant but unmeasured, or wrongly excluded, with a disposition to include, note, or monitor it; unlike checking sensitivity to scope (2.3.2), it names what crosses the line before a conclusion is tested against a wider boundary.",
+    "purpose": "The most consequential effects of a change are often those that leave the frame. Shorten an interview, automate a check, or tighten a deadline and, inside the boundary, time and cost fall; outside it, someone gathers documents, travels farther, waits longer, absorbs risk, or gives up. This operation walks to the edge of the proposed scope and names what stands there: which groups, activities, dependencies, and delayed effects are excluded, and whether that exclusion was chosen or merely inherited from where records stop.\n\nDone well, it changes the question before data collection locks it in, producing an inventory in which each exclusion is deliberately out of scope, unmeasured but relevant, or wrongly excluded. It follows problematization (2.1) and conceptual analysis (2.2), which supply the discrepancy and terms, and precedes sensitivity testing (2.3.2), which needs a candidate exclusion to test.",
+    "key_distinctions": "A boundary is the stated limit along one dimension, whether spatial, temporal, organizational, population, or conceptual, and an exclusion is anything placed outside it; exclusions are not errors in themselves. An externality crosses onto parties who did not choose it, whereas a transfer moves work, cost, or risk across the boundary rather than eliminating it, and that transfer is the central pattern hunted here.\n\nUnmeasured is not absent, because invisibility is a property of records, not of the world. Finally, the boundary of analysis differs from the boundary of responsibility: counting applicants' work does not make an agency responsible for all of it, but excluding that work makes an efficiency claim false.",
+    "applicability_guidance": "Use it when a change plausibly shifts effort, cost, or risk; when eligibility, geography, or a start date defines who counts; and when the data system was built for administration rather than the question. A quick inquiry follows one flow; a contested evaluation maps every major flow and hears parties outside the line. Skip elaborate mapping for a genuinely closed boundary, or where rival options share identical exclusions — and say so rather than performing the ritual.",
+    "input_guidance": "First, the proposed scope stated explicitly: population, place, period, organizations, concepts. Second, adjacent activities — what happens just before entry and after exit, upstream and downstream. Third, one important flow to follow (time, money, documents, risk, information, care) with some sense of volume. Fourth, the perspective of parties outside the boundary, directly where possible. If they cannot be reached, state what remains unknowable about their burden; if no flow data exist, assume unmeasured transferred work is nonzero and flag efficiency conclusions accordingly.",
+    "procedure_guidance": "1.\tState the boundary in one sentence per dimension; inability to do so means it is inherited, not chosen.\n\n**2.**\tList what sits immediately outside each dimension, since transfers land nearby, not at random.\n\n**3.**\tFollow one flow across the line in both directions — one input upstream, one consequence downstream, as §10 directs — tracing who works, waits, pays, and bears failure.\n\n**4.**\tClassify each exclusion as deliberately out, relevant but unmeasured, or wrongly excluded, recording the reason.\n\n**5.**\tEstimate each transfer's direction and rough size, even qualitatively; one rivaling the claimed saving changes the inquiry.\n\n**6.**\tDecide what enters the analysis, what stays out but is noted in every conclusion, and what is monitored as a sentinel for displaced burden.",
+    "tools_and_techniques": "Section 10 recommends the boundary map: boundary drawn, crossings labeled, excluded parties named. It beats prose because transfers are relational and an unlabeled crossing becomes visible; its distortion is false completeness, so mark unknown regions. A flow trace following one case catches informal steps maps miss, at the cost of generalizability. A before-and-after burden account of total effort on both sides tests whether a saving is real. Substitutes are acceptable when they preserve the inference that crossings, not only contents, were examined.",
+    "output_and_quality_guidance": "The result is an exclusion inventory — excluded dependencies, groups, and delayed effects, each classified with a disposition (included, noted, monitored) — plus a revised boundary statement. A documented finding that major flows do not cross in consequential ways, listing flows actually checked, is a complete negative result. An inventory naming no exclusions is not; it shows the operation was not performed.",
+    "worked_example": "A health service shortens its benefits intake interview, expecting staff time per case to fall. Tracing documentation across the boundary shows applicants assembling records interviewers once requested from other offices: obtaining letters, printing forms, returning when a document is missing. The inventory names applicants' unpaid time and travel, and people who begin but never complete an application, invisible to a system counting completed cases.\n\nThe inquiry is revised: total effort includes applicant work estimated from a small time-diary sample, completion rate joins processing time as a headline measure, and efficiency is restated as a claim about combined effort. Contrast a payroll office reordering internal checks, where tracing shows nothing moving to employees; the negative result is recorded and the narrow boundary stands as a checked choice.",
+    "failure_modes_and_corrections": "Boundary inheritance accepts the data system's limits as the inquiry's own, and zero-by-default treats unmeasured work as no work. Decorative listing names outsiders while conclusions proceed unchanged. The mirror error, infinite expansion, refuses any boundary because everything connects; classification and sentinel monitoring, not endless scope, are the correction. Misuse of Critical Technical Pluralism (CTP) appears as mapping a closed question for its own sake, or citing 2.3.1 while the efficiency claim still ignores the transfer that was found.",
+    "limits_and_handoffs": "This operation cannot say how much excluded burden matters, whether it is justified, or who should bear it; those belong to evaluation (6.0) and critique (4.3). To the objection that every boundary excludes something: the point is that consequential exclusions be chosen knowingly. Hand the inventory to dependency tracing (3.5) for the structure of reliance across the line and to 2.3.2 for exclusions that might reverse the conclusion. Never let an efficiency claim travel beyond the boundary within which effort was counted.",
+    "review_and_closure": "What crosses this boundary, in each direction, and who receives it? Who is just outside, and did anyone choose their exclusion? What if the largest transfer were counted?",
+    "completion_check": "The review is complete when the boundary is stated per dimension, one flow is traced across it, each exclusion has a disposition, and conclusions carry their boundary. Reopen the inquiry when a new group appears at the edge or a sentinel measure moves."
+  },
+  "procedure_steps": [
+    {
+      "number": 1,
+      "text": "State the boundary in one sentence per dimension; inability to do so means it is inherited, not chosen."
+    },
+    {
+      "number": 2,
+      "text": "List what sits immediately outside each dimension, since transfers land nearby, not at random."
+    },
+    {
+      "number": 3,
+      "text": "Follow one flow across the line in both directions — one input upstream, one consequence downstream, as §10 directs — tracing who works, waits, pays, and bears failure."
+    },
+    {
+      "number": 4,
+      "text": "Classify each exclusion as deliberately out, relevant but unmeasured, or wrongly excluded, recording the reason."
+    },
+    {
+      "number": 5,
+      "text": "Estimate each transfer's direction and rough size, even qualitatively; one rivaling the claimed saving changes the inquiry."
+    },
+    {
+      "number": 6,
+      "text": "Decide what enters the analysis, what stays out but is noted in every conclusion, and what is monitored as a sentinel for displaced burden."
+    }
+  ],
+  "semantic_metadata": {
+    "question_types": [
+      "scope",
+      "constructive or trace inquiry"
+    ],
+    "applicable_objects": [
+      "Proposed system boundary",
+      "Flows crossing boundary"
+    ],
+    "required_inputs": [
+      "current boundary",
+      "important flows and dependencies",
+      "excluded actors or outcomes"
+    ],
+    "optional_inputs": null,
+    "preconditions": [
+      "Use it when a change plausibly shifts effort, cost, or risk; when eligibility, geography, or a start date defines who counts; and when the data system was built for administration rather than the question. A quick inquiry follows one flow; a contested evaluation maps every major flow and hears parties outside the line. Skip elaborate mapping for a genuinely closed boundary, or where rival options share identical exclusions — and say so rather than performing the ritual."
+    ],
+    "expected_outputs": [
+      "Material exclusions and scope correction"
+    ],
+    "output_quality_criteria": [
+      "The result is an exclusion inventory — excluded dependencies, groups, and delayed effects, each classified with a disposition (included, noted, monitored) — plus a revised boundary statement. A documented finding that major flows do not cross in consequential ways, listing flows actually checked, is a complete negative result. An inventory naming no exclusions is not; it shows the operation was not performed."
+    ],
+    "applicability_conditions": [
+      "Use it when a change plausibly shifts effort, cost, or risk; when eligibility, geography, or a start date defines who counts; and when the data system was built for administration rather than the question. A quick inquiry follows one flow; a contested evaluation maps every major flow and hears parties outside the line. Skip elaborate mapping for a genuinely closed boundary, or where rival options share identical exclusions — and say so rather than performing the ritual."
+    ],
+    "exclusion_conditions": [
+      "This operation cannot say how much excluded burden matters, whether it is justified, or who should bear it; those belong to evaluation (6.0) and critique (4.3). To the objection that every boundary excludes something: the point is that consequential exclusions be chosen knowingly. Hand the inventory to dependency tracing (3.5) for the structure of reliance across the line and to 2.3.2 for exclusions that might reverse the conclusion. Never let an efficiency claim travel beyond the boundary within which effort was counted."
+    ],
+    "dependencies": null,
+    "complementary_operations": [],
+    "alternative_operations": null,
+    "handoff_conditions": [
+      "This operation cannot say how much excluded burden matters, whether it is justified, or who should bear it; those belong to evaluation (6.0) and critique (4.3). To the objection that every boundary excludes something: the point is that consequential exclusions be chosen knowingly. Hand the inventory to dependency tracing (3.5) for the structure of reliance across the line and to 2.3.2 for exclusions that might reverse the conclusion. Never let an efficiency claim travel beyond the boundary within which effort was counted."
+    ],
+    "epistemic_limitations": [
+      "This operation cannot say how much excluded burden matters, whether it is justified, or who should bear it; those belong to evaluation (6.0) and critique (4.3). To the objection that every boundary excludes something: the point is that consequential exclusions be chosen knowingly. Hand the inventory to dependency tracing (3.5) for the structure of reliance across the line and to 2.3.2 for exclusions that might reverse the conclusion. Never let an efficiency claim travel beyond the boundary within which effort was counted."
+    ],
+    "completion_criteria": [
+      "The review is complete when the boundary is stated per dimension, one flow is traced across it, each exclusion has a disposition, and conclusions carry their boundary. Reopen the inquiry when a new group appears at the edge or a sentinel measure moves."
+    ],
+    "reopening_conditions": null
+  },
+  "scholarly_provenance": [
+    {
+      "source_id": "systems",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Locate exclusions: Proposed system boundary; Flows crossing boundary; Material exclusions and scope correction. Component-level rationale: Boundary and context affect measured consequences and assessed costs; the wider system is not automatically the appropriate scope for every question. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    }
+  ],
+  "contract_review": {
+    "input_classification": "provisional information slots; missing evidence must remain explicit",
+    "criteria_form": "natural-language guidance; not machine predicates",
+    "execution_status": "not an executable operation"
+  }
+}

@@ -1,13 +1,25 @@
 entries:
 - title: sidebar
   product: CTPBOK
-  version: "2.0"
+  version: "3.0"
   folders:
   - title: Home
     output: web
     folderitems:
     - title: CTPBOK home
       url: /index.html
+      output: web
+    - title: Practitioner pathways
+      url: /practitioner-pathways.html
+      output: web
+    - title: Scholarly reading map
+      url: /scholarly-reading-map.html
+      output: web
+    - title: Choosing between adjacent operations
+      url: /adjacent-operations.html
+      output: web
+    - title: Computational reference
+      url: /computational-reference.html
       output: web
   - title: "Front matter"
     output: web
@@ -41,6 +53,9 @@ entries:
       output: web
     - title: "1. Introduction"
       url: /1-introduction.html
+      output: web
+    - title: "The Mode of Coordination and the origin of the CTPBOK"
+      url: /mode-of-coordination-and-the-origin-of-ctpbok.html
       output: web
     - title: "2. Background and rationale"
       url: /2-background-and-rationale.html

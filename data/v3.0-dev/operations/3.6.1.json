@@ -1,0 +1,127 @@
+{
+  "id": "3.6.1",
+  "name": "Causal roles",
+  "domain_id": "3.0",
+  "component_id": "3.6",
+  "source": {
+    "edition": "2.0",
+    "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+    "path": "pages/3-0-analysis-of-actuality/3-6-causal-thinking.md",
+    "blob_sha": "6093ca8636c70be60a26485fdc0ffa9d29b6b909",
+    "line_start": 33,
+    "line_end": 102,
+    "route": "3-6-causal-thinking.html#3-6-1-causal-roles"
+  },
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "status": "draft normalized natural-language contract; formal semantics and author review pending",
+  "source_fields": {
+    "in_practice": "Distinguish a background condition, a trigger and the process carrying the effect. A staffing shortage may leave no spare capacity, a surge may initiate a backlog, and repeated interruptions may sustain it after arrivals return to normal.",
+    "definition": "Causal-role analysis is the operation that, for a specified outcome, assigns each candidate factor to the role it played - background condition, trigger, transmission process, sustaining process, or countervailing force - and qualifies whether it was necessary, sufficient, or contributory, so that onset, magnitude, and persistence receive separate explanations. Its output is a role-differentiated account for rival testing in 3.6.2, not proof of that account or a judgment of blame.",
+    "purpose": "This operation addresses compression into a single named cause — the surge, the employee, the policy — when factors played different roles at different times.\n\nMistaking a trigger for the whole cause leaves the damaging background condition and the sustaining process untouched; mistaking background for trigger cannot explain timing; missing a sustaining process makes persistence look like bad faith. Roles separate the questions: what made it possible, set it off, carried it, keeps it going, pushes against it.\n\nIt builds the account 3.6.2 will contest, drawing on dependency relations (3.5.1), feedback tracing (3.5.2), and temporal ordering (3.7.1). Output changes from a verdict — \"X caused Y\" — to a qualified account of each factor's role, timing, and warrant.",
+    "key_distinctions": "•\tA background condition makes an outcome possible without timing it: no spare capacity, fragile supply. It answers \"why vulnerable?\" not \"why now?\"\n\n**•**\t**A trigger initiates the outcome at a particular time.** It typically produces large effects only where background conditions have prepared them.\n\n•\tA transmission process carries the effect through specified steps. This is where claims quietly fail when a connecting step is missing.\n\n•\tA sustaining process maintains the outcome after the trigger passes, so removing the trigger will not restore the prior state.\n\n•\tA countervailing force pushes against the outcome and may mask or limit it. Ignoring it underestimates the producing factors.\n\n•\tNecessity and sufficiency cut across roles: a factor may be necessary without being sufficient, and most real factors contribute within a combination rather than acting alone.",
+    "applicability_guidance": "Use it when an outcome is attributed to one factor and action is contemplated, when the outcome persists after its supposed cause is removed, or when timing is the puzzle. A quick use distinguishes background, trigger, and sustaining process, while a contested use specifies transmission and necessity. Do not manufacture completeness, because an unassigned role with the gap named beats conjecture. Which account is right belongs to 3.6.2, and what to do belongs to 7.0.",
+    "input_guidance": "You need a dated chronology that distinguishes occurrence from recording (3.7.1), comparison cases with and without the outcome, and the dependency and material conditions through which effects could travel. You also need baseline rates and spare capacity, without which \"surge\" is unanchored, and testimony about what participants could observe rather than causal verdicts. Without chronology or comparison, assignments are provisional, and necessity claims lacking a factor-free case are conjectures.",
+    "procedure_guidance": "Establish the order of events, identify the role each event played, and then assess whether the outcome required it.\n\n**1.**\t**Fix the outcome.** Onset, magnitude, and persistence may need different assignments.\n\n**2.**\t**Reconstruct the chronology.** A factor postdating onset cannot be its trigger, though it may sustain.\n\n**3.**\t**Assign background conditions.** What made the outcome possible? Test: present during earlier periods without the outcome? Then it is background, not trigger.\n\n**4.**\t**Identify the trigger.** What changed at onset, and did it occur elsewhere without effect?\n\n**5.**\tSpecify transmission step by step; mark assumed steps, the account's weak joints.\n\n**6.**\t**Find sustaining and countervailing forces.** Check for feedback (3.5.2) before calling persistence unexplained.\n\n**7.**\t**Qualify necessity and sufficiency.** For each factor: plausibly required, alone sufficient, or contributory within a combination — and on what evidence.",
+    "tools_and_techniques": "Section 10 recommends the causal role map, which sets factors by role against a timeline, with evidence and qualification for each. Its distortion is tidiness, so allow dual roles. Timeline reconstruction (3.7.1) is the necessary companion, because ordering alone refutes many attributions, and a removal thought experiment tests necessity. By substitution, verbal accounts preserving roles, timing, and qualifications are acceptable, whereas arrows without dates are not.",
+    "output_and_quality_guidance": "The result is an account in which each role is separately qualified by timing, evidence, and necessity status. It passes if onset, magnitude, and persistence are each addressed, assumed transmission is flagged, and no factor is called \"the cause\" without its role. A negative result - a blamed factor unable, by timing, to play its role - clears ground and should be reported as plainly as a positive account.",
+    "worked_example": "A food bank's distribution days run hours late; the first account blames a new coordinator. Background: spare capacity eroded as two drivers reduced availability. Trigger: a large unsorted donation arrived that morning. Transmission: sorting pulled volunteers from packing, delays held trucks, distribution compressed. Sustaining: clients, responding to late finishes, arrived earlier and crowded intake, interrupting packing.\n\nCountervailing: a loaned driver had masked the capacity loss. Interventions differ by role — restore slack, intake rules, protect packing, formalize the loan; removing the coordinator addresses none. Had lateness begun exactly with the coordinator, slack intact, the simple attribution would have survived: the operation tests, it does not automatically acquit.",
+    "failure_modes_and_corrections": "Monocausal compression makes one factor carry every role. Trigger worship predicts recovery when the trigger passes, and background blindness dismisses vulnerability because it did not change. Missing transmission leaves steps unspecified, and post hoc reasoning treats sequence as causation, which it never establishes alone. Role rigidity and decorative role maps format ignorance as confidence.",
+    "limits_and_handoffs": "Role assignment structures an account without proving it (3.6.2, 6.1) or settling responsibility, because causal centrality is not blameworthiness (4.0, 6.10). The role grammar disciplines claims about continuous processes, and dual roles should be recorded within it. The handoff rule is that qualifications travel attached, so a hypothesized process must not reappear as an established cause.",
+    "review_and_closure": "What made this possible, set it off, carried it, keeps it going? Necessary, sufficient, or contributory?",
+    "completion_check": "The review is complete when onset, magnitude, and persistence have assignments or named gaps and necessity claims cite evidence. Reopen the inquiry when the outcome outlasts predicted recovery."
+  },
+  "procedure_steps": [
+    {
+      "number": 1,
+      "text": "**Fix the outcome.** Onset, magnitude, and persistence may need different assignments."
+    },
+    {
+      "number": 2,
+      "text": "**Reconstruct the chronology.** A factor postdating onset cannot be its trigger, though it may sustain."
+    },
+    {
+      "number": 3,
+      "text": "**Assign background conditions.** What made the outcome possible? Test: present during earlier periods without the outcome? Then it is background, not trigger."
+    },
+    {
+      "number": 4,
+      "text": "**Identify the trigger.** What changed at onset, and did it occur elsewhere without effect?"
+    },
+    {
+      "number": 5,
+      "text": "Specify transmission step by step; mark assumed steps, the account's weak joints."
+    },
+    {
+      "number": 6,
+      "text": "**Find sustaining and countervailing forces.** Check for feedback (3.5.2) before calling persistence unexplained."
+    },
+    {
+      "number": 7,
+      "text": "**Qualify necessity and sufficiency.** For each factor: plausibly required, alone sufficient, or contributory within a combination — and on what evidence."
+    }
+  ],
+  "semantic_metadata": {
+    "question_types": [
+      "causal",
+      "comparative or discriminating inquiry"
+    ],
+    "applicable_objects": [
+      "Enabling condition and trigger",
+      "Mechanism carrying effect"
+    ],
+    "required_inputs": [
+      "phenomenon",
+      "candidate condition, trigger and mechanism",
+      "causal evidence"
+    ],
+    "optional_inputs": null,
+    "preconditions": [
+      "Use it when an outcome is attributed to one factor and action is contemplated, when the outcome persists after its supposed cause is removed, or when timing is the puzzle. A quick use distinguishes background, trigger, and sustaining process, while a contested use specifies transmission and necessity. Do not manufacture completeness, because an unassigned role with the gap named beats conjecture. Which account is right belongs to 3.6.2, and what to do belongs to 7.0."
+    ],
+    "expected_outputs": [
+      "Qualified causal roles"
+    ],
+    "output_quality_criteria": [
+      "The result is an account in which each role is separately qualified by timing, evidence, and necessity status. It passes if onset, magnitude, and persistence are each addressed, assumed transmission is flagged, and no factor is called \"the cause\" without its role. A negative result - a blamed factor unable, by timing, to play its role - clears ground and should be reported as plainly as a positive account."
+    ],
+    "applicability_conditions": [
+      "Use it when an outcome is attributed to one factor and action is contemplated, when the outcome persists after its supposed cause is removed, or when timing is the puzzle. A quick use distinguishes background, trigger, and sustaining process, while a contested use specifies transmission and necessity. Do not manufacture completeness, because an unassigned role with the gap named beats conjecture. Which account is right belongs to 3.6.2, and what to do belongs to 7.0."
+    ],
+    "exclusion_conditions": [
+      "Role assignment structures an account without proving it (3.6.2, 6.1) or settling responsibility, because causal centrality is not blameworthiness (4.0, 6.10). The role grammar disciplines claims about continuous processes, and dual roles should be recorded within it. The handoff rule is that qualifications travel attached, so a hypothesized process must not reappear as an established cause."
+    ],
+    "dependencies": null,
+    "complementary_operations": [],
+    "alternative_operations": null,
+    "handoff_conditions": [
+      "Role assignment structures an account without proving it (3.6.2, 6.1) or settling responsibility, because causal centrality is not blameworthiness (4.0, 6.10). The role grammar disciplines claims about continuous processes, and dual roles should be recorded within it. The handoff rule is that qualifications travel attached, so a hypothesized process must not reappear as an established cause."
+    ],
+    "epistemic_limitations": [
+      "Role assignment structures an account without proving it (3.6.2, 6.1) or settling responsibility, because causal centrality is not blameworthiness (4.0, 6.10). The role grammar disciplines claims about continuous processes, and dual roles should be recorded within it. The handoff rule is that qualifications travel attached, so a hypothesized process must not reappear as an established cause."
+    ],
+    "completion_criteria": [
+      "The review is complete when onset, magnitude, and persistence have assignments or named gaps and necessity claims cite evidence. Reopen the inquiry when the outcome outlasts predicted recovery."
+    ],
+    "reopening_conditions": null
+  },
+  "scholarly_provenance": [
+    {
+      "source_id": "complex",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Causal roles: Enabling condition and trigger; Mechanism carrying effect; Qualified causal roles. Component-level rationale: Separates roles and proposes discriminating tests of rivals; interventionist and mechanistic accounts impose different evidential requirements. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    },
+    {
+      "source_id": "causation",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Causal roles: Enabling condition and trigger; Mechanism carrying effect; Qualified causal roles. Component-level rationale: Separates roles and proposes discriminating tests of rivals; interventionist and mechanistic accounts impose different evidential requirements. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    }
+  ],
+  "contract_review": {
+    "input_classification": "provisional information slots; missing evidence must remain explicit",
+    "criteria_form": "natural-language guidance; not machine predicates",
+    "execution_status": "not an executable operation"
+  }
+}

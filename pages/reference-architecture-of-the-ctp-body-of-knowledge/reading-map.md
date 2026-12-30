@@ -8,6 +8,10 @@ folder: reference-architecture-of-the-ctp-body-of-knowledge
 
 ## Reading map
 
+![Consider Immediate problem or decision in relation to Reference study and deeper inquiry; outcome: Choose route appropriate to need.](images/v3-dev/method-reading-map.png)
+
+*Analytical aid: Consider Immediate problem or decision in relation to Reference study and deeper inquiry; outcome: Choose route appropriate to need.*
+
 **•**	1.0 Foundations — what exists, how we know, what justifies a claim and how the observer shapes inquiry.
 
 **•**	2.0 Constitution of inquiry — how to frame a question, choose boundaries, construct abstractions and test representations.

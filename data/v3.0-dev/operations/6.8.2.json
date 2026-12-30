@@ -1,0 +1,131 @@
+{
+  "id": "6.8.2",
+  "name": "Weigh discriminating evidence",
+  "domain_id": "6.0",
+  "component_id": "6.8",
+  "source": {
+    "edition": "2.0",
+    "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+    "path": "pages/6-0-evaluation-and-intellectual-judgment/6-8-epistemic-adjudication.md",
+    "blob_sha": "9bbc1c38f4eb2c8e2cb377cc070207b01f45c01d",
+    "line_start": 117,
+    "line_end": 188,
+    "route": "6-8-epistemic-adjudication.html#6-8-2-weigh-discriminating-evidence"
+  },
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "status": "draft normalized natural-language contract; formal semantics and author review pending",
+  "source_fields": {
+    "in_practice": "Ask how expected each observation would be under each account. Consider the reliability of its production, selection into the record, independence, and relevance. A fact both rivals strongly expect can be secure yet contribute little to choosing between them.",
+    "definition": "Weighing discriminating evidence assesses each observation by how much more expected it would be if one aligned rival, rather than the other, were right, after discounting for reliability of production, selection into the record, dependence among sources, and relevance to the aligned frame. Its characteristic output is a sorted, discounted balance — what favors each account, how strongly, and what does not discriminate — together with the highest-value missing observation; it establishes relative support, not truth and not yet action.",
+    "purpose": "Evidence can accumulate while feeling decisive and deciding nothing: each side assembles confirming instances that both accounts predict, as late projects confirm optimism and bottleneck alike. The failure is confirmation counting — the volume of consistent evidence mistaken for support, when support comes only from discriminating observations, expected under one rival and surprising under the other. Compounding it are duplicated sources counted independently, records selected so that patterns are guaranteed, and measurements trusted because their conclusions are welcome.\n\nThe adjudicating question is therefore not \"how much supports this account?\" but \"how much more expected is this observation if it, rather than its rival, is right?\" Done well, evidence sorts into three piles: favoring one account, favoring the other, and — often the largest — consistent with both, however secure as facts. That sorting is unwelcome, since it devalues invested work, but it lets bounded judgment (6.8.3) rest on weight-bearing observations. Weighing sits between alignment's predictions and judgment, which it must not pre-empt: it establishes relative support, not action. It draws on 1.7 for stream reliability and 1.8 for observers' positions.",
+    "key_distinctions": "•\tDiscriminating evidence is evidence whose expectedness differs materially under the rivals. Non-discriminating evidence is equally expected under both; it establishes occurrence, not explanation.\n\n•\tExpectedness is how unsurprising an observation is if an account holds, judged from its mechanisms and scope — a qualitative likelihood, without pretended precision.\n\n•\tReliability of production asks whether the recording process would produce this record even if the fact were otherwise.\n\n•\tSelection into the record concerns which cases are observed, retained, and cited. Complaints, successes, and survivors can manufacture patterns that reflect the selection rules.\n\n•\tIndependence concerns shared sources, methods, and assumptions. Ten reports from one dataset are one observation in ten costumes.\n\n•\tRelevance is bearing on the aligned outcome, population, and period, not on neighboring claims.",
+    "applicability_guidance": "Use it when aligned rivals exist, when both sides claim the same facts, when the literature is large but the dispute static, or when resources turn on rival interventions. For quick use, apply the expectedness test to each side's three most-cited observations; for contested use, make a full inventory with provenance, independence mapping, and pre-stated predictions tested against fresh cases.\n\nIt adds little before alignment, and it cannot replace new evidence where records cannot separate rivals — though naming the separating observation is a proper output. For value disputes, it clarifies the factual residue only.",
+    "input_guidance": "You need (1) the aligned claims and discriminating predictions, stated before fresh evidence where possible; (2) evidence streams with their provenance — producer, method, cases; (3) selection rules and systematic absences; (4) the independence structure: shared datasets, instruments, and recycling citations; and (5) measurement reliability and the error modes that could mimic the claimed patterns. Unknown provenance or selection means a discount, stated openly; such evidence is not worthless, but downstream judgment inherits the discount.",
+    "procedure_guidance": "**1.**\tList discriminating predictions; weigh evidence against these, not accounts generally.\n\n**2.**\tInventory evidence stream by stream with provenance and selection rule, including uncited evidence.\n\n**3.**\tAsk expectedness twice — under each rival — classifying favoring A, favoring B, or non-discriminating, with reasoning. The reasoning is the work.\n\n**4.**\tDiscount production reliability: could recording artifactually produce this pattern, even if the rival held?\n\n**5.**\tDiscount selection: what is missing, and could absence generate the pattern under either account?\n\n**6.**\tCollapse duplicates: count each independent stream once.\n\n**7.**\tCheck relevance to the aligned frame; other populations or periods need explicit transfer arguments.\n\n8.\tSummarize the balance: what favors each account and how strongly, what the non-discriminating evidence does not establish, and the highest-value missing observation. Predictions precede inventory, as a guard against retrofitting; discounts precede summary, as a guard against inflated weights.",
+    "tools_and_techniques": "The named tool is prediction comparison: how surprising each observation is under each rival, discounting duplicates and weak measurement. Its characteristic distortion is spurious quantification — precise probabilities assigned to qualitative expectedness, so that arithmetic manufactures confidence; numbers, if used, are transparent bookkeeping for stated judgments.\n\nComplements include evidence tables that force two-sided expectedness, provenance mapping, selection audit, and pre-stated contrasts so that tests can fail. The substitution rule is to use formal Bayesian machinery where its inputs are defensible and to omit it where they are not, preserving two-sided comparison with discounts either way.",
+    "output_and_quality_guidance": "The output is a sorted, discounted balance with strength and reasoning, the inconclusive evidence identified, and the missing observation named. It passes when every observation has been tested under both rivals, duplicates have been collapsed, discounts are stated, and non-discriminating evidence is counted for neither side. A complete negative result — \"records cannot separate these accounts; separation requires X\" — prevents false verdicts and directs inquiry. Failure is a balance that merely reflects which side assembled more material.",
+    "worked_example": "Continuing illustratively, the first-cited evidence for optimism (A) versus bottleneck (B) — many late projects, reported overload — is non-discriminating, because both predict lateness and overload. Phase-level records, by contrast, discriminate. Delay concentrated at review, with other phases near plan, suits B and surprises A, which predicts spread overrun; delay scaling with estimate size across phases without specialists favors A.\n\nThe discounts matter too: logging time to planned phases can mimic concentration; completed-only records omit canceled, perhaps most delayed, projects; and three reports trace to one dataset. If review concentration survives audited logging, the balance favors B on where delay materializes, while A remains untested on plan realism — an evidence-suggested scope division. Separation needs similar work with and without specialist review.",
+    "failure_modes_and_corrections": "In confirmation counting, consistent instances are tallied as support. In one-sided expectedness, an observation is tested under only one rival. Other failures include duplicate inflation, selection blindness, retrofitted predictions — deriving what an account \"would have predicted\" after seeing the data — and method counting, though methods may share weak explanations or flawed datasets. Elaborate weighing is also wasted on trivial decisions, where quick expectedness checks suffice.",
+    "limits_and_handoffs": "Weighing establishes relative support as aligned, not truth — both rivals may be wrong alike — and it does not rank non-rivals. Expectedness is theory-laden, and auxiliary assumptions can absorb any observation, so state the auxiliaries, prefer advance predictions, and charge post hoc absorption to the account as a cost, not a save. Hand the balance to 6.8.3, and inseparability to inquiry design (5.0, 7.5). The balance never exceeds its discounts.",
+    "review_and_closure": "What does each rival predict that the other struggles to explain? Are confirmations products of one source? What would surprise under each account, and what is missing?",
+    "completion_check": "The review is complete when predictions preceded inspection where feasible, observations were tested under both rivals, discounts stated, and favoring versus non-discriminating evidence separated. Reopen the inquiry on discriminating observations, provenance changes, or new rivals."
+  },
+  "procedure_steps": [
+    {
+      "number": 1,
+      "text": "List discriminating predictions; weigh evidence against these, not accounts generally."
+    },
+    {
+      "number": 2,
+      "text": "Inventory evidence stream by stream with provenance and selection rule, including uncited evidence."
+    },
+    {
+      "number": 3,
+      "text": "Ask expectedness twice — under each rival — classifying favoring A, favoring B, or non-discriminating, with reasoning. The reasoning is the work."
+    },
+    {
+      "number": 4,
+      "text": "Discount production reliability: could recording artifactually produce this pattern, even if the rival held?"
+    },
+    {
+      "number": 5,
+      "text": "Discount selection: what is missing, and could absence generate the pattern under either account?"
+    },
+    {
+      "number": 6,
+      "text": "Collapse duplicates: count each independent stream once."
+    },
+    {
+      "number": 7,
+      "text": "Check relevance to the aligned frame; other populations or periods need explicit transfer arguments."
+    },
+    {
+      "number": 8,
+      "text": "Summarize the balance: what favors each account and how strongly, what the non-discriminating evidence does not establish, and the highest-value missing observation. Predictions precede inventory, as a guard against retrofitting; discounts precede summary, as a guard against inflated weights."
+    }
+  ],
+  "semantic_metadata": {
+    "question_types": [
+      "epistemic-adjudication",
+      "comparative or discriminating inquiry"
+    ],
+    "applicable_objects": [
+      "Evidence expected under account A",
+      "Evidence expected under account B"
+    ],
+    "required_inputs": [
+      "aligned rival accounts",
+      "candidate discriminating evidence",
+      "reliability, independence and relevance"
+    ],
+    "optional_inputs": null,
+    "preconditions": [
+      "Use it when aligned rivals exist, when both sides claim the same facts, when the literature is large but the dispute static, or when resources turn on rival interventions. For quick use, apply the expectedness test to each side's three most-cited observations; for contested use, make a full inventory with provenance, independence mapping, and pre-stated predictions tested against fresh cases.\n\nIt adds little before alignment, and it cannot replace new evidence where records cannot separate rivals — though naming the separating observation is a proper output. For value disputes, it clarifies the factual residue only."
+    ],
+    "expected_outputs": [
+      "Discriminating support and residual doubt"
+    ],
+    "output_quality_criteria": [
+      "The output is a sorted, discounted balance with strength and reasoning, the inconclusive evidence identified, and the missing observation named. It passes when every observation has been tested under both rivals, duplicates have been collapsed, discounts are stated, and non-discriminating evidence is counted for neither side. A complete negative result — \"records cannot separate these accounts; separation requires X\" — prevents false verdicts and directs inquiry. Failure is a balance that merely reflects which side assembled more material."
+    ],
+    "applicability_conditions": [
+      "Use it when aligned rivals exist, when both sides claim the same facts, when the literature is large but the dispute static, or when resources turn on rival interventions. For quick use, apply the expectedness test to each side's three most-cited observations; for contested use, make a full inventory with provenance, independence mapping, and pre-stated predictions tested against fresh cases.\n\nIt adds little before alignment, and it cannot replace new evidence where records cannot separate rivals — though naming the separating observation is a proper output. For value disputes, it clarifies the factual residue only."
+    ],
+    "exclusion_conditions": [
+      "Weighing establishes relative support as aligned, not truth — both rivals may be wrong alike — and it does not rank non-rivals. Expectedness is theory-laden, and auxiliary assumptions can absorb any observation, so state the auxiliaries, prefer advance predictions, and charge post hoc absorption to the account as a cost, not a save. Hand the balance to 6.8.3, and inseparability to inquiry design (5.0, 7.5). The balance never exceeds its discounts."
+    ],
+    "dependencies": null,
+    "complementary_operations": [],
+    "alternative_operations": null,
+    "handoff_conditions": [
+      "Weighing establishes relative support as aligned, not truth — both rivals may be wrong alike — and it does not rank non-rivals. Expectedness is theory-laden, and auxiliary assumptions can absorb any observation, so state the auxiliaries, prefer advance predictions, and charge post hoc absorption to the account as a cost, not a save. Hand the balance to 6.8.3, and inseparability to inquiry design (5.0, 7.5). The balance never exceeds its discounts."
+    ],
+    "epistemic_limitations": [
+      "Weighing establishes relative support as aligned, not truth — both rivals may be wrong alike — and it does not rank non-rivals. Expectedness is theory-laden, and auxiliary assumptions can absorb any observation, so state the auxiliaries, prefer advance predictions, and charge post hoc absorption to the account as a cost, not a save. Hand the balance to 6.8.3, and inseparability to inquiry design (5.0, 7.5). The balance never exceeds its discounts."
+    ],
+    "completion_criteria": [
+      "The review is complete when predictions preceded inspection where feasible, observations were tested under both rivals, discounts stated, and favoring versus non-discriminating evidence separated. Reopen the inquiry on discriminating observations, provenance changes, or new rivals."
+    ],
+    "reopening_conditions": null
+  },
+  "scholarly_provenance": [
+    {
+      "source_id": "causation",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Weigh discriminating evidence: Evidence expected under account A; Evidence expected under account B; Discriminating support and residual doubt. Component-level rationale: Aligns competing claims, tests discriminating evidence and qualifies judgments; evidential comparison need not force a winner. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    },
+    {
+      "source_id": "argument",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Weigh discriminating evidence: Evidence expected under account A; Evidence expected under account B; Discriminating support and residual doubt. Component-level rationale: Aligns competing claims, tests discriminating evidence and qualifies judgments; evidential comparison need not force a winner. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    }
+  ],
+  "contract_review": {
+    "input_classification": "provisional information slots; missing evidence must remain explicit",
+    "criteria_form": "natural-language guidance; not machine predicates",
+    "execution_status": "not an executable operation"
+  }
+}

@@ -8,6 +8,10 @@ folder: 9-0-applied-synthesis-and-use-of-the-reference-architecture
 
 ## 9.10 Worked adjudication — what did the cooperative improve?
 
+![Consider Claims of improved cooperative outcomes in relation to Comparable measures and rival explanations; outcome: Bounded judgment on what improved.](images/v3-dev/method-9-10-worked-adjudication-what-did-the-cooperative-improve.png)
+
+*Analytical aid: Consider Claims of improved cooperative outcomes in relation to Comparable measures and rival explanations; outcome: Bounded judgment on what improved.*
+
 **Application.**  Start with the claim. In 9.5, the cooperative kept 72 of 100 original appointments on time before the trial and 80 of 100 during it. Fewer visits began overall, 85 compared with 90 previously. Whether repairs were finished is unknown. The records support a change in the mix of outcomes. They leave open whether the trial helped any particular household.
 
 Change the criterion. Among visits that began, the on-time share rose from 80% to approximately 94.1%. A crew lead can use that figure to describe punctuality conditional on a visit occurring. A resident deciding whether to take time off needs the chance that the promised visit will occur on time. For that question the relevant figures are 72% and 80%. The same records also show cancellation rising from 10% to 15%. Each denominator answers a different question.

@@ -8,6 +8,10 @@ folder: 9-0-applied-synthesis-and-use-of-the-reference-architecture
 
 ## 9.4 Development and revision of the body of knowledge
 
+![Observed gap or failure; Compare, critique and test proposed change; Versioned revision with reason.](images/v3-dev/method-9-4-development-and-revision-of-the-body-of-knowledge.png)
+
+*Analytical aid: Observed gap or failure; Compare, critique and test proposed change; Versioned revision with reason.*
+
 **Application.**  The numbering and explanatory conventions are intentionally extensible. A component may be subdivided when its constituent operations require more detailed treatment, combined when distinctions prove redundant, or supplemented by a form of thinking whose significance emerges through comparative inquiry. The architecture is a provisional intellectual reference, not a claim to exhaust every valid mode of reasoning. Its development requires comparison with established methodological traditions and sustained application to cases in which its explanatory or practical contribution can be critically assessed.
 
 What the example shows.  A methodology that preaches reflexivity must apply it to itself, and this entry is where CTP does so at the level of the whole architecture. Three commitments are made. First, the taxonomy is revisable in both directions — splitting and merging — so its current granularity claims no natural necessity. Second, it is explicitly non-exhaustive: modes of reasoning outside the architecture may be valid, and their absence is a fact about CTP, not a verdict on them. Third, its development is empirical in a broad sense. Comparison with established traditions and sustained application to cases, not internal elaboration alone, is what would justify changing it. Elaboration such as the present edition is therefore, by the entry's own standard, the weakest form of development: it clarifies what exists without yet testing whether it helps.

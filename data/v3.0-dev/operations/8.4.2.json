@@ -1,0 +1,131 @@
+{
+  "id": "8.4.2",
+  "name": "Set a reopening condition",
+  "domain_id": "8.0",
+  "component_id": "8.4",
+  "source": {
+    "edition": "2.0",
+    "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+    "path": "pages/8-0-meta-methodological-integration/8-4-synthesis-and-provisional-closure.md",
+    "blob_sha": "72c6e94eea8fcd85f0db8a3b0769747666783742",
+    "line_start": 93,
+    "line_end": 150,
+    "route": "8-4-synthesis-and-provisional-closure.html#8-4-2-set-a-reopening-condition"
+  },
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "status": "draft normalized natural-language contract; formal semantics and author review pending",
+  "source_fields": {
+    "in_practice": "Identify a finding, event, or objection that would change the judgment. Assign someone able to notice it, and explain which part of the inquiry should resume if it occurs. Closure without a practical route back can conceal deteriorating conditions, because nothing is arranged to notice them.",
+    "definition": "Setting a reopening condition is the closure operation that converts provisionality into an arrangement: for each material vulnerable assumption it specifies in advance an observable trigger — a finding, event, or objection that would change the judgment — assigns a watcher with access and standing to notice it, and names the part of the inquiry that resumes if it fires. It differs from a general willingness to reconsider, which specifies nothing and triggers nothing, and a watched trigger reduces late detection without making the conclusion likelier to be true.",
+    "purpose": "Provisional closure is easy to declare and hard to practice. Reports announce conclusions are \"subject to revision,\" then nothing is arranged to notice the evidence that should revise them. Conditions deteriorate, the original judgment keeps governing, and failure is discovered late, usually by those bearing its costs. This operation converts provisionality from an attitude into an arrangement: a specified trigger, a named watcher with access and standing to act, and a predetermined route back into the inquiry.\n\nIt completes the component begun by 8.4.1: compression states the claim at warranted width; the reopening condition states the terms of revisiting it. It draws on 8.8's pricing of monitoring against the cost of being wrong, and hands practice (7.1) the monitoring signal and way back that proportionate commitment requires.",
+    "key_distinctions": "A reopening condition is an observable finding, event, or objection, specified in advance, that would change the judgment — unlike a general willingness to reconsider, which specifies nothing and triggers nothing.\n\nWithin the arrangement, the trigger is the observable signal; the watcher is the role responsible for noticing it; and the route back is the specified part of the inquiry that resumes, not a restart of everything. Deterioration, a gradual worsening that no single event announces, differs from disconfirmation, a discrete finding against the claim: deterioration needs periodic measurement, while disconfirmation needs event-watching.",
+    "applicability_guidance": "Use it whenever a conclusion will govern action over time, conditions drift, or a minority was overruled on evidence that may change. Do not use it to avoid closing: a reopening condition attached to no judgment is postponement in procedural dress. Nor multiply triggers until monitoring becomes its own burden; a condition nobody can afford to watch is decoration, and 8.8 should price it as such.",
+    "input_guidance": "Three inputs are needed: (1) the compressed conclusion from 8.4.1, with its scope and confidence; (2) its vulnerable assumptions, including enabling conditions, forecasts, and surviving disagreements from 8.3; and (3) the monitoring capacity actually available — who sees what data, how often, and with what authority to escalate. Where no watcher with genuine access exists, say so: closure is then weaker than it looks, and confidence or reversibility must be adjusted rather than assuming vigilance nobody will perform.",
+    "procedure_guidance": "**1.**\tList vulnerable assumptions, drawing on 8.4.1's permitted-but-not-established list and surviving disagreement from 8.3.\n\n**2.**\tFor each assumption that matters, specify an observable signal of its failing: a measurement crossing a threshold, an event, or an objection meeting a stated standard.\n\n**3.**\t**Distinguish event triggers from deterioration checks.** For gradual risks, set a review interval and the measurement to compare.\n\n**4.**\tAssign a watcher by role: someone whose ordinary work brings the signal before them and who has standing to escalate.\n\n**5.**\tSpecify the route back — which operation resumes, re-alignment (8.3.1), a discriminating test (8.3.2), or recompression (8.4.1) — and who decides whether the judgment changes.\n\n**6.**\tRecord the condition where the conclusion is recorded, not in a separate document nobody opens.\n\n**7.**\tSet a review date for the condition itself; triggers become obsolete as systems change, and an unreviewed list stops matching the risks.",
+    "tools_and_techniques": "Section 10 recommends review trigger design: identifying an observable change that would undermine the conclusion, assigning monitoring, and specifying which judgment to revisit. Its characteristic distortion is trigger theater — conditions unobservable in practice, assigned to roles without access, or thresholded to fire only after harm is complete. Substitution rule: another tool is acceptable when it preserves the inference — a pre-specified, observable, watched signal connected to a route back — and fits the setting better; a standing agenda item with a named reporter can substitute for a formal register.",
+    "output_and_quality_guidance": "The output is a reopening condition, a responsible role, and a specified response, recorded with the conclusion itself. Three tests apply: the trigger is observable with existing or funded means; the watcher can describe what they watch for without consulting the document; and a fired trigger reaches someone able to act in time.",
+    "worked_example": "A tenant association and housing provider agree a rent-stabilization arrangement in one building is conditionally feasible under specified financing and governance requirements. Assumptions: repair costs near estimates, financing terms hold, tenant participation in governance broad enough to be legitimate. Conditions follow each. If repair spending exceeds estimate by a stated margin in two consecutive quarters — visible in accounts the association already reviews — the financing assumption reopens and adjudication between rival cost forecasts resumes.\n\nIf governance participation falls below a stated share of households for two consecutive meetings, watched by the secretary through ordinary minutes, the legitimacy assumption reopens. When participation later falls, the trigger fires without relitigating whether the issue may be raised: the condition was agreed when the judgment was made, which makes reopening orderly rather than accusatory.",
+    "failure_modes_and_corrections": "Vague triggers — 'if problems emerge' — fire only when someone powerful chooses to notice. Unwatched conditions are assigned to no role, or to one without access to the signal. Thresholds set past the harm confirm failure only once it is irreversible.\n\nIn elaboration as delay, elaborate trigger systems are designed instead of closing a ready judgment. In checklist ritual, a boilerplate reopening sentence is attached to every conclusion regardless of its vulnerabilities. And in punitive reopening, a fired trigger is treated as someone's fault, which teaches watchers not to report.",
+    "limits_and_handoffs": "Conditions cannot anticipate every failure mode; unknown modes remain, and periodic review is only a partial answer. Monitoring also costs, and a watched signal can become a target that distorts behavior. The strongest objection is organizational: triggers require acting against a settled judgment, which settled judgments resist — a problem of authority and protection for 8.6. The output must not overstate its safety: a watched trigger reduces late detection; it does not make the conclusion likelier true.",
+    "review_and_closure": "What finding would change this judgment? Who would notice, and how soon? Which part of the inquiry resumes?",
+    "completion_check": "The review is complete when each material assumption has an observable signal or acknowledged gap, a watcher has accepted, the route back is specified, and the condition is recorded with the conclusion. Reopening condition for this operation itself: a trigger fires and produces no re-examination, showing the arrangement needs redesign."
+  },
+  "procedure_steps": [
+    {
+      "number": 1,
+      "text": "List vulnerable assumptions, drawing on 8.4.1's permitted-but-not-established list and surviving disagreement from 8.3."
+    },
+    {
+      "number": 2,
+      "text": "For each assumption that matters, specify an observable signal of its failing: a measurement crossing a threshold, an event, or an objection meeting a stated standard."
+    },
+    {
+      "number": 3,
+      "text": "**Distinguish event triggers from deterioration checks.** For gradual risks, set a review interval and the measurement to compare."
+    },
+    {
+      "number": 4,
+      "text": "Assign a watcher by role: someone whose ordinary work brings the signal before them and who has standing to escalate."
+    },
+    {
+      "number": 5,
+      "text": "Specify the route back — which operation resumes, re-alignment (8.3.1), a discriminating test (8.3.2), or recompression (8.4.1) — and who decides whether the judgment changes."
+    },
+    {
+      "number": 6,
+      "text": "Record the condition where the conclusion is recorded, not in a separate document nobody opens."
+    },
+    {
+      "number": 7,
+      "text": "Set a review date for the condition itself; triggers become obsolete as systems change, and an unreviewed list stops matching the risks."
+    }
+  ],
+  "semantic_metadata": {
+    "question_types": [
+      "synthesis-closure",
+      "constructive or trace inquiry"
+    ],
+    "applicable_objects": [
+      "Provisional conclusion",
+      "Relevant observable trigger and owner"
+    ],
+    "required_inputs": [
+      "provisional judgment",
+      "observable finding that could change it",
+      "responsible observer and next action"
+    ],
+    "optional_inputs": null,
+    "preconditions": [
+      "Use it whenever a conclusion will govern action over time, conditions drift, or a minority was overruled on evidence that may change. Do not use it to avoid closing: a reopening condition attached to no judgment is postponement in procedural dress. Nor multiply triggers until monitoring becomes its own burden; a condition nobody can afford to watch is decoration, and 8.8 should price it as such."
+    ],
+    "expected_outputs": [
+      "Reopening condition and next inquiry"
+    ],
+    "output_quality_criteria": [
+      "The output is a reopening condition, a responsible role, and a specified response, recorded with the conclusion itself. Three tests apply: the trigger is observable with existing or funded means; the watcher can describe what they watch for without consulting the document; and a fired trigger reaches someone able to act in time."
+    ],
+    "applicability_conditions": [
+      "Use it whenever a conclusion will govern action over time, conditions drift, or a minority was overruled on evidence that may change. Do not use it to avoid closing: a reopening condition attached to no judgment is postponement in procedural dress. Nor multiply triggers until monitoring becomes its own burden; a condition nobody can afford to watch is decoration, and 8.8 should price it as such."
+    ],
+    "exclusion_conditions": [
+      "Conditions cannot anticipate every failure mode; unknown modes remain, and periodic review is only a partial answer. Monitoring also costs, and a watched signal can become a target that distorts behavior. The strongest objection is organizational: triggers require acting against a settled judgment, which settled judgments resist — a problem of authority and protection for 8.6. The output must not overstate its safety: a watched trigger reduces late detection; it does not make the conclusion likelier true."
+    ],
+    "dependencies": null,
+    "complementary_operations": [
+      "1.2.2",
+      "8.8.2"
+    ],
+    "alternative_operations": null,
+    "handoff_conditions": [
+      "Conditions cannot anticipate every failure mode; unknown modes remain, and periodic review is only a partial answer. Monitoring also costs, and a watched signal can become a target that distorts behavior. The strongest objection is organizational: triggers require acting against a settled judgment, which settled judgments resist — a problem of authority and protection for 8.6. The output must not overstate its safety: a watched trigger reduces late detection; it does not make the conclusion likelier true.",
+      "8.1.1: If a reopening trigger occurs, reassess the decisive uncertainty before selecting additional operations."
+    ],
+    "epistemic_limitations": [
+      "Conditions cannot anticipate every failure mode; unknown modes remain, and periodic review is only a partial answer. Monitoring also costs, and a watched signal can become a target that distorts behavior. The strongest objection is organizational: triggers require acting against a settled judgment, which settled judgments resist — a problem of authority and protection for 8.6. The output must not overstate its safety: a watched trigger reduces late detection; it does not make the conclusion likelier true."
+    ],
+    "completion_criteria": [
+      "The review is complete when each material assumption has an observable signal or acknowledged gap, a watcher has accepted, the route back is specified, and the condition is recorded with the conclusion. Reopening condition for this operation itself: a trigger fires and produces no re-examination, showing the arrangement needs redesign."
+    ],
+    "reopening_conditions": null
+  },
+  "scholarly_provenance": [
+    {
+      "source_id": "pragmatism",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Set a reopening condition: Provisional conclusion; Relevant observable trigger and owner; Reopening condition and next inquiry. Component-level rationale: Provisional closure and explicit revision conditions discipline synthesis without claiming certainty. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    },
+    {
+      "source_id": "fallibilism",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Set a reopening condition: Provisional conclusion; Relevant observable trigger and owner; Reopening condition and next inquiry. Component-level rationale: Provisional closure and explicit revision conditions discipline synthesis without claiming certainty. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    }
+  ],
+  "contract_review": {
+    "input_classification": "provisional information slots; missing evidence must remain explicit",
+    "criteria_form": "natural-language guidance; not machine predicates",
+    "execution_status": "not an executable operation"
+  }
+}

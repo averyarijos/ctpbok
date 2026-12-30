@@ -8,6 +8,8 @@ folder: 2-0-constitution-of-inquiry
 
 ## 2.1 Problematization
 
+[Scholarly context and related literature](scholarly-reading-map.html#lineage-2-1).
+
 ![Figure 2.1   The longer queue establishes a reason to investigate. Finding where cases accumulate helps the team decide whether hiring another reviewer would help (§2.1).](images/figure-2-1.png)
 
 **Figure 2.1**   The longer queue establishes a reason to investigate. Finding where cases accumulate helps the team decide whether hiring another reviewer would help (§2.1).
@@ -39,6 +41,10 @@ Problematization becomes central whenever the presented concern arrives as a sol
 It is the opening move of Domain 2, Constitution of inquiry, and it feeds everything that follows: conceptual analysis (2.2) clarifies the terms the formulation uses, boundary determination (2.3) decides what the formulation includes, and later domains test causes, interests, and remedies. A well-problematized question does not guarantee a correct answer, but a badly problematized one can make rigorous later work answer the wrong question very efficiently.
 
 ### 2.1.1 Recover the discrepancy
+
+![Proposed solution; Recover condition, baseline and affected parties; Problem discrepancy without presumed remedy.](images/v3-dev/method-2-1-1.png)
+
+*Analytical aid: Proposed solution; Recover condition, baseline and affected parties; Problem discrepancy without presumed remedy.*
 
 [**Quick reference  2.1.1**](10-2-constitution-of-inquiry.html#table-10-2-1-problematization-2-1)      /      [**Review questions**](2-1-problematization.html#2-1-1-recover-the-discrepancy)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 
@@ -103,6 +109,10 @@ What condition prompted this remedy? Who experiences it, how often, against whos
 **Completion check.**  The review is complete when the statement contains condition, party, period, and baseline, sources noted, causes excluded. Reopen the review if new parties surface, the baseline is contested, or one condition proves to be two.
 
 ### 2.1.2 Competing formulations
+
+![Consider Formulation from one standpoint in relation to Formulation from another standpoint; outcome: Common issue and contested framing.](images/v3-dev/method-2-1-2.png)
+
+*Analytical aid: Consider Formulation from one standpoint in relation to Formulation from another standpoint; outcome: Common issue and contested framing.*
 
 [**Quick reference  2.1.2**](10-2-constitution-of-inquiry.html#table-10-2-1-problematization-2-1)      /      [**Review questions**](2-1-problematization.html#2-1-2-competing-formulations)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 

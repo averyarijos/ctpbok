@@ -1,0 +1,127 @@
+{
+  "id": "1.3.2",
+  "name": "Reproduction of capacity",
+  "domain_id": "1.0",
+  "component_id": "1.3",
+  "source": {
+    "edition": "2.0",
+    "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+    "path": "pages/1-0-foundations/1-3-material-grounding.md",
+    "blob_sha": "75ccd4d0313c519e1d32e90f3aa4de1312d2b9be",
+    "line_start": 103,
+    "line_end": 164,
+    "route": "1-3-material-grounding.html#1-3-2-reproduction-of-capacity"
+  },
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "status": "draft normalized natural-language contract; formal semantics and author review pending",
+  "source_fields": {
+    "in_practice": "Ask who renews the resources consumed in exercising the entitlement. A meeting sustained by unpaid preparation, for example, may give participants a voice while gradually exhausting the people who make participation possible.",
+    "definition": "Reproduction-of-capacity analysis is the operation that, over a stated horizon, compares what each use of a practice consumes or wears down against the rate, mechanism, lead time, and bearer by which each input is renewed, in order to locate the earliest capacity gap and any unpaid subsidy bridging it. Its output is a renewal requirement concrete enough to budget, schedule, or refuse, not a verdict on whether the practice deserves to continue.",
+    "purpose": "This operation addresses a failure invisible in any single successful use: a practice that works today by consuming capacity nobody renews, then collapses when the volunteer burns out, equipment fails, the grant ends, or the experienced worker leaves. Inquiry stopping at present performance mistakes a stock being drawn down for a flow being sustained. Asking who renews what, at what rate, and at whose cost makes durability checkable and reveals subsidies official accounts treat as free.\n\nThis operation is the diachronic partner of 1.3.1: that operation traces one use, and this one traces the conditions of the next hundred. Its outputs feed dependency analysis (3.4) and feasibility over time (5.6), and in intervention design (7.0, 7.5) a renewal requirement becomes a budget line, a rota, a training pipeline, or a reason to choose a smaller, keepable design.",
+    "key_distinctions": "•\tStock and flow differ: stock is capacity on hand, whereas flow is capacity regenerated per period, and a large stock can mask a negative flow for a long time.\n\n•\tConsumption differs from wear: inputs are used up (money), degrade (equipment, trust, health), or leave (skilled people), each with a different renewal logic.\n\n•\tRenewal differs from replacement: restoring the same capacity in place is not the same as substituting a new source, because substitution changes who bears the cost and what quality is preserved.\n\n•\tA subsidy is renewal performed outside the official account — unpaid preparation, family care, deferred maintenance — and naming it is a finding, not an accusation.",
+    "applicability_guidance": "Use it whenever a practice is praised, scaled, or relied upon over time, and urgently when success rests on identifiable individuals, throughput is rising, or quality complaints suggest depletion. A quick version lists the three fastest-depleting inputs and their renewal source. Do not use it for one-off acts with no continuation claim; showing renewal unprovided identifies a requirement, not an impossibility.",
+    "input_guidance": "(1) Current throughput and its trend. (2) The inputs each use consumes — labor, money, materials, equipment life, attention, goodwill — and who supplies them. (3) Evidence of depletion: turnover, waiting lists, errors, deferred repairs, reported exhaustion, and declining quality. (4) Renewal as it actually operates, including hiring and training lead times, funding cycles, and maintenance schedules. Where depletion is unmeasured, state the assumption, since exhaustion is often knowable only by asking.",
+    "procedure_guidance": "**1.**\t**Fix the unit and horizon.** What practice, over what period — a season, funding cycle, decade? Renewal adequate for one horizon may fail another.\n\n**2.**\t**List what each use consumes.** Per meeting, case, or patient: labor, money, materials, equipment wear, trust, attention.\n\n**3.**\t**Identify who renews each input.** Name the actual renewer and mechanism: budget, rota, market, family, the same exhausted person. “The organization” is not a mechanism.\n\n**4.**\t**Compare depletion and renewal rates.** Set how fast inputs wear out, leave, or are spent against how fast replacements become ready. Lead time matters: a replacement arriving after the gap is a gap.\n\n**5.**\t**Find the earliest capacity gap.** The first input whose renewal falls behind consumption, and when it binds.\n\n**6.**\t**Price the subsidy.** Estimate unpaid renewal's scale and bearer; ask what happens to them if throughput doubles.\n\n**7.**\t**State the renewal requirement.** What must be provided, by whom, on what cycle — or what smaller scale existing renewal can sustain.",
+    "tools_and_techniques": "Section 10 recommends the renewal calendar: depletion events (departures, expiries, maintenance due, funding end) plotted against renewal readiness, exposing gaps aggregate budgets hide. Its distortion is false precision about human depletion; treat people-dates as risk windows. A capacity ledger (input, consumption rate, renewer, lead time) and exit accounts complement it. Substitutes must preserve depletion-versus-renewal comparison over a stated horizon.",
+    "output_and_quality_guidance": "The output is the earliest capacity gap, the renewal requirement closing it, and the bridging subsidy with bearers named. It passes when every input has a named renewer or admitted absence and the requirement is concrete enough to budget, schedule, or refuse. Renewal demonstrably keeping pace supports a bounded durability claim; “it has lasted so far” is the stock being spent, not evidence.",
+    "worked_example": "A tenant association's weekly advice session wins repairs. Each session consumes two experienced volunteers' evenings, an organizer's preparation and follow-up, a borrowed room, printed materials, and residents' trust. Renewal: the room is lent month to month, printing draws on an unreplenished fund, volunteers have no trained substitutes, and the organizer's unpaid preparation grows with cases.\n\nThe binding gap is people: if either volunteer stops — both report strain — sessions halve, and training a replacement takes a season of shadowing nobody has scheduled. Requirement: a training rota, materials budget, and room agreement, or honest reduction to fortnightly sessions. Contrasting case: a clinic budgeting staffing, supplies, and maintenance with lead times passes the same test.",
+    "failure_modes_and_corrections": "The founder fallacy treats particular people's endurance as a structural feature. Throughput triumphalism celebrates rising use while depletion accelerates unmeasured. Budget-only renewal counts money and ignores trust, skill, and health. Deferred-maintenance invisibility records borrowed capacity as savings. And ritual sustainability talk appends \"sustainable\" without naming a renewer.",
+    "limits_and_handoffs": "This operation establishes whether capacity is renewed, not whether the practice deserves to continue (6.0) or whether its burdens are fairly shared (1.5, 4.0). Human depletion is partly unobservable (1.2), so present gaps as windows with triggers rather than as prophecies. Hand off the requirement as a requirement: design work (7.0) may meet it, shrink the practice, or accept a finite life, but it may not simply assume renewal that is absent.",
+    "review_and_closure": "What does each use consume? Who renews it, by what mechanism, with what lead time? Where does depletion first outrun renewal? Whose unpaid capacity bridges the gap?",
+    "completion_check": "The review is complete when inputs, renewers, rates, earliest gap, subsidy, and requirement are stated over an explicit horizon. Reopen the inquiry when throughput, personnel, funding, or quality indicators change."
+  },
+  "procedure_steps": [
+    {
+      "number": 1,
+      "text": "**Fix the unit and horizon.** What practice, over what period — a season, funding cycle, decade? Renewal adequate for one horizon may fail another."
+    },
+    {
+      "number": 2,
+      "text": "**List what each use consumes.** Per meeting, case, or patient: labor, money, materials, equipment wear, trust, attention."
+    },
+    {
+      "number": 3,
+      "text": "**Identify who renews each input.** Name the actual renewer and mechanism: budget, rota, market, family, the same exhausted person. “The organization” is not a mechanism."
+    },
+    {
+      "number": 4,
+      "text": "**Compare depletion and renewal rates.** Set how fast inputs wear out, leave, or are spent against how fast replacements become ready. Lead time matters: a replacement arriving after the gap is a gap."
+    },
+    {
+      "number": 5,
+      "text": "**Find the earliest capacity gap.** The first input whose renewal falls behind consumption, and when it binds."
+    },
+    {
+      "number": 6,
+      "text": "**Price the subsidy.** Estimate unpaid renewal's scale and bearer; ask what happens to them if throughput doubles."
+    },
+    {
+      "number": 7,
+      "text": "**State the renewal requirement.** What must be provided, by whom, on what cycle — or what smaller scale existing renewal can sustain."
+    }
+  ],
+  "semantic_metadata": {
+    "question_types": [
+      "material-capacity",
+      "constructive or trace inquiry"
+    ],
+    "applicable_objects": [
+      "Resources consumed in use",
+      "Renewal, labor and replenishment"
+    ],
+    "required_inputs": [
+      "activity or capacity",
+      "resource consumption",
+      "renewal arrangements and timescale"
+    ],
+    "optional_inputs": null,
+    "preconditions": [
+      "Use it whenever a practice is praised, scaled, or relied upon over time, and urgently when success rests on identifiable individuals, throughput is rising, or quality complaints suggest depletion. A quick version lists the three fastest-depleting inputs and their renewal source. Do not use it for one-off acts with no continuation claim; showing renewal unprovided identifies a requirement, not an impossibility."
+    ],
+    "expected_outputs": [
+      "Sustainable or eroding capacity"
+    ],
+    "output_quality_criteria": [
+      "The output is the earliest capacity gap, the renewal requirement closing it, and the bridging subsidy with bearers named. It passes when every input has a named renewer or admitted absence and the requirement is concrete enough to budget, schedule, or refuse. Renewal demonstrably keeping pace supports a bounded durability claim; “it has lasted so far” is the stock being spent, not evidence."
+    ],
+    "applicability_conditions": [
+      "Use it whenever a practice is praised, scaled, or relied upon over time, and urgently when success rests on identifiable individuals, throughput is rising, or quality complaints suggest depletion. A quick version lists the three fastest-depleting inputs and their renewal source. Do not use it for one-off acts with no continuation claim; showing renewal unprovided identifies a requirement, not an impossibility."
+    ],
+    "exclusion_conditions": [
+      "This operation establishes whether capacity is renewed, not whether the practice deserves to continue (6.0) or whether its burdens are fairly shared (1.5, 4.0). Human depletion is partly unobservable (1.2), so present gaps as windows with triggers rather than as prophecies. Hand off the requirement as a requirement: design work (7.0) may meet it, shrink the practice, or accept a finite life, but it may not simply assume renewal that is absent."
+    ],
+    "dependencies": null,
+    "complementary_operations": [],
+    "alternative_operations": null,
+    "handoff_conditions": [
+      "This operation establishes whether capacity is renewed, not whether the practice deserves to continue (6.0) or whether its burdens are fairly shared (1.5, 4.0). Human depletion is partly unobservable (1.2), so present gaps as windows with triggers rather than as prophecies. Hand off the requirement as a requirement: design work (7.0) may meet it, shrink the practice, or accept a finite life, but it may not simply assume renewal that is absent."
+    ],
+    "epistemic_limitations": [
+      "This operation establishes whether capacity is renewed, not whether the practice deserves to continue (6.0) or whether its burdens are fairly shared (1.5, 4.0). Human depletion is partly unobservable (1.2), so present gaps as windows with triggers rather than as prophecies. Hand off the requirement as a requirement: design work (7.0) may meet it, shrink the practice, or accept a finite life, but it may not simply assume renewal that is absent."
+    ],
+    "completion_criteria": [
+      "The review is complete when inputs, renewers, rates, earliest gap, subsidy, and requirement are stated over an explicit horizon. Reopen the inquiry when throughput, personnel, funding, or quality indicators change."
+    ],
+    "reopening_conditions": null
+  },
+  "scholarly_provenance": [
+    {
+      "source_id": "systems",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Reproduction of capacity: Resources consumed in use; Renewal, labor and replenishment; Sustainable or eroding capacity. Component-level rationale: Distinguishes nominal resources and entitlements from their actual exercise and renewal; capability theory's normative evaluative commitments are not prerequisites. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    },
+    {
+      "source_id": "capability",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Reproduction of capacity: Resources consumed in use; Renewal, labor and replenishment; Sustainable or eroding capacity. Component-level rationale: Distinguishes nominal resources and entitlements from their actual exercise and renewal; capability theory's normative evaluative commitments are not prerequisites. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    }
+  ],
+  "contract_review": {
+    "input_classification": "provisional information slots; missing evidence must remain explicit",
+    "criteria_form": "natural-language guidance; not machine predicates",
+    "execution_status": "not an executable operation"
+  }
+}

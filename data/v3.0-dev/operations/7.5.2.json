@@ -1,0 +1,127 @@
+{
+  "id": "7.5.2",
+  "name": "Choose a learning design",
+  "domain_id": "7.0",
+  "component_id": "7.5",
+  "source": {
+    "edition": "2.0",
+    "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+    "path": "pages/7-0-practical-and-transformative-thinking/7-5-experimental-design-and-iterative-learning.md",
+    "blob_sha": "e07cf71244b10eeea4f4278479f4992d4be096bf",
+    "line_start": 103,
+    "line_end": 174,
+    "route": "7-5-experimental-design-and-iterative-learning.html#7-5-2-choose-a-learning-design"
+  },
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "status": "draft normalized natural-language contract; formal semantics and author review pending",
+  "source_fields": {
+    "in_practice": "Rehearse an unfamiliar handoff with a prototype. Simulate rare combinations. Pilot with ordinary staffing. Where acceptable and feasible, randomize assignment at a level that limits spillovers. Otherwise, justify the comparison and identify what could still confound it.",
+    "definition": "Choosing a learning design matches a learning exercise to the question it must answer — feature, implication, operation, or cause — by selecting among prototype, simulation, pilot, and causal test under constraints of cost, burden, consent, spillover, and selection. Its characteristic output is a justified design together with the claims that design cannot support.",
+    "purpose": "Different questions require different exercises, and the wrong one wastes resources while manufacturing confidence. Whether a handoff is workable is a prototype question, answerable by rehearsal. What a scheduling rule implies under rare absence combinations is a simulation question. Whether a service operates under ordinary staffing is a pilot question. Whether the intervention caused improvement is a causal question needing a credible comparison.\n\nThis operation matches design to question, weighing what each can teach against cost, participant burden, and unsupported claims. It also governs the ethics of variation: randomization is a tool where acceptable and feasible, not a fetish, and where exposure would violate an obligation or withdrawal cannot protect participants, the design must be changed or not run.\n\nIt follows specification (7.5.1) and precedes interpretation (7.5.3). Its explicit unsupported-claims statement prevents a pilot's operational success from being cited later as causal proof.",
+    "key_distinctions": "•\tA prototype tests a feature or interaction — performing the handoff, using the form. It is cheap and reversible, and it is silent about scale.\n\n•\tA simulation explores the implications of assumptions, including rare or dangerous combinations. It validates nothing about the assumptions themselves.\n\n•\tA pilot tests operation in a bounded real setting with ordinary staffing, and so reveals delivery and reproduction problems. Without a comparison, however, it is weak on causation.\n\n•\tA causal test estimates the effect against what would otherwise have happened, through randomization or a justified comparison with named confounders.\n\n•\tSpillover is the leaking of effects between exposed and comparison units, as when shared crews move delay across the boundary. It can invalidate an apparently clean comparison.\n\n•\tSelection is systematic difference in who is exposed. Without randomization, it is the standing confounder.",
+    "applicability_guidance": "Use it whenever a design is chosen, inherited, or defended by habit. The signals are pilots answering causal questions, simulations cited as evidence, and randomization demanded where obligations forbid it or refused where it is acceptable and decisive. Proportionality applies: match cost and burden to the decision, because a rehearsal needs no research apparatus while an irreversible expansion cannot rest on a rehearsal. Never run a design that violates obligations or where harm cannot be halted and repaired, because 6.10 overrides learning value.",
+    "input_guidance": "(1) The conjecture from 7.5.1: unit, comparison, and stop condition. (2) Practical limits: time, budget, staffing, burden, and acceptable variation. (3) The spillover structure: shared resources, communication, and movement across boundaries. (4) Selection risks: how units would be exposed without randomization, and what that correlates with. (5) Consent and obligation constraints. If randomization is infeasible, supply a justified alternative comparison with named confounders — an account of what it can and cannot show, not an apology.",
+    "procedure_guidance": "**1.**\tState the learning question as the decision needs it: feature, implication, operation, or cause. Refuse designs answering a different question.\n\n**2.**\tSequence cheap before expensive: prototype, simulate, pilot; reserve causal testing for claims needing it. Each stage can kill or reshape the proposal.\n\n**3.**\tPilot with ordinary staffing and participants; exceptional resources test a different arrangement (7.4.2).\n\n**4.**\tWhere causal claims matter and assignment is acceptable and feasible, randomize at a spillover-limiting level (team, site, period).\n\n**5.**\tOtherwise justify the comparison (matched units, before–after with concurrent controls, staggered introduction) and list remaining confounders.\n\n**6.**\tRecord delivery and exposure from the start, so 7.4.1 can distinguish implementation from theory.\n\n**7.**\tState unsupported claims in writing; assign authority to halt if the 7.5.1 stop condition is met.",
+    "tools_and_techniques": "Design selection (§10) matches question to exercise and addresses selection, consent, and spillovers. Its distortion is method prestige: choosing the most rigorous-sounding design rather than the one fitted to the question and constraints, since a randomized test of the wrong question teaches less than a rehearsal of the right one.\n\nStaggered introduction, in which units adopt at different times, often supplies a comparison where withholding is unacceptable. Replay simulation over recorded past cases tests rules against real variability cheaply. Substitute designs that preserve the inference the decision needs, and say plainly where no available design can support the desired claim.",
+    "output_and_quality_guidance": "The output is a justified design and the claims it cannot support. The tests are these: the design answers the stated question; spillover and selection have been addressed by structure, not hope; consent and halt authority are assigned; and ordinary conditions are represented where operation is being tested. A complete negative result — no acceptable design can answer the question at tolerable cost or burden — is a legitimate outcome that returns the decision to proportionality under acknowledged uncertainty (7.1), rather than dressing a guess as a finding.",
+    "worked_example": "Dispatch alerts pose three questions. Can crews perform the handoff under time pressure? Rehearse with crew and resident — prototype. What if overruns cluster amid two absences? Replay recorded weeks — simulation.\n\nDo alerts reduce missed visits, by how much? Pilot, ordinary staffing, comparing team-periods with/without alerts; shared crews require team-period assignment, displaced delay measured. Record what it cannot show: winter workloads, performance once coordination is absorbed into ordinary duties. Rehearsal failure would have saved the pilot — unlike piloting first and learning nothing about alerts.",
+    "failure_modes_and_corrections": "In design–question mismatch, pilots are asked for causal proof, prototypes are cited for operational readiness, and simulations are cited as evidence. In the exceptional-conditions pilot, testing uses extra staff and willing participants and then expands to ordinary conditions (7.4.2).\n\nIn spillover blindness, comparisons are contaminated by shared resources moving effects across the boundary. In randomization fetish or phobia, randomization is demanded where obligations forbid it or refused where it is acceptable and decisive. In unrecorded delivery, the design cannot later distinguish implementation from theory, wasting whatever it cost.",
+    "limits_and_handoffs": "No design removes judgment in interpretation (7.5.3), and stronger designs answer narrower questions: causal precision can coexist with ignorance of mechanism, reproduction, and desirability. Ethical constraints belong to the specification (6.10). For unique, irreversible, or contested interventions, prototype and simulate what can be, compare honestly, and carry uncertainty into 7.1 rather than performing rigor. The handoff rule is that unsupported claims travel with results permanently.",
+    "review_and_closure": "What exactly can this exercise teach, and what can it not? Who bears the cost of error, and who can halt it? Would the result persist under ordinary staffing?",
+    "completion_check": "The review is complete when design, comparison justification, spillover handling, and unsupported claims are recorded. Reopen the inquiry when constraints, obligations, or the learning question change."
+  },
+  "procedure_steps": [
+    {
+      "number": 1,
+      "text": "State the learning question as the decision needs it: feature, implication, operation, or cause. Refuse designs answering a different question."
+    },
+    {
+      "number": 2,
+      "text": "Sequence cheap before expensive: prototype, simulate, pilot; reserve causal testing for claims needing it. Each stage can kill or reshape the proposal."
+    },
+    {
+      "number": 3,
+      "text": "Pilot with ordinary staffing and participants; exceptional resources test a different arrangement (7.4.2)."
+    },
+    {
+      "number": 4,
+      "text": "Where causal claims matter and assignment is acceptable and feasible, randomize at a spillover-limiting level (team, site, period)."
+    },
+    {
+      "number": 5,
+      "text": "Otherwise justify the comparison (matched units, before–after with concurrent controls, staggered introduction) and list remaining confounders."
+    },
+    {
+      "number": 6,
+      "text": "Record delivery and exposure from the start, so 7.4.1 can distinguish implementation from theory."
+    },
+    {
+      "number": 7,
+      "text": "State unsupported claims in writing; assign authority to halt if the 7.5.1 stop condition is met."
+    }
+  ],
+  "semantic_metadata": {
+    "question_types": [
+      "experimental-learning",
+      "comparative or discriminating inquiry"
+    ],
+    "applicable_objects": [
+      "Learning question and constraints",
+      "Prototype, simulation, pilot or experiment"
+    ],
+    "required_inputs": [
+      "inquiry conjecture",
+      "feasible learning designs",
+      "ethics, resources and comparison needs"
+    ],
+    "optional_inputs": null,
+    "preconditions": [
+      "Use it whenever a design is chosen, inherited, or defended by habit. The signals are pilots answering causal questions, simulations cited as evidence, and randomization demanded where obligations forbid it or refused where it is acceptable and decisive. Proportionality applies: match cost and burden to the decision, because a rehearsal needs no research apparatus while an irreversible expansion cannot rest on a rehearsal. Never run a design that violates obligations or where harm cannot be halted and repaired, because 6.10 overrides learning value."
+    ],
+    "expected_outputs": [
+      "Appropriate learning design"
+    ],
+    "output_quality_criteria": [
+      "The output is a justified design and the claims it cannot support. The tests are these: the design answers the stated question; spillover and selection have been addressed by structure, not hope; consent and halt authority are assigned; and ordinary conditions are represented where operation is being tested. A complete negative result — no acceptable design can answer the question at tolerable cost or burden — is a legitimate outcome that returns the decision to proportionality under acknowledged uncertainty (7.1), rather than dressing a guess as a finding."
+    ],
+    "applicability_conditions": [
+      "Use it whenever a design is chosen, inherited, or defended by habit. The signals are pilots answering causal questions, simulations cited as evidence, and randomization demanded where obligations forbid it or refused where it is acceptable and decisive. Proportionality applies: match cost and burden to the decision, because a rehearsal needs no research apparatus while an irreversible expansion cannot rest on a rehearsal. Never run a design that violates obligations or where harm cannot be halted and repaired, because 6.10 overrides learning value."
+    ],
+    "exclusion_conditions": [
+      "No design removes judgment in interpretation (7.5.3), and stronger designs answer narrower questions: causal precision can coexist with ignorance of mechanism, reproduction, and desirability. Ethical constraints belong to the specification (6.10). For unique, irreversible, or contested interventions, prototype and simulate what can be, compare honestly, and carry uncertainty into 7.1 rather than performing rigor. The handoff rule is that unsupported claims travel with results permanently."
+    ],
+    "dependencies": null,
+    "complementary_operations": [],
+    "alternative_operations": null,
+    "handoff_conditions": [
+      "No design removes judgment in interpretation (7.5.3), and stronger designs answer narrower questions: causal precision can coexist with ignorance of mechanism, reproduction, and desirability. Ethical constraints belong to the specification (6.10). For unique, irreversible, or contested interventions, prototype and simulate what can be, compare honestly, and carry uncertainty into 7.1 rather than performing rigor. The handoff rule is that unsupported claims travel with results permanently."
+    ],
+    "epistemic_limitations": [
+      "No design removes judgment in interpretation (7.5.3), and stronger designs answer narrower questions: causal precision can coexist with ignorance of mechanism, reproduction, and desirability. Ethical constraints belong to the specification (6.10). For unique, irreversible, or contested interventions, prototype and simulate what can be, compare honestly, and carry uncertainty into 7.1 rather than performing rigor. The handoff rule is that unsupported claims travel with results permanently."
+    ],
+    "completion_criteria": [
+      "The review is complete when design, comparison justification, spillover handling, and unsupported claims are recorded. Reopen the inquiry when constraints, obligations, or the learning question change."
+    ],
+    "reopening_conditions": null
+  },
+  "scholarly_provenance": [
+    {
+      "source_id": "experimental",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Choose a learning design: Learning question and constraints; Prototype, simulation, pilot or experiment; Appropriate learning design. Component-level rationale: Tests conjectures through appropriate learning designs and fidelity, outcome and mechanism evidence; experimental controls cannot suit every setting. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    },
+    {
+      "source_id": "experiment",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Choose a learning design: Learning question and constraints; Prototype, simulation, pilot or experiment; Appropriate learning design. Component-level rationale: Tests conjectures through appropriate learning designs and fidelity, outcome and mechanism evidence; experimental controls cannot suit every setting. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    }
+  ],
+  "contract_review": {
+    "input_classification": "provisional information slots; missing evidence must remain explicit",
+    "criteria_form": "natural-language guidance; not machine predicates",
+    "execution_status": "not an executable operation"
+  }
+}

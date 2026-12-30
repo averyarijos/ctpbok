@@ -1,0 +1,127 @@
+{
+  "id": "3.8.2",
+  "name": "Explain persistence",
+  "domain_id": "3.0",
+  "component_id": "3.8",
+  "source": {
+    "edition": "2.0",
+    "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+    "path": "pages/3-0-analysis-of-actuality/3-8-historical-and-contextual-thinking.md",
+    "blob_sha": "e2f8ee54555d7b4c79d2e4a0bbfbc296671741bf",
+    "line_start": 97,
+    "line_end": 162,
+    "route": "3-8-historical-and-contextual-thinking.html#3-8-2-explain-persistence"
+  },
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "status": "draft normalized natural-language contract; formal semantics and author review pending",
+  "source_fields": {
+    "in_practice": "Investigate why a form continues after the conditions of its origin change. Training investments, compatible equipment and expectations can make switching costly even when the original reason for adoption has disappeared.",
+    "definition": "Persistence explanation accounts for a form's continuation after its originating conditions have changed by tracing tied investments, compatibilities, coordinated expectations, and benefits, and by pricing prospective switching costs and their bearers against current merit. It yields exit conditions for possibility and intervention design (5.3, 7.3), but it does not decide whether switching is worth its distributional costs.",
+    "purpose": "This operation addresses arrangements that outlive their rationale: procedures nobody defends, systems everyone complains about, standards whose originating problem has vanished — yet which survive every reform. Without a persistence account, reformers assume either that the form must secretly be optimal or that mere inertia explains it; both produce failed interventions. The actual mechanisms are concrete: skills invested in the form, equipment and contracts compatible only with it, routines coordinated around it, benefits accruing to specific actors.\n\nDone well, it converts \"why won't this change?\" into a priced mechanism: what holds the form in place, for whom, and what must be compensated, replaced, or coordinated for exit. It follows 3.8.1 and hands its switching-cost account to 7.3 and 5.3, where feasibility must include the cost of leaving the present, not only the destination's merits.",
+    "key_distinctions": "•\tOrigin and maintenance usually have different answers: why a form began is not why it continues, and this operation answers only the second question.\n\n•\tPath dependence means earlier choices constrain present options because investments, learning, and coordination accumulated around them.\n\n•\tPast spending is sunk and gone either way, whereas what matters is prospective switching cost, such as retraining, replacement, penalties, and parallel running, and who bears it.\n\n•\tThrough compatibility and coordination, other systems and expectations mesh with the form, so unilateral exit breaks the mesh.\n\n•\tActive benefit is a defended gain, whereas passive inertia is unowned drift. Their remedies differ, negotiation and compensation in one case and a decision nobody has made in the other.\n\n•\tPersistence is not merit, because survival evidences fit with constraints, including power, rather than optimality.",
+    "applicability_guidance": "Use it when a form survives its rationale, reforms repeatedly fail at the same point, or before budgeting a replacement. A quick version lists switching costs and bearers, while contested cases need a comparable case that changed. It adds little where the form still performs best, so test that honestly first, and it must not become an excuse catalogue making change sound impossible.",
+    "input_guidance": "You need the arrangement, its original justification, and what has changed, together with tied investments in training, equipment, contracts, data, and routines. You also need the dependencies coordinated around it, who benefits from continuation and who bears switching costs, and a comparable case that changed, with transition costs. Where figures are unavailable, give ranges, because an unpriced persistence claim is a hypothesis, not a finding.",
+    "procedure_guidance": "**1.**\t**State the persistence puzzle.** Name the form, its original rationale, and the changed conditions that make its survival surprising.\n\n**2.**\t**Rule out current merit.** Check whether the form in fact performs well now; if it does, persistence needs no deeper explanation.\n\n**3.**\t**Inventory tied investments.** Skills, equipment, contracts, and routines whose value depends on the form continuing.\n\n**4.**\t**Map compatibilities and dependencies.** What else would break, need conversion, or need renegotiation if the form changed.\n\n**5.**\t**Identify beneficiaries and cost-bearers.** Who gains from continuation, who would pay for switching, and whether those groups coincide.\n\n**6.**\t**Seek a comparable case that changed.** How did a similar organization exit, what did transition cost, and what made it possible there?\n\n**7.**\t**Specify exit conditions.** The compensation, sequencing, parallel running, or coordination that would make switching feasible, and the threshold at which staying becomes the costlier option. Steps 2–5 can proceed in parallel; step 7 depends on all of them and must not be drafted first, or the mechanism will be invented to fit a preferred remedy.",
+    "tools_and_techniques": "Section 10 recommends path dependence analysis, tracing investments, learning, benefits, and switching costs and seeking a comparable case that changed. Its distortion is determinism, because a richly traced path makes the present look unavoidable, countered by the comparison case and explicit exit conditions. A switching-cost ledger supports it by recording cost, bearer, duration, and whether each cost is one-off or recurring. Substitute freely if costs stay attached to bearers.",
+    "output_and_quality_guidance": "The output is a sustaining mechanism with priced switching costs, bearers, and exit conditions. It passes if merit was genuinely tested, sunk and prospective costs are distinguished, and a comparison case or its absence is reported. A complete negative result, in which there are no significant switching costs, means persistence is drift or defended benefit, needing a decision rather than a transition program.",
+    "worked_example": "A clinic still receives referrals by fax although all parties have electronic systems; the original reason — no shared electronic route — has disappeared. Analysis finds forms and triage routines built around faxed pages, staff trained and audited on that workflow, small referrers whose systems default to fax, a bundled contract, and no owner of the whole pathway, so each party's switching cost exceeds its individual gain while the collective gain is clear.\n\nThe mechanism is coordination plus distributed small costs. Exit requires a shared electronic form, parallel running, and one pathway owner. Contrast: a paper sign-in sheet retained because it is faster during outages and audits accept it — persistence as current merit.",
+    "failure_modes_and_corrections": "The optimality inference holds that because a form survives, it is best, while inertia as explanation names the puzzle instead of solving it. Sunk-cost reasoning counts past spending as a reason to continue, and determinism treats path dependence as fate and suppresses exit conditions. Bearer blindness totals switching costs without asking who pays them, then wonders why those actors resist. The CTP misuse is an elegant persistence narrative that functions as a sophisticated reason to do nothing.",
+    "limits_and_handoffs": "Explaining persistence does not decide whether switching is worth it, because that needs the alternative's merits and distributional consequences (6.0, 7.3). Cost estimates are often inflated by beneficiaries, so ranges and comparison cases matter. Where power, not cost, defends the form, hand off to 4.4 and 3.9. The output never supports \"exit is impossible\" or \"survival proves worth.\"",
+    "review_and_closure": "What originally justified this form, and what has changed? What investments, compatibilities, and benefits now sustain it, and who bears the cost of switching? How did a comparable case exit?",
+    "completion_check": "The review is complete when merit has been tested, the mechanism is priced with bearers named, and exit conditions are stated. Reopen the inquiry when a contract expires, a key dependency changes, or a comparison case shows cheaper transition than estimated."
+  },
+  "procedure_steps": [
+    {
+      "number": 1,
+      "text": "**State the persistence puzzle.** Name the form, its original rationale, and the changed conditions that make its survival surprising."
+    },
+    {
+      "number": 2,
+      "text": "**Rule out current merit.** Check whether the form in fact performs well now; if it does, persistence needs no deeper explanation."
+    },
+    {
+      "number": 3,
+      "text": "**Inventory tied investments.** Skills, equipment, contracts, and routines whose value depends on the form continuing."
+    },
+    {
+      "number": 4,
+      "text": "**Map compatibilities and dependencies.** What else would break, need conversion, or need renegotiation if the form changed."
+    },
+    {
+      "number": 5,
+      "text": "**Identify beneficiaries and cost-bearers.** Who gains from continuation, who would pay for switching, and whether those groups coincide."
+    },
+    {
+      "number": 6,
+      "text": "**Seek a comparable case that changed.** How did a similar organization exit, what did transition cost, and what made it possible there?"
+    },
+    {
+      "number": 7,
+      "text": "**Specify exit conditions.** The compensation, sequencing, parallel running, or coordination that would make switching feasible, and the threshold at which staying becomes the costlier option. Steps 2–5 can proceed in parallel; step 7 depends on all of them and must not be drafted first, or the mechanism will be invented to fit a preferred remedy."
+    }
+  ],
+  "semantic_metadata": {
+    "question_types": [
+      "historical",
+      "comparative or discriminating inquiry"
+    ],
+    "applicable_objects": [
+      "Conditions of origin",
+      "Current reproduction and switching cost"
+    ],
+    "required_inputs": [
+      "extant arrangement",
+      "conditions of origin",
+      "current maintenance mechanisms and alternatives"
+    ],
+    "optional_inputs": null,
+    "preconditions": [
+      "Use it when a form survives its rationale, reforms repeatedly fail at the same point, or before budgeting a replacement. A quick version lists switching costs and bearers, while contested cases need a comparable case that changed. It adds little where the form still performs best, so test that honestly first, and it must not become an excuse catalogue making change sound impossible."
+    ],
+    "expected_outputs": [
+      "Mechanism of persistence"
+    ],
+    "output_quality_criteria": [
+      "The output is a sustaining mechanism with priced switching costs, bearers, and exit conditions. It passes if merit was genuinely tested, sunk and prospective costs are distinguished, and a comparison case or its absence is reported. A complete negative result, in which there are no significant switching costs, means persistence is drift or defended benefit, needing a decision rather than a transition program."
+    ],
+    "applicability_conditions": [
+      "Use it when a form survives its rationale, reforms repeatedly fail at the same point, or before budgeting a replacement. A quick version lists switching costs and bearers, while contested cases need a comparable case that changed. It adds little where the form still performs best, so test that honestly first, and it must not become an excuse catalogue making change sound impossible."
+    ],
+    "exclusion_conditions": [
+      "Explaining persistence does not decide whether switching is worth it, because that needs the alternative's merits and distributional consequences (6.0, 7.3). Cost estimates are often inflated by beneficiaries, so ranges and comparison cases matter. Where power, not cost, defends the form, hand off to 4.4 and 3.9. The output never supports \"exit is impossible\" or \"survival proves worth.\""
+    ],
+    "dependencies": null,
+    "complementary_operations": [],
+    "alternative_operations": null,
+    "handoff_conditions": [
+      "Explaining persistence does not decide whether switching is worth it, because that needs the alternative's merits and distributional consequences (6.0, 7.3). Cost estimates are often inflated by beneficiaries, so ranges and comparison cases matter. Where power, not cost, defends the form, hand off to 4.4 and 3.9. The output never supports \"exit is impossible\" or \"survival proves worth.\""
+    ],
+    "epistemic_limitations": [
+      "Explaining persistence does not decide whether switching is worth it, because that needs the alternative's merits and distributional consequences (6.0, 7.3). Cost estimates are often inflated by beneficiaries, so ranges and comparison cases matter. Where power, not cost, defends the form, hand off to 4.4 and 3.9. The output never supports \"exit is impossible\" or \"survival proves worth.\""
+    ],
+    "completion_criteria": [
+      "The review is complete when merit has been tested, the mechanism is priced with bearers named, and exit conditions are stated. Reopen the inquiry when a contract expires, a key dependency changes, or a comparison case shows cheaper transition than estimated."
+    ],
+    "reopening_conditions": null
+  },
+  "scholarly_provenance": [
+    {
+      "source_id": "path",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Explain persistence: Conditions of origin; Current reproduction and switching cost; Mechanism of persistence. Component-level rationale: Historical sequence and persistence can depend on path-dependent mechanisms; no necessary destiny follows from a branch point. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    },
+    {
+      "source_id": "identity",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Explain persistence: Conditions of origin; Current reproduction and switching cost; Mechanism of persistence. Component-level rationale: Historical sequence and persistence can depend on path-dependent mechanisms; no necessary destiny follows from a branch point. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    }
+  ],
+  "contract_review": {
+    "input_classification": "provisional information slots; missing evidence must remain explicit",
+    "criteria_form": "natural-language guidance; not machine predicates",
+    "execution_status": "not an executable operation"
+  }
+}

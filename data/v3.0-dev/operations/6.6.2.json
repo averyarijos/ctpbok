@@ -1,0 +1,131 @@
+{
+  "id": "6.6.2",
+  "name": "Test whether the conflict persists",
+  "domain_id": "6.0",
+  "component_id": "6.6",
+  "source": {
+    "edition": "2.0",
+    "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+    "path": "pages/6-0-evaluation-and-intellectual-judgment/6-6-trade-off-and-opportunity-reasoning.md",
+    "blob_sha": "1599510815b8130aa39a7168306b6d53d33d6c67",
+    "line_start": 95,
+    "line_end": 164,
+    "route": "6-6-trade-off-and-opportunity-reasoning.html#6-6-2-test-whether-the-conflict-persists"
+  },
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "status": "draft normalized natural-language contract; formal semantics and author review pending",
+  "source_fields": {
+    "in_practice": "Try changing timing, scope, or decision rights before accepting a sacrifice, because many presented trade-offs are artifacts of unchosen defaults. If a conflict remains after those variations, state what would be surrendered, by whom, and under which priority the sacrifice could be justified.",
+    "definition": "Testing whether the conflict persists is the redesign-sensitivity operation that varies the parameters fixing an apparent trade-off — timing, sequencing, scope, scale, and decision rights — to determine whether the sacrifice is intrinsic or contingent on present arrangements.\n\nIts characteristic output is either a redesign that dissolves or shrinks the conflict, with a boundary check for displaced costs, or a residual trade-off stated with its bearer, magnitude, and justifying priority; unlike naming the displaced alternative (6.6.1), it asks whether the conflict must exist at all.",
+    "purpose": "Presented trade-offs are often artifacts of an unchosen schedule, habitually bundled scope, default decision rights, or inherited architecture. Accepting one imposes a real sacrifice — usually on whoever can least contest the framing — to solve an unreal problem. This operation varies timing, scope, sequencing, scale, decision rights, and technology, seeking a design improving one objective without worsening another, or shrinking the sacrifice to its unavoidable core. It equally blocks the opposite evasion: insisting a win-win must exist to avoid stating a priority.\n\nIt follows 6.6.1, draws redesign moves from 5.4, and hands any residual sacrifice to 6.3 and 6.7 — justifying surrender is not technical.",
+    "key_distinctions": "•\tAn intrinsic trade-off persists across feasible designs, whereas a contingent one exists only under the present architecture, timing, or rules.\n\n•\tSensitivity is how the conflict changes as parameters vary; a conflict that vanishes with a small schedule shift was never intrinsic.\n\n•\tSequencing helps when competition is only simultaneous, scope reduction when a smaller version preserves most of the value, and decision-rights changes when the conflict is about who decides.\n\n•\tA residual trade-off is what remains after serious redesign attempts, and it is the sacrifice that actually requires justification.\n\n•\tSynergy claims assert that both objectives improve, so they require a mechanism and a check that costs were not displaced outside the boundary (6.7).",
+    "applicability_guidance": "Use it when sacrifice is demanded because \"there is no alternative,\" when framing comes from an interested party, or when timing and scope were defaults. Signals: binary presentations, unsourced deadlines, all-or-nothing bundles. Stop when further redesign costs more, in delay and displaced capacity, than the sacrifice it might avert.",
+    "input_guidance": "You need (1) the 6.6.1 conflict: objectives, capacity, rival, bearers; (2) fixing parameters — schedule, scope, scale, decision rights, rules — marked chosen, inherited, or fixed; (3) redesign options (5.4), feasibility-checked (6.5); and (4) the priority justifying any residual, stated by its proposer. Unknown feasibility: probe with the cheapest variation; mark conclusions provisional.",
+    "procedure_guidance": "**1.**\tRestate the conflict precisely: objectives, capacity, period, bearer.\n\n**2.**\tList fixing parameters and who set them; inherited defaults are prime targets.\n\n**3.**\t**Vary timing and sequencing.** Many conflicts are simultaneity in scarcity's costume.\n\n**4.**\t**Vary scope and scale.** How much value survives a smaller or pilot version? Often most.\n\n**5.**\tVary decision rights and rules — who decides, eligibility, allocation.\n\n**6.**\t**Check displaced costs.** Was the sacrifice eliminated, or exported outside the boundary or into the future (6.7, 6.5)?\n\n**7.**\tState the residue: surrendered what, by whom, how much, under which priority, invoked by whose authority.\n\n**8.**\t**Decide or escalate.** Never re-describe a residual sacrifice as synergy. Steps 3–5 can run in any order; step 6 must follow any claimed dissolution.",
+    "tools_and_techniques": "Section 10 recommends trade-off sensitivity analysis; a parameter table (parameter, setting, alternatives tried, effect) keeps the search auditable. Its distortion is sprawl as delay, or varying only comfortable dimensions while decision rights stay untouched. Substitutes must preserve the contingent/residual distinction.",
+    "output_and_quality_guidance": "The output is a redesign dissolving or shrinking the conflict (boundary check passed), or a residual statement naming surrender, bearer, magnitude, and priority. Tests: timing, scope, and decision rights genuinely varied or ruled fixed with reasons; residue names its bearer. Persistence under all feasible variations is a complete, valuable negative result.",
+    "worked_example": "A library system poses evening hours at the central branch versus weekend hours at neighborhood branches, one staffing pool. Testing: evening demand peaks two weeknights, not five; a reduced schedule captures most use; the allocation rule, not total hours, forces the binary, since branches cannot trade hours.\n\nRedesign keeps weekends, adds two evenings, permits reallocation within a floor; the small residue — one dropped program, borne by its attendees — is justified under a stated access priority. The binary was contingent. A clinic choosing appointment length versus patients per day, clinician hours fixed, finds its conflict survives every variation: a genuine residual.",
+    "failure_modes_and_corrections": "The false binary presents two options where the design space is wider, and synergy hand-waving asserts a win-win without a mechanism or a boundary check. Parameter timidity varies everything except the decision rights that actually fix the conflict, while endless redesign uses the search to avoid stating a priority.\n\nBearer erasure states the residual sacrifice without naming who makes it. CTP is misused when sensitivity variations are performed as ritual while the original sacrifice proceeds unchanged, or when component numbers are cited to dignify a framing nobody tested.",
+    "limits_and_handoffs": "This operation cannot prove intrinsicness for all designs, only persistence across the variations tried, and that record is part of the result. It cannot justify the residue (6.3, 6.4) or judge its fairness (6.7), and redesigns need checking under 6.5 before they count as dissolutions. Allow no \"no alternative\" without the variation record, and no \"win-win\" without the boundary check.",
+    "review_and_closure": "Is this conflict intrinsic, or contingent on schedule, scope, or rules nobody chose? What parameter, if changed, would dissolve it — and who controls that parameter? Where did the sacrifice go in the win-win design? If it remains: surrendered what, by whom, under which priority, decided by whom?",
+    "completion_check": "The review is complete when the conflict is dissolved, shrunk with residue stated, or confirmed residual with its justification made explicit. Reopen the inquiry when a fixing parameter changes — new capacity, new rules, new technology — or when bearers contest the priority invoked."
+  },
+  "procedure_steps": [
+    {
+      "number": 1,
+      "text": "Restate the conflict precisely: objectives, capacity, period, bearer."
+    },
+    {
+      "number": 2,
+      "text": "List fixing parameters and who set them; inherited defaults are prime targets."
+    },
+    {
+      "number": 3,
+      "text": "**Vary timing and sequencing.** Many conflicts are simultaneity in scarcity's costume."
+    },
+    {
+      "number": 4,
+      "text": "**Vary scope and scale.** How much value survives a smaller or pilot version? Often most."
+    },
+    {
+      "number": 5,
+      "text": "Vary decision rights and rules — who decides, eligibility, allocation."
+    },
+    {
+      "number": 6,
+      "text": "**Check displaced costs.** Was the sacrifice eliminated, or exported outside the boundary or into the future (6.7, 6.5)?"
+    },
+    {
+      "number": 7,
+      "text": "State the residue: surrendered what, by whom, how much, under which priority, invoked by whose authority."
+    },
+    {
+      "number": 8,
+      "text": "**Decide or escalate.** Never re-describe a residual sacrifice as synergy. Steps 3–5 can run in any order; step 6 must follow any claimed dissolution."
+    }
+  ],
+  "semantic_metadata": {
+    "question_types": [
+      "trade-off",
+      "comparative or discriminating inquiry"
+    ],
+    "applicable_objects": [
+      "Trade-off under default arrangement",
+      "Reconfigured timing, scope or authority"
+    ],
+    "required_inputs": [
+      "present trade-off",
+      "assumed fixed settings",
+      "credible reconfigurations and outcome criteria"
+    ],
+    "optional_inputs": null,
+    "preconditions": [
+      "Use it when sacrifice is demanded because \"there is no alternative,\" when framing comes from an interested party, or when timing and scope were defaults. Signals: binary presentations, unsourced deadlines, all-or-nothing bundles. Stop when further redesign costs more, in delay and displaced capacity, than the sacrifice it might avert."
+    ],
+    "expected_outputs": [
+      "Residual unavoidable conflict"
+    ],
+    "output_quality_criteria": [
+      "The output is a redesign dissolving or shrinking the conflict (boundary check passed), or a residual statement naming surrender, bearer, magnitude, and priority. Tests: timing, scope, and decision rights genuinely varied or ruled fixed with reasons; residue names its bearer. Persistence under all feasible variations is a complete, valuable negative result."
+    ],
+    "applicability_conditions": [
+      "Use it when sacrifice is demanded because \"there is no alternative,\" when framing comes from an interested party, or when timing and scope were defaults. Signals: binary presentations, unsourced deadlines, all-or-nothing bundles. Stop when further redesign costs more, in delay and displaced capacity, than the sacrifice it might avert."
+    ],
+    "exclusion_conditions": [
+      "This operation cannot prove intrinsicness for all designs, only persistence across the variations tried, and that record is part of the result. It cannot justify the residue (6.3, 6.4) or judge its fairness (6.7), and redesigns need checking under 6.5 before they count as dissolutions. Allow no \"no alternative\" without the variation record, and no \"win-win\" without the boundary check."
+    ],
+    "dependencies": null,
+    "complementary_operations": [],
+    "alternative_operations": null,
+    "handoff_conditions": [
+      "This operation cannot prove intrinsicness for all designs, only persistence across the variations tried, and that record is part of the result. It cannot justify the residue (6.3, 6.4) or judge its fairness (6.7), and redesigns need checking under 6.5 before they count as dissolutions. Allow no \"no alternative\" without the variation record, and no \"win-win\" without the boundary check."
+    ],
+    "epistemic_limitations": [
+      "This operation cannot prove intrinsicness for all designs, only persistence across the variations tried, and that record is part of the result. It cannot justify the residue (6.3, 6.4) or judge its fairness (6.7), and redesigns need checking under 6.5 before they count as dissolutions. Allow no \"no alternative\" without the variation record, and no \"win-win\" without the boundary check."
+    ],
+    "completion_criteria": [
+      "The review is complete when the conflict is dissolved, shrunk with residue stated, or confirmed residual with its justification made explicit. Reopen the inquiry when a fixing parameter changes — new capacity, new rules, new technology — or when bearers contest the priority invoked."
+    ],
+    "reopening_conditions": null
+  },
+  "scholarly_provenance": [
+    {
+      "source_id": "policy",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Test whether the conflict persists: Trade-off under default arrangement; Reconfigured timing, scope or authority; Residual unavoidable conflict. Component-level rationale: Displaced alternatives and configuration-sensitive trade-offs require explicit scarcity and constraints; common monetary valuation is not always defensible. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    },
+    {
+      "source_id": "sensitivity",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Test whether the conflict persists: Trade-off under default arrangement; Reconfigured timing, scope or authority; Residual unavoidable conflict. Component-level rationale: Displaced alternatives and configuration-sensitive trade-offs require explicit scarcity and constraints; common monetary valuation is not always defensible. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    }
+  ],
+  "contract_review": {
+    "input_classification": "provisional information slots; missing evidence must remain explicit",
+    "criteria_form": "natural-language guidance; not machine predicates",
+    "execution_status": "not an executable operation"
+  }
+}

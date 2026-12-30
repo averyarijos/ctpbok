@@ -1,0 +1,127 @@
+{
+  "id": "7.4.2",
+  "name": "Test reproduction after support ends",
+  "domain_id": "7.0",
+  "component_id": "7.4",
+  "source": {
+    "edition": "2.0",
+    "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+    "path": "pages/7-0-practical-and-transformative-thinking/7-4-experimental-adaptive-and-reproductive-thinking.md",
+    "blob_sha": "9fe56d4ada051fd43ae66530d701949d35161ce7",
+    "line_start": 99,
+    "line_end": 170,
+    "route": "7-4-experimental-adaptive-and-reproductive-thinking.html#7-4-2-test-reproduction-after-support-ends"
+  },
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "status": "draft normalized natural-language contract; formal semantics and author review pending",
+  "source_fields": {
+    "in_practice": "Revisit the arrangement when the founding team leaves, exceptional resources expire, or routine pressures return. Decide which supports belong permanently in the design and which can safely be withdrawn.",
+    "definition": "Testing reproduction after support ends assesses whether an arrangement can regenerate its skills, resources, legitimacy, and coordination under ordinary conditions once founding teams, exceptional resources, and unusual scrutiny are withdrawn or normalized. It classifies each support as withdrawable, replaceable, or a permanent requirement to be priced into the design, rather than treating supported performance as proof of persistence.",
+    "purpose": "Trials run under flattering conditions: founding teams with unusual commitment, exceptional resources, close supervision, tolerant stakeholders, and novelty. Performance then demonstrates something real but limited. The deciding question is reproduction: can the arrangement regenerate skills, resources, legitimacy, and coordination under ordinary conditions, after founders leave, grants expire, and routine pressures — turnover, fatigue, competing priorities, ordinary conflict — return? This operation schedules that question deliberately rather than letting expansion assume the answer.\n\nIt also forces honest accounting, because some exceptional inputs are permanent requirements in disguise; price them into the design so the true cost is known before replication. The observation window should cover at least one full renewal cycle of the scarcest support, since survival through one succession can still conceal slower depletion.\n\nIt completes 7.4.1: that operation asks whether the intervention happened, while this one asks whether it can keep happening. It draws on capability analysis (7.2) and dependency analysis (3.5) for the supports silently relied on.",
+    "key_distinctions": "•\tPerformance is working during a supported period. It is evidence about possibility under those conditions.\n\n•\tReproduction is regenerating the enabling conditions over time: training successors, renewing resources, maintaining legitimacy, and absorbing turnover.\n\n•\tExceptional support consists of inputs beyond ordinary operation, such as founding energy, temporary funds, borrowed staff, unusual scrutiny, or willing early participants.\n\n•\tA permanent requirement is a support that must be budgeted and staffed indefinitely. Identifying one is a costing success, not a failure.\n\n•\tOrdinary conditions are the staffing, workload, and attention actually received at scale over time. They are the standard for testing reproduction.",
+    "applicability_guidance": "Use it before expanding a successful trial, when temporary funding or founding leadership nears its end, and whenever pilot success grounds replication. The signals are a single site with named exceptional people, budgets omitting support-team cost, and staffing assumptions exceeding what ordinary sites receive.\n\nProportionality applies: a small arrangement needs a support inventory and withdrawal sequence, while consequential replication needs observed performance as supports normalize. Do not demand survival after withdrawing legitimately permanent supports, because the operation prices permanence rather than prohibiting it. Where withdrawal would harm participants, model ordinary provision instead.",
+    "input_guidance": "(1) Trial outcomes with the conditions under which they were achieved, from 7.4.1. (2) An inventory of exceptional inputs — people, funds, attention, permissions, and participant selection — including unbudgeted founder-supplied supports. (3) An ordinary-conditions specification: the staffing, budget, supervision, and participant mix if the arrangement is replicated or continued. (4) Turnover and succession facts: who leaves, what knowledge departs, and how successors are produced (7.2.2). If exceptional inputs were never recorded, state that reproduction is untested and treat expansion claims accordingly.",
+    "procedure_guidance": "**1.**\tInventory exceptional supports, including invisible ones: founder hours, borrowed expertise, temporary funds, willing-participant selection, behavior-changing scrutiny.\n\n**2.**\tSpecify ordinary conditions concretely: budget, staffing, attention actually available for continuation or replication.\n\n**3.**\tClassify each support: safely withdrawable, withdrawable after replacement is built, or permanent requirement to price in.\n\n**4.**\tWhere safe, withdraw supports in sequence, observing performance as each normalizes, rather than removing all at once.\n\n**5.**\tTest succession: can it train its next cohort, renew resources, maintain legitimacy without founders? Observe an actual handover where possible.\n\n**6.**\tRecompute true cost including permanent requirements; compare honestly against alternatives at that cost.\n\n**7.**\tDecide: continue with priced supports, redesign to reduce dependence, replicate only where ordinary conditions match those tested, or end it with lessons recorded.",
+    "tools_and_techniques": "Sustainability assessment (§10) structures the support inventory and the ordinary-conditions model. Its distortion is spreadsheet sustainability: modeling ordinary provision on assumptions as flattering as the trial's.\n\nAnchor ordinary conditions instead in what comparable arrangements actually receive. A support-withdrawal sequence converts the question into observation where that is safe. A founder-departure rehearsal, operating with founders genuinely absent, tests succession before it is forced. Substitute methods that observe or honestly model performance without exceptional inputs.",
+    "output_and_quality_guidance": "The output is the ongoing resource requirement and persistence conditions: which supports are permanent and priced, which are withdrawable and in what order, and where replication is warranted. The tests are that cost includes previously invisible supports, and that persistence claims cite observed near-ordinary performance or are labeled untested. A complete negative result — the arrangement cannot reproduce at a cost worth paying — is a successful test preventing expensive replication failure, and the lessons about which supports mattered remain valuable.",
+    "worked_example": "Participatory budgeting succeeds in one neighborhood: residents allocate a small capital fund, meetings are well attended, projects complete on time. The inventory finds a skilled facilitator on a temporary grant, council staff doing outreach, donated meeting space, participants self-selected from civic groups. Citywide ordinary conditions offer none at that level.\n\nClassification: facilitation is a permanent requirement, budgeted per neighborhood; outreach can enter community-worker roles after training (7.2.2); donated space becomes paid venues in the cost model; participant selection must be tested with ordinary recruitment, since attendees were unusually engaged. Honest replication cost is roughly double the pilot's apparent cost; the decision proceeds, or not, at that figure. Contrast expanding on pilot costs, then misreading each neighborhood's underperformance as residents' apathy rather than unpriced supports.",
+    "failure_modes_and_corrections": "In pilot-cost replication, expansion is budgeted at trial cost and exceptional supports are omitted. In founder invisibility, uncounted founder labor and relationships — often the largest support — go unrecorded. In selection amnesia, it is forgotten that participants were unusually willing, skilled, and available. In withdrawal shock, all supports are removed at once, harming participants and learning little. In permanence shame, permanence is treated as failure and hidden, instead of being priced honestly.",
+    "limits_and_handoffs": "Reproduction testing takes time, and some arrangements must continue or end before full evidence arrives; 7.1 governs commitment under the remaining uncertainty. Nor can it decide desirability, because a practice can sustain itself yet be unjust or obsolete, which Domain 6 evaluates.\n\nOrdinary conditions are themselves a policy choice that could be raised; costing makes that choice visible rather than assumed. The handoff rule is that persistence and replication claims must state the support conditions observed, so exceptional-support results never travel as if achieved without it.",
+    "review_and_closure": "What happens when founders leave and exceptional resources expire? Which supports are permanent, and priced? Has performance been observed under ordinary conditions?",
+    "completion_check": "The review is complete when supports are classified, true cost stated, replication conditions specified. Reopen the inquiry when supports change, succession occurs, or replication sites diverge."
+  },
+  "procedure_steps": [
+    {
+      "number": 1,
+      "text": "Inventory exceptional supports, including invisible ones: founder hours, borrowed expertise, temporary funds, willing-participant selection, behavior-changing scrutiny."
+    },
+    {
+      "number": 2,
+      "text": "Specify ordinary conditions concretely: budget, staffing, attention actually available for continuation or replication."
+    },
+    {
+      "number": 3,
+      "text": "Classify each support: safely withdrawable, withdrawable after replacement is built, or permanent requirement to price in."
+    },
+    {
+      "number": 4,
+      "text": "Where safe, withdraw supports in sequence, observing performance as each normalizes, rather than removing all at once."
+    },
+    {
+      "number": 5,
+      "text": "Test succession: can it train its next cohort, renew resources, maintain legitimacy without founders? Observe an actual handover where possible."
+    },
+    {
+      "number": 6,
+      "text": "Recompute true cost including permanent requirements; compare honestly against alternatives at that cost."
+    },
+    {
+      "number": 7,
+      "text": "Decide: continue with priced supports, redesign to reduce dependence, replicate only where ordinary conditions match those tested, or end it with lessons recorded."
+    }
+  ],
+  "semantic_metadata": {
+    "question_types": [
+      "adaptive-reproduction",
+      "comparative or discriminating inquiry"
+    ],
+    "applicable_objects": [
+      "Exceptional founding support",
+      "Routine support after withdrawal"
+    ],
+    "required_inputs": [
+      "operating arrangement",
+      "exceptional supports",
+      "routine reproduction conditions"
+    ],
+    "optional_inputs": null,
+    "preconditions": [
+      "Use it before expanding a successful trial, when temporary funding or founding leadership nears its end, and whenever pilot success grounds replication. The signals are a single site with named exceptional people, budgets omitting support-team cost, and staffing assumptions exceeding what ordinary sites receive.\n\nProportionality applies: a small arrangement needs a support inventory and withdrawal sequence, while consequential replication needs observed performance as supports normalize. Do not demand survival after withdrawing legitimately permanent supports, because the operation prices permanence rather than prohibiting it. Where withdrawal would harm participants, model ordinary provision instead."
+    ],
+    "expected_outputs": [
+      "Reproductive sustainability"
+    ],
+    "output_quality_criteria": [
+      "The output is the ongoing resource requirement and persistence conditions: which supports are permanent and priced, which are withdrawable and in what order, and where replication is warranted. The tests are that cost includes previously invisible supports, and that persistence claims cite observed near-ordinary performance or are labeled untested. A complete negative result — the arrangement cannot reproduce at a cost worth paying — is a successful test preventing expensive replication failure, and the lessons about which supports mattered remain valuable."
+    ],
+    "applicability_conditions": [
+      "Use it before expanding a successful trial, when temporary funding or founding leadership nears its end, and whenever pilot success grounds replication. The signals are a single site with named exceptional people, budgets omitting support-team cost, and staffing assumptions exceeding what ordinary sites receive.\n\nProportionality applies: a small arrangement needs a support inventory and withdrawal sequence, while consequential replication needs observed performance as supports normalize. Do not demand survival after withdrawing legitimately permanent supports, because the operation prices permanence rather than prohibiting it. Where withdrawal would harm participants, model ordinary provision instead."
+    ],
+    "exclusion_conditions": [
+      "Reproduction testing takes time, and some arrangements must continue or end before full evidence arrives; 7.1 governs commitment under the remaining uncertainty. Nor can it decide desirability, because a practice can sustain itself yet be unjust or obsolete, which Domain 6 evaluates.\n\nOrdinary conditions are themselves a policy choice that could be raised; costing makes that choice visible rather than assumed. The handoff rule is that persistence and replication claims must state the support conditions observed, so exceptional-support results never travel as if achieved without it."
+    ],
+    "dependencies": null,
+    "complementary_operations": [],
+    "alternative_operations": null,
+    "handoff_conditions": [
+      "Reproduction testing takes time, and some arrangements must continue or end before full evidence arrives; 7.1 governs commitment under the remaining uncertainty. Nor can it decide desirability, because a practice can sustain itself yet be unjust or obsolete, which Domain 6 evaluates.\n\nOrdinary conditions are themselves a policy choice that could be raised; costing makes that choice visible rather than assumed. The handoff rule is that persistence and replication claims must state the support conditions observed, so exceptional-support results never travel as if achieved without it."
+    ],
+    "epistemic_limitations": [
+      "Reproduction testing takes time, and some arrangements must continue or end before full evidence arrives; 7.1 governs commitment under the remaining uncertainty. Nor can it decide desirability, because a practice can sustain itself yet be unjust or obsolete, which Domain 6 evaluates.\n\nOrdinary conditions are themselves a policy choice that could be raised; costing makes that choice visible rather than assumed. The handoff rule is that persistence and replication claims must state the support conditions observed, so exceptional-support results never travel as if achieved without it."
+    ],
+    "completion_criteria": [
+      "The review is complete when supports are classified, true cost stated, replication conditions specified. Reopen the inquiry when supports change, succession occurs, or replication sites diverge."
+    ],
+    "reopening_conditions": null
+  },
+  "scholarly_provenance": [
+    {
+      "source_id": "systems",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Test reproduction after support ends: Exceptional founding support; Routine support after withdrawal; Reproductive sustainability. Component-level rationale: Differentiates delivered change from theoretical mechanism and normal reproduction from exceptional support; a successful pilot may not generalize. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    },
+    {
+      "source_id": "experiment",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Test reproduction after support ends: Exceptional founding support; Routine support after withdrawal; Reproductive sustainability. Component-level rationale: Differentiates delivered change from theoretical mechanism and normal reproduction from exceptional support; a successful pilot may not generalize. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    }
+  ],
+  "contract_review": {
+    "input_classification": "provisional information slots; missing evidence must remain explicit",
+    "criteria_form": "natural-language guidance; not machine predicates",
+    "execution_status": "not an executable operation"
+  }
+}

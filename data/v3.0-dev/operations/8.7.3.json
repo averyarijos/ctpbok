@@ -1,0 +1,131 @@
+{
+  "id": "8.7.3",
+  "name": "Manage conflict",
+  "domain_id": "8.0",
+  "component_id": "8.7",
+  "source": {
+    "edition": "2.0",
+    "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+    "path": "pages/8-0-meta-methodological-integration/8-7-methodological-interoperability.md",
+    "blob_sha": "0d74523f4898d287c9ab7620155df99ee04fa948",
+    "line_start": 171,
+    "line_end": 240,
+    "route": "8-7-methodological-interoperability.html#8-7-3-manage-conflict"
+  },
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "status": "draft normalized natural-language contract; formal semantics and author review pending",
+  "source_fields": {
+    "in_practice": "Competition arises when answers to the same question are incompatible. Incommensurability marks the absence of a defensible common basis for a particular comparison. Synthesis states what the combined account explains, which findings remain separate and what new inference requires its own warrant.",
+    "definition": "Managing conflict classifies incompatible-looking findings before responding to them — as competition between answers to the same question, apparent conflict between different questions, or incommensurability where no defensible common basis exists for a particular comparison — and assigns each type its warranted response. Its output is a joint account with visible joints: what is explained together, what remains separate, and what new inference still needs its own warrant.",
+    "purpose": "Combined inquiry eventually produces findings that do not fit together. Averaging, method-voting, and declaring everything perspective all evade classification. This operation instead classifies the conflict before responding to it, because incompatible answers to one question, answers to different questions mistaken for rivals, and comparisons lacking any common basis each demand a different move — adjudication, separation, or an honest refusal to compare on that criterion.\n\nIt completes 8.7, works with 8.3 and 6.8, and delivers to 8.4 a joint account whose separations are as explicit as its syntheses. Counting methods settles nothing: three studies sharing a flaw do not outvote one lacking it.",
+    "key_distinctions": "**•**\tCompetition: incompatible answers to the same question, same object and inference. It calls for adjudication by discriminating evidence, not compromise.\n\n**•**\tApparent conflict: different questions, units, periods, or criteria mistaken for rivals. It dissolves under specification — or sharpens into real competition once terms align.\n\n**•**\tIncommensurability: no defensible common basis for a particular comparison. It is criterion-specific; incomparable on one basis leaves comparison on another open.\n\n**•**\tSynthesis: what the combined account explains, what remains separate, what new inference needs its own warrant — not an average of rivals.",
+    "applicability_guidance": "Use it when findings conflict after combination and translation, or a decision forces comparison across unlike measures. Quick use: ask whether rivals answer the same question. Do not invoke incommensurability to avoid adjudicating a factual dispute that evidence could settle, and do not force synthesis where separation is the honest result. If conflict traces to a translation loss, return to 8.7.2 first.",
+    "input_guidance": "Bring each finding with its conditions: object, unit, period, intended inference, and adequacy standard. State the decision or judgment the comparison must serve, since commensurability is relative to a purpose. Identify candidate common criteria, and, for genuine competition, the discriminating evidence. If the conditions cannot be stated, specify them first (8.7.1).",
+    "procedure_guidance": "**1.**\t**Align the claims.** Restate each finding with the same object, unit, period, and inference where honestly possible; note where alignment changes meaning.\n\n**2.**\t**Classify the conflict.** Same question and incompatible (competition), different questions (apparent conflict), or no defensible common basis for this comparison (incommensurability).\n\n**3.**\t**Test common criteria: what each preserves and discards.** One deleting the disputed distinction begs the question.\n\n**4.**\tAdjudicate genuine competition via discriminating observations and each route's vulnerabilities (6.8); never average rivals.\n\n**5.**\t**Separate what remains separate.** Findings answering different questions, or incommensurable on the criterion at issue, are reported side by side with their distinct implications.\n\n**6.**\tCompare on another criterion where possible — rights, reversibility, distribution — stating which carries the decision.\n\n**7.**\t**Write the synthesis with joints visible.** What the combined account explains, which findings stay separate, what new inference is claimed and on what warrant.\n\n**8.**\t**Record what would change the classification.** New evidence, a defensible criterion, or a reframed question that would reopen adjudication or comparison.",
+    "tools_and_techniques": "Structured synthesis (§10) is the core tool: an account organized by relation — explained jointly, kept separate, newly inferred — rather than by method; its distortion is narrative smoothness, prose gliding over joints the structure meant to expose. A conflict-classification table supports diagnosis but freezes provisional classifications.\n\nCriterion stress-testing — applying a proposed common basis to a case where the sides' meanings diverge — exposes manufactured commensurability. Substitution rule: another tool is acceptable when it preserves the inference — that each conflict received the response its type warrants — and fits better; a deliberative session with classification made explicit may preserve it where tables would harden positions.",
+    "output_and_quality_guidance": "The output is a joint account with explicit limits to comparison: a classification of each conflict, adjudications with their grounds, separations preserved, criteria used and rejected with reasons, and any new inference with its warrant.\n\nThree tests apply: could each side recognize its finding in the account, is any average hiding incompatibility, and does a claim of incommensurability specify the criterion or merely float as general incomparability? A complete negative result, whether suspended judgment between competitors or a declared inability to compare on the demanded criterion with the decision's real basis named, is a successful outcome, not an evasion.",
+    "worked_example": "A city must choose between two homelessness programs. One evaluation, counting exits to housing within a year, favors the program with stricter entry requirements; outreach workers' accounts favor the low-threshold program, describing trust built with people the other excludes. Alignment shows apparent conflict partly: the count's population is those admitted, the accounts concern those never admitted — different units, so both can stand.\n\nGenuine competition remains on one claim: whether low-threshold participants later enter housing at comparable rates; that is adjudicable with follow-up records, and judgment suspends until they are checked. On the criterion of dignity in treatment, no common basis with exit counts is defensible without deleting what workers and residents mean; the synthesis keeps that finding separate, compares programs instead on reach, reversibility of exclusion, and cost, and states plainly that the final choice weights criteria no metric commensurates.",
+    "failure_modes_and_corrections": "Averaging rivals splits the difference between incompatible answers; adjudicate or suspend instead. Method voting lets the majority of studies win while shared flaws go unexamined; weigh vulnerabilities, not counts. Incommensurability as shield declares comparison impossible to avoid unwelcome evidence; specify the criterion and test alternatives.\n\nManufactured commensurability builds a composite score that deletes the disputed distinction; stress-test the criterion. Synthesis as smoothing purchases narrative coherence by dropping separations; keep the joints visible. CTP misuse classifies conflicts at length where a single discriminating observation, cheaply available, would settle the matter; classification serves adjudication, not delay (8.8).",
+    "limits_and_handoffs": "Classification can itself be contested; that dispute belongs to 8.3 and deliberation. Synthesis cannot create warrant for a new inference; it can only mark where warrant must be earned, through 6.8 or further inquiry. Handoff rule: the joint account claims exactly what its classifications and adjudications established, no more.",
+    "review_and_closure": "Are these answers to the same question? What common criterion is being assumed, and what does it delete? Which findings remain separate, and why?",
+    "completion_check": "The review is complete when each conflict is classified, competition adjudicated or suspended with grounds, separations and criteria explicit, and reopening conditions recorded. Reopen the inquiry when discriminating evidence arrives, a defensible common basis emerges, or the decision's criterion changes."
+  },
+  "procedure_steps": [
+    {
+      "number": 1,
+      "text": "**Align the claims.** Restate each finding with the same object, unit, period, and inference where honestly possible; note where alignment changes meaning."
+    },
+    {
+      "number": 2,
+      "text": "**Classify the conflict.** Same question and incompatible (competition), different questions (apparent conflict), or no defensible common basis for this comparison (incommensurability)."
+    },
+    {
+      "number": 3,
+      "text": "**Test common criteria: what each preserves and discards.** One deleting the disputed distinction begs the question."
+    },
+    {
+      "number": 4,
+      "text": "Adjudicate genuine competition via discriminating observations and each route's vulnerabilities (6.8); never average rivals."
+    },
+    {
+      "number": 5,
+      "text": "**Separate what remains separate.** Findings answering different questions, or incommensurable on the criterion at issue, are reported side by side with their distinct implications."
+    },
+    {
+      "number": 6,
+      "text": "Compare on another criterion where possible — rights, reversibility, distribution — stating which carries the decision."
+    },
+    {
+      "number": 7,
+      "text": "**Write the synthesis with joints visible.** What the combined account explains, which findings stay separate, what new inference is claimed and on what warrant."
+    },
+    {
+      "number": 8,
+      "text": "**Record what would change the classification.** New evidence, a defensible criterion, or a reframed question that would reopen adjudication or comparison."
+    }
+  ],
+  "semantic_metadata": {
+    "question_types": [
+      "interoperability",
+      "comparative or discriminating inquiry"
+    ],
+    "applicable_objects": [
+      "Competing results with a common basis",
+      "Results with no justified common measure"
+    ],
+    "required_inputs": [
+      "conflicting approaches or findings",
+      "comparison criteria",
+      "scope or incommensurability"
+    ],
+    "optional_inputs": null,
+    "preconditions": [
+      "Use it when findings conflict after combination and translation, or a decision forces comparison across unlike measures. Quick use: ask whether rivals answer the same question. Do not invoke incommensurability to avoid adjudicating a factual dispute that evidence could settle, and do not force synthesis where separation is the honest result. If conflict traces to a translation loss, return to 8.7.2 first."
+    ],
+    "expected_outputs": [
+      "Adjudicate, preserve or integrate"
+    ],
+    "output_quality_criteria": [
+      "The output is a joint account with explicit limits to comparison: a classification of each conflict, adjudications with their grounds, separations preserved, criteria used and rejected with reasons, and any new inference with its warrant.\n\nThree tests apply: could each side recognize its finding in the account, is any average hiding incompatibility, and does a claim of incommensurability specify the criterion or merely float as general incomparability? A complete negative result, whether suspended judgment between competitors or a declared inability to compare on the demanded criterion with the decision's real basis named, is a successful outcome, not an evasion."
+    ],
+    "applicability_conditions": [
+      "Use it when findings conflict after combination and translation, or a decision forces comparison across unlike measures. Quick use: ask whether rivals answer the same question. Do not invoke incommensurability to avoid adjudicating a factual dispute that evidence could settle, and do not force synthesis where separation is the honest result. If conflict traces to a translation loss, return to 8.7.2 first."
+    ],
+    "exclusion_conditions": [
+      "Classification can itself be contested; that dispute belongs to 8.3 and deliberation. Synthesis cannot create warrant for a new inference; it can only mark where warrant must be earned, through 6.8 or further inquiry. Handoff rule: the joint account claims exactly what its classifications and adjudications established, no more."
+    ],
+    "dependencies": null,
+    "complementary_operations": [],
+    "alternative_operations": null,
+    "handoff_conditions": [
+      "Classification can itself be contested; that dispute belongs to 8.3 and deliberation. Synthesis cannot create warrant for a new inference; it can only mark where warrant must be earned, through 6.8 or further inquiry. Handoff rule: the joint account claims exactly what its classifications and adjudications established, no more."
+    ],
+    "epistemic_limitations": [
+      "Classification can itself be contested; that dispute belongs to 8.3 and deliberation. Synthesis cannot create warrant for a new inference; it can only mark where warrant must be earned, through 6.8 or further inquiry. Handoff rule: the joint account claims exactly what its classifications and adjudications established, no more."
+    ],
+    "completion_criteria": [
+      "The review is complete when each conflict is classified, competition adjudicated or suspended with grounds, separations and criteria explicit, and reopening conditions recorded. Reopen the inquiry when discriminating evidence arrives, a defensible common basis emerges, or the decision's criterion changes."
+    ],
+    "reopening_conditions": null
+  },
+  "scholarly_provenance": [
+    {
+      "source_id": "pluralism",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Manage conflict: Competing results with a common basis; Results with no justified common measure; Adjudicate, preserve or integrate. Component-level rationale: Distinguishes complementarity, translation, substitution and conflict; common representations can lose meaning. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    },
+    {
+      "source_id": "argument",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Manage conflict: Competing results with a common basis; Results with no justified common measure; Adjudicate, preserve or integrate. Component-level rationale: Distinguishes complementarity, translation, substitution and conflict; common representations can lose meaning. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    }
+  ],
+  "contract_review": {
+    "input_classification": "provisional information slots; missing evidence must remain explicit",
+    "criteria_form": "natural-language guidance; not machine predicates",
+    "execution_status": "not an executable operation"
+  }
+}

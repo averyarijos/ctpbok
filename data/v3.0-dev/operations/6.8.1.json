@@ -1,0 +1,125 @@
+{
+  "id": "6.8.1",
+  "name": "Align the claims",
+  "domain_id": "6.0",
+  "component_id": "6.8",
+  "source": {
+    "edition": "2.0",
+    "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+    "path": "pages/6-0-evaluation-and-intellectual-judgment/6-8-epistemic-adjudication.md",
+    "blob_sha": "9bbc1c38f4eb2c8e2cb377cc070207b01f45c01d",
+    "line_start": 41,
+    "line_end": 116,
+    "route": "6-8-epistemic-adjudication.html#6-8-1-align-the-claims"
+  },
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "status": "draft normalized natural-language contract; formal semantics and author review pending",
+  "source_fields": {
+    "in_practice": "Restate each account in terms its advocate accepts. Fix the outcome, population, period, and comparison. If one account explains the occurrence of delay and another explains its unequal burden, identify the separate questions before testing for rivalry.",
+    "definition": "Aligning the claims is the preparatory operation that restates each competing account faithfully — claim, mechanism, scope conditions, and implied predictions — fixes a common outcome, population, period, baseline, and criterion where that can be done without loss of meaning, and classifies the relation between the accounts as rivalry, divided scope, compatible mechanisms, or distinct questions.\n\nIts characteristic output is either certified rivals with discriminating predictions stated in advance or a reasoned finding of non-rivalry; it establishes comparability, not credence, which is left to 6.8.2.",
+    "purpose": "Most apparent disagreements are not about the same claim. One account explains why delays occur and another why the burden falls unevenly; one addresses an average effect and another a subgroup mechanism; one covers a population over a decade and another a cohort over a year. Testing such accounts as rivals wastes evidence and manufactures a winner where two questions were asked.\n\nThe failures are unexamined rivalry — comparison before conflict is established — and strawman restatement, which refutes a form no advocate recognizes. Alignment therefore makes each claim explicit and charitable, fixes a common frame where that is defensible, and certifies incommensurability where it is not.\n\nDone well, alignment transforms the later work. Some rivalries dissolve into scope divisions, shifting resources from choosing to combining; others sharpen into genuinely different predictions with identifiable discriminating observations; and still others reveal conceptual or normative disputes — what counts as delay, which outcome matters — that route to 2.0 or 6.10. Alignment comes first because later steps inherit its framing, and misaligned comparison cannot be repaired by better weighing.",
+    "key_distinctions": "•\tAn account is a connected explanation with mechanisms, scope conditions, and implied predictions — more than a slogan, less than a worldview.\n\n•\tCommensurability means that claims can be assessed against a common criterion without losing meaning. It is a property of a comparison, so one pair may be commensurable on one question and not on another.\n\n•\tRivalry differs from distinct questions: rivals cannot both hold for the same outcome, population, and period, whereas distinct-question accounts can. The test is whether accepting one constrains the other.\n\n•\tRestatement fidelity means the advocate accepts the restatement, qualifiers included. Stripping the hedges and then refuting the unqualified version is misalignment by construction.\n\n•\tCriterion choice — prediction, mechanism plausibility, scope, decision usefulness — is partly evaluative. Because another legitimate criterion may reverse the ranking, state the criterion used.",
+    "applicability_guidance": "Use it whenever accounts are presented as alternatives, when debate is stuck despite accumulating evidence — a symptom of misaligned questions — or when the choice is framed between experts. For quick use, a paragraph per account, a fixed frame, and a rivalry verdict suffice; for contested use, negotiated restatements and written scope conditions are needed, since the framing itself is disputed. It adds little for one account's own warrant (1.7) or for identically operationalized claims. Do not let alignment become delay: once genuine rivalry is established, move to the evidence.",
+    "input_guidance": "You need (1) the accounts in their advocates' own formulations, not in opponents' summaries; (2) their scope conditions — where, when, and for whom each holds; (3) the decision the comparison serves, since outcome and comparison depend on it; (4) the key terms as each side uses them; and (5) access to advocates for confirmation, or the strongest textual basis for reconstruction.\n\nWithout advocates, restate from careful statements, mark the reconstruction as such, and hold conclusions conditional on fidelity. An account that cannot be stated checkably is a finding, not a gap to fill charitably.",
+    "procedure_guidance": "**1.**\tCollect each account from its best source, noting provenance for later independence checks.\n\n**2.**\tRestate it as claim, mechanism, scope, and predictions: what happens, why, where, what would be observed.\n\n**3.**\tConfirm fidelity with the advocate, or against source text, flagging strengthening or weakening introduced.\n\n**4.**\tFix the common frame — outcome, population, period, baseline — noting what translation loses or gains.\n\n**5.**\tTest rivalry: must the other account be wrong, partly wrong, or untouched? Classify rivals, scope-divisible, compatible, or distinct questions.\n\n**6.**\tExpose criterion dependence: would another legitimate criterion change what counts as winning? Record the premise.\n\n**7.**\tDerive discriminating predictions before examining fresh evidence; this hands off to 6.8.2.\n\n8.\tRecord residual misalignment — divergent terms, vague scope, lossy translation — because it bounds the later comparison. Fidelity precedes framing, or the frame will rewrite the claims; rivalry testing precedes evidence gathering, or the evidence will serve a nonexistent contest.",
+    "tools_and_techniques": "The named tool is claim alignment: restating both accounts for the same population, outcome, and period, and confirming the restatements with proponents where possible. Its characteristic distortion is forced commensuration — squeezing accounts into a frame that strips one's meaning, then ranking the remainder — so safeguard it by certifying distinct questions where that is apt.\n\nComplements include claim tables that make misalignment visible (while implying false symmetry), definition comparison, and steelman drafting marked as reconstruction where it exceeds advocates' statements. The substitution rule is that any format with faithful restatements, an explicit frame, and non-rivalry available as an outcome is acceptable.",
+    "output_and_quality_guidance": "The output is either certified rivalry, with aligned claims and discriminating predictions, or distinct questions, divided scope, or combinable mechanisms — with frame and criterion stated in every case.\n\nIt passes when advocates accept their restatements, when the frame is identical across claims or the differences are themselves the finding, when the criterion is explicit, and when predictions differ observably or non-rivalry is declared. A complete negative result — \"one explains occurrence, the other distribution; both may hold\" — dissolves a false choice and redirects resources, and is often adjudication's most valuable output.",
+    "worked_example": "Projects finish late; account A blames systematically optimistic estimation, while account B blames specialist bottlenecks queueing work for review. Each cites evidence: overruns everywhere, versus visible review queues. Alignment fixes the outcome as completion delay, the population as two years of projects, and the comparison as planned dates. A then predicts delay across phases proportional to phase length, whereas B predicts concentration at review, correlated with specialist load, with other phases near plan.\n\nThe accounts are genuinely rival — yet possibly scope-divided, with A explaining unrealistic plans and B where delay materializes, and their remedies differ. The discriminating predictions therefore precede inspection: the phase-level delay distribution, and correlation with queue length versus estimate size. The error caught is counting late projects, which is consistent with both and which each side claims as confirmation.",
+    "failure_modes_and_corrections": "In strawman restatement, a form no advocate recognizes is refuted. In forced commensuration, an interpretive account is ranked by prediction alone, or a predictive model by meaning alone, without naming the criterion choice as the decision. Other failures include qualifier stripping, false symmetry that treats vagueness as a position equal to specification, and alignment used as delay. The pluralism error is to treat alignment as equal support: it establishes comparability, not credence.",
+    "limits_and_handoffs": "Alignment cannot manufacture commensurability where meanings diverge, nor settle conceptual or normative disputes; it identifies those for 2.0 and 6.10. Restatement is itself interpretation, and can smuggle in the adjudicator's framing; the safeguards are advocate confirmation and recorded translation losses, not pretended neutrality. Hand rivals with their predictions to 6.8.2, and distinct questions to separate inquiries. Comparison never exceeds restatement fidelity.",
+    "review_and_closure": "Would advocates accept these restatements? Are outcome, population, period, comparison truly shared? Does accepting one constrain the other? What does each predict that the other does not?",
+    "completion_check": "The review is complete when restatements are faithful, frame and criterion explicit, rivalry certified or dissolved with reasons, predictions written. Reopen the inquiry on repudiated restatements, scope changes, or new accounts."
+  },
+  "procedure_steps": [
+    {
+      "number": 1,
+      "text": "Collect each account from its best source, noting provenance for later independence checks."
+    },
+    {
+      "number": 2,
+      "text": "Restate it as claim, mechanism, scope, and predictions: what happens, why, where, what would be observed."
+    },
+    {
+      "number": 3,
+      "text": "Confirm fidelity with the advocate, or against source text, flagging strengthening or weakening introduced."
+    },
+    {
+      "number": 4,
+      "text": "Fix the common frame — outcome, population, period, baseline — noting what translation loses or gains."
+    },
+    {
+      "number": 5,
+      "text": "Test rivalry: must the other account be wrong, partly wrong, or untouched? Classify rivals, scope-divisible, compatible, or distinct questions."
+    },
+    {
+      "number": 6,
+      "text": "Expose criterion dependence: would another legitimate criterion change what counts as winning? Record the premise."
+    },
+    {
+      "number": 7,
+      "text": "Derive discriminating predictions before examining fresh evidence; this hands off to 6.8.2."
+    },
+    {
+      "number": 8,
+      "text": "Record residual misalignment — divergent terms, vague scope, lossy translation — because it bounds the later comparison. Fidelity precedes framing, or the frame will rewrite the claims; rivalry testing precedes evidence gathering, or the evidence will serve a nonexistent contest."
+    }
+  ],
+  "semantic_metadata": {
+    "question_types": [
+      "epistemic-adjudication",
+      "comparative or discriminating inquiry"
+    ],
+    "applicable_objects": [
+      "Claim A restated fairly",
+      "Claim B under matched definitions"
+    ],
+    "required_inputs": [
+      "rival accounts",
+      "shared question and definitions",
+      "population, period and comparison"
+    ],
+    "optional_inputs": null,
+    "preconditions": [
+      "Use it whenever accounts are presented as alternatives, when debate is stuck despite accumulating evidence — a symptom of misaligned questions — or when the choice is framed between experts. For quick use, a paragraph per account, a fixed frame, and a rivalry verdict suffice; for contested use, negotiated restatements and written scope conditions are needed, since the framing itself is disputed. It adds little for one account's own warrant (1.7) or for identically operationalized claims. Do not let alignment become delay: once genuine rivalry is established, move to the evidence."
+    ],
+    "expected_outputs": [
+      "Exact disagreement or scope distinction"
+    ],
+    "output_quality_criteria": [
+      "The output is either certified rivalry, with aligned claims and discriminating predictions, or distinct questions, divided scope, or combinable mechanisms — with frame and criterion stated in every case.\n\nIt passes when advocates accept their restatements, when the frame is identical across claims or the differences are themselves the finding, when the criterion is explicit, and when predictions differ observably or non-rivalry is declared. A complete negative result — \"one explains occurrence, the other distribution; both may hold\" — dissolves a false choice and redirects resources, and is often adjudication's most valuable output."
+    ],
+    "applicability_conditions": [
+      "Use it whenever accounts are presented as alternatives, when debate is stuck despite accumulating evidence — a symptom of misaligned questions — or when the choice is framed between experts. For quick use, a paragraph per account, a fixed frame, and a rivalry verdict suffice; for contested use, negotiated restatements and written scope conditions are needed, since the framing itself is disputed. It adds little for one account's own warrant (1.7) or for identically operationalized claims. Do not let alignment become delay: once genuine rivalry is established, move to the evidence."
+    ],
+    "exclusion_conditions": [
+      "Alignment cannot manufacture commensurability where meanings diverge, nor settle conceptual or normative disputes; it identifies those for 2.0 and 6.10. Restatement is itself interpretation, and can smuggle in the adjudicator's framing; the safeguards are advocate confirmation and recorded translation losses, not pretended neutrality. Hand rivals with their predictions to 6.8.2, and distinct questions to separate inquiries. Comparison never exceeds restatement fidelity."
+    ],
+    "dependencies": null,
+    "complementary_operations": [],
+    "alternative_operations": null,
+    "handoff_conditions": [
+      "Alignment cannot manufacture commensurability where meanings diverge, nor settle conceptual or normative disputes; it identifies those for 2.0 and 6.10. Restatement is itself interpretation, and can smuggle in the adjudicator's framing; the safeguards are advocate confirmation and recorded translation losses, not pretended neutrality. Hand rivals with their predictions to 6.8.2, and distinct questions to separate inquiries. Comparison never exceeds restatement fidelity."
+    ],
+    "epistemic_limitations": [
+      "Alignment cannot manufacture commensurability where meanings diverge, nor settle conceptual or normative disputes; it identifies those for 2.0 and 6.10. Restatement is itself interpretation, and can smuggle in the adjudicator's framing; the safeguards are advocate confirmation and recorded translation losses, not pretended neutrality. Hand rivals with their predictions to 6.8.2, and distinct questions to separate inquiries. Comparison never exceeds restatement fidelity."
+    ],
+    "completion_criteria": [
+      "The review is complete when restatements are faithful, frame and criterion explicit, rivalry certified or dissolved with reasons, predictions written. Reopen the inquiry on repudiated restatements, scope changes, or new accounts."
+    ],
+    "reopening_conditions": null
+  },
+  "scholarly_provenance": [
+    {
+      "source_id": "argument",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Align the claims: Claim A restated fairly; Claim B under matched definitions; Exact disagreement or scope distinction. Component-level rationale: Aligns competing claims, tests discriminating evidence and qualifies judgments; evidential comparison need not force a winner. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    }
+  ],
+  "contract_review": {
+    "input_classification": "provisional information slots; missing evidence must remain explicit",
+    "criteria_form": "natural-language guidance; not machine predicates",
+    "execution_status": "not an executable operation"
+  }
+}

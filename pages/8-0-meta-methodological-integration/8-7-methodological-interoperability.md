@@ -8,6 +8,12 @@ folder: 8-0-meta-methodological-integration
 
 ## 8.7 Methodological interoperability
 
+[Scholarly context and related literature](scholarly-reading-map.html#lineage-8-7).
+
+![Consider 8.7.1 Combine contributions in relation to 8.7.2 Transfer or replace / 8.7.3 Manage conflict; outcome: Methodological interoperability — complementary focus areas.](images/v3-dev/method-8-7-methodological-interoperability.png)
+
+*Analytical aid: Consider 8.7.1 Combine contributions in relation to 8.7.2 Transfer or replace / 8.7.3 Manage conflict; outcome: Methodological interoperability — complementary focus areas.*
+
 **Can the next method use this result without changing its meaning?**
 
 [**Quick reference   /   Table 10.8.7**](10-8-meta-methodological-integration.html#table-10-8-7-methodological-interoperability-8-7)     /     [**Interoperability**](i-glossary-index.html#i-glossary-index)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
@@ -31,6 +37,10 @@ Interoperability is central wherever evidence is mixed by design or by inheritan
 Its governing caution is that counting methods settles nothing. What settles — or properly suspends — judgment is stating, for each relation, what the interface preserves, what it alters, what it discards, and what new inference the combination licenses that neither side licensed alone, under what conditions and for which decisions.
 
 ### 8.7.1 Combine contributions
+
+![Consider Different questions or levels in relation to Independent routes to a shared claim; outcome: Complementarity, nesting or triangulation.](images/v3-dev/method-8-7-1.png)
+
+*Analytical aid: Consider Different questions or levels in relation to Independent routes to a shared claim; outcome: Complementarity, nesting or triangulation.*
 
 [**Quick reference  8.7.1**](10-8-meta-methodological-integration.html#table-10-8-7-methodological-interoperability-8-7)      /      [**Review questions**](8-7-methodological-interoperability.html#8-7-1-combine-contributions)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 
@@ -99,6 +109,10 @@ Are these methods answering the same question or different ones? If both are wro
 **Completion check.**  The review is complete when the relation is named, conditions and dependencies stated, and the joint inference distinguished from each side's own. Reopen the inquiry when a hidden dependency surfaces, selection is shown to bias the inner inference, or a complementary tension proves to be outright competition.
 
 ### 8.7.2 Transfer or replace
+
+![Consider Source method and distinctions in relation to Target method and lost distinctions; outcome: Qualified translation or substitution.](images/v3-dev/method-8-7-2.png)
+
+*Analytical aid: Consider Source method and distinctions in relation to Target method and lost distinctions; outcome: Qualified translation or substitution.*
 
 [**Quick reference  8.7.2**](10-8-meta-methodological-integration.html#table-10-8-7-methodological-interoperability-8-7)      /      [**Review questions**](8-7-methodological-interoperability.html#8-7-2-transfer-or-replace)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 
@@ -169,6 +183,10 @@ What changes meaning at this interface? Which distinction disappears in the roun
 **Completion check.**  The review is complete when mapping, losses, tested cases, and scoped license are recorded and travel with the output. Reopen the inquiry when divergence appears in a new case type, the purpose expands beyond the license, or the population shifts under the substitute.
 
 ### 8.7.3 Manage conflict
+
+![Consider Competing results with a common basis in relation to Results with no justified common measure; outcome: Adjudicate, preserve or integrate.](images/v3-dev/method-8-7-3.png)
+
+*Analytical aid: Consider Competing results with a common basis in relation to Results with no justified common measure; outcome: Adjudicate, preserve or integrate.*
 
 [**Quick reference  8.7.3**](10-8-meta-methodological-integration.html#table-10-8-7-methodological-interoperability-8-7)      /      [**Review questions**](8-7-methodological-interoperability.html#8-7-3-manage-conflict)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 

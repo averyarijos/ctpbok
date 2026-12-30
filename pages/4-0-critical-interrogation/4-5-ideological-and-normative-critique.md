@@ -8,6 +8,12 @@ folder: 4-0-critical-interrogation
 
 ## 4.5 Ideological and normative critique
 
+[Scholarly context and related literature](scholarly-reading-map.html#lineage-4-5).
+
+![Consider 4.5.1 Reconstruct the standpoint in relation to 4.5.2 Technical underdetermination; outcome: Ideological and normative critique — complementary focus areas.](images/v3-dev/method-4-5-ideological-and-normative-critique.png)
+
+*Analytical aid: Consider 4.5.1 Reconstruct the standpoint in relation to 4.5.2 Technical underdetermination; outcome: Ideological and normative critique — complementary focus areas.*
+
 **Which interests does the accepted account make hard to see?**
 
 [**Quick reference   /   Table 10.4.5**](10-4-critical-interrogation.html#table-10-4-5-ideological-and-normative-critique-4-5)     /     [**Ideology**](i-glossary-index.html#i-glossary-index)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
@@ -31,6 +37,10 @@ Within Domain 4.0, this component follows power and dependency critique (4.4), w
 It becomes central wherever universal terms — efficiency, freedom, safety, fairness, merit — do argumentative work, wherever a diagnosis is treated as already containing its remedy, and wherever disagreement persists after factual disputes narrow, because the remaining dispute concerns standards. Used proportionately, it is a short reconstruction before rebuttal; used fully, it maps frames, standards, exclusions, and open design choices before any mechanism is endorsed.
 
 ### 4.5.1 Reconstruct the standpoint
+
+![Standpoint's strongest account; Injury, norm and explanation; Reconstructed critique with limits.](images/v3-dev/method-4-5-1.png)
+
+*Analytical aid: Standpoint's strongest account; Injury, norm and explanation; Reconstructed critique with limits.*
 
 [**Quick reference  4.5.1**](10-4-critical-interrogation.html#table-10-4-5-ideological-and-normative-critique-4-5)      /      [**Review questions**](4-5-ideological-and-normative-critique.html#4-5-1-reconstruct-the-standpoint)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 
@@ -89,6 +99,10 @@ What injury becomes visible, and to whom? Which standard makes it an injury? Wha
 **Completion check.**  The review is complete when injury, standard, necessities, insight, and exclusions are separately stated and recognizability checked or its impossibility recorded. Reopen the inquiry when adherents disown the reconstruction or new primary sources surface.
 
 ### 4.5.2 Technical underdetermination
+
+![Consider Critique and normative constraint in relation to Multiple mechanisms satisfying it; outcome: Underdetermined technical design space.](images/v3-dev/method-4-5-2.png)
+
+*Analytical aid: Consider Critique and normative constraint in relation to Multiple mechanisms satisfying it; outcome: Underdetermined technical design space.*
 
 [**Quick reference  4.5.2**](10-4-critical-interrogation.html#table-10-4-5-ideological-and-normative-critique-4-5)      /      [**Review questions**](4-5-ideological-and-normative-critique.html#4-5-2-technical-underdetermination)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 

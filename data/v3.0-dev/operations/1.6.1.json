@@ -1,0 +1,121 @@
+{
+  "id": "1.6.1",
+  "name": "Purpose and capability",
+  "domain_id": "1.0",
+  "component_id": "1.6",
+  "source": {
+    "edition": "2.0",
+    "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+    "path": "pages/1-0-foundations/1-6-technical-rationality-and-intellectual-autonomy.md",
+    "blob_sha": "f43f7d63e096797c8c3eb3522525dc2794d6779a",
+    "line_start": 33,
+    "line_end": 96,
+    "route": "1-6-technical-rationality-and-intellectual-autonomy.html#1-6-1-purpose-and-capability"
+  },
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "status": "draft normalized natural-language contract; formal semantics and author review pending",
+  "source_fields": {
+    "in_practice": "Describe what a technique lets someone do before assessing the use proposed for it. A shared calendar, for instance, makes availability visible; whether that visibility enables mutual adjustment or unilateral control depends partly on who can change entries and refuse assignments.",
+    "definition": "Purpose-and-capability analysis describes what a technique makes possible — its capability, causal mechanism, and control points over access, change, override, and refusal — independently of the deployment proposed for it, marking which links in the means-ends chain are tested, plausible, or assumed. Its output is a conditional account of production and of alternative deployments the same capability could serve, not a prediction that the proposed use will succeed or a judgment that its end is worthwhile.",
+    "purpose": "Techniques arrive fused to a purpose: a system “for accountability,” a platform “for efficient scheduling.” Accepting the fusion leaves only price and implementation; what the technique makes possible, for whom, under whose control, goes undescribed. This operation breaks the fusion, describing capability independently of proposed use so other uses become thinkable. The shared calendar illustrates it: visibility is the capability; mutual adjustment and unilateral control are deployments, distinguished by decision rights.\n\nThe operation also disciplines achievement claims, because working backward from a desired result exposes untested links — data, behavior change, funded maintenance — that a purpose-first description conceals. It precedes 1.6.2 and 5.4. Done well, it turns \"should we adopt this?\" into three separable questions: what does it let someone do, what does this deployment do with that capability, and what else could it serve?",
+    "key_distinctions": "•\tCapability is what a technique makes possible, such as making availability visible or searching records, whereas deployment is that capability embedded in access rules, decision rights, and sanctions; political argument usually concerns deployment, while sales material describes capability.\n\n•\tPurpose is the end a deployment serves, and capability underdetermines purpose; that technical underdetermination is where reconstruction for different ends becomes possible.\n\n•\tA mechanism is the causal chain producing the effect, including the behavior it presupposes; software needing entry by overworked staff differs practically from the same software with automatic entry.\n\n•\tControl points are where someone can change entries, override, refuse, or see what others cannot, and locating them converts claims about empowerment or surveillance into checkable facts.\n\n•\tRealizability is whether the capability can be sustained under actual constraints, not merely demonstrated.",
+    "applicability_guidance": "Use it whenever a technique is proposed, mandated, or criticized; when it is praised or condemned solely by current use; and when alternatives are dismissed as impossible without a capability description. Quick use: capability plus control points. Full use before irreversible adoption or where deployment redistributes power. It adds little where capability and deployment coincide, and should not delay a dispute really about ends (1.6.2).",
+    "input_guidance": "(1) The desired result as proponents state it. (2) The technique, including access rules and defaults, not only features. (3) Available means — data, skills, budget, maintenance. (4) Decision rights: configure, see, override, refuse. (5) One alternative use, testing purpose-independence. Vendor-only descriptions mark the account claimed, not verified.",
+    "procedure_guidance": "**1.**\tState the proposed purpose separately, labeled as a premise, so it does not silently become the technique's definition.\n\n**2.**\tDescribe the capability without the purpose — what someone can now do, in verbs not presupposing the intended use: see, record, match, notify, rank, restrict.\n\n**3.**\tTrace the mechanism, marking each link tested, plausible, or assumed.\n\n**4.**\tWork backward from success, checking required operations against available means; untested links here are where deployments fail.\n\n**5.**\tLocate control points: who can change entries, set thresholds, override, view others' data, refuse — and who cannot. Record asymmetries explicitly.\n\n**6.**\tVary the deployment: hold capability fixed, change decision rights. If variation is impossible, that inseparability is a finding.\n\n**7.**\tAssess realizability: data quality, maintenance, skills, and cooperation required against what actually exists. An unsustainable capability is a demonstration, not an option.",
+    "tools_and_techniques": "Section 10 recommends the means–ends chain: backward from desired result to required operations, untested links marked, yielding a conditional account of production. Its distortion is linearity — mechanisms branch and depend on behavior treated as given; annotate presuppositions. A control-point table complements it where power is the live question and may substitute if untested links remain marked.",
+    "output_and_quality_guidance": "Capability description, marked means–ends chain, and control-point map: a conditional account of production and of other uses. It passes if a reader can propose a different deployment from the description alone. A negative result — inseparability, or a link no means can supply — redirects the decision honestly.",
+    "worked_example": "A tenants' association is offered a free property platform by a landlord group, presented as faster repairs. Purpose separately: streamlined requests. Capability: logging issues with timestamps and photographs, unit histories, messaging, building reports. Mechanism: speed depends on dispatching contractors, which the platform records, not causes. Backward from “faster repairs”: someone must monitor the queue; response commitments must exist outside the software.\n\nControl points: landlord sees everything, tenants cannot see each other's reports, only the landlord closes tickets. Varied deployment — building-wide visibility, tenant-confirmed closure — documents neglect as readily as requests. The question becomes negotiation over visibility and closure rights. Contrast a household budgeting app, all control points in the same hands: a paragraph suffices.",
+    "failure_modes_and_corrections": "In purpose capture, only the sponsor's terms are used, so alternatives stay invisible. Capability inflation credits effects the mechanism merely records. Neutrality by abstraction describes a general capability while ignoring control points. Guilt by origin rejects a capability for its makers without examining reconstruction. And treating the chain as a plan leaves untested links unmarked until they fail.",
+    "limits_and_handoffs": "This operation describes possibility, not achievement (1.7, 7.5) and not worth (1.6.2, 1.5). The objection that capabilities are never met outside deployments is answered by the separation's analytical purpose, which is to make variation thinkable and to report where variation proves impossible. Hand off to 3.2, 3.3, 5.4, and 7.2. The outputs license conditional claims, never predictions.",
+    "review_and_closure": "What does it let someone do, without its purpose? Which links are untested? Who can change, see, override, refuse? Could it serve a different end?",
+    "completion_check": "The review is complete when description, marked chain, and control-point map exist and one alternative was considered. Reopen the inquiry when access rules or ownership change."
+  },
+  "procedure_steps": [
+    {
+      "number": 1,
+      "text": "State the proposed purpose separately, labeled as a premise, so it does not silently become the technique's definition."
+    },
+    {
+      "number": 2,
+      "text": "Describe the capability without the purpose — what someone can now do, in verbs not presupposing the intended use: see, record, match, notify, rank, restrict."
+    },
+    {
+      "number": 3,
+      "text": "Trace the mechanism, marking each link tested, plausible, or assumed."
+    },
+    {
+      "number": 4,
+      "text": "Work backward from success, checking required operations against available means; untested links here are where deployments fail."
+    },
+    {
+      "number": 5,
+      "text": "Locate control points: who can change entries, set thresholds, override, view others' data, refuse — and who cannot. Record asymmetries explicitly."
+    },
+    {
+      "number": 6,
+      "text": "Vary the deployment: hold capability fixed, change decision rights. If variation is impossible, that inseparability is a finding."
+    },
+    {
+      "number": 7,
+      "text": "Assess realizability: data quality, maintenance, skills, and cooperation required against what actually exists. An unsustainable capability is a demonstration, not an option."
+    }
+  ],
+  "semantic_metadata": {
+    "question_types": [
+      "technical-normative",
+      "comparative or discriminating inquiry"
+    ],
+    "applicable_objects": [
+      "Technical capability",
+      "Particular proposed purpose"
+    ],
+    "required_inputs": [
+      "technique or capability",
+      "proposed use",
+      "constraints and conditions"
+    ],
+    "optional_inputs": null,
+    "preconditions": [
+      "Use it whenever a technique is proposed, mandated, or criticized; when it is praised or condemned solely by current use; and when alternatives are dismissed as impossible without a capability description. Quick use: capability plus control points. Full use before irreversible adoption or where deployment redistributes power. It adds little where capability and deployment coincide, and should not delay a dispute really about ends (1.6.2)."
+    ],
+    "expected_outputs": [
+      "Fit, possible alternative uses and limits"
+    ],
+    "output_quality_criteria": [
+      "Capability description, marked means–ends chain, and control-point map: a conditional account of production and of other uses. It passes if a reader can propose a different deployment from the description alone. A negative result — inseparability, or a link no means can supply — redirects the decision honestly."
+    ],
+    "applicability_conditions": [
+      "Use it whenever a technique is proposed, mandated, or criticized; when it is praised or condemned solely by current use; and when alternatives are dismissed as impossible without a capability description. Quick use: capability plus control points. Full use before irreversible adoption or where deployment redistributes power. It adds little where capability and deployment coincide, and should not delay a dispute really about ends (1.6.2)."
+    ],
+    "exclusion_conditions": [
+      "This operation describes possibility, not achievement (1.7, 7.5) and not worth (1.6.2, 1.5). The objection that capabilities are never met outside deployments is answered by the separation's analytical purpose, which is to make variation thinkable and to report where variation proves impossible. Hand off to 3.2, 3.3, 5.4, and 7.2. The outputs license conditional claims, never predictions."
+    ],
+    "dependencies": null,
+    "complementary_operations": [],
+    "alternative_operations": null,
+    "handoff_conditions": [
+      "This operation describes possibility, not achievement (1.7, 7.5) and not worth (1.6.2, 1.5). The objection that capabilities are never met outside deployments is answered by the separation's analytical purpose, which is to make variation thinkable and to report where variation proves impossible. Hand off to 3.2, 3.3, 5.4, and 7.2. The outputs license conditional claims, never predictions."
+    ],
+    "epistemic_limitations": [
+      "This operation describes possibility, not achievement (1.7, 7.5) and not worth (1.6.2, 1.5). The objection that capabilities are never met outside deployments is answered by the separation's analytical purpose, which is to make variation thinkable and to report where variation proves impossible. Hand off to 3.2, 3.3, 5.4, and 7.2. The outputs license conditional claims, never predictions."
+    ],
+    "completion_criteria": [
+      "The review is complete when description, marked chain, and control-point map exist and one alternative was considered. Reopen the inquiry when access rules or ownership change."
+    ],
+    "reopening_conditions": null
+  },
+  "scholarly_provenance": [
+    {
+      "source_id": "designreq",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Purpose and capability: Technical capability; Particular proposed purpose; Fit, possible alternative uses and limits. Component-level rationale: Separates capability and performance requirements from their ends and authority; technical requirements do not independently justify purposes. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    }
+  ],
+  "contract_review": {
+    "input_classification": "provisional information slots; missing evidence must remain explicit",
+    "criteria_form": "natural-language guidance; not machine predicates",
+    "execution_status": "not an executable operation"
+  }
+}

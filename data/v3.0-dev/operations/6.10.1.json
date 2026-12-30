@@ -1,0 +1,125 @@
+{
+  "id": "6.10.1",
+  "name": "Identify the grounds",
+  "domain_id": "6.0",
+  "component_id": "6.10",
+  "source": {
+    "edition": "2.0",
+    "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+    "path": "pages/6-0-evaluation-and-intellectual-judgment/6-10-meta-ethics-of-evaluation.md",
+    "blob_sha": "5971bdb669794d06a621f993e603d5f02c91798c",
+    "line_start": 35,
+    "line_end": 106,
+    "route": "6-10-meta-ethics-of-evaluation.html#6-10-1-identify-the-grounds"
+  },
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "status": "draft normalized natural-language contract; formal semantics and author review pending",
+  "source_fields": {
+    "in_practice": "Ask whether a speaker appeals to a moral fact they take to hold independently of agreement, to terms people could justify to each other, or to a commitment they seek to express and defend. Identify what criticism could count within each account.",
+    "definition": "Identifying the grounds classifies the kind of reason offered for an evaluative claim — appeal to a moral fact taken to hold independently of agreement, to terms people could justify to each other, or to a commitment the speaker expresses and defends, with mixtures separated — and specifies, for each strand, the criticism that could count within that account.\n\nIts characteristic output is the evaluative premises stated explicitly enough to be contested and the locus of disagreement located in facts, principle, application, or claim type; it does not decide which account of moral truth is correct, nor the claim's force (6.10.2) or authority (6.10.3).",
+    "purpose": "Evaluative disagreement often persists because parties argue past each other: one asserts what justice objectively requires, another asks what terms could be justified to everyone affected, and a third declares a commitment they intend to stand behind. Because they answer to different criticisms, conflating them produces stalemate or false agreement. This operation therefore locates the disagreement: in facts, principle, application, or claim type.\n\nIt opens the component because force (6.10.2) and authority (6.10.3) presuppose knowing what sort of claim is in play.",
+    "key_distinctions": "•\tIn a moral-fact appeal, the claim is taken to hold independently of agreement. Criticism must therefore show that the alleged fact is mistaken, misapplied, or outweighed by another such claim.\n\n•\tIn a mutual-justification appeal, the claim rests on terms people could justify to each other. Criticism shows that some affected person could reasonably reject the terms, or was never in a position to assess them.\n\n•\tIn a commitment appeal, the claim is a stance the speaker expresses and defends. Criticism tests its consistency, its costs to the speaker, and whether it survives cases where it binds its own side.\n\n•\tGrounds differ from motives: why a claim should bind is distinct from why a speaker holds it, and attacking motives leaves the grounds untouched.\n\n•\tGrounds also differ from agreement: widespread assent is a fact about opinion, not by itself a ground — though some accounts give agreement a role that must then be stated.\n\n•\tInternal criticism consists of the objections an account itself recognizes. Recognizing none weakens an account.",
+    "applicability_guidance": "Use it when evaluative language does decisive work — unjust, unacceptable, owed, deserved — when parties talk past each other, when a score or weight encodes a moral choice, or when a claim is addressed to people who did not choose it. Do not use it to philosophize away urgent factual disputes, or to demand meta-ethical credentials from someone reporting harm; identifying grounds is the analyst's burden, not a toll charged to the burdened before they may speak.",
+    "input_guidance": "You need (1) the evaluative claim, quoted or closely paraphrased, with its speaker and audience; (2) the reasons actually offered, not the reasons the analyst wishes had been offered; (3) the decision the claim would govern and who bears its costs; (4) rival claims in the same dispute, each with its offered reasons; and (5) any technical apparatus — weights, thresholds, scores — encoding the claim. Where reasons are unstated, record the absence and mark reconstructions as such.",
+    "procedure_guidance": "**1.**\tIsolate the evaluative claim from its factual premises; state each separately.\n\n**2.**\tAsk what makes the claim binding, in the speaker's own terms, before classifying it.\n\n**3.**\tClassify the appeal: moral fact, mutual justification, commitment, or a mixture — mixtures are common and should be separated, not forced.\n\n**4.**\tFor each strand, name what criticism could count within that account.\n\n**5.**\tTest whether the speaker accepts that criticism as relevant when it cuts against their position.\n\n**6.**\tCompare rival claims at the level of grounds: do they disagree about facts, principles, application, or claim type?\n\n**7.**\tState the evaluative premise explicitly, in a sentence a dissenter could quote back.\n\n8.\tRecord which grounds remain disputed after clarification; unresolved premises are output, not embarrassment. Classification follows elicitation and never precedes it, and steps 5–7 can iterate as speakers revise.",
+    "tools_and_techniques": "Section 10 recommends justification analysis: reconstructing what makes a claim binding and what criticism its defender would recognize, then comparing competing grounds. Its strength is locating disagreement precisely; its distortion is taxonomic capture — forcing living arguments into three boxes and grading the boxes instead of the arguments. Substitutes must preserve the inference: a claim's grounds determine what could count against it, and pluralism about grounds does not make all grounds equally successful.",
+    "output_and_quality_guidance": "The output is the moral premises and points of disagreement, stated explicitly enough to be contested. It passes if each party could recognize its own position in the reconstruction and a reader can see what evidence or argument would move each side. A complete negative result — parties share facts and principles but differ irreconcilably on grounds — is legitimate and valuable: it tells 6.10.3 that authorization, not further argument of the same kind, is where the decision will be settled, and at whose expense.",
+    "worked_example": "A workplace proposes mandatory overtime during peak weeks. One manager argues that total output gains justify it: a welfare claim whose ground is aggregate benefit. A worker replies that the employment agreement promised voluntary overtime: a claim grounded in terms justifiable to each party, where unilateral change is the wrong. A third participant says simply that they will not cross a picket of their own conscience — a commitment claim, testable by whether they accept its costs and apply it when their own team benefits.\n\nIdentifying the grounds shows that the dispute is not about output figures, which all accept, but about whether aggregate gain can override a promise — a question no productivity measurement settles.",
+    "failure_modes_and_corrections": "In grounds smuggling, a commitment is presented as a discovered fact. In agreement laundering, majority assent is treated as moral warrant without stating why assent binds. In weight burial, the premise is hidden inside a scoring formula. In motive substitution, the speaker is refuted instead of the claim.\n\nIn pluralism as equivalence, accounts are listed and none is tested. And in the interrogation burden, philosophical defense is demanded from those bearing the burden while proponents' premises pass unexamined. The corrections all restore symmetry: every side states its premises, and every premise faces its own recognized criticism.",
+    "limits_and_handoffs": "Identifying grounds does not decide which account of moral truth is correct; CTP leaves that open to argument while requiring reasons. The standing objection is that speakers rarely hold tidy positions — hence the allowance for mixtures and for elicitation before classification. Grounds clarified here pass to 6.10.2 for force and 6.10.3 for authority. Never let a well-reconstructed ground claim more than reconstruction: clarity about a premise is not endorsement of it.",
+    "review_and_closure": "Why should this reason bind a dissenter? What criticism would the speaker recognize, and do they accept it against themselves? Whose welfare is being counted, under what premise?",
+    "completion_check": "The review is complete when each claim's grounds and internal criticisms are stated recognizably and disputed premises are named. Reopen the inquiry when a new party, premise, or encoding apparatus enters the dispute."
+  },
+  "procedure_steps": [
+    {
+      "number": 1,
+      "text": "Isolate the evaluative claim from its factual premises; state each separately."
+    },
+    {
+      "number": 2,
+      "text": "Ask what makes the claim binding, in the speaker's own terms, before classifying it."
+    },
+    {
+      "number": 3,
+      "text": "Classify the appeal: moral fact, mutual justification, commitment, or a mixture — mixtures are common and should be separated, not forced."
+    },
+    {
+      "number": 4,
+      "text": "For each strand, name what criticism could count within that account."
+    },
+    {
+      "number": 5,
+      "text": "Test whether the speaker accepts that criticism as relevant when it cuts against their position."
+    },
+    {
+      "number": 6,
+      "text": "Compare rival claims at the level of grounds: do they disagree about facts, principles, application, or claim type?"
+    },
+    {
+      "number": 7,
+      "text": "State the evaluative premise explicitly, in a sentence a dissenter could quote back."
+    },
+    {
+      "number": 8,
+      "text": "Record which grounds remain disputed after clarification; unresolved premises are output, not embarrassment. Classification follows elicitation and never precedes it, and steps 5–7 can iterate as speakers revise."
+    }
+  ],
+  "semantic_metadata": {
+    "question_types": [
+      "metaethical",
+      "comparative or discriminating inquiry"
+    ],
+    "applicable_objects": [
+      "Normative claim",
+      "Possible grounds of its authority"
+    ],
+    "required_inputs": [
+      "normative claim",
+      "asserted grounds",
+      "competing interpretations of force"
+    ],
+    "optional_inputs": null,
+    "preconditions": [
+      "Use it when evaluative language does decisive work — unjust, unacceptable, owed, deserved — when parties talk past each other, when a score or weight encodes a moral choice, or when a claim is addressed to people who did not choose it. Do not use it to philosophize away urgent factual disputes, or to demand meta-ethical credentials from someone reporting harm; identifying grounds is the analyst's burden, not a toll charged to the burdened before they may speak."
+    ],
+    "expected_outputs": [
+      "Explicit meta-ethical grounds and limits"
+    ],
+    "output_quality_criteria": [
+      "The output is the moral premises and points of disagreement, stated explicitly enough to be contested. It passes if each party could recognize its own position in the reconstruction and a reader can see what evidence or argument would move each side. A complete negative result — parties share facts and principles but differ irreconcilably on grounds — is legitimate and valuable: it tells 6.10.3 that authorization, not further argument of the same kind, is where the decision will be settled, and at whose expense."
+    ],
+    "applicability_conditions": [
+      "Use it when evaluative language does decisive work — unjust, unacceptable, owed, deserved — when parties talk past each other, when a score or weight encodes a moral choice, or when a claim is addressed to people who did not choose it. Do not use it to philosophize away urgent factual disputes, or to demand meta-ethical credentials from someone reporting harm; identifying grounds is the analyst's burden, not a toll charged to the burdened before they may speak."
+    ],
+    "exclusion_conditions": [
+      "Identifying grounds does not decide which account of moral truth is correct; CTP leaves that open to argument while requiring reasons. The standing objection is that speakers rarely hold tidy positions — hence the allowance for mixtures and for elicitation before classification. Grounds clarified here pass to 6.10.2 for force and 6.10.3 for authority. Never let a well-reconstructed ground claim more than reconstruction: clarity about a premise is not endorsement of it."
+    ],
+    "dependencies": null,
+    "complementary_operations": [],
+    "alternative_operations": null,
+    "handoff_conditions": [
+      "Identifying grounds does not decide which account of moral truth is correct; CTP leaves that open to argument while requiring reasons. The standing objection is that speakers rarely hold tidy positions — hence the allowance for mixtures and for elicitation before classification. Grounds clarified here pass to 6.10.2 for force and 6.10.3 for authority. Never let a well-reconstructed ground claim more than reconstruction: clarity about a premise is not endorsement of it."
+    ],
+    "epistemic_limitations": [
+      "Identifying grounds does not decide which account of moral truth is correct; CTP leaves that open to argument while requiring reasons. The standing objection is that speakers rarely hold tidy positions — hence the allowance for mixtures and for elicitation before classification. Grounds clarified here pass to 6.10.2 for force and 6.10.3 for authority. Never let a well-reconstructed ground claim more than reconstruction: clarity about a premise is not endorsement of it."
+    ],
+    "completion_criteria": [
+      "The review is complete when each claim's grounds and internal criticisms are stated recognizably and disputed premises are named. Reopen the inquiry when a new party, premise, or encoding apparatus enters the dispute."
+    ],
+    "reopening_conditions": null
+  },
+  "scholarly_provenance": [
+    {
+      "source_id": "ethics",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Identify the grounds: Normative claim; Possible grounds of its authority; Explicit meta-ethical grounds and limits. Component-level rationale: Separates the grounds, force and authority of normative propositions; comparative analysis does not presuppose a moral theory. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    }
+  ],
+  "contract_review": {
+    "input_classification": "provisional information slots; missing evidence must remain explicit",
+    "criteria_form": "natural-language guidance; not machine predicates",
+    "execution_status": "not an executable operation"
+  }
+}

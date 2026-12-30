@@ -1,0 +1,135 @@
+{
+  "id": "8.8.2",
+  "name": "Compare the next inquiries",
+  "domain_id": "8.0",
+  "component_id": "8.8",
+  "source": {
+    "edition": "2.0",
+    "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+    "path": "pages/8-0-meta-methodological-integration/8-8-methodological-economy-and-closure.md",
+    "blob_sha": "d291c0fc400b112f723de4d257ccfc28d630b461",
+    "line_start": 95,
+    "line_end": 158,
+    "route": "8-8-methodological-economy-and-closure.html#8-8-2-compare-the-next-inquiries"
+  },
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "status": "draft normalized natural-language contract; formal semantics and author review pending",
+  "source_fields": {
+    "in_practice": "For each possible result, ask what action would follow, how much harm or waste it might avert and whether it arrives in time. Include delay, participation burden and displaced work. Use numerical expectations only when the probabilities and comparisons are defensible.",
+    "definition": "Comparing the next inquiries is the allocative operation that ranks candidate inquiries, including acting now, by mapping each plausible result to the action it would trigger, the harm or waste that action could avert, and whether it would arrive in time, set against delay, participation burden, displaced work, and false-alarm costs. Numerical expectation is used only where probabilities and comparisons are defensible; otherwise the output is the candidate preferable across the widest range of scenarios, or a reasoned decision that none is worth its cost.",
+    "purpose": "Once a boundary is located, several inquiries may compete to inform it, differing in what they could show, how long they take, whom they burden, and what they displace. Without comparison, habit, available data, or fundability chooses—often producing work arriving too late or answering non-pivotal premises.\n\nThis is 8.8's allocative center: 8.8.1 supplies the pivotal unknown, 8.8.2 ranks ways of resolving it (or discovering it cannot be resolved in time), and 8.8.3 decides whether any is worth doing before closing. The comparison is conditional: which results lead to which actions, within this horizon, at whose cost?",
+    "key_distinctions": "Value of information is the improvement expected from learning before acting, compared with acting now; information that cannot change action therefore has zero decision value, whatever its other worth. Avoidable harm or waste is the loss a result could prevent, which is distinct from total harm that inquiry cannot affect.\n\nTimeliness means arrival before the decision hardens or the harm occurs, not speed itself. Participation burden, in time, travel, repeated testimony, exposure, and retaliation risk, falls unevenly, while displaced work is what will not happen because this inquiry happens. A false alarm, finally, is an inquiry-generated signal prompting a costly response to an absent or minor problem.",
+    "applicability_guidance": "Use it when candidate inquiries compete for one boundary, one expensive inquiry is proposed while acting now is real, participants face further testimony, or arrival time is decisive.\n\nIt should govern this elaboration: expanding all 143 operations, expanding only the most misused, adding examples to the concise text, and testing that text with readers are rival next inquiries with different costs and gains. Do not rank inquiries serving different obligations as substitutes—a grievance duty is not outbid by a cheaper efficiency study. If comparing costs more than candidates differ, choose and proceed.",
+    "input_guidance": "Six things are needed. First, the 8.8.1 boundary statement, with its pivotal unknown and switching point. Second, candidate inquiries specified enough to estimate duration, cost, participants, and plausible results, including null and adverse ones. Third, the action following each result, named by whoever would take it.\n\nFourth, the decision horizon and its irreversibility points. Fifth, burden and displacement accounts, broken down by group. Sixth, sources for any probabilities or valuations used. If results cannot be enumerated, compare scenarios instead; a fine ordering is then unknowable.",
+    "procedure_guidance": "**1.**\tList candidates, including acting now and smaller, faster versions. Excluding act-now rigs the comparison toward study.\n\n**2.**\tEnumerate each candidate's plausible results and triggered actions; re-justify any leading always to the same action.\n\n**3.**\tEstimate harm or waste averted per result-action pair, at the defensible level: ranges or qualitative grades over invented precision.\n\n**4.**\tCheck arrival against the horizon; consider interim findings.\n\n**5.**\tAccount full costs: money, analyst time, delay to remedy, burden by group, displaced work, false-alarm response.\n\n**6.**\tCompute expected values only with defensible inputs, shown openly; otherwise identify the candidate preferable across the widest range of scenarios.\n\n**7.**\tAsk who bears each cost and who receives each benefit before ranking; aggregates can hide burdens on those least able to refuse.\n\n**8.**\tChoose, sequence with pre-committed thresholds, or reject; record what result triggers the next step or closure.",
+    "tools_and_techniques": "The value-of-information comparison (§10.8.8) maps results to actions and weighs avoidable loss against full cost, formally with probabilities or disciplinedly in words and ranges. A result-action matrix exposes inquiries that cannot change anything.\n\nScenario comparison tests rankings under optimistic, pessimistic, and burden-heavy assumptions. A burden ledger records participation costs by group so they are not averaged away. Sequential design stages commitments behind thresholds. Substitution must preserve the inference; deliberation among cost-bearers may replace a matrix, a budget line may not.",
+    "output_and_quality_guidance": "A prioritized inquiry, a sequence with thresholds, or a reasoned decision to act now, with result-action mapping and cost accounts. It passes when a skeptic can see which result changes action, arrival precedes irreversibility, and burdens are visible. A complete negative result—no candidate worth its cost—hands to 8.8.3 and is success, not failed ambition.",
+    "worked_example": "A benefits office facing rising appeals can fund one inquiry before deciding on renewal-process change: a month analyzing average processing time, two weeks auditing forty appealed cases, or a survey on notice clarity. The boundary: change form and reminders if errors concentrate in applicant misunderstanding; add caseworker review if they concentrate in office handling. Processing-time results cannot separate those remedies and arrive after the printing deadline.\n\nThe survey may show confusion without establishing it caused denials, and burdens people who already appealed. The audit locates failure points in time and burdens records, not people; its limit—appealed cases cannot estimate prevalence—is recorded. It is chosen, sequenced: if failures concentrate in one notice, a targeted comprehension check follows; if in handling, review capacity is costed. Likewise compare this manual's next hours across elaborating, testing, and examples, counting displaced organizing and false alarms.",
+    "failure_modes_and_corrections": "Availability selection studies the existing data rather than the boundary. Precision without leverage refines what no action depends on. Burden invisibility counts analyst time but not repeated testimony. Delay laundering presents postponement as rigor while harm continues. Invented quantification dresses preference as computation.\n\nFalse-alarm neglect ignores the response costs of unconfirmable signals, a risk of elaborate frameworks manufacturing defects in adequate practice. The CTP misuse is ranking methods by components exercised; coverage is not value. The correction throughout is to show what would be done differently, by when, and at whose cost.",
+    "limits_and_handoffs": "Comparison presupposes outcomes comparable across people and harms; where rights or grievances are at stake, present the distribution and let 6.0 deliberation decide. Novel probabilities may be unknowable; then output a robust choice across scenarios. Strongest objection: this reasoning undervalues evidence costly for marginalized groups to provide; ledgers mitigate, not dissolve, that. Hand the chosen inquiry to its domain, a no-inquiry result to 8.8.3, distributional conflicts to 8.6. Never claim more comparability than inputs support.",
+    "review_and_closure": "What action follows each result? Does it arrive before the decision hardens? Who pays for delay and participation, and what work is displaced? Are the numbers defensible? Check that acting now was included, the result-action map is written, timeliness has been checked, burden and displacement are stated by group, and the ranking or sequence is recorded with its thresholds. Reopen the inquiry when costs, horizon, or boundary change, or when an interim result crosses a threshold.",
+    "completion_check": null
+  },
+  "procedure_steps": [
+    {
+      "number": 1,
+      "text": "List candidates, including acting now and smaller, faster versions. Excluding act-now rigs the comparison toward study."
+    },
+    {
+      "number": 2,
+      "text": "Enumerate each candidate's plausible results and triggered actions; re-justify any leading always to the same action."
+    },
+    {
+      "number": 3,
+      "text": "Estimate harm or waste averted per result-action pair, at the defensible level: ranges or qualitative grades over invented precision."
+    },
+    {
+      "number": 4,
+      "text": "Check arrival against the horizon; consider interim findings."
+    },
+    {
+      "number": 5,
+      "text": "Account full costs: money, analyst time, delay to remedy, burden by group, displaced work, false-alarm response."
+    },
+    {
+      "number": 6,
+      "text": "Compute expected values only with defensible inputs, shown openly; otherwise identify the candidate preferable across the widest range of scenarios."
+    },
+    {
+      "number": 7,
+      "text": "Ask who bears each cost and who receives each benefit before ranking; aggregates can hide burdens on those least able to refuse."
+    },
+    {
+      "number": 8,
+      "text": "Choose, sequence with pre-committed thresholds, or reject; record what result triggers the next step or closure."
+    }
+  ],
+  "semantic_metadata": {
+    "question_types": [
+      "method-economy",
+      "comparative or discriminating inquiry"
+    ],
+    "applicable_objects": [
+      "Expected action change or avoided loss",
+      "Cost, burden, delay and obligations"
+    ],
+    "required_inputs": [
+      "candidate inquiries",
+      "possible results and changed action",
+      "time, burden, risk and obligations"
+    ],
+    "optional_inputs": null,
+    "preconditions": [
+      "Use it when candidate inquiries compete for one boundary, one expensive inquiry is proposed while acting now is real, participants face further testimony, or arrival time is decisive.\n\nIt should govern this elaboration: expanding all 143 operations, expanding only the most misused, adding examples to the concise text, and testing that text with readers are rival next inquiries with different costs and gains. Do not rank inquiries serving different obligations as substitutes—a grievance duty is not outbid by a cheaper efficiency study. If comparing costs more than candidates differ, choose and proceed."
+    ],
+    "expected_outputs": [
+      "Priority of next inquiry"
+    ],
+    "output_quality_criteria": [
+      "A prioritized inquiry, a sequence with thresholds, or a reasoned decision to act now, with result-action mapping and cost accounts. It passes when a skeptic can see which result changes action, arrival precedes irreversibility, and burdens are visible. A complete negative result—no candidate worth its cost—hands to 8.8.3 and is success, not failed ambition."
+    ],
+    "applicability_conditions": [
+      "Use it when candidate inquiries compete for one boundary, one expensive inquiry is proposed while acting now is real, participants face further testimony, or arrival time is decisive.\n\nIt should govern this elaboration: expanding all 143 operations, expanding only the most misused, adding examples to the concise text, and testing that text with readers are rival next inquiries with different costs and gains. Do not rank inquiries serving different obligations as substitutes—a grievance duty is not outbid by a cheaper efficiency study. If comparing costs more than candidates differ, choose and proceed."
+    ],
+    "exclusion_conditions": [
+      "Comparison presupposes outcomes comparable across people and harms; where rights or grievances are at stake, present the distribution and let 6.0 deliberation decide. Novel probabilities may be unknowable; then output a robust choice across scenarios. Strongest objection: this reasoning undervalues evidence costly for marginalized groups to provide; ledgers mitigate, not dissolve, that. Hand the chosen inquiry to its domain, a no-inquiry result to 8.8.3, distributional conflicts to 8.6. Never claim more comparability than inputs support."
+    ],
+    "dependencies": null,
+    "complementary_operations": [
+      "8.4.2"
+    ],
+    "alternative_operations": null,
+    "handoff_conditions": [
+      "Comparison presupposes outcomes comparable across people and harms; where rights or grievances are at stake, present the distribution and let 6.0 deliberation decide. Novel probabilities may be unknowable; then output a robust choice across scenarios. Strongest objection: this reasoning undervalues evidence costly for marginalized groups to provide; ledgers mitigate, not dissolve, that. Hand the chosen inquiry to its domain, a no-inquiry result to 8.8.3, distributional conflicts to 8.6. Never claim more comparability than inputs support."
+    ],
+    "epistemic_limitations": [
+      "Comparison presupposes outcomes comparable across people and harms; where rights or grievances are at stake, present the distribution and let 6.0 deliberation decide. Novel probabilities may be unknowable; then output a robust choice across scenarios. Strongest objection: this reasoning undervalues evidence costly for marginalized groups to provide; ledgers mitigate, not dissolve, that. Hand the chosen inquiry to its domain, a no-inquiry result to 8.8.3, distributional conflicts to 8.6. Never claim more comparability than inputs support."
+    ],
+    "completion_criteria": [
+      "What action follows each result? Does it arrive before the decision hardens? Who pays for delay and participation, and what work is displaced? Are the numbers defensible? Check that acting now was included, the result-action map is written, timeliness has been checked, burden and displacement are stated by group, and the ranking or sequence is recorded with its thresholds. Reopen the inquiry when costs, horizon, or boundary change, or when an interim result crosses a threshold."
+    ],
+    "reopening_conditions": [
+      "Reopen the inquiry when costs, horizon, or boundary change, or when an interim result crosses a threshold."
+    ]
+  },
+  "scholarly_provenance": [
+    {
+      "source_id": "opportunity",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Compare the next inquiries: Expected action change or avoided loss; Cost, burden, delay and obligations; Priority of next inquiry. Component-level rationale: Compares expected contribution of additional inquiry with time, burden and opportunity cost; independent obligations can override pure economy. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    },
+    {
+      "source_id": "decision",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Compare the next inquiries: Expected action change or avoided loss; Cost, burden, delay and obligations; Priority of next inquiry. Component-level rationale: Compares expected contribution of additional inquiry with time, burden and opportunity cost; independent obligations can override pure economy. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    }
+  ],
+  "contract_review": {
+    "input_classification": "provisional information slots; missing evidence must remain explicit",
+    "criteria_form": "natural-language guidance; not machine predicates",
+    "execution_status": "not an executable operation"
+  }
+}

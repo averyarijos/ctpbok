@@ -1,0 +1,131 @@
+{
+  "id": "5.7.3",
+  "name": "Create a dimension of choice",
+  "domain_id": "5.0",
+  "component_id": "5.7",
+  "source": {
+    "edition": "2.0",
+    "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+    "path": "pages/5-0-analysis-of-possibility/5-7-discovery-and-intellectual-creativity.md",
+    "blob_sha": "06fcf797bc256ef8ac21336105014deff8d835b4",
+    "line_start": 167,
+    "line_end": 232,
+    "route": "5-7-discovery-and-intellectual-creativity.html#5-7-3-create-a-dimension-of-choice"
+  },
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "status": "draft normalized natural-language contract; formal semantics and author review pending",
+  "source_fields": {
+    "in_practice": "Ask which feature every existing proposal holds constant. Split a bundled right, change the timing of a commitment, or make a fixed boundary negotiable, and sketch an experiment that could expose a previously invisible option.",
+    "definition": "Creating a dimension of choice identifies a feature every existing proposal, the status quo included, holds constant, establishes whether that constant is a constraint, an endorsed commitment, or a habit, and converts it into a dimension with at least two settings differing in feasible action, cost, or distribution. Unlike 5.3, which varies recognized dimensions, it creates a dimension where none was recognized, and it hands that dimension to 5.3 and 5.6 with a sketched exposing experiment.",
+    "purpose": "Proposals that appear to compete often agree on what matters most. Rivals may differ in cost, staffing, and technology while all assuming the same eligibility boundary, moment of commitment, or bundle of rights assigned to the same actor. This operation finds a wall and converts it into a dimension: a feature taking more than one setting, along which genuinely different arrangements become visible.\n\nIt is the deliberate counterpart to 5.3 parametric thinking. Section 5.3 varies recognized dimensions, sweeping ranges and testing combinations; 5.7.3 creates a dimension where none was recognized — hence the direction here when 5.3 produces many variations of the same design.",
+    "key_distinctions": "**•**\tConstant: a feature invariant across all current proposals — genuine constraint, inherited habit, or old decision presenting as nature. Telling these apart is the first task.\n\n**•**\tDimension of choice: a feature reformulated to take at least two settings with different consequences. One changing nothing feasible is a relabeling, not a discovery.\n\n**•**\tBundled right: entitlements — use, exclusion, transfer, governance, income — assigned together to one holder; splitting assigns elements to different holders or conditions.\n\n**•**\tTiming of commitment: when a decision binds relative to when information arrives. Moving, staging, or making it reversible is often the cheapest new dimension.\n\n**•**\tNegotiable boundary: an eligibility, jurisdictional, or membership line treated as fixed, reformulated as a variable whose settings distribute inclusion and cost differently.",
+    "applicability_guidance": "Use it when proposals differ in detail but converge in outcome, a debate feels exhausted yet unsatisfying, every option burdens the same group the same way, or a comparison table's rows all concern means and none who decides, who is included, or when commitment occurs. Where the constant is a verified physical or legal constraint, classify it under 5.6 instead.",
+    "input_guidance": "You need existing proposals stated comparably, so shared features can be detected, since constants show far more easily across rivals than in one proposal, and the framing documents — briefs, eligibility rules, and funding conditions — where constants are written as givens. You also need an account of who bears the current constant's costs, since a feature invisible to designers is often conspicuous to those it excludes (4.2), and a judgment of which features law, physics, or rights constrain versus precedent alone; unknown cases go to 5.6 as questions, assumed neither way.",
+    "procedure_guidance": "**1.**\tAssemble proposals side by side, including the status quo; constants shared with it are least visible and often most consequential.\n\n**2.**\tList what does not vary across rights, timing, boundaries, unit of allocation, decision-maker, and bearer of risk, in plain language without customary justifications.\n\n**3.**\tInterrogate each constant's status: physics, law, an endorsed rights commitment, or habit? Evidence decides; contested cases go to 5.6.1.\n\n**4.**\tChoose one constant to convert — the one whose variation most changes who can act, who is included, or when commitment binds, not the easiest to vary.\n\n**5.**\tApply a conversion move: split the bundled right, retime or stage the commitment, or make the boundary negotiable, sketching at least two settings concretely enough to have consequences.\n\n**6.**\tCheck the dimension is real: settings must differ in feasible action, cost, or distribution; if they collapse to one arrangement, choose another constant.\n\n**7.**\tSketch the exposing experiment: the smallest trial or paper exercise (7.5) revealing whether the new option performs, who observes, and what counts as the dimension mattering.\n\n**8.**\tReturn the dimension to the toolkit: 5.3 for systematic variation, 5.6 for modal classification, before any Domain 6 ranking.",
+    "tools_and_techniques": "Section 10 recommends assumption reversal: state a fixed feature's alternative as a setting and trace consequences seriously, not as provocation. It is fast; its distortion is false symmetry — a reversal may be incoherent or rights-violating, and the operation must say so rather than treating all reversals as available. Substitutes must preserve the sequence: identify the constant, establish its status, convert to settings with differing consequences, sketch a test.",
+    "output_and_quality_guidance": "The output is a new dimension with at least two settings, the replaced constant and its status, and a sketched experiment. It passes these tests: the constant was genuinely shared, status quo included; settings differ in action or distribution, not only description; floors mistaken for habits — or habits for floors — are explicitly adjudicated; and the experiment could show the dimension worthless, not only valuable.",
+    "worked_example": "A school district's after-school proposals differ in provider, curriculum, and cost per place, but all allocate by individual application, first-come, for a full term. The audit surfaces three constants: unit (individual child), commitment (whole term), boundary (single school).\n\nConverting timing yields staged commitment — places claimed in shorter blocks with renewal — changing who can use provision around irregular work schedules. Converting the unit yields household allocation, changing the burden of multiple applications. The exposing experiment: one term in a few schools offering block renewal, observing uptake among families who previously applied and withdrew.",
+    "failure_modes_and_corrections": "In novelty for its own sake, dimensions change vocabulary but no feasible action, while reversing a floor presents removal of a rights protection as creativity, which step 3 prevents. Varying the easy constant rather than the consequential one wastes the operation, and a dimension without an experiment ranks the new option before any test shows it real. Finally, elaboration as delay audits constants indefinitely when the space is already adequate; proportionality (8.8) governs generation's length.",
+    "limits_and_handoffs": "The operation cannot show new settings feasible, reachable, or desirable; 5.6 classifies, 6.5 compares, 6.6 judges, 7.5 tests. The standing objection — any constant can be questioned, licensing infinite regress — is answered by selection discipline (step 4) and the reality check (step 6): convert what changes action, prove settings differ, stop. Hand off at earned strength: a dimension worth varying and an experiment worth running, not a vindicated alternative.",
+    "review_and_closure": "What does every proposal, status quo included, hold constant? Which constants are constraints, endorsed commitments, or habits? What split, retiming, or boundary change creates settings with genuinely different consequences? What small experiment shows whether the new option matters?",
+    "completion_check": "The review is complete when one dimension, its settings, and an exposing experiment are recorded for 5.3 and 5.6; reopen when the experiment reports."
+  },
+  "procedure_steps": [
+    {
+      "number": 1,
+      "text": "Assemble proposals side by side, including the status quo; constants shared with it are least visible and often most consequential."
+    },
+    {
+      "number": 2,
+      "text": "List what does not vary across rights, timing, boundaries, unit of allocation, decision-maker, and bearer of risk, in plain language without customary justifications."
+    },
+    {
+      "number": 3,
+      "text": "Interrogate each constant's status: physics, law, an endorsed rights commitment, or habit? Evidence decides; contested cases go to 5.6.1."
+    },
+    {
+      "number": 4,
+      "text": "Choose one constant to convert — the one whose variation most changes who can act, who is included, or when commitment binds, not the easiest to vary."
+    },
+    {
+      "number": 5,
+      "text": "Apply a conversion move: split the bundled right, retime or stage the commitment, or make the boundary negotiable, sketching at least two settings concretely enough to have consequences."
+    },
+    {
+      "number": 6,
+      "text": "Check the dimension is real: settings must differ in feasible action, cost, or distribution; if they collapse to one arrangement, choose another constant."
+    },
+    {
+      "number": 7,
+      "text": "Sketch the exposing experiment: the smallest trial or paper exercise (7.5) revealing whether the new option performs, who observes, and what counts as the dimension mattering."
+    },
+    {
+      "number": 8,
+      "text": "Return the dimension to the toolkit: 5.3 for systematic variation, 5.6 for modal classification, before any Domain 6 ranking."
+    }
+  ],
+  "semantic_metadata": {
+    "question_types": [
+      "creative-discovery",
+      "constructive or trace inquiry"
+    ],
+    "applicable_objects": [
+      "Assumption shared by all proposals",
+      "Vary fixed dimension or unbundle right"
+    ],
+    "required_inputs": [
+      "current proposals",
+      "dimension held fixed",
+      "credible settings or separable rights"
+    ],
+    "optional_inputs": null,
+    "preconditions": [
+      "Use it when proposals differ in detail but converge in outcome, a debate feels exhausted yet unsatisfying, every option burdens the same group the same way, or a comparison table's rows all concern means and none who decides, who is included, or when commitment occurs. Where the constant is a verified physical or legal constraint, classify it under 5.6 instead."
+    ],
+    "expected_outputs": [
+      "New dimension of choice"
+    ],
+    "output_quality_criteria": [
+      "The output is a new dimension with at least two settings, the replaced constant and its status, and a sketched experiment. It passes these tests: the constant was genuinely shared, status quo included; settings differ in action or distribution, not only description; floors mistaken for habits — or habits for floors — are explicitly adjudicated; and the experiment could show the dimension worthless, not only valuable."
+    ],
+    "applicability_conditions": [
+      "Use it when proposals differ in detail but converge in outcome, a debate feels exhausted yet unsatisfying, every option burdens the same group the same way, or a comparison table's rows all concern means and none who decides, who is included, or when commitment occurs. Where the constant is a verified physical or legal constraint, classify it under 5.6 instead."
+    ],
+    "exclusion_conditions": [
+      "The operation cannot show new settings feasible, reachable, or desirable; 5.6 classifies, 6.5 compares, 6.6 judges, 7.5 tests. The standing objection — any constant can be questioned, licensing infinite regress — is answered by selection discipline (step 4) and the reality check (step 6): convert what changes action, prove settings differ, stop. Hand off at earned strength: a dimension worth varying and an experiment worth running, not a vindicated alternative."
+    ],
+    "dependencies": null,
+    "complementary_operations": [],
+    "alternative_operations": null,
+    "handoff_conditions": [
+      "The operation cannot show new settings feasible, reachable, or desirable; 5.6 classifies, 6.5 compares, 6.6 judges, 7.5 tests. The standing objection — any constant can be questioned, licensing infinite regress — is answered by selection discipline (step 4) and the reality check (step 6): convert what changes action, prove settings differ, stop. Hand off at earned strength: a dimension worth varying and an experiment worth running, not a vindicated alternative."
+    ],
+    "epistemic_limitations": [
+      "The operation cannot show new settings feasible, reachable, or desirable; 5.6 classifies, 6.5 compares, 6.6 judges, 7.5 tests. The standing objection — any constant can be questioned, licensing infinite regress — is answered by selection discipline (step 4) and the reality check (step 6): convert what changes action, prove settings differ, stop. Hand off at earned strength: a dimension worth varying and an experiment worth running, not a vindicated alternative."
+    ],
+    "completion_criteria": [
+      "The review is complete when one dimension, its settings, and an exposing experiment are recorded for 5.3 and 5.6; reopen when the experiment reports."
+    ],
+    "reopening_conditions": null
+  },
+  "scholarly_provenance": [
+    {
+      "source_id": "creativity",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Create a dimension of choice: Assumption shared by all proposals; Vary fixed dimension or unbundle right; New dimension of choice. Component-level rationale: Surprise, analogical mapping and altering fixed choices generate alternatives; novelty does not establish value or viability. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    },
+    {
+      "source_id": "design",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Create a dimension of choice: Assumption shared by all proposals; Vary fixed dimension or unbundle right; New dimension of choice. Component-level rationale: Surprise, analogical mapping and altering fixed choices generate alternatives; novelty does not establish value or viability. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    }
+  ],
+  "contract_review": {
+    "input_classification": "provisional information slots; missing evidence must remain explicit",
+    "criteria_form": "natural-language guidance; not machine predicates",
+    "execution_status": "not an executable operation"
+  }
+}

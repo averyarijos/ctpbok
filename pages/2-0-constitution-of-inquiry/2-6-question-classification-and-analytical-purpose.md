@@ -8,6 +8,12 @@ folder: 2-0-constitution-of-inquiry
 
 ## 2.6 Question classification and analytical purpose
 
+[Scholarly context and related literature](scholarly-reading-map.html#lineage-2-6).
+
+![Consider 2.6.1 Separate the questions in relation to 2.6.2 Specify an adequate answer; outcome: Question classification and analytical purpose — complementary focus areas.](images/v3-dev/method-2-6-question-classification-and-analytical-purpose.png)
+
+*Analytical aid: Consider 2.6.1 Separate the questions in relation to 2.6.2 Specify an adequate answer; outcome: Question classification and analytical purpose — complementary focus areas.*
+
 **What would an adequate answer let us do?**
 
 [**Quick reference   /   Table 10.2.6**](10-2-constitution-of-inquiry.html#table-10-2-6-question-classification-and-analytical-purpose-2-6)     /     [**Analytical purpose**](a-glossary-index.html#a-glossary-index)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
@@ -35,6 +41,10 @@ Within Domain 2, this component is the hinge between constituting an inquiry and
 It also protects neighboring components — standpoint (2.5) supplies accounts whose weight depends on the question they are asked to answer, and abstraction (2.7) must retain whatever the question type requires. Performed early and revisited when scope drifts, classification is among the highest-leverage minutes in any inquiry.
 
 ### 2.6.1 Separate the questions
+
+![Consider Descriptive or causal question in relation to Normative or practical question; outcome: Separate questions and required evidence.](images/v3-dev/method-2-6-1.png)
+
+*Analytical aid: Consider Descriptive or causal question in relation to Normative or practical question; outcome: Separate questions and required evidence.*
 
 [**Quick reference  2.6.1**](10-2-constitution-of-inquiry.html#table-10-2-6-question-classification-and-analytical-purpose-2-6)      /      [**Review questions**](2-6-question-classification-and-analytical-purpose.html#2-6-1-separate-the-questions)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 
@@ -103,6 +113,10 @@ What is, why, what it means, what could be, what ought to be, or what can be don
 **Completion check.**  The review is complete when the request is preserved, components are typed with required justifications, dependencies ordered, and set-asides explicit. Reopen the inquiry when discussion stalls despite new evidence or scope drifts to a new question type.
 
 ### 2.6.2 Specify an adequate answer
+
+![Intended use of inquiry; Warrant and resolution criteria; Adequate answer specification.](images/v3-dev/method-2-6-2.png)
+
+*Analytical aid: Intended use of inquiry; Warrant and resolution criteria; Adequate answer specification.*
 
 [**Quick reference  2.6.2**](10-2-constitution-of-inquiry.html#table-10-2-6-question-classification-and-analytical-purpose-2-6)      /      [**Review questions**](2-6-question-classification-and-analytical-purpose.html#2-6-2-specify-an-adequate-answer)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 

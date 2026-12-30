@@ -8,6 +8,10 @@ folder: authors-note
 
 # Author’s Note
 
+![Consider Plural traditions and lived experience in relation to Critical reflection and shared intellectual resources; outcome: Enlargement of intellectual agency.](images/v3-dev/method-authors-note.png)
+
+*Analytical aid: Consider Plural traditions and lived experience in relation to Critical reflection and shared intellectual resources; outcome: Enlargement of intellectual agency.*
+
 The Critical Technical Pluralism Body of Knowledge (CTPBOK) originated from a deeply personal and normative aspiration: the desire to see a better world.
 
 Throughout my intellectual and personal development, I have inhabited diverse philosophical, religious, and political traditions. I have been a Buddhist, a Catholic, an atheist, and a Marxist. Each of these traditions has contributed to my understanding of humanity, reality, suffering, morality, knowledge, and the possibilities of social transformation. None has exhausted my understanding of the world, yet none has been without something valuable to teach me.

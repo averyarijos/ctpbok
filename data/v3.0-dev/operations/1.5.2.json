@@ -1,0 +1,128 @@
+{
+  "id": "1.5.2",
+  "name": "Standing and justification",
+  "domain_id": "1.0",
+  "component_id": "1.5",
+  "source": {
+    "edition": "2.0",
+    "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+    "path": "pages/1-0-foundations/1-5-normative-transparency.md",
+    "blob_sha": "2865955accca887c41aed57539c17f6417cc2547",
+    "line_start": 95,
+    "line_end": 160,
+    "route": "1-5-normative-transparency.html#1-5-2-standing-and-justification"
+  },
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "status": "draft normalized natural-language contract; formal semantics and author review pending",
+  "source_fields": {
+    "in_practice": "Ask who may challenge the standard and what reasons they could reasonably demand. A manager, for example, can authorize a target within an organization while still owing an account of the burdens that target imposes on others.",
+    "definition": "Standing-and-justification analysis maps, for a stated standard, the affected parties' burdens, benefits, and decision rights in order to determine who may challenge the standard itself and what account is owed to burden-bearers who lack decision rights, including any non-tradable constraint aggregate benefit cannot answer. It establishes who is owed justification, not what the standard should be, and standing entitles a party to an answer rather than to prevail.",
+    "purpose": "Operation 1.5.1 makes a standard visible; this asks what visibility does not settle: by what right is it applied to these people, and to whom must its costs be justified? A target can be clearly stated, honestly measured, and genuinely met, yet imposed by gainers on burden-bearers who were never asked. This operation prevents transparency collapsing into mere candor — frank announcement of terms others must accept — by distinguishing authority to decide from obligation to answer.\n\nIn practice, the operation identifies whose objections must be answered for a conclusion to be complete, which representation gaps weaken a judgment despite sound evidence, and where disagreement really concerns who was entitled to set the terms. It follows 1.5.1 and hands off to 4.5 and 6.10, where binding value claims must state their grounds, force, and authorization.",
+    "key_distinctions": "•\tStanding is the entitlement to challenge a standard and receive an answer, and it is distinct from merely being affected; many affected parties lack it, and naming that gap is often the main finding.\n\n•\tAuthorization is the formal right to decide, whereas justification is the reasons owed to those bound by the decision; the first can be complete while the second is still owing, and conflating them is the central error here.\n\n•\tA burden is a cost of meeting a standard, such as time, unpredictability, or risk, and burdens and benefits usually fall on different parties.\n\n•\tRepresentation is the presence of a party's concerns where the standard was set; without power to alter the outcome, it amounts only to consultation.\n\n•\tA non-tradable constraint is a right or commitment that is not exchangeable for aggregate gain, and it bounds where net-benefit justification is even admissible.",
+    "applicability_guidance": "Use it whenever a standard binds people other than its setters, burdens and benefits fall on different parties, or a decision is defended solely by authority — especially where affected parties are diffuse or dependent, so their absence is predictable. A standard one sets for one's own work needs little of it. Standing entitles a party to an answer, not to prevail.",
+    "input_guidance": "(1) The standard from 1.5.1. (2) Affected parties, including those reached by indirect effects. (3) Decision rights held — set, amend, appeal, comply, exit. (4) The distribution of burdens and benefits. (5) Rights constraining trade-offs. Where distribution is unknown, say so: an unmapped burden is not a zero burden.",
+    "procedure_guidance": "**1.**\tList the affected, including gainers, dependents, and future applicants.\n\n**2.**\tMap decision rights for each: set, consulted, can appeal, can exit, or only comply. The pattern, not any single entry, is the finding.\n\n**3.**\t**Assign burdens and benefits to their bearers.** Record suspected but unmeasured burdens as unmeasured, not omitted.\n\n**4.**\tIdentify who may challenge the standard itself, through what channel, with what realistic prospect of success.\n\n**5.**\tState the justification owed to burdened parties without decision rights: why this standard and distribution, what alternatives were rejected, what recourse exists.\n\n**6.**\t**Mark non-tradables.** If a burden crosses such a line, aggregate benefit does not answer the objection.\n\n**7.**\tRecord the gaps — unrepresented parties, unmeasured burdens, justifications not yet given — as qualifications traveling with the conclusion.",
+    "tools_and_techniques": "Section 10 recommends standing analysis: who bears each cost, who can object, who must answer. Its distortion is formalism — treating a listed channel as effective standing when dependence makes it unusable; ask whether it has ever changed an outcome. A burden-and-benefit table with decision-rights columns preserves the inference compactly.",
+    "output_and_quality_guidance": "A justification map: per party, burdens, benefits, decision rights, justification owed, gaps. It passes if every burden has a bearer and every bearer without decision rights has a stated account owed. A legitimate negative result — no justification offered, no channel exists — should be reported plainly, not softened into a call for better communication.",
+    "worked_example": "A benefits office adopts deciding claims within ten working days, partly by closing claims whose documents are not supplied within five. Premise (1.5.1): speed counts as improvement. Affected: straightforward claimants, who gain; claimants whose documents sit with employers or clinics, bearing a deadline they do not control; staff, gaining a clearer queue but absorbing conflict; managers, gaining a met target.\n\nRights: managers set the standard, staff were consulted, claimants may appeal a closure but cannot challenge the five-day rule. Justification owed to the second group: why five days, why closure rather than pause, what happens when delay is another institution's. If subsistence support is non-tradable, closure for a third party's delay crosses a line faster averages cannot redeem. Contrast a rota a team sets for itself: standing is present, justification thin, operation concludes quickly.",
+    "failure_modes_and_corrections": "In authority substitution, an objection is answered by citing the right to decide, when the objection was about the reasons owed. Consultation inflation counts any meeting as representation, regardless of whether it could change anything. Aggregate absolution cites net benefit against an objection about distribution or about a non-tradable constraint, which net benefit does not answer.\n\nStanding maximalism is the mirror error: every affected party is treated as holding a veto, so no standard can be set at all, when standing requires an answer rather than unanimity. And decorative listing names the stakeholders while leaving every gap the listing revealed unaddressed in the conclusion.",
+    "limits_and_handoffs": "This operation establishes who is owed an account, not what the standard should be. The objection that in large systems everyone is affected is answered by degree: concentrated, involuntary burdens without recourse generate the strongest claims, though the boundary is contestable and should be stated. Hand off to 4.5, 6.3, and 6.10. Showing that justification is owed does not show that none could be given.",
+    "review_and_closure": "Who bears each cost? Who can challenge the standard itself? What account could each burdened party demand, and has it been given? What cannot be traded away?",
+    "completion_check": "The review is complete when burdens, rights, justifications, and gaps qualify the conclusion. Reopen the inquiry when burdens shift or a channel proves paper-only."
+  },
+  "procedure_steps": [
+    {
+      "number": 1,
+      "text": "List the affected, including gainers, dependents, and future applicants."
+    },
+    {
+      "number": 2,
+      "text": "Map decision rights for each: set, consulted, can appeal, can exit, or only comply. The pattern, not any single entry, is the finding."
+    },
+    {
+      "number": 3,
+      "text": "**Assign burdens and benefits to their bearers.** Record suspected but unmeasured burdens as unmeasured, not omitted."
+    },
+    {
+      "number": 4,
+      "text": "Identify who may challenge the standard itself, through what channel, with what realistic prospect of success."
+    },
+    {
+      "number": 5,
+      "text": "State the justification owed to burdened parties without decision rights: why this standard and distribution, what alternatives were rejected, what recourse exists."
+    },
+    {
+      "number": 6,
+      "text": "**Mark non-tradables.** If a burden crosses such a line, aggregate benefit does not answer the objection."
+    },
+    {
+      "number": 7,
+      "text": "Record the gaps — unrepresented parties, unmeasured burdens, justifications not yet given — as qualifications traveling with the conclusion."
+    }
+  ],
+  "semantic_metadata": {
+    "question_types": [
+      "normative",
+      "comparative or discriminating inquiry"
+    ],
+    "applicable_objects": [
+      "Authority to set standard",
+      "Affected parties' standing and reasons"
+    ],
+    "required_inputs": [
+      "proposed standard",
+      "affected parties",
+      "authority and justification"
+    ],
+    "optional_inputs": null,
+    "preconditions": [
+      "Use it whenever a standard binds people other than its setters, burdens and benefits fall on different parties, or a decision is defended solely by authority — especially where affected parties are diffuse or dependent, so their absence is predictable. A standard one sets for one's own work needs little of it. Standing entitles a party to an answer, not to prevail."
+    ],
+    "expected_outputs": [
+      "Justifiable or contested evaluation"
+    ],
+    "output_quality_criteria": [
+      "A justification map: per party, burdens, benefits, decision rights, justification owed, gaps. It passes if every burden has a bearer and every bearer without decision rights has a stated account owed. A legitimate negative result — no justification offered, no channel exists — should be reported plainly, not softened into a call for better communication."
+    ],
+    "applicability_conditions": [
+      "Use it whenever a standard binds people other than its setters, burdens and benefits fall on different parties, or a decision is defended solely by authority — especially where affected parties are diffuse or dependent, so their absence is predictable. A standard one sets for one's own work needs little of it. Standing entitles a party to an answer, not to prevail."
+    ],
+    "exclusion_conditions": [
+      "This operation establishes who is owed an account, not what the standard should be. The objection that in large systems everyone is affected is answered by degree: concentrated, involuntary burdens without recourse generate the strongest claims, though the boundary is contestable and should be stated. Hand off to 4.5, 6.3, and 6.10. Showing that justification is owed does not show that none could be given."
+    ],
+    "dependencies": null,
+    "complementary_operations": [],
+    "alternative_operations": null,
+    "handoff_conditions": [
+      "This operation establishes who is owed an account, not what the standard should be. The objection that in large systems everyone is affected is answered by degree: concentrated, involuntary burdens without recourse generate the strongest claims, though the boundary is contestable and should be stated. Hand off to 4.5, 6.3, and 6.10. Showing that justification is owed does not show that none could be given.",
+      "6.10.3: If authority to impose standards is contested, investigate representation, refusal, approval and appeal."
+    ],
+    "epistemic_limitations": [
+      "This operation establishes who is owed an account, not what the standard should be. The objection that in large systems everyone is affected is answered by degree: concentrated, involuntary burdens without recourse generate the strongest claims, though the boundary is contestable and should be stated. Hand off to 4.5, 6.3, and 6.10. Showing that justification is owed does not show that none could be given."
+    ],
+    "completion_criteria": [
+      "The review is complete when burdens, rights, justifications, and gaps qualify the conclusion. Reopen the inquiry when burdens shift or a channel proves paper-only."
+    ],
+    "reopening_conditions": null
+  },
+  "scholarly_provenance": [
+    {
+      "source_id": "ethics",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Standing and justification: Authority to set standard; Affected parties' standing and reasons; Justifiable or contested evaluation. Component-level rationale: Makes action-guiding premises and the standing to contest them explicit; neither descriptive analysis nor stakeholder elicitation settles normative legitimacy. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    },
+    {
+      "source_id": "stakeholders",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Standing and justification: Authority to set standard; Affected parties' standing and reasons; Justifiable or contested evaluation. Component-level rationale: Makes action-guiding premises and the standing to contest them explicit; neither descriptive analysis nor stakeholder elicitation settles normative legitimacy. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    }
+  ],
+  "contract_review": {
+    "input_classification": "provisional information slots; missing evidence must remain explicit",
+    "criteria_form": "natural-language guidance; not machine predicates",
+    "execution_status": "not an executable operation"
+  }
+}

@@ -8,6 +8,10 @@ folder: 10-0-tools-and-techniques-for-thinking-and-analysis
 
 ## 10.8 Meta-methodological integration
 
+![Consider Operation selection and integration in relation to Conflict, economy, closure and evaluation; outcome: Select tools to coordinate inquiry.](images/v3-dev/method-10-8-meta-methodological-integration.png)
+
+*Analytical aid: Consider Operation selection and integration in relation to Conflict, economy, closure and evaluation; outcome: Select tools to coordinate inquiry.*
+
 8.X Integrated use. Input — partial findings, competing methods, and the cost of further inquiry. Process — connect levels, resolve genuine conflicts, test the contribution of methods, and set conditions for closure. Output — a synthesis identifying what follows, what remains unsettled, and when to reopen the inquiry.
 
 Review.  Ask an independent reader to reconstruct the decisive inference; a missing warrant sends the inquiry back to 1.7. The tables in this section are quick-reference summaries. Each row compresses the full textbook entry for the operation in Domain 8, so where a cell and the full entry appear to differ, the entry governs. Inputs carry their source, scope, and uncertainty, and outputs state both the form the result takes and the quality marker that shows it is complete. A narrower claim, a well-defined disagreement, or a reason to stop can each be a complete output.

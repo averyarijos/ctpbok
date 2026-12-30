@@ -1,0 +1,127 @@
+{
+  "id": "5.1.2",
+  "name": "Change the conditions of choice",
+  "domain_id": "5.0",
+  "component_id": "5.1",
+  "source": {
+    "edition": "2.0",
+    "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+    "path": "pages/5-0-analysis-of-possibility/5-1-possibilistic-thinking.md",
+    "blob_sha": "3c2f917d67d6f975d2411c3d15cbb568a78d0aec",
+    "line_start": 105,
+    "line_end": 168,
+    "route": "5-1-possibilistic-thinking.html#5-1-2-change-the-conditions-of-choice"
+  },
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "status": "draft normalized natural-language contract; formal semantics and author review pending",
+  "source_fields": {
+    "in_practice": "Distinguish selecting among available options from creating an option. A federation that pools maintenance expertise, for example, may make local ownership practical where each small organization could never retain a specialist alone.",
+    "definition": "Changing the conditions of choice is the operation that, for an option unavailable under present conditions, identifies the specific blocking condition and the enabling change in capacity, permission, coordination, or resources that would make it practical, together with that change's supplier and sustaining cost. Unlike 5.1.1, which recombines within present conditions, its output is a conditional possibility that must keep its enabling condition attached.",
+    "purpose": "Some options are absent because a background condition blocks them: a missing capacity, a withheld permission, coordination costs falling on whoever moves first, or a resource existing only at unreachable scale. Selecting among available options accepts that condition as fixed; this operation treats it as a variable.\n\nA rejected option then becomes diagnostic: “too small alone” points to pooling, “not allowed” to whoever grants permission, “no one will go first” to coordination. Unlike 5.1.1, which recombines within present conditions, this operation alters a boundary of the space. Its output is conditional—a possibility plus its enabling change—handed to 5.6 and Domain 7.",
+    "key_distinctions": "**•**\tA blocking condition is the specific circumstance making an option impractical, named more precisely than “the system” or “lack of resources.”\n\n**•**\tAn enabling change alters capacity, permission, coordination, or resources to relax the block. It is itself an intervention with costs and an owner.\n\n**•**\tConstraint relaxation (§10) imagines a constraint loosened to see what becomes possible; it differs from assuming the constraint away with no one to loosen it.\n\n**•**\tA conditional possibility becomes practical if a stated change occurs. It is neither presently available nor merely conceivable, and must keep its condition attached when cited.",
+    "applicability_guidance": "Use it when a desirable option was rejected for a contingent-sounding reason—scale, permission, timing, coordination, a missing skill—or when every available option shares a defect traceable to one background condition. Use it briefly to test whether “impossible” means physically impossible or merely unprovided for.\n\nAvoid it when the block is a genuine physical or safety limit, when the enabling change requires the very outcome it should enable, or when the mandate fixes conditions and the honest move is recording the constraint. Do not let a conditional possibility postpone a decision owed among present options.",
+    "input_guidance": "You need (1) the unavailable option described as assignments (5.1.1 helps); (2) the stated reason it is unavailable, with source—rule, budget, capacity, custom, or assumption; (3) who controls the blocking condition and what changing it would require of them; and (4) any precedent where the condition was changed elsewhere. If the rejection reason is unknown, discover it first; otherwise enabling changes aim at imaginary blocks. Where control is disputed, record the dispute rather than assuming one gatekeeper.",
+    "procedure_guidance": "**1.**\tState the unavailable option precisely, in functions and obligations, not aspiration.\n\n**2.**\t**Name the blocking condition.** Convert “not feasible” into a specific claim: which capacity, permission, cost, or coordination fails.\n\n**3.**\tClassify the block provisionally—physical, technical, material, institutional, opposition, or custom (full classification: 5.6.1). Do not treat custom as natural law.\n\n**4.**\t**Imagine the relaxation.** What capacity, permission, or coordination would remove the block, who could supply it, and what would they accept in return?\n\n**5.**\t**Check for displaced blocks.** Pooling creates governance questions; permission creates compliance duties. Record the next block.\n\n**6.**\t**Price the enabling change.** What it consumes—money, time, authority, trust—and who bears the cost of sustaining it.\n\n**7.**\t**Restate conditionally.** “Option X becomes practical if change Y is made and sustained by actor Z,” in every later citation.",
+    "tools_and_techniques": "Section 10 recommends constraint relaxation: loosening a named constraint to see which options appear, then identifying who could supply the loosening. A block-and-supplier table—each condition beside its controller and their requirements—keeps it concrete. Its distortion is costlessness: imagining a constraint gone feels free. Counter it by pricing the change and naming its sustainer. A precedent from a comparable setting may substitute when it shows the same inference more concretely.",
+    "output_and_quality_guidance": "Output: a conditional possibility with its enabling change, supplier, and sustaining cost. It passes when the block is specific enough to check, the change is something an identifiable actor could in principle do, and displaced blocks are acknowledged. A complete negative result shows the block is not relaxable by anyone in scope—a physical limit, or a permission nobody in the inquiry can grant or influence—converting vague impossibility into a located one.",
+    "worked_example": "Several small rural libraries reject evening digital-help sessions: none can retain a specialist alone, and generalist staff are stretched. Selecting among available options means choosing which library goes without. Changing the condition identifies the block— specialist capacity at small scale—and its remedy: a federation pools funds for one specialist rotating among branches, with shared scheduling and booking rules.\n\nEvening help at each branch becomes practical conditionally, if the federation sustains the post, agrees rotation fairness, and covers travel. New blocks appear—priority clashes, succession when the specialist leaves—and are recorded, not wished away. A branch that cannot be heated safely in winter is the contrasting negative result: pooling relaxes nothing there.",
+    "failure_modes_and_corrections": "In wishful relaxation, the option is reported as available once it is imagined unblocked; keep the condition attached instead. In an unowned enabling change, \"someone should fund it\" names no supplier, so name a supplier and their requirements. Single-block thinking stops at the first removed obstacle, while regress proposes a change needing the same missing capacity, so trace the dependency until it grounds out or fails. Finally, delay by possibility avoids choosing among present options; state which decision the conditional option does not affect.",
+    "limits_and_handoffs": "This operation cannot show the enabling change will happen, its supplier will agree, or the created option is worth its sustaining cost. The strongest objection: conditions are changed by power, not analysis, and identifying a gatekeeper does not move them. Correct—and why the output is conditional, with strategy and authorization belonging to Domain 7 and the actors. Hand the option-plus-change pair to 5.6, to 5.5 if new interfaces need design, and to 6.5 for comparison with options needing no enabling change. Never report a conditional possibility without its condition.",
+    "review_and_closure": "What exactly blocks this option, and who controls that condition? What capacity, permission, or coordination would remove the block, supplied by whom? What new block then appears?",
+    "completion_check": "The review is complete when the block is specific, the enabling change has a supplier and sustaining cost, displaced blocks are recorded, and the result is stated conditionally. Reopen the inquiry when control of the condition changes or a supplier emerges or withdraws."
+  },
+  "procedure_steps": [
+    {
+      "number": 1,
+      "text": "State the unavailable option precisely, in functions and obligations, not aspiration."
+    },
+    {
+      "number": 2,
+      "text": "**Name the blocking condition.** Convert “not feasible” into a specific claim: which capacity, permission, cost, or coordination fails."
+    },
+    {
+      "number": 3,
+      "text": "Classify the block provisionally—physical, technical, material, institutional, opposition, or custom (full classification: 5.6.1). Do not treat custom as natural law."
+    },
+    {
+      "number": 4,
+      "text": "**Imagine the relaxation.** What capacity, permission, or coordination would remove the block, who could supply it, and what would they accept in return?"
+    },
+    {
+      "number": 5,
+      "text": "**Check for displaced blocks.** Pooling creates governance questions; permission creates compliance duties. Record the next block."
+    },
+    {
+      "number": 6,
+      "text": "**Price the enabling change.** What it consumes—money, time, authority, trust—and who bears the cost of sustaining it."
+    },
+    {
+      "number": 7,
+      "text": "**Restate conditionally.** “Option X becomes practical if change Y is made and sustained by actor Z,” in every later citation."
+    }
+  ],
+  "semantic_metadata": {
+    "question_types": [
+      "alternative-generation",
+      "constructive or trace inquiry"
+    ],
+    "applicable_objects": [
+      "Current feasible options",
+      "Change skills, resources, rules or authority"
+    ],
+    "required_inputs": [
+      "current option set",
+      "blocking conditions",
+      "possible changes to enabling resources or rules"
+    ],
+    "optional_inputs": null,
+    "preconditions": [
+      "Use it when a desirable option was rejected for a contingent-sounding reason—scale, permission, timing, coordination, a missing skill—or when every available option shares a defect traceable to one background condition. Use it briefly to test whether “impossible” means physically impossible or merely unprovided for.\n\nAvoid it when the block is a genuine physical or safety limit, when the enabling change requires the very outcome it should enable, or when the mandate fixes conditions and the honest move is recording the constraint. Do not let a conditional possibility postpone a decision owed among present options."
+    ],
+    "expected_outputs": [
+      "Newly enabled alternatives"
+    ],
+    "output_quality_criteria": [
+      "Output: a conditional possibility with its enabling change, supplier, and sustaining cost. It passes when the block is specific enough to check, the change is something an identifiable actor could in principle do, and displaced blocks are acknowledged. A complete negative result shows the block is not relaxable by anyone in scope—a physical limit, or a permission nobody in the inquiry can grant or influence—converting vague impossibility into a located one."
+    ],
+    "applicability_conditions": [
+      "Use it when a desirable option was rejected for a contingent-sounding reason—scale, permission, timing, coordination, a missing skill—or when every available option shares a defect traceable to one background condition. Use it briefly to test whether “impossible” means physically impossible or merely unprovided for.\n\nAvoid it when the block is a genuine physical or safety limit, when the enabling change requires the very outcome it should enable, or when the mandate fixes conditions and the honest move is recording the constraint. Do not let a conditional possibility postpone a decision owed among present options."
+    ],
+    "exclusion_conditions": [
+      "This operation cannot show the enabling change will happen, its supplier will agree, or the created option is worth its sustaining cost. The strongest objection: conditions are changed by power, not analysis, and identifying a gatekeeper does not move them. Correct—and why the output is conditional, with strategy and authorization belonging to Domain 7 and the actors. Hand the option-plus-change pair to 5.6, to 5.5 if new interfaces need design, and to 6.5 for comparison with options needing no enabling change. Never report a conditional possibility without its condition."
+    ],
+    "dependencies": null,
+    "complementary_operations": [],
+    "alternative_operations": null,
+    "handoff_conditions": [
+      "This operation cannot show the enabling change will happen, its supplier will agree, or the created option is worth its sustaining cost. The strongest objection: conditions are changed by power, not analysis, and identifying a gatekeeper does not move them. Correct—and why the output is conditional, with strategy and authorization belonging to Domain 7 and the actors. Hand the option-plus-change pair to 5.6, to 5.5 if new interfaces need design, and to 6.5 for comparison with options needing no enabling change. Never report a conditional possibility without its condition."
+    ],
+    "epistemic_limitations": [
+      "This operation cannot show the enabling change will happen, its supplier will agree, or the created option is worth its sustaining cost. The strongest objection: conditions are changed by power, not analysis, and identifying a gatekeeper does not move them. Correct—and why the output is conditional, with strategy and authorization belonging to Domain 7 and the actors. Hand the option-plus-change pair to 5.6, to 5.5 if new interfaces need design, and to 6.5 for comparison with options needing no enabling change. Never report a conditional possibility without its condition."
+    ],
+    "completion_criteria": [
+      "The review is complete when the block is specific, the enabling change has a supplier and sustaining cost, displaced blocks are recorded, and the result is stated conditionally. Reopen the inquiry when control of the condition changes or a supplier emerges or withdraws."
+    ],
+    "reopening_conditions": null
+  },
+  "scholarly_provenance": [
+    {
+      "source_id": "capability",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Change the conditions of choice: Current feasible options; Change skills, resources, rules or authority; Newly enabled alternatives. Component-level rationale: Recombines functions and alters enabling conditions to generate options; conceivable configurations are not necessarily feasible. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    },
+    {
+      "source_id": "design",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Change the conditions of choice: Current feasible options; Change skills, resources, rules or authority; Newly enabled alternatives. Component-level rationale: Recombines functions and alters enabling conditions to generate options; conceivable configurations are not necessarily feasible. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    }
+  ],
+  "contract_review": {
+    "input_classification": "provisional information slots; missing evidence must remain explicit",
+    "criteria_form": "natural-language guidance; not machine predicates",
+    "execution_status": "not an executable operation"
+  }
+}

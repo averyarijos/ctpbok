@@ -8,6 +8,12 @@ folder: 5-0-analysis-of-possibility
 
 ## 5.3 Parametric and configurational thinking
 
+[Scholarly context and related literature](scholarly-reading-map.html#lineage-5-3).
+
+![Consider 5.3.1 Vary a dimension in relation to 5.3.2 Test combinations; outcome: Parametric and configurational thinking — complementary focus areas.](images/v3-dev/method-5-3-parametric-and-configurational-thinking.png)
+
+*Analytical aid: Consider 5.3.1 Vary a dimension in relation to 5.3.2 Test combinations; outcome: Parametric and configurational thinking — complementary focus areas.*
+
 **Which combinations of settings could work together?**
 
 [**Quick reference   /   Table 10.5.3**](10-5-analysis-of-possibility.html#table-10-5-3-parametric-and-configurational-thinking-5-3)     /     [**Configuration**](c-glossary-index.html#c-glossary-index)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
@@ -33,6 +39,10 @@ This component becomes central when debate is polarized around labels, when a re
 Its outputs—response patterns, promising ranges, candidate configurations, incompatibility rules—are inputs to judgment, not judgments: showing an effect changes across a range does not say where on the range anyone should choose to be.
 
 ### 5.3.1 Vary a dimension
+
+![Reference configuration; Variation of one dimension; Effect across values and thresholds.](images/v3-dev/method-5-3-1.png)
+
+*Analytical aid: Reference configuration; Variation of one dimension; Effect across values and thresholds.*
 
 [**Quick reference  5.3.1**](10-5-analysis-of-possibility.html#table-10-5-3-parametric-and-configurational-thinking-5-3)      /      [**Review questions**](5-3-parametric-and-configurational-thinking.html#5-3-1-vary-a-dimension)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 
@@ -99,6 +109,10 @@ What exactly varies, and who controls its setting? Where does the effect reverse
 **Completion check.**  The review is complete when dimension and range are stated, intermediate settings examined, thresholds located or their absence noted, degree and kind separated, and conjectured segments labeled. Reopen the inquiry when a background setting changes or evidence arrives from an untested segment. Where constitutive scope changes, record the boundary, mediation and warrant before extending the result.
 
 ### 5.3.2 Test combinations
+
+![Consider Parameter change with setting A in relation to Same change with setting B; outcome: Interactions and viable combinations.](images/v3-dev/method-5-3-2.png)
+
+*Analytical aid: Consider Parameter change with setting A in relation to Same change with setting B; outcome: Interactions and viable combinations.*
 
 [**Quick reference  5.3.2**](10-5-analysis-of-possibility.html#table-10-5-3-parametric-and-configurational-thinking-5-3)      /      [**Review questions**](5-3-parametric-and-configurational-thinking.html#5-3-2-test-combinations)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 

@@ -8,6 +8,8 @@ folder: 1-0-foundations
 
 ## 1.4 Pluralism and non-monism
 
+[Scholarly context and related literature](scholarly-reading-map.html#lineage-1-4).
+
 ![Figure 1.3   The timetable and the rider’s account can both be accurate. Checking actual connections reveals what each account explains (§1.4).](images/figure-1-3.png)
 
 **Figure 1.3**   The timetable and the rider’s account can both be accurate. Checking actual connections reveals what each account explains (§1.4).
@@ -39,6 +41,10 @@ Within Domain 1, this component governs how inquiry opens and narrows: it licens
 It becomes central whenever a field has a dominant framework, a contested problem, affected parties whose experience the official account does not capture, or a solution being exported across contexts. Its characteristic output is not a longer list of views but a sorted one: what was admitted and why, what competes, what complements, and what evidence would decide.
 
 ### 1.4.1 Admission of perspectives
+
+![Consider Candidate perspective in relation to What it reveals or changes; outcome: Admit only relevant contribution.](images/v3-dev/method-1-4-1.png)
+
+*Analytical aid: Consider Candidate perspective in relation to What it reveals or changes; outcome: Admit only relevant contribution.*
 
 [**Quick reference  1.4.1**](10-1-foundations.html#table-10-1-4-pluralism-and-non-monism-1-4)      /      [**Review questions**](1-4-pluralism-and-non-monism.html#1-4-1-admission-of-perspectives)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 
@@ -99,6 +105,10 @@ What does the current frame exclude? Which perspective would most discomfort it,
 **Completion check.**  The review is complete when every candidate has a recorded decision with grounds and each admission names its expected contribution. Reopen the inquiry when anomalies accumulate, a new affected party appears, or a set-aside perspective gains evidence.
 
 ### 1.4.2 Discrimination among claims
+
+![Consider Claim A with stated scope in relation to Claim B with stated scope; outcome: Compatible contributions or discriminating test.](images/v3-dev/method-1-4-2.png)
+
+*Analytical aid: Consider Claim A with stated scope in relation to Claim B with stated scope; outcome: Compatible contributions or discriminating test.*
 
 [**Quick reference  1.4.2**](10-1-foundations.html#table-10-1-4-pluralism-and-non-monism-1-4)      /      [**Review questions**](1-4-pluralism-and-non-monism.html#1-4-2-discrimination-among-claims)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 

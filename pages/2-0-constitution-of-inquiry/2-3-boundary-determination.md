@@ -8,6 +8,8 @@ folder: 2-0-constitution-of-inquiry
 
 ## 2.3 Boundary determination
 
+[Scholarly context and related literature](scholarly-reading-map.html#lineage-2-3).
+
 ![Figure 2.2   Including applicants reverses the conclusion about time saved. State whose time the comparison covers before reporting a gain (§2.3).](images/figure-2-2.png)
 
 **Figure 2.2**   Including applicants reverses the conclusion about time saved. State whose time the comparison covers before reporting a gain (§2.3).
@@ -41,6 +43,10 @@ Within Domain 2, this component sits after problematization (2.1) and conceptual
 It becomes central whenever an intervention can shift burdens rather than remove them, whenever eligibility or geography defines the counted population, and whenever effects plausibly arrive after the reporting period ends. Its outputs hand forward to dependency tracing (3.5) and to the critical interrogation of naturalized arrangements (4.3): a boundary that systematically excludes the same group is no longer only a methodological choice.
 
 ### 2.3.1 Locate exclusions
+
+![Proposed system boundary; Flows crossing boundary; Material exclusions and scope correction.](images/v3-dev/method-2-3-1.png)
+
+*Analytical aid: Proposed system boundary; Flows crossing boundary; Material exclusions and scope correction.*
 
 [**Quick reference  2.3.1**](10-2-constitution-of-inquiry.html#table-10-2-3-boundary-determination-2-3)      /      [**Review questions**](2-3-boundary-determination.html#2-3-1-locate-exclusions)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 
@@ -95,6 +101,10 @@ What crosses this boundary, in each direction, and who receives it? Who is just 
 **Completion check.**  The review is complete when the boundary is stated per dimension, one flow is traced across it, each exclusion has a disposition, and conclusions carry their boundary. Reopen the inquiry when a new group appears at the edge or a sentinel measure moves.
 
 ### 2.3.2 Check sensitivity to scope
+
+![Consider Original scope in relation to Wider time, population or system scope; outcome: Stable or boundary-sensitive finding.](images/v3-dev/method-2-3-2.png)
+
+*Analytical aid: Consider Original scope in relation to Wider time, population or system scope; outcome: Stable or boundary-sensitive finding.*
 
 [**Quick reference  2.3.2**](10-2-constitution-of-inquiry.html#table-10-2-3-boundary-determination-2-3)      /      [**Review questions**](2-3-boundary-determination.html#2-3-2-check-sensitivity-to-scope)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 

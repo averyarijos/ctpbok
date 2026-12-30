@@ -8,6 +8,10 @@ folder: introduction-to-the-critical-technical-pluralism-body-of-knowledge-ctpbo
 
 ## 14. Constitutive revisability and methodological validation
 
+![Current reference and practice; Comparative evidence, criticism and feedback; Provisional refinement of methods.](images/v3-dev/method-14-constitutive-revisability-and-methodological-validation.png)
+
+*Analytical aid: Current reference and practice; Comparative evidence, criticism and feedback; Provisional refinement of methods.*
+
 The CTPBOK is founded upon the principle of constitutive revisability.
 
 Under that principle, its concepts, classifications, intellectual operations, methodological guidance, and foundational commitments remain open to criticism, refinement, extension, consolidation, or replacement.

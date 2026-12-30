@@ -1,0 +1,136 @@
+{
+  "id": "8.8.3",
+  "name": "Close proportionately",
+  "domain_id": "8.0",
+  "component_id": "8.8",
+  "source": {
+    "edition": "2.0",
+    "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+    "path": "pages/8-0-meta-methodological-integration/8-8-methodological-economy-and-closure.md",
+    "blob_sha": "d291c0fc400b112f723de4d257ccfc28d630b461",
+    "line_start": 159,
+    "line_end": 218,
+    "route": "8-8-methodological-economy-and-closure.html#8-8-3-close-proportionately"
+  },
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "status": "draft normalized natural-language contract; formal semantics and author review pending",
+  "source_fields": {
+    "in_practice": "For a reversible step, specify a monitoring signal and a way back. For a lasting commitment, seek stronger independent challenge. End the current inquiry when further accessible evidence would make no material difference within the decision horizon and minimum obligations are met. Name a condition for reopening.",
+    "definition": "Closing proportionately ends a current inquiry when further accessible evidence would make no material difference within the decision horizon and minimum obligations are met, matching safeguards to reversibility as experienced by those affected: a monitored signal and resourced way back for reversible steps, stronger independent challenge for lasting commitments. Its output is a closure rationale with an owned, observable reopening condition; it establishes that stopping was warranted now, never that the conclusion is correct.",
+    "purpose": "Inquiries rarely end because uncertainty reaches zero; they end because someone decides, explicitly or by drift, that enough is known. Drift—lapsed funding, moved attention, elaboration without a stopping rule—leaves affected people unable to tell what was concluded or what would reopen it. Proportionate closure makes ending a judgment matched to reversibility, stakes, and obligations, with a noticeable reopening condition.\n\nIt completes 8.8 and executes 8.4, supplying the economic warrant for stopping now. Its record lets 8.9 later validate or indict stopping. Closure is of the current inquiry, not the question, grievance, or record.",
+    "key_distinctions": "Reversibility is the practical ability to undo a step and restore what it changed, judged from affected people's position; a policy reversible for an agency may be irreversible for someone who lost housing under it. A monitoring signal is a pre-specified observable showing that closure was wrong or conditions have changed, and a way back is a resourced, authorized reversal route, not a theoretical possibility.\n\nMinimum obligations must be discharged before closing, regardless of information value. Material difference means a change in choice, scope, or remedy within the decision horizon, and independent challenge is scrutiny by someone without a stake in the conclusion, scaled to the commitment. Closing the record, finally, differs from closing a decision.",
+    "applicability_guidance": "Use it at deadlines or diminishing returns, and before lasting commitments harden. Each entry of this elaboration should close when further elaboration would make no material difference to reader judgment, and the project should name its reopening signal: readers misusing distinctions the concise text handled, or ignoring the elaboration. Do not close with obligations unmet; expense justifies sequencing, not silent waiver. Record exhaustion or pressure honestly if either is the real reason.",
+    "input_guidance": "Six things are needed: (1) the boundary and comparison from 8.8.1–8.8.2, what further evidence could change and at what cost; (2) reversibility per affected group, including irreparable harms; (3) minimum obligations and their status; (4) observable monitoring signals, who can see them, at what interval, with what lag; (5) the decision horizon and hardening points; (6) available independent challengers. Unobservable signals make steps less reversible than claimed; close more cautiously.",
+    "procedure_guidance": "**1.**\tState what is closing—this inquiry, for this decision, within this horizon—and what is not: grievances, records, future questions.\n\n**2.**\tVerify obligations: discharge, schedule with owner and date, or record leaving one unmet.\n\n**3.**\tAudit reversibility group by group: who could undo the step, at what cost, how long restoration takes, what no reversal repairs.\n\n**4.**\tFor genuinely reversible steps, specify signal, observer, trigger threshold, and resourced way back. An unwatched signal is no safeguard.\n\n**5.**\tFor lasting commitments, commission independent challenge with access to accounts and freedom to recommend delay.\n\n**6.**\tConfirm further accessible evidence would make no material difference within the horizon, per 8.8.2. If a cheap, timely inquiry could cross the boundary, closing is premature.\n\n**7.**\tName an observable reopening condition, assign someone able to notice it, and state which inquiry resumes. “Keep under review” does not satisfy the operation.\n\n**8.**\tRecord rationale, safeguards, dissent, and expected outcomes where affected parties can reach them, for later 8.9 review.",
+    "tools_and_techniques": "The stopping rule (§10.8.8) pre-states when inquiry ends: duties met, remaining information value below cost, actual reversibility checked for those affected. Stating it before results arrive prevents stopping when findings turn inconvenient. A reversibility audit tests ways back against authority, resources, and time.\n\nTrigger design converts reopening conditions into signals with owners and thresholds. Independent challenge review scales scrutiny to commitment. A closure record preserves rationale and expectations. A sunset clause can replace an unreliable signal; good intentions replace neither.",
+    "output_and_quality_guidance": "A closure rationale with safeguards and review trigger: decision, inquiry ended, obligations discharged or scheduled, reversibility by group, signal and way back or challenge obtained, reopening condition and owner. It passes when affected parties know what reopens the question and who would notice. A complete negative result refuses closure and specifies what would make it proportionate.",
+    "worked_example": "A workplace pilots new shift-scheduling software for three months, called fully reversible by management. From workers' positions, schedules affect childcare, second jobs, and rest; restoring old software does not restore a lost childcare place, so reversibility is partial and uneven. Existing grievances are answered, not folded into evaluation.\n\nThe pre-fixed signal—shifts changed with under a week's notice, reported fortnightly—pauses the pilot past a threshold; old rosters are retained. Worker representatives review signal data, not only management's summary. The record states the pilot shows notice rates under current demand, not peak season; peak-season performance becomes a reopening condition, not a surprise. Likewise, entries close with a reopening signal: confusion, misuse, non-use.",
+    "failure_modes_and_corrections": "Paper reversibility lacks authority, resources, or time. Asymmetric reversibility counts reversal costs for decision-makers only. Obligation shedding uses closure to drop grievances or records. Monitoring theater names signals nobody observes or may act on.\n\nClosure as verdict quotes the stopping of inquiry as proof that the question was settled. Elaboration without a stopping rule is the CTP form: entries grow, each addition defensible, the aggregate displacing practice and generating false alarms about adequate simpler work, violating economy while expounding it. The correction is to re-run the stopping rule in public.",
+    "limits_and_handoffs": "Closure cannot guarantee signals are noticed where harmed people lack record access. Acceptable error risk is a normative judgment for 6.0 and 8.6, which closure should expose, not absorb. Strongest objection: stopping rules entrench the status quo. Make reopening cheap: low thresholds, preserved records, scheduled review. Hand the record to 8.4, monitoring results to 8.5, surprises to 8.9. Closure establishes only that further inquiry was not warranted now, never that the conclusion is correct.",
+    "review_and_closure": "Is reversibility equally real for everyone? What must still be answered as a duty? Who watches the signal, and what may they do when it fires? Check that the closure scope is stated, obligations are verified, reversibility is audited by group, a signal, way back, or challenge is in place, the reopening condition is owned, and the record is accessible. Reopen the inquiry when the signal crosses its threshold, obligations surface, or outcomes diverge from those recorded.",
+    "completion_check": null
+  },
+  "procedure_steps": [
+    {
+      "number": 1,
+      "text": "State what is closing—this inquiry, for this decision, within this horizon—and what is not: grievances, records, future questions."
+    },
+    {
+      "number": 2,
+      "text": "Verify obligations: discharge, schedule with owner and date, or record leaving one unmet."
+    },
+    {
+      "number": 3,
+      "text": "Audit reversibility group by group: who could undo the step, at what cost, how long restoration takes, what no reversal repairs."
+    },
+    {
+      "number": 4,
+      "text": "For genuinely reversible steps, specify signal, observer, trigger threshold, and resourced way back. An unwatched signal is no safeguard."
+    },
+    {
+      "number": 5,
+      "text": "For lasting commitments, commission independent challenge with access to accounts and freedom to recommend delay."
+    },
+    {
+      "number": 6,
+      "text": "Confirm further accessible evidence would make no material difference within the horizon, per 8.8.2. If a cheap, timely inquiry could cross the boundary, closing is premature."
+    },
+    {
+      "number": 7,
+      "text": "Name an observable reopening condition, assign someone able to notice it, and state which inquiry resumes. “Keep under review” does not satisfy the operation."
+    },
+    {
+      "number": 8,
+      "text": "Record rationale, safeguards, dissent, and expected outcomes where affected parties can reach them, for later 8.9 review."
+    }
+  ],
+  "semantic_metadata": {
+    "question_types": [
+      "method-economy",
+      "comparative or discriminating inquiry"
+    ],
+    "applicable_objects": [
+      "Remaining uncertainty and stakes",
+      "Cost of more inquiry and irreversibility"
+    ],
+    "required_inputs": [
+      "current warranted judgment",
+      "residual uncertainty",
+      "consequences, reversibility and inquiry cost"
+    ],
+    "optional_inputs": null,
+    "preconditions": [
+      "Use it at deadlines or diminishing returns, and before lasting commitments harden. Each entry of this elaboration should close when further elaboration would make no material difference to reader judgment, and the project should name its reopening signal: readers misusing distinctions the concise text handled, or ignoring the elaboration. Do not close with obligations unmet; expense justifies sequencing, not silent waiver. Record exhaustion or pressure honestly if either is the real reason."
+    ],
+    "expected_outputs": [
+      "Proportionate closure and monitoring"
+    ],
+    "output_quality_criteria": [
+      "A closure rationale with safeguards and review trigger: decision, inquiry ended, obligations discharged or scheduled, reversibility by group, signal and way back or challenge obtained, reopening condition and owner. It passes when affected parties know what reopens the question and who would notice. A complete negative result refuses closure and specifies what would make it proportionate."
+    ],
+    "applicability_conditions": [
+      "Use it at deadlines or diminishing returns, and before lasting commitments harden. Each entry of this elaboration should close when further elaboration would make no material difference to reader judgment, and the project should name its reopening signal: readers misusing distinctions the concise text handled, or ignoring the elaboration. Do not close with obligations unmet; expense justifies sequencing, not silent waiver. Record exhaustion or pressure honestly if either is the real reason."
+    ],
+    "exclusion_conditions": [
+      "Closure cannot guarantee signals are noticed where harmed people lack record access. Acceptable error risk is a normative judgment for 6.0 and 8.6, which closure should expose, not absorb. Strongest objection: stopping rules entrench the status quo. Make reopening cheap: low thresholds, preserved records, scheduled review. Hand the record to 8.4, monitoring results to 8.5, surprises to 8.9. Closure establishes only that further inquiry was not warranted now, never that the conclusion is correct."
+    ],
+    "dependencies": null,
+    "complementary_operations": [
+      "8.4.1"
+    ],
+    "alternative_operations": null,
+    "handoff_conditions": [
+      "Closure cannot guarantee signals are noticed where harmed people lack record access. Acceptable error risk is a normative judgment for 6.0 and 8.6, which closure should expose, not absorb. Strongest objection: stopping rules entrench the status quo. Make reopening cheap: low thresholds, preserved records, scheduled review. Hand the record to 8.4, monitoring results to 8.5, surprises to 8.9. Closure establishes only that further inquiry was not warranted now, never that the conclusion is correct."
+    ],
+    "epistemic_limitations": [
+      "Closure cannot guarantee signals are noticed where harmed people lack record access. Acceptable error risk is a normative judgment for 6.0 and 8.6, which closure should expose, not absorb. Strongest objection: stopping rules entrench the status quo. Make reopening cheap: low thresholds, preserved records, scheduled review. Hand the record to 8.4, monitoring results to 8.5, surprises to 8.9. Closure establishes only that further inquiry was not warranted now, never that the conclusion is correct."
+    ],
+    "completion_criteria": [
+      "Is reversibility equally real for everyone? What must still be answered as a duty? Who watches the signal, and what may they do when it fires? Check that the closure scope is stated, obligations are verified, reversibility is audited by group, a signal, way back, or challenge is in place, the reopening condition is owned, and the record is accessible. Reopen the inquiry when the signal crosses its threshold, obligations surface, or outcomes diverge from those recorded."
+    ],
+    "reopening_conditions": [
+      "Check that the closure scope is stated, obligations are verified, reversibility is audited by group, a signal, way back, or challenge is in place, the reopening condition is owned, and the record is accessible.",
+      "Reopen the inquiry when the signal crosses its threshold, obligations surface, or outcomes diverge from those recorded."
+    ]
+  },
+  "scholarly_provenance": [
+    {
+      "source_id": "decision",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Close proportionately: Remaining uncertainty and stakes; Cost of more inquiry and irreversibility; Proportionate closure and monitoring. Component-level rationale: Compares expected contribution of additional inquiry with time, burden and opportunity cost; independent obligations can override pure economy. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    },
+    {
+      "source_id": "risk",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Close proportionately: Remaining uncertainty and stakes; Cost of more inquiry and irreversibility; Proportionate closure and monitoring. Component-level rationale: Compares expected contribution of additional inquiry with time, burden and opportunity cost; independent obligations can override pure economy. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    }
+  ],
+  "contract_review": {
+    "input_classification": "provisional information slots; missing evidence must remain explicit",
+    "criteria_form": "natural-language guidance; not machine predicates",
+    "execution_status": "not an executable operation"
+  }
+}

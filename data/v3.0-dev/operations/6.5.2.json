@@ -1,0 +1,132 @@
+{
+  "id": "6.5.2",
+  "name": "Stress the arrangement",
+  "domain_id": "6.0",
+  "component_id": "6.5",
+  "source": {
+    "edition": "2.0",
+    "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+    "path": "pages/6-0-evaluation-and-intellectual-judgment/6-5-feasibility-viability-and-robustness-reasoning.md",
+    "blob_sha": "ba7efbc95de67b3d412f4d2473928d5808c1e7f0",
+    "line_start": 95,
+    "line_end": 166,
+    "route": "6-5-feasibility-viability-and-robustness-reasoning.html#6-5-2-stress-the-arrangement"
+  },
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "status": "draft normalized natural-language contract; formal semantics and author review pending",
+  "source_fields": {
+    "in_practice": "Remove a critical contributor or introduce a plausible disruption, and identify what continues, what degrades, how long recovery takes, and who bears the interruption. Compare performance during ordinary operation with performance during recovery, because the two are rarely alike.",
+    "definition": "Stressing the arrangement is the scenario operation that removes a load-bearing contributor or introduces another plausible disruption and traces the cascade through the arrangement's promised functions. Its characteristic output is a failure-condition statement: what continues, degrades, or stops, where the first breach occurs and with what margin, how long recovery takes, who bears the interruption, and what fallbacks exist; unlike distinguishing launch from continuity (6.5.1), it tests degraded operation rather than ordinary reproduction.",
+    "purpose": "Ordinary-operation analysis describes the arrangement on a good day. Arrangements live through absences, delays, surges, and failures. This operation addresses fragility discovered by experience rather than reasoning, converting surprises into known failure conditions with margins and fallbacks. It also corrects a predictable distortion: efficiency-optimized designs remove exactly the slack recovery requires.\n\nIt follows 6.5.1. Outputs feed 6.6 (redundancy cost versus disruption risk), 6.7 (interruptions fall hardest on those with fewest alternatives), and 7.2 (fallbacks built in, not improvised).",
+    "key_distinctions": "•\tA disruption is a plausible adverse change — a contributor removed, a delay, a surge — not a worst-case fantasy, and its plausibility is argued from the setting's history and structure.\n\n•\tDegradation is reduced function that continues, whereas collapse is function stopping; graceful degradation usually beats brittle peak performance.\n\n•\tMargin is the distance between ordinary load and the first breach: how much absence, delay, or surge is absorbed before a promise breaks.\n\n•\tRecovery time includes detecting the failure, deciding what to do, and rebuilding capacity, not merely repairing the broken part.\n\n•\tRedundancy duplicates capacity, whereas adaptability reconfigures it; they are different defenses with different costs.\n\n•\tA fallback is a pre-arranged degraded mode, such as reduced hours, a substitute supplier, or a manual procedure, not improvisation under pressure.",
+    "applicability_guidance": "Use it when dependents cannot absorb interruption, one contributor or supplier is load-bearing, or efficiency proposals would remove slack. Signals: \"only Maria knows how,\" single-source contracts, no unallocated time. Scale to stakes; skip for one-time actions without dependents; do not precede 6.5.1. Exclude implausible disruptions.",
+    "input_guidance": "You need (1) the continuity picture from 6.5.1, covering roles, flows, commitments, and which promises matter most; (2) a dependency map marking single points of failure among people, suppliers, funders, systems, and permissions; (3) a disruption set, each disruption with a plausibility argument drawn from past incidents, turnover, seasonality, or contractual exposure; (4) recovery resources, including substitutes, reserves, and authority to invoke fallbacks; and (5) a bearer map showing who depends on each function and what alternatives they have. Where recovery data are missing, assume a stated range and mark estimates as estimates.",
+    "procedure_guidance": "**1.**\t**Identify load-bearing elements.** Mark contributors or inputs whose removal stops or seriously degrades a promised function. These are the stress targets.\n\n**2.**\t**Select plausible disruptions.** Choose a small set — typically one removal, one delay, one surge — each with a brief plausibility argument.\n\n**3.**\t**Trace the cascade.** What continues, degrades, stops — and secondary effects: backlogs, quality loss, cascading absence.\n\n**4.**\t**Find first breach and margin.** Locate where a commitment to dependents first breaks, and how much disruption is absorbed before that point.\n\n**5.**\t**Estimate recovery.** Detection, decision, substitution, restoration: total the time, name who acts, compare recovery performance with ordinary.\n\n**6.**\t**Name the bearers.** For each degraded function, state who bears it, their alternatives, and whether burden concentrates on those least able to absorb it.\n\n**7.**\t**Specify fallbacks and triggers.** Define the degraded mode, who authorizes it, and what signal triggers it. A fallback nobody may invoke is a wish.\n\n**8.**\t**Combine where correlation is plausible.** Illness during a surge, funding delay during supplier failure — combine only where a mechanism links them, not as arbitrary stacking.",
+    "tools_and_techniques": "Section 10 recommends the scenario stress test: applying defined disruptions and tracing breach, margin, recovery. Its distortion is selection bias — feared scenarios crowding out mundane absence — so include one boring disruption. A single-point-of-failure checklist substitutes quickly; tabletop exercises reveal tacit dependencies at the cost of participants' time.",
+    "output_and_quality_guidance": "The output is a failure-condition statement: under these plausible disruptions, these functions degrade or stop, the first breach occurs here, recovery takes this long, these people bear it, and these fallbacks exist.\n\nThe tests are that every load-bearing element is removed at least once in analysis, each disruption carries a plausibility argument, bearers are named, and fallbacks have triggers and owners. A negative result — no credible fallback, or recovery longer than dependents can tolerate — is complete and decision-relevant, because it argues for redesign, redundancy, or a narrower promise.",
+    "worked_example": "A small home-care cooperative runs scheduling, payroll, and family communication through one experienced coordinator. Ordinary operation is smooth and cheap precisely because coordination is concentrated. Removing the coordinator for three weeks (illness) cascades: unfilled shifts, unnotified families, slipping payroll, aides leaving.\n\nFirst breach: family notification within forty-eight hours; margin zero. Bearers: clients without backup, aides living paycheck to paycheck. Fallbacks become requirements — trained deputy, documented procedures, a protocol any senior aide can run — repricing the low ordinary cost. A cross-trained agency absorbing the same absence confirms robustness instead.",
+    "failure_modes_and_corrections": "Catastrophe theater tests dramatic but implausible scenarios while ignoring routine absence. The hero assumption presumes improvisation, converting hope into an invisible fallback, and efficiency blindness celebrates slack removal without repricing the resulting fragility.\n\nBearer invisibility reports that \"service degrades\" without saying for whom, and recovery optimism counts repair time while forgetting detection, authorization, and backlog. CTP is misused when stress scenarios become a ritual appendix no decision references, or when scenarios multiply to postpone a choice the first breach already settles.",
+    "limits_and_handoffs": "This operation cannot enumerate unknown disruptions; it yields preparedness, not prediction. \"Redundancy is waste\" is sometimes true, but that trade-off (6.6) should be judged with failure conditions and bearers explicit, and acceptable risk, and for whom, is a normative question (6.3, 6.7). Never quote \"survived tested scenarios\" as \"robust\" without the set of scenarios attached.",
+    "review_and_closure": "What single removal stops us? What promise breaks first, and what margin precedes it? How long is recovery, honestly counted? Who bears the interruption, with what alternatives? What fallback exists, who triggers it, has it been rehearsed?",
+    "completion_check": "The review is complete when failure conditions, margins, bearers, and fallbacks are stated for a plausible set. Reopen after any real disruption, any change in load-bearing contributors, or when a fallback's owner leaves."
+  },
+  "procedure_steps": [
+    {
+      "number": 1,
+      "text": "**Identify load-bearing elements.** Mark contributors or inputs whose removal stops or seriously degrades a promised function. These are the stress targets."
+    },
+    {
+      "number": 2,
+      "text": "**Select plausible disruptions.** Choose a small set — typically one removal, one delay, one surge — each with a brief plausibility argument."
+    },
+    {
+      "number": 3,
+      "text": "**Trace the cascade.** What continues, degrades, stops — and secondary effects: backlogs, quality loss, cascading absence."
+    },
+    {
+      "number": 4,
+      "text": "**Find first breach and margin.** Locate where a commitment to dependents first breaks, and how much disruption is absorbed before that point."
+    },
+    {
+      "number": 5,
+      "text": "**Estimate recovery.** Detection, decision, substitution, restoration: total the time, name who acts, compare recovery performance with ordinary."
+    },
+    {
+      "number": 6,
+      "text": "**Name the bearers.** For each degraded function, state who bears it, their alternatives, and whether burden concentrates on those least able to absorb it."
+    },
+    {
+      "number": 7,
+      "text": "**Specify fallbacks and triggers.** Define the degraded mode, who authorizes it, and what signal triggers it. A fallback nobody may invoke is a wish."
+    },
+    {
+      "number": 8,
+      "text": "**Combine where correlation is plausible.** Illness during a surge, funding delay during supplier failure — combine only where a mechanism links them, not as arbitrary stacking."
+    }
+  ],
+  "semantic_metadata": {
+    "question_types": [
+      "feasibility-viability",
+      "constructive or trace inquiry"
+    ],
+    "applicable_objects": [
+      "Arrangement under disruption",
+      "Degradation, response and recovery"
+    ],
+    "required_inputs": [
+      "arrangement and performance commitments",
+      "plausible disruption",
+      "buffers and remedial capacity"
+    ],
+    "optional_inputs": null,
+    "preconditions": [
+      "Use it when dependents cannot absorb interruption, one contributor or supplier is load-bearing, or efficiency proposals would remove slack. Signals: \"only Maria knows how,\" single-source contracts, no unallocated time. Scale to stakes; skip for one-time actions without dependents; do not precede 6.5.1. Exclude implausible disruptions."
+    ],
+    "expected_outputs": [
+      "Robustness and borne burdens"
+    ],
+    "output_quality_criteria": [
+      "The output is a failure-condition statement: under these plausible disruptions, these functions degrade or stop, the first breach occurs here, recovery takes this long, these people bear it, and these fallbacks exist.\n\nThe tests are that every load-bearing element is removed at least once in analysis, each disruption carries a plausibility argument, bearers are named, and fallbacks have triggers and owners. A negative result — no credible fallback, or recovery longer than dependents can tolerate — is complete and decision-relevant, because it argues for redesign, redundancy, or a narrower promise."
+    ],
+    "applicability_conditions": [
+      "Use it when dependents cannot absorb interruption, one contributor or supplier is load-bearing, or efficiency proposals would remove slack. Signals: \"only Maria knows how,\" single-source contracts, no unallocated time. Scale to stakes; skip for one-time actions without dependents; do not precede 6.5.1. Exclude implausible disruptions."
+    ],
+    "exclusion_conditions": [
+      "This operation cannot enumerate unknown disruptions; it yields preparedness, not prediction. \"Redundancy is waste\" is sometimes true, but that trade-off (6.6) should be judged with failure conditions and bearers explicit, and acceptable risk, and for whom, is a normative question (6.3, 6.7). Never quote \"survived tested scenarios\" as \"robust\" without the set of scenarios attached."
+    ],
+    "dependencies": null,
+    "complementary_operations": [],
+    "alternative_operations": null,
+    "handoff_conditions": [
+      "This operation cannot enumerate unknown disruptions; it yields preparedness, not prediction. \"Redundancy is waste\" is sometimes true, but that trade-off (6.6) should be judged with failure conditions and bearers explicit, and acceptable risk, and for whom, is a normative question (6.3, 6.7). Never quote \"survived tested scenarios\" as \"robust\" without the set of scenarios attached.",
+      "5.6.2: Stress and recovery evidence can revise the known possibility frontier."
+    ],
+    "epistemic_limitations": [
+      "This operation cannot enumerate unknown disruptions; it yields preparedness, not prediction. \"Redundancy is waste\" is sometimes true, but that trade-off (6.6) should be judged with failure conditions and bearers explicit, and acceptable risk, and for whom, is a normative question (6.3, 6.7). Never quote \"survived tested scenarios\" as \"robust\" without the set of scenarios attached."
+    ],
+    "completion_criteria": [
+      "The review is complete when failure conditions, margins, bearers, and fallbacks are stated for a plausible set. Reopen after any real disruption, any change in load-bearing contributors, or when a fallback's owner leaves."
+    ],
+    "reopening_conditions": null
+  },
+  "scholarly_provenance": [
+    {
+      "source_id": "robust",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Stress the arrangement: Arrangement under disruption; Degradation, response and recovery; Robustness and borne burdens. Component-level rationale: Separates startup readiness, continuity and stress performance; readiness ratings are not lifecycle viability guarantees. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    },
+    {
+      "source_id": "risk",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Stress the arrangement: Arrangement under disruption; Degradation, response and recovery; Robustness and borne burdens. Component-level rationale: Separates startup readiness, continuity and stress performance; readiness ratings are not lifecycle viability guarantees. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    }
+  ],
+  "contract_review": {
+    "input_classification": "provisional information slots; missing evidence must remain explicit",
+    "criteria_form": "natural-language guidance; not machine predicates",
+    "execution_status": "not an executable operation"
+  }
+}

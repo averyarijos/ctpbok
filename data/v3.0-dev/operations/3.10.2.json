@@ -1,0 +1,121 @@
+{
+  "id": "3.10.2",
+  "name": "Move between part and whole",
+  "domain_id": "3.0",
+  "component_id": "3.10",
+  "source": {
+    "edition": "2.0",
+    "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+    "path": "pages/3-0-analysis-of-actuality/3-10-meaning-experience-and-aesthetic-judgment.md",
+    "blob_sha": "c19271352c73e64186bdc4a931c67f2ad270e225",
+    "line_start": 109,
+    "line_end": 176,
+    "route": "3-10-meaning-experience-and-aesthetic-judgment.html#3-10-2-move-between-part-and-whole"
+  },
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "status": "draft normalized natural-language contract; formal semantics and author review pending",
+  "source_fields": {
+    "in_practice": "Read a phrase against the surrounding account, then ask whether the phrase changes the meaning of the whole. Seek another use of the same expression and a dissenting interpretation within the same community.",
+    "definition": "Part-and-whole reading is the hermeneutic operation that interprets a phrase, image, or detail against its surrounding account, setting, and community, then asks how that part revises the meaning of the whole, testing the result against another use of the expression and a dissenting interpretation from within the same community. Its output is a contextual reading with unresolved ambiguity named, not a single meaning imposed on everyone who uses the expression. Preserve particular meanings while testing how the wider interpretive configuration is constituted and how it conditions experience.",
+    "purpose": "A phrase lifted from its account can be made to mean almost anything. Quoted alone, \"the door is always open\" invites a familiar meaning; read against the whole account, it may qualify, ironize, or overturn that meaning. This operation prevents interpretation from becoming extraction — taking the quotable part, discarding the governing context.\n\nIt also works in reverse: a single phrase can change what the whole account is about. Done well, it yields a contextual reading with unresolved ambiguity stated. It follows description (3.10.1) and precedes contesting a public narrative (4.5).",
+    "key_distinctions": "•\tThe part is a phrase, image, or detail singled out for attention. Its salience may come from the narrator or the interpreter, and which should be said.\n\n•\tThe whole is the surrounding account and, beyond it, the setting, history, and community in which the expression circulates.\n\n•\tThe hermeneutic movement reads part against whole, then whole again in light of part, until the reading stabilizes or the remaining tension is named.\n\n•\tAnother use is the same expression elsewhere, which tests whether a proposed meaning travels or is local to this occasion.\n\n•\tA dissenting interpretation is a rival reading from within the same community, not an outsider's correction. It marks where meaning is genuinely contested.\n\n•\tAmbiguity means more than one defensible reading. It is distinct from vagueness, and it is sometimes the finding itself.",
+    "applicability_guidance": "Use it when a phrase carries argumentative weight, in testimony, a slogan, a policy term, or a repeated expression, or when readers disagree about what an account means. A quick use checks one quotation against its paragraph, while a contested use gathers other uses and dissent. Do not use it to override a narrator's stated meaning with a cleverer one, or where the expression is a plain technical term with a settled definition. If no surrounding account exists, recover one first (3.10.1) or label the reading as unanchored.",
+    "input_guidance": "First, the passage and wider account, narrator's words distinguishable from commentary. Second, context: who spoke, to whom, on what occasion. Third, another use of the expression, ideally from the same community. Fourth, a dissenting interpretation from within that community, sought rather than awaited. If context or dissent cannot be obtained, say so: the reading is then one reader's construction, and the community's division remains unknowable.",
+    "procedure_guidance": "Establish the context before drawing a conclusion. Revisit earlier interpretations when new details emerge.\n\n**1.**\tIdentify the phrase and say why it was singled out — by the narrator's emphasis, repetition, or the interpreter's interest.\n\n**2.**\t**Read it against the surrounding account.** What does the context confirm, qualify, or contradict in the obvious reading?\n\n**3.**\tReverse the direction: if this phrase is taken seriously, what does the whole account now appear to be about? Note any change.\n\n**4.**\t**Seek another use of the expression.** Does the proposed meaning hold there, shift, or fail?\n\n**5.**\tSeek a dissenting interpretation within the same community and state it in its strongest form, not as a foil.\n\n**6.**\tRevise the reading to accommodate what survived, and name what remains ambiguous or contested.\n\n**7.**\tRecord which parts of the reading are the narrator's, which the community's, and which the interpreter's.",
+    "tools_and_techniques": "Section 10 recommends hermeneutic reading: read the passage within the whole account, revise the reading of the whole, and seek a dissenting interpretation. Its distortion is ingenuity, because the interpreter's satisfaction at a unifying reading can smooth away discordant detail. A concordance of the expression's uses helps test travel, and annotation that keeps rival readings side by side prevents premature closure. Substitution is acceptable when it preserves both directions of movement and the search for dissent, whereas a keyword count does not.",
+    "output_and_quality_guidance": "The output is a contextual reading and its unresolved ambiguity. It passes if the phrase is quoted with enough context to check the reading, another use was examined, and dissent is represented from within the community in recognizable form. Language that resists paraphrase should remain quoted rather than translated away. A complete negative result, in which the phrase means no more than it first appeared to or the community is irreconcilably divided, is a finding, and several readings may legitimately be left intact.",
+    "worked_example": "Warehouse workers repeatedly quote a manager's phrase, \"my door is always open.\" Alone, it reads as invitation. Against surrounding accounts — raising a scheduling problem is followed by fewer shifts; the open door means conversations are overheard — it acquires an ironic sense, and the whole becomes an account of the risks of speaking.\n\nAnother use complicates this: a longer-serving worker uses the phrase sincerely about a previous manager. A dissenting newer worker reads it as a test of who is naive enough to use it. The reading preserves all three; the division by experience is itself evidence, and no single gloss is imposed.",
+    "failure_modes_and_corrections": "Quote mining extracts the phrase that supports a prior conclusion. Context as decoration cites the whole account but lets it change nothing. Interpreter's triumph prefers the cleverest reading to the narrator's. False consensus reports one community meaning where dissent exists. The CTP-specific error is invoking the hermeneutic circle as a label while performing only one direction of it.",
+    "limits_and_handoffs": "Interpretation cannot settle what a phrase must mean for everyone, and participants may change their interpretation later; later readings supplement rather than falsify earlier ones. A reading also does not establish prevalence or motive: that many workers hear irony in a phrase requires further evidence beyond the accounts read. Contesting the public narrative built on such phrases passes to 4.5; weighing rival readings as explanations passes to 6.8. Never let a contextual reading claim the community's agreement where dissent was found — or not sought.",
+    "review_and_closure": "What does the surrounding account do to this phrase? What does the phrase do to the whole? Where else is the expression used, and who inside the community reads it differently?",
+    "completion_check": "The review is complete when both directions have been traversed, another use and a dissenting reading have been sought, ambiguity is named, and paraphrase-resistant language remains intact. Reopen the inquiry when a new use, a dissenting account, or the narrator's own revised reading appears. Where constitutive scope changes, record the boundary, mediation and warrant before extending the result."
+  },
+  "procedure_steps": [
+    {
+      "number": 1,
+      "text": "Identify the phrase and say why it was singled out — by the narrator's emphasis, repetition, or the interpreter's interest."
+    },
+    {
+      "number": 2,
+      "text": "**Read it against the surrounding account.** What does the context confirm, qualify, or contradict in the obvious reading?"
+    },
+    {
+      "number": 3,
+      "text": "Reverse the direction: if this phrase is taken seriously, what does the whole account now appear to be about? Note any change."
+    },
+    {
+      "number": 4,
+      "text": "**Seek another use of the expression.** Does the proposed meaning hold there, shift, or fail?"
+    },
+    {
+      "number": 5,
+      "text": "Seek a dissenting interpretation within the same community and state it in its strongest form, not as a foil."
+    },
+    {
+      "number": 6,
+      "text": "Revise the reading to accommodate what survived, and name what remains ambiguous or contested."
+    },
+    {
+      "number": 7,
+      "text": "Record which parts of the reading are the narrator's, which the community's, and which the interpreter's."
+    }
+  ],
+  "semantic_metadata": {
+    "question_types": [
+      "experiential-interpretive",
+      "comparative or discriminating inquiry"
+    ],
+    "applicable_objects": [
+      "Particular expression",
+      "Whole account and divergent reading"
+    ],
+    "required_inputs": [
+      "expression or part",
+      "surrounding whole",
+      "alternate interpretation or comparison"
+    ],
+    "optional_inputs": null,
+    "preconditions": [
+      "Use it when a phrase carries argumentative weight, in testimony, a slogan, a policy term, or a repeated expression, or when readers disagree about what an account means. A quick use checks one quotation against its paragraph, while a contested use gathers other uses and dissent. Do not use it to override a narrator's stated meaning with a cleverer one, or where the expression is a plain technical term with a settled definition. If no surrounding account exists, recover one first (3.10.1) or label the reading as unanchored."
+    ],
+    "expected_outputs": [
+      "Revised contextual interpretation"
+    ],
+    "output_quality_criteria": [
+      "The output is a contextual reading and its unresolved ambiguity. It passes if the phrase is quoted with enough context to check the reading, another use was examined, and dissent is represented from within the community in recognizable form. Language that resists paraphrase should remain quoted rather than translated away. A complete negative result, in which the phrase means no more than it first appeared to or the community is irreconcilably divided, is a finding, and several readings may legitimately be left intact."
+    ],
+    "applicability_conditions": [
+      "Use it when a phrase carries argumentative weight, in testimony, a slogan, a policy term, or a repeated expression, or when readers disagree about what an account means. A quick use checks one quotation against its paragraph, while a contested use gathers other uses and dissent. Do not use it to override a narrator's stated meaning with a cleverer one, or where the expression is a plain technical term with a settled definition. If no surrounding account exists, recover one first (3.10.1) or label the reading as unanchored."
+    ],
+    "exclusion_conditions": [
+      "Interpretation cannot settle what a phrase must mean for everyone, and participants may change their interpretation later; later readings supplement rather than falsify earlier ones. A reading also does not establish prevalence or motive: that many workers hear irony in a phrase requires further evidence beyond the accounts read. Contesting the public narrative built on such phrases passes to 4.5; weighing rival readings as explanations passes to 6.8. Never let a contextual reading claim the community's agreement where dissent was found — or not sought."
+    ],
+    "dependencies": null,
+    "complementary_operations": [],
+    "alternative_operations": null,
+    "handoff_conditions": [
+      "Interpretation cannot settle what a phrase must mean for everyone, and participants may change their interpretation later; later readings supplement rather than falsify earlier ones. A reading also does not establish prevalence or motive: that many workers hear irony in a phrase requires further evidence beyond the accounts read. Contesting the public narrative built on such phrases passes to 4.5; weighing rival readings as explanations passes to 6.8. Never let a contextual reading claim the community's agreement where dissent was found — or not sought."
+    ],
+    "epistemic_limitations": [
+      "Interpretation cannot settle what a phrase must mean for everyone, and participants may change their interpretation later; later readings supplement rather than falsify earlier ones. A reading also does not establish prevalence or motive: that many workers hear irony in a phrase requires further evidence beyond the accounts read. Contesting the public narrative built on such phrases passes to 4.5; weighing rival readings as explanations passes to 6.8. Never let a contextual reading claim the community's agreement where dissent was found — or not sought."
+    ],
+    "completion_criteria": [
+      "The review is complete when both directions have been traversed, another use and a dissenting reading have been sought, ambiguity is named, and paraphrase-resistant language remains intact. Reopen the inquiry when a new use, a dissenting account, or the narrator's own revised reading appears. Where constitutive scope changes, record the boundary, mediation and warrant before extending the result."
+    ],
+    "reopening_conditions": null
+  },
+  "scholarly_provenance": [
+    {
+      "source_id": "hermeneutics",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Move between part and whole: Particular expression; Whole account and divergent reading; Revised contextual interpretation. Component-level rationale: First-person description, part-whole interpretation and perceptual form offer distinct insights; experience does not establish population prevalence. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    }
+  ],
+  "contract_review": {
+    "input_classification": "provisional information slots; missing evidence must remain explicit",
+    "criteria_form": "natural-language guidance; not machine predicates",
+    "execution_status": "not an executable operation"
+  }
+}

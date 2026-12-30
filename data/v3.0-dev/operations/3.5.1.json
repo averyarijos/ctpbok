@@ -1,0 +1,121 @@
+{
+  "id": "3.5.1",
+  "name": "Dependency as an elementary relation",
+  "domain_id": "3.0",
+  "component_id": "3.5",
+  "source": {
+    "edition": "2.0",
+    "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+    "path": "pages/3-0-analysis-of-actuality/3-5-relational-and-systemic-thinking.md",
+    "blob_sha": "d7cad3f31eeb8c9d39b4711f1de2842d150964d3",
+    "line_start": 35,
+    "line_end": 102,
+    "route": "3-5-relational-and-systemic-thinking.html#3-5-1-dependency-as-an-elementary-relation"
+  },
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "status": "draft normalized natural-language contract; formal semantics and author review pending",
+  "source_fields": {
+    "in_practice": "Dependency is reliance. A dependency relation specifies who relies on whom or what, for which capability, under which conditions, and with what alternatives. Map the reverse reliance separately. Reciprocal reliance can coexist with sharply unequal power.",
+    "definition": "Dependency as an elementary relation is the mapping operation that specifies each directed reliance in a configuration: who relies on whom or what, for which capability, under which conditions, and with what alternatives and exit costs, with reverse reliance mapped as its own relation and never netted against the forward one. Tested by provider failure, its output is a dependency register and an exposure statement in which any claim about asymmetry is mediated by alternatives and exit costs; it establishes exposure and terms, not domination or exploitation. Identify the dependency bearer, provider, object, direction, and level at which the dependency matters.",
+    "purpose": "This operation addresses dependence invoked as vague atmosphere — \"they are dependent,\" \"everything is connected\" — supporting any conclusion and therefore none. Unmapped reliance hides fragility (a capability assumed present without identifying whose performance or permission it rests on) and leverage (a party presumed powerless may supply something the stronger party cannot replace). Specifying each relation makes exposure and terms of reliance checkable.\n\nIt is foundational within the component. Feedback analysis (3.5.2) is only as good as the relations it loops through, and productive interdependence — the systemic configuration of such relations — is these relations taken together, with their directions and alternatives intact. It supplies what 4.4 needs before pronouncing on power and what 7.3 needs before pressuring a provider.",
+    "key_distinctions": "**•**\tDependency is reliance: the fundamental primitive, the condition of a capability resting on another party or thing. Not a trait or synonym for connection.\n\n**•**\tA dependency relation is the elementary analytical unit: who relies on whom or what, for which capability, under which conditions, with what alternatives.\n\n**•**\tProductive interdependence is the systemic configuration of such relations, within which capabilities are jointly produced. It may be stable, fragile, equitable, or sharply unequal — not a sentiment of mutuality.\n\n**•**\tReverse reliance is reliance running the other way, mapped as its own relation. It is never netted against the forward relation.\n\n**•**\t**Asymmetry is inequality in the terms of reciprocal reliance.** It is not automatic domination; alternatives and exit costs mediate what it permits.\n\n**•**\t**Exit cost is what ending or replacing a relation costs.** A nominal alternative with prohibitive exit cost is not effective.",
+    "applicability_guidance": "Use it whenever a capability's presence is assumed: before signing, staffing, launching, withdrawing cooperation, or attributing power. Triggers: single points of failure, \"has no choice\" claims, and \"they need each other\" offered as proof of equal standing. Quick use names relations whose failure stops the work; high-stakes use maps every load-bearing relation fully. Where no capability rests on another party, contact is not reliance; where the question is why an outcome occurred, 3.6 leads.",
+    "input_guidance": "(1) The capability: what someone must be able to do, by when, and to what standard. (2) Contributors — people, organizations, infrastructure, permissions, and materials — identified from records and from practitioners, who know who actually gets called. (3) Conditions, such as timing, quality, authorization, payment, and goodwill. (4) Alternatives, with their availability, cost, and lead time. (5) Past failures. If alternatives cannot be established, record the relation as mapped but unpriced, and treat power claims as provisional.",
+    "procedure_guidance": "Identify the capability first. Then map the parties that supply or depend on it.\n\n**1.**\t**State the capability: what must be possible, for whom, and by when.** Capabilities that can fail observably generate testable relations.\n\n**2.**\t**Identify the providers.** Name who or what supplies each element, including permissions and information, because a capability can rest on a signature as completely as on a delivery.\n\n**3.**\t**Specify the conditions.** Record the terms on which provision continues — schedule, standard, price, authorization, goodwill — and which of them are enforceable rather than discretionary.\n\n**4.**\t**Map reverse reliance separately.** Specify what each provider relies on the relying party for, such as payment, legitimacy, volume, or labor, and never cancel the two directions against each other.\n\n**5.**\t**Assess alternatives and exit costs.** Identify substitutes, their lead time, and the switching costs, distinguishing alternatives in principle from alternatives reachable in time.\n\n**6.**\t**Test provider failure.** Ask what stops, how soon, and what the actual fallback is; this converts the map into an exposure statement.\n\n**7.**\t**Judge asymmetry through its mediation.** Only now compare the directions: who can credibly threaten withdrawal, who bears more from rupture, and over what horizon.",
+    "tools_and_techniques": "Section 10 recommends the dependency register: one row per directed relation — relying party, provider, capability, conditions, alternatives, exit cost, fallback. Its distortion is false completeness (rows exist only for relations someone entered), so pair it with the failure test. A directed diagram suits small configurations but equalizes arrows unless labels carry conditions. Substitution rule: any representation preserving direction, capability, conditions, and alternatives is acceptable; an undirected network diagram is not.",
+    "output_and_quality_guidance": "The output is the register plus an exposure statement: where failure bites first, and how asymmetry is mediated. It passes when every row names a capability that could observably fail, when reverse reliance has separate rows, when power claims trace to alternatives and exit costs, and when failure has been tested. A negative result — dependence shown to be mere contact, or asymmetry carrying little leverage — is finished output.",
+    "worked_example": "A tenant association relies on a legal-aid office for housing-court representation, under its intake criteria and two-week lead time; alternatives (unaffordable private counsel, self-representation) make exit cost high. Reverse reliance, mapped separately: the office relies on the association for documented clients, turnout evidencing community need to funders, and early warning of building-wide problems; walk-in clients are a weaker alternative.\n\nReciprocal reliance coexists with unequal power — the office can decline cases, the association cannot credibly go elsewhere — yet asymmetry is mediated: documentation and turnout cannot be quickly reproduced, giving the association standing to negotiate intake priorities. \"Partners in a network\" would hide both exposure and leverage.",
+    "failure_modes_and_corrections": "Collapsing dependency into connection leaves no capability at stake, so no row belongs in the register. Netting reciprocity erases asymmetry, because the two directions are never the same relation. Asymmetry as automatic domination infers control without checking alternatives or the stronger party's exit costs. Nominal alternatives prove unaffordable or too slow. Formal provision only misses reliance on goodwill and tacit know-how. Register ritual — table completed, no failure test, no decision — is CTP as decoration.",
+    "limits_and_handoffs": "A map establishes exposure and the terms of reliance; it does not establish exploitation, whether reliance should end, or what caused the configuration (4.4, 7.0, 3.8). Against the objection that rows freeze fluid practice, the answer is to map load-bearing relations, date the register, and revise it. The handoff rule is strict: never quote the register as proving domination or inevitability.",
+    "review_and_closure": "Which capabilities stop if each provider stops? What does each provider rely on in return, and what would exit cost each side?",
+    "completion_check": "The review is complete when relations are specified in both directions, alternatives and exit costs stated, failure tested, asymmetry claims citing mediating conditions. Reopen the inquiry when a provider or alternative changes. Where constitutive scope changes, record the boundary, mediation and warrant before extending the result."
+  },
+  "procedure_steps": [
+    {
+      "number": 1,
+      "text": "**State the capability: what must be possible, for whom, and by when.** Capabilities that can fail observably generate testable relations."
+    },
+    {
+      "number": 2,
+      "text": "**Identify the providers.** Name who or what supplies each element, including permissions and information, because a capability can rest on a signature as completely as on a delivery."
+    },
+    {
+      "number": 3,
+      "text": "**Specify the conditions.** Record the terms on which provision continues — schedule, standard, price, authorization, goodwill — and which of them are enforceable rather than discretionary."
+    },
+    {
+      "number": 4,
+      "text": "**Map reverse reliance separately.** Specify what each provider relies on the relying party for, such as payment, legitimacy, volume, or labor, and never cancel the two directions against each other."
+    },
+    {
+      "number": 5,
+      "text": "**Assess alternatives and exit costs.** Identify substitutes, their lead time, and the switching costs, distinguishing alternatives in principle from alternatives reachable in time."
+    },
+    {
+      "number": 6,
+      "text": "**Test provider failure.** Ask what stops, how soon, and what the actual fallback is; this converts the map into an exposure statement."
+    },
+    {
+      "number": 7,
+      "text": "**Judge asymmetry through its mediation.** Only now compare the directions: who can credibly threaten withdrawal, who bears more from rupture, and over what horizon."
+    }
+  ],
+  "semantic_metadata": {
+    "question_types": [
+      "relational-systemic",
+      "constructive or trace inquiry"
+    ],
+    "applicable_objects": [
+      "Dependent actor and required capability",
+      "Provider, conditions and substitutes"
+    ],
+    "required_inputs": [
+      "dependent actor or element",
+      "provider and required capability",
+      "reliance conditions and substitutes"
+    ],
+    "optional_inputs": null,
+    "preconditions": [
+      "Use it whenever a capability's presence is assumed: before signing, staffing, launching, withdrawing cooperation, or attributing power. Triggers: single points of failure, \"has no choice\" claims, and \"they need each other\" offered as proof of equal standing. Quick use names relations whose failure stops the work; high-stakes use maps every load-bearing relation fully. Where no capability rests on another party, contact is not reliance; where the question is why an outcome occurred, 3.6 leads."
+    ],
+    "expected_outputs": [
+      "Specified dependency relation and reverse reliance"
+    ],
+    "output_quality_criteria": [
+      "The output is the register plus an exposure statement: where failure bites first, and how asymmetry is mediated. It passes when every row names a capability that could observably fail, when reverse reliance has separate rows, when power claims trace to alternatives and exit costs, and when failure has been tested. A negative result — dependence shown to be mere contact, or asymmetry carrying little leverage — is finished output."
+    ],
+    "applicability_conditions": [
+      "Use it whenever a capability's presence is assumed: before signing, staffing, launching, withdrawing cooperation, or attributing power. Triggers: single points of failure, \"has no choice\" claims, and \"they need each other\" offered as proof of equal standing. Quick use names relations whose failure stops the work; high-stakes use maps every load-bearing relation fully. Where no capability rests on another party, contact is not reliance; where the question is why an outcome occurred, 3.6 leads."
+    ],
+    "exclusion_conditions": [
+      "A map establishes exposure and the terms of reliance; it does not establish exploitation, whether reliance should end, or what caused the configuration (4.4, 7.0, 3.8). Against the objection that rows freeze fluid practice, the answer is to map load-bearing relations, date the register, and revise it. The handoff rule is strict: never quote the register as proving domination or inevitability."
+    ],
+    "dependencies": null,
+    "complementary_operations": [],
+    "alternative_operations": null,
+    "handoff_conditions": [
+      "A map establishes exposure and the terms of reliance; it does not establish exploitation, whether reliance should end, or what caused the configuration (4.4, 7.0, 3.8). Against the objection that rows freeze fluid practice, the answer is to map load-bearing relations, date the register, and revise it. The handoff rule is strict: never quote the register as proving domination or inevitability."
+    ],
+    "epistemic_limitations": [
+      "A map establishes exposure and the terms of reliance; it does not establish exploitation, whether reliance should end, or what caused the configuration (4.4, 7.0, 3.8). Against the objection that rows freeze fluid practice, the answer is to map load-bearing relations, date the register, and revise it. The handoff rule is strict: never quote the register as proving domination or inevitability."
+    ],
+    "completion_criteria": [
+      "The review is complete when relations are specified in both directions, alternatives and exit costs stated, failure tested, asymmetry claims citing mediating conditions. Reopen the inquiry when a provider or alternative changes. Where constitutive scope changes, record the boundary, mediation and warrant before extending the result."
+    ],
+    "reopening_conditions": null
+  },
+  "scholarly_provenance": [
+    {
+      "source_id": "systems",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Dependency as an elementary relation: Dependent actor and required capability; Provider, conditions and substitutes; Specified dependency relation and reverse reliance. Component-level rationale: Dependency and feedback relate organized parts and outcomes; explicit dependency semantics extend general systems vocabulary. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    }
+  ],
+  "contract_review": {
+    "input_classification": "provisional information slots; missing evidence must remain explicit",
+    "criteria_form": "natural-language guidance; not machine predicates",
+    "execution_status": "not an executable operation"
+  }
+}

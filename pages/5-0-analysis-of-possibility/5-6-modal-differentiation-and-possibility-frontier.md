@@ -8,6 +8,8 @@ folder: 5-0-analysis-of-possibility
 
 ## 5.6 Modal differentiation and possibility frontier
 
+[Scholarly context and related literature](scholarly-reading-map.html#lineage-5-6).
+
 ![Figure 5.3   Identify the specific obstacle. A design can be technically possible even when the team lacks a credible path to implement or maintain it (§5.6).](images/figure-5-3.png)
 
 **Figure 5.3**   Identify the specific obstacle. A design can be technically possible even when the team lacks a credible path to implement or maintain it (§5.6).
@@ -35,6 +37,10 @@ Within Domain 5, this component receives the alternatives, substitutes, and arch
 It becomes central whenever "impossible" or "inevitable" is asserted, whenever a pilot's success is extrapolated, and whenever scarcity, prohibition, opposition, and physical limits are being conflated — the precise conflation its applicability note warns against.
 
 ### 5.6.1 Classify the obstacle
+
+![Consider Technical or logical obstacle in relation to Resource, viability or transition obstacle; outcome: Classified limit and evidence needed.](images/v3-dev/method-5-6-1.png)
+
+*Analytical aid: Consider Technical or logical obstacle in relation to Resource, viability or transition obstacle; outcome: Classified limit and evidence needed.*
 
 [**Quick reference  5.6.1**](10-5-analysis-of-possibility.html#table-10-5-6-modal-differentiation-and-possibility-frontier-5-6)      /      [**Review questions**](5-6-modal-differentiation-and-possibility-frontier.html#5-6-1-classify-the-obstacle)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 
@@ -97,6 +103,10 @@ At which level is this blocked, by what condition, on what evidence? Which level
 **Completion check.**  The review is complete when every level has an evidenced verdict or unexamined mark and the decisive barrier a removal condition. Reopen the inquiry when resources, rules, knowledge, or the present position change.
 
 ### 5.6.2 Interrogate the frontier
+
+![Consider Current frontier and constraints in relation to Changed resources, knowledge or rules; outcome: Explored or expanded frontier.](images/v3-dev/method-5-6-2.png)
+
+*Analytical aid: Consider Current frontier and constraints in relation to Changed resources, knowledge or rules; outcome: Explored or expanded frontier.*
 
 [**Quick reference  5.6.2**](10-5-analysis-of-possibility.html#table-10-5-6-modal-differentiation-and-possibility-frontier-5-6)      /      [**Review questions**](5-6-modal-differentiation-and-possibility-frontier.html#5-6-2-interrogate-the-frontier)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 

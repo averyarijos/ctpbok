@@ -1,0 +1,128 @@
+{
+  "id": "5.3.1",
+  "name": "Vary a dimension",
+  "domain_id": "5.0",
+  "component_id": "5.3",
+  "source": {
+    "edition": "2.0",
+    "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+    "path": "pages/5-0-analysis-of-possibility/5-3-parametric-and-configurational-thinking.md",
+    "blob_sha": "3fe084027ef01cf20a8174d7bccd3975f7e92c4f",
+    "line_start": 35,
+    "line_end": 100,
+    "route": "5-3-parametric-and-configurational-thinking.html#5-3-1-vary-a-dimension"
+  },
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "status": "draft normalized natural-language contract; formal semantics and author review pending",
+  "source_fields": {
+    "in_practice": "Identify what changes by degree and what changes by kind. Extending a lease changes its duration, whereas giving residents the right to renew changes who controls continuation; examine each change independently.",
+    "definition": "Varying a dimension sweeps one feature across its meaningful settings while recording the background conditions held steady, in order to trace the response pattern and locate thresholds where effects reverse, constraints bind, or degree becomes kind. It yields a promising range conditional on that background, not a finding that a setting is attainable or desirable. State which level and constitutive relation are fixed while a parameter is varied, and identify cross-level effects.",
+    "purpose": "Claims often hide their setting: “longer notice helps” or “stricter review improves quality” asserts an effect without range or starting point. This operation makes the dimension explicit and sweeps it—one feature varied, others held steady—recording where performance improves, reverses, meets a binding constraint, or where degree becomes kind.\n\nThe gain is precision: parties arguing whether a policy “works” may agree on the pattern and differ only on the setting each has in mind, or agree at low settings and diverge past a threshold. This operation supplies the single-dimension knowledge 5.3.2 combines and shows which of 5.1's features are dials, switches, or constitutive choices disguised as adjustments. It prepares 5.6's classification without performing it.",
+    "key_distinctions": "**•**\tA dimension is a feature that can vary; its settings are the values or types it can take, its range the span under examination.\n\n**•**\tA change by degree alters amount, duration, frequency, or intensity; a change by kind alters who holds a right or what rule applies. Extending a lease is degree; transferring the renewal right is kind.\n\n**•**\tA threshold is a setting where effects change direction, a constraint binds, or accumulated degree becomes structural transformation.\n\n**•**\tA response pattern is the shape of outcomes across settings—rising, falling, peaked, flat then steep—not one before-and-after contrast.\n\n**•**\tOperational parameters tune performance; constitutive parameters define rights and authority. Sweeping the second as the first hides a political choice in a technical adjustment.",
+    "applicability_guidance": "Use it when an effect is claimed without a setting, “more” is treated as uniformly good, a binary label conceals a range, or disputants may describe different settings. A quick use names three settings and expected effects; a research use sweeps the full range hunting thresholds. Skip it when variation would change a settled identity, or the question is combinatorial from the start (5.3.2). Note who controls the setting.",
+    "input_guidance": "You need (1) the feature stated so its settings are distinguishable; (2) the meaningful range—describable, at least conceivably attainable settings, with sources for claimed limits; (3) outcome measures including distributional effects, not only averages; and (4) background settings of other dimensions held steady, recorded so results are not later cited as unconditional.\n\nIf range limits are unknown, sweep the known portion and mark the rest unexplored rather than extrapolating. If outcomes at untested settings cannot be observed, the sweep is structured conjecture and must be labeled so, with the observation that would test each segment.",
+    "procedure_guidance": "**1.**\t**Name the dimension and settings.** What varies, in what units or types, controlled by whom. Separate degree from kind settings.\n\n**2.**\t**Fix and record the background.** Other dimensions and their settings; the pattern is conditional on them.\n\n**3.**\tSweep meaningful settings—low, intermediate, high, and any actually proposed—not only extremes or status quo versus one alternative.\n\n**4.**\t**Record the response pattern.** Expected outcome and mechanism per setting; note where it changes direction, flattens, or steepens.\n\n**5.**\tLocate thresholds and binding constraints: where a resource runs out, a rule engages, behavior adapts, or degree becomes kind, with reasoning for each location.\n\n**6.**\tExamine degree and kind independently where both exist, as with duration and renewal rights, before combining in 5.3.2.\n\n**7.**\tState the promising range and its conditions, including unexplored or conjectural segments.",
+    "tools_and_techniques": "Section 10 recommends the parameter sweep: vary one dimension across meaningful settings, recording where performance changes direction or constraints bind. A table of settings, outcomes, and mechanisms, or a sketched curve, serves most inquiries. Its distortion is smooth-curve thinking: a line through two known points invents knowledge between and beyond them. Mark observed, inferred, and conjectured segments differently. A three-setting scenario set may substitute for qualitative dimensions.",
+    "output_and_quality_guidance": "Output: a response pattern and promising range, conditional on recorded background, thresholds located, degree and kind distinguished. It passes when a reader can say where the claimed effect holds, reverses, or is unknown, and which changes adjust versus redistribute rights. A complete negative result shows the dimension does not matter across its range, or its apparent effect was an artifact of a background setting— redirecting effort to dimensions that matter.",
+    "worked_example": "A technology platform debates “stricter” content moderation, one side claiming strictness protects users, the other that it silences them. Naming the dimension dissolves the bundle: strictness combines the automated-removal threshold, human-review speed, and the right to appeal—degree, degree, and kind.\n\nSweeping the removal threshold traces a peaked pattern: lax settings let harmful material persist, tightening removes clear violations, and past a threshold legitimate material is increasingly caught, burdening users whose speech the classifier handles badly. The peak depends on review speed, since slow review makes false removals costlier. Appeal is no setting of strictness; it changes who can contest a decision. The parties can now argue about threshold, review speed, and appeal rights instead of the label “strict.”",
+    "failure_modes_and_corrections": "In the monotonicity assumption, more is always better; sweep to reversal or admit truncation. Two-point curves infer a pattern from the status quo versus one alternative. Degree-kind confusion presents a rights transfer as an adjustment, and a silent background cites the pattern without its conditions. An uncontrollable dimension sweeps what no actor can set. Finally, sweep as ritual varies dimensions because the method lists them; vary what the dispute turns on.",
+    "limits_and_handoffs": "A sweep shows how outcomes respond under stated background conditions; it does not show promising settings are attainable, sustainable, or desirable. The strongest objection is that holding other dimensions steady is artificial, since real reforms move several at once—which is why 5.3.2 exists and sweep findings are conditional inputs, not final claims. Hand ranges to 5.3.2 for interactions, 5.6 for feasibility, and Domain 6 for choosing among settings. Never cite a pattern without its background, and never let “optimal” smuggle in a value judgment the sweep did not make.",
+    "review_and_closure": "What exactly varies, and who controls its setting? Where does the effect reverse or a constraint bind? Which changes are degree, which kind? On what background does this pattern depend?",
+    "completion_check": "The review is complete when dimension and range are stated, intermediate settings examined, thresholds located or their absence noted, degree and kind separated, and conjectured segments labeled. Reopen the inquiry when a background setting changes or evidence arrives from an untested segment. Where constitutive scope changes, record the boundary, mediation and warrant before extending the result."
+  },
+  "procedure_steps": [
+    {
+      "number": 1,
+      "text": "**Name the dimension and settings.** What varies, in what units or types, controlled by whom. Separate degree from kind settings."
+    },
+    {
+      "number": 2,
+      "text": "**Fix and record the background.** Other dimensions and their settings; the pattern is conditional on them."
+    },
+    {
+      "number": 3,
+      "text": "Sweep meaningful settings—low, intermediate, high, and any actually proposed—not only extremes or status quo versus one alternative."
+    },
+    {
+      "number": 4,
+      "text": "**Record the response pattern.** Expected outcome and mechanism per setting; note where it changes direction, flattens, or steepens."
+    },
+    {
+      "number": 5,
+      "text": "Locate thresholds and binding constraints: where a resource runs out, a rule engages, behavior adapts, or degree becomes kind, with reasoning for each location."
+    },
+    {
+      "number": 6,
+      "text": "Examine degree and kind independently where both exist, as with duration and renewal rights, before combining in 5.3.2."
+    },
+    {
+      "number": 7,
+      "text": "State the promising range and its conditions, including unexplored or conjectural segments."
+    }
+  ],
+  "semantic_metadata": {
+    "question_types": [
+      "parameter-variation",
+      "constructive or trace inquiry"
+    ],
+    "applicable_objects": [
+      "Reference configuration",
+      "Variation of one dimension"
+    ],
+    "required_inputs": [
+      "reference configuration",
+      "dimension and candidate settings",
+      "performance criterion"
+    ],
+    "optional_inputs": null,
+    "preconditions": [
+      "Use it when an effect is claimed without a setting, “more” is treated as uniformly good, a binary label conceals a range, or disputants may describe different settings. A quick use names three settings and expected effects; a research use sweeps the full range hunting thresholds. Skip it when variation would change a settled identity, or the question is combinatorial from the start (5.3.2). Note who controls the setting."
+    ],
+    "expected_outputs": [
+      "Effect across values and thresholds"
+    ],
+    "output_quality_criteria": [
+      "Output: a response pattern and promising range, conditional on recorded background, thresholds located, degree and kind distinguished. It passes when a reader can say where the claimed effect holds, reverses, or is unknown, and which changes adjust versus redistribute rights. A complete negative result shows the dimension does not matter across its range, or its apparent effect was an artifact of a background setting— redirecting effort to dimensions that matter."
+    ],
+    "applicability_conditions": [
+      "Use it when an effect is claimed without a setting, “more” is treated as uniformly good, a binary label conceals a range, or disputants may describe different settings. A quick use names three settings and expected effects; a research use sweeps the full range hunting thresholds. Skip it when variation would change a settled identity, or the question is combinatorial from the start (5.3.2). Note who controls the setting."
+    ],
+    "exclusion_conditions": [
+      "A sweep shows how outcomes respond under stated background conditions; it does not show promising settings are attainable, sustainable, or desirable. The strongest objection is that holding other dimensions steady is artificial, since real reforms move several at once—which is why 5.3.2 exists and sweep findings are conditional inputs, not final claims. Hand ranges to 5.3.2 for interactions, 5.6 for feasibility, and Domain 6 for choosing among settings. Never cite a pattern without its background, and never let “optimal” smuggle in a value judgment the sweep did not make."
+    ],
+    "dependencies": null,
+    "complementary_operations": [],
+    "alternative_operations": null,
+    "handoff_conditions": [
+      "A sweep shows how outcomes respond under stated background conditions; it does not show promising settings are attainable, sustainable, or desirable. The strongest objection is that holding other dimensions steady is artificial, since real reforms move several at once—which is why 5.3.2 exists and sweep findings are conditional inputs, not final claims. Hand ranges to 5.3.2 for interactions, 5.6 for feasibility, and Domain 6 for choosing among settings. Never cite a pattern without its background, and never let “optimal” smuggle in a value judgment the sweep did not make.",
+      "4.2.1: If variation changes the kind of arrangement rather than degree, revisit defining relation."
+    ],
+    "epistemic_limitations": [
+      "A sweep shows how outcomes respond under stated background conditions; it does not show promising settings are attainable, sustainable, or desirable. The strongest objection is that holding other dimensions steady is artificial, since real reforms move several at once—which is why 5.3.2 exists and sweep findings are conditional inputs, not final claims. Hand ranges to 5.3.2 for interactions, 5.6 for feasibility, and Domain 6 for choosing among settings. Never cite a pattern without its background, and never let “optimal” smuggle in a value judgment the sweep did not make."
+    ],
+    "completion_criteria": [
+      "The review is complete when dimension and range are stated, intermediate settings examined, thresholds located or their absence noted, degree and kind separated, and conjectured segments labeled. Reopen the inquiry when a background setting changes or evidence arrives from an untested segment. Where constitutive scope changes, record the boundary, mediation and warrant before extending the result."
+    ],
+    "reopening_conditions": null
+  },
+  "scholarly_provenance": [
+    {
+      "source_id": "sensitivity",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Vary a dimension: Reference configuration; Variation of one dimension; Effect across values and thresholds. Component-level rationale: Parameter variation and interactions are tested independently and jointly; changes may also alter the model structure. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    },
+    {
+      "source_id": "experimental",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Vary a dimension: Reference configuration; Variation of one dimension; Effect across values and thresholds. Component-level rationale: Parameter variation and interactions are tested independently and jointly; changes may also alter the model structure. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    }
+  ],
+  "contract_review": {
+    "input_classification": "provisional information slots; missing evidence must remain explicit",
+    "criteria_form": "natural-language guidance; not machine predicates",
+    "execution_status": "not an executable operation"
+  }
+}

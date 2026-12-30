@@ -1,0 +1,123 @@
+{
+  "id": "7.2.1",
+  "name": "Distinguish possession from mobilization",
+  "domain_id": "7.0",
+  "component_id": "7.2",
+  "source": {
+    "edition": "2.0",
+    "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+    "path": "pages/7-0-practical-and-transformative-thinking/7-2-capability-and-enabling-condition-analysis.md",
+    "blob_sha": "51505255ff5469b337c8d0bf1073d7316d7ce4d5",
+    "line_start": 33,
+    "line_end": 98,
+    "route": "7-2-capability-and-enabling-condition-analysis.html#7-2-1-distinguish-possession-from-mobilization"
+  },
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "status": "draft normalized natural-language contract; formal semantics and author review pending",
+  "source_fields": {
+    "in_practice": "Locate the person or institution able to commit each resource. Available expertise may be inaccessible because its holder has no protected time, mandate, or relationship with the implementing group.",
+    "definition": "Distinguishing possession from mobilization is the audit operation that tests each required resource, skill, authority, or relationship for an identifiable party who can commit it to this task in time and under ordinary conditions. It classifies requirements as mobilizable now, buildable, or not presently obtainable, which separates it from 7.2.2, where the missing capacity is then built.",
+    "purpose": "Capability inventories overstate readiness by counting possession rather than mobilization. The expert exists — in another department, another organization, or a volunteer's spare hours — but lacks protected time, a mandate, a relationship with the implementing group, or an obligation that survives competing priorities. The budget line exists but needs approvals nobody has requested.\n\nLegal authority resides with a body that has not agreed to exercise it. Each item is real; none is available. This operation audits each resource's path to the moment of use, locating who can commit it and testing whether commitment is obtainable under ordinary conditions. Done well, it improves the timing of surprise: gaps surface in planning, where they can reshape design, rather than in implementation, where they present as betrayal or incompetence.\n\nIt is 7.2's diagnostic half: findings feed 7.2.2, which builds what is missing, and 7.3, which sequences around the unobtainable. It uses dependency analysis (3.5) and disciplines 7.1 against commitments sized to imaginary capacity.",
+    "key_distinctions": "•\tPossession means that a resource exists and can be pointed to: a skill in the building, funds in an account, or authority in a statute.\n\n•\tMobilization means that an identifiable party can commit the resource to this task, in time, under ordinary permissions and competing demands. It must be demonstrated, not merely asserted.\n\n•\tAccess conditions are the time, mandate, relationship, and incentive that make a holder able and willing to commit. Expertise without protected time is the commonest failure.\n\n•\tCoordination capacity is the ability to combine separately held resources into one performance. It is often the true bottleneck even when each resource checks out on its own.",
+    "applicability_guidance": "Use it before committing to arrangements that depend on others' resources, scarce expertise, or authority that must be granted rather than assumed. The signals are resources named without committers, claims such as \"legal will handle it\" or \"the community has capacity\" with no person attached, and pilots succeeding on borrowed staff.\n\nProportionality applies: small intra-team steps need a quick committer check, while multi-institution arrangements need demonstrated mobilization. This is not a veto machine; its purpose is resizing, resequencing, or building. Wholly internal, previously demonstrated resources need only a light pass.",
+    "input_guidance": "(1) The arrangement decomposed into tasks, each with its required resources, skills, authority, infrastructure, and relationships. (2) Each requirement's holder and committing party, who may differ. (3) Access conditions: time, mandate, relationship, incentives, and competing claims. (4) The timetable of need, because mobilization arriving late equals absence. Unidentifiable holders mean unmet requirements, not assumptions: an unnamed committer is a gap, not a detail for later.",
+    "procedure_guidance": "**1.**\tDecompose into tasks; list each task's resources, skills, authority, relationships. Vague tasks hide vague requirements.\n\n**2.**\t**Name each requirement's holder and, separately, committer.** If committer is \"the organization,\" keep asking until a person or body with actual authority appears.\n\n**3.**\tTest access: protected time, mandate covering this use, working relationship with implementers? What competing claim displaces this?\n\n**4.**\tCheck timing: can commitment, through time-consuming approvals, precede moment of need?\n\n**5.**\tWhere stakes warrant, run a readiness demonstration—mobilize under ordinary permissions and time limits, observe first failure. Demonstrations reveal what inventories conceal.\n\n**6.**\tClassify each requirement mobilizable now, buildable (7.2.2), or not presently obtainable; carry the third back to design and commitment, never absorb silently.",
+    "tools_and_techniques": "The readiness demonstration (§10) is the strongest tool: actual mobilization under ordinary conditions. Its distortion is rehearsal effects, since exceptional test effort proves less than it appears; insist on ordinary permissions, staffing, and time. A committer map (requirement, holder, committer, access, timing) suits desk analysis and exposes unnamed committers. Dependency tracing (3.5) extends it where committers depend on others. Substitute any method that tests commitment rather than cataloguing possession.",
+    "output_and_quality_guidance": "The output is demonstrated readiness with gaps named: requirements classified, committers identified, and gaps assigned to building, redesign, or deferral. The tests are that every planned resource has a committer agreed or askable through a known path, and that the classification survived contact with ordinary conditions. A complete negative result — a requirement unobtainable in time — is valuable, because it forces honest redesign before commitment rather than failure after it.",
+    "worked_example": "A resident group plans acquiring and managing a small apartment building. Inventory looks strong: member accountant, local nonprofit that \"does housing,\" credit union that \"supports community projects,\" lawyer volunteered at a public meeting. Audit finds: accountant has no tax-season time, when closing occurs, nor employer mandate for pro bono work at this scale; nonprofit's housing program has a two-year queue, director uncommitted to sponsorship; credit-union support is a loan requiring collateral the group lacks; lawyer offered one consultation.\n\nProject is not impossible, but most requirements reclassify as buildable or not presently obtainable, acquisition resequences after sponsorship and finance are committed, and no purchase agreement rests on possessed-but-unmobilizable resources. Counting inventory at face value is how groups discover real capability at the closing table.",
+    "failure_modes_and_corrections": "In inventory optimism, existence is counted as availability. In volunteer presumption, goodwill is treated as committed capacity without time, mandate, or duration. In authority assumption, discretion is presumed to be exercised favorably because it lawfully could be. In demonstration theater, exceptional staging is read as ordinary capability. In gap suppression, \"cannot presently be obtained\" is relabeled \"will sort itself out,\" converting design problems into implementation crises.",
+    "limits_and_handoffs": "Mobilization can change—relationships built, mandates negotiated, time protected—so gaps hand to 7.2.2 and sequencing (7.3), not inquiry's end. Whether the arrangement merits its capability cost is Domain 6's judgment. Mobilization also has degree: a committer may supply fewer hours, lower seniority, or shorter duration than the design assumes, so classification should record quantity and quality committed, not merely a binary yes.\n\nPartial mobilization is often workable, but only if the design is resized to the amount actually secured; treating a fraction as the whole recreates inventory optimism in subtler form, with the shortfall appearing as overload on whoever did commit. Excessive readiness testing can delay action awaiting perfection; 7.1 proportionality governs required demonstration. Handoff rule: readiness claims state demonstration conditions, so exceptional support is never read as ordinary capacity—the discipline 7.4.2 applies after trials.",
+    "review_and_closure": "Who can commit each resource, and have they? What displaces commitment? What is unobtainable, with what consequence?",
+    "completion_check": "The review is complete when every requirement is classified, committer named or gap admitted. Reopen the inquiry when holders, mandates, timetables change, or demonstrations fail at new points."
+  },
+  "procedure_steps": [
+    {
+      "number": 1,
+      "text": "Decompose into tasks; list each task's resources, skills, authority, relationships. Vague tasks hide vague requirements."
+    },
+    {
+      "number": 2,
+      "text": "**Name each requirement's holder and, separately, committer.** If committer is \"the organization,\" keep asking until a person or body with actual authority appears."
+    },
+    {
+      "number": 3,
+      "text": "Test access: protected time, mandate covering this use, working relationship with implementers? What competing claim displaces this?"
+    },
+    {
+      "number": 4,
+      "text": "Check timing: can commitment, through time-consuming approvals, precede moment of need?"
+    },
+    {
+      "number": 5,
+      "text": "Where stakes warrant, run a readiness demonstration—mobilize under ordinary permissions and time limits, observe first failure. Demonstrations reveal what inventories conceal."
+    },
+    {
+      "number": 6,
+      "text": "Classify each requirement mobilizable now, buildable (7.2.2), or not presently obtainable; carry the third back to design and commitment, never absorb silently."
+    }
+  ],
+  "semantic_metadata": {
+    "question_types": [
+      "capability-development",
+      "comparative or discriminating inquiry"
+    ],
+    "applicable_objects": [
+      "Nominal resources",
+      "Authority, availability and access"
+    ],
+    "required_inputs": [
+      "needed resource or capability",
+      "holder and authority",
+      "access and time constraints"
+    ],
+    "optional_inputs": null,
+    "preconditions": [
+      "Use it before committing to arrangements that depend on others' resources, scarce expertise, or authority that must be granted rather than assumed. The signals are resources named without committers, claims such as \"legal will handle it\" or \"the community has capacity\" with no person attached, and pilots succeeding on borrowed staff.\n\nProportionality applies: small intra-team steps need a quick committer check, while multi-institution arrangements need demonstrated mobilization. This is not a veto machine; its purpose is resizing, resequencing, or building. Wholly internal, previously demonstrated resources need only a light pass."
+    ],
+    "expected_outputs": [
+      "Mobilizable capacity"
+    ],
+    "output_quality_criteria": [
+      "The output is demonstrated readiness with gaps named: requirements classified, committers identified, and gaps assigned to building, redesign, or deferral. The tests are that every planned resource has a committer agreed or askable through a known path, and that the classification survived contact with ordinary conditions. A complete negative result — a requirement unobtainable in time — is valuable, because it forces honest redesign before commitment rather than failure after it."
+    ],
+    "applicability_conditions": [
+      "Use it before committing to arrangements that depend on others' resources, scarce expertise, or authority that must be granted rather than assumed. The signals are resources named without committers, claims such as \"legal will handle it\" or \"the community has capacity\" with no person attached, and pilots succeeding on borrowed staff.\n\nProportionality applies: small intra-team steps need a quick committer check, while multi-institution arrangements need demonstrated mobilization. This is not a veto machine; its purpose is resizing, resequencing, or building. Wholly internal, previously demonstrated resources need only a light pass."
+    ],
+    "exclusion_conditions": [
+      "Mobilization can change—relationships built, mandates negotiated, time protected—so gaps hand to 7.2.2 and sequencing (7.3), not inquiry's end. Whether the arrangement merits its capability cost is Domain 6's judgment. Mobilization also has degree: a committer may supply fewer hours, lower seniority, or shorter duration than the design assumes, so classification should record quantity and quality committed, not merely a binary yes.\n\nPartial mobilization is often workable, but only if the design is resized to the amount actually secured; treating a fraction as the whole recreates inventory optimism in subtler form, with the shortfall appearing as overload on whoever did commit. Excessive readiness testing can delay action awaiting perfection; 7.1 proportionality governs required demonstration. Handoff rule: readiness claims state demonstration conditions, so exceptional support is never read as ordinary capacity—the discipline 7.4.2 applies after trials."
+    ],
+    "dependencies": null,
+    "complementary_operations": [],
+    "alternative_operations": null,
+    "handoff_conditions": [
+      "Mobilization can change—relationships built, mandates negotiated, time protected—so gaps hand to 7.2.2 and sequencing (7.3), not inquiry's end. Whether the arrangement merits its capability cost is Domain 6's judgment. Mobilization also has degree: a committer may supply fewer hours, lower seniority, or shorter duration than the design assumes, so classification should record quantity and quality committed, not merely a binary yes.\n\nPartial mobilization is often workable, but only if the design is resized to the amount actually secured; treating a fraction as the whole recreates inventory optimism in subtler form, with the shortfall appearing as overload on whoever did commit. Excessive readiness testing can delay action awaiting perfection; 7.1 proportionality governs required demonstration. Handoff rule: readiness claims state demonstration conditions, so exceptional support is never read as ordinary capacity—the discipline 7.4.2 applies after trials."
+    ],
+    "epistemic_limitations": [
+      "Mobilization can change—relationships built, mandates negotiated, time protected—so gaps hand to 7.2.2 and sequencing (7.3), not inquiry's end. Whether the arrangement merits its capability cost is Domain 6's judgment. Mobilization also has degree: a committer may supply fewer hours, lower seniority, or shorter duration than the design assumes, so classification should record quantity and quality committed, not merely a binary yes.\n\nPartial mobilization is often workable, but only if the design is resized to the amount actually secured; treating a fraction as the whole recreates inventory optimism in subtler form, with the shortfall appearing as overload on whoever did commit. Excessive readiness testing can delay action awaiting perfection; 7.1 proportionality governs required demonstration. Handoff rule: readiness claims state demonstration conditions, so exceptional support is never read as ordinary capacity—the discipline 7.4.2 applies after trials."
+    ],
+    "completion_criteria": [
+      "The review is complete when every requirement is classified, committer named or gap admitted. Reopen the inquiry when holders, mandates, timetables change, or demonstrations fail at new points."
+    ],
+    "reopening_conditions": null
+  },
+  "scholarly_provenance": [
+    {
+      "source_id": "capability",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Distinguish possession from mobilization: Nominal resources; Authority, availability and access; Mobilizable capacity. Component-level rationale: Possession differs from authorized mobilization and developed competence; instruction alone is not a demonstrated capability. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    },
+    {
+      "source_id": "org",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Distinguish possession from mobilization: Nominal resources; Authority, availability and access; Mobilizable capacity. Component-level rationale: Possession differs from authorized mobilization and developed competence; instruction alone is not a demonstrated capability. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    }
+  ],
+  "contract_review": {
+    "input_classification": "provisional information slots; missing evidence must remain explicit",
+    "criteria_form": "natural-language guidance; not machine predicates",
+    "execution_status": "not an executable operation"
+  }
+}

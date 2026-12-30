@@ -8,6 +8,12 @@ folder: 2-0-constitution-of-inquiry
 
 ## 2.5 Standpoint and interpretive inquiry
 
+[Scholarly context and related literature](scholarly-reading-map.html#lineage-2-5).
+
+![Consider 2.5.1 Access and blind spots in relation to 2.5.2 Interpretation as a cause; outcome: Standpoint and interpretive inquiry — complementary focus areas.](images/v3-dev/method-2-5-standpoint-and-interpretive-inquiry.png)
+
+*Analytical aid: Consider 2.5.1 Access and blind spots in relation to 2.5.2 Interpretation as a cause; outcome: Standpoint and interpretive inquiry — complementary focus areas.*
+
 **What did this action mean to the people involved?**
 
 [**Quick reference   /   Table 10.2.5**](10-2-constitution-of-inquiry.html#table-10-2-5-standpoint-and-interpretive-inquiry-2-5)     /     [**Interpretive inquiry**](i-glossary-index.html#i-glossary-index)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
@@ -37,6 +43,10 @@ The component becomes central wherever conduct is mediated by rules whose writte
 Its outputs feed the analysis of lived experience and form (3.9, 3.10), power and voice (4.4), and the weighing of testimony (6.3). Used well, it neither flattens all accounts into equivalence nor demotes lived experience to mere subjectivity: it specifies, for each account, what it is evidence of.
 
 ### 2.5.1 Access and blind spots
+
+![Consider What standpoint A can access in relation to What standpoint B can access; outcome: Complementary knowledge and blind spots.](images/v3-dev/method-2-5-1.png)
+
+*Analytical aid: Consider What standpoint A can access in relation to What standpoint B can access; outcome: Complementary knowledge and blind spots.*
 
 [**Quick reference  2.5.1**](10-2-constitution-of-inquiry.html#table-10-2-5-standpoint-and-interpretive-inquiry-2-5)      /      [**Review questions**](2-5-standpoint-and-interpretive-inquiry.html#2-5-1-access-and-blind-spots)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 
@@ -103,6 +113,10 @@ What does each position make observable and systematically hide? Who is absent, 
 **Completion check.**  The review is complete when exit positions are included, access and risk are recorded, claims are aligned to well-placed accounts, and unobservable quantities are named. Reopen the inquiry when a new position surfaces or a conclusion rests on an unobserved denominator.
 
 ### 2.5.2 Interpretation as a cause
+
+![Rule or shared sign; Meaning as interpreted by actors; Conduct shaped by meaning.](images/v3-dev/method-2-5-2.png)
+
+*Analytical aid: Rule or shared sign; Meaning as interpreted by actors; Conduct shaped by meaning.*
 
 [**Quick reference  2.5.2**](10-2-constitution-of-inquiry.html#table-10-2-5-standpoint-and-interpretive-inquiry-2-5)      /      [**Review questions**](2-5-standpoint-and-interpretive-inquiry.html#2-5-2-interpretation-as-a-cause)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 

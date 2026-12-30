@@ -1,0 +1,127 @@
+{
+  "id": "5.7.1",
+  "name": "Work from surprise",
+  "domain_id": "5.0",
+  "component_id": "5.7",
+  "source": {
+    "edition": "2.0",
+    "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+    "path": "pages/5-0-analysis-of-possibility/5-7-discovery-and-intellectual-creativity.md",
+    "blob_sha": "06fcf797bc256ef8ac21336105014deff8d835b4",
+    "line_start": 37,
+    "line_end": 100,
+    "route": "5-7-discovery-and-intellectual-creativity.html#5-7-1-work-from-surprise"
+  },
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "status": "draft normalized natural-language contract; formal semantics and author review pending",
+  "source_fields": {
+    "in_practice": "Specify what the existing account led you to expect and locate the discrepancy. Generate one explanation within the prevailing frame and one that changes the unit, relation, or purpose assumed by the frame.",
+    "definition": "Working from surprise reconstructs the expectation an existing account implied, locates the discrepancy an observation presents, and generates paired explanations — one within the prevailing frame and one changing its unit, relation, or purpose — each with a differing prediction. Its output is two live hypotheses and a distinguishing observation, not a discovery announced.",
+    "purpose": "Every working account — a theory, service model, forecast, or theory of change — carries expectations, most unstated. Surprise is where an observation refuses to fit, and it locates for free a place where the account's assumptions and the world diverge. The failure this operation addresses is the routine disposal of that information: the anomaly is averaged away, blamed on error or an unrepresentative case, or absorbed by an ad hoc exception that leaves the frame untouched.\n\nDone well, the anomaly becomes an instrument rather than an embarrassment. Section 5.2 asks what would have happened under altered conditions and 5.3 varies known dimensions; 5.7.1 asks whether the dimensions, units, or purposes themselves are wrong. Its outputs feed 1.7–1.8, where the observation's reliability is checked, and 6.8, where rivals are adjudicated by discriminating evidence.",
+    "key_distinctions": "**•**\tExpectation versus prediction: an expectation may be tacit — embedded in a form, staffing pattern, or category — and must be reconstructed; a prediction is explicit and already testable.\n\n**•**\tDiscrepancy versus noise: noise is variation the account already allows; a discrepancy is an observation the account should not produce, or only rarely and under conditions that do not obtain.\n\n**•**\tWithin-frame explanation: preserves unit, relations, and purpose; revises a parameter, mechanism detail, or background condition.\n\n**•**\tFrame-changing explanation: revises the unit, a relation, or the purpose, typically explaining the anomaly as normal behavior of a differently described system.\n\n**•**\tAbduction versus confirmation: abduction proposes the hypothesis making the surprise intelligible; confirmation tests it against observations it did not merely accommodate.",
+    "applicability_guidance": "Use it when a result is repeatedly surprising in the same direction, exceptions accumulate faster than the rule explains, practitioners say \"that shouldn't happen\" about something that keeps happening, or a pilot's side effects outshine its intended effects. Do not use it before establishing something actually happened (1.7), or where the account predicts the result and the only surprise is dislike — that belongs to Domain 6.",
+    "input_guidance": "You need the surprising observation, with its source, scope, recurrence, and reliability, and the existing account stated explicitly enough to yield an expectation; if it exists only as habit, reconstruct it from artifacts and mark the reconstruction provisional. You also need the conditions of observation, since a discrepancy may dissolve once they are specified, and any prior exceptions on file.",
+    "procedure_guidance": "**1.**\tReconstruct the expectation specifically enough to be wrong: not \"uptake should be good\" but \"eligible households offered appointments within two weeks should mostly accept.\" Note its source.\n\n**2.**\tLocate the discrepancy precisely: what was observed instead, for whom, where, how often. Do not widen or narrow it to fit a preferred explanation.\n\n**3.**\tCheck the observation before the frame: recording error, changed definitions, unrepresentative selection. A dissolved surprise has still done useful work.\n\n**4.**\tGenerate the within-frame explanation at full strength — missed parameter, bottleneck, shifted background condition. A weak incumbent makes the comparison worthless.\n\n**5.**\tGenerate the frame-changing explanation by altering one structural assumption: the unit, a dependency relation, or the purpose actually being optimized. Ask what the anomaly looks like if it is normal.\n\n**6.**\t**Derive differing predictions.** Each explanation must state an observation supporting it against the other, not merely fitting it.\n\n**7.**\tRecord and hand off both hypotheses, the distinguishing observation, and the cheapest route to it, to 6.8 or 7.5. Do not rank by plausibility alone meanwhile.",
+    "tools_and_techniques": "Section 10 recommends abductive reasoning: inferring a hypothesis under which the surprising fact would be a matter of course. Use it in paired form — one abduction inside the frame, one across its boundary — since a single abduction tends to reproduce the frame that generated the surprise. Its distortion is accommodation: a hypothesis crafted for one anomaly will fit it, hence step 6. An expectation log, recording forecasts before outcomes are known, is an acceptable supplement; any substitute must preserve paired generation and a discriminating prediction.",
+    "output_and_quality_guidance": "The output is a pair of hypotheses with a distinguishing observation and a route to obtaining it. It passes these tests: the expectation could have been wrong; the frame-changing hypothesis changes a unit, relation, or purpose rather than relabeling one; each hypothesis predicts something the other does not; and the anomaly is explained, not renamed. A complete negative result — an unreliable observation, or a testable within-frame correction — leaves the frame stronger for having been challenged.",
+    "worked_example": "A benefits office expects evening appointments to raise completed applications among working applicants; instead evening slots go unfilled while Saturday slots, added incidentally, fill immediately. The within-frame explanation preserves the individual applicant as unit and revises a parameter: applicants may not know of the evening option, so publicity should fix it.\n\nThe frame-changing explanation changes unit and purpose: the actor may be the household coordinating childcare and shared transport, its binding constraint the one weekly trip, which Saturday coincides with. Predictions differ: publicity raises evening uptake under the first; under the second it stays low while Saturday demand grows.",
+    "failure_modes_and_corrections": "In hindsight absorption, the result is claimed to have been expected all along, which writing the expectation from prior records prevents. In anomaly inflation, one vivid case is treated as a pattern, and in frame-changing as fashion the structural explanation is preferred because it sounds deeper. Novel vocabulary may arrive without changed predictions. Finally, checklist ritual runs the full pair for every minor variance, converting a sharp instrument into delay.",
+    "limits_and_handoffs": "This operation cannot establish truth, prevalence, or worth; those belong to 6.1, 6.5, and 6.6. The standing objection is underdetermination: many hypotheses make any surprise intelligible. The reply is procedural — differing predictions, then adjudication (6.8) or experiment (7.5). Hand off at earned strength: two live hypotheses and a way to tell them apart, not a discovery announced.",
+    "review_and_closure": "What exactly did we expect, on what basis? Where does observation diverge? What is the strongest explanation changing nothing structural, and what changes if unit, relation, or purpose alters? What should we see next under each?",
+    "completion_check": "The review is complete when both hypotheses and a distinguishing observation are recorded with an owner and route to evidence; reopen when that observation arrives."
+  },
+  "procedure_steps": [
+    {
+      "number": 1,
+      "text": "Reconstruct the expectation specifically enough to be wrong: not \"uptake should be good\" but \"eligible households offered appointments within two weeks should mostly accept.\" Note its source."
+    },
+    {
+      "number": 2,
+      "text": "Locate the discrepancy precisely: what was observed instead, for whom, where, how often. Do not widen or narrow it to fit a preferred explanation."
+    },
+    {
+      "number": 3,
+      "text": "Check the observation before the frame: recording error, changed definitions, unrepresentative selection. A dissolved surprise has still done useful work."
+    },
+    {
+      "number": 4,
+      "text": "Generate the within-frame explanation at full strength — missed parameter, bottleneck, shifted background condition. A weak incumbent makes the comparison worthless."
+    },
+    {
+      "number": 5,
+      "text": "Generate the frame-changing explanation by altering one structural assumption: the unit, a dependency relation, or the purpose actually being optimized. Ask what the anomaly looks like if it is normal."
+    },
+    {
+      "number": 6,
+      "text": "**Derive differing predictions.** Each explanation must state an observation supporting it against the other, not merely fitting it."
+    },
+    {
+      "number": 7,
+      "text": "Record and hand off both hypotheses, the distinguishing observation, and the cheapest route to it, to 6.8 or 7.5. Do not rank by plausibility alone meanwhile."
+    }
+  ],
+  "semantic_metadata": {
+    "question_types": [
+      "creative-discovery",
+      "comparative or discriminating inquiry"
+    ],
+    "applicable_objects": [
+      "Expected outcome",
+      "Surprising observed outcome"
+    ],
+    "required_inputs": [
+      "prior expectation",
+      "surprising observation",
+      "current explanatory frame"
+    ],
+    "optional_inputs": null,
+    "preconditions": [
+      "Use it when a result is repeatedly surprising in the same direction, exceptions accumulate faster than the rule explains, practitioners say \"that shouldn't happen\" about something that keeps happening, or a pilot's side effects outshine its intended effects. Do not use it before establishing something actually happened (1.7), or where the account predicts the result and the only surprise is dislike — that belongs to Domain 6."
+    ],
+    "expected_outputs": [
+      "Rival explanations within and beyond frame"
+    ],
+    "output_quality_criteria": [
+      "The output is a pair of hypotheses with a distinguishing observation and a route to obtaining it. It passes these tests: the expectation could have been wrong; the frame-changing hypothesis changes a unit, relation, or purpose rather than relabeling one; each hypothesis predicts something the other does not; and the anomaly is explained, not renamed. A complete negative result — an unreliable observation, or a testable within-frame correction — leaves the frame stronger for having been challenged."
+    ],
+    "applicability_conditions": [
+      "Use it when a result is repeatedly surprising in the same direction, exceptions accumulate faster than the rule explains, practitioners say \"that shouldn't happen\" about something that keeps happening, or a pilot's side effects outshine its intended effects. Do not use it before establishing something actually happened (1.7), or where the account predicts the result and the only surprise is dislike — that belongs to Domain 6."
+    ],
+    "exclusion_conditions": [
+      "This operation cannot establish truth, prevalence, or worth; those belong to 6.1, 6.5, and 6.6. The standing objection is underdetermination: many hypotheses make any surprise intelligible. The reply is procedural — differing predictions, then adjudication (6.8) or experiment (7.5). Hand off at earned strength: two live hypotheses and a way to tell them apart, not a discovery announced."
+    ],
+    "dependencies": null,
+    "complementary_operations": [],
+    "alternative_operations": null,
+    "handoff_conditions": [
+      "This operation cannot establish truth, prevalence, or worth; those belong to 6.1, 6.5, and 6.6. The standing objection is underdetermination: many hypotheses make any surprise intelligible. The reply is procedural — differing predictions, then adjudication (6.8) or experiment (7.5). Hand off at earned strength: two live hypotheses and a way to tell them apart, not a discovery announced."
+    ],
+    "epistemic_limitations": [
+      "This operation cannot establish truth, prevalence, or worth; those belong to 6.1, 6.5, and 6.6. The standing objection is underdetermination: many hypotheses make any surprise intelligible. The reply is procedural — differing predictions, then adjudication (6.8) or experiment (7.5). Hand off at earned strength: two live hypotheses and a way to tell them apart, not a discovery announced."
+    ],
+    "completion_criteria": [
+      "The review is complete when both hypotheses and a distinguishing observation are recorded with an owner and route to evidence; reopen when that observation arrives."
+    ],
+    "reopening_conditions": null
+  },
+  "scholarly_provenance": [
+    {
+      "source_id": "creativity",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Work from surprise: Expected outcome; Surprising observed outcome; Rival explanations within and beyond frame. Component-level rationale: Surprise, analogical mapping and altering fixed choices generate alternatives; novelty does not establish value or viability. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    },
+    {
+      "source_id": "pragmatism",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Work from surprise: Expected outcome; Surprising observed outcome; Rival explanations within and beyond frame. Component-level rationale: Surprise, analogical mapping and altering fixed choices generate alternatives; novelty does not establish value or viability. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    }
+  ],
+  "contract_review": {
+    "input_classification": "provisional information slots; missing evidence must remain explicit",
+    "criteria_form": "natural-language guidance; not machine predicates",
+    "execution_status": "not an executable operation"
+  }
+}

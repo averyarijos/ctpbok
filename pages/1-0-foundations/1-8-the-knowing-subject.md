@@ -8,6 +8,12 @@ folder: 1-0-foundations
 
 ## 1.8 The knowing subject
 
+[Scholarly context and related literature](scholarly-reading-map.html#lineage-1-8).
+
+![Consider 1.8.1 Locate access in relation to 1.8.2 Elicit tacit expertise / 1.8.3 Practice metacognition; outcome: The knowing subject — complementary focus areas.](images/v3-dev/method-1-8-the-knowing-subject.png)
+
+*Analytical aid: Consider 1.8.1 Locate access in relation to 1.8.2 Elicit tacit expertise / 1.8.3 Practice metacognition; outcome: The knowing subject — complementary focus areas.*
+
 **What does the observer’s position reveal or obscure?**
 
 [**Quick reference   /   Table 10.1.8**](10-1-foundations.html#table-10-1-8-the-knowing-subject-1-8)     /     [**Standpoint**](s-glossary-index.html#s-glossary-index)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
@@ -31,6 +37,10 @@ Within Domain 1, this completes the movement from knowledge in the abstract to k
 Reach for it when disagreement might be a difference in access rather than honesty or competence, when an expert's judgment is trusted or dismissed wholesale, and when your own confidence is part of the evidence. Its characteristic output is a located judgment: this person, from this position, with this training and these constraints, could see these things and not those — weighed accordingly, neither inflated nor discarded.
 
 ### 1.8.1 Locate access
+
+![Decision and situation; Information and constraints at the time; Situated account of access and blind spots.](images/v3-dev/method-1-8-1.png)
+
+*Analytical aid: Decision and situation; Information and constraints at the time; Situated account of access and blind spots.*
 
 [**Quick reference  1.8.1**](10-1-foundations.html#table-10-1-8-the-knowing-subject-1-8)      /      [**Review questions**](1-8-the-knowing-subject.html#1-8-1-locate-access)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 
@@ -95,6 +105,10 @@ Locating access only downward ignores those who designed the position, when acce
 What could this person see, from where they stood, at the moment of decision? What did they have reason to fear, and which alternatives had they time to consider? Which facts in my assessment were learned only later? Before closing, check that the decision point is fixed, the timeline is built with later facts bracketed, position and stakes are named, alternatives are enumerated, and the assessment has been made against the located account. Reopen the inquiry on new contemporaneous traces, or on evidence that the arrangement of work differed from what was assumed.
 
 ### 1.8.2 Elicit tacit expertise
+
+![Consider Expert discrimination in relation to Novice comparison and varied case; outcome: Tacit cues and conditions of expertise.](images/v3-dev/method-1-8-2.png)
+
+*Analytical aid: Consider Expert discrimination in relation to Novice comparison and varied case; outcome: Tacit cues and conditions of expertise.*
 
 [**Quick reference  1.8.2**](10-1-foundations.html#table-10-1-8-the-knowing-subject-1-8)      /      [**Review questions**](1-8-the-knowing-subject.html#1-8-2-elicit-tacit-expertise)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 
@@ -161,6 +175,10 @@ Distinguishing false cues from cue-poor settings requires varying the setting, n
 What has training made easy for this practitioner to see, and easy to dismiss? Which single feature, varied alone, changes the judgment? Does the cue work on fresh cases, with outcomes concealed, in other hands? Before closing, check that the distinction is specified, demonstration came before explanation, one-feature variation was done, a novice contrast was drawn, transfer was tested, and the conditions of success and failure are recorded. Reopen the inquiry if changes in setting, equipment, or population remove the supporting cues.
 
 ### 1.8.3 Practice metacognition
+
+![Consider Prior expectation and cue in relation to Observed outcome; outcome: Calibrate judgment and identify overlooked cues.](images/v3-dev/method-1-8-3.png)
+
+*Analytical aid: Consider Prior expectation and cue in relation to Observed outcome; outcome: Calibrate judgment and identify overlooked cues.*
 
 [**Quick reference  1.8.3**](10-1-foundations.html#table-10-1-8-the-knowing-subject-1-8)      /      [**Review questions**](1-8-the-knowing-subject.html#1-8-3-practice-metacognition)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 

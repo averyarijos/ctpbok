@@ -1,0 +1,131 @@
+{
+  "id": "8.7.2",
+  "name": "Transfer or replace",
+  "domain_id": "8.0",
+  "component_id": "8.7",
+  "source": {
+    "edition": "2.0",
+    "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+    "path": "pages/8-0-meta-methodological-integration/8-7-methodological-interoperability.md",
+    "blob_sha": "0d74523f4898d287c9ab7620155df99ee04fa948",
+    "line_start": 101,
+    "line_end": 170,
+    "route": "8-7-methodological-interoperability.html#8-7-2-transfer-or-replace"
+  },
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "status": "draft normalized natural-language contract; formal semantics and author review pending",
+  "source_fields": {
+    "in_practice": "Translation maps concepts between representations and records lost distinctions. Substitution permits one method to stand in for another for a particular purpose after checking agreement on consequential cases. A substitute that works for routine cases may fail exactly where judgment matters most.",
+    "definition": "Transfer or replace tests whether a concept, measure, or method may be carried into another representation or stand in for another for a stated purpose, by checking agreement on consequential cases and recording the distinctions the target cannot hold. Its output is a scoped license, with permitted and prohibited uses and monitoring, rather than a claim of equivalence; where losses make comparison indefensible, it hands over to 8.7.3.",
+    "purpose": "Findings rarely stay home. A qualitative distinction becomes a survey category, a clinician's judgment becomes a triage score, last year's measure is replaced by a cheaper proxy, and decisions proceed as if nothing changed. Often the distinction that mattered most — notified versus agreeing, recorded versus actual — is what the new representation cannot hold. This operation requires losses to be found on difficult cases before reliance, not through people the substitute misclassifies.\n\nIt follows combination (8.7.1), which preserves each side; transfer is a stronger, riskier claim. It precedes 8.7.3, since apparent incompatibility often dissolves once losses are explicit, and feeds 8.4.",
+    "key_distinctions": "**•**\tTranslation maps concepts between representations — narrative to code, one classification to another — and is adequate only relative to a stated purpose.\n\n**•**\tSubstitution lets one method stand in for another for a particular purpose; it is a license with scope, not an equivalence.\n\n**•**\tA lost distinction is a difference the source representation marks that the target cannot; losses are consequential when decisions turn on them.\n\n**•**\tRoutine agreement differs from consequential agreement: substitutes match on easy cases, diverge where judgment matters; validate on hard cases.\n\n**•**\tRound-trip fidelity — translating to the target and back — tests what survives; what an original observer no longer recognizes marks the loss.",
+    "applicability_guidance": "Use it whenever a measure or method replaces another, findings move across populations or formats, or a proxy stands in for direct assessment. Quick use: ask what the original could say that the substitute cannot. Do not transfer where the lost distinction is the subject of inquiry, or let convenience set the validation standard.",
+    "input_guidance": "Specify both representations: the concepts, units, categories, and intended inference on each side. State the purpose of the transfer, since adequacy is purpose-relative; a substitute fit for workload planning may be unfit for individual sanction. Assemble difficult cases, the borderline, disputed, and high-stakes instances where the representations are likeliest to diverge. If difficult cases cannot be obtained, substitution remains unvalidated for exactly the cases that matter, so restrict its license to routine use and say so.",
+    "procedure_guidance": "**1.**\t**Specify both sides.** Object, unit, period, categories, intended inference, adequacy standard, before mapping anything.\n\n**2.**\tState purpose and stakes: decisions driven, error costs in each direction.\n\n**3.**\tDraft the mapping explicitly, recording unmapped residue rather than forcing it.\n\n**4.**\t**Select consequential test cases.** Borderline, disputed, and high-stakes instances, not a random sample dominated by routine agreement.\n\n**5.**\t**Round-trip the difficult cases.** Translate into the second representation and back; ask what an original observer can no longer recognize.\n\n**6.**\t**Record lost distinctions and their consequence.** For each loss, state whether the stated purpose can tolerate it, and for which sub-populations it cannot.\n\n**7.**\t**License substitution with scope.** Permitted uses, prohibited uses, and the cases requiring the original method; attach the license wherever the substitute's output travels.\n\n**8.**\tMonitor divergence on new consequential cases; populations drift under a fixed substitute.",
+    "tools_and_techniques": "Round-trip translation (§10) is the core test: difficult case across and back, losses inspected; its distortion is that fluent back-translation can conceal loss, since the translator unconsciously restores what the target dropped — use independent translators or original observers as judges. A mapping table with residue column records unmapped cases but implies mapped rows are equivalent. Consequential-case checks compare methods where stakes concentrate. Substitution rule: another tool is acceptable when it preserves the inference — that losses are known and tolerable for the stated purpose — and fits better; structured expert review of divergent cases may preserve it where formal round-tripping is impractical.",
+    "output_and_quality_guidance": "The output is a mapping with its losses recorded, a scoped substitution license stating permitted and prohibited uses, the consequential cases tested, and monitoring arrangements.\n\nThree tests apply: can a user of the substitute state what it cannot distinguish, were hard cases checked and not only routine ones, and does the license travel with the output or detach at first citation? A complete negative result, in which transfer is refused, the representations are kept side by side, and the lost distinction is named as the reason, protects every downstream decision and counts as success.",
+    "worked_example": "A transport service replaces dispatcher judgment about “voluntarily changed” bookings with an automated code derived from call outcomes, to report service reliability. Translation maps a conversation — options offered, constraints stated, reluctance expressed — into accepted, declined, or unreachable. Round-tripping disputed cases: a resident told the only alternative was cancellation returns from the code as “accepted,” and the original observer recognizes the recorded action but not the freedom to refuse; coercion has disappeared in the round trip.\n\nAgreement on routine cases is high, but consequential cases — where no real alternative existed — diverge systematically. The license therefore permits the code for counting recorded responses and scheduling workload, prohibits it as evidence of consent or satisfaction, and requires human review of changes where only one alternative was offered. The narrative account is preserved alongside the count.",
+    "failure_modes_and_corrections": "Routine-case validation measures agreement where agreement was never in doubt; sample the consequential margin instead. Silent residue forces unmapped cases into the nearest categories; record the residue and its size. In license drift, a purpose-bound substitute is cited downstream for stronger purposes; attach the scope to the output itself.\n\nProxy reification lets the score become the thing it approximated, and the original distinction is forgotten; keep the source representation alive where the stakes warrant. CTP misuse audits elaborate translations for transfers driving no decision, while an unexamined substitute quietly governs sanctions; audit by consequence (8.8).",
+    "limits_and_handoffs": "Some losses are irreducible; the achievement is knowing which were accepted. Where losses make comparison indefensible, 8.7.3's incommensurability analysis takes over; where translated findings conflict, 8.3 diagnoses and 6.8 adjudicates. Handoff rule: a transferred result carries only the distinctions that survived, and conclusions must be statable in those terms.",
+    "review_and_closure": "What changes meaning at this interface? Which distinction disappears in the round trip, and who bears the cost? Was agreement checked where judgment matters?",
+    "completion_check": "The review is complete when mapping, losses, tested cases, and scoped license are recorded and travel with the output. Reopen the inquiry when divergence appears in a new case type, the purpose expands beyond the license, or the population shifts under the substitute."
+  },
+  "procedure_steps": [
+    {
+      "number": 1,
+      "text": "**Specify both sides.** Object, unit, period, categories, intended inference, adequacy standard, before mapping anything."
+    },
+    {
+      "number": 2,
+      "text": "State purpose and stakes: decisions driven, error costs in each direction."
+    },
+    {
+      "number": 3,
+      "text": "Draft the mapping explicitly, recording unmapped residue rather than forcing it."
+    },
+    {
+      "number": 4,
+      "text": "**Select consequential test cases.** Borderline, disputed, and high-stakes instances, not a random sample dominated by routine agreement."
+    },
+    {
+      "number": 5,
+      "text": "**Round-trip the difficult cases.** Translate into the second representation and back; ask what an original observer can no longer recognize."
+    },
+    {
+      "number": 6,
+      "text": "**Record lost distinctions and their consequence.** For each loss, state whether the stated purpose can tolerate it, and for which sub-populations it cannot."
+    },
+    {
+      "number": 7,
+      "text": "**License substitution with scope.** Permitted uses, prohibited uses, and the cases requiring the original method; attach the license wherever the substitute's output travels."
+    },
+    {
+      "number": 8,
+      "text": "Monitor divergence on new consequential cases; populations drift under a fixed substitute."
+    }
+  ],
+  "semantic_metadata": {
+    "question_types": [
+      "interoperability",
+      "comparative or discriminating inquiry"
+    ],
+    "applicable_objects": [
+      "Source method and distinctions",
+      "Target method and lost distinctions"
+    ],
+    "required_inputs": [
+      "source and target methods",
+      "functions and representations",
+      "meaning lost in translation"
+    ],
+    "optional_inputs": null,
+    "preconditions": [
+      "Use it whenever a measure or method replaces another, findings move across populations or formats, or a proxy stands in for direct assessment. Quick use: ask what the original could say that the substitute cannot. Do not transfer where the lost distinction is the subject of inquiry, or let convenience set the validation standard."
+    ],
+    "expected_outputs": [
+      "Qualified translation or substitution"
+    ],
+    "output_quality_criteria": [
+      "The output is a mapping with its losses recorded, a scoped substitution license stating permitted and prohibited uses, the consequential cases tested, and monitoring arrangements.\n\nThree tests apply: can a user of the substitute state what it cannot distinguish, were hard cases checked and not only routine ones, and does the license travel with the output or detach at first citation? A complete negative result, in which transfer is refused, the representations are kept side by side, and the lost distinction is named as the reason, protects every downstream decision and counts as success."
+    ],
+    "applicability_conditions": [
+      "Use it whenever a measure or method replaces another, findings move across populations or formats, or a proxy stands in for direct assessment. Quick use: ask what the original could say that the substitute cannot. Do not transfer where the lost distinction is the subject of inquiry, or let convenience set the validation standard."
+    ],
+    "exclusion_conditions": [
+      "Some losses are irreducible; the achievement is knowing which were accepted. Where losses make comparison indefensible, 8.7.3's incommensurability analysis takes over; where translated findings conflict, 8.3 diagnoses and 6.8 adjudicates. Handoff rule: a transferred result carries only the distinctions that survived, and conclusions must be statable in those terms."
+    ],
+    "dependencies": null,
+    "complementary_operations": [],
+    "alternative_operations": null,
+    "handoff_conditions": [
+      "Some losses are irreducible; the achievement is knowing which were accepted. Where losses make comparison indefensible, 8.7.3's incommensurability analysis takes over; where translated findings conflict, 8.3 diagnoses and 6.8 adjudicates. Handoff rule: a transferred result carries only the distinctions that survived, and conclusions must be statable in those terms."
+    ],
+    "epistemic_limitations": [
+      "Some losses are irreducible; the achievement is knowing which were accepted. Where losses make comparison indefensible, 8.7.3's incommensurability analysis takes over; where translated findings conflict, 8.3 diagnoses and 6.8 adjudicates. Handoff rule: a transferred result carries only the distinctions that survived, and conclusions must be statable in those terms."
+    ],
+    "completion_criteria": [
+      "The review is complete when mapping, losses, tested cases, and scoped license are recorded and travel with the output. Reopen the inquiry when divergence appears in a new case type, the purpose expands beyond the license, or the population shifts under the substitute."
+    ],
+    "reopening_conditions": null
+  },
+  "scholarly_provenance": [
+    {
+      "source_id": "models",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Transfer or replace: Source method and distinctions; Target method and lost distinctions; Qualified translation or substitution. Component-level rationale: Distinguishes complementarity, translation, substitution and conflict; common representations can lose meaning. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    },
+    {
+      "source_id": "designreq",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Transfer or replace: Source method and distinctions; Target method and lost distinctions; Qualified translation or substitution. Component-level rationale: Distinguishes complementarity, translation, substitution and conflict; common representations can lose meaning. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    }
+  ],
+  "contract_review": {
+    "input_classification": "provisional information slots; missing evidence must remain explicit",
+    "criteria_form": "natural-language guidance; not machine predicates",
+    "execution_status": "not an executable operation"
+  }
+}

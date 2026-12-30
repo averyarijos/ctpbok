@@ -1,0 +1,133 @@
+{
+  "id": "8.9.1",
+  "name": "Make a limited claim",
+  "domain_id": "8.0",
+  "component_id": "8.9",
+  "source": {
+    "edition": "2.0",
+    "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+    "path": "pages/8-0-meta-methodological-integration/8-9-methodological-validation.md",
+    "blob_sha": "e3da311292c1a838c25980740bdecccfd9d27686",
+    "line_start": 37,
+    "line_end": 98,
+    "route": "8-9-methodological-validation.html#8-9-1-make-a-limited-claim"
+  },
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "status": "draft normalized natural-language contract; formal semantics and author review pending",
+  "source_fields": {
+    "in_practice": "Specify users, task, comparator, available time and expected gain. Identify a failure that should count against the claim. Choose an alternative a skilled practitioner would actually use and give it comparable training and resources.",
+    "definition": "Making a limited claim binds a claim of methodological improvement to specified users, task, comparator, available time, and expected gain, with a failure criterion stated in advance and outcome criteria independent of the method's own vocabulary. The comparator must be an alternative a skilled practitioner would actually use, given comparable training and resources, so that the resulting claim can be disappointed by evidence rather than protected by vagueness.",
+    "purpose": "Methodological claims usually fail at formulation. “This framework improves analysis” cannot be refuted: successes credit the method, failures blame misuse, training, or setting. It becomes a loyalty test. A limited claim breaks that immunity by binding the method to users, tasks, comparator, time, and expected gain—and naming in advance a failure that counts against it. Only then can evidence move belief either way.\n\nIt opens 8.9 and determines whether the rest is possible: a testable claim gives 8.9.2 a design target and 8.9.3 a contribution criterion; a vague one makes both theater. It serves 8.5 and 8.8 by forcing expectations and time into the claim. Survival supports only its scope.",
+    "key_distinctions": "A limited claim specifies users, task, comparator, conditions, and gain narrowly enough that a result could disappoint it. The comparator is what a skilled practitioner would actually use, not careless practice or nothing.\n\nExpected gain concerns an outcome that matters, such as fewer consequential errors, better-calibrated conclusions, or excluded parties identified; it must be distinguished from teachability, consistency of use, quality of reasoning, and downstream effects, since a method can improve one and worsen another. A failure criterion is a pre-stated result counting against the claim, including equal quality at disproportionate cost. Comparable training and resources means the alternative gets equal instruction, materials, and effort; otherwise investment, not method, is what is tested.",
+    "applicability_guidance": "Use it whenever a method, training, or text is claimed to improve judgment—paradigmatically, that this elaborated manual improves on the concise CTPBOK—before organization-wide adoption or teaching it as superior.\n\nStated properly: readers new to CTP, given equal total time on fresh problems, using elaborated entries will identify pivotal uncertainties and state warranted conclusions more accurately than readers using the concise edition, without more false alarms; equal accuracy at greater time, or gains only in CTP vocabulary, would count as failure. Obligatory practices and low-stakes heuristics need no full studies; 8.8 governs scale. Unlimited, failure-immune superiority claims are permitted at no scale.",
+    "input_guidance": "Six things are needed. First, the method as actually used, its text, training, tools, and time, not as ideally imagined. Second, the user population, in experience, role, prior training, and motivation; novice gains may vanish for experts. Third, a task class with representative examples, not chosen to flatter.\n\nFourth, the comparator as skilled practitioners actually practice it, documented well enough for comparable resourcing. Fifth, outcome criteria independent of the method's vocabulary, so its terms earn no points. Sixth, the testing resources, bounding what can be examined now. Without a describable comparator, superiority is unknowable; study current practice first.",
+    "procedure_guidance": "**1.**\tWrite the claim in one sentence: users, task, comparator, time, expected gain. Narrow until “generally” and “in principle” disappear.\n\n**2.**\tChoose the comparator from skilled actual practice, described so its practitioners recognize it. A weak comparator manufactures success.\n\n**3.**\tSpecify the gain, separating teachability, consistency, reasoning quality, and downstream effects; decide which the claim concerns.\n\n**4.**\t**Define criteria independent of method vocabulary.** Credit identifying what would change a choice, however expressed, not saying “decision boundary.”\n\n**5.**\tState the failure criterion before results, including cost-based failure, and what it would trigger: retiring, restricting, or revising.\n\n**6.**\t**Fix comparable training, materials, and total time.** Extra training the method needs is part of its claim and cost.\n\n**7.**\tRecord scope conditions and settings the claim does not cover.\n\n**8.**\tHave a skeptic review for rigged tasks or flattering criteria; revise before testing.",
+    "tools_and_techniques": "The comparative study specification (§10.8.9) fixes users, tasks, comparator, time, expected improvement, and failure criterion before data collection. A claim template—“for these users, on these tasks, against this alternative, within this time, this gain; this result counts against it”—prevents quiet vagueness.\n\nComparator reconstruction documents skilled practice by observation or interview. Criterion independence checks ask whether scoring rewards vocabulary over judgment. Pre-commitment, shared with someone who would enforce it, prevents moving goalposts. Testimonials never replace a comparator.",
+    "output_and_quality_guidance": "A scoped performance claim with failure criterion, ready for 8.9.2. It passes when a skeptic can state what result would embarrass it, comparator practitioners recognize their practice, criteria reward judgment not vocabulary, and costs sit inside the claim. If no limited claim can be formulated, teach the method as hypothesis, not established improvement (8.5).",
+    "worked_example": "A team claims adding an “objective-formation review”—reconstructing how a program's goals were set and whose interests they encode—to standard process audits improves quality. Limited claim: auditors with two to five years' experience, auditing public-service programs, against standard review at equal audit days and training time, will more often identify penalties distorting reported performance, verified against independent records rather than credited for review terminology.\n\nFailure: no more verified distortions, or finding them only by missing other material defects; the component is then restricted to settings where objective formation is already contested. Financial audits are out of scope. The manual claim above follows the same pattern, the concise edition as respected comparator, not unaided intuition as straw alternative.",
+    "failure_modes_and_corrections": "A straw comparator proves superiority over carelessness. Vocabulary scoring guarantees apparent success. In gain drift, better decisions are claimed and satisfaction is then celebrated when decisions do not improve. Immunity clauses blame every failure on misuse. Cost exile lets a method win by spending more. The CTP misuse cites internal coherence or the number of distinctions as evidence of better judgment; coherence is a property of the text, not of its effects. The correction is to return to users, task, comparator, time, gain, and failure.",
+    "limits_and_handoffs": "Limited claims cannot capture everything a method is for— shared language, identity, orientation over years. Claim those benefits as what they are, not as untested judgment gains; and state unmeasured purposes explicitly, refusing both to claim them proven and discard them worthless. Testing only what scores easily can narrow a method to its measurable parts. Hand the claim to 8.9.2, scope disputes to 8.3 and 6.0. Never let validation in one scope travel untested to other users, tasks, or settings.",
+    "review_and_closure": "For whom, at what, against what, and in how much time is improvement expected? What result, including on cost, counts against it? Do the criteria reward judgment or vocabulary? Check for a one-sentence scoped claim, a credible comparator, independent criteria, a pre-stated failure criterion, comparable resources, and stated scope conditions. Reopen the inquiry when the method, users, or comparator change materially, or when results approach the failure criterion.",
+    "completion_check": null
+  },
+  "procedure_steps": [
+    {
+      "number": 1,
+      "text": "Write the claim in one sentence: users, task, comparator, time, expected gain. Narrow until “generally” and “in principle” disappear."
+    },
+    {
+      "number": 2,
+      "text": "Choose the comparator from skilled actual practice, described so its practitioners recognize it. A weak comparator manufactures success."
+    },
+    {
+      "number": 3,
+      "text": "Specify the gain, separating teachability, consistency, reasoning quality, and downstream effects; decide which the claim concerns."
+    },
+    {
+      "number": 4,
+      "text": "**Define criteria independent of method vocabulary.** Credit identifying what would change a choice, however expressed, not saying “decision boundary.”"
+    },
+    {
+      "number": 5,
+      "text": "State the failure criterion before results, including cost-based failure, and what it would trigger: retiring, restricting, or revising."
+    },
+    {
+      "number": 6,
+      "text": "**Fix comparable training, materials, and total time.** Extra training the method needs is part of its claim and cost."
+    },
+    {
+      "number": 7,
+      "text": "Record scope conditions and settings the claim does not cover."
+    },
+    {
+      "number": 8,
+      "text": "Have a skeptic review for rigged tasks or flattering criteria; revise before testing."
+    }
+  ],
+  "semantic_metadata": {
+    "question_types": [
+      "method-validation",
+      "constructive or trace inquiry"
+    ],
+    "applicable_objects": [
+      "Users, tasks and comparator",
+      "Expected gain and disconfirming failure"
+    ],
+    "required_inputs": [
+      "method claim",
+      "users and task",
+      "credible comparator and disconfirming condition"
+    ],
+    "optional_inputs": null,
+    "preconditions": [
+      "Use it whenever a method, training, or text is claimed to improve judgment—paradigmatically, that this elaborated manual improves on the concise CTPBOK—before organization-wide adoption or teaching it as superior.\n\nStated properly: readers new to CTP, given equal total time on fresh problems, using elaborated entries will identify pivotal uncertainties and state warranted conclusions more accurately than readers using the concise edition, without more false alarms; equal accuracy at greater time, or gains only in CTP vocabulary, would count as failure. Obligatory practices and low-stakes heuristics need no full studies; 8.8 governs scale. Unlimited, failure-immune superiority claims are permitted at no scale."
+    ],
+    "expected_outputs": [
+      "Limited testable method claim"
+    ],
+    "output_quality_criteria": [
+      "A scoped performance claim with failure criterion, ready for 8.9.2. It passes when a skeptic can state what result would embarrass it, comparator practitioners recognize their practice, criteria reward judgment not vocabulary, and costs sit inside the claim. If no limited claim can be formulated, teach the method as hypothesis, not established improvement (8.5)."
+    ],
+    "applicability_conditions": [
+      "Use it whenever a method, training, or text is claimed to improve judgment—paradigmatically, that this elaborated manual improves on the concise CTPBOK—before organization-wide adoption or teaching it as superior.\n\nStated properly: readers new to CTP, given equal total time on fresh problems, using elaborated entries will identify pivotal uncertainties and state warranted conclusions more accurately than readers using the concise edition, without more false alarms; equal accuracy at greater time, or gains only in CTP vocabulary, would count as failure. Obligatory practices and low-stakes heuristics need no full studies; 8.8 governs scale. Unlimited, failure-immune superiority claims are permitted at no scale."
+    ],
+    "exclusion_conditions": [
+      "Limited claims cannot capture everything a method is for— shared language, identity, orientation over years. Claim those benefits as what they are, not as untested judgment gains; and state unmeasured purposes explicitly, refusing both to claim them proven and discard them worthless. Testing only what scores easily can narrow a method to its measurable parts. Hand the claim to 8.9.2, scope disputes to 8.3 and 6.0. Never let validation in one scope travel untested to other users, tasks, or settings."
+    ],
+    "dependencies": null,
+    "complementary_operations": [],
+    "alternative_operations": null,
+    "handoff_conditions": [
+      "Limited claims cannot capture everything a method is for— shared language, identity, orientation over years. Claim those benefits as what they are, not as untested judgment gains; and state unmeasured purposes explicitly, refusing both to claim them proven and discard them worthless. Testing only what scores easily can narrow a method to its measurable parts. Hand the claim to 8.9.2, scope disputes to 8.3 and 6.0. Never let validation in one scope travel untested to other users, tasks, or settings."
+    ],
+    "epistemic_limitations": [
+      "Limited claims cannot capture everything a method is for— shared language, identity, orientation over years. Claim those benefits as what they are, not as untested judgment gains; and state unmeasured purposes explicitly, refusing both to claim them proven and discard them worthless. Testing only what scores easily can narrow a method to its measurable parts. Hand the claim to 8.9.2, scope disputes to 8.3 and 6.0. Never let validation in one scope travel untested to other users, tasks, or settings."
+    ],
+    "completion_criteria": [
+      "For whom, at what, against what, and in how much time is improvement expected? What result, including on cost, counts against it? Do the criteria reward judgment or vocabulary? Check for a one-sentence scoped claim, a credible comparator, independent criteria, a pre-stated failure criterion, comparable resources, and stated scope conditions. Reopen the inquiry when the method, users, or comparator change materially, or when results approach the failure criterion."
+    ],
+    "reopening_conditions": [
+      "Reopen the inquiry when the method, users, or comparator change materially, or when results approach the failure criterion."
+    ]
+  },
+  "scholarly_provenance": [
+    {
+      "source_id": "experiment",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Make a limited claim: Users, tasks and comparator; Expected gain and disconfirming failure; Limited testable method claim. Component-level rationale: Formulates bounded claims, controls practitioner variation and compares component contribution and cost; tests require execution, not just protocol. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    },
+    {
+      "source_id": "validation",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Make a limited claim: Users, tasks and comparator; Expected gain and disconfirming failure; Limited testable method claim. Component-level rationale: Formulates bounded claims, controls practitioner variation and compares component contribution and cost; tests require execution, not just protocol. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    }
+  ],
+  "contract_review": {
+    "input_classification": "provisional information slots; missing evidence must remain explicit",
+    "criteria_form": "natural-language guidance; not machine predicates",
+    "execution_status": "not an executable operation"
+  }
+}

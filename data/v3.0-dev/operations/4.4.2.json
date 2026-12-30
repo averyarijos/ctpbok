@@ -1,0 +1,129 @@
+{
+  "id": "4.4.2",
+  "name": "Trace the exercise of power",
+  "domain_id": "4.0",
+  "component_id": "4.4",
+  "source": {
+    "edition": "2.0",
+    "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+    "path": "pages/4-0-critical-interrogation/4-4-power-and-dependency-critique.md",
+    "blob_sha": "dee03e201ceae702556fd89a2e9d2a98f1fbd518",
+    "line_start": 93,
+    "line_end": 152,
+    "route": "4-4-power-and-dependency-critique.html#4-4-2-trace-the-exercise-of-power"
+  },
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "status": "draft normalized natural-language contract; formal semantics and author review pending",
+  "source_fields": {
+    "in_practice": "Distinguish possession of leverage from evidence of its use. Review withdrawn proposals, anticipated sanctions, and the issues excluded from discussion. A unanimous vote may reflect agreement, or it may reflect the prior removal of contested options.",
+    "definition": "Tracing the exercise of power is the episode-level attribution operation that reconstructs how option sets moved before decision and links a specific outcome to located leverage through an overt, anticipated, agenda-setting, or information-control mechanism, tested against rival accounts of agreement, competence, and shared constraint. Its output grades attribution episode by episode, distinguishing power through dependence from influence through persuasion or expertise.",
+    "purpose": "Located leverage tempts the inquirer to read every outcome as its expression. That inference is too cheap: asymmetry can coexist with genuine agreement, self-restraint by the stronger party, competence-driven outcomes, constraints both sides face, and influence through persuasion rather than dependence. This operation threads between the errors: it requires evidence of use, and knows where evidence of quiet use is found.\n\nDone well, it produces attribution that can be argued with: this withdrawal, this exclusion, connected to this leverage by this evidence, rivals considered, residue unresolved.",
+    "key_distinctions": "Possession is capacity, whereas exercise is use, overt or anticipated, in a specific episode. Overt exercise includes threats, vetoes, applied sanctions, and terms imposed over objection. Anticipated reaction occurs when the weaker party adjusts to expected sanctions without any act by the stronger party in the episode; it is real in effect, but its attribution chain is longer and needs careful evidence.\n\nAgenda-setting controls which options reach discussion at all, through rules, gatekeeping, framing, or prior removal, and a non-decision excludes an issue despite an identifiable interest in raising it. Distinguish influence broadly — persuasion, expertise, example — from power through dependence, since conflating them makes every effective argument domination. Distinguish, too, consent, acquiescence, and resignation: agreeing with an outcome, accepting it as the best available, and submitting because contest seems futile.",
+    "applicability_guidance": "Use it when unanimity is offered as proof no power problem exists, proposals reliably disappear before decision, one side's preferences predict outcomes better than stated criteria, participants privately describe self-censorship public records hide, or a leverage finding is about to explain a specific outcome. Do not re-litigate every agreed outcome hunting hidden coercion: where preferences converge, criteria are transparent, and dissent is safe and sometimes effective, the finding is agreement. Without a leverage map, begin at 4.4.1.",
+    "input_guidance": "Begin with the 4.4.1 leverage map, which specifies whose anticipation attaches to what. You also need a decision history over a defined period and decision class: proposals made, amended, withdrawn, vetoed, and adopted, with agendas and drafts showing options before they disappeared. Finally, gather testimony about expectation and self-censorship, with attention to who can safely speak (1.7–1.8); confidential channels may be necessary, and their distortions should be noted.",
+    "procedure_guidance": "**1.**\tSelect episodes: a defined decision set including some where the weaker party prevailed or dissent succeeded, avoiding an account built only from confirming cases (4.6).\n\n**2.**\tReconstruct each decision's option set over time: proposed, removed, withdrawn, at what stage, by whom, with what stated reason.\n\n**3.**\tEstablish preferences independently of outcomes, from prior statements, interests, and behavior elsewhere.\n\n**4.**\tTrace the mechanism per episode: overt threat or veto, anticipated sanction, agenda exclusion, information control, persuasion on merits. Name the link between leverage and result; mark where the chain rests on testimony.\n\n**5.**\tTest rival accounts symmetrically — genuine agreement, competence, shared constraint, legitimate coordination, coinciding interest. State what each predicts about option sets and patterns, and check.\n\n**6.**\tExamine boundary tests: moments the weaker party challenged, and what followed.\n\n**7.**\tGrade attribution per episode — established, supported, plausible, unresolved — rather than one verdict on the relationship.",
+    "tools_and_techniques": "Section 10 recommends decision reconstruction: trace proposals, vetoes, anticipated sanctions, and withdrawals, separating evidence of influence from capacity to influence. Its distortion is narrative smoothing, coherence exceeding evidence; graded attribution and preserved unresolved episodes counteract it. Agenda analysis compares issues raised informally with those reaching formal discussion; it distorts when informal talk is unrepresentative.\n\nPreference-outcome comparison across episodes tests whose preferences predict results; it distorts when preferences are inferred from outcomes, so independent preference evidence is a precondition. Testimony protocols reach what records cannot and distort through hindsight, interest, and safety of telling; triangulate against documents (1.8). Substitution rule: another tool is acceptable when it preserves the inference — mechanism-level evidence linking leverage to outcome, rivals tested, attribution graded — and fits the setting better.",
+    "output_and_quality_guidance": "Output is a supported account of power exercised: per episode, option-set movement, mechanism traced, rivals tested, attribution grade, unresolved residue stated.",
+    "worked_example": "A tenants' association (illustrative) meets in space the landlord funds, with a community worker whose post the landlord also funds; votes are routinely unanimous. The leverage map shows dependence: no affordable alternative space, the worker's renewal resting with the funder. Reconstructing a year of decisions shows what votes hide.\n\nProposals on rent levels and repair enforcement were drafted twice and withdrawn before meetings, after informal conversations mentioning funding \"pressures\"; social-event and gardening proposals passed unanimously. A member survey, establishing preferences independently, ranks rent and repairs highest — the unanimous agenda inverts stated preference, evidence of mechanism, not merely effect. Graded attribution: agenda exclusion through anticipated funding sanction, supported; direct threat, not established; worker's intent, unresolved.",
+    "failure_modes_and_corrections": "The capacity-to-verdict slide treats leverage as proof of exercise in every outcome. Unanimity literalism treats consensus as proof of agreement without reconstructing the options. Circular preference inference reads preferences off outcomes. Intent fixation demands deliberate manipulation and, finding none, acquits the structure, even though anticipated reaction needs no episode-level intent; intent still matters for remedy, however, and must not be fabricated.\n\nTestimony literalism accepts accounts or denials of self-censorship without triangulation. Selective episodes confirm the account by construction. Misuse of CTP itself includes agenda-setting as an unfalsifiable suspicion that no open dissent could dispel, applying the operation only to disfavored institutions while exempting one's own, and reconstructing indefinitely to avoid a supported judgment (8.8).",
+    "limits_and_handoffs": "The operation attributes outcomes to mechanisms with graded confidence; it cannot settle whether the wider arrangement is justified or prescribe a remedy, though the mechanism constrains both (6.7, 6.10, 7.0). The handoff rule is that attributions travel with their grades and mechanisms attached: \"supported\" must not be upgraded to \"proven,\" and a finding about one episode must not characterize every decision.",
+    "review_and_closure": "What options existed, and which disappeared before decision, when, and after what? Whose independently established preferences do the outcomes track? What mechanism connects leverage to result in each episode? What do the agreement and competence accounts predict, and does that prediction hold? Check the following before closing: episodes are defined, including disconfirming cases; option sets are reconstructed; preferences are established independently; mechanisms are named with their evidence type; rivals are tested symmetrically; and attributions are graded with the residue stated.\n\nReopen the review if new records or testimony emerge, if a boundary test recalibrates anticipation, or if leverage shifts enough that prior expectations no longer describe the present.",
+    "completion_check": null
+  },
+  "procedure_steps": [
+    {
+      "number": 1,
+      "text": "Select episodes: a defined decision set including some where the weaker party prevailed or dissent succeeded, avoiding an account built only from confirming cases (4.6)."
+    },
+    {
+      "number": 2,
+      "text": "Reconstruct each decision's option set over time: proposed, removed, withdrawn, at what stage, by whom, with what stated reason."
+    },
+    {
+      "number": 3,
+      "text": "Establish preferences independently of outcomes, from prior statements, interests, and behavior elsewhere."
+    },
+    {
+      "number": 4,
+      "text": "Trace the mechanism per episode: overt threat or veto, anticipated sanction, agenda exclusion, information control, persuasion on merits. Name the link between leverage and result; mark where the chain rests on testimony."
+    },
+    {
+      "number": 5,
+      "text": "Test rival accounts symmetrically — genuine agreement, competence, shared constraint, legitimate coordination, coinciding interest. State what each predicts about option sets and patterns, and check."
+    },
+    {
+      "number": 6,
+      "text": "Examine boundary tests: moments the weaker party challenged, and what followed."
+    },
+    {
+      "number": 7,
+      "text": "Grade attribution per episode — established, supported, plausible, unresolved — rather than one verdict on the relationship."
+    }
+  ],
+  "semantic_metadata": {
+    "question_types": [
+      "power-dependence",
+      "comparative or discriminating inquiry"
+    ],
+    "applicable_objects": [
+      "Capacity to exercise leverage",
+      "Evidence of sanctions or excluded options"
+    ],
+    "required_inputs": [
+      "capacity for leverage",
+      "decisions or conduct",
+      "observed sanctions, anticipations or exclusions"
+    ],
+    "optional_inputs": null,
+    "preconditions": [
+      "Use it when unanimity is offered as proof no power problem exists, proposals reliably disappear before decision, one side's preferences predict outcomes better than stated criteria, participants privately describe self-censorship public records hide, or a leverage finding is about to explain a specific outcome. Do not re-litigate every agreed outcome hunting hidden coercion: where preferences converge, criteria are transparent, and dissent is safe and sometimes effective, the finding is agreement. Without a leverage map, begin at 4.4.1."
+    ],
+    "expected_outputs": [
+      "Bounded finding about exercised power"
+    ],
+    "output_quality_criteria": [
+      "Output is a supported account of power exercised: per episode, option-set movement, mechanism traced, rivals tested, attribution grade, unresolved residue stated."
+    ],
+    "applicability_conditions": [
+      "Use it when unanimity is offered as proof no power problem exists, proposals reliably disappear before decision, one side's preferences predict outcomes better than stated criteria, participants privately describe self-censorship public records hide, or a leverage finding is about to explain a specific outcome. Do not re-litigate every agreed outcome hunting hidden coercion: where preferences converge, criteria are transparent, and dissent is safe and sometimes effective, the finding is agreement. Without a leverage map, begin at 4.4.1."
+    ],
+    "exclusion_conditions": [
+      "The operation attributes outcomes to mechanisms with graded confidence; it cannot settle whether the wider arrangement is justified or prescribe a remedy, though the mechanism constrains both (6.7, 6.10, 7.0). The handoff rule is that attributions travel with their grades and mechanisms attached: \"supported\" must not be upgraded to \"proven,\" and a finding about one episode must not characterize every decision."
+    ],
+    "dependencies": null,
+    "complementary_operations": [],
+    "alternative_operations": null,
+    "handoff_conditions": [
+      "The operation attributes outcomes to mechanisms with graded confidence; it cannot settle whether the wider arrangement is justified or prescribe a remedy, though the mechanism constrains both (6.7, 6.10, 7.0). The handoff rule is that attributions travel with their grades and mechanisms attached: \"supported\" must not be upgraded to \"proven,\" and a finding about one episode must not characterize every decision."
+    ],
+    "epistemic_limitations": [
+      "The operation attributes outcomes to mechanisms with graded confidence; it cannot settle whether the wider arrangement is justified or prescribe a remedy, though the mechanism constrains both (6.7, 6.10, 7.0). The handoff rule is that attributions travel with their grades and mechanisms attached: \"supported\" must not be upgraded to \"proven,\" and a finding about one episode must not characterize every decision."
+    ],
+    "completion_criteria": [
+      "What options existed, and which disappeared before decision, when, and after what? Whose independently established preferences do the outcomes track? What mechanism connects leverage to result in each episode? What do the agreement and competence accounts predict, and does that prediction hold? Check the following before closing: episodes are defined, including disconfirming cases; option sets are reconstructed; preferences are established independently; mechanisms are named with their evidence type; rivals are tested symmetrically; and attributions are graded with the residue stated.\n\nReopen the review if new records or testimony emerge, if a boundary test recalibrates anticipation, or if leverage shifts enough that prior expectations no longer describe the present."
+    ],
+    "reopening_conditions": [
+      "Reopen the review if new records or testimony emerge, if a boundary test recalibrates anticipation, or if leverage shifts enough that prior expectations no longer describe the present."
+    ]
+  },
+  "scholarly_provenance": [
+    {
+      "source_id": "power",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Trace the exercise of power: Capacity to exercise leverage; Evidence of sanctions or excluded options; Bounded finding about exercised power. Component-level rationale: Dependence and constrained options bear on leverage; distinguish capacity, observed exercise and normative judgment. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    },
+    {
+      "source_id": "institution",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Trace the exercise of power: Capacity to exercise leverage; Evidence of sanctions or excluded options; Bounded finding about exercised power. Component-level rationale: Dependence and constrained options bear on leverage; distinguish capacity, observed exercise and normative judgment. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    }
+  ],
+  "contract_review": {
+    "input_classification": "provisional information slots; missing evidence must remain explicit",
+    "criteria_form": "natural-language guidance; not machine predicates",
+    "execution_status": "not an executable operation"
+  }
+}

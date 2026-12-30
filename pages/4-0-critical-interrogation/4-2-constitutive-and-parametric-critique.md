@@ -8,6 +8,8 @@ folder: 4-0-critical-interrogation
 
 ## 4.2 Constitutive and parametric critique
 
+[Scholarly context and related literature](scholarly-reading-map.html#lineage-4-2).
+
 ![Figure 4.2   Changing the deadline changes a parameter. Changing the event that stops the clock alters what the target rewards (§4.2).](images/figure-4-2.png)
 
 **Figure 4.2**   Changing the deadline changes a parameter. Changing the event that stops the clock alters what the target rewards (§4.2).
@@ -35,6 +37,10 @@ Within Domain 4.0, this follows assumption analysis (4.1), whose premises often 
 It becomes central at constitutional moments of any scale — mergers, platform rule changes, governance reforms, professional boundary disputes — wherever "is this still the same thing?" carries consequences for rights, authorization, accountability, and the honest description of what is being decided.
 
 ### 4.2.1 Identify the defining relation
+
+![Consider Change that preserves identity in relation to Change that removes defining relation; outcome: Constitutive boundary.](images/v3-dev/method-4-2-1.png)
+
+*Analytical aid: Consider Change that preserves identity in relation to Change that removes defining relation; outcome: Constitutive boundary.*
 
 [**Quick reference  4.2.1**](10-4-critical-interrogation.html#table-10-4-2-constitutive-and-parametric-critique-4-2)      /      [**Review questions**](4-2-constitutive-and-parametric-critique.html#4-2-1-identify-the-defining-relation)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 
@@ -99,6 +105,10 @@ Which conditions define the system? Which may vary without changing identity? Wh
 **Completion check.**  The review is complete when object and relation are stated, scale and rights-transfer tests run, and classification carries consent and reversibility consequences. Reopen the inquiry when practice drifts from the formal account, a parameter nears identity failure (4.2.2), or a new party claims standing. Where constitutive scope changes, record the boundary, mediation and warrant before extending the result.
 
 ### 4.2.2 Test for thresholds
+
+![Vary parameter within current rule; Locate functional threshold; Change in operation despite formal continuity.](images/v3-dev/method-4-2-2.png)
+
+*Analytical aid: Vary parameter within current rule; Locate functional threshold; Change in operation despite formal continuity.*
 
 [**Quick reference  4.2.2**](10-4-critical-interrogation.html#table-10-4-2-constitutive-and-parametric-critique-4-2)      /      [**Review questions**](4-2-constitutive-and-parametric-critique.html#4-2-2-test-for-thresholds)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 

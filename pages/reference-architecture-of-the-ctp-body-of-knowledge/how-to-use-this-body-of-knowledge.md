@@ -8,6 +8,10 @@ folder: reference-architecture-of-the-ctp-body-of-knowledge
 
 ## How to use this body of knowledge
 
+![Question, purpose and available resources; Locate relevant operations and tools; Use, adapt, integrate and review.](images/v3-dev/method-how-to-use-this-body-of-knowledge.png)
+
+*Analytical aid: Question, purpose and available resources; Locate relevant operations and tools; Use, adapt, integrate and review.*
+
 Critical means asking which assumptions, interests and relations of power shape both the object and the inquiry. Technical means investigating how a result could actually be produced, maintained and changed. Pluralism means admitting more than one defensible way of knowing or organizing an activity and giving reasons for choosing among them.
 
 The unit of use is a question that matters to a judgment. A reader can begin with a disagreement, a surprising observation, a proposed intervention, or a possibility that others have dismissed. From there, identify what remains uncertain and select a component that can reduce that uncertainty, then return to the question after using it: what can now be said with greater precision, and what remains undecided?

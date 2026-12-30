@@ -1,0 +1,131 @@
+{
+  "id": "8.6.1",
+  "name": "Distribute the intellectual work",
+  "domain_id": "8.0",
+  "component_id": "8.6",
+  "source": {
+    "edition": "2.0",
+    "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+    "path": "pages/8-0-meta-methodological-integration/8-6-intersubjective-and-collective-inquiry.md",
+    "blob_sha": "d280c4b22624c515e09beb7b524859c3ef7d1404",
+    "line_start": 33,
+    "line_end": 100,
+    "route": "8-6-intersubjective-and-collective-inquiry.html#8-6-1-distribute-the-intellectual-work"
+  },
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "status": "draft normalized natural-language contract; formal semantics and author review pending",
+  "source_fields": {
+    "in_practice": "Identify who experiences the effect, who understands the process, who maintains the records and who can challenge the decision. Specify what each person can establish and what another must independently check. Provide time, access and protection for participation.",
+    "definition": "Distributing the intellectual work is the preparatory operation that assigns each sub-question of an inquiry to the positions able to establish it, specifies what each position cannot establish and which independent check could refute it, and resources participation accordingly. Its output is a division of epistemic labor with protections, decision and challenge rights, and any unfilled positions named; it establishes who could know what, not that eventual agreement is correct.",
+    "purpose": "Inquiries fail at the roster before they fail at reasoning. A review of missed appointments staffed by schedulers and managers yields a competent account of scheduling and a speculative one of why residents did not arrive, yet reports rarely mark which is which. The gap is positional access: what a person can perceive, remember, and safely say from where they stand. This operation assigns each sub-question to positions able to answer it, so nobody testifies beyond their vantage and no consequential vantage goes unrepresented.\n\nIt comes first in 8.6, since elicitation and validation inherit its choices, and after problem constitution (2.0), though distribution often shows the questions were framed from one position.",
+    "key_distinctions": "**•**\tExperience, process knowledge, record custody, challenge authority are different assets: the affected know the effect, practitioners the workaround, record-keepers what the system can show, challengers how the framing might be wrong. Conflating them lets custody masquerade as knowledge of effects.\n\n**•**\tRepresentation (someone like the affected group is present) differs from epistemic coverage (positions seeing consequential evidence are present). A representative panel may lack anyone from the night shift.\n\n**•**\tParticipation differs from protection: invitation without time, access, or freedom from retaliation selects the safest voices.\n\n**•**\tAn independent check requires a second position with different vulnerabilities, not a second reader of the same summary.",
+    "applicability_guidance": "Use it when conclusions will bind or describe people who were not their authors, records and lived accounts may diverge, or the sponsor is a party to the dispute. Quick use is a five-minute roster check: who is affected, who saw it, who keeps the record, who could say no. Full use suits contested reviews and policy design. Do not assemble a panel to legitimate a settled decision, or distribute so widely that accountability dissolves; where access is genuinely uniform, distribution adds ceremony without evidence.",
+    "input_guidance": "Start with the questions, stated plainly, noting provenance if a sponsor pre-framed them. Add a map of affected parties and process roles, from records and asking who else touches the process, with power differences: who supervises or depends on whom. State which protections are available and their limits — anonymity, off-record channels, paid time, translation, accessibility. If a position cannot be filled, say what its absence makes unknowable and narrow the claims accordingly; do not let a proxy speak in its name unmarked.",
+    "procedure_guidance": "**1.**\tList sub-questions as claims needing support: what happened, how often, by what mechanism, with what effect. Distribution follows claims, not topics.\n\n**2.**\tMap positions to claims: who experiences, operates, records, and can challenge. Mark positions, not only individuals, so absence stays visible.\n\n**3.**\tSpecify reach: what each position can and cannot establish — a call log shows timing, not consent; a resident reports what was heard, not the screen.\n\n**4.**\t**Assign independent checks whose errors would differ.** Two readers of one record are one check.\n\n**5.**\tAudit for unrecognized knowers — who handles exceptions, complaints, translation, informal repair.\n\n**6.**\tResource participation: paid time, usable records, language and disability access, a channel bypassing any supervisor under examination.\n\n**7.**\tState decision and challenge rights: who decides, who must be answered, how the synthesis can be contested.\n\n**8.**\tShare the map for correction before evidence collection, when adding a position is cheapest.",
+    "tools_and_techniques": "The expertise map (§10), sub-questions against positions with reach and checks marked, is primary; its distortion is false completeness, a tidy grid implying coverage. Case tracing through every hand that touched one case corrects the grid with actual workflow, but generalizes from one path. A power-and-dependence sketch informs protection; it distorts if formal hierarchy is taken for all influence.\n\nSubstitution rule: another tool is acceptable when it preserves the inference — coverage and independence demonstrable, not asserted — and fits better; a spoken roster check may beat a formal map in a small team.",
+    "output_and_quality_guidance": "A division of labor: sub-questions, positions, reach, checks, protections, decision rights, unfilled positions and claims they weaken. It passes if each planned conclusion names whose observation supports it and whose could refute it, affected groups appear as evidence sources, and protections are concrete. A complete negative result — a position cannot safely be included, claims narrowed to match — is success, not failure to conceal.",
+    "worked_example": "A housing authority investigates repairs recorded as refused by tenants. Its manager, scheduling supervisor, and analyst can establish only what the system shows. Distribution adds tenants so recorded, call handlers, operatives, and a tenant advocate. Reach: handlers establish the screen and script, tenants what they heard and what constraints shaped their answer, operatives whether attendance matched booking, the analyst coding patterns rather than motives. “Refusal” is checked by pairing booking codes with separately collected tenant accounts; tenants are contacted via the advocate, with no tenancy consequences.\n\nThe question reframes from non-cooperation to fit between slot design and tenants' constraints. Contrast a clinic assigning the challenge role in a triage review to the director who wrote the protocol: the map exposes challenger and sponsor as one position, prompting an external clinician.",
+    "failure_modes_and_corrections": "In token inclusion, comment is invited on a framing never shared; distribute framing and challenge too. In record-keeper capture, database categories become everyone's terms; treat them as claims needing checks. A consensus roster chooses participants for agreement, so assign the challenge role deliberately.\n\nProtection as promise assures anonymity where all are identifiable; state limits, offer external channels. CTP misuse completes an expertise map because the framework lists one, where positions coincide: ritual consuming time better spent protecting one real dissenter.",
+    "limits_and_handoffs": "Distribution cannot create missing access, compel candor under severe dependence, or settle truth; adjudication goes to 6.8, framing disputes to 8.3, worth of a marginal position to 8.8. Mapping can essentialize people into roles; treat it as a correctable hypothesis about access. Handoff rule: it establishes who could know what, never that eventual agreement is correct.",
+    "review_and_closure": "Who knows something consequential without a recognized role? Whose evidence would embarrass the sponsor, and can they give it safely?",
+    "completion_check": "The review is complete when each sub-question has a position and check or recorded absence, protections are concrete, decision rights stated. Reopen the inquiry when a new position surfaces, protection fails, or reframing outgrows the roster."
+  },
+  "procedure_steps": [
+    {
+      "number": 1,
+      "text": "List sub-questions as claims needing support: what happened, how often, by what mechanism, with what effect. Distribution follows claims, not topics."
+    },
+    {
+      "number": 2,
+      "text": "Map positions to claims: who experiences, operates, records, and can challenge. Mark positions, not only individuals, so absence stays visible."
+    },
+    {
+      "number": 3,
+      "text": "Specify reach: what each position can and cannot establish — a call log shows timing, not consent; a resident reports what was heard, not the screen."
+    },
+    {
+      "number": 4,
+      "text": "**Assign independent checks whose errors would differ.** Two readers of one record are one check."
+    },
+    {
+      "number": 5,
+      "text": "Audit for unrecognized knowers — who handles exceptions, complaints, translation, informal repair."
+    },
+    {
+      "number": 6,
+      "text": "Resource participation: paid time, usable records, language and disability access, a channel bypassing any supervisor under examination."
+    },
+    {
+      "number": 7,
+      "text": "State decision and challenge rights: who decides, who must be answered, how the synthesis can be contested."
+    },
+    {
+      "number": 8,
+      "text": "Share the map for correction before evidence collection, when adding a position is cheapest."
+    }
+  ],
+  "semantic_metadata": {
+    "question_types": [
+      "collective-inquiry",
+      "comparative or discriminating inquiry"
+    ],
+    "applicable_objects": [
+      "Access and competence of participants",
+      "Independent roles and review needs"
+    ],
+    "required_inputs": [
+      "inquiry tasks and dependency",
+      "participant expertise and access",
+      "authority and review conditions"
+    ],
+    "optional_inputs": null,
+    "preconditions": [
+      "Use it when conclusions will bind or describe people who were not their authors, records and lived accounts may diverge, or the sponsor is a party to the dispute. Quick use is a five-minute roster check: who is affected, who saw it, who keeps the record, who could say no. Full use suits contested reviews and policy design. Do not assemble a panel to legitimate a settled decision, or distribute so widely that accountability dissolves; where access is genuinely uniform, distribution adds ceremony without evidence."
+    ],
+    "expected_outputs": [
+      "Distributed inquiry responsibilities"
+    ],
+    "output_quality_criteria": [
+      "A division of labor: sub-questions, positions, reach, checks, protections, decision rights, unfilled positions and claims they weaken. It passes if each planned conclusion names whose observation supports it and whose could refute it, affected groups appear as evidence sources, and protections are concrete. A complete negative result — a position cannot safely be included, claims narrowed to match — is success, not failure to conceal."
+    ],
+    "applicability_conditions": [
+      "Use it when conclusions will bind or describe people who were not their authors, records and lived accounts may diverge, or the sponsor is a party to the dispute. Quick use is a five-minute roster check: who is affected, who saw it, who keeps the record, who could say no. Full use suits contested reviews and policy design. Do not assemble a panel to legitimate a settled decision, or distribute so widely that accountability dissolves; where access is genuinely uniform, distribution adds ceremony without evidence."
+    ],
+    "exclusion_conditions": [
+      "Distribution cannot create missing access, compel candor under severe dependence, or settle truth; adjudication goes to 6.8, framing disputes to 8.3, worth of a marginal position to 8.8. Mapping can essentialize people into roles; treat it as a correctable hypothesis about access. Handoff rule: it establishes who could know what, never that eventual agreement is correct."
+    ],
+    "dependencies": null,
+    "complementary_operations": [],
+    "alternative_operations": null,
+    "handoff_conditions": [
+      "Distribution cannot create missing access, compel candor under severe dependence, or settle truth; adjudication goes to 6.8, framing disputes to 8.3, worth of a marginal position to 8.8. Mapping can essentialize people into roles; treat it as a correctable hypothesis about access. Handoff rule: it establishes who could know what, never that eventual agreement is correct."
+    ],
+    "epistemic_limitations": [
+      "Distribution cannot create missing access, compel candor under severe dependence, or settle truth; adjudication goes to 6.8, framing disputes to 8.3, worth of a marginal position to 8.8. Mapping can essentialize people into roles; treat it as a correctable hypothesis about access. Handoff rule: it establishes who could know what, never that eventual agreement is correct."
+    ],
+    "completion_criteria": [
+      "The review is complete when each sub-question has a position and check or recorded absence, protections are concrete, decision rights stated. Reopen the inquiry when a new position surfaces, protection fails, or reframing outgrows the roster."
+    ],
+    "reopening_conditions": null
+  },
+  "scholarly_provenance": [
+    {
+      "source_id": "collective",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Distribute the intellectual work: Access and competence of participants; Independent roles and review needs; Distributed inquiry responsibilities. Component-level rationale: Distributes intellectual labor, protects independent observations and validates handoffs; shared agreement may share failure modes. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    },
+    {
+      "source_id": "stakeholders",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Distribute the intellectual work: Access and competence of participants; Independent roles and review needs; Distributed inquiry responsibilities. Component-level rationale: Distributes intellectual labor, protects independent observations and validates handoffs; shared agreement may share failure modes. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    }
+  ],
+  "contract_review": {
+    "input_classification": "provisional information slots; missing evidence must remain explicit",
+    "criteria_form": "natural-language guidance; not machine predicates",
+    "execution_status": "not an executable operation"
+  }
+}

@@ -8,6 +8,8 @@ folder: 3-0-analysis-of-actuality
 
 ## 3.6 Causal thinking
 
+[Scholarly context and related literature](scholarly-reading-map.html#lineage-3-6).
+
 ![Figure 3.3   A shorter queue fits both accounts. Counts of arrivals and abandoned applications help distinguish them (§3.6).](images/figure-3-3.png)
 
 **Figure 3.3**   A shorter queue fits both accounts. Counts of arrivals and abandoned applications help distinguish them (§3.6).
@@ -31,6 +33,10 @@ The component's internal logic divides construction from contest. Operation 3.6.
 The distinctions the component depends on — cause versus correlation, necessity versus sufficiency, mechanism versus hypothesis, and the several causal roles — keep both operations honest. It becomes central whenever an outcome is to be explained, prevented, reproduced, or attributed: the point where analysis turns toward judgment (6.0) and practice (7.0). Within Domain 3 it receives candidate mechanisms from relational thinking (3.5), material constraints from 3.4, and sequences from 3.7, and returns accounts graded by warrant — demonstrated, supported, hypothesized, or unresolved. It links forward to possibility (5.2), where counterfactuals are constructed, and to evidence assessment (6.1), where the quality, independence, and limits of causal evidence are weighed before judgment is passed.
 
 ### 3.6.1 Causal roles
+
+![Consider Enabling condition and trigger in relation to Mechanism carrying effect; outcome: Qualified causal roles.](images/v3-dev/method-3-6-1.png)
+
+*Analytical aid: Consider Enabling condition and trigger in relation to Mechanism carrying effect; outcome: Qualified causal roles.*
 
 [**Quick reference  3.6.1**](10-3-analysis-of-actuality.html#table-10-3-6-causal-thinking-3-6)      /      [**Review questions**](3-6-causal-thinking.html#3-6-1-causal-roles)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 
@@ -101,6 +107,10 @@ What made this possible, set it off, carried it, keeps it going? Necessary, suff
 **Completion check.**  The review is complete when onset, magnitude, and persistence have assignments or named gaps and necessity claims cite evidence. Reopen the inquiry when the outcome outlasts predicted recovery.
 
 ### 3.6.2 Rival explanations
+
+![Consider Favored explanation in relation to Rival producing same pattern; outcome: Discriminating evidence.](images/v3-dev/method-3-6-2.png)
+
+*Analytical aid: Consider Favored explanation in relation to Rival producing same pattern; outcome: Discriminating evidence.*
 
 [**Quick reference  3.6.2**](10-3-analysis-of-actuality.html#table-10-3-6-causal-thinking-3-6)      /      [**Review questions**](3-6-causal-thinking.html#3-6-2-rival-explanations)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 

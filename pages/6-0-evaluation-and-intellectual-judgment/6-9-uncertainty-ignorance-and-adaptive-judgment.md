@@ -8,6 +8,8 @@ folder: 6-0-evaluation-and-intellectual-judgment
 
 ## 6.9 Uncertainty, ignorance and adaptive judgment
 
+[Scholarly context and related literature](scholarly-reading-map.html#lineage-6-9).
+
 ![Figure 6.5   Collect more data when a specific gap can be filled. Where outcomes remain variable, preserve room to adapt (§6.9).](images/figure-6-5.png)
 
 **Figure 6.5**   Collect more data when a specific gap can be filled. Where outcomes remain variable, preserve room to adapt (§6.9).
@@ -35,6 +37,10 @@ This component becomes central whenever a recommendation must issue before inqui
 It works with 2.3 on boundaries, 6.5 on robustness, and 8.8 on stopping. Its pluralism is not equivalence: several responses may be defensible, but a response mismatched to its uncertainty is an error, and invoking uncertainty to postpone a decision is itself a decision whose distributional consequences must be made explicit.
 
 ### 6.9.1 Diagnose the source
+
+![Consider Variation or reducible missing data in relation to Ambiguity or structural ignorance; outcome: Uncertainty diagnosis.](images/v3-dev/method-6-9-1.png)
+
+*Analytical aid: Consider Variation or reducible missing data in relation to Ambiguity or structural ignorance; outcome: Uncertainty diagnosis.*
 
 [**Quick reference  6.9.1**](10-6-evaluation-and-intellectual-judgment.html#table-10-6-9-uncertainty-ignorance-and-adaptive-judgment-6-9)      /      [**Review questions**](6-9-uncertainty-ignorance-and-adaptive-judgment.html#6-9-1-diagnose-the-source)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 
@@ -103,6 +109,10 @@ What could we learn before commitment? What would still vary with excellent info
 **Completion check.**  The review is complete when every material uncertainty has a source, reducibility judgment, and consequence if unresolved, and immaterial ones are set aside by name. Reopen the inquiry when a new source appears, a definition changes, or the commitment point moves.
 
 ### 6.9.2 Match the response
+
+![Diagnosed uncertainty; Measurement, slack or robust comparison; Response matched to source.](images/v3-dev/method-6-9-2.png)
+
+*Analytical aid: Diagnosed uncertainty; Measurement, slack or robust comparison; Response matched to source.*
 
 [**Quick reference  6.9.2**](10-6-evaluation-and-intellectual-judgment.html#table-10-6-9-uncertainty-ignorance-and-adaptive-judgment-6-9)      /      [**Review questions**](6-9-uncertainty-ignorance-and-adaptive-judgment.html#6-9-2-match-the-response)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 
@@ -173,6 +183,10 @@ Does each response engage its source or merely its symptom? What does slack cost
 **Completion check.**  The review is complete when every material row has a typed response with cost and trigger, every number has reasons, and residual exposure is written down. Reopen the inquiry when a measurement arrives, a future materializes, or delay costs change the matching.
 
 ### 6.9.3 Prepare for surprise
+
+![Plausible surprise; Signals, reversible commitments, spare capacity; Readiness and adaptive response.](images/v3-dev/method-6-9-3.png)
+
+*Analytical aid: Plausible surprise; Signals, reversible commitments, spare capacity; Readiness and adaptive response.*
 
 [**Quick reference  6.9.3**](10-6-evaluation-and-intellectual-judgment.html#table-10-6-9-uncertainty-ignorance-and-adaptive-judgment-6-9)      /      [**Review questions**](6-9-uncertainty-ignorance-and-adaptive-judgment.html#6-9-3-prepare-for-surprise)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 

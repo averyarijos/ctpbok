@@ -1,0 +1,984 @@
+[
+  {
+    "id": "1.0",
+    "name": "Foundations",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/1-0-foundations/1-0-foundations.md",
+      "blob_sha": "061401d82095a1149714f6f9527d0336b74b8240",
+      "line_start": 9,
+      "line_end": 47,
+      "route": "1-0-foundations.html"
+    },
+    "status": "source-extracted; comparative lineage candidate",
+    "scholarly_provenance": [
+      {
+        "source_id": "realism",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 1.1. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "identity",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 1.1. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "definition",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 1.1. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "fallibilism",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 1.2. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "pragmatism",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 1.2. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "capability",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 1.3. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "systems",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 1.3. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "pluralism",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 1.4. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "argument",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 1.4. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "ethics",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 1.5, 1.6. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "stakeholders",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 1.5. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "designreq",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 1.6. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "w3c-prov-dm-2013",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 1.7. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "purdue-toulmin",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 1.7. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "hermeneutics",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 1.7. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "feminist",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 1.8. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "tacit",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 1.8. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "metacog",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 1.8. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      }
+    ],
+    "component_ids": [
+      "1.1",
+      "1.2",
+      "1.3",
+      "1.4",
+      "1.5",
+      "1.6",
+      "1.7",
+      "1.8"
+    ]
+  },
+  {
+    "id": "2.0",
+    "name": "Constitution of inquiry",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/2-0-constitution-of-inquiry/2-0-constitution-of-inquiry.md",
+      "blob_sha": "cdce9bc25fed3877fc55dac5c52ca2010a999fae",
+      "line_start": 9,
+      "line_end": 45,
+      "route": "2-0-constitution-of-inquiry.html"
+    },
+    "status": "source-extracted; comparative lineage candidate",
+    "scholarly_provenance": [
+      {
+        "source_id": "design",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 2.1, 2.6. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "stakeholders",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 2.1. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "concept",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 2.2, 2.7. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "definition",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 2.2. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "systems",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 2.3, 2.4, 2.7. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "policy",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 2.3. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "complex",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 2.4. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "feminist",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 2.5. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "hermeneutics",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 2.5. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "argument",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 2.6. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "ethics",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 2.6. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "abstraction",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 2.7. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "models",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 2.8. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "validation",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 2.8. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "sensitivity",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 2.8. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      }
+    ],
+    "component_ids": [
+      "2.1",
+      "2.2",
+      "2.3",
+      "2.4",
+      "2.5",
+      "2.6",
+      "2.7",
+      "2.8"
+    ]
+  },
+  {
+    "id": "3.0",
+    "name": "Analysis of actuality",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/3-0-analysis-of-actuality/3-0-analysis-of-actuality.md",
+      "blob_sha": "f57347c3e0209d356deb705a8347d4eee3c40809",
+      "line_start": 9,
+      "line_end": 53,
+      "route": "3-0-analysis-of-actuality.html"
+    },
+    "status": "source-extracted; comparative lineage candidate",
+    "scholarly_provenance": [
+      {
+        "source_id": "systems",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 3.1, 3.4, 3.5, 3.7. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "arch",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 3.1, 3.3. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "designreq",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 3.2. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "counterfactual",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 3.2. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "complex",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 3.3, 3.5, 3.6. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "capability",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 3.4. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "feedback",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 3.5, 3.7. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "causation",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 3.6. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "experimental",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 3.6. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "path",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 3.8. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "identity",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 3.8. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "institution",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 3.9. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "game",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 3.9. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "phenom",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 3.10. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "hermeneutics",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 3.10. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "aesthetic",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 3.10. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      }
+    ],
+    "component_ids": [
+      "3.1",
+      "3.2",
+      "3.3",
+      "3.4",
+      "3.5",
+      "3.6",
+      "3.7",
+      "3.8",
+      "3.9",
+      "3.10"
+    ]
+  },
+  {
+    "id": "4.0",
+    "name": "Critical interrogation",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/4-0-critical-interrogation/4-0-critical-interrogation.md",
+      "blob_sha": "e0380563ec61f822843f4f282d8215e21f27efb2",
+      "line_start": 9,
+      "line_end": 41,
+      "route": "4-0-critical-interrogation.html"
+    },
+    "status": "source-extracted; comparative lineage candidate",
+    "scholarly_provenance": [
+      {
+        "source_id": "argument",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 4.1, 4.6. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "purdue-toulmin",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 4.1. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "identity",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 4.2. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "sensitivity",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 4.2. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "concept",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 4.2. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "systems",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 4.3. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "feedback",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 4.3. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "complex",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 4.3. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "power",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 4.4. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "institution",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 4.4, 4.7. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "critical",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 4.5. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "ethics",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 4.5. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "design",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 4.5. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "experimental",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 4.6. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "choice",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 4.7. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "stakeholders",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 4.7. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      }
+    ],
+    "component_ids": [
+      "4.1",
+      "4.2",
+      "4.3",
+      "4.4",
+      "4.5",
+      "4.6",
+      "4.7"
+    ]
+  },
+  {
+    "id": "5.0",
+    "name": "Analysis of possibility",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/5-0-analysis-of-possibility/5-0-analysis-of-possibility.md",
+      "blob_sha": "5f9db21571e48eb8851296d7da7a67365c1c6cf8",
+      "line_start": 9,
+      "line_end": 45,
+      "route": "5-0-analysis-of-possibility.html"
+    },
+    "status": "source-extracted; comparative lineage candidate",
+    "scholarly_provenance": [
+      {
+        "source_id": "design",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 5.1, 5.7. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "arch",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 5.1, 5.4, 5.5. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "capability",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 5.1, 5.6. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "counterfactual",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 5.2. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "causation",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 5.2. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "sensitivity",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 5.3. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "experimental",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 5.3. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "designreq",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 5.4, 5.5. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "stakeholders",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 5.5. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "modal",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 5.6. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "evaluation",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 5.6. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "creativity",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 5.7. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "analogy",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 5.7. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      }
+    ],
+    "component_ids": [
+      "5.1",
+      "5.2",
+      "5.3",
+      "5.4",
+      "5.5",
+      "5.6",
+      "5.7"
+    ]
+  },
+  {
+    "id": "6.0",
+    "name": "Evaluation and intellectual judgment",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/6-0-evaluation-and-intellectual-judgment/6-0-evaluation-and-intellectual-judgment.md",
+      "blob_sha": "d503874a85b7de2ec5d70cee6e66739ef0525b18",
+      "line_start": 9,
+      "line_end": 51,
+      "route": "6-0-evaluation-and-intellectual-judgment.html"
+    },
+    "status": "source-extracted; comparative lineage candidate",
+    "scholarly_provenance": [
+      {
+        "source_id": "w3c-prov-dm-2013",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 6.1. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "cochrane-ch4",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 6.1. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "policy",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 6.2, 6.3, 6.6, 6.7. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "experiment",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 6.2. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "validation",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 6.2. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "ethics",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 6.3, 6.10. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "designreq",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 6.3. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "socialchoice",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 6.4, 6.10. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "stakeholders",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 6.4. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "risk",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 6.5, 6.7, 6.9. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "evaluation",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 6.5. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "robust",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 6.5, 6.9. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "opportunity",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 6.6. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "sensitivity",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 6.6. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "capability",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 6.7. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "argument",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 6.8. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "causation",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 6.8. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "fallibilism",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 6.8. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "decision",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 6.9. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "power",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 6.10. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      }
+    ],
+    "component_ids": [
+      "6.1",
+      "6.2",
+      "6.3",
+      "6.4",
+      "6.5",
+      "6.6",
+      "6.7",
+      "6.8",
+      "6.9",
+      "6.10"
+    ]
+  },
+  {
+    "id": "7.0",
+    "name": "Practical and transformative thinking",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/7-0-practical-and-transformative-thinking/7-0-practical-and-transformative-thinking.md",
+      "blob_sha": "9d2c3cbfc2a22abce5cdcdc8e51f73956642c533",
+      "line_start": 9,
+      "line_end": 39,
+      "route": "7-0-practical-and-transformative-thinking.html"
+    },
+    "status": "source-extracted; comparative lineage candidate",
+    "scholarly_provenance": [
+      {
+        "source_id": "decision",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 7.1. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "policy",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 7.1. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "risk",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 7.1. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "capability",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 7.2. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "tacit",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 7.2. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "org",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 7.2, 7.3. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "path",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 7.3. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "arch",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 7.3. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "experiment",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 7.4, 7.5. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "validation",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 7.4, 7.5. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "systems",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 7.4. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "experimental",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 7.5. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      }
+    ],
+    "component_ids": [
+      "7.1",
+      "7.2",
+      "7.3",
+      "7.4",
+      "7.5"
+    ]
+  },
+  {
+    "id": "8.0",
+    "name": "Meta-methodological integration",
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/8-0-meta-methodological-integration/8-0-meta-methodological-integration.md",
+      "blob_sha": "1a4f0f2fed68429c7bf6d2f96c7be60de3e10cac",
+      "line_start": 9,
+      "line_end": 49,
+      "route": "8-0-meta-methodological-integration.html"
+    },
+    "status": "source-extracted; comparative lineage candidate",
+    "scholarly_provenance": [
+      {
+        "source_id": "pragmatism",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 8.1, 8.4. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "pluralism",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 8.1, 8.3, 8.7. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "decision",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 8.1, 8.8. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "systems",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 8.2. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "complex",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 8.2. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "feminist",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 8.2, 8.5, 8.6. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "argument",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 8.3, 8.4. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "ethics",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 8.3. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "fallibilism",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 8.4. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "metacog",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 8.5. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "experiment",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 8.5, 8.9. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "collective",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 8.6. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "cochrane-ch4",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 8.6. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "models",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 8.7. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "designreq",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 8.7. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "opportunity",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 8.8. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "policy",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 8.8. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "experimental",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 8.9. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      },
+      {
+        "source_id": "validation",
+        "relation_type": "conceptual_affinity",
+        "rationale": "Domain-level reference carried from related component(s): 8.9. This is a comparative reading map, not a claim of direct intellectual influence.",
+        "verification_status": "candidate"
+      }
+    ],
+    "component_ids": [
+      "8.1",
+      "8.2",
+      "8.3",
+      "8.4",
+      "8.5",
+      "8.6",
+      "8.7",
+      "8.8",
+      "8.9"
+    ]
+  }
+]

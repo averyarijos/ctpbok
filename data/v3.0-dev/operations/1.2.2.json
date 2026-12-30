@@ -1,0 +1,129 @@
+{
+  "id": "1.2.2",
+  "name": "Revision conditions",
+  "domain_id": "1.0",
+  "component_id": "1.2",
+  "source": {
+    "edition": "2.0",
+    "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+    "path": "pages/1-0-foundations/1-2-epistemic-fallibilism-and-realism.md",
+    "blob_sha": "184109411df3178197613334e4471ad2254b8315",
+    "line_start": 93,
+    "line_end": 150,
+    "route": "1-2-epistemic-fallibilism-and-realism.html#1-2-2-revision-conditions"
+  },
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "status": "draft normalized natural-language contract; formal semantics and author review pending",
+  "source_fields": {
+    "in_practice": "Name a finding that would lower confidence, and say which part of the claim it would affect. If delayed projects received their inputs on time, for instance, reconsider the supply explanation while retaining the finding about lateness itself.",
+    "definition": "Revision-conditions analysis specifies in advance, for a graded claim and a formulated rival, a recognizable finding on which the two diverge and the consequence that finding would have for a named part of the claim — narrowing, revising, or withdrawing it, and what would be retained. It makes corrigibility testable before the finding arrives, rather than leaving confidence to be renegotiated afterward.",
+    "purpose": "Corrigibility is easy to profess and hard to practice: a claimant who cannot say what would change their mind has not made the claim answerable to reality. Without pre-stated conditions, unwelcome findings are absorbed by reinterpretation — flawed measure, exceptional case, different meaning — and confidence survives every encounter. This operation converts fallibilism into a commitment: a named finding, tied to a named part of the claim, with a stated consequence.\n\nThis operation follows 1.2.1, since its conditions attach to the graded layers that operation distinguishes. In doing so it prepares 6.8 adjudication and 8.5, where CTP itself is tested, and it disciplines 7.0 action: a decision taken on a provisional claim should carry its revisiting condition with it.",
+    "key_distinctions": "A revision condition is a finding, specified in advance, that would lower confidence in a stated part of a claim. A rival explains the same observations differently, and without one, revision has nowhere to go.\n\nThe possible consequences also differ: narrowing reduces a claim's scope, revising changes its content, and withdrawing abandons it altogether. A rebutter counts against the claim itself, whereas an undercutter shows that its support does not connect as supposed. A condition is recognizable, finally, when its detection — the trace, the method, and the judge — can be specified in advance.",
+    "applicability_guidance": "Use it for claims guiding action or expenditure, when confidence seems immune to outcomes, when rivals talk past each other, or before a pilot whose results must mean something. Quick use names one finding and the part it affects; contested use covers each graded layer. Skip claims settled by direct check. Apply the demand symmetrically, to favored claims first.",
+    "input_guidance": "Inputs are a provisional assertion, ideally graded by 1.2.1, and at least one rival — the §10 input — plus what findings are obtainable, from what traces, at what cost. If no rival can be formulated, say so; conditions will then weaken confidence generically rather than transfer support. If the discriminating finding is unobtainable in time, state what remains unknowable and treat the claim as provisional.",
+    "procedure_guidance": "State the competing explanation first. Then identify a finding that would distinguish it from the original claim.\n\n**1.**\t**State the provisional assertion.** Use the qualified form from 1.2.1 if available, with layers and grades visible.\n\n**2.**\t**Formulate a rival.** An account that fits current observations but differs where it matters. A rival no one could hold tests nothing; steelman it.\n\n**3.**\t**Find where they diverge.** Identify an observation that the claim and its rival predict differently. This is the basis of the reversal test in §10.\n\n**4.**\t**Specify recognition.** Say how that observation would be detected — what trace, produced how, judged by whom — before anyone knows the result.\n\n**5.**\t**Attach the consequence.** Which part is affected, how — narrow, revise, withdraw — and what is retained. Partial revision is the norm.\n\n**6.**\t**Set the symmetric condition.** Name a finding that would lower confidence in the rival, so the test is not rigged in the claim's favor.\n\n**7.**\t**Record and date the conditions.** Write them where the claim is recorded, so later reinterpretation must confront the earlier commitment.",
+    "tools_and_techniques": "Section 10 recommends the reversal test: describe a plausible observation favoring the rival, and how to recognize it. Its distortion is theatricality — dramatic refutation imagined, mundane erosion ignored — so include an ordinary, obtainable condition. A dated pre-commitment record guards against retrospective reinterpretation, but must not bind beyond its purpose: unforeseen findings may warrant unanticipated revision. Substitution is acceptable when it preserves the inference: discriminating, recognizable finding, stated consequence.",
+    "output_and_quality_guidance": "Output is a condition for narrowing, revising, or withdrawing, attached to a named part, recognition specified. Test: an independent reader given the finding could tell whether the condition was met and what follows. A negative result — no obtainable finding discriminates — means the dispute is currently undecidable; report it so. Vague conditions fail.",
+    "worked_example": "A software team claims its code-review tool \"improved quality by catching defects earlier,\" citing fewer post-release defects. Graded: counts fell (supported); earlier detection caused the fall (tentative). Rival: release volume fell, so fewer defects were shipped. Divergence: earlier detection predicts defects found during review rose as post-release defects fell; the rival predicts both fell together.\n\nRecognition: existing review logs and release records over the same quarters. Consequence: if in-review catches did not rise, withdraw the mechanism, retain the count, narrow the claim. Symmetrically, rising in-review catches at steady release volume weaken the rival. Contrast a vendor claim that the tool \"improves engineering culture\" with nothing counting against it: as stated, untestable — specify it or set it aside.",
+    "failure_modes_and_corrections": "In immunization, conditions are so demanding that no finding could meet them. Moving the target reinterprets the claim after the finding arrives. Total-collapse framing treats any revision as refutation of everything, which makes claimants defend every part. Asymmetric testing demands conditions of rivals but not of one's own claim. Unrecognizable conditions specify findings no trace could reveal. And there is a characteristic CTP misuse: reciting \"what would change your mind?\" as a rhetorical challenge without recording or honoring the answer.",
+    "limits_and_handoffs": "Naming conditions does not produce findings, and it does not guarantee honesty when they arrive; that requires 6.2 and 7.5. Real revision often comes unanticipated, but that is no reason to leave anticipated findings unspecified. Hand off to 6.8 to compare rivals' conditions, to 8.5 for CTP's own revision, and to 7.0 when a decision must precede checking. A claim whose condition was met must actually change, because carrying it forward unchanged voids the operation.",
+    "review_and_closure": "What finding would lower my confidence, in which part, with what consequence? How would I recognize it? What would weaken the rival?",
+    "completion_check": "The review is complete when a discriminating, recognizable condition and its consequence are recorded with the claim. Reopen the inquiry when the finding arrives, a stronger rival appears, or the claim is extended beyond the scope its conditions covered."
+  },
+  "procedure_steps": [
+    {
+      "number": 1,
+      "text": "**State the provisional assertion.** Use the qualified form from 1.2.1 if available, with layers and grades visible."
+    },
+    {
+      "number": 2,
+      "text": "**Formulate a rival.** An account that fits current observations but differs where it matters. A rival no one could hold tests nothing; steelman it."
+    },
+    {
+      "number": 3,
+      "text": "**Find where they diverge.** Identify an observation that the claim and its rival predict differently. This is the basis of the reversal test in §10."
+    },
+    {
+      "number": 4,
+      "text": "**Specify recognition.** Say how that observation would be detected — what trace, produced how, judged by whom — before anyone knows the result."
+    },
+    {
+      "number": 5,
+      "text": "**Attach the consequence.** Which part is affected, how — narrow, revise, withdraw — and what is retained. Partial revision is the norm."
+    },
+    {
+      "number": 6,
+      "text": "**Set the symmetric condition.** Name a finding that would lower confidence in the rival, so the test is not rigged in the claim's favor."
+    },
+    {
+      "number": 7,
+      "text": "**Record and date the conditions.** Write them where the claim is recorded, so later reinterpretation must confront the earlier commitment."
+    }
+  ],
+  "semantic_metadata": {
+    "question_types": [
+      "epistemic",
+      "constructive or trace inquiry"
+    ],
+    "applicable_objects": [
+      "Current claim and support",
+      "Contrary finding and affected premise"
+    ],
+    "required_inputs": [
+      "current claim",
+      "supporting premises",
+      "possible contrary finding"
+    ],
+    "optional_inputs": null,
+    "preconditions": [
+      "Use it for claims guiding action or expenditure, when confidence seems immune to outcomes, when rivals talk past each other, or before a pilot whose results must mean something. Quick use names one finding and the part it affects; contested use covers each graded layer. Skip claims settled by direct check. Apply the demand symmetrically, to favored claims first."
+    ],
+    "expected_outputs": [
+      "Specific revision or reopening condition"
+    ],
+    "output_quality_criteria": [
+      "Output is a condition for narrowing, revising, or withdrawing, attached to a named part, recognition specified. Test: an independent reader given the finding could tell whether the condition was met and what follows. A negative result — no obtainable finding discriminates — means the dispute is currently undecidable; report it so. Vague conditions fail."
+    ],
+    "applicability_conditions": [
+      "Use it for claims guiding action or expenditure, when confidence seems immune to outcomes, when rivals talk past each other, or before a pilot whose results must mean something. Quick use names one finding and the part it affects; contested use covers each graded layer. Skip claims settled by direct check. Apply the demand symmetrically, to favored claims first."
+    ],
+    "exclusion_conditions": [
+      "Naming conditions does not produce findings, and it does not guarantee honesty when they arrive; that requires 6.2 and 7.5. Real revision often comes unanticipated, but that is no reason to leave anticipated findings unspecified. Hand off to 6.8 to compare rivals' conditions, to 8.5 for CTP's own revision, and to 7.0 when a decision must precede checking. A claim whose condition was met must actually change, because carrying it forward unchanged voids the operation."
+    ],
+    "dependencies": null,
+    "complementary_operations": [
+      "8.4.2"
+    ],
+    "alternative_operations": null,
+    "handoff_conditions": [
+      "Naming conditions does not produce findings, and it does not guarantee honesty when they arrive; that requires 6.2 and 7.5. Real revision often comes unanticipated, but that is no reason to leave anticipated findings unspecified. Hand off to 6.8 to compare rivals' conditions, to 8.5 for CTP's own revision, and to 7.0 when a decision must precede checking. A claim whose condition was met must actually change, because carrying it forward unchanged voids the operation."
+    ],
+    "epistemic_limitations": [
+      "Naming conditions does not produce findings, and it does not guarantee honesty when they arrive; that requires 6.2 and 7.5. Real revision often comes unanticipated, but that is no reason to leave anticipated findings unspecified. Hand off to 6.8 to compare rivals' conditions, to 8.5 for CTP's own revision, and to 7.0 when a decision must precede checking. A claim whose condition was met must actually change, because carrying it forward unchanged voids the operation."
+    ],
+    "completion_criteria": [
+      "The review is complete when a discriminating, recognizable condition and its consequence are recorded with the claim. Reopen the inquiry when the finding arrives, a stronger rival appears, or the claim is extended beyond the scope its conditions covered."
+    ],
+    "reopening_conditions": null
+  },
+  "scholarly_provenance": [
+    {
+      "source_id": "pragmatism",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Revision conditions: Current claim and support; Contrary finding and affected premise; Specific revision or reopening condition. Component-level rationale: Relates justified belief and fallible inquiry to calibrated confidence and explicit revision triggers; does not assume a single epistemology. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    },
+    {
+      "source_id": "fallibilism",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Revision conditions: Current claim and support; Contrary finding and affected premise; Specific revision or reopening condition. Component-level rationale: Relates justified belief and fallible inquiry to calibrated confidence and explicit revision triggers; does not assume a single epistemology. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    }
+  ],
+  "contract_review": {
+    "input_classification": "provisional information slots; missing evidence must remain explicit",
+    "criteria_form": "natural-language guidance; not machine predicates",
+    "execution_status": "not an executable operation"
+  }
+}

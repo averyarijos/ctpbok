@@ -1,0 +1,124 @@
+{
+  "id": "1.7.1",
+  "name": "Recover the observation",
+  "domain_id": "1.0",
+  "component_id": "1.7",
+  "source": {
+    "edition": "2.0",
+    "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+    "path": "pages/1-0-foundations/1-7-epistemic-warrant.md",
+    "blob_sha": "29bbda12ad6816f2cccdd476b0002f20bac251a7",
+    "line_start": 37,
+    "line_end": 98,
+    "route": "1-7-epistemic-warrant.html#1-7-1-recover-the-observation"
+  },
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "status": "draft normalized natural-language contract; formal semantics and author review pending",
+  "source_fields": {
+    "in_practice": "Separate the event, the observer's access to it, and the surviving record. Name the instrument or witness, the occasion, and any rule that determined which events could leave a trace.",
+    "definition": "Recovering the observation reconstructs a record's provenance by separating the event, the observer's or instrument's access to it on a particular occasion, and the trace that survived, including the inclusion rule that decided which events could leave a trace at all. Its output is a bounded statement of what was registered, by whom or what, under which rule and with which exclusions — including events that could not have appeared — before any question of meaning (1.7.2) is settled.",
+    "purpose": "Records look like windows onto events, but each is the residue of a selective encounter: someone or something was positioned to notice certain occurrences, on certain occasions, under a rule letting some leave a trace and others pass unrecorded. Invisible selectivity makes absence of a record look like absence of the event. This operation restores the three layers reporting collapses — what happened, what access the observer had, what trace survived.\n\nRecovery stands first because its failures contaminate everything downstream. Sound interpretation (1.7.2) and sound inference (1.7.3) will still mislead if the instrument could not register the events that matter, so recovery determines what the evidence is actually evidence of.",
+    "key_distinctions": "•\tThe event is what occurred, noticed or not; it is what claims are about, and access to it is always partial.\n\n•\tAccess is the observer's or instrument's position, sensitivity, and occasion — in other words, what could have been registered, from where, and when.\n\n•\tA trace or record is what survived, and it evidences an encounter between event and access rather than a transparent copy of the event.\n\n•\tAn inclusion rule is the criterion deciding which events could leave a trace — a threshold, a form's categories, a sensor's trigger — and it operates before any analyst arrives.",
+    "applicability_guidance": "Use it whenever a claim rests on counts, logs, dashboards, case notes, or testimony — above all when someone argues from silence (no complaints, no incidents), since silence is where inclusion rules do their quiet work. Also use it when records disagree, or one will justify an adverse decision. For low-stakes judgments, naming source and occasion in a sentence suffices. It adds little when the dispute is about meaning (1.7.2), or when no trace exists to recover.",
+    "input_guidance": "The inputs are the claim the record must support, at its intended scope; the original trace rather than a summary, with its provenance; what is known of the instrument or witness, including position, training, incentives, and blind spots; the occasion, including workload and delay; and the inclusion rule and its history over the period claimed. When an input is unavailable, as with inherited datasets, do not invent a plausible story: state what remains unknowable, narrow the claim, and record the assumption you proceed under.",
+    "procedure_guidance": "Establish where the record came from before interpreting it.\n\n**1.**\tState the claim and the record offered for it side by side, so the gap to be bridged is visible.\n\n**2.**\tIdentify the instrument or witness concretely — a named role, device, or form, not \"the system\" — and its position relative to the event.\n\n**3.**\tReconstruct the occasion: timing, delay after the event, workload, and whether the observer knew the record would later judge someone.\n\n**4.**\tRecover the inclusion rule: what had to happen for an event to become a trace, what was defined out, who applied the rule, and whether it changed during the period. A trend across a rule change is two series, not one.\n\n**5.**\tEnumerate events that could not have left a trace — off-shift, below threshold, outside the form's categories. This negative inventory is often the most valuable product.\n\n**6.**\tCheck the survival path — transcription, aggregation, coding, retention — naming what each transfer discarded.\n\n**7.**\tWrite the recovered observation as a bounded statement: who or what registered what, when, under which rule, with which exclusions. Hand that, not the raw record alone, to 1.7.2.",
+    "tools_and_techniques": "Section 10 recommends the observation log: for each trace, the event claimed, instrument or witness, occasion, inclusion rule, and known exclusions. It forces the negative inventory into the same document as the positive record; its distortion is false completeness, so mark unknown cells unknown, not blank. A complement is the provenance interview, surfacing tacit thresholds no manual states. Substitutes (timeline, form walkthrough, sensor sketch) are acceptable if they preserve the event–access–trace separation.",
+    "output_and_quality_guidance": "An observation with provenance and limits of access. It passes when a second reader could say which events would and would not appear in the record, and name one way it could look exactly as it does if the claim were false. A complete negative result — provenance unrecoverable, claim suspended or restated as resting on an unattributed record — is legitimate, not a failure.",
+    "worked_example": "A sanitation department reports missed-collection complaints fell by a third after a route redesign, and proposes citing the fall as evidence the redesign worked. Recovery complicates this: the event is a bin not emptied; access is a resident noticing and reporting; the trace is a complaint logged by phone or web form, the form introduced the same month as the redesign. The inclusion rule requires an account number, which renters in multi-unit buildings — whose bins are most often missed — frequently do not know.\n\nMissed collections there, and among residents who gave up after unanswered complaints, could not leave traces. The recovered observation is not \"missed collections fell\" but \"logged complaints from account-holding residents fell while the reporting channel also changed\": worth having, unable to carry the redesign claim alone. Contrast telematics recording every stop: inclusion is near-total, and whether a stop means a bin emptied is 1.7.2's problem.",
+    "failure_modes_and_corrections": "Treating the record as the event reads log counts as occurrence counts. Arguing from silence without asking whether the silent could speak into the record compounds the error. Recovering provenance only for inconvenient records lets favorable ones pass unexamined. Mistaking an inclusion-rule change (new software, redesigned form) for a change in the world misreads the series. And ritual compliance fills a log with plausible entries nobody checked, manufacturing warrant.",
+    "limits_and_handoffs": "Recovery cannot create access that never existed; it can only make narrowness explicit and force the claim to shrink to fit. Its depth should track the consequence of the decision the record justifies. Disputed meaning hands off to 1.7.2, and general source reliability hands off to 6.1. Never let the output carry a stronger claim than recovery established, because a well-provenanced record of complaints is still a record of complaints.",
+    "review_and_closure": "Which part did anyone actually witness? What could not have left a trace here, and is it what matters? Did the inclusion rule change during the period claimed? Before closing, check that the instrument or witness is named, the occasion is stated, the rule is recovered or marked unknown, the negative inventory is written, and the bounded statement has been handed on. Reopen the inquiry if a new channel, form, or incentive would have altered what could be recorded.",
+    "completion_check": null
+  },
+  "procedure_steps": [
+    {
+      "number": 1,
+      "text": "State the claim and the record offered for it side by side, so the gap to be bridged is visible."
+    },
+    {
+      "number": 2,
+      "text": "Identify the instrument or witness concretely — a named role, device, or form, not \"the system\" — and its position relative to the event."
+    },
+    {
+      "number": 3,
+      "text": "Reconstruct the occasion: timing, delay after the event, workload, and whether the observer knew the record would later judge someone."
+    },
+    {
+      "number": 4,
+      "text": "Recover the inclusion rule: what had to happen for an event to become a trace, what was defined out, who applied the rule, and whether it changed during the period. A trend across a rule change is two series, not one."
+    },
+    {
+      "number": 5,
+      "text": "Enumerate events that could not have left a trace — off-shift, below threshold, outside the form's categories. This negative inventory is often the most valuable product."
+    },
+    {
+      "number": 6,
+      "text": "Check the survival path — transcription, aggregation, coding, retention — naming what each transfer discarded."
+    },
+    {
+      "number": 7,
+      "text": "Write the recovered observation as a bounded statement: who or what registered what, when, under which rule, with which exclusions. Hand that, not the raw record alone, to 1.7.2."
+    }
+  ],
+  "semantic_metadata": {
+    "question_types": [
+      "epistemic",
+      "constructive or trace inquiry"
+    ],
+    "applicable_objects": [
+      "Event and observer access",
+      "Record and inclusion rule"
+    ],
+    "required_inputs": [
+      "claim and scope",
+      "original trace",
+      "observer or instrument and inclusion rule"
+    ],
+    "optional_inputs": null,
+    "preconditions": [
+      "Use it whenever a claim rests on counts, logs, dashboards, case notes, or testimony — above all when someone argues from silence (no complaints, no incidents), since silence is where inclusion rules do their quiet work. Also use it when records disagree, or one will justify an adverse decision. For low-stakes judgments, naming source and occasion in a sentence suffices. It adds little when the dispute is about meaning (1.7.2), or when no trace exists to recover."
+    ],
+    "expected_outputs": [
+      "Bounded observation plus exclusions"
+    ],
+    "output_quality_criteria": [
+      "An observation with provenance and limits of access. It passes when a second reader could say which events would and would not appear in the record, and name one way it could look exactly as it does if the claim were false. A complete negative result — provenance unrecoverable, claim suspended or restated as resting on an unattributed record — is legitimate, not a failure."
+    ],
+    "applicability_conditions": [
+      "Use it whenever a claim rests on counts, logs, dashboards, case notes, or testimony — above all when someone argues from silence (no complaints, no incidents), since silence is where inclusion rules do their quiet work. Also use it when records disagree, or one will justify an adverse decision. For low-stakes judgments, naming source and occasion in a sentence suffices. It adds little when the dispute is about meaning (1.7.2), or when no trace exists to recover."
+    ],
+    "exclusion_conditions": [
+      "Recovery cannot create access that never existed; it can only make narrowness explicit and force the claim to shrink to fit. Its depth should track the consequence of the decision the record justifies. Disputed meaning hands off to 1.7.2, and general source reliability hands off to 6.1. Never let the output carry a stronger claim than recovery established, because a well-provenanced record of complaints is still a record of complaints."
+    ],
+    "dependencies": null,
+    "complementary_operations": [],
+    "alternative_operations": null,
+    "handoff_conditions": [
+      "Recovery cannot create access that never existed; it can only make narrowness explicit and force the claim to shrink to fit. Its depth should track the consequence of the decision the record justifies. Disputed meaning hands off to 1.7.2, and general source reliability hands off to 6.1. Never let the output carry a stronger claim than recovery established, because a well-provenanced record of complaints is still a record of complaints.",
+      "1.7.2: If the recovered trace has disputed meaning, pass trace and inclusion limits for interpretation."
+    ],
+    "epistemic_limitations": [
+      "Recovery cannot create access that never existed; it can only make narrowness explicit and force the claim to shrink to fit. Its depth should track the consequence of the decision the record justifies. Disputed meaning hands off to 1.7.2, and general source reliability hands off to 6.1. Never let the output carry a stronger claim than recovery established, because a well-provenanced record of complaints is still a record of complaints."
+    ],
+    "completion_criteria": [
+      "Which part did anyone actually witness? What could not have left a trace here, and is it what matters? Did the inclusion rule change during the period claimed? Before closing, check that the instrument or witness is named, the occasion is stated, the rule is recovered or marked unknown, the negative inventory is written, and the bounded statement has been handed on. Reopen the inquiry if a new channel, form, or incentive would have altered what could be recorded."
+    ],
+    "reopening_conditions": [
+      "Reopen the inquiry if a new channel, form, or incentive would have altered what could be recorded."
+    ]
+  },
+  "scholarly_provenance": [
+    {
+      "source_id": "w3c-prov-dm-2013",
+      "relation_type": "conceptual_affinity",
+      "verification_status": "verified",
+      "rationale": "Entity, activity and agent provenance support explicit record derivation. CTP adds the inquiry-specific test of observational access and excluded events, not provided as a ready-made conclusion by a provenance graph."
+    }
+  ],
+  "contract_review": {
+    "input_classification": "provisional information slots; missing evidence must remain explicit",
+    "criteria_form": "natural-language guidance; not machine predicates",
+    "execution_status": "not an executable operation"
+  }
+}

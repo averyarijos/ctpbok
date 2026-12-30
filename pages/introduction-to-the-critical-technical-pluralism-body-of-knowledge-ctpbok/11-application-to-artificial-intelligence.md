@@ -8,7 +8,11 @@ folder: introduction-to-the-critical-technical-pluralism-body-of-knowledge-ctpbo
 
 ## 11. Application to artificial intelligence
 
-The development of artificial intelligence gives additional significance to organizing intellectual operations systematically.
+![Consider AI-generated outputs in relation to Framing, evidence, evaluation and integration; outcome: Methodological adequacy beyond fluent output.](images/v3-dev/method-11-application-to-artificial-intelligence.png)
+
+*Analytical aid: Consider AI-generated outputs in relation to Framing, evidence, evaluation and integration; outcome: Methodological adequacy beyond fluent output.*
+
+The development of artificial intelligence gives additional significance to organizing intellectual operations systematically. As explained in [the theoretical genesis of the CTPBOK](mode-of-coordination-and-the-origin-of-ctpbok.html), delegating a task to AI may redistribute effort into context preparation, verification, integration, oversight or infrastructure without necessarily reducing overall coordinative costs.
 
 AI systems are increasingly employed in research, analysis, decision support, knowledge synthesis, technical problem-solving, and other activities that require complex forms of reasoning.
 

@@ -1,0 +1,1762 @@
+[
+  {
+    "id": "1-introduction",
+    "image_path": "images/v3-dev/method-1-introduction.png",
+    "source_path": "data/v3.0-dev/visuals/method-1-introduction.dot",
+    "alt_text": "Consider On-time visit rate in relation to Resident whose visit was canceled; outcome: Ask what the measure captures and excludes.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "2-background-and-rationale",
+    "image_path": "images/v3-dev/method-2-background-and-rationale.png",
+    "source_path": "data/v3.0-dev/visuals/method-2-background-and-rationale.dot",
+    "alt_text": "Consider Specialized disciplinary methods in relation to Fragmented intellectual coordination; outcome: Integrated and revisable methodological reference.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "3-the-problem-addressed-by-the-ctpbok",
+    "image_path": "images/v3-dev/method-3-the-problem-addressed-by-the-ctpbok.png",
+    "source_path": "data/v3.0-dev/visuals/method-3-the-problem-addressed-by-the-ctpbok.dot",
+    "alt_text": "Consider Access to isolated techniques in relation to Unexamined framing and method selection; outcome: Coordinate intellectual work to fit the problem.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "4-what-is-critical-technical-pluralism",
+    "image_path": "images/v3-dev/method-4-what-is-critical-technical-pluralism.png",
+    "source_path": "data/v3.0-dev/visuals/method-4-what-is-critical-technical-pluralism.dot",
+    "alt_text": "Consider Complementary perspectives in relation to Conflicting or incomplete claims; outcome: Critical, context-sensitive methodological judgment.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "5-ctp-as-a-meta-methodology",
+    "image_path": "images/v3-dev/method-5-ctp-as-a-meta-methodology.png",
+    "source_path": "data/v3.0-dev/visuals/method-5-ctp-as-a-meta-methodology.dot",
+    "alt_text": "Question and purpose; Select, combine and interrogate methods; Proportionate warranted inquiry.",
+    "kind": "flow",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "6-purpose-and-objectives",
+    "image_path": "images/v3-dev/method-6-purpose-and-objectives.png",
+    "source_path": "data/v3.0-dev/visuals/method-6-purpose-and-objectives.dot",
+    "alt_text": "Consider Fragmented methodological knowledge in relation to Reusable intellectual operations; outcome: Structured reference for heterogeneous purposes.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "7-structure-of-the-ctpbok",
+    "image_path": "images/v3-dev/method-7-structure-of-the-ctpbok.png",
+    "source_path": "data/v3.0-dev/visuals/method-7-structure-of-the-ctpbok.dot",
+    "alt_text": "8 domains of inquiry; 64 analytical components; 143 intellectual operations.",
+    "kind": "flow",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "8-how-the-ctpbok-is-applied",
+    "image_path": "images/v3-dev/method-8-how-the-ctpbok-is-applied.png",
+    "source_path": "data/v3.0-dev/visuals/method-8-how-the-ctpbok-is-applied.dot",
+    "alt_text": "Constitute question and diagnose uncertainty; Select, combine and revise operations; Integrate findings and close provisionally.",
+    "kind": "flow",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "9-toward-the-professionalization-of-thinking-and-analysis",
+    "image_path": "images/v3-dev/method-9-toward-the-professionalization-of-thinking-and-analysis.png",
+    "source_path": "data/v3.0-dev/visuals/method-9-toward-the-professionalization-of-thinking-and-analysis.dot",
+    "alt_text": "Consider Expertise and tacit practices in relation to Explicit reusable operations; outcome: Teachability, reviewability and proportionate judgment.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "10-relationship-to-existing-intellectual-traditions",
+    "image_path": "images/v3-dev/method-10-relationship-to-existing-intellectual-traditions.png",
+    "source_path": "data/v3.0-dev/visuals/method-10-relationship-to-existing-intellectual-traditions.dot",
+    "alt_text": "Consider Disciplinary traditions and methods in relation to Complementary and conflicting contributions; outcome: Revisable synthesis without method supremacy.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "11-application-to-artificial-intelligence",
+    "image_path": "images/v3-dev/method-11-application-to-artificial-intelligence.png",
+    "source_path": "data/v3.0-dev/visuals/method-11-application-to-artificial-intelligence.dot",
+    "alt_text": "Consider AI-generated outputs in relation to Framing, evidence, evaluation and integration; outcome: Methodological adequacy beyond fluent output.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "12-intended-audience-and-scope-of-application",
+    "image_path": "images/v3-dev/method-12-intended-audience-and-scope-of-application.png",
+    "source_path": "data/v3.0-dev/visuals/method-12-intended-audience-and-scope-of-application.dot",
+    "alt_text": "Consider Individuals and professional practitioners in relation to Organizations, researchers and AI systems; outcome: Contextual application without uniform purposes.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "13-methodological-quality-and-proportionality",
+    "image_path": "images/v3-dev/method-13-methodological-quality-and-proportionality.png",
+    "source_path": "data/v3.0-dev/visuals/method-13-methodological-quality-and-proportionality.dot",
+    "alt_text": "Consider Consequences and uncertainty in relation to Cost, delay and participation burden; outcome: Adequate depth relative to stakes.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "14-constitutive-revisability-and-methodological-validation",
+    "image_path": "images/v3-dev/method-14-constitutive-revisability-and-methodological-validation.png",
+    "source_path": "data/v3.0-dev/visuals/method-14-constitutive-revisability-and-methodological-validation.dot",
+    "alt_text": "Current reference and practice; Comparative evidence, criticism and feedback; Provisional refinement of methods.",
+    "kind": "flow",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "15-limitations-and-boundaries",
+    "image_path": "images/v3-dev/method-15-limitations-and-boundaries.png",
+    "source_path": "data/v3.0-dev/visuals/method-15-limitations-and-boundaries.dot",
+    "alt_text": "Consider Reference guidance and method repertoire in relation to Domain knowledge, evidence and judgment; outcome: CTPBOK cannot guarantee correct outcomes.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "16-vision-and-long-term-development",
+    "image_path": "images/v3-dev/method-16-vision-and-long-term-development.png",
+    "source_path": "data/v3.0-dev/visuals/method-16-vision-and-long-term-development.dot",
+    "alt_text": "Current methodological reference; Review, refinement and structured representation; Future research and practical applications.",
+    "kind": "flow",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "17-concluding-statement",
+    "image_path": "images/v3-dev/method-17-concluding-statement.png",
+    "source_path": "data/v3.0-dev/visuals/method-17-concluding-statement.dot",
+    "alt_text": "Consider Plurality of intellectual methods in relation to Need for rigorous integration; outcome: Open and disciplined inquiry.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "how-to-use-this-body-of-knowledge",
+    "image_path": "images/v3-dev/method-how-to-use-this-body-of-knowledge.png",
+    "source_path": "data/v3.0-dev/visuals/method-how-to-use-this-body-of-knowledge.dot",
+    "alt_text": "Question, purpose and available resources; Locate relevant operations and tools; Use, adapt, integrate and review.",
+    "kind": "flow",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "reading-map",
+    "image_path": "images/v3-dev/method-reading-map.png",
+    "source_path": "data/v3.0-dev/visuals/method-reading-map.dot",
+    "alt_text": "Consider Immediate problem or decision in relation to Reference study and deeper inquiry; outcome: Choose route appropriate to need.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "1-2-epistemic-fallibilism-and-realism",
+    "image_path": "images/v3-dev/method-1-2-epistemic-fallibilism-and-realism.png",
+    "source_path": "data/v3.0-dev/visuals/method-1-2-epistemic-fallibilism-and-realism.dot",
+    "alt_text": "Consider 1.2.1 Degrees of warrant in relation to 1.2.2 Revision conditions; outcome: Epistemic fallibilism and realism — complementary focus areas.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "1-5-normative-transparency",
+    "image_path": "images/v3-dev/method-1-5-normative-transparency.png",
+    "source_path": "data/v3.0-dev/visuals/method-1-5-normative-transparency.dot",
+    "alt_text": "Consider 1.5.1 The evaluative premise in relation to 1.5.2 Standing and justification; outcome: Normative transparency — complementary focus areas.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "1-6-technical-rationality-and-intellectual-autonomy",
+    "image_path": "images/v3-dev/method-1-6-technical-rationality-and-intellectual-autonomy.png",
+    "source_path": "data/v3.0-dev/visuals/method-1-6-technical-rationality-and-intellectual-autonomy.dot",
+    "alt_text": "Consider 1.6.1 Purpose and capability in relation to 1.6.2 Independence of judgment; outcome: Technical rationality and intellectual autonomy — complementary focus areas.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "1-8-the-knowing-subject",
+    "image_path": "images/v3-dev/method-1-8-the-knowing-subject.png",
+    "source_path": "data/v3.0-dev/visuals/method-1-8-the-knowing-subject.dot",
+    "alt_text": "Consider 1.8.1 Locate access in relation to 1.8.2 Elicit tacit expertise / 1.8.3 Practice metacognition; outcome: The knowing subject — complementary focus areas.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "1-x-integrative-exposition",
+    "image_path": "images/v3-dev/method-1-x-integrative-exposition.png",
+    "source_path": "data/v3.0-dev/visuals/method-1-x-integrative-exposition.dot",
+    "alt_text": "Consider Reality, material conditions and subject in relation to Evidence, pluralism and normative premises; outcome: Foundational constraints on inquiry.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "2-2-conceptual-analysis",
+    "image_path": "images/v3-dev/method-2-2-conceptual-analysis.png",
+    "source_path": "data/v3.0-dev/visuals/method-2-2-conceptual-analysis.dot",
+    "alt_text": "Consider 2.2.1 Boundary cases in relation to 2.2.2 Consequences of definition; outcome: Conceptual analysis — complementary focus areas.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "2-5-standpoint-and-interpretive-inquiry",
+    "image_path": "images/v3-dev/method-2-5-standpoint-and-interpretive-inquiry.png",
+    "source_path": "data/v3.0-dev/visuals/method-2-5-standpoint-and-interpretive-inquiry.dot",
+    "alt_text": "Consider 2.5.1 Access and blind spots in relation to 2.5.2 Interpretation as a cause; outcome: Standpoint and interpretive inquiry — complementary focus areas.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "2-6-question-classification-and-analytical-purpose",
+    "image_path": "images/v3-dev/method-2-6-question-classification-and-analytical-purpose.png",
+    "source_path": "data/v3.0-dev/visuals/method-2-6-question-classification-and-analytical-purpose.dot",
+    "alt_text": "Consider 2.6.1 Separate the questions in relation to 2.6.2 Specify an adequate answer; outcome: Question classification and analytical purpose — complementary focus areas.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "2-7-construction-and-transfer-of-abstractions",
+    "image_path": "images/v3-dev/method-2-7-construction-and-transfer-of-abstractions.png",
+    "source_path": "data/v3.0-dev/visuals/method-2-7-construction-and-transfer-of-abstractions.dot",
+    "alt_text": "Consider 2.7.1 Construct by contrast in relation to 2.7.2 Restore an exclusion / 2.7.3 Connect levels; outcome: Construction and transfer of abstractions — complementary focus areas.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "2-x-integrative-exposition",
+    "image_path": "images/v3-dev/method-2-x-integrative-exposition.png",
+    "source_path": "data/v3.0-dev/visuals/method-2-x-integrative-exposition.dot",
+    "alt_text": "Consider Problem framing and concept boundaries in relation to Levels, standpoint and representation; outcome: Well-constituted question.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "3-2-functional-thinking",
+    "image_path": "images/v3-dev/method-3-2-functional-thinking.png",
+    "source_path": "data/v3.0-dev/visuals/method-3-2-functional-thinking.dot",
+    "alt_text": "Consider 3.2.1 Purpose, contribution and beneficiary in relation to 3.2.2 Test necessity by removal; outcome: Functional thinking — complementary focus areas.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "3-3-technical-and-mechanism-oriented-thinking",
+    "image_path": "images/v3-dev/method-3-3-technical-and-mechanism-oriented-thinking.png",
+    "source_path": "data/v3.0-dev/visuals/method-3-3-technical-and-mechanism-oriented-thinking.dot",
+    "alt_text": "Consider 3.3.1 Trace an operation in relation to 3.3.2 Look for a missing link; outcome: Technical and mechanism-oriented thinking — complementary focus areas.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "3-4-material-thinking",
+    "image_path": "images/v3-dev/method-3-4-material-thinking.png",
+    "source_path": "data/v3.0-dev/visuals/method-3-4-material-thinking.dot",
+    "alt_text": "Consider 3.4.1 Distinguish stock from usable capacity in relation to 3.4.2 Account for renewal; outcome: Material thinking — complementary focus areas.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "3-8-historical-and-contextual-thinking",
+    "image_path": "images/v3-dev/method-3-8-historical-and-contextual-thinking.png",
+    "source_path": "data/v3.0-dev/visuals/method-3-8-historical-and-contextual-thinking.dot",
+    "alt_text": "Consider 3.8.1 Recover the branch point in relation to 3.8.2 Explain persistence; outcome: Historical and contextual thinking — complementary focus areas.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "3-9-agent-institutional-and-interpretive-thinking",
+    "image_path": "images/v3-dev/method-3-9-agent-institutional-and-interpretive-thinking.png",
+    "source_path": "data/v3.0-dev/visuals/method-3-9-agent-institutional-and-interpretive-thinking.dot",
+    "alt_text": "Consider 3.9.1 Rules in use in relation to 3.9.2 Strategic interaction; outcome: Agent, institutional, and interpretive thinking — complementary focus areas.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "3-x-integrative-exposition",
+    "image_path": "images/v3-dev/method-3-x-integrative-exposition.png",
+    "source_path": "data/v3.0-dev/visuals/method-3-x-integrative-exposition.dot",
+    "alt_text": "Consider Structure, function, material relations in relation to Process, causes, history and meaning; outcome: Multidimensional account of actuality.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "4-3-contradiction-constraint-and-failure-analysis",
+    "image_path": "images/v3-dev/method-4-3-contradiction-constraint-and-failure-analysis.png",
+    "source_path": "data/v3.0-dev/visuals/method-4-3-contradiction-constraint-and-failure-analysis.dot",
+    "alt_text": "Consider 4.3.1 Diagnose the tension in relation to 4.3.2 Identify a self-undermining tendency; outcome: Contradiction, constraint, and failure analysis — complementary focus areas.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "4-5-ideological-and-normative-critique",
+    "image_path": "images/v3-dev/method-4-5-ideological-and-normative-critique.png",
+    "source_path": "data/v3.0-dev/visuals/method-4-5-ideological-and-normative-critique.dot",
+    "alt_text": "Consider 4.5.1 Reconstruct the standpoint in relation to 4.5.2 Technical underdetermination; outcome: Ideological and normative critique — complementary focus areas.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "4-6-epistemological-critique-and-adversarial-testing",
+    "image_path": "images/v3-dev/method-4-6-epistemological-critique-and-adversarial-testing.png",
+    "source_path": "data/v3.0-dev/visuals/method-4-6-epistemological-critique-and-adversarial-testing.dot",
+    "alt_text": "Consider 4.6.1 Seek the hardest case in relation to 4.6.2 Apply symmetry; outcome: Epistemological critique and adversarial testing — complementary focus areas.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "4-x-integrative-exposition",
+    "image_path": "images/v3-dev/method-4-x-integrative-exposition.png",
+    "source_path": "data/v3.0-dev/visuals/method-4-x-integrative-exposition.dot",
+    "alt_text": "Consider Assumptions, thresholds, conflicts in relation to Power, norms and adversarial challenge; outcome: Critical account of limitations and contingency.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "5-3-parametric-and-configurational-thinking",
+    "image_path": "images/v3-dev/method-5-3-parametric-and-configurational-thinking.png",
+    "source_path": "data/v3.0-dev/visuals/method-5-3-parametric-and-configurational-thinking.dot",
+    "alt_text": "Consider 5.3.1 Vary a dimension in relation to 5.3.2 Test combinations; outcome: Parametric and configurational thinking — complementary focus areas.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "5-4-functional-equivalence-and-substitution",
+    "image_path": "images/v3-dev/method-5-4-functional-equivalence-and-substitution.png",
+    "source_path": "data/v3.0-dev/visuals/method-5-4-functional-equivalence-and-substitution.dot",
+    "alt_text": "Consider 5.4.1 Specify the performance requirement in relation to 5.4.2 Identify residual differences; outcome: Functional equivalence and substitution — complementary focus areas.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "5-5-architectural-and-design-thinking",
+    "image_path": "images/v3-dev/method-5-5-architectural-and-design-thinking.png",
+    "source_path": "data/v3.0-dev/visuals/method-5-5-architectural-and-design-thinking.dot",
+    "alt_text": "Consider 5.5.1 Design the handoff in relation to 5.5.2 Walk through an exception; outcome: Architectural and design thinking — complementary focus areas.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "5-x-integrative-exposition",
+    "image_path": "images/v3-dev/method-5-x-integrative-exposition.png",
+    "source_path": "data/v3.0-dev/visuals/method-5-x-integrative-exposition.dot",
+    "alt_text": "Consider Alternative configurations and substitutes in relation to Modal constraints, counterfactuals and creativity; outcome: Conditional possibility space.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "6-2-comparative-and-contextual-judgment",
+    "image_path": "images/v3-dev/method-6-2-comparative-and-contextual-judgment.png",
+    "source_path": "data/v3.0-dev/visuals/method-6-2-comparative-and-contextual-judgment.dot",
+    "alt_text": "Consider 6.2.1 Establish a fair baseline in relation to 6.2.2 Assess transferability; outcome: Comparative and contextual judgment — complementary focus areas.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "6-4-objective-plurality-and-multi-agent-judgment",
+    "image_path": "images/v3-dev/method-6-4-objective-plurality-and-multi-agent-judgment.png",
+    "source_path": "data/v3.0-dev/visuals/method-6-4-objective-plurality-and-multi-agent-judgment.dot",
+    "alt_text": "Consider 6.4.1 Map objectives by actor in relation to 6.4.2 Examine collective choice; outcome: Objective plurality and multi-agent judgment — complementary focus areas.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "6-5-feasibility-viability-and-robustness-reasoning",
+    "image_path": "images/v3-dev/method-6-5-feasibility-viability-and-robustness-reasoning.png",
+    "source_path": "data/v3.0-dev/visuals/method-6-5-feasibility-viability-and-robustness-reasoning.dot",
+    "alt_text": "Consider 6.5.1 Distinguish launch from continuity in relation to 6.5.2 Stress the arrangement; outcome: Feasibility, viability, and robustness reasoning — complementary focus areas.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "6-6-trade-off-and-opportunity-reasoning",
+    "image_path": "images/v3-dev/method-6-6-trade-off-and-opportunity-reasoning.png",
+    "source_path": "data/v3.0-dev/visuals/method-6-6-trade-off-and-opportunity-reasoning.dot",
+    "alt_text": "Consider 6.6.1 Name the displaced alternative in relation to 6.6.2 Test whether the conflict persists; outcome: Trade-off and opportunity reasoning — complementary focus areas.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "6-10-meta-ethics-of-evaluation",
+    "image_path": "images/v3-dev/method-6-10-meta-ethics-of-evaluation.png",
+    "source_path": "data/v3.0-dev/visuals/method-6-10-meta-ethics-of-evaluation.dot",
+    "alt_text": "Consider 6.10.1 Identify the grounds in relation to 6.10.2 Specify the force of the claim / 6.10.3 Interrogate authority; outcome: Meta-ethics of evaluation — complementary focus areas.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "6-x-integrative-exposition",
+    "image_path": "images/v3-dev/method-6-x-integrative-exposition.png",
+    "source_path": "data/v3.0-dev/visuals/method-6-x-integrative-exposition.dot",
+    "alt_text": "Consider Evidence, comparison and uncertainty in relation to Norms, feasibility, trade-offs and incidence; outcome: Bounded intellectual judgment.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "7-4-experimental-adaptive-and-reproductive-thinking",
+    "image_path": "images/v3-dev/method-7-4-experimental-adaptive-and-reproductive-thinking.png",
+    "source_path": "data/v3.0-dev/visuals/method-7-4-experimental-adaptive-and-reproductive-thinking.dot",
+    "alt_text": "Consider 7.4.1 Distinguish implementation from theory in relation to 7.4.2 Test reproduction after support ends; outcome: Experimental, adaptive, and reproductive thinking — complementary focus areas.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "7-x-integrative-exposition",
+    "image_path": "images/v3-dev/method-7-x-integrative-exposition.png",
+    "source_path": "data/v3.0-dev/visuals/method-7-x-integrative-exposition.dot",
+    "alt_text": "Consider Practical commitment and capacities in relation to Transition, experiment and reproduction; outcome: Feasible adaptive action.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "8-5-reflexivity-and-meta-methodological-revision",
+    "image_path": "images/v3-dev/method-8-5-reflexivity-and-meta-methodological-revision.png",
+    "source_path": "data/v3.0-dev/visuals/method-8-5-reflexivity-and-meta-methodological-revision.dot",
+    "alt_text": "Consider 8.5.1 Examine the analyst’s influence in relation to 8.5.2 Test the contribution of CTP; outcome: Reflexivity and meta-methodological revision — complementary focus areas.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "8-6-intersubjective-and-collective-inquiry",
+    "image_path": "images/v3-dev/method-8-6-intersubjective-and-collective-inquiry.png",
+    "source_path": "data/v3.0-dev/visuals/method-8-6-intersubjective-and-collective-inquiry.dot",
+    "alt_text": "Consider 8.6.1 Distribute the intellectual work in relation to 8.6.2 Protect independent observation / 8.6.3 Validate across boundaries; outcome: Intersubjective and collective inquiry — complementary focus areas.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "8-7-methodological-interoperability",
+    "image_path": "images/v3-dev/method-8-7-methodological-interoperability.png",
+    "source_path": "data/v3.0-dev/visuals/method-8-7-methodological-interoperability.dot",
+    "alt_text": "Consider 8.7.1 Combine contributions in relation to 8.7.2 Transfer or replace / 8.7.3 Manage conflict; outcome: Methodological interoperability — complementary focus areas.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "8-8-methodological-economy-and-closure",
+    "image_path": "images/v3-dev/method-8-8-methodological-economy-and-closure.png",
+    "source_path": "data/v3.0-dev/visuals/method-8-8-methodological-economy-and-closure.dot",
+    "alt_text": "Consider 8.8.1 Locate the decision boundary in relation to 8.8.2 Compare the next inquiries / 8.8.3 Close proportionately; outcome: Methodological economy and closure — complementary focus areas.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "8-x-integrative-exposition",
+    "image_path": "images/v3-dev/method-8-x-integrative-exposition.png",
+    "source_path": "data/v3.0-dev/visuals/method-8-x-integrative-exposition.dot",
+    "alt_text": "Consider Selection, integration and conflict in relation to Closure, reflexivity, economy and validation; outcome: Proportionate coordinated inquiry.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "9-0-applied-synthesis-and-use-of-the-reference-architecture",
+    "image_path": "images/v3-dev/method-9-0-applied-synthesis-and-use-of-the-reference-architecture.png",
+    "source_path": "data/v3.0-dev/visuals/method-9-0-applied-synthesis-and-use-of-the-reference-architecture.dot",
+    "alt_text": "Real inquiry with heterogeneous demands; Select relevant domains and operations; Integrated outputs suited to purpose.",
+    "kind": "flow",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "9-3-intellectual-outcomes-rather-than-formal-deliverables",
+    "image_path": "images/v3-dev/method-9-3-intellectual-outcomes-rather-than-formal-deliverables.png",
+    "source_path": "data/v3.0-dev/visuals/method-9-3-intellectual-outcomes-rather-than-formal-deliverables.dot",
+    "alt_text": "Consider Completed artifact or form in relation to Actual change in understanding or decision; outcome: Evaluate intellectual contribution.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "9-4-development-and-revision-of-the-body-of-knowledge",
+    "image_path": "images/v3-dev/method-9-4-development-and-revision-of-the-body-of-knowledge.png",
+    "source_path": "data/v3.0-dev/visuals/method-9-4-development-and-revision-of-the-body-of-knowledge.dot",
+    "alt_text": "Observed gap or failure; Compare, critique and test proposed change; Versioned revision with reason.",
+    "kind": "flow",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "9-8-assessing-the-quality-of-an-inquiry",
+    "image_path": "images/v3-dev/method-9-8-assessing-the-quality-of-an-inquiry.png",
+    "source_path": "data/v3.0-dev/visuals/method-9-8-assessing-the-quality-of-an-inquiry.dot",
+    "alt_text": "Consider Evidence, logic and scope in relation to Relevance, trade-offs and practical use; outcome: Quality judgment and limitations.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "9-9-developing-and-testing-ctp",
+    "image_path": "images/v3-dev/method-9-9-developing-and-testing-ctp.png",
+    "source_path": "data/v3.0-dev/visuals/method-9-9-developing-and-testing-ctp.dot",
+    "alt_text": "Consider Proposed CTP contribution in relation to Credible alternative and observations; outcome: Test limits and incremental benefit.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "9-10-worked-adjudication-what-did-the-cooperative-improve",
+    "image_path": "images/v3-dev/method-9-10-worked-adjudication-what-did-the-cooperative-improve.png",
+    "source_path": "data/v3.0-dev/visuals/method-9-10-worked-adjudication-what-did-the-cooperative-improve.dot",
+    "alt_text": "Consider Claims of improved cooperative outcomes in relation to Comparable measures and rival explanations; outcome: Bounded judgment on what improved.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "10-2-constitution-of-inquiry",
+    "image_path": "images/v3-dev/method-10-2-constitution-of-inquiry.png",
+    "source_path": "data/v3.0-dev/visuals/method-10-2-constitution-of-inquiry.dot",
+    "alt_text": "Consider Problem, concepts and boundaries in relation to Questions, abstractions and representations; outcome: Select tools that match framing problem.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "10-3-analysis-of-actuality",
+    "image_path": "images/v3-dev/method-10-3-analysis-of-actuality.png",
+    "source_path": "data/v3.0-dev/visuals/method-10-3-analysis-of-actuality.dot",
+    "alt_text": "Consider Structure, mechanisms and material capacity in relation to Causes, dependencies, history and meaning; outcome: Select tools to investigate actual conditions.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "10-4-critical-interrogation",
+    "image_path": "images/v3-dev/method-10-4-critical-interrogation.png",
+    "source_path": "data/v3.0-dev/visuals/method-10-4-critical-interrogation.dot",
+    "alt_text": "Consider Assumptions and constraints in relation to Power, objectives and adversarial tests; outcome: Select tools for consequential critique.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "10-5-analysis-of-possibility",
+    "image_path": "images/v3-dev/method-10-5-analysis-of-possibility.png",
+    "source_path": "data/v3.0-dev/visuals/method-10-5-analysis-of-possibility.dot",
+    "alt_text": "Consider Counterfactual and alternative generation in relation to Parameters, substitutes and frontier constraints; outcome: Select tools for feasible possibilities.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "10-6-evaluation-and-intellectual-judgment",
+    "image_path": "images/v3-dev/method-10-6-evaluation-and-intellectual-judgment.png",
+    "source_path": "data/v3.0-dev/visuals/method-10-6-evaluation-and-intellectual-judgment.dot",
+    "alt_text": "Consider Evidence, criteria and uncertainty in relation to Trade-offs, feasibility and consequences; outcome: Select tools to support judgment.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "10-7-practical-and-transformative-thinking",
+    "image_path": "images/v3-dev/method-10-7-practical-and-transformative-thinking.png",
+    "source_path": "data/v3.0-dev/visuals/method-10-7-practical-and-transformative-thinking.dot",
+    "alt_text": "Consider Intervention and capacity gaps in relation to Transition, pilots and reproduction; outcome: Select action and learning tools.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "10-8-meta-methodological-integration",
+    "image_path": "images/v3-dev/method-10-8-meta-methodological-integration.png",
+    "source_path": "data/v3.0-dev/visuals/method-10-8-meta-methodological-integration.dot",
+    "alt_text": "Consider Operation selection and integration in relation to Conflict, economy, closure and evaluation; outcome: Select tools to coordinate inquiry.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "10-9-applied-synthesis-and-use-of-the-reference-architecture",
+    "image_path": "images/v3-dev/method-10-9-applied-synthesis-and-use-of-the-reference-architecture.png",
+    "source_path": "data/v3.0-dev/visuals/method-10-9-applied-synthesis-and-use-of-the-reference-architecture.dot",
+    "alt_text": "Concrete inquiry purpose; Combine relevant tools and operations; Result with traceable basis and residual uncertainty.",
+    "kind": "flow",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "conclusion",
+    "image_path": "images/v3-dev/method-conclusion.png",
+    "source_path": "data/v3.0-dev/visuals/method-conclusion.dot",
+    "alt_text": "Consider Intellectual methods and disciplinary knowledge in relation to Context, uncertainty and competing perspectives; outcome: Open, revisable and proportionate inquiry.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "authors-note",
+    "image_path": "images/v3-dev/method-authors-note.png",
+    "source_path": "data/v3.0-dev/visuals/method-authors-note.dot",
+    "alt_text": "Consider Plural traditions and lived experience in relation to Critical reflection and shared intellectual resources; outcome: Enlargement of intellectual agency.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "introduction-to-the-critical-technical-pluralism-body-of-knowledge-ctpbok",
+    "image_path": "images/v3-dev/method-introduction-to-the-critical-technical-pluralism-body-of-knowledge-ctpbok.png",
+    "source_path": "data/v3.0-dev/visuals/method-introduction-to-the-critical-technical-pluralism-body-of-knowledge-ctpbok.dot",
+    "alt_text": "Origin and methodological problem; CTP and the structured reference; Practical and AI-assisted inquiry with revisability.",
+    "kind": "flow",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "practitioner-pathways",
+    "image_path": "images/v3-dev/method-practitioner-pathways.png",
+    "source_path": "data/v3.0-dev/visuals/method-practitioner-pathways.dot",
+    "alt_text": "Consider Urgency, purpose, uncertainty and stakes in relation to Relevant intellectual operations and resources; outcome: Choose rapid, structured, advanced or reference engagement.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "scholarly-reading-map",
+    "image_path": "images/v3-dev/method-scholarly-reading-map.png",
+    "source_path": "data/v3.0-dev/visuals/method-scholarly-reading-map.dot",
+    "alt_text": "Consider Disciplinary literature in relation to CTPBOK concepts and operations; outcome: Explicit comparative relationship with limits.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "adjacent-operations",
+    "image_path": "images/v3-dev/method-adjacent-operations.png",
+    "source_path": "data/v3.0-dev/visuals/method-adjacent-operations.dot",
+    "alt_text": "Consider Two related operations sharing an object in relation to Distinct questions, transformations and outputs; outcome: Reuse overlapping work; apply distinct function only as warranted.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "1.1.1",
+    "image_path": "images/v3-dev/method-1-1-1.png",
+    "source_path": "data/v3.0-dev/visuals/method-1-1-1.dot",
+    "alt_text": "Consider Object and its properties in relation to Descriptions and categories; outcome: What persists independently of classification?.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "1.1.2",
+    "image_path": "images/v3-dev/method-1-1-2.png",
+    "source_path": "data/v3.0-dev/visuals/method-1-1-2.dot",
+    "alt_text": "Initial entity and continuity criterion; Change in attributes, relations or function; Judgment of identity within stated criterion.",
+    "kind": "flow",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "1.2.1",
+    "image_path": "images/v3-dev/method-1-2-1.png",
+    "source_path": "data/v3.0-dev/visuals/method-1-2-1.dot",
+    "alt_text": "Consider Observation confidence in relation to Explanation confidence; outcome: Separate warranted confidence levels.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "1.2.2",
+    "image_path": "images/v3-dev/method-1-2-2.png",
+    "source_path": "data/v3.0-dev/visuals/method-1-2-2.dot",
+    "alt_text": "Current claim and support; Contrary finding and affected premise; Specific revision or reopening condition.",
+    "kind": "flow",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "1.3.1",
+    "image_path": "images/v3-dev/method-1-3-1.png",
+    "source_path": "data/v3.0-dev/visuals/method-1-3-1.dot",
+    "alt_text": "Formal entitlement; Access, time, resources, permission; Actual capability to exercise entitlement.",
+    "kind": "flow",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "1.3.2",
+    "image_path": "images/v3-dev/method-1-3-2.png",
+    "source_path": "data/v3.0-dev/visuals/method-1-3-2.dot",
+    "alt_text": "Resources consumed in use; Renewal, labor and replenishment; Sustainable or eroding capacity.",
+    "kind": "flow",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "1.4.1",
+    "image_path": "images/v3-dev/method-1-4-1.png",
+    "source_path": "data/v3.0-dev/visuals/method-1-4-1.dot",
+    "alt_text": "Consider Candidate perspective in relation to What it reveals or changes; outcome: Admit only relevant contribution.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "1.4.2",
+    "image_path": "images/v3-dev/method-1-4-2.png",
+    "source_path": "data/v3.0-dev/visuals/method-1-4-2.dot",
+    "alt_text": "Consider Claim A with stated scope in relation to Claim B with stated scope; outcome: Compatible contributions or discriminating test.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "1.5.1",
+    "image_path": "images/v3-dev/method-1-5-1.png",
+    "source_path": "data/v3.0-dev/visuals/method-1-5-1.dot",
+    "alt_text": "Proposed improvement; Explicit criterion and value premise; Transparent evaluative judgment.",
+    "kind": "flow",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "1.5.2",
+    "image_path": "images/v3-dev/method-1-5-2.png",
+    "source_path": "data/v3.0-dev/visuals/method-1-5-2.dot",
+    "alt_text": "Consider Authority to set standard in relation to Affected parties' standing and reasons; outcome: Justifiable or contested evaluation.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "1.6.1",
+    "image_path": "images/v3-dev/method-1-6-1.png",
+    "source_path": "data/v3.0-dev/visuals/method-1-6-1.dot",
+    "alt_text": "Consider Technical capability in relation to Particular proposed purpose; outcome: Fit, possible alternative uses and limits.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "1.6.2",
+    "image_path": "images/v3-dev/method-1-6-2.png",
+    "source_path": "data/v3.0-dev/visuals/method-1-6-2.dot",
+    "alt_text": "Consider Given ends and constraints in relation to Consequences of available means; outcome: Retain or reopen ends and means.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "1.7.1",
+    "image_path": "images/v3-dev/method-1-7-1.png",
+    "source_path": "data/v3.0-dev/visuals/method-1-7-1.dot",
+    "alt_text": "Event and observer access; Record and inclusion rule; Bounded observation plus exclusions.",
+    "kind": "flow",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "1.7.2",
+    "image_path": "images/v3-dev/method-1-7-2.png",
+    "source_path": "data/v3.0-dev/visuals/method-1-7-2.dot",
+    "alt_text": "Recorded trace; Convention and contextual exceptions; Conditional interpretation.",
+    "kind": "flow",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "1.7.3",
+    "image_path": "images/v3-dev/method-1-7-3.png",
+    "source_path": "data/v3.0-dev/visuals/method-1-7-3.dot",
+    "alt_text": "Consider Interpreted grounds and warrant in relation to Rebutter or undercutter; outcome: Narrow warranted conclusion.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "1.8.1",
+    "image_path": "images/v3-dev/method-1-8-1.png",
+    "source_path": "data/v3.0-dev/visuals/method-1-8-1.dot",
+    "alt_text": "Decision and situation; Information and constraints at the time; Situated account of access and blind spots.",
+    "kind": "flow",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "1.8.2",
+    "image_path": "images/v3-dev/method-1-8-2.png",
+    "source_path": "data/v3.0-dev/visuals/method-1-8-2.dot",
+    "alt_text": "Consider Expert discrimination in relation to Novice comparison and varied case; outcome: Tacit cues and conditions of expertise.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "1.8.3",
+    "image_path": "images/v3-dev/method-1-8-3.png",
+    "source_path": "data/v3.0-dev/visuals/method-1-8-3.dot",
+    "alt_text": "Consider Prior expectation and cue in relation to Observed outcome; outcome: Calibrate judgment and identify overlooked cues.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "2.1.1",
+    "image_path": "images/v3-dev/method-2-1-1.png",
+    "source_path": "data/v3.0-dev/visuals/method-2-1-1.dot",
+    "alt_text": "Proposed solution; Recover condition, baseline and affected parties; Problem discrepancy without presumed remedy.",
+    "kind": "flow",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "2.1.2",
+    "image_path": "images/v3-dev/method-2-1-2.png",
+    "source_path": "data/v3.0-dev/visuals/method-2-1-2.dot",
+    "alt_text": "Consider Formulation from one standpoint in relation to Formulation from another standpoint; outcome: Common issue and contested framing.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "2.2.1",
+    "image_path": "images/v3-dev/method-2-2-1.png",
+    "source_path": "data/v3.0-dev/visuals/method-2-2-1.dot",
+    "alt_text": "Consider Clear instances and exclusions in relation to Ambiguous near-neighbor; outcome: Explicit category boundary.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "2.2.2",
+    "image_path": "images/v3-dev/method-2-2-2.png",
+    "source_path": "data/v3.0-dev/visuals/method-2-2-2.dot",
+    "alt_text": "Consider Argument under definition A in relation to Argument under definition B; outcome: Substantive effect of definitional choice.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "2.3.1",
+    "image_path": "images/v3-dev/method-2-3-1.png",
+    "source_path": "data/v3.0-dev/visuals/method-2-3-1.dot",
+    "alt_text": "Proposed system boundary; Flows crossing boundary; Material exclusions and scope correction.",
+    "kind": "flow",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "2.3.2",
+    "image_path": "images/v3-dev/method-2-3-2.png",
+    "source_path": "data/v3.0-dev/visuals/method-2-3-2.dot",
+    "alt_text": "Consider Original scope in relation to Wider time, population or system scope; outcome: Stable or boundary-sensitive finding.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "2.4.1",
+    "image_path": "images/v3-dev/method-2-4-1.png",
+    "source_path": "data/v3.0-dev/visuals/method-2-4-1.dot",
+    "alt_text": "Consider Unit of claim in relation to Unit of observation; outcome: Defensible unit and scope.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "2.4.2",
+    "image_path": "images/v3-dev/method-2-4-2.png",
+    "source_path": "data/v3.0-dev/visuals/method-2-4-2.dot",
+    "alt_text": "Lower-level activity; Connecting aggregation or mediation; Upper-level pattern and evidence.",
+    "kind": "flow",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "2.5.1",
+    "image_path": "images/v3-dev/method-2-5-1.png",
+    "source_path": "data/v3.0-dev/visuals/method-2-5-1.dot",
+    "alt_text": "Consider What standpoint A can access in relation to What standpoint B can access; outcome: Complementary knowledge and blind spots.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "2.5.2",
+    "image_path": "images/v3-dev/method-2-5-2.png",
+    "source_path": "data/v3.0-dev/visuals/method-2-5-2.dot",
+    "alt_text": "Rule or shared sign; Meaning as interpreted by actors; Conduct shaped by meaning.",
+    "kind": "flow",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "2.6.1",
+    "image_path": "images/v3-dev/method-2-6-1.png",
+    "source_path": "data/v3.0-dev/visuals/method-2-6-1.dot",
+    "alt_text": "Consider Descriptive or causal question in relation to Normative or practical question; outcome: Separate questions and required evidence.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "2.6.2",
+    "image_path": "images/v3-dev/method-2-6-2.png",
+    "source_path": "data/v3.0-dev/visuals/method-2-6-2.dot",
+    "alt_text": "Intended use of inquiry; Warrant and resolution criteria; Adequate answer specification.",
+    "kind": "flow",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "2.7.1",
+    "image_path": "images/v3-dev/method-2-7-1.png",
+    "source_path": "data/v3.0-dev/visuals/method-2-7-1.dot",
+    "alt_text": "Consider Distinct cases sharing relation in relation to Near-neighbor lacking relation; outcome: Abstraction founded on contrast.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "2.7.2",
+    "image_path": "images/v3-dev/method-2-7-2.png",
+    "source_path": "data/v3.0-dev/visuals/method-2-7-2.dot",
+    "alt_text": "Consider Abstracted result in relation to Restore an excluded feature; outcome: Retain, narrow or reconstruct abstraction.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "2.7.3",
+    "image_path": "images/v3-dev/method-2-7-3.png",
+    "source_path": "data/v3.0-dev/visuals/method-2-7-3.dot",
+    "alt_text": "Local actions and aggregation; Higher-level constraints on action; Multilevel account with mechanisms.",
+    "kind": "flow",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "2.8.1",
+    "image_path": "images/v3-dev/method-2-8-1.png",
+    "source_path": "data/v3.0-dev/visuals/method-2-8-1.dot",
+    "alt_text": "Consider Target question and phenomenon in relation to Candidate representations; outcome: Form suited to question and loss limits.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "2.8.2",
+    "image_path": "images/v3-dev/method-2-8-2.png",
+    "source_path": "data/v3.0-dev/visuals/method-2-8-2.dot",
+    "alt_text": "Specification and model; Hand trace, units and extremes; Verified construction or corrected error.",
+    "kind": "flow",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "2.8.3",
+    "image_path": "images/v3-dev/method-2-8-3.png",
+    "source_path": "data/v3.0-dev/visuals/method-2-8-3.dot",
+    "alt_text": "Consider Expected behavior and held-out evidence in relation to Plausible parameter and structural changes; outcome: Validated scope and sensitivity.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "3.1.1",
+    "image_path": "images/v3-dev/method-3-1-1.png",
+    "source_path": "data/v3.0-dev/visuals/method-3-1-1.dot",
+    "alt_text": "Whole and outcome of interest; Decompose by relevant relations; Relation-specific structure map.",
+    "kind": "flow",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "3.1.2",
+    "image_path": "images/v3-dev/method-3-1-2.png",
+    "source_path": "data/v3.0-dev/visuals/method-3-1-2.dot",
+    "alt_text": "Consider Existing arrangement of parts in relation to Reconfigured connections; outcome: System effect of arrangement.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "3.2.1",
+    "image_path": "images/v3-dev/method-3-2-1.png",
+    "source_path": "data/v3.0-dev/visuals/method-3-2-1.dot",
+    "alt_text": "Consider Intended purpose in relation to Actual contribution and beneficiary; outcome: Distinct functional account.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "3.2.2",
+    "image_path": "images/v3-dev/method-3-2-2.png",
+    "source_path": "data/v3.0-dev/visuals/method-3-2-2.dot",
+    "alt_text": "Consider Activity present in relation to Activity removed with requirement retained; outcome: Necessary function and substitutes.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "3.3.1",
+    "image_path": "images/v3-dev/method-3-3-1.png",
+    "source_path": "data/v3.0-dev/visuals/method-3-3-1.dot",
+    "alt_text": "Trigger and incoming information; Rules, actors, handoffs and transformation; Concrete operating mechanism.",
+    "kind": "flow",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "3.3.2",
+    "image_path": "images/v3-dev/method-3-3-2.png",
+    "source_path": "data/v3.0-dev/visuals/method-3-3-2.dot",
+    "alt_text": "Observed break in process; Missing authority, access, resource or action; Identified missing causal link.",
+    "kind": "flow",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "3.4.1",
+    "image_path": "images/v3-dev/method-3-4-1.png",
+    "source_path": "data/v3.0-dev/visuals/method-3-4-1.dot",
+    "alt_text": "Consider Nominal stock in relation to Availability and complementary inputs; outcome: Usable capacity within time horizon.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "3.4.2",
+    "image_path": "images/v3-dev/method-3-4-2.png",
+    "source_path": "data/v3.0-dev/visuals/method-3-4-2.dot",
+    "alt_text": "Operation and resource depletion; Replenishment and renewal rates; Reproduction balance.",
+    "kind": "flow",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "3.5.1",
+    "image_path": "images/v3-dev/method-3-5-1.png",
+    "source_path": "data/v3.0-dev/visuals/method-3-5-1.dot",
+    "alt_text": "Dependent actor and required capability; Provider, conditions and substitutes; Specified dependency relation and reverse reliance.",
+    "kind": "flow",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "3.5.2",
+    "image_path": "images/v3-dev/method-3-5-2.png",
+    "source_path": "data/v3.0-dev/visuals/method-3-5-2.dot",
+    "alt_text": "Initial condition and effect; Feedback to producing condition; Emergent pattern and counteracting loop.",
+    "kind": "flow",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "3.6.1",
+    "image_path": "images/v3-dev/method-3-6-1.png",
+    "source_path": "data/v3.0-dev/visuals/method-3-6-1.dot",
+    "alt_text": "Consider Enabling condition and trigger in relation to Mechanism carrying effect; outcome: Qualified causal roles.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "3.6.2",
+    "image_path": "images/v3-dev/method-3-6-2.png",
+    "source_path": "data/v3.0-dev/visuals/method-3-6-2.dot",
+    "alt_text": "Consider Favored explanation in relation to Rival producing same pattern; outcome: Discriminating evidence.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "3.7.1",
+    "image_path": "images/v3-dev/method-3-7-1.png",
+    "source_path": "data/v3.0-dev/visuals/method-3-7-1.dot",
+    "alt_text": "Change in condition; Visibility, lag and action; Timed consequences and uncertainty.",
+    "kind": "flow",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "3.7.2",
+    "image_path": "images/v3-dev/method-3-7-2.png",
+    "source_path": "data/v3.0-dev/visuals/method-3-7-2.dot",
+    "alt_text": "Consider Arrivals or additions per period in relation to Completions or losses per period; outcome: Accumulating or declining stock.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "3.8.1",
+    "image_path": "images/v3-dev/method-3-8-1.png",
+    "source_path": "data/v3.0-dev/visuals/method-3-8-1.dot",
+    "alt_text": "Historical branch point; Then-available alternatives and constraints; Contingent path rather than hindsight.",
+    "kind": "flow",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "3.8.2",
+    "image_path": "images/v3-dev/method-3-8-2.png",
+    "source_path": "data/v3.0-dev/visuals/method-3-8-2.dot",
+    "alt_text": "Consider Conditions of origin in relation to Current reproduction and switching cost; outcome: Mechanism of persistence.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "3.9.1",
+    "image_path": "images/v3-dev/method-3-9-1.png",
+    "source_path": "data/v3.0-dev/visuals/method-3-9-1.dot",
+    "alt_text": "Consider Formal rule in relation to Actual interpretation and exception; outcome: Operative institutional rule.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "3.9.2",
+    "image_path": "images/v3-dev/method-3-9-2.png",
+    "source_path": "data/v3.0-dev/visuals/method-3-9-2.dot",
+    "alt_text": "One actor's choice; Changed incentives of other actors; Strategic response and collective outcome.",
+    "kind": "flow",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "3.10.1",
+    "image_path": "images/v3-dev/method-3-10-1.png",
+    "source_path": "data/v3.0-dev/visuals/method-3-10-1.dot",
+    "alt_text": "Lived occasion in own terms; Attention, experience and concrete detail; Description prior to explanation.",
+    "kind": "flow",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "3.10.2",
+    "image_path": "images/v3-dev/method-3-10-2.png",
+    "source_path": "data/v3.0-dev/visuals/method-3-10-2.dot",
+    "alt_text": "Consider Particular expression in relation to Whole account and divergent reading; outcome: Revised contextual interpretation.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "3.10.3",
+    "image_path": "images/v3-dev/method-3-10-3.png",
+    "source_path": "data/v3.0-dev/visuals/method-3-10-3.dot",
+    "alt_text": "Consider Similar content in form A in relation to Similar content in form B; outcome: How presentation changes experience.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "4.1.1",
+    "image_path": "images/v3-dev/method-4-1-1.png",
+    "source_path": "data/v3.0-dev/visuals/method-4-1-1.dot",
+    "alt_text": "Conclusion or proposal; Unstated assumption connecting premises; Hidden load-bearing premise.",
+    "kind": "flow",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "4.1.2",
+    "image_path": "images/v3-dev/method-4-1-2.png",
+    "source_path": "data/v3.0-dev/visuals/method-4-1-2.dot",
+    "alt_text": "Consider Original premise in relation to Relaxed or varied premise; outcome: Consequences contingent on assumption.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "4.2.1",
+    "image_path": "images/v3-dev/method-4-2-1.png",
+    "source_path": "data/v3.0-dev/visuals/method-4-2-1.dot",
+    "alt_text": "Consider Change that preserves identity in relation to Change that removes defining relation; outcome: Constitutive boundary.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "4.2.2",
+    "image_path": "images/v3-dev/method-4-2-2.png",
+    "source_path": "data/v3.0-dev/visuals/method-4-2-2.dot",
+    "alt_text": "Vary parameter within current rule; Locate functional threshold; Change in operation despite formal continuity.",
+    "kind": "flow",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "4.3.1",
+    "image_path": "images/v3-dev/method-4-3-1.png",
+    "source_path": "data/v3.0-dev/visuals/method-4-3-1.dot",
+    "alt_text": "Consider Requirement A and conditions in relation to Requirement B and conditions; outcome: Specific incompatibility or reconciliation.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "4.3.2",
+    "image_path": "images/v3-dev/method-4-3-2.png",
+    "source_path": "data/v3.0-dev/visuals/method-4-3-2.dot",
+    "alt_text": "Mechanism producing a gain; Erosion of its enabling condition; Self-undermining tendency and timescale.",
+    "kind": "flow",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "4.4.1",
+    "image_path": "images/v3-dev/method-4-4-1.png",
+    "source_path": "data/v3.0-dev/visuals/method-4-4-1.dot",
+    "alt_text": "Consider Actor A's refusal cost and alternatives in relation to Actor B's refusal cost and alternatives; outcome: Asymmetry of leverage.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "4.4.2",
+    "image_path": "images/v3-dev/method-4-4-2.png",
+    "source_path": "data/v3.0-dev/visuals/method-4-4-2.dot",
+    "alt_text": "Consider Capacity to exercise leverage in relation to Evidence of sanctions or excluded options; outcome: Bounded finding about exercised power.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "4.5.1",
+    "image_path": "images/v3-dev/method-4-5-1.png",
+    "source_path": "data/v3.0-dev/visuals/method-4-5-1.dot",
+    "alt_text": "Standpoint's strongest account; Injury, norm and explanation; Reconstructed critique with limits.",
+    "kind": "flow",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "4.5.2",
+    "image_path": "images/v3-dev/method-4-5-2.png",
+    "source_path": "data/v3.0-dev/visuals/method-4-5-2.dot",
+    "alt_text": "Consider Critique and normative constraint in relation to Multiple mechanisms satisfying it; outcome: Underdetermined technical design space.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "4.6.1",
+    "image_path": "images/v3-dev/method-4-6-1.png",
+    "source_path": "data/v3.0-dev/visuals/method-4-6-1.dot",
+    "alt_text": "Favored account and strong prediction; Hard but appropriate test case; Surviving claim or consequential counterexample.",
+    "kind": "flow",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "4.6.2",
+    "image_path": "images/v3-dev/method-4-6-2.png",
+    "source_path": "data/v3.0-dev/visuals/method-4-6-2.dot",
+    "alt_text": "Consider Standards applied to favored claim in relation to Standards applied to rival claim; outcome: Consistent treatment or justified difference.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "4.7.1",
+    "image_path": "images/v3-dev/method-4-7-1.png",
+    "source_path": "data/v3.0-dev/visuals/method-4-7-1.dot",
+    "alt_text": "Formation of initial objective; Options, rewards, constraints and history; Conditions shaping the end.",
+    "kind": "flow",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "4.7.2",
+    "image_path": "images/v3-dev/method-4-7-2.png",
+    "source_path": "data/v3.0-dev/visuals/method-4-7-2.dot",
+    "alt_text": "Consider Preference under present conditions in relation to Preference under changed choice conditions; outcome: Preference stability or adaptation.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "4.7.3",
+    "image_path": "images/v3-dev/method-4-7-3.png",
+    "source_path": "data/v3.0-dev/visuals/method-4-7-3.dot",
+    "alt_text": "Consider Existing objective and authority in relation to Affected parties' contestation; outcome: Authorized revision and accountable criterion.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "5.1.1",
+    "image_path": "images/v3-dev/method-5-1-1.png",
+    "source_path": "data/v3.0-dev/visuals/method-5-1-1.dot",
+    "alt_text": "Bundled design or arrangement; Separate independent design decisions; Recombined alternative configurations.",
+    "kind": "flow",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "5.1.2",
+    "image_path": "images/v3-dev/method-5-1-2.png",
+    "source_path": "data/v3.0-dev/visuals/method-5-1-2.dot",
+    "alt_text": "Current feasible options; Change skills, resources, rules or authority; Newly enabled alternatives.",
+    "kind": "flow",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "5.2.1",
+    "image_path": "images/v3-dev/method-5-2-1.png",
+    "source_path": "data/v3.0-dev/visuals/method-5-2-1.dot",
+    "alt_text": "Actual departure point; Change specified condition; Coherent alternative trajectory.",
+    "kind": "flow",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "5.2.2",
+    "image_path": "images/v3-dev/method-5-2-2.png",
+    "source_path": "data/v3.0-dev/visuals/method-5-2-2.dot",
+    "alt_text": "Consider Actual case in relation to Comparable counterfactual basis; outcome: Credible comparison and residual differences.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "5.3.1",
+    "image_path": "images/v3-dev/method-5-3-1.png",
+    "source_path": "data/v3.0-dev/visuals/method-5-3-1.dot",
+    "alt_text": "Reference configuration; Variation of one dimension; Effect across values and thresholds.",
+    "kind": "flow",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "5.3.2",
+    "image_path": "images/v3-dev/method-5-3-2.png",
+    "source_path": "data/v3.0-dev/visuals/method-5-3-2.dot",
+    "alt_text": "Consider Parameter change with setting A in relation to Same change with setting B; outcome: Interactions and viable combinations.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "5.4.1",
+    "image_path": "images/v3-dev/method-5-4-1.png",
+    "source_path": "data/v3.0-dev/visuals/method-5-4-1.dot",
+    "alt_text": "Consider Original function and user need in relation to Candidate substitute and conditions; outcome: Explicit performance requirement.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "5.4.2",
+    "image_path": "images/v3-dev/method-5-4-2.png",
+    "source_path": "data/v3.0-dev/visuals/method-5-4-2.dot",
+    "alt_text": "Consider Original primary and incidental services in relation to Replacement services and omissions; outcome: Residual differences and mitigation.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "5.5.1",
+    "image_path": "images/v3-dev/method-5-5-1.png",
+    "source_path": "data/v3.0-dev/visuals/method-5-5-1.dot",
+    "alt_text": "Producing party's output; Interface, acceptance, verification and error; Receiving party's usable input.",
+    "kind": "flow",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "5.5.2",
+    "image_path": "images/v3-dev/method-5-5-2.png",
+    "source_path": "data/v3.0-dev/visuals/method-5-5-2.dot",
+    "alt_text": "Exception or rejected output; Authority, financing, remedy and escalation; Resolvable exception path.",
+    "kind": "flow",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "5.6.1",
+    "image_path": "images/v3-dev/method-5-6-1.png",
+    "source_path": "data/v3.0-dev/visuals/method-5-6-1.dot",
+    "alt_text": "Consider Technical or logical obstacle in relation to Resource, viability or transition obstacle; outcome: Classified limit and evidence needed.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "5.6.2",
+    "image_path": "images/v3-dev/method-5-6-2.png",
+    "source_path": "data/v3.0-dev/visuals/method-5-6-2.dot",
+    "alt_text": "Consider Current frontier and constraints in relation to Changed resources, knowledge or rules; outcome: Explored or expanded frontier.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "5.7.1",
+    "image_path": "images/v3-dev/method-5-7-1.png",
+    "source_path": "data/v3.0-dev/visuals/method-5-7-1.dot",
+    "alt_text": "Consider Expected outcome in relation to Surprising observed outcome; outcome: Rival explanations within and beyond frame.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "5.7.2",
+    "image_path": "images/v3-dev/method-5-7-2.png",
+    "source_path": "data/v3.0-dev/visuals/method-5-7-2.dot",
+    "alt_text": "Consider Source roles and dependencies in relation to Target roles and mismatch; outcome: Transferable mechanism and breakdown point.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "5.7.3",
+    "image_path": "images/v3-dev/method-5-7-3.png",
+    "source_path": "data/v3.0-dev/visuals/method-5-7-3.dot",
+    "alt_text": "Assumption shared by all proposals; Vary fixed dimension or unbundle right; New dimension of choice.",
+    "kind": "flow",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "6.1.1",
+    "image_path": "images/v3-dev/method-6-1-1.png",
+    "source_path": "data/v3.0-dev/visuals/method-6-1-1.dot",
+    "alt_text": "Decisive claim and evidence; Production, selection and transformation chain; Traceable evidence register.",
+    "kind": "flow",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "6.1.2",
+    "image_path": "images/v3-dev/method-6-1-2.png",
+    "source_path": "data/v3.0-dev/visuals/method-6-1-2.dot",
+    "alt_text": "Consider Reports sharing source or failure mode in relation to Independent route to phenomenon; outcome: Distinct evidence streams.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "6.2.1",
+    "image_path": "images/v3-dev/method-6-2-1.png",
+    "source_path": "data/v3.0-dev/visuals/method-6-2-1.dot",
+    "alt_text": "Consider Alternative A under stated conditions in relation to Alternative B under matched conditions; outcome: Fair comparator and qualified differences.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "6.2.2",
+    "image_path": "images/v3-dev/method-6-2-2.png",
+    "source_path": "data/v3.0-dev/visuals/method-6-2-2.dot",
+    "alt_text": "Consider Origin context and mechanism in relation to Target context and enabling conditions; outcome: Transfer limits and adaptation.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "6.3.1",
+    "image_path": "images/v3-dev/method-6-3-1.png",
+    "source_path": "data/v3.0-dev/visuals/method-6-3-1.dot",
+    "alt_text": "Consider Reported indicator in relation to Intended end and affected outcome; outcome: Alignment or proxy failure.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "6.3.2",
+    "image_path": "images/v3-dev/method-6-3-2.png",
+    "source_path": "data/v3.0-dev/visuals/method-6-3-2.dot",
+    "alt_text": "Consider Compensable losses in relation to Binding constraints or noncompensable losses; outcome: Permitted trade-off boundary.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "6.4.1",
+    "image_path": "images/v3-dev/method-6-4-1.png",
+    "source_path": "data/v3.0-dev/visuals/method-6-4-1.dot",
+    "alt_text": "Consider Actor's expressed preferences in relation to Dependence, standing and decision rights; outcome: Objectives and authority by actor.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "6.4.2",
+    "image_path": "images/v3-dev/method-6-4-2.png",
+    "source_path": "data/v3.0-dev/visuals/method-6-4-2.dot",
+    "alt_text": "Consider Shared conflict under one choice rule in relation to Same conflict under alternative rule; outcome: Rule-dependent collective outcome.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "6.5.1",
+    "image_path": "images/v3-dev/method-6-5-1.png",
+    "source_path": "data/v3.0-dev/visuals/method-6-5-1.dot",
+    "alt_text": "Consider Startup resources in relation to Recurring resources and renewal; outcome: Launch feasibility vs enduring viability.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "6.5.2",
+    "image_path": "images/v3-dev/method-6-5-2.png",
+    "source_path": "data/v3.0-dev/visuals/method-6-5-2.dot",
+    "alt_text": "Arrangement under disruption; Degradation, response and recovery; Robustness and borne burdens.",
+    "kind": "flow",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "6.6.1",
+    "image_path": "images/v3-dev/method-6-6-1.png",
+    "source_path": "data/v3.0-dev/visuals/method-6-6-1.dot",
+    "alt_text": "Consider Proposed use of scarce capability in relation to Best credible displaced use; outcome: Opportunity cost.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "6.6.2",
+    "image_path": "images/v3-dev/method-6-6-2.png",
+    "source_path": "data/v3.0-dev/visuals/method-6-6-2.dot",
+    "alt_text": "Consider Trade-off under default arrangement in relation to Reconfigured timing, scope or authority; outcome: Residual unavoidable conflict.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "6.7.1",
+    "image_path": "images/v3-dev/method-6-7-1.png",
+    "source_path": "data/v3.0-dev/visuals/method-6-7-1.dot",
+    "alt_text": "Initial cost or benefit; Transmission through relationships; Ultimate incidence by group and time.",
+    "kind": "flow",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "6.7.2",
+    "image_path": "images/v3-dev/method-6-7-2.png",
+    "source_path": "data/v3.0-dev/visuals/method-6-7-2.dot",
+    "alt_text": "Consider Exposure and severity in relation to Ability to detect, contest and recover; outcome: Risk with remedy assessment.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "6.8.1",
+    "image_path": "images/v3-dev/method-6-8-1.png",
+    "source_path": "data/v3.0-dev/visuals/method-6-8-1.dot",
+    "alt_text": "Consider Claim A restated fairly in relation to Claim B under matched definitions; outcome: Exact disagreement or scope distinction.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "6.8.2",
+    "image_path": "images/v3-dev/method-6-8-2.png",
+    "source_path": "data/v3.0-dev/visuals/method-6-8-2.dot",
+    "alt_text": "Consider Evidence expected under account A in relation to Evidence expected under account B; outcome: Discriminating support and residual doubt.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "6.8.3",
+    "image_path": "images/v3-dev/method-6-8-3.png",
+    "source_path": "data/v3.0-dev/visuals/method-6-8-3.dot",
+    "alt_text": "Consider Relative support and scope in relation to Strongest surviving objection; outcome: Prefer, combine, delimit or suspend.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "6.9.1",
+    "image_path": "images/v3-dev/method-6-9-1.png",
+    "source_path": "data/v3.0-dev/visuals/method-6-9-1.dot",
+    "alt_text": "Consider Variation or reducible missing data in relation to Ambiguity or structural ignorance; outcome: Uncertainty diagnosis.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "6.9.2",
+    "image_path": "images/v3-dev/method-6-9-2.png",
+    "source_path": "data/v3.0-dev/visuals/method-6-9-2.dot",
+    "alt_text": "Diagnosed uncertainty; Measurement, slack or robust comparison; Response matched to source.",
+    "kind": "flow",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "6.9.3",
+    "image_path": "images/v3-dev/method-6-9-3.png",
+    "source_path": "data/v3.0-dev/visuals/method-6-9-3.dot",
+    "alt_text": "Plausible surprise; Signals, reversible commitments, spare capacity; Readiness and adaptive response.",
+    "kind": "flow",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "6.10.1",
+    "image_path": "images/v3-dev/method-6-10-1.png",
+    "source_path": "data/v3.0-dev/visuals/method-6-10-1.dot",
+    "alt_text": "Consider Normative claim in relation to Possible grounds of its authority; outcome: Explicit meta-ethical grounds and limits.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "6.10.2",
+    "image_path": "images/v3-dev/method-6-10-2.png",
+    "source_path": "data/v3.0-dev/visuals/method-6-10-2.dot",
+    "alt_text": "Consider Right, duty or consequence in relation to Holder, bearer, affected parties and remedy; outcome: Specified normative force.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "6.10.3",
+    "image_path": "images/v3-dev/method-6-10-3.png",
+    "source_path": "data/v3.0-dev/visuals/method-6-10-3.dot",
+    "alt_text": "Consider Agreement on desired outcome in relation to Authority, representation, appeal and refusal; outcome: Justification of authority.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "7.1.1",
+    "image_path": "images/v3-dev/method-7-1-1.png",
+    "source_path": "data/v3.0-dev/visuals/method-7-1-1.dot",
+    "alt_text": "Consider Evidential warrant and uncertainty in relation to Consequence, reversibility and cost of delay; outcome: Proportionate commitment.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "7.1.2",
+    "image_path": "images/v3-dev/method-7-1-2.png",
+    "source_path": "data/v3.0-dev/visuals/method-7-1-2.dot",
+    "alt_text": "Consider Act now in relation to Wait under plausible developments; outcome: Cost of waiting and learning value.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "7.2.1",
+    "image_path": "images/v3-dev/method-7-2-1.png",
+    "source_path": "data/v3.0-dev/visuals/method-7-2-1.dot",
+    "alt_text": "Consider Nominal resources in relation to Authority, availability and access; outcome: Mobilizable capacity.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "7.2.2",
+    "image_path": "images/v3-dev/method-7-2-2.png",
+    "source_path": "data/v3.0-dev/visuals/method-7-2-2.dot",
+    "alt_text": "Capability gap; Practice, instruction and feedback; Independent performance criterion.",
+    "kind": "flow",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "7.3.1",
+    "image_path": "images/v3-dev/method-7-3-1.png",
+    "source_path": "data/v3.0-dev/visuals/method-7-3-1.dot",
+    "alt_text": "Desired operating destination; Trace required dependencies backward; Present actions and unbridged gaps.",
+    "kind": "flow",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "7.3.2",
+    "image_path": "images/v3-dev/method-7-3-2.png",
+    "source_path": "data/v3.0-dev/visuals/method-7-3-2.dot",
+    "alt_text": "Present agency and constraints; First action changes later options; Forward transition and path risks.",
+    "kind": "flow",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "7.4.1",
+    "image_path": "images/v3-dev/method-7-4-1.png",
+    "source_path": "data/v3.0-dev/visuals/method-7-4-1.dot",
+    "alt_text": "Consider Intended intervention in relation to Delivered intervention and exposure; outcome: Implementation vs theory failure.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "7.4.2",
+    "image_path": "images/v3-dev/method-7-4-2.png",
+    "source_path": "data/v3.0-dev/visuals/method-7-4-2.dot",
+    "alt_text": "Consider Exceptional founding support in relation to Routine support after withdrawal; outcome: Reproductive sustainability.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "7.5.1",
+    "image_path": "images/v3-dev/method-7-5-1.png",
+    "source_path": "data/v3.0-dev/visuals/method-7-5-1.dot",
+    "alt_text": "Intervention and comparator; Expected intermediate mechanism and outcome; Testable conjecture and threshold.",
+    "kind": "flow",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "7.5.2",
+    "image_path": "images/v3-dev/method-7-5-2.png",
+    "source_path": "data/v3.0-dev/visuals/method-7-5-2.dot",
+    "alt_text": "Consider Learning question and constraints in relation to Prototype, simulation, pilot or experiment; outcome: Appropriate learning design.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "7.5.3",
+    "image_path": "images/v3-dev/method-7-5-3.png",
+    "source_path": "data/v3.0-dev/visuals/method-7-5-3.dot",
+    "alt_text": "Consider Fidelity and mechanism evidence in relation to Outcome and uncertainty evidence; outcome: Interpret, revise or expand.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "8.1.1",
+    "image_path": "images/v3-dev/method-8-1-1.png",
+    "source_path": "data/v3.0-dev/visuals/method-8-1-1.dot",
+    "alt_text": "Consider Current possible judgments in relation to Uncertainty capable of changing judgment; outcome: Decisive question and suitable operation.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "8.1.2",
+    "image_path": "images/v3-dev/method-8-1-2.png",
+    "source_path": "data/v3.0-dev/visuals/method-8-1-2.dot",
+    "alt_text": "Consider Current operation's contribution in relation to Changed obstacle or question; outcome: Continue, switch or stop.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "8.2.1",
+    "image_path": "images/v3-dev/method-8-2-1.png",
+    "source_path": "data/v3.0-dev/visuals/method-8-2-1.dot",
+    "alt_text": "One level or perspective; Connecting action or mechanism; Integrated explanation.",
+    "kind": "flow",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "8.2.2",
+    "image_path": "images/v3-dev/method-8-2-2.png",
+    "source_path": "data/v3.0-dev/visuals/method-8-2-2.dot",
+    "alt_text": "Consider Local account and warranted scope in relation to Aggregate pattern and warranted scope; outcome: Combined account without scope inflation.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "8.3.1",
+    "image_path": "images/v3-dev/method-8-3-1.png",
+    "source_path": "data/v3.0-dev/visuals/method-8-3-1.dot",
+    "alt_text": "Consider Claim A with exact scope in relation to Claim B with same definitions and comparison; outcome: Actual conflict or compatibility.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "8.3.2",
+    "image_path": "images/v3-dev/method-8-3-2.png",
+    "source_path": "data/v3.0-dev/visuals/method-8-3-2.dot",
+    "alt_text": "Diagnosed conflict type; Empirical, conceptual or normative resolution; Appropriate adjudication method.",
+    "kind": "flow",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "8.4.1",
+    "image_path": "images/v3-dev/method-8-4-1.png",
+    "source_path": "data/v3.0-dev/visuals/method-8-4-1.dot",
+    "alt_text": "Consider Established findings in relation to Permissible extensions and unknowns; outcome: Narrow warranted synthesis.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "8.4.2",
+    "image_path": "images/v3-dev/method-8-4-2.png",
+    "source_path": "data/v3.0-dev/visuals/method-8-4-2.dot",
+    "alt_text": "Provisional conclusion; Relevant observable trigger and owner; Reopening condition and next inquiry.",
+    "kind": "flow",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "8.5.1",
+    "image_path": "images/v3-dev/method-8-5-1.png",
+    "source_path": "data/v3.0-dev/visuals/method-8-5-1.dot",
+    "alt_text": "Consider Investigator access, framing and audience in relation to Evidence obscured or newly elicited; outcome: Reflexive limits and correction.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "8.5.2",
+    "image_path": "images/v3-dev/method-8-5-2.png",
+    "source_path": "data/v3.0-dev/visuals/method-8-5-2.dot",
+    "alt_text": "Consider CTP-assisted inquiry in relation to Credible simpler approach; outcome: Incremental contribution and burden.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "8.6.1",
+    "image_path": "images/v3-dev/method-8-6-1.png",
+    "source_path": "data/v3.0-dev/visuals/method-8-6-1.dot",
+    "alt_text": "Consider Access and competence of participants in relation to Independent roles and review needs; outcome: Distributed inquiry responsibilities.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "8.6.2",
+    "image_path": "images/v3-dev/method-8-6-2.png",
+    "source_path": "data/v3.0-dev/visuals/method-8-6-2.dot",
+    "alt_text": "Consider Independently collected accounts in relation to Shared deliberation and preferred hypothesis; outcome: Protected evidence and dissent.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "8.6.3",
+    "image_path": "images/v3-dev/method-8-6-3.png",
+    "source_path": "data/v3.0-dev/visuals/method-8-6-3.dot",
+    "alt_text": "Claim through source and handoffs; Return synthesis to participants; Corrected integration and minority findings.",
+    "kind": "flow",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "8.7.1",
+    "image_path": "images/v3-dev/method-8-7-1.png",
+    "source_path": "data/v3.0-dev/visuals/method-8-7-1.dot",
+    "alt_text": "Consider Different questions or levels in relation to Independent routes to a shared claim; outcome: Complementarity, nesting or triangulation.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "8.7.2",
+    "image_path": "images/v3-dev/method-8-7-2.png",
+    "source_path": "data/v3.0-dev/visuals/method-8-7-2.dot",
+    "alt_text": "Consider Source method and distinctions in relation to Target method and lost distinctions; outcome: Qualified translation or substitution.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "8.7.3",
+    "image_path": "images/v3-dev/method-8-7-3.png",
+    "source_path": "data/v3.0-dev/visuals/method-8-7-3.dot",
+    "alt_text": "Consider Competing results with a common basis in relation to Results with no justified common measure; outcome: Adjudicate, preserve or integrate.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "8.8.1",
+    "image_path": "images/v3-dev/method-8-8-1.png",
+    "source_path": "data/v3.0-dev/visuals/method-8-8-1.dot",
+    "alt_text": "Consider Current choice in relation to Nearest credible alternative; outcome: Unresolved premise at decision boundary.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "8.8.2",
+    "image_path": "images/v3-dev/method-8-8-2.png",
+    "source_path": "data/v3.0-dev/visuals/method-8-8-2.dot",
+    "alt_text": "Consider Expected action change or avoided loss in relation to Cost, burden, delay and obligations; outcome: Priority of next inquiry.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "8.8.3",
+    "image_path": "images/v3-dev/method-8-8-3.png",
+    "source_path": "data/v3.0-dev/visuals/method-8-8-3.dot",
+    "alt_text": "Consider Remaining uncertainty and stakes in relation to Cost of more inquiry and irreversibility; outcome: Proportionate closure and monitoring.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "8.9.1",
+    "image_path": "images/v3-dev/method-8-9-1.png",
+    "source_path": "data/v3.0-dev/visuals/method-8-9-1.dot",
+    "alt_text": "Users, tasks and comparator; Expected gain and disconfirming failure; Limited testable method claim.",
+    "kind": "flow",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "8.9.2",
+    "image_path": "images/v3-dev/method-8-9-2.png",
+    "source_path": "data/v3.0-dev/visuals/method-8-9-2.dot",
+    "alt_text": "Consider Multiple practitioners and cases in relation to Counterbalanced design and blind review; outcome: Method contribution vs practitioner effect.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "8.9.3",
+    "image_path": "images/v3-dev/method-8-9-3.png",
+    "source_path": "data/v3.0-dev/visuals/method-8-9-3.dot",
+    "alt_text": "Consider Full method in relation to Method with target component omitted; outcome: Marginal benefit, errors and cost.",
+    "kind": "compare",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  },
+  {
+    "id": "computational-reference",
+    "image_path": "images/v3-dev/method-computational-reference.png",
+    "source_path": "data/v3.0-dev/visuals/method-computational-reference.dot",
+    "alt_text": "Methodological knowledge; Structured representation and validation; Separate context-sensitive execution system.",
+    "kind": "flow",
+    "status": "source-grounded editorial draft; not a mandatory procedure"
+  }
+]

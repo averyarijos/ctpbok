@@ -1,0 +1,127 @@
+{
+  "id": "4.1.1",
+  "name": "Recover the hidden premise",
+  "domain_id": "4.0",
+  "component_id": "4.1",
+  "source": {
+    "edition": "2.0",
+    "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+    "path": "pages/4-0-critical-interrogation/4-1-assumption-analysis.md",
+    "blob_sha": "d49b2f2c4b4465fa6388d637e4f4fdc70ffa5ea9",
+    "line_start": 39,
+    "line_end": 100,
+    "route": "4-1-assumption-analysis.html#4-1-1-recover-the-hidden-premise"
+  },
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "status": "draft normalized natural-language contract; formal semantics and author review pending",
+  "source_fields": {
+    "in_practice": "Use the conclusion to work backward. \"Publishing the agenda democratizes the meeting\" assumes that people can read it in time, influence what appears on it, and challenge a decision. Which of those assumptions carries the most weight?",
+    "definition": "Hidden-premise recovery is the backward-inference operation that, from a scoped conclusion and its stated reasons, constructs plausible cases in which the reasons hold but the conclusion fails, and names the unstated propositions needed to exclude those cases. Its characteristic output is a ranked, classified list of testable premises; it establishes dependence, not the truth or falsity of any premise recovered.",
+    "purpose": "Claims rarely fail because their stated reasons are false; the reasons are true and still insufficient, because an unstated premise connecting them to the conclusion fails in the setting of application. The agenda really is published — and democratization does not follow, because access, authority, or capacity was presupposed rather than secured. Recovering the premise names that gap precisely enough to test, resource, redesign, or concede, and prevents wholesale acceptance or rejection.\n\nThis operation follows constitution of the inquiry (2.0): a stated conclusion in a specified setting must exist before \"what must be true for this to hold?\" is determinate. It precedes variation (4.1.2) and feeds 4.2, since premises about who may decide often prove constitutive. It does not assess evidence; a recovered premise is a candidate for scrutiny, not a refutation — treating it as one is the commonest abuse.",
+    "key_distinctions": "A hidden premise is a proposition the reasoning needs but does not state, whereas a background condition is true of the setting regardless of whether the reasoning depends on it. A presupposition is built into the wording itself: \"when the system speeds up approvals\" presupposes that it does speed them up.\n\nAn implication, by contrast, follows from a claim without being needed for it to hold. Load-bearing premises change the conclusion if they fail; auxiliary premises affect only its precision or scope. Finally, an attributed assumption must be one the claim needs, not one its author privately holds, because dependence, not mind-reading, is the test.",
+    "applicability_guidance": "Use it when a conclusion is contested but stated evidence looks sound, a practice moves to a new setting, benefits are claimed for people absent from the design, or parties defend different unstated conditions. A quick pass naming the two or three decisive premises suits low-stakes decisions. It adds little where reasoning is fully specified, or the dispute openly normative — go to the value question (6.10). Never delay by generating premises indefinitely; stop when more would not change the judgment.",
+    "input_guidance": "Per §10.4, begin with the conclusion and supporting reasons stated as their proponent would accept them, since paraphrasing them weaker or stronger manufactures premises that were never assumed. You also need the setting — population, resources, authority, and time frame — because a premise is hidden only relative to a context. Note any assumptions already declared, so that effort targets the genuinely tacit ones. If proponents shift the conclusion under questioning, record that instability and proceed under an explicitly stated reconstruction.",
+    "procedure_guidance": "**1.**\tFix the conclusion in one sentence with scope: for whom, where, by when, compared with what. Note any sharpening you imposed.\n\n**2.**\tList stated reasons and their implied mechanism; if none is stated, reconstruct the most charitable one.\n\n**3.**\t**Construct a case where reasons hold but the conclusion fails.** Whatever excludes it is a hidden premise. Keep it plausible in the setting.\n\n**4.**\tName each premise as a plain proposition (\"members can propose amendments\"), not a label. Labels cannot be tested or varied.\n\n**5.**\tRepeat with a failure case of a different kind — capacity, authority, incentives — until no new load-bearing premises appear.\n\n**6.**\tClassify each premise and rank by weight: how much of the conclusion falls if it falls? Ranking, not list length, is the deliverable.\n\n**7.**\tMark which premises the proponent would accept, dispute needing, or concede as scope limits. A premise droppable without loss was never load-bearing.",
+    "tools_and_techniques": "Section 10 recommends the missing-premise test: a reasons-true, conclusion-false case, then what would exclude it. Its distortion is ingenuity bias — exotic counterexamples exposing premises no reasonable claim needed — so plausibility constrains it.\n\nActor tracing follows each affected person through the arrangement, noting what they must know, have, and be permitted to do; it surfaces capacity and authority premises but can sprawl. Term unpacking (2.2) checks whether \"access\" or \"oversight\" smuggles in a premise. Any technique generating the failure case and extracting the excluding premise preserves the inference and may substitute.",
+    "output_and_quality_guidance": "A ranked premise list: testable propositions, classified, weighted, each paired with its counterexample. A reader should see why each premise is needed; the top-ranked must be genuinely decisive; normative premises must be labeled, not disguised as facts. A complete negative result is legitimate: no plausible failure case found means the reasoning is tight on this test, within the settings examined.",
+    "worked_example": "A housing provider claims an online portal \"will speed up repairs for all tenants,\" because reports can be submitted anytime and are logged automatically. Case one: a tenant without reliable internet cannot submit — premise: usable digital access. Case two: reports log instantly but the repairs team is unchanged and triage weekly; submission quickens, completion does not — premise: downstream capacity keeps pace.\n\nCase three: the portal demands a reference number tenants do not know — premise: tenants can supply required identifiers. Ranking: capacity carries most weight, since perfect access only accelerates arrival at a bottleneck; access is second, decisive for \"all\"; identifiers third, repairable by design. Recovery converts a slogan into design and resourcing conditions.",
+    "failure_modes_and_corrections": "In premise inflation, background truths bury the load-bearing premises, so rank the list and cut it. Straw premises are attributed to a claim and then refuted; the counterexample test exposes them, because the conclusion survives their failure.\n\nExposure as refutation treats merely naming a premise as defeating the claim, which it does not. In asymmetric excavation, one's own alternative is spared the scrutiny applied to rivals, so run the same test on it. And in the checklist ritual, recovery is performed only because Domain 4.0 \"comes next,\" even where the premises are already explicit.",
+    "limits_and_handoffs": "Recovery cannot settle whether a premise is true (6.1), whether a normative premise is acceptable (6.10), or whether redesign could make a false premise true (5.0). To the objection that claims need indefinitely many premises, proportionality is the answer: weigh the plausibility of failure against its consequence, and enforce that weighing by ranking.\n\nIf proponents reject the reconstruction, record the disagreement rather than resolving it by assertion. The handoff rule is strict: the output licenses scrutiny of the named premises, not a verdict, so never report \"assumes X\" as \"fails because X.\"",
+    "review_and_closure": "What must be true for this claim to hold? Where do reasons hold but the conclusion fail? Which premise does most damage if false? Which are normative, and owned as such?",
+    "completion_check": "The review is complete when scope is fixed, two failure cases tried, premises classified and ranked, and the leading alternative tested likewise. Reopen the inquiry when the claim moves to a new population, a top premise is shown false or made true, or the conclusion is restated."
+  },
+  "procedure_steps": [
+    {
+      "number": 1,
+      "text": "Fix the conclusion in one sentence with scope: for whom, where, by when, compared with what. Note any sharpening you imposed."
+    },
+    {
+      "number": 2,
+      "text": "List stated reasons and their implied mechanism; if none is stated, reconstruct the most charitable one."
+    },
+    {
+      "number": 3,
+      "text": "**Construct a case where reasons hold but the conclusion fails.** Whatever excludes it is a hidden premise. Keep it plausible in the setting."
+    },
+    {
+      "number": 4,
+      "text": "Name each premise as a plain proposition (\"members can propose amendments\"), not a label. Labels cannot be tested or varied."
+    },
+    {
+      "number": 5,
+      "text": "Repeat with a failure case of a different kind — capacity, authority, incentives — until no new load-bearing premises appear."
+    },
+    {
+      "number": 6,
+      "text": "Classify each premise and rank by weight: how much of the conclusion falls if it falls? Ranking, not list length, is the deliverable."
+    },
+    {
+      "number": 7,
+      "text": "Mark which premises the proponent would accept, dispute needing, or concede as scope limits. A premise droppable without loss was never load-bearing."
+    }
+  ],
+  "semantic_metadata": {
+    "question_types": [
+      "assumption-test",
+      "constructive or trace inquiry"
+    ],
+    "applicable_objects": [
+      "Conclusion or proposal",
+      "Unstated assumption connecting premises"
+    ],
+    "required_inputs": [
+      "claim or proposed arrangement",
+      "explicit argument",
+      "unstated assumptions"
+    ],
+    "optional_inputs": null,
+    "preconditions": [
+      "Use it when a conclusion is contested but stated evidence looks sound, a practice moves to a new setting, benefits are claimed for people absent from the design, or parties defend different unstated conditions. A quick pass naming the two or three decisive premises suits low-stakes decisions. It adds little where reasoning is fully specified, or the dispute openly normative — go to the value question (6.10). Never delay by generating premises indefinitely; stop when more would not change the judgment."
+    ],
+    "expected_outputs": [
+      "Hidden load-bearing premise"
+    ],
+    "output_quality_criteria": [
+      "A ranked premise list: testable propositions, classified, weighted, each paired with its counterexample. A reader should see why each premise is needed; the top-ranked must be genuinely decisive; normative premises must be labeled, not disguised as facts. A complete negative result is legitimate: no plausible failure case found means the reasoning is tight on this test, within the settings examined."
+    ],
+    "applicability_conditions": [
+      "Use it when a conclusion is contested but stated evidence looks sound, a practice moves to a new setting, benefits are claimed for people absent from the design, or parties defend different unstated conditions. A quick pass naming the two or three decisive premises suits low-stakes decisions. It adds little where reasoning is fully specified, or the dispute openly normative — go to the value question (6.10). Never delay by generating premises indefinitely; stop when more would not change the judgment."
+    ],
+    "exclusion_conditions": [
+      "Recovery cannot settle whether a premise is true (6.1), whether a normative premise is acceptable (6.10), or whether redesign could make a false premise true (5.0). To the objection that claims need indefinitely many premises, proportionality is the answer: weigh the plausibility of failure against its consequence, and enforce that weighing by ranking.\n\nIf proponents reject the reconstruction, record the disagreement rather than resolving it by assertion. The handoff rule is strict: the output licenses scrutiny of the named premises, not a verdict, so never report \"assumes X\" as \"fails because X.\""
+    ],
+    "dependencies": null,
+    "complementary_operations": [],
+    "alternative_operations": null,
+    "handoff_conditions": [
+      "Recovery cannot settle whether a premise is true (6.1), whether a normative premise is acceptable (6.10), or whether redesign could make a false premise true (5.0). To the objection that claims need indefinitely many premises, proportionality is the answer: weigh the plausibility of failure against its consequence, and enforce that weighing by ranking.\n\nIf proponents reject the reconstruction, record the disagreement rather than resolving it by assertion. The handoff rule is strict: the output licenses scrutiny of the named premises, not a verdict, so never report \"assumes X\" as \"fails because X.\""
+    ],
+    "epistemic_limitations": [
+      "Recovery cannot settle whether a premise is true (6.1), whether a normative premise is acceptable (6.10), or whether redesign could make a false premise true (5.0). To the objection that claims need indefinitely many premises, proportionality is the answer: weigh the plausibility of failure against its consequence, and enforce that weighing by ranking.\n\nIf proponents reject the reconstruction, record the disagreement rather than resolving it by assertion. The handoff rule is strict: the output licenses scrutiny of the named premises, not a verdict, so never report \"assumes X\" as \"fails because X.\""
+    ],
+    "completion_criteria": [
+      "The review is complete when scope is fixed, two failure cases tried, premises classified and ranked, and the leading alternative tested likewise. Reopen the inquiry when the claim moves to a new population, a top premise is shown false or made true, or the conclusion is restated."
+    ],
+    "reopening_conditions": null
+  },
+  "scholarly_provenance": [
+    {
+      "source_id": "purdue-toulmin",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Recover the hidden premise: Conclusion or proposal; Unstated assumption connecting premises; Hidden load-bearing premise. Component-level rationale: Recovers tacit premises and tests their importance; argument analysis is extended to assumptions embedded in designs and institutions. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    },
+    {
+      "source_id": "argument",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Recover the hidden premise: Conclusion or proposal; Unstated assumption connecting premises; Hidden load-bearing premise. Component-level rationale: Recovers tacit premises and tests their importance; argument analysis is extended to assumptions embedded in designs and institutions. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    }
+  ],
+  "contract_review": {
+    "input_classification": "provisional information slots; missing evidence must remain explicit",
+    "criteria_form": "natural-language guidance; not machine predicates",
+    "execution_status": "not an executable operation"
+  }
+}

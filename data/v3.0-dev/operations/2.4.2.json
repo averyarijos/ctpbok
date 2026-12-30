@@ -1,0 +1,123 @@
+{
+  "id": "2.4.2",
+  "name": "Explain the transition between levels",
+  "domain_id": "2.0",
+  "component_id": "2.4",
+  "source": {
+    "edition": "2.0",
+    "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+    "path": "pages/2-0-constitution-of-inquiry/2-4-abstraction-and-analytical-levels.md",
+    "blob_sha": "96ad06c80bc76379c46b134f7b85bb6f065045de",
+    "line_start": 93,
+    "line_end": 148,
+    "route": "2-4-abstraction-and-analytical-levels.html#2-4-2-explain-the-transition-between-levels"
+  },
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "status": "draft normalized natural-language contract; formal semantics and author review pending",
+  "source_fields": {
+    "in_practice": "Supply the connecting process. Individual teams, for example, can each protect their schedules by reserving scarce equipment early, and overlapping reservations can then leave the organization unable to reassign unused capacity.",
+    "definition": "Explaining the transition between levels is the mechanism-specifying operation that, for a claim crossing from local action to aggregate pattern or the reverse, supplies the observable sequence by which actions combine through a shared constraint and the feedback by which the resulting pattern alters later action. Record the mediating relation, causal mechanism or warranted aggregation linking levels; state the rival explanation and resulting scope limit.\n\nIt tests that sequence against a rival aggregation path that would produce the same aggregate, and its output is a cross-level mechanism held as a hypothesis for testing, not as proof; its emphasis on shared constraint and feedback distinguishes it from connect levels (2.7.3), where upward and downward claims are separately evidenced to audit an abstraction in transfer.",
+    "purpose": "The characteristic error asserts the connection without supplying it — a culture, market, or system \"produced\" an outcome; because each part behaved reasonably the whole must be reasonable; because the aggregate moved, each member moved with it. This operation requires the connecting process as an observable sequence: who acts, under what constraints, how actions combine, and what feedback constrains the next round.\n\nDone well, it converts a cross-level correlation or paradox into a mechanism with intervention points. If teams hoard equipment because reassignment is unreliable, the remedy lies in reassignment, not in exhorting teams to be less selfish. The operation follows unit choice (2.4.1), since a transition cannot be explained until the levels it connects are named, and feeds mechanism analysis (3.1, 3.5), where the supplied process is tested rather than merely narrated.",
+    "key_distinctions": "Aggregation combines lower-level actions into a higher-level pattern, rarely by simple addition, because actions interact through shared constraints such as capacity, queues, prices, and rules. Composition effects, by contrast, change the aggregate because membership changed, not behavior.\n\nFeedback is the return path by which the aggregate alters conditions for individual action, as congestion alters departure times. A mechanism is a specified sequence of actions, constraints, and interactions, and a label such as 'culture' or 'incentives' is not one. Finally, emergent patterns arise from interaction and belong to no single actor, whereas imposed patterns trace to a higher-level rule or decision.",
+    "applicability_guidance": "Use it whenever a claim crosses levels in either direction: observed behavior to organizational or population pattern, or aggregate trend to individual motive. A quick use states the process in a few sentences and checks one alternative; contested or high-stakes use traces each step with records.",
+    "input_guidance": "The pattern at each level stated separately, units aligned per 2.4.1: what individuals or teams observably do, what the aggregate observably shows. The shared constraints through which actions combine — capacity, eligibility rules, queues, budgets, information channels. At least one rival aggregation path producing the same aggregate, as §10 directs. Where step records are unavailable, label the mechanism conjectured and state what would confirm or break each link; which rival path operated remains unknowable until then.",
+    "procedure_guidance": "**1.**\tState lower-level behavior and higher-level pattern as separate, unit-aligned claims.\n\n**2.**\tIdentify the shared constraint: what do actors compete for, queue for, respond to, or observe about each other?\n\n**3.**\tWalk the aggregation step by step in time order, showing how local actions produce the aggregate; a step requiring knowledge actors cannot have means the mechanism is wrong.\n\n**4.**\tTrace feedback: how the pattern changes conditions, incentives, or information in the next round.\n\n**5.**\tConstruct a second pattern of actions yielding the same total — different actors, motives, or composition — and specify evidence distinguishing the paths.\n\n**6.**\tState the mechanism compactly, marking level-crossings and conjectured links.",
+    "tools_and_techniques": "Section 10 recommends the aggregation walkthrough: trace how actions combine through shared constraints, then construct a second pattern with the same total. It forces sequence and interaction into the open; its distortion is narrative smoothness, a well-told walkthrough feeling inevitable, which the rival-path step counters. Simulation, even a rough spreadsheet of actors following the stated rule, tests whether the mechanism generates the pattern; its output is a consistency check, never evidence the mechanism operated. Substitutes must preserve the inference: a specified, rival-tested process, not an asserted one.",
+    "output_and_quality_guidance": "The output is a cross-level mechanism: connecting process step by step, shared constraint named, feedback traced, and an alternative aggregation path with discriminating evidence. Each step is observable in principle, none requires impossible knowledge or coordination, and the mechanism predicts beyond the pattern it explains — where it should weaken, for whom, or under what rule change. A finding that the levels do not connect as claimed — a composition effect, or behavior that does not aggregate to the pattern — is a complete negative result.",
+    "worked_example": "In a technology firm, each product team reserves shared testing equipment early to protect its schedule, prudently, since late requests often fail. The walkthrough follows the shared constraint, finite equipment hours, through time: early reservations overlap, reserved-but-unused capacity cannot be reassigned because release requires notice nobody gives, and utilization falls while teams report scarcity. Feedback closes the loop: visible scarcity justifies reserving still earlier next quarter.\n\nIntervention points appear that exhortation would miss — a release deadline, a visible pool of unused reservations, reassignment authority. The rival path, that some teams genuinely need more capacity, produces the same scarcity reports; reservation-versus-use records discriminate, and are specified before any recommendation. Contrast a market-wide employment trend invoked to explain one worker leaving a job: with no process through that worker's conditions and options, the claim is withdrawn to context until individual evidence exists.",
+    "failure_modes_and_corrections": "Magical aggregation asserts the whole from the parts with no combining process, and label-as-mechanism lets 'culture' or 'the system' stand where a sequence belongs. Composition blindness reads a changing aggregate as changing behavior, while feedback omission explains the first round and misses the sustaining loop. Downward mirroring assumes that the aggregate trend describes each member. CTP misuse performs an elaborate walkthrough to ratify a preferred story, skipping the alternative-aggregation step because it might complicate the conclusion.",
+    "limits_and_handoffs": "A supplied mechanism is a hypothesis, not proof; testing belongs to causal analysis (6.0) and mechanism tracing (3.1). That mechanisms are partly stories is answered by rival paths and discriminating predictions, not by abandoning mechanism talk for description. Hand confirmed mechanisms to intervention design (7.0), where constraint and feedback points become candidate levers, and to 8.2 for integrating levels. Never let a pattern at one level carry a causal claim about another further than the process actually traced.",
+    "review_and_closure": "Through what shared constraint do these actions combine, in what time order? What feedback returns to the actors? What different actions would produce the same aggregate, and what evidence tells them apart?",
+    "completion_check": "The review is complete when both levels are unit-aligned, the sequence needs no impossible knowledge, feedback is traced, and a rival path with discriminating evidence is on record. Reopen the inquiry when the aggregate moves without the predicted local change, or an intervention at the constraint fails to move the pattern. Where constitutive scope changes, record the boundary, mediation and warrant before extending the result."
+  },
+  "procedure_steps": [
+    {
+      "number": 1,
+      "text": "State lower-level behavior and higher-level pattern as separate, unit-aligned claims."
+    },
+    {
+      "number": 2,
+      "text": "Identify the shared constraint: what do actors compete for, queue for, respond to, or observe about each other?"
+    },
+    {
+      "number": 3,
+      "text": "Walk the aggregation step by step in time order, showing how local actions produce the aggregate; a step requiring knowledge actors cannot have means the mechanism is wrong."
+    },
+    {
+      "number": 4,
+      "text": "Trace feedback: how the pattern changes conditions, incentives, or information in the next round."
+    },
+    {
+      "number": 5,
+      "text": "Construct a second pattern of actions yielding the same total — different actors, motives, or composition — and specify evidence distinguishing the paths."
+    },
+    {
+      "number": 6,
+      "text": "State the mechanism compactly, marking level-crossings and conjectured links."
+    }
+  ],
+  "semantic_metadata": {
+    "question_types": [
+      "level-of-abstraction",
+      "constructive or trace inquiry"
+    ],
+    "applicable_objects": [
+      "Lower-level activity",
+      "Connecting aggregation or mediation"
+    ],
+    "required_inputs": [
+      "accounts at different levels",
+      "candidate connecting process",
+      "evidence for links"
+    ],
+    "optional_inputs": null,
+    "preconditions": [
+      "Use it whenever a claim crosses levels in either direction: observed behavior to organizational or population pattern, or aggregate trend to individual motive. A quick use states the process in a few sentences and checks one alternative; contested or high-stakes use traces each step with records."
+    ],
+    "expected_outputs": [
+      "Upper-level pattern and evidence"
+    ],
+    "output_quality_criteria": [
+      "The output is a cross-level mechanism: connecting process step by step, shared constraint named, feedback traced, and an alternative aggregation path with discriminating evidence. Each step is observable in principle, none requires impossible knowledge or coordination, and the mechanism predicts beyond the pattern it explains — where it should weaken, for whom, or under what rule change. A finding that the levels do not connect as claimed — a composition effect, or behavior that does not aggregate to the pattern — is a complete negative result."
+    ],
+    "applicability_conditions": [
+      "Use it whenever a claim crosses levels in either direction: observed behavior to organizational or population pattern, or aggregate trend to individual motive. A quick use states the process in a few sentences and checks one alternative; contested or high-stakes use traces each step with records."
+    ],
+    "exclusion_conditions": [
+      "A supplied mechanism is a hypothesis, not proof; testing belongs to causal analysis (6.0) and mechanism tracing (3.1). That mechanisms are partly stories is answered by rival paths and discriminating predictions, not by abandoning mechanism talk for description. Hand confirmed mechanisms to intervention design (7.0), where constraint and feedback points become candidate levers, and to 8.2 for integrating levels. Never let a pattern at one level carry a causal claim about another further than the process actually traced."
+    ],
+    "dependencies": null,
+    "complementary_operations": [],
+    "alternative_operations": null,
+    "handoff_conditions": [
+      "A supplied mechanism is a hypothesis, not proof; testing belongs to causal analysis (6.0) and mechanism tracing (3.1). That mechanisms are partly stories is answered by rival paths and discriminating predictions, not by abandoning mechanism talk for description. Hand confirmed mechanisms to intervention design (7.0), where constraint and feedback points become candidate levers, and to 8.2 for integrating levels. Never let a pattern at one level carry a causal claim about another further than the process actually traced."
+    ],
+    "epistemic_limitations": [
+      "A supplied mechanism is a hypothesis, not proof; testing belongs to causal analysis (6.0) and mechanism tracing (3.1). That mechanisms are partly stories is answered by rival paths and discriminating predictions, not by abandoning mechanism talk for description. Hand confirmed mechanisms to intervention design (7.0), where constraint and feedback points become candidate levers, and to 8.2 for integrating levels. Never let a pattern at one level carry a causal claim about another further than the process actually traced."
+    ],
+    "completion_criteria": [
+      "The review is complete when both levels are unit-aligned, the sequence needs no impossible knowledge, feedback is traced, and a rival path with discriminating evidence is on record. Reopen the inquiry when the aggregate moves without the predicted local change, or an intervention at the constraint fails to move the pattern. Where constitutive scope changes, record the boundary, mediation and warrant before extending the result."
+    ],
+    "reopening_conditions": null
+  },
+  "scholarly_provenance": [
+    {
+      "source_id": "complex",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Explain the transition between levels: Lower-level activity; Connecting aggregation or mediation; Upper-level pattern and evidence. Component-level rationale: Links unit and level of observation to mechanisms of aggregation and mediation; relations across levels require evidence. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    },
+    {
+      "source_id": "systems",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Explain the transition between levels: Lower-level activity; Connecting aggregation or mediation; Upper-level pattern and evidence. Component-level rationale: Links unit and level of observation to mechanisms of aggregation and mediation; relations across levels require evidence. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    }
+  ],
+  "contract_review": {
+    "input_classification": "provisional information slots; missing evidence must remain explicit",
+    "criteria_form": "natural-language guidance; not machine predicates",
+    "execution_status": "not an executable operation"
+  }
+}

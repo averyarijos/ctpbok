@@ -8,6 +8,10 @@ folder: introduction-to-the-critical-technical-pluralism-body-of-knowledge-ctpbo
 
 ## 9. Toward the professionalization of thinking and analysis
 
+![Consider Expertise and tacit practices in relation to Explicit reusable operations; outcome: Teachability, reviewability and proportionate judgment.](images/v3-dev/method-9-toward-the-professionalization-of-thinking-and-analysis.png)
+
+*Analytical aid: Consider Expertise and tacit practices in relation to Explicit reusable operations; outcome: Teachability, reviewability and proportionate judgment.*
+
 A broader ambition of the CTPBOK is to contribute to the professionalization of thinking and analysis.
 
 Professionalization, in this context, does not imply that thinking should become the exclusive activity of credentialed specialists. Nor does it imply that intellectual activity should be subordinated to bureaucratic procedures.

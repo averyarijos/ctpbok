@@ -8,6 +8,12 @@ folder: 4-0-critical-interrogation
 
 ## 4.3 Contradiction, constraint, and failure analysis
 
+[Scholarly context and related literature](scholarly-reading-map.html#lineage-4-3).
+
+![Consider 4.3.1 Diagnose the tension in relation to 4.3.2 Identify a self-undermining tendency; outcome: Contradiction, constraint, and failure analysis — complementary focus areas.](images/v3-dev/method-4-3-contradiction-constraint-and-failure-analysis.png)
+
+*Analytical aid: Consider 4.3.1 Diagnose the tension in relation to 4.3.2 Identify a self-undermining tendency; outcome: Contradiction, constraint, and failure analysis — complementary focus areas.*
+
 **Which requirements undermine one another in practice?**
 
 [**Quick reference   /   Table 10.4.3**](10-4-critical-interrogation.html#table-10-4-3-contradiction-constraint-and-failure-analysis-4-3)     /     [**Contradiction**](c-glossary-index.html#c-glossary-index)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
@@ -29,6 +35,10 @@ Within Domain 4.0, this component supplies the failure analysis neighboring crit
 Earlier domains supply its tools: mechanism tracing in 3.5 and 3.6, and 6.6's discipline on moving from symptom to structural explanation. The component becomes central with overload, recurring breakdown, reform failing at the same junction, or success whose costs appear where accounting does not look. Its restraint matters as much as its reach: a tension is a finding, not a verdict on the whole arrangement, and adaptation must be tested before incompatibility is called structural.
 
 ### 4.3.1 Diagnose the tension
+
+![Consider Requirement A and conditions in relation to Requirement B and conditions; outcome: Specific incompatibility or reconciliation.](images/v3-dev/method-4-3-1.png)
+
+*Analytical aid: Consider Requirement A and conditions in relation to Requirement B and conditions; outcome: Specific incompatibility or reconciliation.*
 
 [**Quick reference  4.3.1**](10-4-critical-interrogation.html#table-10-4-3-contradiction-constraint-and-failure-analysis-4-3)      /      [**Review questions**](4-3-contradiction-constraint-and-failure-analysis.html#4-3-1-diagnose-the-tension)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 
@@ -89,6 +99,10 @@ Treating constraints as natural accepts a contested budget as given; instead, fl
 Which requirements conflict, operationally, and under what conditions? What shared resource do they draw on? Which single relaxation dissolves the collision, and at what cost? Which requirement is subordinated, and who absorbs that? Check the following before closing: the requirements are sourced and operational; peak conditions are specified; joint satisfaction has been attempted; relaxations have been tested singly; the benign account has been steelmanned; and subordination is recorded. Reopen the review if load, staffing, standards, or enforcement change materially, or if collisions appear outside the diagnosed conditions.
 
 ### 4.3.2 Identify a self-undermining tendency
+
+![Mechanism producing a gain; Erosion of its enabling condition; Self-undermining tendency and timescale.](images/v3-dev/method-4-3-2.png)
+
+*Analytical aid: Mechanism producing a gain; Erosion of its enabling condition; Self-undermining tendency and timescale.*
 
 [**Quick reference  4.3.2**](10-4-critical-interrogation.html#table-10-4-3-contradiction-constraint-and-failure-analysis-4-3)      /      [**Review questions**](4-3-contradiction-constraint-and-failure-analysis.html#4-3-2-identify-a-self-undermining-tendency)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 

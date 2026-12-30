@@ -1,0 +1,130 @@
+{
+  "id": "1.7.2",
+  "name": "Expose the interpretation",
+  "domain_id": "1.0",
+  "component_id": "1.7",
+  "source": {
+    "edition": "2.0",
+    "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+    "path": "pages/1-0-foundations/1-7-epistemic-warrant.md",
+    "blob_sha": "29bbda12ad6816f2cccdd476b0002f20bac251a7",
+    "line_start": 99,
+    "line_end": 160,
+    "route": "1-7-epistemic-warrant.html#1-7-2-expose-the-interpretation"
+  },
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "status": "draft normalized natural-language contract; formal semantics and author review pending",
+  "source_fields": {
+    "in_practice": "Say how a trace acquires meaning. A timestamp becomes evidence of arrival only if the person who created it did so at the destination, so identify the convention at work and the circumstances in which it breaks down.",
+    "definition": "Exposing the interpretation identifies the convention by which a trace counts as evidence of a state of affairs, tests that convention against how the record was actually produced and against a rival reading, and states the breakdown conditions under which the mark remains genuine while its assigned meaning fails. Its output is an interpretation handed on with its convention and conditions attached, rather than a bare meaning.",
+    "purpose": "A trace does not announce what it is evidence of. A timestamp, ticked box, code, signature, or green status light becomes evidence only through a convention linking mark to state of affairs, and conventions hold only under conditions insiders rarely state because they seem obvious. This operation makes the convention explicit and names where it breaks down. Stating breakdown conditions converts an assumption into a checkable claim about production.\n\nInterpretation is where convenience smuggles in meaning, as \"declined Tuesday\" becomes \"refused\" or \"message opened\" becomes \"understood.\" Most breakdowns, moreover, are mundane: a convention designed for one workflow is applied to a record produced in another.",
+    "key_distinctions": "•\tA trace is the surviving mark itself, prior to any reading of what it signifies.\n\n•\tA convention is the shared, often tacit rule by which a trace counts as evidence of something, as when this code means the visit occurred or this signature means consent.\n\n•\tAn interpretation is the meaning assigned to a particular trace by applying a convention, and one trace can bear several interpretations.\n\n•\tA breakdown condition is a circumstance in which the convention no longer links the trace to the state of affairs, as when a timestamp is created in advance or a box is ticked by default; the mark may be genuine while its meaning fails.",
+    "applicability_guidance": "Use it whenever a record's meaning does quiet work: status codes, categories, timestamps, attendance marks, consent forms, satisfaction scores, any field chosen from a menu designed by someone other than the person recorded. It is urgent when records travel between settings, since conventions rarely travel intact. Inside a stable practice, stating the convention in a clause suffices. It adds little when meaning is agreed and only consequences are disputed; that is 1.7.3. Nor is the aim to dissolve records into ambiguity, but to test the convention against production.",
+    "input_guidance": "The inputs are the recovered observation from 1.7.1; the convention as its users understand it, usually learned by asking a participant how the record is actually made, since manuals describe the intended convention and practice diverges from it; the alternative values the producer could have chosen, including the default and the blank; and the conditions of production, such as time pressure, software defaults, batch entry, and entry by a third party. Without participant accounts, state your assumed convention explicitly, mark the interpretation provisional, and name what would confirm or refute it.",
+    "procedure_guidance": "Establish how the record was produced before deciding what it means.\n\n**1.**\tIsolate the trace and state, in one sentence, the meaning currently assigned to it in the argument.\n\n**2.**\tName the convention licensing that meaning: who treats this mark as evidence of that state of affairs, and since when.\n\n**3.**\tAsk a participant how the record is actually produced: when, by whom, from what information, and what happens if left blank.\n\n**4.**\tApply a rival interpretation given that production process; if none is plausible, say why.\n\n**5.**\tEnumerate breakdown conditions and check whether any obtained here: advance entry, defaults, proxy entry, category mismatch, incentive to record one value rather than another.\n\n**6.**\tTest the reading against neighboring traces for coherence.\n\n**7.**\tRecord the interpretation with its convention and breakdown conditions attached, so inference inherits the conditions, not a bare meaning.",
+    "tools_and_techniques": "Section 10 recommends coding comparison: applying two plausible meanings to the same trace and asking a participant how the record was produced, then judging which reading production supports. It forces the rival interpretation into existence; its distortion is false symmetry, treating both readings as equally likely when production evidence favors one — comparison is a test, not a vote. A complement is the form walkthrough under realistic time pressure. Substitutes must preserve contact with the production process itself.",
+    "output_and_quality_guidance": "An interpretation stated with its convention and breakdown conditions: \"this code means the visit occurred, provided it was entered by the visitor on the day; not when entered in Friday's batch from memory.\" It passes when a reader can say what the trace would look like if the claimed state of affairs had not obtained. If it would look identical either way, the interpretation carries no evidential weight. A negative result — convention unestablishable, meaning indeterminate, claim suspended — is more useful than a confident reading of an unexamined code.",
+    "worked_example": "An organizing committee reviews sign-in sheets from public meetings and concludes attendance is falling, since later sheets carry fewer names. The assumed convention: attendees sign on arrival, so names count attendance. Asking door volunteers reveals different production: at early meetings two volunteers circulated the sheet and prompted everyone; later it sat on a table, latecomers walked past, and regulars stopped signing because \"you know I'm here.\" A rival reading of a sparse sheet is low capture, not low attendance; breakdown conditions are concrete — no door volunteer, late arrival, familiarity.\n\nNeighboring traces support the capture reading. The evidence handed to inference is \"sign-in capture fell after door staffing changed,\" a finding about the committee's process, not its support. Contrast a delivery app's \"arrived\" timestamp tapped from the previous street: the trace is genuine; the convention breaks under the metric's incentive.",
+    "failure_modes_and_corrections": "One failure is reading a record through the reader's convention rather than the producer's. Another treats menu choices as descriptions, forgetting that producers pick the least wrong category, or the value that lets the form submit. A third exposes interpretation only for inconvenient records. A fourth collapses into relativism even where the production evidence discriminates sharply between readings. And decorative application names a convention while continuing to argue from the unexamined meaning.",
+    "limits_and_handoffs": "Meaning cannot be settled from the trace alone, so without producers or production conditions some readings stay indeterminate, and the output should say so. Hence the need for proportionality: the operation earns its keep at boundaries, under incentives, and where records travel between settings. Settled meaning with contested conclusions hands off to 1.7.3. Where the dispute is over whose convention should govern — what counted as consent or refusal — preserve the accounts separately (see also 2.5, 6.8), and never hand on a bare meaning stripped of its breakdown conditions.",
+    "review_and_closure": "How does this trace acquire its meaning, and who says so? What would the record look like if the claimed state of affairs had not obtained? Where does the convention break, and did any breakdown obtain here? Before closing, check that the convention is named, production has been examined or the assumption stated, a rival reading has been tested, breakdown conditions have been checked, and the interpretation is recorded with its conditions. Reopen the inquiry if the form, software, staffing, or incentives change.",
+    "completion_check": null
+  },
+  "procedure_steps": [
+    {
+      "number": 1,
+      "text": "Isolate the trace and state, in one sentence, the meaning currently assigned to it in the argument."
+    },
+    {
+      "number": 2,
+      "text": "Name the convention licensing that meaning: who treats this mark as evidence of that state of affairs, and since when."
+    },
+    {
+      "number": 3,
+      "text": "Ask a participant how the record is actually produced: when, by whom, from what information, and what happens if left blank."
+    },
+    {
+      "number": 4,
+      "text": "Apply a rival interpretation given that production process; if none is plausible, say why."
+    },
+    {
+      "number": 5,
+      "text": "Enumerate breakdown conditions and check whether any obtained here: advance entry, defaults, proxy entry, category mismatch, incentive to record one value rather than another."
+    },
+    {
+      "number": 6,
+      "text": "Test the reading against neighboring traces for coherence."
+    },
+    {
+      "number": 7,
+      "text": "Record the interpretation with its convention and breakdown conditions attached, so inference inherits the conditions, not a bare meaning."
+    }
+  ],
+  "semantic_metadata": {
+    "question_types": [
+      "epistemic",
+      "constructive or trace inquiry"
+    ],
+    "applicable_objects": [
+      "Recorded trace",
+      "Convention and contextual exceptions"
+    ],
+    "required_inputs": [
+      "recovered trace",
+      "interpretive convention",
+      "context and exceptions"
+    ],
+    "optional_inputs": null,
+    "preconditions": [
+      "Use it whenever a record's meaning does quiet work: status codes, categories, timestamps, attendance marks, consent forms, satisfaction scores, any field chosen from a menu designed by someone other than the person recorded. It is urgent when records travel between settings, since conventions rarely travel intact. Inside a stable practice, stating the convention in a clause suffices. It adds little when meaning is agreed and only consequences are disputed; that is 1.7.3. Nor is the aim to dissolve records into ambiguity, but to test the convention against production."
+    ],
+    "expected_outputs": [
+      "Conditional interpretation"
+    ],
+    "output_quality_criteria": [
+      "An interpretation stated with its convention and breakdown conditions: \"this code means the visit occurred, provided it was entered by the visitor on the day; not when entered in Friday's batch from memory.\" It passes when a reader can say what the trace would look like if the claimed state of affairs had not obtained. If it would look identical either way, the interpretation carries no evidential weight. A negative result — convention unestablishable, meaning indeterminate, claim suspended — is more useful than a confident reading of an unexamined code."
+    ],
+    "applicability_conditions": [
+      "Use it whenever a record's meaning does quiet work: status codes, categories, timestamps, attendance marks, consent forms, satisfaction scores, any field chosen from a menu designed by someone other than the person recorded. It is urgent when records travel between settings, since conventions rarely travel intact. Inside a stable practice, stating the convention in a clause suffices. It adds little when meaning is agreed and only consequences are disputed; that is 1.7.3. Nor is the aim to dissolve records into ambiguity, but to test the convention against production."
+    ],
+    "exclusion_conditions": [
+      "Meaning cannot be settled from the trace alone, so without producers or production conditions some readings stay indeterminate, and the output should say so. Hence the need for proportionality: the operation earns its keep at boundaries, under incentives, and where records travel between settings. Settled meaning with contested conclusions hands off to 1.7.3. Where the dispute is over whose convention should govern — what counted as consent or refusal — preserve the accounts separately (see also 2.5, 6.8), and never hand on a bare meaning stripped of its breakdown conditions."
+    ],
+    "dependencies": null,
+    "complementary_operations": [],
+    "alternative_operations": null,
+    "handoff_conditions": [
+      "Meaning cannot be settled from the trace alone, so without producers or production conditions some readings stay indeterminate, and the output should say so. Hence the need for proportionality: the operation earns its keep at boundaries, under incentives, and where records travel between settings. Settled meaning with contested conclusions hands off to 1.7.3. Where the dispute is over whose convention should govern — what counted as consent or refusal — preserve the accounts separately (see also 2.5, 6.8), and never hand on a bare meaning stripped of its breakdown conditions.",
+      "1.7.3: If an interpreted trace is used to support a claim, pass convention and counterinterpretations for warrant assessment."
+    ],
+    "epistemic_limitations": [
+      "Meaning cannot be settled from the trace alone, so without producers or production conditions some readings stay indeterminate, and the output should say so. Hence the need for proportionality: the operation earns its keep at boundaries, under incentives, and where records travel between settings. Settled meaning with contested conclusions hands off to 1.7.3. Where the dispute is over whose convention should govern — what counted as consent or refusal — preserve the accounts separately (see also 2.5, 6.8), and never hand on a bare meaning stripped of its breakdown conditions."
+    ],
+    "completion_criteria": [
+      "How does this trace acquire its meaning, and who says so? What would the record look like if the claimed state of affairs had not obtained? Where does the convention break, and did any breakdown obtain here? Before closing, check that the convention is named, production has been examined or the assumption stated, a rival reading has been tested, breakdown conditions have been checked, and the interpretation is recorded with its conditions. Reopen the inquiry if the form, software, staffing, or incentives change."
+    ],
+    "reopening_conditions": [
+      "Reopen the inquiry if the form, software, staffing, or incentives change."
+    ]
+  },
+  "scholarly_provenance": [
+    {
+      "source_id": "w3c-prov-dm-2013",
+      "relation_type": "comparative_contrast",
+      "verification_status": "verified",
+      "rationale": "Derivation can document how a trace was generated, but provenance alone does not decide which interpretation its code convention licenses. CTP separates these questions."
+    },
+    {
+      "source_id": "hermeneutics",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Expose the interpretation: Recorded trace; Convention and contextual exceptions; Conditional interpretation. Component-level rationale: Differentiates provenance, interpretation and inferential warrant in the same chain; neither provenance nor argument layout guarantees truth. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    }
+  ],
+  "contract_review": {
+    "input_classification": "provisional information slots; missing evidence must remain explicit",
+    "criteria_form": "natural-language guidance; not machine predicates",
+    "execution_status": "not an executable operation"
+  }
+}

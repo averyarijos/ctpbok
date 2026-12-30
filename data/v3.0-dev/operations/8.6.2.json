@@ -1,0 +1,133 @@
+{
+  "id": "8.6.2",
+  "name": "Protect independent observation",
+  "domain_id": "8.0",
+  "component_id": "8.6",
+  "source": {
+    "edition": "2.0",
+    "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+    "path": "pages/8-0-meta-methodological-integration/8-6-intersubjective-and-collective-inquiry.md",
+    "blob_sha": "d280c4b22624c515e09beb7b524859c3ef7d1404",
+    "line_start": 101,
+    "line_end": 170,
+    "route": "8-6-intersubjective-and-collective-inquiry.html#8-6-2-protect-independent-observation"
+  },
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "status": "draft normalized natural-language contract; formal semantics and author review pending",
+  "source_fields": {
+    "in_practice": "Collect initial accounts before circulating a preferred explanation. Invite people with less authority to contribute privately. During deliberation, ask each party to restate a rival account and let its proponent correct the restatement.",
+    "definition": "Protecting independent observation is the elicitation operation that captures participants' first accounts before a preferred explanation circulates, through private routes where authority differences would otherwise shape what is said, and then disciplines deliberation by proponent-corrected restatement. Its characteristic output is a set of attributable first accounts with a circulation history, so that later agreement can be weighed as convergence rather than assumed to be corroboration.",
+    "purpose": "Agreement is evidence only when disagreement was possible. Once a preferred explanation circulates — the manager's theory, the facilitator's “what we're hearing,” the first confident framing — later accounts mix observation with alignment, inseparably. Memories drift toward the shared story, misfitting details are suppressed, candor is calibrated to hierarchy. The consensus then feels like corroboration while functioning as an echo. This operation protects the window in which observations remain independent, so convergence means something and divergence survives as information.\n\nIt follows distribution (8.6.1), which decides whose observation matters, and precedes validation (8.6.3), which can only trace claims captured before they merged. Deliberation follows, disciplined by restatement.",
+    "key_distinctions": "**•**\tIndependent convergence (accounts agree before contact) differs from manufactured consensus (agreement produced by a leading account, deference, or fatigue). Only the first corroborates.\n\n**•**\tPrivacy of contribution differs from anonymity of record; speaking privately yet identifiably in the report needs separate design.\n\n**•**\tRestatement renders a rival account to its proponent's satisfaction; it is neither rebuttal nor a chair's summary, and the proponent judges accuracy.\n\n**•**\tSilence in a hierarchical room is ambiguous, not assent.\n\n**•**\tAnchoring by an early number, category, or narrative is the mechanism interrupted; naming it helps participants notice drift.",
+    "applicability_guidance": "Use it whenever accounts will be cited as agreeing, authority differences are material, or first impressions carry weight — incident review, needs assessment, contested evaluation. Proportionality: two minutes' silent writing before a team retrospective captures most benefit; safety or misconduct inquiry needs separate private elicitation.\n\nSkip it where immediate coordination outweighs independent judgment, as in an unfolding emergency, and never collect private accounts you cannot protect. If a preferred explanation already circulated, say so and discount subsequent agreement rather than staging false independence.",
+    "input_guidance": "Take the roster and reach from 8.6.1, including who has less authority and what dependence constrains them. Prepare prompts inviting observation before interpretation: what was seen, heard, or received, and when, before causal opinion. Provide a capture method each participant can use — writing, voice note, private interview, translated form — with confidentiality stated honestly. Record what already circulated: prior reports, rumors, the sponsor's theory. If private channels are impossible, record that fact and downgrade the evidential value of agreement in advance.",
+    "procedure_guidance": "**1.**\t**Capture before circulation.** Elicit independently before group sessions, draft findings, or sponsor briefings reach participants. Sequence is the operation.\n\n**2.**\t**Observation before interpretation.** Sequence, wording, perception first; explanation second, labelled as such.\n\n**3.**\tPrivate routes for lower-authority participants — not performed before supervisors or peers whose reaction has consequences.\n\n**4.**\tIdentical core prompts for comparability, then position-specific follow-ups that do not teach the expected answer.\n\n**5.**\t**Preserve first accounts unchanged.** Later revisions are appended with reasons, so movement toward consensus stays visible.\n\n**6.**\tPresent divergence before convergence when deliberation opens; opening with agreement anchors the rest.\n\n**7.**\t**Restate before rebutting.** Each party renders a rival account; its proponent corrects it, or disagreement about the account itself is recorded.\n\n**8.**\t**Compare initial and joint accounts.** Note what deliberation added, dropped, or softened, and whether change tracks evidence or pressure.",
+    "tools_and_techniques": "Independent elicitation (§10) — structured first accounts, separately collected, comparable, protected — is core; its distortion is artificiality, candor performed for the private channel. Silent writing before discussion is the cheap meeting variant, favoring the literate and quick. Anonymous pre-submission protects speakers but blocks follow-up and can license uncheckable claims.\n\nThe restatement protocol disciplines deliberation; its distortion is politeness substituting for engagement with evidence. Substitution rule: another tool is acceptable when it preserves the inference — agreement reachable only through independent observation — and fits better; a show of hands after a leader speaks preserves nothing.",
+    "output_and_quality_guidance": "Initial accounts attributable by position, with provenance and timing; a circulation history; and a comparison of joint against independent accounts. Tests: can a reader tell whether agreement preceded contact? Do lower-authority accounts appear in their own terms? Were restatements corrected by proponents? A complete negative result — independence already compromised, consensus claims weakened accordingly — is a valid, valuable output.",
+    "worked_example": "Tenants and a landlord dispute whether a new entry system locks residents out. Before any joint meeting, residents, the caretaker, the installer's engineer, and the housing officer answer identical prompts about specific evenings. Residents independently describe failures clustered after a certain hour; the engineer reports the system tested and compliant; the caretaker, privately, mentions resetting the controller most mornings — absent from the maintenance log, and unlikely said before the officer who contracts his firm. Captured first, his detail corroborates residents' timing instead of appearing as a concession extracted in argument. In deliberation the officer must restate the residents' account to their satisfaction, surfacing that “lockout” includes waiting for a neighbor, not only total exclusion. Contrast circulation first of the landlord's note calling reports “user error”: accounts soften, the caretaker stays silent, and agreement on training is worthless as evidence.",
+    "failure_modes_and_corrections": "Briefing before elicitation sends the sponsor's theory as 'background'; circulate questions, not conclusions. When seniority opens, the highest authority 'sets context' first; capture first and let hierarchy speak last. Privacy in name only means interviews conducted by the participant's own manager; use a channel outside the line of consequence instead.\n\nIn caricature restatement, a weakened rival is rendered and then rebutted; the proponent's approval is the standard. Silence must not be coded as assent, so provide low-cost routes for dissent after the meeting. And CTP misuse elaborates elicitation where positions do not differ, displaying pluralism while the decisive record goes unexamined.",
+    "limits_and_handoffs": "Independent accounts can be independently wrong — shared misconception, prior rumor, common blind spots; triangulation (8.7.1) and adjudication (6.8) exist because independence is necessary, not sufficient. Where shared commitment matters more than establishing facts, shrink the operation to brief silent capture. Protection is limited in small groups; promising more breaches trust, a duty 8.6.3 continues. Handoff rule: protected accounts establish what each position reported before influence, not that the majority is right.",
+    "review_and_closure": "Did agreement arise through convergence, persuasion, or dependence? Who could contradict the sponsor safely, through what channel?\n\nWhat had participants heard before capture? The review is complete when first accounts are preserved, circulation recorded, divergence presented first, restatements corrected by proponents. Reopen the review if accounts were coordinated or exposed beforehand, or a private channel proves not private.",
+    "completion_check": null
+  },
+  "procedure_steps": [
+    {
+      "number": 1,
+      "text": "**Capture before circulation.** Elicit independently before group sessions, draft findings, or sponsor briefings reach participants. Sequence is the operation."
+    },
+    {
+      "number": 2,
+      "text": "**Observation before interpretation.** Sequence, wording, perception first; explanation second, labelled as such."
+    },
+    {
+      "number": 3,
+      "text": "Private routes for lower-authority participants — not performed before supervisors or peers whose reaction has consequences."
+    },
+    {
+      "number": 4,
+      "text": "Identical core prompts for comparability, then position-specific follow-ups that do not teach the expected answer."
+    },
+    {
+      "number": 5,
+      "text": "**Preserve first accounts unchanged.** Later revisions are appended with reasons, so movement toward consensus stays visible."
+    },
+    {
+      "number": 6,
+      "text": "Present divergence before convergence when deliberation opens; opening with agreement anchors the rest."
+    },
+    {
+      "number": 7,
+      "text": "**Restate before rebutting.** Each party renders a rival account; its proponent corrects it, or disagreement about the account itself is recorded."
+    },
+    {
+      "number": 8,
+      "text": "**Compare initial and joint accounts.** Note what deliberation added, dropped, or softened, and whether change tracks evidence or pressure."
+    }
+  ],
+  "semantic_metadata": {
+    "question_types": [
+      "collective-inquiry",
+      "comparative or discriminating inquiry"
+    ],
+    "applicable_objects": [
+      "Independently collected accounts",
+      "Shared deliberation and preferred hypothesis"
+    ],
+    "required_inputs": [
+      "observers or participants",
+      "initial accounts",
+      "conditions for independent reporting"
+    ],
+    "optional_inputs": null,
+    "preconditions": [
+      "Use it whenever accounts will be cited as agreeing, authority differences are material, or first impressions carry weight — incident review, needs assessment, contested evaluation. Proportionality: two minutes' silent writing before a team retrospective captures most benefit; safety or misconduct inquiry needs separate private elicitation.\n\nSkip it where immediate coordination outweighs independent judgment, as in an unfolding emergency, and never collect private accounts you cannot protect. If a preferred explanation already circulated, say so and discount subsequent agreement rather than staging false independence."
+    ],
+    "expected_outputs": [
+      "Protected evidence and dissent"
+    ],
+    "output_quality_criteria": [
+      "Initial accounts attributable by position, with provenance and timing; a circulation history; and a comparison of joint against independent accounts. Tests: can a reader tell whether agreement preceded contact? Do lower-authority accounts appear in their own terms? Were restatements corrected by proponents? A complete negative result — independence already compromised, consensus claims weakened accordingly — is a valid, valuable output."
+    ],
+    "applicability_conditions": [
+      "Use it whenever accounts will be cited as agreeing, authority differences are material, or first impressions carry weight — incident review, needs assessment, contested evaluation. Proportionality: two minutes' silent writing before a team retrospective captures most benefit; safety or misconduct inquiry needs separate private elicitation.\n\nSkip it where immediate coordination outweighs independent judgment, as in an unfolding emergency, and never collect private accounts you cannot protect. If a preferred explanation already circulated, say so and discount subsequent agreement rather than staging false independence."
+    ],
+    "exclusion_conditions": [
+      "Independent accounts can be independently wrong — shared misconception, prior rumor, common blind spots; triangulation (8.7.1) and adjudication (6.8) exist because independence is necessary, not sufficient. Where shared commitment matters more than establishing facts, shrink the operation to brief silent capture. Protection is limited in small groups; promising more breaches trust, a duty 8.6.3 continues. Handoff rule: protected accounts establish what each position reported before influence, not that the majority is right."
+    ],
+    "dependencies": null,
+    "complementary_operations": [],
+    "alternative_operations": null,
+    "handoff_conditions": [
+      "Independent accounts can be independently wrong — shared misconception, prior rumor, common blind spots; triangulation (8.7.1) and adjudication (6.8) exist because independence is necessary, not sufficient. Where shared commitment matters more than establishing facts, shrink the operation to brief silent capture. Protection is limited in small groups; promising more breaches trust, a duty 8.6.3 continues. Handoff rule: protected accounts establish what each position reported before influence, not that the majority is right."
+    ],
+    "epistemic_limitations": [
+      "Independent accounts can be independently wrong — shared misconception, prior rumor, common blind spots; triangulation (8.7.1) and adjudication (6.8) exist because independence is necessary, not sufficient. Where shared commitment matters more than establishing facts, shrink the operation to brief silent capture. Protection is limited in small groups; promising more breaches trust, a duty 8.6.3 continues. Handoff rule: protected accounts establish what each position reported before influence, not that the majority is right."
+    ],
+    "completion_criteria": [
+      "Did agreement arise through convergence, persuasion, or dependence? Who could contradict the sponsor safely, through what channel?\n\nWhat had participants heard before capture? The review is complete when first accounts are preserved, circulation recorded, divergence presented first, restatements corrected by proponents. Reopen the review if accounts were coordinated or exposed beforehand, or a private channel proves not private."
+    ],
+    "reopening_conditions": [
+      "Reopen the review if accounts were coordinated or exposed beforehand, or a private channel proves not private."
+    ]
+  },
+  "scholarly_provenance": [
+    {
+      "source_id": "collective",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Protect independent observation: Independently collected accounts; Shared deliberation and preferred hypothesis; Protected evidence and dissent. Component-level rationale: Distributes intellectual labor, protects independent observations and validates handoffs; shared agreement may share failure modes. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    },
+    {
+      "source_id": "feminist",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Protect independent observation: Independently collected accounts; Shared deliberation and preferred hypothesis; Protected evidence and dissent. Component-level rationale: Distributes intellectual labor, protects independent observations and validates handoffs; shared agreement may share failure modes. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    }
+  ],
+  "contract_review": {
+    "input_classification": "provisional information slots; missing evidence must remain explicit",
+    "criteria_form": "natural-language guidance; not machine predicates",
+    "execution_status": "not an executable operation"
+  }
+}

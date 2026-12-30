@@ -1,0 +1,129 @@
+{
+  "id": "8.4.1",
+  "name": "State the narrowest warranted conclusion",
+  "domain_id": "8.0",
+  "component_id": "8.4",
+  "source": {
+    "edition": "2.0",
+    "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+    "path": "pages/8-0-meta-methodological-integration/8-4-synthesis-and-provisional-closure.md",
+    "blob_sha": "72c6e94eea8fcd85f0db8a3b0769747666783742",
+    "line_start": 37,
+    "line_end": 92,
+    "route": "8-4-synthesis-and-provisional-closure.html#8-4-1-state-the-narrowest-warranted-conclusion"
+  },
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "status": "draft normalized natural-language contract; formal semantics and author review pending",
+  "source_fields": {
+    "in_practice": "Separate what the inquiry establishes from what it merely permits. Evidence that a proposal works at one site supports a claim about that site; extending the claim elsewhere requires reasons to expect the enabling conditions to be present there as well.",
+    "definition": "Stating the narrowest warranted conclusion is the compression operation that tests each element of a draft conclusion — its population, certainty, and causal force — against the evidence and enabling conditions that support it, retaining extensions only where reasons are stated and separating what the inquiry establishes from what it merely permits. The result is not the weakest possible statement but the strongest the evidence will carry; it creates no warrant the inquiry did not earn.",
+    "purpose": "Conclusions inflate in transit. A finding about one site becomes a claim about the program; an association becomes a cause; a result under favorable conditions becomes a promise under ordinary ones. This operation reverses the inflation, stripping each unsupported extension of population, certainty, or causal force until what remains is exactly what the inquiry established. That is not timidity: a narrow claim that survives scrutiny is worth more than a broad one that collapses on contact with a skeptic, and it shows what further work would widen it.\n\nCompression comes first in the component because the reopening condition (8.4.2) must attach to the claim actually made, not its inflated version. The operation draws on warrant discipline (1.7) and claim discrimination (6.1), and feeds practice (7.1), where commitments are matched to evidence.",
+    "key_distinctions": "What an inquiry establishes is supported by its evidence under stated conditions; what it permits is merely consistent with that evidence. Scope is the population, place, and period covered; certainty is how firmly the claim is held; and causal force is whether the claim asserts production, contribution, or only association.\n\nEnabling conditions are the circumstances the result depended on — staffing, funding, leadership, demand — whose presence elsewhere must be argued, not assumed. The narrowest warranted conclusion, accordingly, is not the weakest possible statement but the strongest the evidence will carry.",
+    "applicability_guidance": "Use it wherever findings become a claim others will rely on: summaries, recommendations, public statements, handoffs. Do not use it to withhold judgment: stating an established, decision-relevant finding narrowly is the purpose, not an excuse for silence. Nor compress asymmetrically, narrowing unwelcome findings while welcome ones keep their inflation; symmetric scrutiny (4.6) applies to one's own conclusions first.",
+    "input_guidance": "Three inputs are needed: (1) the evidence gathered, with its scope and limitations attached; (2) rival explanations and their standing, including survivors from 8.3; and (3) the draft conclusion as naturally stated, since compression works on a real text. Where evidence about enabling conditions is missing, extension beyond the studied setting is precisely what cannot be claimed, so state the gap and what observation would fill it.",
+    "procedure_guidance": "**1.**\tWrite the conclusion as you would naturally state it.\n\n**2.**\tMark each extension: populations wider than studied, certainty stronger than the design supports, causal verbs where evidence shows association.\n\n**3.**\t**For each extension, ask what evidence or argument carries it.** Retain those with stated reasons — enabling conditions demonstrably present elsewhere, for example — and record the reasons with the claim.\n\n**4.**\tRemove or qualify the rest: accurate verbs, bounded population and period, calibrated confidence.\n\n**5.**\tSeparate the residue into what the inquiry establishes and what it permits but does not establish.\n\n**6.**\tCheck the compressed conclusion still answers the question the inquiry was for. If not, the honest output is that the question remains open in specified respects.\n\n**7.**\tRead as a hostile but fair reader, find the sentence likeliest to be quoted without qualifications, and bind the qualification into that sentence.",
+    "tools_and_techniques": "Section 10 recommends claim compression: removing each unsupported extension of population, certainty, or causal force and checking the remainder still answers the question. Its characteristic distortion is over-compression — narrowing until the claim is true but useless, serving institutional caution while abandoning the decision; step 6 guards against it. Substitution rule: another tool is acceptable when it preserves the inference — testing each element against its warrant — and fits the setting better; a colleague's structured challenge to each extension can substitute for a written audit.",
+    "output_and_quality_guidance": "The output is a defensible conclusion with its scope and confidence stated, plus the list of claims that are permitted but not established. Three tests apply: every element points to its evidence; a reader can tell what would widen the claim; and the statement, quoted alone, does not mislead.",
+    "worked_example": "A clinic pilots evening hours at one site; attendance rises among patients who previously missed daytime slots, during a period when an outreach worker also phoned reminders. The natural draft: \"Evening hours improve attendance and should be adopted across the network.\" Compression marks three extensions: one site to network, prior non-attenders to patients generally, and the combined package to hours alone.\n\nThe warranted conclusion: \"At this site, over one quarter, evening hours combined with phone outreach raised attendance among patients with prior missed appointments; whether hours alone, or the package at sites without outreach staffing, would do so is not established.\" This still answers the practical question — it identifies a package worth replicating and the condition replication requires — while the permitted list defines what a second pilot should test.",
+    "failure_modes_and_corrections": "In inflation by headline, a careful body sits under a summary claiming more than it shows. In hedge stacking, the claim is qualified until no claim survives. In asymmetric compression, opponents' conclusions are narrowed while one's own keep their inflation. In scope drift in retelling, qualifications present in the report are absent in every citation of it. In checklist ritual, the steps are run formally while the real extension hides in an undefined term. And decorative numbering cites 8.4.1 as a badge of rigor on a claim that was never audited.",
+    "limits_and_handoffs": "Compression cannot create warrant the inquiry did not earn, nor decide how much certainty a decision requires; that judgment belongs to 7.1 and 8.8, informed by stakes and reversibility. The standing objection is that narrow claims lose organizational force. The reply is partial: boldness belongs in commitments and aims, owned as such, not smuggled into empirical claims. Anyone widening the output downstream owes the extension argument this operation required.",
+    "review_and_closure": "What can reasonably be concluded? What does the inquiry merely permit? Which enabling conditions does the claim assume?",
+    "completion_check": "The review is complete when each extension is retained with reasons or removed, established and permitted claims are listed separately, and the quotable sentence carries its qualifications. Reopening condition: evidence from a new site or period, or proof an enabling condition was absent where the claim was applied."
+  },
+  "procedure_steps": [
+    {
+      "number": 1,
+      "text": "Write the conclusion as you would naturally state it."
+    },
+    {
+      "number": 2,
+      "text": "Mark each extension: populations wider than studied, certainty stronger than the design supports, causal verbs where evidence shows association."
+    },
+    {
+      "number": 3,
+      "text": "**For each extension, ask what evidence or argument carries it.** Retain those with stated reasons — enabling conditions demonstrably present elsewhere, for example — and record the reasons with the claim."
+    },
+    {
+      "number": 4,
+      "text": "Remove or qualify the rest: accurate verbs, bounded population and period, calibrated confidence."
+    },
+    {
+      "number": 5,
+      "text": "Separate the residue into what the inquiry establishes and what it permits but does not establish."
+    },
+    {
+      "number": 6,
+      "text": "Check the compressed conclusion still answers the question the inquiry was for. If not, the honest output is that the question remains open in specified respects."
+    },
+    {
+      "number": 7,
+      "text": "Read as a hostile but fair reader, find the sentence likeliest to be quoted without qualifications, and bind the qualification into that sentence."
+    }
+  ],
+  "semantic_metadata": {
+    "question_types": [
+      "synthesis-closure",
+      "comparative or discriminating inquiry"
+    ],
+    "applicable_objects": [
+      "Established findings",
+      "Permissible extensions and unknowns"
+    ],
+    "required_inputs": [
+      "integrated findings",
+      "scope, warrant and assumptions",
+      "unresolved objections"
+    ],
+    "optional_inputs": null,
+    "preconditions": [
+      "Use it wherever findings become a claim others will rely on: summaries, recommendations, public statements, handoffs. Do not use it to withhold judgment: stating an established, decision-relevant finding narrowly is the purpose, not an excuse for silence. Nor compress asymmetrically, narrowing unwelcome findings while welcome ones keep their inflation; symmetric scrutiny (4.6) applies to one's own conclusions first."
+    ],
+    "expected_outputs": [
+      "Narrow warranted synthesis"
+    ],
+    "output_quality_criteria": [
+      "The output is a defensible conclusion with its scope and confidence stated, plus the list of claims that are permitted but not established. Three tests apply: every element points to its evidence; a reader can tell what would widen the claim; and the statement, quoted alone, does not mislead."
+    ],
+    "applicability_conditions": [
+      "Use it wherever findings become a claim others will rely on: summaries, recommendations, public statements, handoffs. Do not use it to withhold judgment: stating an established, decision-relevant finding narrowly is the purpose, not an excuse for silence. Nor compress asymmetrically, narrowing unwelcome findings while welcome ones keep their inflation; symmetric scrutiny (4.6) applies to one's own conclusions first."
+    ],
+    "exclusion_conditions": [
+      "Compression cannot create warrant the inquiry did not earn, nor decide how much certainty a decision requires; that judgment belongs to 7.1 and 8.8, informed by stakes and reversibility. The standing objection is that narrow claims lose organizational force. The reply is partial: boldness belongs in commitments and aims, owned as such, not smuggled into empirical claims. Anyone widening the output downstream owes the extension argument this operation required."
+    ],
+    "dependencies": null,
+    "complementary_operations": [
+      "8.8.3"
+    ],
+    "alternative_operations": null,
+    "handoff_conditions": [
+      "Compression cannot create warrant the inquiry did not earn, nor decide how much certainty a decision requires; that judgment belongs to 7.1 and 8.8, informed by stakes and reversibility. The standing objection is that narrow claims lose organizational force. The reply is partial: boldness belongs in commitments and aims, owned as such, not smuggled into empirical claims. Anyone widening the output downstream owes the extension argument this operation required."
+    ],
+    "epistemic_limitations": [
+      "Compression cannot create warrant the inquiry did not earn, nor decide how much certainty a decision requires; that judgment belongs to 7.1 and 8.8, informed by stakes and reversibility. The standing objection is that narrow claims lose organizational force. The reply is partial: boldness belongs in commitments and aims, owned as such, not smuggled into empirical claims. Anyone widening the output downstream owes the extension argument this operation required."
+    ],
+    "completion_criteria": [
+      "The review is complete when each extension is retained with reasons or removed, established and permitted claims are listed separately, and the quotable sentence carries its qualifications. Reopening condition: evidence from a new site or period, or proof an enabling condition was absent where the claim was applied."
+    ],
+    "reopening_conditions": null
+  },
+  "scholarly_provenance": [
+    {
+      "source_id": "fallibilism",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for State the narrowest warranted conclusion: Established findings; Permissible extensions and unknowns; Narrow warranted synthesis. Component-level rationale: Provisional closure and explicit revision conditions discipline synthesis without claiming certainty. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    },
+    {
+      "source_id": "argument",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for State the narrowest warranted conclusion: Established findings; Permissible extensions and unknowns; Narrow warranted synthesis. Component-level rationale: Provisional closure and explicit revision conditions discipline synthesis without claiming certainty. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    }
+  ],
+  "contract_review": {
+    "input_classification": "provisional information slots; missing evidence must remain explicit",
+    "criteria_form": "natural-language guidance; not machine predicates",
+    "execution_status": "not an executable operation"
+  }
+}

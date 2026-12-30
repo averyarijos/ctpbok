@@ -8,6 +8,10 @@ folder: 9-0-applied-synthesis-and-use-of-the-reference-architecture
 
 # 9.0 Applied synthesis and use of the reference architecture
 
+![Real inquiry with heterogeneous demands; Select relevant domains and operations; Integrated outputs suited to purpose.](images/v3-dev/method-9-0-applied-synthesis-and-use-of-the-reference-architecture.png)
+
+*Analytical aid: Real inquiry with heterogeneous demands; Select relevant domains and operations; Integrated outputs suited to purpose.*
+
 [**9.1 Worked inquiry — housing provision**](9-1-worked-inquiry-housing-provision.html#9-1-worked-inquiry-housing-provision)	560
 
 [**9.2 Navigating the domains during inquiry**](9-2-navigating-the-domains-during-inquiry.html#9-2-navigating-the-domains-during-inquiry)	563

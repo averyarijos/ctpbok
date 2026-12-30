@@ -1,0 +1,127 @@
+{
+  "id": "5.3.2",
+  "name": "Test combinations",
+  "domain_id": "5.0",
+  "component_id": "5.3",
+  "source": {
+    "edition": "2.0",
+    "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+    "path": "pages/5-0-analysis-of-possibility/5-3-parametric-and-configurational-thinking.md",
+    "blob_sha": "3fe084027ef01cf20a8174d7bccd3975f7e92c4f",
+    "line_start": 101,
+    "line_end": 168,
+    "route": "5-3-parametric-and-configurational-thinking.html#5-3-2-test-combinations"
+  },
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "status": "draft normalized natural-language contract; formal semantics and author review pending",
+  "source_fields": {
+    "in_practice": "Compare the effect of one change under two settings of another. A longer lease may protect occupancy while leaving costs exposed if rent can reset freely, because the value of duration depends partly on the price rule.",
+    "definition": "Testing combinations compares the effect of one change under two settings of another dimension and extends that comparison across candidate configurations, eliminating incompatible pairings for stated reasons. Its discriminating object is the interaction effect, so its output — surviving configurations with interaction notes and incompatibility rules — cannot be obtained by summing the single-dimension results of 5.3.1. Vary links, composition, boundaries or allocation of functions and authority; assess compatibility and collective effects in addition to individual options.",
+    "purpose": "Single-dimension findings mislead when dimensions interact: a longer lease protects occupants under one rent rule and barely matters under another. Reforms are adopted as combinations, and their effects are properties of the combination. This operation tests that directly—one change under two settings of another dimension, then candidate configurations across several, with incompatible pairings eliminated for stated reasons.\n\nDone well, it shows which features need each other, which undermine each other, and which combinations are unavailable. That bridges analysis and design: 5.3.1 supplies response patterns, 5.3.2 candidate configurations and incompatibility rules, 5.5 the question whether a survivor coheres as a whole. It also disciplines 5.1's hybrids, whose interactions usually go unexamined.",
+    "key_distinctions": "**•**\tAn interaction effect exists when one dimension's effect depends on another's setting; it is this operation's central object.\n\n**•**\tA configuration is a complete selection of settings across the dimensions examined, described fully enough to evaluate.\n\n**•**\tAn incompatibility is a pairing that cannot coexist—materially, institutionally, or logically. Each needs its reason; “incompatible” is often asserted where merely unfamiliar.\n\n**•**\tComplementarity is the positive case: settings making each other more effective, so adopting one without the other wastes or endangers it.\n\n**•**\tThe combination space grows multiplicatively; pruning it with reasons is part of the operation, not a preliminary chore.",
+    "applicability_guidance": "Use it when a reform bundles several changes, a single-dimension finding is about to be generalized, or disputants may assume different settings of a second dimension. A quick use is the two-by-two comparison; a fuller use matrices three or four dimensions. Do not begin before 5.3.1, or assume independence without showing it. Exhaustive combination is a failure mode, not thoroughness.",
+    "input_guidance": "You need (1) dimensions and candidate settings, ideally from 5.3.1 sweeps with promising ranges; (2) outcome measures including who gains and who bears cost under each configuration; (3) known pairing constraints—material, legal, institutional—with sources; and (4) background conditions fixed across configurations. Conjectural settings make doubly conjectural combinations; label their standing. If incompatibility is asserted by interested parties, record who asserts it and what evidence would settle it, since declaring a pairing impossible commonly protects a status quo.",
+    "procedure_guidance": "**1.**\tSelect dimensions that could interact—the few whose settings plausibly modify each other's effects. Justify exclusions briefly.\n\n**2.**\t**Run the two-setting comparison.** The focal change under two settings of a second dimension, as duration under different price rules, with the mechanism of any difference.\n\n**3.**\tBuild the combination matrix (§10's morphological matrix) so configurations can be enumerated and inspected.\n\n**4.**\tEliminate incompatible pairings with reasons, recording whether each bar is logical, material, institutional, or merely asserted—and by whom.\n\n**5.**\tInspect interactions among survivors: complement, duplicate, or undermine; check whether combinations cross 5.3.1 thresholds.\n\n**6.**\tCompare configurations whole against outcome measures, including distribution. Do not sum single-dimension scores; that assumes the independence under test.\n\n**7.**\tState candidate configurations and incompatibility rules, carrying survivors forward with interaction notes and pruning rules open to challenge.",
+    "tools_and_techniques": "Section 10 recommends the morphological matrix: combine settings across dimensions, eliminate incompatible pairs with reasons, inspect interactions among survivors. A two-by-two table is its minimal and often sufficient form. Its distortion is combinatorial completeness: the matrix looks exhaustive while its dimensions and settings were analyst-chosen, so excluded dimensions vanish. List exclusions and their reasons. A structured scenario comparison may substitute for qualitative settings if interactions and incompatibilities stay explicit.",
+    "output_and_quality_guidance": "Output: candidate configurations with interaction notes, plus the incompatibility rules used to prune. It passes when the focal interaction is tested by direct comparison, every elimination carries a challengeable reason, and survivors are complete configurations rather than feature lists. A complete negative result shows no surviving combination meets the requirements, or a prized feature works only with an unacceptable setting—forcing revision of requirements, settings, or proposal instead of letting an untested bundle proceed on its parts' strength.",
+    "worked_example": "A city debates bus changes separately: higher frequency, lower fares, wider coverage—each beneficial alone. Combination testing compares frequency under two fare settings. With fares unchanged, higher frequency on existing routes draws riders valuing reliability. With fares sharply lowered on a fixed operating budget, the same frequency must be funded by cutting coverage, so riders on dropped routes lose service entirely; the average effect conceals distributional harm.\n\nModerate frequency plus fare capping complement each other: reliability makes the cap reachable, the cap makes reliability worth paying for. Maximum frequency, minimum fares, and maximum coverage together exceed the budget—a material incompatibility, eliminated with that reason stated. Survivors are complete configurations ready for 5.6 and public judgment, which the matrix does not settle.",
+    "failure_modes_and_corrections": "In additive scoring, single-dimension benefits are summed as the configuration's value; compare wholes instead. Asserted incompatibility eliminates the unfamiliar or opposed, so require each bar's type and source.\n\nCombinatorial explosion matrices everything and drowns the inquiry, so prune by interaction plausibility, and excluded-dimension blindness forgets the matrix contains only chosen dimensions. Threshold neglect combines settings safe alone that jointly cross budget, capacity, or legitimacy thresholds. Finally, matrix as verdict treats survival as desirability; survivors still face 5.6 and Domain 6.",
+    "limits_and_handoffs": "Combination testing shows how settings interact within the examined space; it cannot show the space holds the right dimensions, a survivor can be built and sustained, or its trade-offs should be accepted. The strongest objection: real interactions exceed any matrix, since actors adapt and configurations behave differently once inhabited.\n\nThe reply is scope discipline—the matrix tests suspected interactions, while 5.5's exception-walking and Domain 7's trials test the rest. Hand survivors to 5.5 for interfaces, 5.6 for obstacle classification, and 6.5 for comparison. Never present a configuration as validated because its components were validated separately; blocking that inference is this operation's purpose.",
+    "review_and_closure": "Under what second setting does this change strengthen, weaken, or reverse? Which pairings are incompatible, for what reason, asserted by whom? Which settings complement each other, and what is lost adopting only one? Which dimensions were excluded?",
+    "completion_check": "The review is complete when the focal interaction is directly compared, eliminations carry reasons, survivors are whole configurations with distributional effects, and exclusions are listed. Reopen the inquiry when a new dimension, setting, or incompatibility claim emerges, or a survivor meets reality in a trial. Where constitutive scope changes, record the boundary, mediation and warrant before extending the result."
+  },
+  "procedure_steps": [
+    {
+      "number": 1,
+      "text": "Select dimensions that could interact—the few whose settings plausibly modify each other's effects. Justify exclusions briefly."
+    },
+    {
+      "number": 2,
+      "text": "**Run the two-setting comparison.** The focal change under two settings of a second dimension, as duration under different price rules, with the mechanism of any difference."
+    },
+    {
+      "number": 3,
+      "text": "Build the combination matrix (§10's morphological matrix) so configurations can be enumerated and inspected."
+    },
+    {
+      "number": 4,
+      "text": "Eliminate incompatible pairings with reasons, recording whether each bar is logical, material, institutional, or merely asserted—and by whom."
+    },
+    {
+      "number": 5,
+      "text": "Inspect interactions among survivors: complement, duplicate, or undermine; check whether combinations cross 5.3.1 thresholds."
+    },
+    {
+      "number": 6,
+      "text": "Compare configurations whole against outcome measures, including distribution. Do not sum single-dimension scores; that assumes the independence under test."
+    },
+    {
+      "number": 7,
+      "text": "State candidate configurations and incompatibility rules, carrying survivors forward with interaction notes and pruning rules open to challenge."
+    }
+  ],
+  "semantic_metadata": {
+    "question_types": [
+      "parameter-variation",
+      "comparative or discriminating inquiry"
+    ],
+    "applicable_objects": [
+      "Parameter change with setting A",
+      "Same change with setting B"
+    ],
+    "required_inputs": [
+      "parameters and settings",
+      "combinations and constraints",
+      "outcomes or model"
+    ],
+    "optional_inputs": null,
+    "preconditions": [
+      "Use it when a reform bundles several changes, a single-dimension finding is about to be generalized, or disputants may assume different settings of a second dimension. A quick use is the two-by-two comparison; a fuller use matrices three or four dimensions. Do not begin before 5.3.1, or assume independence without showing it. Exhaustive combination is a failure mode, not thoroughness."
+    ],
+    "expected_outputs": [
+      "Interactions and viable combinations"
+    ],
+    "output_quality_criteria": [
+      "Output: candidate configurations with interaction notes, plus the incompatibility rules used to prune. It passes when the focal interaction is tested by direct comparison, every elimination carries a challengeable reason, and survivors are complete configurations rather than feature lists. A complete negative result shows no surviving combination meets the requirements, or a prized feature works only with an unacceptable setting—forcing revision of requirements, settings, or proposal instead of letting an untested bundle proceed on its parts' strength."
+    ],
+    "applicability_conditions": [
+      "Use it when a reform bundles several changes, a single-dimension finding is about to be generalized, or disputants may assume different settings of a second dimension. A quick use is the two-by-two comparison; a fuller use matrices three or four dimensions. Do not begin before 5.3.1, or assume independence without showing it. Exhaustive combination is a failure mode, not thoroughness."
+    ],
+    "exclusion_conditions": [
+      "Combination testing shows how settings interact within the examined space; it cannot show the space holds the right dimensions, a survivor can be built and sustained, or its trade-offs should be accepted. The strongest objection: real interactions exceed any matrix, since actors adapt and configurations behave differently once inhabited.\n\nThe reply is scope discipline—the matrix tests suspected interactions, while 5.5's exception-walking and Domain 7's trials test the rest. Hand survivors to 5.5 for interfaces, 5.6 for obstacle classification, and 6.5 for comparison. Never present a configuration as validated because its components were validated separately; blocking that inference is this operation's purpose."
+    ],
+    "dependencies": null,
+    "complementary_operations": [],
+    "alternative_operations": null,
+    "handoff_conditions": [
+      "Combination testing shows how settings interact within the examined space; it cannot show the space holds the right dimensions, a survivor can be built and sustained, or its trade-offs should be accepted. The strongest objection: real interactions exceed any matrix, since actors adapt and configurations behave differently once inhabited.\n\nThe reply is scope discipline—the matrix tests suspected interactions, while 5.5's exception-walking and Domain 7's trials test the rest. Hand survivors to 5.5 for interfaces, 5.6 for obstacle classification, and 6.5 for comparison. Never present a configuration as validated because its components were validated separately; blocking that inference is this operation's purpose."
+    ],
+    "epistemic_limitations": [
+      "Combination testing shows how settings interact within the examined space; it cannot show the space holds the right dimensions, a survivor can be built and sustained, or its trade-offs should be accepted. The strongest objection: real interactions exceed any matrix, since actors adapt and configurations behave differently once inhabited.\n\nThe reply is scope discipline—the matrix tests suspected interactions, while 5.5's exception-walking and Domain 7's trials test the rest. Hand survivors to 5.5 for interfaces, 5.6 for obstacle classification, and 6.5 for comparison. Never present a configuration as validated because its components were validated separately; blocking that inference is this operation's purpose."
+    ],
+    "completion_criteria": [
+      "The review is complete when the focal interaction is directly compared, eliminations carry reasons, survivors are whole configurations with distributional effects, and exclusions are listed. Reopen the inquiry when a new dimension, setting, or incompatibility claim emerges, or a survivor meets reality in a trial. Where constitutive scope changes, record the boundary, mediation and warrant before extending the result."
+    ],
+    "reopening_conditions": null
+  },
+  "scholarly_provenance": [
+    {
+      "source_id": "experimental",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Test combinations: Parameter change with setting A; Same change with setting B; Interactions and viable combinations. Component-level rationale: Parameter variation and interactions are tested independently and jointly; changes may also alter the model structure. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    },
+    {
+      "source_id": "sensitivity",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Test combinations: Parameter change with setting A; Same change with setting B; Interactions and viable combinations. Component-level rationale: Parameter variation and interactions are tested independently and jointly; changes may also alter the model structure. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    }
+  ],
+  "contract_review": {
+    "input_classification": "provisional information slots; missing evidence must remain explicit",
+    "criteria_form": "natural-language guidance; not machine predicates",
+    "execution_status": "not an executable operation"
+  }
+}

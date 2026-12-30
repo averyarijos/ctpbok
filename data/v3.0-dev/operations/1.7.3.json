@@ -1,0 +1,131 @@
+{
+  "id": "1.7.3",
+  "name": "Justify the inference",
+  "domain_id": "1.0",
+  "component_id": "1.7",
+  "source": {
+    "edition": "2.0",
+    "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+    "path": "pages/1-0-foundations/1-7-epistemic-warrant.md",
+    "blob_sha": "29bbda12ad6816f2cccdd476b0002f20bac251a7",
+    "line_start": 161,
+    "line_end": 222,
+    "route": "1-7-epistemic-warrant.html#1-7-3-justify-the-inference"
+  },
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "status": "draft normalized natural-language contract; formal semantics and author review pending",
+  "source_fields": {
+    "in_practice": "Supply the premise connecting the interpreted evidence to the conclusion. Look for a rebutter, which supports a contrary conclusion, and an undercutter, which weakens the connection itself; then narrow the assertion until the remaining reasons suffice to support it.",
+    "definition": "Justifying the inference states the connecting premise licensing the move from interpreted evidence to a conclusion, tests it against a rebutter supporting a contrary conclusion and an undercutter weakening the evidence-conclusion connection itself, and narrows the assertion in scope, population, timeframe, or certainty until the surviving reasons suffice. Its output is the narrowest supported inference, recorded with its premise and strongest surviving challenge.",
+    "purpose": "Even a faithfully recovered, soundly interpreted observation does not entail the conclusion drawn from it. Between \"declined Tuesday\" and \"request withdrawn\" sits an unstated premise, where convenience and habit do their least examined work. This operation states that premise, tests it from two directions — evidence for a contrary conclusion, and reasons the connection itself might fail — then narrows the assertion until the remaining reasons suffice. The result is the claim someone was entitled to make.\n\nThis operation completes the component by asking how far beyond the observations justification extends. Done well, it relocates disagreement to a specific premise, rebutter, or undercutter, each of which suggests a different kind of further evidence.",
+    "key_distinctions": "•\tA connecting premise is the general claim licensing the move from this evidence to this conclusion; it is distinct from the evidence itself and must be stated before it can be assessed.\n\n•\tA rebutter is a reason supporting a contrary conclusion, competing with rather than attacking the original evidence, such as a later message reaffirming the request.\n\n•\tAn undercutter is a reason weakening the evidence–conclusion connection without supporting the contrary conclusion, as when declined appointments usually reflect work schedules rather than withdrawn requests.\n\n•\tA narrowed assertion is the conclusion reduced in scope, certainty, or population until the surviving reasons suffice, and it is distinct from hedging, which changes the tone rather than what is claimed.",
+    "applicability_guidance": "Use it at any consequential jump: a record about to close a case, a measurement to trigger a sanction, a survey to justify a policy, one incident to characterize a person or program. The trigger is distance between conclusion and observation. Quick use catches most overreach; full use suits contested or irreversible decisions. It adds little when the conclusion merely restates the observation, and must not demand impossible certainty: reasons must suffice for the narrowed claim, not eliminate conceivable doubt. Rival explanations of a whole pattern belong to 6.8.",
+    "input_guidance": "The inputs are the interpreted evidence from 1.7.2, with its breakdown conditions attached; the conclusion as it will actually be used, meaning the decision it justifies rather than a softened paraphrase; background knowledge bearing on the premise, including base rates where they are genuinely known rather than invented; and potential rebutting evidence, such as later records, contrary testimony, and absent expected consequences. Where background knowledge is unavailable, flag the premise as assumed, narrow further to compensate, and identify the observation that would test it.",
+    "procedure_guidance": "State the premise, test the strongest objections, and narrow the conclusion if the premise fails.\n\n**1.**\tWrite interpreted evidence and intended conclusion as separate sentences, leaving a visible gap.\n\n**2.**\t**Supply the connecting premise generally enough to assess.** List compound premises separately; leaps hide in single sentences.\n\n**3.**\tTest each premise in this setting, for this population — not merely where the habit of inference was learned.\n\n**4.**\tSearch for rebutters: contrary evidence, later traces, absent expected consequences, testimony from those the conclusion describes.\n\n**5.**\tSearch for undercutters: ways evidence could appear as it does while the conclusion is false.\n\n**6.**\tNarrow the assertion — scope, population, timeframe, certainty — until surviving reasons suffice. If the narrowed claim no longer serves the decision, the decision must change, not the claim.\n\n**7.**\tRecord the inference with premise, surviving challenge, and narrowed scope, so later readers see how far justification extends and what would reopen it.",
+    "tools_and_techniques": "Section 10 recommends the argument map: evidence, premise, rebutters, and undercutters placed in explicit relation to the conclusion. It shows which element a challenge attacks, preventing the confusion of answering an undercutter with more evidence of the same kind. Its distortion is tidiness — mark assumed premises as assumed on the map. A leaner substitute is the premise sentence: \"this supports this because… unless…\" Any tool must force the premise open and keep rebutter and undercutter distinct.",
+    "output_and_quality_guidance": "The narrowest supported inference, with its premise and strongest surviving challenge. It passes when a skeptical reader can identify which premise to dispute, what evidence would settle it, and how far beyond the observations the claim extends — and when the same standard applied to a disliked conclusion would narrow it comparably. A negative result — premise unsupported, assertion withdrawn to the observation or judgment suspended pending specified evidence — is success. Failure is scope quietly re-expanding in later use.",
+    "worked_example": "A team surveys tenants in a housing program; most respondents rate maintenance satisfactory, and a draft concludes tenants are satisfied with maintenance. The connecting premise: respondents resemble the tenant population in respects shaping satisfaction. Undercutters weaken it fast — the survey went through a residents' association newsletter and was completed disproportionately by long-term tenants in two renovated buildings, while buildings with repair backlogs barely appear.\n\nThe evidence could look identical if most tenants were dissatisfied but out of reach. A rebutter exists too: rising repeat repair requests from the underrepresented buildings. The narrowed assertion: responding tenants, concentrated in renovated buildings, rate maintenance satisfactory; about tenants overall the survey is largely silent, and repeat requests warrant separate inquiry. Contrast a clinic offering confirmatory testing after screening: premise explicit, conclusion claiming only an offer of testing, not a diagnosis. Initial narrowness makes that inference strong.",
+    "failure_modes_and_corrections": "The invisible premise argues as though evidence and conclusion were adjacent. Answering an undercutter with volume adds traces of the same kind when the connection is challenged. Treating no rebutter found as proof none exists confuses a search with a demonstration. Narrowing in analysis and re-expanding in headline or decision memo undoes the operation at the point of use. Asymmetric rigor tests unwelcome conclusions strictly and welcome ones loosely. And decorative argument maps display premises nobody believes.",
+    "limits_and_handoffs": "This operation justifies one bridge, not whole explanations or whole decisions. It asks only that the premise carrying the consequential leap be stated and tested proportionately, not that every assumption be excavated. Source quality across claims hands off to 6.1, rival explanations to 6.8, and decisions under remaining uncertainty to 6.9 and 7.0. The output must never carry a stronger claim than was established, because reusers inherit the narrowed scope and the surviving challenge together.",
+    "review_and_closure": "What premise connects this evidence to this conclusion, stated plainly? Could this record exist, exactly as it does, if the claim were false? How far beyond these observations does justification extend, and where does it stop? Before closing, check that the premise is stated, rebutter and undercutter have been searched for, the assertion has been narrowed until the reasons suffice, and the surviving challenge is recorded. Reopen the inquiry on new rebutting evidence, on setting changes bearing on the premise, or on use at a wider scope than the narrowing allowed.",
+    "completion_check": null
+  },
+  "procedure_steps": [
+    {
+      "number": 1,
+      "text": "Write interpreted evidence and intended conclusion as separate sentences, leaving a visible gap."
+    },
+    {
+      "number": 2,
+      "text": "**Supply the connecting premise generally enough to assess.** List compound premises separately; leaps hide in single sentences."
+    },
+    {
+      "number": 3,
+      "text": "Test each premise in this setting, for this population — not merely where the habit of inference was learned."
+    },
+    {
+      "number": 4,
+      "text": "Search for rebutters: contrary evidence, later traces, absent expected consequences, testimony from those the conclusion describes."
+    },
+    {
+      "number": 5,
+      "text": "Search for undercutters: ways evidence could appear as it does while the conclusion is false."
+    },
+    {
+      "number": 6,
+      "text": "Narrow the assertion — scope, population, timeframe, certainty — until surviving reasons suffice. If the narrowed claim no longer serves the decision, the decision must change, not the claim."
+    },
+    {
+      "number": 7,
+      "text": "Record the inference with premise, surviving challenge, and narrowed scope, so later readers see how far justification extends and what would reopen it."
+    }
+  ],
+  "semantic_metadata": {
+    "question_types": [
+      "epistemic",
+      "comparative or discriminating inquiry"
+    ],
+    "applicable_objects": [
+      "Interpreted grounds and warrant",
+      "Rebutter or undercutter"
+    ],
+    "required_inputs": [
+      "interpreted evidence",
+      "claim",
+      "connecting premise and possible defeaters"
+    ],
+    "optional_inputs": null,
+    "preconditions": [
+      "Use it at any consequential jump: a record about to close a case, a measurement to trigger a sanction, a survey to justify a policy, one incident to characterize a person or program. The trigger is distance between conclusion and observation. Quick use catches most overreach; full use suits contested or irreversible decisions. It adds little when the conclusion merely restates the observation, and must not demand impossible certainty: reasons must suffice for the narrowed claim, not eliminate conceivable doubt. Rival explanations of a whole pattern belong to 6.8."
+    ],
+    "expected_outputs": [
+      "Narrow warranted conclusion"
+    ],
+    "output_quality_criteria": [
+      "The narrowest supported inference, with its premise and strongest surviving challenge. It passes when a skeptical reader can identify which premise to dispute, what evidence would settle it, and how far beyond the observations the claim extends — and when the same standard applied to a disliked conclusion would narrow it comparably. A negative result — premise unsupported, assertion withdrawn to the observation or judgment suspended pending specified evidence — is success. Failure is scope quietly re-expanding in later use."
+    ],
+    "applicability_conditions": [
+      "Use it at any consequential jump: a record about to close a case, a measurement to trigger a sanction, a survey to justify a policy, one incident to characterize a person or program. The trigger is distance between conclusion and observation. Quick use catches most overreach; full use suits contested or irreversible decisions. It adds little when the conclusion merely restates the observation, and must not demand impossible certainty: reasons must suffice for the narrowed claim, not eliminate conceivable doubt. Rival explanations of a whole pattern belong to 6.8."
+    ],
+    "exclusion_conditions": [
+      "This operation justifies one bridge, not whole explanations or whole decisions. It asks only that the premise carrying the consequential leap be stated and tested proportionately, not that every assumption be excavated. Source quality across claims hands off to 6.1, rival explanations to 6.8, and decisions under remaining uncertainty to 6.9 and 7.0. The output must never carry a stronger claim than was established, because reusers inherit the narrowed scope and the surviving challenge together."
+    ],
+    "dependencies": null,
+    "complementary_operations": [
+      "1.2.1"
+    ],
+    "alternative_operations": null,
+    "handoff_conditions": [
+      "This operation justifies one bridge, not whole explanations or whole decisions. It asks only that the premise carrying the consequential leap be stated and tested proportionately, not that every assumption be excavated. Source quality across claims hands off to 6.1, rival explanations to 6.8, and decisions under remaining uncertainty to 6.9 and 7.0. The output must never carry a stronger claim than was established, because reusers inherit the narrowed scope and the surviving challenge together."
+    ],
+    "epistemic_limitations": [
+      "This operation justifies one bridge, not whole explanations or whole decisions. It asks only that the premise carrying the consequential leap be stated and tested proportionately, not that every assumption be excavated. Source quality across claims hands off to 6.1, rival explanations to 6.8, and decisions under remaining uncertainty to 6.9 and 7.0. The output must never carry a stronger claim than was established, because reusers inherit the narrowed scope and the surviving challenge together."
+    ],
+    "completion_criteria": [
+      "What premise connects this evidence to this conclusion, stated plainly? Could this record exist, exactly as it does, if the claim were false? How far beyond these observations does justification extend, and where does it stop? Before closing, check that the premise is stated, rebutter and undercutter have been searched for, the assertion has been narrowed until the reasons suffice, and the surviving challenge is recorded. Reopen the inquiry on new rebutting evidence, on setting changes bearing on the premise, or on use at a wider scope than the narrowing allowed."
+    ],
+    "reopening_conditions": [
+      "Reopen the inquiry on new rebutting evidence, on setting changes bearing on the premise, or on use at a wider scope than the narrowing allowed."
+    ]
+  },
+  "scholarly_provenance": [
+    {
+      "source_id": "purdue-toulmin",
+      "relation_type": "conceptual_affinity",
+      "verification_status": "verified",
+      "rationale": "The Toulmin model distinguishes grounds, warrant and claim, with qualification and rebuttal; CTP uses an explicit connecting premise and both contradictory evidence and attacks on the connection to narrow its inference. The primary-text comparison remains pending."
+    },
+    {
+      "source_id": "argument",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Justify the inference: Interpreted grounds and warrant; Rebutter or undercutter; Narrow warranted conclusion. Component-level rationale: Differentiates provenance, interpretation and inferential warrant in the same chain; neither provenance nor argument layout guarantees truth. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    }
+  ],
+  "contract_review": {
+    "input_classification": "provisional information slots; missing evidence must remain explicit",
+    "criteria_form": "natural-language guidance; not machine predicates",
+    "execution_status": "not an executable operation"
+  }
+}

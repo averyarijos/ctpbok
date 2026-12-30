@@ -1,0 +1,3203 @@
+[
+  {
+    "id": "article:title-page",
+    "title": "Title page",
+    "path": "pages/front-matter/title-page.md",
+    "existing_figure_paths": [],
+    "review_state": "administrative/index page or additional editorial graphic review pending",
+    "visual_type": "to be selected from explanatory purpose"
+  },
+  {
+    "id": "article:contents",
+    "title": "Contents",
+    "path": "pages/contents/contents.md",
+    "existing_figure_paths": [],
+    "review_state": "administrative/index page or additional editorial graphic review pending",
+    "visual_type": "to be selected from explanatory purpose"
+  },
+  {
+    "id": "article:list-of-figures",
+    "title": "List of Figures",
+    "path": "pages/list-of-figures/list-of-figures.md",
+    "existing_figure_paths": [],
+    "review_state": "administrative/index page or additional editorial graphic review pending",
+    "visual_type": "to be selected from explanatory purpose"
+  },
+  {
+    "id": "article:authors-note",
+    "title": "Author’s Note",
+    "path": "pages/authors-note/authors-note.md",
+    "existing_figure_paths": [
+      "images/v3-dev/method-authors-note.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "article:introduction-to-the-critical-technical-pluralism-body-of-knowledge-ctpbok",
+    "title": "Introduction to the Critical Technical Pluralism Body of Knowledge (CTPBOK)",
+    "path": "pages/introduction-to-the-critical-technical-pluralism-body-of-knowledge-ctpbok/introduction-to-the-critical-technical-pluralism-body-of-knowledge-ctpbok.md",
+    "existing_figure_paths": [
+      "images/v3-dev/method-introduction-to-the-critical-technical-pluralism-body-of-knowledge-ctpbok.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "flow"
+  },
+  {
+    "id": "article:1-introduction",
+    "title": "1. Introduction",
+    "path": "pages/introduction-to-the-critical-technical-pluralism-body-of-knowledge-ctpbok/1-introduction.md",
+    "existing_figure_paths": [
+      "images/v3-dev/method-1-introduction.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "article:2-background-and-rationale",
+    "title": "2. Background and rationale",
+    "path": "pages/introduction-to-the-critical-technical-pluralism-body-of-knowledge-ctpbok/2-background-and-rationale.md",
+    "existing_figure_paths": [
+      "images/v3-dev/method-2-background-and-rationale.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "article:3-the-problem-addressed-by-the-ctpbok",
+    "title": "3. The problem addressed by the CTPBOK",
+    "path": "pages/introduction-to-the-critical-technical-pluralism-body-of-knowledge-ctpbok/3-the-problem-addressed-by-the-ctpbok.md",
+    "existing_figure_paths": [
+      "images/v3-dev/method-3-the-problem-addressed-by-the-ctpbok.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "article:4-what-is-critical-technical-pluralism",
+    "title": "4. What is Critical Technical Pluralism?",
+    "path": "pages/introduction-to-the-critical-technical-pluralism-body-of-knowledge-ctpbok/4-what-is-critical-technical-pluralism.md",
+    "existing_figure_paths": [
+      "images/v3-dev/method-4-what-is-critical-technical-pluralism.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "article:5-ctp-as-a-meta-methodology",
+    "title": "5. CTP as a meta-methodology",
+    "path": "pages/introduction-to-the-critical-technical-pluralism-body-of-knowledge-ctpbok/5-ctp-as-a-meta-methodology.md",
+    "existing_figure_paths": [
+      "images/v3-dev/method-5-ctp-as-a-meta-methodology.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "flow"
+  },
+  {
+    "id": "article:the-ctpbok-as-a-methodological-reference",
+    "title": "The CTPBOK as a Methodological Reference",
+    "path": "pages/introduction-to-the-critical-technical-pluralism-body-of-knowledge-ctpbok/the-ctpbok-as-a-methodological-reference.md",
+    "existing_figure_paths": [
+      "images/figure-i-1.png"
+    ],
+    "review_state": "existing figure needs fit/alt review",
+    "visual_type": "to be selected from explanatory purpose"
+  },
+  {
+    "id": "article:the-purpose-and-function-of-the-ctpbok",
+    "title": "The Purpose and Function of the CTPBOK",
+    "path": "pages/introduction-to-the-critical-technical-pluralism-body-of-knowledge-ctpbok/the-purpose-and-function-of-the-ctpbok.md",
+    "existing_figure_paths": [
+      "images/figure-i-2.png"
+    ],
+    "review_state": "existing figure needs fit/alt review",
+    "visual_type": "to be selected from explanatory purpose"
+  },
+  {
+    "id": "article:6-purpose-and-objectives",
+    "title": "6. Purpose and objectives",
+    "path": "pages/introduction-to-the-critical-technical-pluralism-body-of-knowledge-ctpbok/6-purpose-and-objectives.md",
+    "existing_figure_paths": [
+      "images/v3-dev/method-6-purpose-and-objectives.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "article:7-structure-of-the-ctpbok",
+    "title": "7. Structure of the CTPBOK",
+    "path": "pages/introduction-to-the-critical-technical-pluralism-body-of-knowledge-ctpbok/7-structure-of-the-ctpbok.md",
+    "existing_figure_paths": [
+      "images/v3-dev/method-7-structure-of-the-ctpbok.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "flow"
+  },
+  {
+    "id": "article:8-how-the-ctpbok-is-applied",
+    "title": "8. How the CTPBOK is applied",
+    "path": "pages/introduction-to-the-critical-technical-pluralism-body-of-knowledge-ctpbok/8-how-the-ctpbok-is-applied.md",
+    "existing_figure_paths": [
+      "images/v3-dev/method-8-how-the-ctpbok-is-applied.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "flow"
+  },
+  {
+    "id": "article:9-toward-the-professionalization-of-thinking-and-analysis",
+    "title": "9. Toward the professionalization of thinking and analysis",
+    "path": "pages/introduction-to-the-critical-technical-pluralism-body-of-knowledge-ctpbok/9-toward-the-professionalization-of-thinking-and-analysis.md",
+    "existing_figure_paths": [
+      "images/v3-dev/method-9-toward-the-professionalization-of-thinking-and-analysis.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "article:10-relationship-to-existing-intellectual-traditions",
+    "title": "10. Relationship to existing intellectual traditions",
+    "path": "pages/introduction-to-the-critical-technical-pluralism-body-of-knowledge-ctpbok/10-relationship-to-existing-intellectual-traditions.md",
+    "existing_figure_paths": [
+      "images/v3-dev/method-10-relationship-to-existing-intellectual-traditions.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "article:11-application-to-artificial-intelligence",
+    "title": "11. Application to artificial intelligence",
+    "path": "pages/introduction-to-the-critical-technical-pluralism-body-of-knowledge-ctpbok/11-application-to-artificial-intelligence.md",
+    "existing_figure_paths": [
+      "images/v3-dev/method-11-application-to-artificial-intelligence.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "article:12-intended-audience-and-scope-of-application",
+    "title": "12. Intended audience and scope of application",
+    "path": "pages/introduction-to-the-critical-technical-pluralism-body-of-knowledge-ctpbok/12-intended-audience-and-scope-of-application.md",
+    "existing_figure_paths": [
+      "images/v3-dev/method-12-intended-audience-and-scope-of-application.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "article:13-methodological-quality-and-proportionality",
+    "title": "13. Methodological quality and proportionality",
+    "path": "pages/introduction-to-the-critical-technical-pluralism-body-of-knowledge-ctpbok/13-methodological-quality-and-proportionality.md",
+    "existing_figure_paths": [
+      "images/v3-dev/method-13-methodological-quality-and-proportionality.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "article:14-constitutive-revisability-and-methodological-validation",
+    "title": "14. Constitutive revisability and methodological validation",
+    "path": "pages/introduction-to-the-critical-technical-pluralism-body-of-knowledge-ctpbok/14-constitutive-revisability-and-methodological-validation.md",
+    "existing_figure_paths": [
+      "images/v3-dev/method-14-constitutive-revisability-and-methodological-validation.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "flow"
+  },
+  {
+    "id": "article:15-limitations-and-boundaries",
+    "title": "15. Limitations and boundaries",
+    "path": "pages/introduction-to-the-critical-technical-pluralism-body-of-knowledge-ctpbok/15-limitations-and-boundaries.md",
+    "existing_figure_paths": [
+      "images/v3-dev/method-15-limitations-and-boundaries.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "article:16-vision-and-long-term-development",
+    "title": "16. Vision and long-term development",
+    "path": "pages/introduction-to-the-critical-technical-pluralism-body-of-knowledge-ctpbok/16-vision-and-long-term-development.md",
+    "existing_figure_paths": [
+      "images/v3-dev/method-16-vision-and-long-term-development.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "flow"
+  },
+  {
+    "id": "article:17-concluding-statement",
+    "title": "17. Concluding statement",
+    "path": "pages/introduction-to-the-critical-technical-pluralism-body-of-knowledge-ctpbok/17-concluding-statement.md",
+    "existing_figure_paths": [
+      "images/v3-dev/method-17-concluding-statement.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "article:how-to-use-this-reference",
+    "title": "How to use this reference",
+    "path": "pages/how-to-use-this-reference/how-to-use-this-reference.md",
+    "existing_figure_paths": [
+      "images/figure-0-1.png",
+      "images/figure-0-2.png"
+    ],
+    "review_state": "existing figure needs fit/alt review",
+    "visual_type": "to be selected from explanatory purpose"
+  },
+  {
+    "id": "article:what-counts-as-better-service",
+    "title": "What counts as better service?",
+    "path": "pages/what-counts-as-better-service/what-counts-as-better-service.md",
+    "existing_figure_paths": [
+      "images/figure-0-3.png"
+    ],
+    "review_state": "existing figure needs fit/alt review",
+    "visual_type": "to be selected from explanatory purpose"
+  },
+  {
+    "id": "article:key-terms-and-conventions",
+    "title": "Key terms and conventions",
+    "path": "pages/key-terms-and-conventions/key-terms-and-conventions.md",
+    "existing_figure_paths": [
+      "images/figure-0-4.png",
+      "images/figure-0-5.png"
+    ],
+    "review_state": "existing figure needs fit/alt review",
+    "visual_type": "to be selected from explanatory purpose"
+  },
+  {
+    "id": "article:the-purpose-of-a-meta-methodology",
+    "title": "The purpose of a meta-methodology",
+    "path": "pages/the-purpose-of-a-meta-methodology/the-purpose-of-a-meta-methodology.md",
+    "existing_figure_paths": [
+      "images/figure-0-6.png"
+    ],
+    "review_state": "existing figure needs fit/alt review",
+    "visual_type": "to be selected from explanatory purpose"
+  },
+  {
+    "id": "article:reference-architecture-of-the-ctp-body-of-knowledge",
+    "title": "Reference architecture of the CTP Body of Knowledge",
+    "path": "pages/reference-architecture-of-the-ctp-body-of-knowledge/reference-architecture-of-the-ctp-body-of-knowledge.md",
+    "existing_figure_paths": [
+      "images/figure-0-7.png",
+      "images/figure-0-8.png",
+      "images/figure-0-9.png"
+    ],
+    "review_state": "existing figure needs fit/alt review",
+    "visual_type": "to be selected from explanatory purpose"
+  },
+  {
+    "id": "article:how-to-use-this-body-of-knowledge",
+    "title": "How to use this body of knowledge",
+    "path": "pages/reference-architecture-of-the-ctp-body-of-knowledge/how-to-use-this-body-of-knowledge.md",
+    "existing_figure_paths": [
+      "images/v3-dev/method-how-to-use-this-body-of-knowledge.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "flow"
+  },
+  {
+    "id": "article:reading-map",
+    "title": "Reading map",
+    "path": "pages/reference-architecture-of-the-ctp-body-of-knowledge/reading-map.md",
+    "existing_figure_paths": [
+      "images/v3-dev/method-reading-map.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "article:1-0-foundations",
+    "title": "1.0 Foundations",
+    "path": "pages/1-0-foundations/1-0-foundations.md",
+    "existing_figure_paths": [
+      "images/figure-1-0.png"
+    ],
+    "review_state": "existing figure needs fit/alt review",
+    "visual_type": "to be selected from explanatory purpose"
+  },
+  {
+    "id": "article:1-1-ontological-orientation",
+    "title": "1.1 Ontological orientation",
+    "path": "pages/1-0-foundations/1-1-ontological-orientation.md",
+    "existing_figure_paths": [
+      "images/figure-1-1.png"
+    ],
+    "review_state": "existing figure needs fit/alt review",
+    "visual_type": "to be selected from explanatory purpose"
+  },
+  {
+    "id": "article:1-2-epistemic-fallibilism-and-realism",
+    "title": "1.2 Epistemic fallibilism and realism",
+    "path": "pages/1-0-foundations/1-2-epistemic-fallibilism-and-realism.md",
+    "existing_figure_paths": [
+      "images/v3-dev/method-1-2-epistemic-fallibilism-and-realism.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "article:1-3-material-grounding",
+    "title": "1.3 Material grounding",
+    "path": "pages/1-0-foundations/1-3-material-grounding.md",
+    "existing_figure_paths": [
+      "images/figure-1-2.png"
+    ],
+    "review_state": "existing figure needs fit/alt review",
+    "visual_type": "to be selected from explanatory purpose"
+  },
+  {
+    "id": "article:1-4-pluralism-and-non-monism",
+    "title": "1.4 Pluralism and non-monism",
+    "path": "pages/1-0-foundations/1-4-pluralism-and-non-monism.md",
+    "existing_figure_paths": [
+      "images/figure-1-3.png"
+    ],
+    "review_state": "existing figure needs fit/alt review",
+    "visual_type": "to be selected from explanatory purpose"
+  },
+  {
+    "id": "article:1-5-normative-transparency",
+    "title": "1.5 Normative transparency",
+    "path": "pages/1-0-foundations/1-5-normative-transparency.md",
+    "existing_figure_paths": [
+      "images/v3-dev/method-1-5-normative-transparency.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "article:1-6-technical-rationality-and-intellectual-autonomy",
+    "title": "1.6 Technical rationality and intellectual autonomy",
+    "path": "pages/1-0-foundations/1-6-technical-rationality-and-intellectual-autonomy.md",
+    "existing_figure_paths": [
+      "images/v3-dev/method-1-6-technical-rationality-and-intellectual-autonomy.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "article:1-7-epistemic-warrant",
+    "title": "1.7 Epistemic warrant",
+    "path": "pages/1-0-foundations/1-7-epistemic-warrant.md",
+    "existing_figure_paths": [
+      "images/figure-1-4.png"
+    ],
+    "review_state": "existing figure needs fit/alt review",
+    "visual_type": "to be selected from explanatory purpose"
+  },
+  {
+    "id": "article:1-8-the-knowing-subject",
+    "title": "1.8 The knowing subject",
+    "path": "pages/1-0-foundations/1-8-the-knowing-subject.md",
+    "existing_figure_paths": [
+      "images/v3-dev/method-1-8-the-knowing-subject.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "article:1-x-integrative-exposition",
+    "title": "1.X Integrative exposition",
+    "path": "pages/1-0-foundations/1-x-integrative-exposition.md",
+    "existing_figure_paths": [
+      "images/v3-dev/method-1-x-integrative-exposition.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "article:2-0-constitution-of-inquiry",
+    "title": "2.0 Constitution of inquiry",
+    "path": "pages/2-0-constitution-of-inquiry/2-0-constitution-of-inquiry.md",
+    "existing_figure_paths": [
+      "images/figure-2-0.png"
+    ],
+    "review_state": "existing figure needs fit/alt review",
+    "visual_type": "to be selected from explanatory purpose"
+  },
+  {
+    "id": "article:2-1-problematization",
+    "title": "2.1 Problematization",
+    "path": "pages/2-0-constitution-of-inquiry/2-1-problematization.md",
+    "existing_figure_paths": [
+      "images/figure-2-1.png"
+    ],
+    "review_state": "existing figure needs fit/alt review",
+    "visual_type": "to be selected from explanatory purpose"
+  },
+  {
+    "id": "article:2-2-conceptual-analysis",
+    "title": "2.2 Conceptual analysis",
+    "path": "pages/2-0-constitution-of-inquiry/2-2-conceptual-analysis.md",
+    "existing_figure_paths": [
+      "images/v3-dev/method-2-2-conceptual-analysis.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "article:2-3-boundary-determination",
+    "title": "2.3 Boundary determination",
+    "path": "pages/2-0-constitution-of-inquiry/2-3-boundary-determination.md",
+    "existing_figure_paths": [
+      "images/figure-2-2.png"
+    ],
+    "review_state": "existing figure needs fit/alt review",
+    "visual_type": "to be selected from explanatory purpose"
+  },
+  {
+    "id": "article:2-4-abstraction-and-analytical-levels",
+    "title": "2.4 Abstraction and analytical levels",
+    "path": "pages/2-0-constitution-of-inquiry/2-4-abstraction-and-analytical-levels.md",
+    "existing_figure_paths": [
+      "images/figure-2-3.png"
+    ],
+    "review_state": "existing figure needs fit/alt review",
+    "visual_type": "to be selected from explanatory purpose"
+  },
+  {
+    "id": "article:2-5-standpoint-and-interpretive-inquiry",
+    "title": "2.5 Standpoint and interpretive inquiry",
+    "path": "pages/2-0-constitution-of-inquiry/2-5-standpoint-and-interpretive-inquiry.md",
+    "existing_figure_paths": [
+      "images/v3-dev/method-2-5-standpoint-and-interpretive-inquiry.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "article:2-6-question-classification-and-analytical-purpose",
+    "title": "2.6 Question classification and analytical purpose",
+    "path": "pages/2-0-constitution-of-inquiry/2-6-question-classification-and-analytical-purpose.md",
+    "existing_figure_paths": [
+      "images/v3-dev/method-2-6-question-classification-and-analytical-purpose.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "article:2-7-construction-and-transfer-of-abstractions",
+    "title": "2.7 Construction and transfer of abstractions",
+    "path": "pages/2-0-constitution-of-inquiry/2-7-construction-and-transfer-of-abstractions.md",
+    "existing_figure_paths": [
+      "images/v3-dev/method-2-7-construction-and-transfer-of-abstractions.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "article:2-8-representation-and-modeling",
+    "title": "2.8 Representation and modeling",
+    "path": "pages/2-0-constitution-of-inquiry/2-8-representation-and-modeling.md",
+    "existing_figure_paths": [
+      "images/figure-2-4.png"
+    ],
+    "review_state": "existing figure needs fit/alt review",
+    "visual_type": "to be selected from explanatory purpose"
+  },
+  {
+    "id": "article:2-x-integrative-exposition",
+    "title": "2.X Integrative exposition",
+    "path": "pages/2-0-constitution-of-inquiry/2-x-integrative-exposition.md",
+    "existing_figure_paths": [
+      "images/v3-dev/method-2-x-integrative-exposition.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "article:3-0-analysis-of-actuality",
+    "title": "3.0 Analysis of actuality",
+    "path": "pages/3-0-analysis-of-actuality/3-0-analysis-of-actuality.md",
+    "existing_figure_paths": [
+      "images/figure-3-0.png"
+    ],
+    "review_state": "existing figure needs fit/alt review",
+    "visual_type": "to be selected from explanatory purpose"
+  },
+  {
+    "id": "article:3-1-structural-thinking",
+    "title": "3.1 Structural thinking",
+    "path": "pages/3-0-analysis-of-actuality/3-1-structural-thinking.md",
+    "existing_figure_paths": [
+      "images/figure-3-1.png"
+    ],
+    "review_state": "existing figure needs fit/alt review",
+    "visual_type": "to be selected from explanatory purpose"
+  },
+  {
+    "id": "article:3-2-functional-thinking",
+    "title": "3.2 Functional thinking",
+    "path": "pages/3-0-analysis-of-actuality/3-2-functional-thinking.md",
+    "existing_figure_paths": [
+      "images/v3-dev/method-3-2-functional-thinking.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "article:3-3-technical-and-mechanism-oriented-thinking",
+    "title": "3.3 Technical and mechanism-oriented thinking",
+    "path": "pages/3-0-analysis-of-actuality/3-3-technical-and-mechanism-oriented-thinking.md",
+    "existing_figure_paths": [
+      "images/v3-dev/method-3-3-technical-and-mechanism-oriented-thinking.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "article:3-4-material-thinking",
+    "title": "3.4 Material thinking",
+    "path": "pages/3-0-analysis-of-actuality/3-4-material-thinking.md",
+    "existing_figure_paths": [
+      "images/v3-dev/method-3-4-material-thinking.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "article:3-5-relational-and-systemic-thinking",
+    "title": "3.5 Relational and systemic thinking",
+    "path": "pages/3-0-analysis-of-actuality/3-5-relational-and-systemic-thinking.md",
+    "existing_figure_paths": [
+      "images/figure-3-2.png"
+    ],
+    "review_state": "existing figure needs fit/alt review",
+    "visual_type": "to be selected from explanatory purpose"
+  },
+  {
+    "id": "article:3-6-causal-thinking",
+    "title": "3.6 Causal thinking",
+    "path": "pages/3-0-analysis-of-actuality/3-6-causal-thinking.md",
+    "existing_figure_paths": [
+      "images/figure-3-3.png"
+    ],
+    "review_state": "existing figure needs fit/alt review",
+    "visual_type": "to be selected from explanatory purpose"
+  },
+  {
+    "id": "article:3-7-processual-and-temporal-thinking",
+    "title": "3.7 Processual and temporal thinking",
+    "path": "pages/3-0-analysis-of-actuality/3-7-processual-and-temporal-thinking.md",
+    "existing_figure_paths": [
+      "images/figure-3-4.png"
+    ],
+    "review_state": "existing figure needs fit/alt review",
+    "visual_type": "to be selected from explanatory purpose"
+  },
+  {
+    "id": "article:3-8-historical-and-contextual-thinking",
+    "title": "3.8 Historical and contextual thinking",
+    "path": "pages/3-0-analysis-of-actuality/3-8-historical-and-contextual-thinking.md",
+    "existing_figure_paths": [
+      "images/v3-dev/method-3-8-historical-and-contextual-thinking.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "article:3-9-agent-institutional-and-interpretive-thinking",
+    "title": "3.9 Agent, institutional, and interpretive thinking",
+    "path": "pages/3-0-analysis-of-actuality/3-9-agent-institutional-and-interpretive-thinking.md",
+    "existing_figure_paths": [
+      "images/v3-dev/method-3-9-agent-institutional-and-interpretive-thinking.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "article:3-10-meaning-experience-and-aesthetic-judgment",
+    "title": "3.10 Meaning, experience and aesthetic judgment",
+    "path": "pages/3-0-analysis-of-actuality/3-10-meaning-experience-and-aesthetic-judgment.md",
+    "existing_figure_paths": [
+      "images/figure-3-5.png"
+    ],
+    "review_state": "existing figure needs fit/alt review",
+    "visual_type": "to be selected from explanatory purpose"
+  },
+  {
+    "id": "article:3-x-integrative-exposition",
+    "title": "3.X Integrative exposition",
+    "path": "pages/3-0-analysis-of-actuality/3-x-integrative-exposition.md",
+    "existing_figure_paths": [
+      "images/v3-dev/method-3-x-integrative-exposition.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "article:4-0-critical-interrogation",
+    "title": "4.0 Critical interrogation",
+    "path": "pages/4-0-critical-interrogation/4-0-critical-interrogation.md",
+    "existing_figure_paths": [
+      "images/figure-4-0.png"
+    ],
+    "review_state": "existing figure needs fit/alt review",
+    "visual_type": "to be selected from explanatory purpose"
+  },
+  {
+    "id": "article:4-1-assumption-analysis",
+    "title": "4.1 Assumption analysis",
+    "path": "pages/4-0-critical-interrogation/4-1-assumption-analysis.md",
+    "existing_figure_paths": [
+      "images/figure-4-1.png"
+    ],
+    "review_state": "existing figure needs fit/alt review",
+    "visual_type": "to be selected from explanatory purpose"
+  },
+  {
+    "id": "article:4-2-constitutive-and-parametric-critique",
+    "title": "4.2 Constitutive and parametric critique",
+    "path": "pages/4-0-critical-interrogation/4-2-constitutive-and-parametric-critique.md",
+    "existing_figure_paths": [
+      "images/figure-4-2.png"
+    ],
+    "review_state": "existing figure needs fit/alt review",
+    "visual_type": "to be selected from explanatory purpose"
+  },
+  {
+    "id": "article:4-3-contradiction-constraint-and-failure-analysis",
+    "title": "4.3 Contradiction, constraint, and failure analysis",
+    "path": "pages/4-0-critical-interrogation/4-3-contradiction-constraint-and-failure-analysis.md",
+    "existing_figure_paths": [
+      "images/v3-dev/method-4-3-contradiction-constraint-and-failure-analysis.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "article:4-4-power-and-dependency-critique",
+    "title": "4.4 Power and dependency critique",
+    "path": "pages/4-0-critical-interrogation/4-4-power-and-dependency-critique.md",
+    "existing_figure_paths": [
+      "images/figure-4-3.png"
+    ],
+    "review_state": "existing figure needs fit/alt review",
+    "visual_type": "to be selected from explanatory purpose"
+  },
+  {
+    "id": "article:4-5-ideological-and-normative-critique",
+    "title": "4.5 Ideological and normative critique",
+    "path": "pages/4-0-critical-interrogation/4-5-ideological-and-normative-critique.md",
+    "existing_figure_paths": [
+      "images/v3-dev/method-4-5-ideological-and-normative-critique.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "article:4-6-epistemological-critique-and-adversarial-testing",
+    "title": "4.6 Epistemological critique and adversarial testing",
+    "path": "pages/4-0-critical-interrogation/4-6-epistemological-critique-and-adversarial-testing.md",
+    "existing_figure_paths": [
+      "images/v3-dev/method-4-6-epistemological-critique-and-adversarial-testing.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "article:4-7-formation-and-revision-of-objectives",
+    "title": "4.7 Formation and revision of objectives",
+    "path": "pages/4-0-critical-interrogation/4-7-formation-and-revision-of-objectives.md",
+    "existing_figure_paths": [
+      "images/figure-4-4.png"
+    ],
+    "review_state": "existing figure needs fit/alt review",
+    "visual_type": "to be selected from explanatory purpose"
+  },
+  {
+    "id": "article:4-x-integrative-exposition",
+    "title": "4.X Integrative exposition",
+    "path": "pages/4-0-critical-interrogation/4-x-integrative-exposition.md",
+    "existing_figure_paths": [
+      "images/v3-dev/method-4-x-integrative-exposition.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "article:5-0-analysis-of-possibility",
+    "title": "5.0 Analysis of possibility",
+    "path": "pages/5-0-analysis-of-possibility/5-0-analysis-of-possibility.md",
+    "existing_figure_paths": [
+      "images/figure-5-0.png"
+    ],
+    "review_state": "existing figure needs fit/alt review",
+    "visual_type": "to be selected from explanatory purpose"
+  },
+  {
+    "id": "article:5-1-possibilistic-thinking",
+    "title": "5.1 Possibilistic thinking",
+    "path": "pages/5-0-analysis-of-possibility/5-1-possibilistic-thinking.md",
+    "existing_figure_paths": [
+      "images/figure-5-1.png"
+    ],
+    "review_state": "existing figure needs fit/alt review",
+    "visual_type": "to be selected from explanatory purpose"
+  },
+  {
+    "id": "article:5-2-counterfactual-thinking",
+    "title": "5.2 Counterfactual thinking",
+    "path": "pages/5-0-analysis-of-possibility/5-2-counterfactual-thinking.md",
+    "existing_figure_paths": [
+      "images/figure-5-2.png"
+    ],
+    "review_state": "existing figure needs fit/alt review",
+    "visual_type": "to be selected from explanatory purpose"
+  },
+  {
+    "id": "article:5-3-parametric-and-configurational-thinking",
+    "title": "5.3 Parametric and configurational thinking",
+    "path": "pages/5-0-analysis-of-possibility/5-3-parametric-and-configurational-thinking.md",
+    "existing_figure_paths": [
+      "images/v3-dev/method-5-3-parametric-and-configurational-thinking.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "article:5-4-functional-equivalence-and-substitution",
+    "title": "5.4 Functional equivalence and substitution",
+    "path": "pages/5-0-analysis-of-possibility/5-4-functional-equivalence-and-substitution.md",
+    "existing_figure_paths": [
+      "images/v3-dev/method-5-4-functional-equivalence-and-substitution.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "article:5-5-architectural-and-design-thinking",
+    "title": "5.5 Architectural and design thinking",
+    "path": "pages/5-0-analysis-of-possibility/5-5-architectural-and-design-thinking.md",
+    "existing_figure_paths": [
+      "images/v3-dev/method-5-5-architectural-and-design-thinking.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "article:5-6-modal-differentiation-and-possibility-frontier",
+    "title": "5.6 Modal differentiation and possibility frontier",
+    "path": "pages/5-0-analysis-of-possibility/5-6-modal-differentiation-and-possibility-frontier.md",
+    "existing_figure_paths": [
+      "images/figure-5-3.png"
+    ],
+    "review_state": "existing figure needs fit/alt review",
+    "visual_type": "to be selected from explanatory purpose"
+  },
+  {
+    "id": "article:5-7-discovery-and-intellectual-creativity",
+    "title": "5.7 Discovery and intellectual creativity",
+    "path": "pages/5-0-analysis-of-possibility/5-7-discovery-and-intellectual-creativity.md",
+    "existing_figure_paths": [
+      "images/figure-5-4.png"
+    ],
+    "review_state": "existing figure needs fit/alt review",
+    "visual_type": "to be selected from explanatory purpose"
+  },
+  {
+    "id": "article:5-x-integrative-exposition",
+    "title": "5.X Integrative exposition",
+    "path": "pages/5-0-analysis-of-possibility/5-x-integrative-exposition.md",
+    "existing_figure_paths": [
+      "images/v3-dev/method-5-x-integrative-exposition.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "article:6-0-evaluation-and-intellectual-judgment",
+    "title": "6.0 Evaluation and intellectual judgment",
+    "path": "pages/6-0-evaluation-and-intellectual-judgment/6-0-evaluation-and-intellectual-judgment.md",
+    "existing_figure_paths": [
+      "images/figure-6-0.png"
+    ],
+    "review_state": "existing figure needs fit/alt review",
+    "visual_type": "to be selected from explanatory purpose"
+  },
+  {
+    "id": "article:6-1-evidential-and-epistemic-judgment",
+    "title": "6.1 Evidential and epistemic judgment",
+    "path": "pages/6-0-evaluation-and-intellectual-judgment/6-1-evidential-and-epistemic-judgment.md",
+    "existing_figure_paths": [
+      "images/figure-6-1.png"
+    ],
+    "review_state": "existing figure needs fit/alt review",
+    "visual_type": "to be selected from explanatory purpose"
+  },
+  {
+    "id": "article:6-2-comparative-and-contextual-judgment",
+    "title": "6.2 Comparative and contextual judgment",
+    "path": "pages/6-0-evaluation-and-intellectual-judgment/6-2-comparative-and-contextual-judgment.md",
+    "existing_figure_paths": [
+      "images/v3-dev/method-6-2-comparative-and-contextual-judgment.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "article:6-3-normative-reasoning-and-objective-constitution",
+    "title": "6.3 Normative reasoning and objective constitution",
+    "path": "pages/6-0-evaluation-and-intellectual-judgment/6-3-normative-reasoning-and-objective-constitution.md",
+    "existing_figure_paths": [
+      "images/figure-6-2.png"
+    ],
+    "review_state": "existing figure needs fit/alt review",
+    "visual_type": "to be selected from explanatory purpose"
+  },
+  {
+    "id": "article:6-4-objective-plurality-and-multi-agent-judgment",
+    "title": "6.4 Objective plurality and multi-agent judgment",
+    "path": "pages/6-0-evaluation-and-intellectual-judgment/6-4-objective-plurality-and-multi-agent-judgment.md",
+    "existing_figure_paths": [
+      "images/v3-dev/method-6-4-objective-plurality-and-multi-agent-judgment.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "article:6-5-feasibility-viability-and-robustness-reasoning",
+    "title": "6.5 Feasibility, viability, and robustness reasoning",
+    "path": "pages/6-0-evaluation-and-intellectual-judgment/6-5-feasibility-viability-and-robustness-reasoning.md",
+    "existing_figure_paths": [
+      "images/v3-dev/method-6-5-feasibility-viability-and-robustness-reasoning.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "article:6-6-trade-off-and-opportunity-reasoning",
+    "title": "6.6 Trade-off and opportunity reasoning",
+    "path": "pages/6-0-evaluation-and-intellectual-judgment/6-6-trade-off-and-opportunity-reasoning.md",
+    "existing_figure_paths": [
+      "images/v3-dev/method-6-6-trade-off-and-opportunity-reasoning.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "article:6-7-distributional-and-consequence-analysis",
+    "title": "6.7 Distributional and consequence analysis",
+    "path": "pages/6-0-evaluation-and-intellectual-judgment/6-7-distributional-and-consequence-analysis.md",
+    "existing_figure_paths": [
+      "images/figure-6-3.png"
+    ],
+    "review_state": "existing figure needs fit/alt review",
+    "visual_type": "to be selected from explanatory purpose"
+  },
+  {
+    "id": "article:6-8-epistemic-adjudication",
+    "title": "6.8 Epistemic adjudication",
+    "path": "pages/6-0-evaluation-and-intellectual-judgment/6-8-epistemic-adjudication.md",
+    "existing_figure_paths": [
+      "images/figure-6-4.png"
+    ],
+    "review_state": "existing figure needs fit/alt review",
+    "visual_type": "to be selected from explanatory purpose"
+  },
+  {
+    "id": "article:6-9-uncertainty-ignorance-and-adaptive-judgment",
+    "title": "6.9 Uncertainty, ignorance and adaptive judgment",
+    "path": "pages/6-0-evaluation-and-intellectual-judgment/6-9-uncertainty-ignorance-and-adaptive-judgment.md",
+    "existing_figure_paths": [
+      "images/figure-6-5.png"
+    ],
+    "review_state": "existing figure needs fit/alt review",
+    "visual_type": "to be selected from explanatory purpose"
+  },
+  {
+    "id": "article:6-10-meta-ethics-of-evaluation",
+    "title": "6.10 Meta-ethics of evaluation",
+    "path": "pages/6-0-evaluation-and-intellectual-judgment/6-10-meta-ethics-of-evaluation.md",
+    "existing_figure_paths": [
+      "images/v3-dev/method-6-10-meta-ethics-of-evaluation.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "article:6-x-integrative-exposition",
+    "title": "6.X Integrative exposition",
+    "path": "pages/6-0-evaluation-and-intellectual-judgment/6-x-integrative-exposition.md",
+    "existing_figure_paths": [
+      "images/v3-dev/method-6-x-integrative-exposition.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "article:7-0-practical-and-transformative-thinking",
+    "title": "7.0 Practical and transformative thinking",
+    "path": "pages/7-0-practical-and-transformative-thinking/7-0-practical-and-transformative-thinking.md",
+    "existing_figure_paths": [
+      "images/figure-7-0.png"
+    ],
+    "review_state": "existing figure needs fit/alt review",
+    "visual_type": "to be selected from explanatory purpose"
+  },
+  {
+    "id": "article:7-1-practical-judgment-and-intervention",
+    "title": "7.1 Practical judgment and intervention",
+    "path": "pages/7-0-practical-and-transformative-thinking/7-1-practical-judgment-and-intervention.md",
+    "existing_figure_paths": [
+      "images/figure-7-1.png"
+    ],
+    "review_state": "existing figure needs fit/alt review",
+    "visual_type": "to be selected from explanatory purpose"
+  },
+  {
+    "id": "article:7-2-capability-and-enabling-condition-analysis",
+    "title": "7.2 Capability and enabling-condition analysis",
+    "path": "pages/7-0-practical-and-transformative-thinking/7-2-capability-and-enabling-condition-analysis.md",
+    "existing_figure_paths": [
+      "images/figure-7-2.png"
+    ],
+    "review_state": "existing figure needs fit/alt review",
+    "visual_type": "to be selected from explanatory purpose"
+  },
+  {
+    "id": "article:7-3-strategic-and-transition-thinking",
+    "title": "7.3 Strategic and transition thinking",
+    "path": "pages/7-0-practical-and-transformative-thinking/7-3-strategic-and-transition-thinking.md",
+    "existing_figure_paths": [
+      "images/figure-7-3.png"
+    ],
+    "review_state": "existing figure needs fit/alt review",
+    "visual_type": "to be selected from explanatory purpose"
+  },
+  {
+    "id": "article:7-4-experimental-adaptive-and-reproductive-thinking",
+    "title": "7.4 Experimental, adaptive, and reproductive thinking",
+    "path": "pages/7-0-practical-and-transformative-thinking/7-4-experimental-adaptive-and-reproductive-thinking.md",
+    "existing_figure_paths": [
+      "images/v3-dev/method-7-4-experimental-adaptive-and-reproductive-thinking.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "article:7-5-experimental-design-and-iterative-learning",
+    "title": "7.5 Experimental design and iterative learning",
+    "path": "pages/7-0-practical-and-transformative-thinking/7-5-experimental-design-and-iterative-learning.md",
+    "existing_figure_paths": [
+      "images/figure-7-4.png"
+    ],
+    "review_state": "existing figure needs fit/alt review",
+    "visual_type": "to be selected from explanatory purpose"
+  },
+  {
+    "id": "article:7-x-integrative-exposition",
+    "title": "7.X Integrative exposition",
+    "path": "pages/7-0-practical-and-transformative-thinking/7-x-integrative-exposition.md",
+    "existing_figure_paths": [
+      "images/v3-dev/method-7-x-integrative-exposition.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "article:8-0-meta-methodological-integration",
+    "title": "8.0 Meta-methodological integration",
+    "path": "pages/8-0-meta-methodological-integration/8-0-meta-methodological-integration.md",
+    "existing_figure_paths": [
+      "images/figure-8-0.png"
+    ],
+    "review_state": "existing figure needs fit/alt review",
+    "visual_type": "to be selected from explanatory purpose"
+  },
+  {
+    "id": "article:8-1-selection-of-intellectual-operations",
+    "title": "8.1 Selection of intellectual operations",
+    "path": "pages/8-0-meta-methodological-integration/8-1-selection-of-intellectual-operations.md",
+    "existing_figure_paths": [
+      "images/figure-8-1.png"
+    ],
+    "review_state": "existing figure needs fit/alt review",
+    "visual_type": "to be selected from explanatory purpose"
+  },
+  {
+    "id": "article:8-2-integration-across-levels-and-perspectives",
+    "title": "8.2 Integration across levels and perspectives",
+    "path": "pages/8-0-meta-methodological-integration/8-2-integration-across-levels-and-perspectives.md",
+    "existing_figure_paths": [
+      "images/figure-8-2.png"
+    ],
+    "review_state": "existing figure needs fit/alt review",
+    "visual_type": "to be selected from explanatory purpose"
+  },
+  {
+    "id": "article:8-3-resolution-of-methodological-conflict",
+    "title": "8.3 Resolution of methodological conflict",
+    "path": "pages/8-0-meta-methodological-integration/8-3-resolution-of-methodological-conflict.md",
+    "existing_figure_paths": [
+      "images/figure-8-3.png"
+    ],
+    "review_state": "existing figure needs fit/alt review",
+    "visual_type": "to be selected from explanatory purpose"
+  },
+  {
+    "id": "article:8-4-synthesis-and-provisional-closure",
+    "title": "8.4 Synthesis and provisional closure",
+    "path": "pages/8-0-meta-methodological-integration/8-4-synthesis-and-provisional-closure.md",
+    "existing_figure_paths": [
+      "images/figure-8-4.png"
+    ],
+    "review_state": "existing figure needs fit/alt review",
+    "visual_type": "to be selected from explanatory purpose"
+  },
+  {
+    "id": "article:8-5-reflexivity-and-meta-methodological-revision",
+    "title": "8.5 Reflexivity and meta-methodological revision",
+    "path": "pages/8-0-meta-methodological-integration/8-5-reflexivity-and-meta-methodological-revision.md",
+    "existing_figure_paths": [
+      "images/v3-dev/method-8-5-reflexivity-and-meta-methodological-revision.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "article:8-6-intersubjective-and-collective-inquiry",
+    "title": "8.6 Intersubjective and collective inquiry",
+    "path": "pages/8-0-meta-methodological-integration/8-6-intersubjective-and-collective-inquiry.md",
+    "existing_figure_paths": [
+      "images/v3-dev/method-8-6-intersubjective-and-collective-inquiry.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "article:8-7-methodological-interoperability",
+    "title": "8.7 Methodological interoperability",
+    "path": "pages/8-0-meta-methodological-integration/8-7-methodological-interoperability.md",
+    "existing_figure_paths": [
+      "images/v3-dev/method-8-7-methodological-interoperability.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "article:8-8-methodological-economy-and-closure",
+    "title": "8.8 Methodological economy and closure",
+    "path": "pages/8-0-meta-methodological-integration/8-8-methodological-economy-and-closure.md",
+    "existing_figure_paths": [
+      "images/v3-dev/method-8-8-methodological-economy-and-closure.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "article:8-9-methodological-validation",
+    "title": "8.9 Methodological validation",
+    "path": "pages/8-0-meta-methodological-integration/8-9-methodological-validation.md",
+    "existing_figure_paths": [
+      "images/figure-8-5.png"
+    ],
+    "review_state": "existing figure needs fit/alt review",
+    "visual_type": "to be selected from explanatory purpose"
+  },
+  {
+    "id": "article:8-x-integrative-exposition",
+    "title": "8.X Integrative exposition",
+    "path": "pages/8-0-meta-methodological-integration/8-x-integrative-exposition.md",
+    "existing_figure_paths": [
+      "images/v3-dev/method-8-x-integrative-exposition.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "article:9-0-applied-synthesis-and-use-of-the-reference-architecture",
+    "title": "9.0 Applied synthesis and use of the reference architecture",
+    "path": "pages/9-0-applied-synthesis-and-use-of-the-reference-architecture/9-0-applied-synthesis-and-use-of-the-reference-architecture.md",
+    "existing_figure_paths": [
+      "images/v3-dev/method-9-0-applied-synthesis-and-use-of-the-reference-architecture.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "flow"
+  },
+  {
+    "id": "article:9-1-worked-inquiry-housing-provision",
+    "title": "9.1 Worked inquiry — housing provision",
+    "path": "pages/9-0-applied-synthesis-and-use-of-the-reference-architecture/9-1-worked-inquiry-housing-provision.md",
+    "existing_figure_paths": [
+      "images/figure-9-1.png"
+    ],
+    "review_state": "existing figure needs fit/alt review",
+    "visual_type": "to be selected from explanatory purpose"
+  },
+  {
+    "id": "article:9-2-navigating-the-domains-during-inquiry",
+    "title": "9.2 Navigating the domains during inquiry",
+    "path": "pages/9-0-applied-synthesis-and-use-of-the-reference-architecture/9-2-navigating-the-domains-during-inquiry.md",
+    "existing_figure_paths": [
+      "images/figure-9-2.png"
+    ],
+    "review_state": "existing figure needs fit/alt review",
+    "visual_type": "to be selected from explanatory purpose"
+  },
+  {
+    "id": "article:9-3-intellectual-outcomes-rather-than-formal-deliverables",
+    "title": "9.3 Intellectual outcomes rather than formal deliverables",
+    "path": "pages/9-0-applied-synthesis-and-use-of-the-reference-architecture/9-3-intellectual-outcomes-rather-than-formal-deliverables.md",
+    "existing_figure_paths": [
+      "images/v3-dev/method-9-3-intellectual-outcomes-rather-than-formal-deliverables.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "article:9-4-development-and-revision-of-the-body-of-knowledge",
+    "title": "9.4 Development and revision of the body of knowledge",
+    "path": "pages/9-0-applied-synthesis-and-use-of-the-reference-architecture/9-4-development-and-revision-of-the-body-of-knowledge.md",
+    "existing_figure_paths": [
+      "images/v3-dev/method-9-4-development-and-revision-of-the-body-of-knowledge.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "flow"
+  },
+  {
+    "id": "article:9-5-worked-decision-who-should-control-the-work-schedule",
+    "title": "9.5 Worked decision — who should control the work schedule?",
+    "path": "pages/9-0-applied-synthesis-and-use-of-the-reference-architecture/9-5-worked-decision-who-should-control-the-work-schedule.md",
+    "existing_figure_paths": [
+      "images/figure-9-3.png"
+    ],
+    "review_state": "existing figure needs fit/alt review",
+    "visual_type": "to be selected from explanatory purpose"
+  },
+  {
+    "id": "article:9-6-selecting-a-method-when-inquiry-stalls",
+    "title": "9.6 Selecting a method when inquiry stalls",
+    "path": "pages/9-0-applied-synthesis-and-use-of-the-reference-architecture/9-6-selecting-a-method-when-inquiry-stalls.md",
+    "existing_figure_paths": [
+      "images/figure-9-4.png"
+    ],
+    "review_state": "existing figure needs fit/alt review",
+    "visual_type": "to be selected from explanatory purpose"
+  },
+  {
+    "id": "article:9-7-a-reusable-form-of-argument",
+    "title": "9.7 A reusable form of argument",
+    "path": "pages/9-0-applied-synthesis-and-use-of-the-reference-architecture/9-7-a-reusable-form-of-argument.md",
+    "existing_figure_paths": [
+      "images/figure-9-5.png"
+    ],
+    "review_state": "existing figure needs fit/alt review",
+    "visual_type": "to be selected from explanatory purpose"
+  },
+  {
+    "id": "article:9-8-assessing-the-quality-of-an-inquiry",
+    "title": "9.8 Assessing the quality of an inquiry",
+    "path": "pages/9-0-applied-synthesis-and-use-of-the-reference-architecture/9-8-assessing-the-quality-of-an-inquiry.md",
+    "existing_figure_paths": [
+      "images/v3-dev/method-9-8-assessing-the-quality-of-an-inquiry.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "article:9-9-developing-and-testing-ctp",
+    "title": "9.9 Developing and testing CTP",
+    "path": "pages/9-0-applied-synthesis-and-use-of-the-reference-architecture/9-9-developing-and-testing-ctp.md",
+    "existing_figure_paths": [
+      "images/v3-dev/method-9-9-developing-and-testing-ctp.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "article:9-10-worked-adjudication-what-did-the-cooperative-improve",
+    "title": "9.10 Worked adjudication — what did the cooperative improve?",
+    "path": "pages/9-0-applied-synthesis-and-use-of-the-reference-architecture/9-10-worked-adjudication-what-did-the-cooperative-improve.md",
+    "existing_figure_paths": [
+      "images/v3-dev/method-9-10-worked-adjudication-what-did-the-cooperative-improve.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "article:9-11-a-comparative-test-of-the-framework",
+    "title": "9.11 A comparative test of the framework",
+    "path": "pages/9-0-applied-synthesis-and-use-of-the-reference-architecture/9-11-a-comparative-test-of-the-framework.md",
+    "existing_figure_paths": [
+      "images/figure-9-6.png"
+    ],
+    "review_state": "existing figure needs fit/alt review",
+    "visual_type": "to be selected from explanatory purpose"
+  },
+  {
+    "id": "article:10-0-tools-and-techniques-for-thinking-and-analysis",
+    "title": "10.0 Tools and techniques for thinking and analysis",
+    "path": "pages/10-0-tools-and-techniques-for-thinking-and-analysis/10-0-tools-and-techniques-for-thinking-and-analysis.md",
+    "existing_figure_paths": [
+      "images/figure-10-1.png",
+      "images/figure-10-2.png"
+    ],
+    "review_state": "existing figure needs fit/alt review",
+    "visual_type": "to be selected from explanatory purpose"
+  },
+  {
+    "id": "article:10-1-foundations",
+    "title": "10.1 Foundations",
+    "path": "pages/10-0-tools-and-techniques-for-thinking-and-analysis/10-1-foundations.md",
+    "existing_figure_paths": [
+      "images/figure-10-5.png"
+    ],
+    "review_state": "existing figure needs fit/alt review",
+    "visual_type": "to be selected from explanatory purpose"
+  },
+  {
+    "id": "article:10-2-constitution-of-inquiry",
+    "title": "10.2 Constitution of inquiry",
+    "path": "pages/10-0-tools-and-techniques-for-thinking-and-analysis/10-2-constitution-of-inquiry.md",
+    "existing_figure_paths": [
+      "images/v3-dev/method-10-2-constitution-of-inquiry.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "article:10-3-analysis-of-actuality",
+    "title": "10.3 Analysis of actuality",
+    "path": "pages/10-0-tools-and-techniques-for-thinking-and-analysis/10-3-analysis-of-actuality.md",
+    "existing_figure_paths": [
+      "images/v3-dev/method-10-3-analysis-of-actuality.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "article:10-4-critical-interrogation",
+    "title": "10.4 Critical interrogation",
+    "path": "pages/10-0-tools-and-techniques-for-thinking-and-analysis/10-4-critical-interrogation.md",
+    "existing_figure_paths": [
+      "images/v3-dev/method-10-4-critical-interrogation.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "article:10-5-analysis-of-possibility",
+    "title": "10.5 Analysis of possibility",
+    "path": "pages/10-0-tools-and-techniques-for-thinking-and-analysis/10-5-analysis-of-possibility.md",
+    "existing_figure_paths": [
+      "images/v3-dev/method-10-5-analysis-of-possibility.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "article:10-6-evaluation-and-intellectual-judgment",
+    "title": "10.6 Evaluation and intellectual judgment",
+    "path": "pages/10-0-tools-and-techniques-for-thinking-and-analysis/10-6-evaluation-and-intellectual-judgment.md",
+    "existing_figure_paths": [
+      "images/v3-dev/method-10-6-evaluation-and-intellectual-judgment.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "article:10-7-practical-and-transformative-thinking",
+    "title": "10.7 Practical and transformative thinking",
+    "path": "pages/10-0-tools-and-techniques-for-thinking-and-analysis/10-7-practical-and-transformative-thinking.md",
+    "existing_figure_paths": [
+      "images/v3-dev/method-10-7-practical-and-transformative-thinking.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "article:10-8-meta-methodological-integration",
+    "title": "10.8 Meta-methodological integration",
+    "path": "pages/10-0-tools-and-techniques-for-thinking-and-analysis/10-8-meta-methodological-integration.md",
+    "existing_figure_paths": [
+      "images/v3-dev/method-10-8-meta-methodological-integration.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "article:10-9-applied-synthesis-and-use-of-the-reference-architecture",
+    "title": "10.9 Applied synthesis and use of the reference architecture",
+    "path": "pages/10-0-tools-and-techniques-for-thinking-and-analysis/10-9-applied-synthesis-and-use-of-the-reference-architecture.md",
+    "existing_figure_paths": [
+      "images/v3-dev/method-10-9-applied-synthesis-and-use-of-the-reference-architecture.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "flow"
+  },
+  {
+    "id": "article:10-10-reusable-tools-and-working-forms",
+    "title": "10.10 Reusable tools and working forms",
+    "path": "pages/10-0-tools-and-techniques-for-thinking-and-analysis/10-10-reusable-tools-and-working-forms.md",
+    "existing_figure_paths": [
+      "images/figure-10-3.png",
+      "images/figure-10-6.png"
+    ],
+    "review_state": "existing figure needs fit/alt review",
+    "visual_type": "to be selected from explanatory purpose"
+  },
+  {
+    "id": "article:10-11-worked-sequence-from-a-record-to-a-decision",
+    "title": "10.11 Worked sequence from a record to a decision",
+    "path": "pages/10-0-tools-and-techniques-for-thinking-and-analysis/10-11-worked-sequence-from-a-record-to-a-decision.md",
+    "existing_figure_paths": [
+      "images/figure-10-4.png"
+    ],
+    "review_state": "existing figure needs fit/alt review",
+    "visual_type": "to be selected from explanatory purpose"
+  },
+  {
+    "id": "article:conclusion",
+    "title": "Conclusion",
+    "path": "pages/conclusion/conclusion.md",
+    "existing_figure_paths": [
+      "images/v3-dev/method-conclusion.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "article:appendix-a-reference-index-for-the-fifteen-extensions",
+    "title": "Appendix A — Reference index for the fifteen extensions",
+    "path": "pages/appendix-a-reference-index-for-the-fifteen-extensions/appendix-a-reference-index-for-the-fifteen-extensions.md",
+    "existing_figure_paths": [],
+    "review_state": "administrative/index page or additional editorial graphic review pending",
+    "visual_type": "to be selected from explanatory purpose"
+  },
+  {
+    "id": "article:appendix-b-index-of-components",
+    "title": "Appendix B — Index of components",
+    "path": "pages/appendix-b-index-of-components/appendix-b-index-of-components.md",
+    "existing_figure_paths": [],
+    "review_state": "administrative/index page or additional editorial graphic review pending",
+    "visual_type": "to be selected from explanatory purpose"
+  },
+  {
+    "id": "article:component-index-continued",
+    "title": "Component index  /  continued",
+    "path": "pages/appendix-b-index-of-components/component-index-continued.md",
+    "existing_figure_paths": [],
+    "review_state": "administrative/index page or additional editorial graphic review pending",
+    "visual_type": "to be selected from explanatory purpose"
+  },
+  {
+    "id": "article:component-index-continued-2",
+    "title": "Component index  /  continued",
+    "path": "pages/appendix-b-index-of-components/component-index-continued-2.md",
+    "existing_figure_paths": [],
+    "review_state": "administrative/index page or additional editorial graphic review pending",
+    "visual_type": "to be selected from explanatory purpose"
+  },
+  {
+    "id": "article:component-index-continued-3",
+    "title": "Component index  /  continued",
+    "path": "pages/appendix-b-index-of-components/component-index-continued-3.md",
+    "existing_figure_paths": [],
+    "review_state": "administrative/index page or additional editorial graphic review pending",
+    "visual_type": "to be selected from explanatory purpose"
+  },
+  {
+    "id": "article:appendix-c-document-history-and-editorial-notes",
+    "title": "Appendix C — Document history and editorial notes",
+    "path": "pages/appendix-c-document-history-and-editorial-notes/appendix-c-document-history-and-editorial-notes.md",
+    "existing_figure_paths": [
+      "images/figure-c-1.png"
+    ],
+    "review_state": "existing figure needs fit/alt review",
+    "visual_type": "to be selected from explanatory purpose"
+  },
+  {
+    "id": "article:appendix-d-cross-referenced-glossary",
+    "title": "Appendix D   /   Cross-referenced glossary",
+    "path": "pages/appendix-d-cross-referenced-glossary/appendix-d-cross-referenced-glossary.md",
+    "existing_figure_paths": [],
+    "review_state": "administrative/index page or additional editorial graphic review pending",
+    "visual_type": "to be selected from explanatory purpose"
+  },
+  {
+    "id": "article:a-glossary-index",
+    "title": "A      Glossary index",
+    "path": "pages/appendix-d-cross-referenced-glossary/a-glossary-index.md",
+    "existing_figure_paths": [],
+    "review_state": "administrative/index page or additional editorial graphic review pending",
+    "visual_type": "to be selected from explanatory purpose"
+  },
+  {
+    "id": "article:b-glossary-index",
+    "title": "B      Glossary index",
+    "path": "pages/appendix-d-cross-referenced-glossary/b-glossary-index.md",
+    "existing_figure_paths": [],
+    "review_state": "administrative/index page or additional editorial graphic review pending",
+    "visual_type": "to be selected from explanatory purpose"
+  },
+  {
+    "id": "article:c-glossary-index",
+    "title": "C      Glossary index",
+    "path": "pages/appendix-d-cross-referenced-glossary/c-glossary-index.md",
+    "existing_figure_paths": [],
+    "review_state": "administrative/index page or additional editorial graphic review pending",
+    "visual_type": "to be selected from explanatory purpose"
+  },
+  {
+    "id": "article:d-glossary-index",
+    "title": "D      Glossary index",
+    "path": "pages/appendix-d-cross-referenced-glossary/d-glossary-index.md",
+    "existing_figure_paths": [],
+    "review_state": "administrative/index page or additional editorial graphic review pending",
+    "visual_type": "to be selected from explanatory purpose"
+  },
+  {
+    "id": "article:e-glossary-index",
+    "title": "E      Glossary index",
+    "path": "pages/appendix-d-cross-referenced-glossary/e-glossary-index.md",
+    "existing_figure_paths": [],
+    "review_state": "administrative/index page or additional editorial graphic review pending",
+    "visual_type": "to be selected from explanatory purpose"
+  },
+  {
+    "id": "article:f-glossary-index",
+    "title": "F      Glossary index",
+    "path": "pages/appendix-d-cross-referenced-glossary/f-glossary-index.md",
+    "existing_figure_paths": [],
+    "review_state": "administrative/index page or additional editorial graphic review pending",
+    "visual_type": "to be selected from explanatory purpose"
+  },
+  {
+    "id": "article:h-glossary-index",
+    "title": "H      Glossary index",
+    "path": "pages/appendix-d-cross-referenced-glossary/h-glossary-index.md",
+    "existing_figure_paths": [],
+    "review_state": "administrative/index page or additional editorial graphic review pending",
+    "visual_type": "to be selected from explanatory purpose"
+  },
+  {
+    "id": "article:i-glossary-index",
+    "title": "I      Glossary index",
+    "path": "pages/appendix-d-cross-referenced-glossary/i-glossary-index.md",
+    "existing_figure_paths": [],
+    "review_state": "administrative/index page or additional editorial graphic review pending",
+    "visual_type": "to be selected from explanatory purpose"
+  },
+  {
+    "id": "article:l-glossary-index",
+    "title": "L      Glossary index",
+    "path": "pages/appendix-d-cross-referenced-glossary/l-glossary-index.md",
+    "existing_figure_paths": [],
+    "review_state": "administrative/index page or additional editorial graphic review pending",
+    "visual_type": "to be selected from explanatory purpose"
+  },
+  {
+    "id": "article:m-glossary-index",
+    "title": "M      Glossary index",
+    "path": "pages/appendix-d-cross-referenced-glossary/m-glossary-index.md",
+    "existing_figure_paths": [],
+    "review_state": "administrative/index page or additional editorial graphic review pending",
+    "visual_type": "to be selected from explanatory purpose"
+  },
+  {
+    "id": "article:n-glossary-index",
+    "title": "N      Glossary index",
+    "path": "pages/appendix-d-cross-referenced-glossary/n-glossary-index.md",
+    "existing_figure_paths": [],
+    "review_state": "administrative/index page or additional editorial graphic review pending",
+    "visual_type": "to be selected from explanatory purpose"
+  },
+  {
+    "id": "article:o-glossary-index",
+    "title": "O      Glossary index",
+    "path": "pages/appendix-d-cross-referenced-glossary/o-glossary-index.md",
+    "existing_figure_paths": [],
+    "review_state": "administrative/index page or additional editorial graphic review pending",
+    "visual_type": "to be selected from explanatory purpose"
+  },
+  {
+    "id": "article:p-glossary-index",
+    "title": "P      Glossary index",
+    "path": "pages/appendix-d-cross-referenced-glossary/p-glossary-index.md",
+    "existing_figure_paths": [],
+    "review_state": "administrative/index page or additional editorial graphic review pending",
+    "visual_type": "to be selected from explanatory purpose"
+  },
+  {
+    "id": "article:r-glossary-index",
+    "title": "R      Glossary index",
+    "path": "pages/appendix-d-cross-referenced-glossary/r-glossary-index.md",
+    "existing_figure_paths": [],
+    "review_state": "administrative/index page or additional editorial graphic review pending",
+    "visual_type": "to be selected from explanatory purpose"
+  },
+  {
+    "id": "article:s-glossary-index",
+    "title": "S      Glossary index",
+    "path": "pages/appendix-d-cross-referenced-glossary/s-glossary-index.md",
+    "existing_figure_paths": [],
+    "review_state": "administrative/index page or additional editorial graphic review pending",
+    "visual_type": "to be selected from explanatory purpose"
+  },
+  {
+    "id": "article:t-glossary-index",
+    "title": "T      Glossary index",
+    "path": "pages/appendix-d-cross-referenced-glossary/t-glossary-index.md",
+    "existing_figure_paths": [],
+    "review_state": "administrative/index page or additional editorial graphic review pending",
+    "visual_type": "to be selected from explanatory purpose"
+  },
+  {
+    "id": "article:u-glossary-index",
+    "title": "U      Glossary index",
+    "path": "pages/appendix-d-cross-referenced-glossary/u-glossary-index.md",
+    "existing_figure_paths": [],
+    "review_state": "administrative/index page or additional editorial graphic review pending",
+    "visual_type": "to be selected from explanatory purpose"
+  },
+  {
+    "id": "article:v-glossary-index",
+    "title": "V      Glossary index",
+    "path": "pages/appendix-d-cross-referenced-glossary/v-glossary-index.md",
+    "existing_figure_paths": [],
+    "review_state": "administrative/index page or additional editorial graphic review pending",
+    "visual_type": "to be selected from explanatory purpose"
+  },
+  {
+    "id": "article:w-glossary-index",
+    "title": "W      Glossary index",
+    "path": "pages/appendix-d-cross-referenced-glossary/w-glossary-index.md",
+    "existing_figure_paths": [],
+    "review_state": "administrative/index page or additional editorial graphic review pending",
+    "visual_type": "to be selected from explanatory purpose"
+  },
+  {
+    "id": "article:copyright-licensing-attribution-and-disclaimer",
+    "title": "Copyright, Licensing, Attribution, and Disclaimer",
+    "path": "pages/copyright-licensing-attribution-and-disclaimer/copyright-licensing-attribution-and-disclaimer.md",
+    "existing_figure_paths": [],
+    "review_state": "administrative/index page or additional editorial graphic review pending",
+    "visual_type": "to be selected from explanatory purpose"
+  },
+  {
+    "id": "operation:1.1.1",
+    "title": "Object and description",
+    "path": "pages/1-0-foundations/1-1-ontological-orientation.md",
+    "anchor": "1-1-1-object-and-description",
+    "existing_figure_paths": [
+      "images/v3-dev/method-1-1-1.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "operation:1.1.2",
+    "title": "Identity through change",
+    "path": "pages/1-0-foundations/1-1-ontological-orientation.md",
+    "anchor": "1-1-2-identity-through-change",
+    "existing_figure_paths": [
+      "images/v3-dev/method-1-1-2.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "flow"
+  },
+  {
+    "id": "operation:1.2.1",
+    "title": "Degrees of warrant",
+    "path": "pages/1-0-foundations/1-2-epistemic-fallibilism-and-realism.md",
+    "anchor": "1-2-1-degrees-of-warrant",
+    "existing_figure_paths": [
+      "images/v3-dev/method-1-2-1.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "operation:1.2.2",
+    "title": "Revision conditions",
+    "path": "pages/1-0-foundations/1-2-epistemic-fallibilism-and-realism.md",
+    "anchor": "1-2-2-revision-conditions",
+    "existing_figure_paths": [
+      "images/v3-dev/method-1-2-2.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "flow"
+  },
+  {
+    "id": "operation:1.3.1",
+    "title": "Conditions of exercise",
+    "path": "pages/1-0-foundations/1-3-material-grounding.md",
+    "anchor": "1-3-1-conditions-of-exercise",
+    "existing_figure_paths": [
+      "images/v3-dev/method-1-3-1.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "flow"
+  },
+  {
+    "id": "operation:1.3.2",
+    "title": "Reproduction of capacity",
+    "path": "pages/1-0-foundations/1-3-material-grounding.md",
+    "anchor": "1-3-2-reproduction-of-capacity",
+    "existing_figure_paths": [
+      "images/v3-dev/method-1-3-2.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "flow"
+  },
+  {
+    "id": "operation:1.4.1",
+    "title": "Admission of perspectives",
+    "path": "pages/1-0-foundations/1-4-pluralism-and-non-monism.md",
+    "anchor": "1-4-1-admission-of-perspectives",
+    "existing_figure_paths": [
+      "images/v3-dev/method-1-4-1.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "operation:1.4.2",
+    "title": "Discrimination among claims",
+    "path": "pages/1-0-foundations/1-4-pluralism-and-non-monism.md",
+    "anchor": "1-4-2-discrimination-among-claims",
+    "existing_figure_paths": [
+      "images/v3-dev/method-1-4-2.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "operation:1.5.1",
+    "title": "The evaluative premise",
+    "path": "pages/1-0-foundations/1-5-normative-transparency.md",
+    "anchor": "1-5-1-the-evaluative-premise",
+    "existing_figure_paths": [
+      "images/v3-dev/method-1-5-1.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "flow"
+  },
+  {
+    "id": "operation:1.5.2",
+    "title": "Standing and justification",
+    "path": "pages/1-0-foundations/1-5-normative-transparency.md",
+    "anchor": "1-5-2-standing-and-justification",
+    "existing_figure_paths": [
+      "images/v3-dev/method-1-5-2.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "operation:1.6.1",
+    "title": "Purpose and capability",
+    "path": "pages/1-0-foundations/1-6-technical-rationality-and-intellectual-autonomy.md",
+    "anchor": "1-6-1-purpose-and-capability",
+    "existing_figure_paths": [
+      "images/v3-dev/method-1-6-1.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "operation:1.6.2",
+    "title": "Independence of judgment",
+    "path": "pages/1-0-foundations/1-6-technical-rationality-and-intellectual-autonomy.md",
+    "anchor": "1-6-2-independence-of-judgment",
+    "existing_figure_paths": [
+      "images/v3-dev/method-1-6-2.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "operation:1.7.1",
+    "title": "Recover the observation",
+    "path": "pages/1-0-foundations/1-7-epistemic-warrant.md",
+    "anchor": "1-7-1-recover-the-observation",
+    "existing_figure_paths": [
+      "images/v3-dev/method-1-7-1.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "flow"
+  },
+  {
+    "id": "operation:1.7.2",
+    "title": "Expose the interpretation",
+    "path": "pages/1-0-foundations/1-7-epistemic-warrant.md",
+    "anchor": "1-7-2-expose-the-interpretation",
+    "existing_figure_paths": [
+      "images/v3-dev/method-1-7-2.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "flow"
+  },
+  {
+    "id": "operation:1.7.3",
+    "title": "Justify the inference",
+    "path": "pages/1-0-foundations/1-7-epistemic-warrant.md",
+    "anchor": "1-7-3-justify-the-inference",
+    "existing_figure_paths": [
+      "images/v3-dev/method-1-7-3.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "operation:1.8.1",
+    "title": "Locate access",
+    "path": "pages/1-0-foundations/1-8-the-knowing-subject.md",
+    "anchor": "1-8-1-locate-access",
+    "existing_figure_paths": [
+      "images/v3-dev/method-1-8-1.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "flow"
+  },
+  {
+    "id": "operation:1.8.2",
+    "title": "Elicit tacit expertise",
+    "path": "pages/1-0-foundations/1-8-the-knowing-subject.md",
+    "anchor": "1-8-2-elicit-tacit-expertise",
+    "existing_figure_paths": [
+      "images/v3-dev/method-1-8-2.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "operation:1.8.3",
+    "title": "Practice metacognition",
+    "path": "pages/1-0-foundations/1-8-the-knowing-subject.md",
+    "anchor": "1-8-3-practice-metacognition",
+    "existing_figure_paths": [
+      "images/v3-dev/method-1-8-3.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "operation:2.1.1",
+    "title": "Recover the discrepancy",
+    "path": "pages/2-0-constitution-of-inquiry/2-1-problematization.md",
+    "anchor": "2-1-1-recover-the-discrepancy",
+    "existing_figure_paths": [
+      "images/v3-dev/method-2-1-1.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "flow"
+  },
+  {
+    "id": "operation:2.1.2",
+    "title": "Competing formulations",
+    "path": "pages/2-0-constitution-of-inquiry/2-1-problematization.md",
+    "anchor": "2-1-2-competing-formulations",
+    "existing_figure_paths": [
+      "images/v3-dev/method-2-1-2.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "operation:2.2.1",
+    "title": "Boundary cases",
+    "path": "pages/2-0-constitution-of-inquiry/2-2-conceptual-analysis.md",
+    "anchor": "2-2-1-boundary-cases",
+    "existing_figure_paths": [
+      "images/v3-dev/method-2-2-1.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "operation:2.2.2",
+    "title": "Consequences of definition",
+    "path": "pages/2-0-constitution-of-inquiry/2-2-conceptual-analysis.md",
+    "anchor": "2-2-2-consequences-of-definition",
+    "existing_figure_paths": [
+      "images/v3-dev/method-2-2-2.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "operation:2.3.1",
+    "title": "Locate exclusions",
+    "path": "pages/2-0-constitution-of-inquiry/2-3-boundary-determination.md",
+    "anchor": "2-3-1-locate-exclusions",
+    "existing_figure_paths": [
+      "images/v3-dev/method-2-3-1.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "flow"
+  },
+  {
+    "id": "operation:2.3.2",
+    "title": "Check sensitivity to scope",
+    "path": "pages/2-0-constitution-of-inquiry/2-3-boundary-determination.md",
+    "anchor": "2-3-2-check-sensitivity-to-scope",
+    "existing_figure_paths": [
+      "images/v3-dev/method-2-3-2.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "operation:2.4.1",
+    "title": "Choose the unit",
+    "path": "pages/2-0-constitution-of-inquiry/2-4-abstraction-and-analytical-levels.md",
+    "anchor": "2-4-1-choose-the-unit",
+    "existing_figure_paths": [
+      "images/v3-dev/method-2-4-1.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "operation:2.4.2",
+    "title": "Explain the transition between levels",
+    "path": "pages/2-0-constitution-of-inquiry/2-4-abstraction-and-analytical-levels.md",
+    "anchor": "2-4-2-explain-the-transition-between-levels",
+    "existing_figure_paths": [
+      "images/v3-dev/method-2-4-2.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "flow"
+  },
+  {
+    "id": "operation:2.5.1",
+    "title": "Access and blind spots",
+    "path": "pages/2-0-constitution-of-inquiry/2-5-standpoint-and-interpretive-inquiry.md",
+    "anchor": "2-5-1-access-and-blind-spots",
+    "existing_figure_paths": [
+      "images/v3-dev/method-2-5-1.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "operation:2.5.2",
+    "title": "Interpretation as a cause",
+    "path": "pages/2-0-constitution-of-inquiry/2-5-standpoint-and-interpretive-inquiry.md",
+    "anchor": "2-5-2-interpretation-as-a-cause",
+    "existing_figure_paths": [
+      "images/v3-dev/method-2-5-2.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "flow"
+  },
+  {
+    "id": "operation:2.6.1",
+    "title": "Separate the questions",
+    "path": "pages/2-0-constitution-of-inquiry/2-6-question-classification-and-analytical-purpose.md",
+    "anchor": "2-6-1-separate-the-questions",
+    "existing_figure_paths": [
+      "images/v3-dev/method-2-6-1.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "operation:2.6.2",
+    "title": "Specify an adequate answer",
+    "path": "pages/2-0-constitution-of-inquiry/2-6-question-classification-and-analytical-purpose.md",
+    "anchor": "2-6-2-specify-an-adequate-answer",
+    "existing_figure_paths": [
+      "images/v3-dev/method-2-6-2.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "flow"
+  },
+  {
+    "id": "operation:2.7.1",
+    "title": "Construct by contrast",
+    "path": "pages/2-0-constitution-of-inquiry/2-7-construction-and-transfer-of-abstractions.md",
+    "anchor": "2-7-1-construct-by-contrast",
+    "existing_figure_paths": [
+      "images/v3-dev/method-2-7-1.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "operation:2.7.2",
+    "title": "Restore an exclusion",
+    "path": "pages/2-0-constitution-of-inquiry/2-7-construction-and-transfer-of-abstractions.md",
+    "anchor": "2-7-2-restore-an-exclusion",
+    "existing_figure_paths": [
+      "images/v3-dev/method-2-7-2.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "operation:2.7.3",
+    "title": "Connect levels",
+    "path": "pages/2-0-constitution-of-inquiry/2-7-construction-and-transfer-of-abstractions.md",
+    "anchor": "2-7-3-connect-levels",
+    "existing_figure_paths": [
+      "images/v3-dev/method-2-7-3.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "flow"
+  },
+  {
+    "id": "operation:2.8.1",
+    "title": "Choose the form",
+    "path": "pages/2-0-constitution-of-inquiry/2-8-representation-and-modeling.md",
+    "anchor": "2-8-1-choose-the-form",
+    "existing_figure_paths": [
+      "images/v3-dev/method-2-8-1.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "operation:2.8.2",
+    "title": "Verify the construction",
+    "path": "pages/2-0-constitution-of-inquiry/2-8-representation-and-modeling.md",
+    "anchor": "2-8-2-verify-the-construction",
+    "existing_figure_paths": [
+      "images/v3-dev/method-2-8-2.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "flow"
+  },
+  {
+    "id": "operation:2.8.3",
+    "title": "Validate and stress the inference",
+    "path": "pages/2-0-constitution-of-inquiry/2-8-representation-and-modeling.md",
+    "anchor": "2-8-3-validate-and-stress-the-inference",
+    "existing_figure_paths": [
+      "images/v3-dev/method-2-8-3.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "operation:3.1.1",
+    "title": "Decompose by relation",
+    "path": "pages/3-0-analysis-of-actuality/3-1-structural-thinking.md",
+    "anchor": "3-1-1-decompose-by-relation",
+    "existing_figure_paths": [
+      "images/v3-dev/method-3-1-1.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "flow"
+  },
+  {
+    "id": "operation:3.1.2",
+    "title": "Reconstruct the whole",
+    "path": "pages/3-0-analysis-of-actuality/3-1-structural-thinking.md",
+    "anchor": "3-1-2-reconstruct-the-whole",
+    "existing_figure_paths": [
+      "images/v3-dev/method-3-1-2.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "operation:3.2.1",
+    "title": "Purpose, contribution and beneficiary",
+    "path": "pages/3-0-analysis-of-actuality/3-2-functional-thinking.md",
+    "anchor": "3-2-1-purpose-contribution-and-beneficiary",
+    "existing_figure_paths": [
+      "images/v3-dev/method-3-2-1.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "operation:3.2.2",
+    "title": "Test necessity by removal",
+    "path": "pages/3-0-analysis-of-actuality/3-2-functional-thinking.md",
+    "anchor": "3-2-2-test-necessity-by-removal",
+    "existing_figure_paths": [
+      "images/v3-dev/method-3-2-2.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "operation:3.3.1",
+    "title": "Trace an operation",
+    "path": "pages/3-0-analysis-of-actuality/3-3-technical-and-mechanism-oriented-thinking.md",
+    "anchor": "3-3-1-trace-an-operation",
+    "existing_figure_paths": [
+      "images/v3-dev/method-3-3-1.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "flow"
+  },
+  {
+    "id": "operation:3.3.2",
+    "title": "Look for a missing link",
+    "path": "pages/3-0-analysis-of-actuality/3-3-technical-and-mechanism-oriented-thinking.md",
+    "anchor": "3-3-2-look-for-a-missing-link",
+    "existing_figure_paths": [
+      "images/v3-dev/method-3-3-2.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "flow"
+  },
+  {
+    "id": "operation:3.4.1",
+    "title": "Distinguish stock from usable capacity",
+    "path": "pages/3-0-analysis-of-actuality/3-4-material-thinking.md",
+    "anchor": "3-4-1-distinguish-stock-from-usable-capacity",
+    "existing_figure_paths": [
+      "images/v3-dev/method-3-4-1.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "operation:3.4.2",
+    "title": "Account for renewal",
+    "path": "pages/3-0-analysis-of-actuality/3-4-material-thinking.md",
+    "anchor": "3-4-2-account-for-renewal",
+    "existing_figure_paths": [
+      "images/v3-dev/method-3-4-2.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "flow"
+  },
+  {
+    "id": "operation:3.5.1",
+    "title": "Dependency as an elementary relation",
+    "path": "pages/3-0-analysis-of-actuality/3-5-relational-and-systemic-thinking.md",
+    "anchor": "3-5-1-dependency-as-an-elementary-relation",
+    "existing_figure_paths": [
+      "images/v3-dev/method-3-5-1.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "flow"
+  },
+  {
+    "id": "operation:3.5.2",
+    "title": "Feedback and emergence",
+    "path": "pages/3-0-analysis-of-actuality/3-5-relational-and-systemic-thinking.md",
+    "anchor": "3-5-2-feedback-and-emergence",
+    "existing_figure_paths": [
+      "images/v3-dev/method-3-5-2.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "flow"
+  },
+  {
+    "id": "operation:3.6.1",
+    "title": "Causal roles",
+    "path": "pages/3-0-analysis-of-actuality/3-6-causal-thinking.md",
+    "anchor": "3-6-1-causal-roles",
+    "existing_figure_paths": [
+      "images/v3-dev/method-3-6-1.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "operation:3.6.2",
+    "title": "Rival explanations",
+    "path": "pages/3-0-analysis-of-actuality/3-6-causal-thinking.md",
+    "anchor": "3-6-2-rival-explanations",
+    "existing_figure_paths": [
+      "images/v3-dev/method-3-6-2.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "operation:3.7.1",
+    "title": "Order and delay",
+    "path": "pages/3-0-analysis-of-actuality/3-7-processual-and-temporal-thinking.md",
+    "anchor": "3-7-1-order-and-delay",
+    "existing_figure_paths": [
+      "images/v3-dev/method-3-7-1.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "flow"
+  },
+  {
+    "id": "operation:3.7.2",
+    "title": "Recurrence and accumulation",
+    "path": "pages/3-0-analysis-of-actuality/3-7-processual-and-temporal-thinking.md",
+    "anchor": "3-7-2-recurrence-and-accumulation",
+    "existing_figure_paths": [
+      "images/v3-dev/method-3-7-2.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "operation:3.8.1",
+    "title": "Recover the branch point",
+    "path": "pages/3-0-analysis-of-actuality/3-8-historical-and-contextual-thinking.md",
+    "anchor": "3-8-1-recover-the-branch-point",
+    "existing_figure_paths": [
+      "images/v3-dev/method-3-8-1.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "flow"
+  },
+  {
+    "id": "operation:3.8.2",
+    "title": "Explain persistence",
+    "path": "pages/3-0-analysis-of-actuality/3-8-historical-and-contextual-thinking.md",
+    "anchor": "3-8-2-explain-persistence",
+    "existing_figure_paths": [
+      "images/v3-dev/method-3-8-2.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "operation:3.9.1",
+    "title": "Rules in use",
+    "path": "pages/3-0-analysis-of-actuality/3-9-agent-institutional-and-interpretive-thinking.md",
+    "anchor": "3-9-1-rules-in-use",
+    "existing_figure_paths": [
+      "images/v3-dev/method-3-9-1.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "operation:3.9.2",
+    "title": "Strategic interaction",
+    "path": "pages/3-0-analysis-of-actuality/3-9-agent-institutional-and-interpretive-thinking.md",
+    "anchor": "3-9-2-strategic-interaction",
+    "existing_figure_paths": [
+      "images/v3-dev/method-3-9-2.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "flow"
+  },
+  {
+    "id": "operation:3.10.1",
+    "title": "Describe before explaining",
+    "path": "pages/3-0-analysis-of-actuality/3-10-meaning-experience-and-aesthetic-judgment.md",
+    "anchor": "3-10-1-describe-before-explaining",
+    "existing_figure_paths": [
+      "images/v3-dev/method-3-10-1.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "flow"
+  },
+  {
+    "id": "operation:3.10.2",
+    "title": "Move between part and whole",
+    "path": "pages/3-0-analysis-of-actuality/3-10-meaning-experience-and-aesthetic-judgment.md",
+    "anchor": "3-10-2-move-between-part-and-whole",
+    "existing_figure_paths": [
+      "images/v3-dev/method-3-10-2.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "operation:3.10.3",
+    "title": "Attend to form",
+    "path": "pages/3-0-analysis-of-actuality/3-10-meaning-experience-and-aesthetic-judgment.md",
+    "anchor": "3-10-3-attend-to-form",
+    "existing_figure_paths": [
+      "images/v3-dev/method-3-10-3.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "operation:4.1.1",
+    "title": "Recover the hidden premise",
+    "path": "pages/4-0-critical-interrogation/4-1-assumption-analysis.md",
+    "anchor": "4-1-1-recover-the-hidden-premise",
+    "existing_figure_paths": [
+      "images/v3-dev/method-4-1-1.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "flow"
+  },
+  {
+    "id": "operation:4.1.2",
+    "title": "Vary the premise",
+    "path": "pages/4-0-critical-interrogation/4-1-assumption-analysis.md",
+    "anchor": "4-1-2-vary-the-premise",
+    "existing_figure_paths": [
+      "images/v3-dev/method-4-1-2.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "operation:4.2.1",
+    "title": "Identify the defining relation",
+    "path": "pages/4-0-critical-interrogation/4-2-constitutive-and-parametric-critique.md",
+    "anchor": "4-2-1-identify-the-defining-relation",
+    "existing_figure_paths": [
+      "images/v3-dev/method-4-2-1.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "operation:4.2.2",
+    "title": "Test for thresholds",
+    "path": "pages/4-0-critical-interrogation/4-2-constitutive-and-parametric-critique.md",
+    "anchor": "4-2-2-test-for-thresholds",
+    "existing_figure_paths": [
+      "images/v3-dev/method-4-2-2.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "flow"
+  },
+  {
+    "id": "operation:4.3.1",
+    "title": "Diagnose the tension",
+    "path": "pages/4-0-critical-interrogation/4-3-contradiction-constraint-and-failure-analysis.md",
+    "anchor": "4-3-1-diagnose-the-tension",
+    "existing_figure_paths": [
+      "images/v3-dev/method-4-3-1.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "operation:4.3.2",
+    "title": "Identify a self-undermining tendency",
+    "path": "pages/4-0-critical-interrogation/4-3-contradiction-constraint-and-failure-analysis.md",
+    "anchor": "4-3-2-identify-a-self-undermining-tendency",
+    "existing_figure_paths": [
+      "images/v3-dev/method-4-3-2.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "flow"
+  },
+  {
+    "id": "operation:4.4.1",
+    "title": "Locate leverage",
+    "path": "pages/4-0-critical-interrogation/4-4-power-and-dependency-critique.md",
+    "anchor": "4-4-1-locate-leverage",
+    "existing_figure_paths": [
+      "images/v3-dev/method-4-4-1.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "operation:4.4.2",
+    "title": "Trace the exercise of power",
+    "path": "pages/4-0-critical-interrogation/4-4-power-and-dependency-critique.md",
+    "anchor": "4-4-2-trace-the-exercise-of-power",
+    "existing_figure_paths": [
+      "images/v3-dev/method-4-4-2.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "operation:4.5.1",
+    "title": "Reconstruct the standpoint",
+    "path": "pages/4-0-critical-interrogation/4-5-ideological-and-normative-critique.md",
+    "anchor": "4-5-1-reconstruct-the-standpoint",
+    "existing_figure_paths": [
+      "images/v3-dev/method-4-5-1.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "flow"
+  },
+  {
+    "id": "operation:4.5.2",
+    "title": "Technical underdetermination",
+    "path": "pages/4-0-critical-interrogation/4-5-ideological-and-normative-critique.md",
+    "anchor": "4-5-2-technical-underdetermination",
+    "existing_figure_paths": [
+      "images/v3-dev/method-4-5-2.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "operation:4.6.1",
+    "title": "Seek the hardest case",
+    "path": "pages/4-0-critical-interrogation/4-6-epistemological-critique-and-adversarial-testing.md",
+    "anchor": "4-6-1-seek-the-hardest-case",
+    "existing_figure_paths": [
+      "images/v3-dev/method-4-6-1.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "flow"
+  },
+  {
+    "id": "operation:4.6.2",
+    "title": "Apply symmetry",
+    "path": "pages/4-0-critical-interrogation/4-6-epistemological-critique-and-adversarial-testing.md",
+    "anchor": "4-6-2-apply-symmetry",
+    "existing_figure_paths": [
+      "images/v3-dev/method-4-6-2.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "operation:4.7.1",
+    "title": "Trace the history of the end",
+    "path": "pages/4-0-critical-interrogation/4-7-formation-and-revision-of-objectives.md",
+    "anchor": "4-7-1-trace-the-history-of-the-end",
+    "existing_figure_paths": [
+      "images/v3-dev/method-4-7-1.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "flow"
+  },
+  {
+    "id": "operation:4.7.2",
+    "title": "Vary the choice conditions",
+    "path": "pages/4-0-critical-interrogation/4-7-formation-and-revision-of-objectives.md",
+    "anchor": "4-7-2-vary-the-choice-conditions",
+    "existing_figure_paths": [
+      "images/v3-dev/method-4-7-2.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "operation:4.7.3",
+    "title": "Return the objective to those affected",
+    "path": "pages/4-0-critical-interrogation/4-7-formation-and-revision-of-objectives.md",
+    "anchor": "4-7-3-return-the-objective-to-those-affected",
+    "existing_figure_paths": [
+      "images/v3-dev/method-4-7-3.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "operation:5.1.1",
+    "title": "Generate alternatives by separation",
+    "path": "pages/5-0-analysis-of-possibility/5-1-possibilistic-thinking.md",
+    "anchor": "5-1-1-generate-alternatives-by-separation",
+    "existing_figure_paths": [
+      "images/v3-dev/method-5-1-1.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "flow"
+  },
+  {
+    "id": "operation:5.1.2",
+    "title": "Change the conditions of choice",
+    "path": "pages/5-0-analysis-of-possibility/5-1-possibilistic-thinking.md",
+    "anchor": "5-1-2-change-the-conditions-of-choice",
+    "existing_figure_paths": [
+      "images/v3-dev/method-5-1-2.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "flow"
+  },
+  {
+    "id": "operation:5.2.1",
+    "title": "Construct a credible alternative history",
+    "path": "pages/5-0-analysis-of-possibility/5-2-counterfactual-thinking.md",
+    "anchor": "5-2-1-construct-a-credible-alternative-history",
+    "existing_figure_paths": [
+      "images/v3-dev/method-5-2-1.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "flow"
+  },
+  {
+    "id": "operation:5.2.2",
+    "title": "Check the comparison",
+    "path": "pages/5-0-analysis-of-possibility/5-2-counterfactual-thinking.md",
+    "anchor": "5-2-2-check-the-comparison",
+    "existing_figure_paths": [
+      "images/v3-dev/method-5-2-2.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "operation:5.3.1",
+    "title": "Vary a dimension",
+    "path": "pages/5-0-analysis-of-possibility/5-3-parametric-and-configurational-thinking.md",
+    "anchor": "5-3-1-vary-a-dimension",
+    "existing_figure_paths": [
+      "images/v3-dev/method-5-3-1.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "flow"
+  },
+  {
+    "id": "operation:5.3.2",
+    "title": "Test combinations",
+    "path": "pages/5-0-analysis-of-possibility/5-3-parametric-and-configurational-thinking.md",
+    "anchor": "5-3-2-test-combinations",
+    "existing_figure_paths": [
+      "images/v3-dev/method-5-3-2.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "operation:5.4.1",
+    "title": "Specify the performance requirement",
+    "path": "pages/5-0-analysis-of-possibility/5-4-functional-equivalence-and-substitution.md",
+    "anchor": "5-4-1-specify-the-performance-requirement",
+    "existing_figure_paths": [
+      "images/v3-dev/method-5-4-1.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "operation:5.4.2",
+    "title": "Identify residual differences",
+    "path": "pages/5-0-analysis-of-possibility/5-4-functional-equivalence-and-substitution.md",
+    "anchor": "5-4-2-identify-residual-differences",
+    "existing_figure_paths": [
+      "images/v3-dev/method-5-4-2.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "operation:5.5.1",
+    "title": "Design the handoff",
+    "path": "pages/5-0-analysis-of-possibility/5-5-architectural-and-design-thinking.md",
+    "anchor": "5-5-1-design-the-handoff",
+    "existing_figure_paths": [
+      "images/v3-dev/method-5-5-1.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "flow"
+  },
+  {
+    "id": "operation:5.5.2",
+    "title": "Walk through an exception",
+    "path": "pages/5-0-analysis-of-possibility/5-5-architectural-and-design-thinking.md",
+    "anchor": "5-5-2-walk-through-an-exception",
+    "existing_figure_paths": [
+      "images/v3-dev/method-5-5-2.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "flow"
+  },
+  {
+    "id": "operation:5.6.1",
+    "title": "Classify the obstacle",
+    "path": "pages/5-0-analysis-of-possibility/5-6-modal-differentiation-and-possibility-frontier.md",
+    "anchor": "5-6-1-classify-the-obstacle",
+    "existing_figure_paths": [
+      "images/v3-dev/method-5-6-1.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "operation:5.6.2",
+    "title": "Interrogate the frontier",
+    "path": "pages/5-0-analysis-of-possibility/5-6-modal-differentiation-and-possibility-frontier.md",
+    "anchor": "5-6-2-interrogate-the-frontier",
+    "existing_figure_paths": [
+      "images/v3-dev/method-5-6-2.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "operation:5.7.1",
+    "title": "Work from surprise",
+    "path": "pages/5-0-analysis-of-possibility/5-7-discovery-and-intellectual-creativity.md",
+    "anchor": "5-7-1-work-from-surprise",
+    "existing_figure_paths": [
+      "images/v3-dev/method-5-7-1.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "operation:5.7.2",
+    "title": "Transfer by analogy",
+    "path": "pages/5-0-analysis-of-possibility/5-7-discovery-and-intellectual-creativity.md",
+    "anchor": "5-7-2-transfer-by-analogy",
+    "existing_figure_paths": [
+      "images/v3-dev/method-5-7-2.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "operation:5.7.3",
+    "title": "Create a dimension of choice",
+    "path": "pages/5-0-analysis-of-possibility/5-7-discovery-and-intellectual-creativity.md",
+    "anchor": "5-7-3-create-a-dimension-of-choice",
+    "existing_figure_paths": [
+      "images/v3-dev/method-5-7-3.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "flow"
+  },
+  {
+    "id": "operation:6.1.1",
+    "title": "Trace the evidence",
+    "path": "pages/6-0-evaluation-and-intellectual-judgment/6-1-evidential-and-epistemic-judgment.md",
+    "anchor": "6-1-1-trace-the-evidence",
+    "existing_figure_paths": [
+      "images/v3-dev/method-6-1-1.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "flow"
+  },
+  {
+    "id": "operation:6.1.2",
+    "title": "Judge independence",
+    "path": "pages/6-0-evaluation-and-intellectual-judgment/6-1-evidential-and-epistemic-judgment.md",
+    "anchor": "6-1-2-judge-independence",
+    "existing_figure_paths": [
+      "images/v3-dev/method-6-1-2.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "operation:6.2.1",
+    "title": "Establish a fair baseline",
+    "path": "pages/6-0-evaluation-and-intellectual-judgment/6-2-comparative-and-contextual-judgment.md",
+    "anchor": "6-2-1-establish-a-fair-baseline",
+    "existing_figure_paths": [
+      "images/v3-dev/method-6-2-1.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "operation:6.2.2",
+    "title": "Assess transferability",
+    "path": "pages/6-0-evaluation-and-intellectual-judgment/6-2-comparative-and-contextual-judgment.md",
+    "anchor": "6-2-2-assess-transferability",
+    "existing_figure_paths": [
+      "images/v3-dev/method-6-2-2.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "operation:6.3.1",
+    "title": "Distinguish ends from indicators",
+    "path": "pages/6-0-evaluation-and-intellectual-judgment/6-3-normative-reasoning-and-objective-constitution.md",
+    "anchor": "6-3-1-distinguish-ends-from-indicators",
+    "existing_figure_paths": [
+      "images/v3-dev/method-6-3-1.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "operation:6.3.2",
+    "title": "Set limits on compensation",
+    "path": "pages/6-0-evaluation-and-intellectual-judgment/6-3-normative-reasoning-and-objective-constitution.md",
+    "anchor": "6-3-2-set-limits-on-compensation",
+    "existing_figure_paths": [
+      "images/v3-dev/method-6-3-2.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "operation:6.4.1",
+    "title": "Map objectives by actor",
+    "path": "pages/6-0-evaluation-and-intellectual-judgment/6-4-objective-plurality-and-multi-agent-judgment.md",
+    "anchor": "6-4-1-map-objectives-by-actor",
+    "existing_figure_paths": [
+      "images/v3-dev/method-6-4-1.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "operation:6.4.2",
+    "title": "Examine collective choice",
+    "path": "pages/6-0-evaluation-and-intellectual-judgment/6-4-objective-plurality-and-multi-agent-judgment.md",
+    "anchor": "6-4-2-examine-collective-choice",
+    "existing_figure_paths": [
+      "images/v3-dev/method-6-4-2.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "operation:6.5.1",
+    "title": "Distinguish launch from continuity",
+    "path": "pages/6-0-evaluation-and-intellectual-judgment/6-5-feasibility-viability-and-robustness-reasoning.md",
+    "anchor": "6-5-1-distinguish-launch-from-continuity",
+    "existing_figure_paths": [
+      "images/v3-dev/method-6-5-1.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "operation:6.5.2",
+    "title": "Stress the arrangement",
+    "path": "pages/6-0-evaluation-and-intellectual-judgment/6-5-feasibility-viability-and-robustness-reasoning.md",
+    "anchor": "6-5-2-stress-the-arrangement",
+    "existing_figure_paths": [
+      "images/v3-dev/method-6-5-2.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "flow"
+  },
+  {
+    "id": "operation:6.6.1",
+    "title": "Name the displaced alternative",
+    "path": "pages/6-0-evaluation-and-intellectual-judgment/6-6-trade-off-and-opportunity-reasoning.md",
+    "anchor": "6-6-1-name-the-displaced-alternative",
+    "existing_figure_paths": [
+      "images/v3-dev/method-6-6-1.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "operation:6.6.2",
+    "title": "Test whether the conflict persists",
+    "path": "pages/6-0-evaluation-and-intellectual-judgment/6-6-trade-off-and-opportunity-reasoning.md",
+    "anchor": "6-6-2-test-whether-the-conflict-persists",
+    "existing_figure_paths": [
+      "images/v3-dev/method-6-6-2.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "operation:6.7.1",
+    "title": "Follow incidence",
+    "path": "pages/6-0-evaluation-and-intellectual-judgment/6-7-distributional-and-consequence-analysis.md",
+    "anchor": "6-7-1-follow-incidence",
+    "existing_figure_paths": [
+      "images/v3-dev/method-6-7-1.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "flow"
+  },
+  {
+    "id": "operation:6.7.2",
+    "title": "Examine exposure and remedy",
+    "path": "pages/6-0-evaluation-and-intellectual-judgment/6-7-distributional-and-consequence-analysis.md",
+    "anchor": "6-7-2-examine-exposure-and-remedy",
+    "existing_figure_paths": [
+      "images/v3-dev/method-6-7-2.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "operation:6.8.1",
+    "title": "Align the claims",
+    "path": "pages/6-0-evaluation-and-intellectual-judgment/6-8-epistemic-adjudication.md",
+    "anchor": "6-8-1-align-the-claims",
+    "existing_figure_paths": [
+      "images/v3-dev/method-6-8-1.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "operation:6.8.2",
+    "title": "Weigh discriminating evidence",
+    "path": "pages/6-0-evaluation-and-intellectual-judgment/6-8-epistemic-adjudication.md",
+    "anchor": "6-8-2-weigh-discriminating-evidence",
+    "existing_figure_paths": [
+      "images/v3-dev/method-6-8-2.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "operation:6.8.3",
+    "title": "Issue a bounded judgment",
+    "path": "pages/6-0-evaluation-and-intellectual-judgment/6-8-epistemic-adjudication.md",
+    "anchor": "6-8-3-issue-a-bounded-judgment",
+    "existing_figure_paths": [
+      "images/v3-dev/method-6-8-3.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "operation:6.9.1",
+    "title": "Diagnose the source",
+    "path": "pages/6-0-evaluation-and-intellectual-judgment/6-9-uncertainty-ignorance-and-adaptive-judgment.md",
+    "anchor": "6-9-1-diagnose-the-source",
+    "existing_figure_paths": [
+      "images/v3-dev/method-6-9-1.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "operation:6.9.2",
+    "title": "Match the response",
+    "path": "pages/6-0-evaluation-and-intellectual-judgment/6-9-uncertainty-ignorance-and-adaptive-judgment.md",
+    "anchor": "6-9-2-match-the-response",
+    "existing_figure_paths": [
+      "images/v3-dev/method-6-9-2.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "flow"
+  },
+  {
+    "id": "operation:6.9.3",
+    "title": "Prepare for surprise",
+    "path": "pages/6-0-evaluation-and-intellectual-judgment/6-9-uncertainty-ignorance-and-adaptive-judgment.md",
+    "anchor": "6-9-3-prepare-for-surprise",
+    "existing_figure_paths": [
+      "images/v3-dev/method-6-9-3.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "flow"
+  },
+  {
+    "id": "operation:6.10.1",
+    "title": "Identify the grounds",
+    "path": "pages/6-0-evaluation-and-intellectual-judgment/6-10-meta-ethics-of-evaluation.md",
+    "anchor": "6-10-1-identify-the-grounds",
+    "existing_figure_paths": [
+      "images/v3-dev/method-6-10-1.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "operation:6.10.2",
+    "title": "Specify the force of the claim",
+    "path": "pages/6-0-evaluation-and-intellectual-judgment/6-10-meta-ethics-of-evaluation.md",
+    "anchor": "6-10-2-specify-the-force-of-the-claim",
+    "existing_figure_paths": [
+      "images/v3-dev/method-6-10-2.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "operation:6.10.3",
+    "title": "Interrogate authority",
+    "path": "pages/6-0-evaluation-and-intellectual-judgment/6-10-meta-ethics-of-evaluation.md",
+    "anchor": "6-10-3-interrogate-authority",
+    "existing_figure_paths": [
+      "images/v3-dev/method-6-10-3.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "operation:7.1.1",
+    "title": "Match commitment to evidence",
+    "path": "pages/7-0-practical-and-transformative-thinking/7-1-practical-judgment-and-intervention.md",
+    "anchor": "7-1-1-match-commitment-to-evidence",
+    "existing_figure_paths": [
+      "images/v3-dev/method-7-1-1.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "operation:7.1.2",
+    "title": "Include the consequences of waiting",
+    "path": "pages/7-0-practical-and-transformative-thinking/7-1-practical-judgment-and-intervention.md",
+    "anchor": "7-1-2-include-the-consequences-of-waiting",
+    "existing_figure_paths": [
+      "images/v3-dev/method-7-1-2.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "operation:7.2.1",
+    "title": "Distinguish possession from mobilization",
+    "path": "pages/7-0-practical-and-transformative-thinking/7-2-capability-and-enabling-condition-analysis.md",
+    "anchor": "7-2-1-distinguish-possession-from-mobilization",
+    "existing_figure_paths": [
+      "images/v3-dev/method-7-2-1.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "operation:7.2.2",
+    "title": "Build missing capacity",
+    "path": "pages/7-0-practical-and-transformative-thinking/7-2-capability-and-enabling-condition-analysis.md",
+    "anchor": "7-2-2-build-missing-capacity",
+    "existing_figure_paths": [
+      "images/v3-dev/method-7-2-2.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "flow"
+  },
+  {
+    "id": "operation:7.3.1",
+    "title": "Reason backward from the destination",
+    "path": "pages/7-0-practical-and-transformative-thinking/7-3-strategic-and-transition-thinking.md",
+    "anchor": "7-3-1-reason-backward-from-the-destination",
+    "existing_figure_paths": [
+      "images/v3-dev/method-7-3-1.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "flow"
+  },
+  {
+    "id": "operation:7.3.2",
+    "title": "Reason forward from present agency",
+    "path": "pages/7-0-practical-and-transformative-thinking/7-3-strategic-and-transition-thinking.md",
+    "anchor": "7-3-2-reason-forward-from-present-agency",
+    "existing_figure_paths": [
+      "images/v3-dev/method-7-3-2.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "flow"
+  },
+  {
+    "id": "operation:7.4.1",
+    "title": "Distinguish implementation from theory",
+    "path": "pages/7-0-practical-and-transformative-thinking/7-4-experimental-adaptive-and-reproductive-thinking.md",
+    "anchor": "7-4-1-distinguish-implementation-from-theory",
+    "existing_figure_paths": [
+      "images/v3-dev/method-7-4-1.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "operation:7.4.2",
+    "title": "Test reproduction after support ends",
+    "path": "pages/7-0-practical-and-transformative-thinking/7-4-experimental-adaptive-and-reproductive-thinking.md",
+    "anchor": "7-4-2-test-reproduction-after-support-ends",
+    "existing_figure_paths": [
+      "images/v3-dev/method-7-4-2.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "operation:7.5.1",
+    "title": "Specify the conjecture",
+    "path": "pages/7-0-practical-and-transformative-thinking/7-5-experimental-design-and-iterative-learning.md",
+    "anchor": "7-5-1-specify-the-conjecture",
+    "existing_figure_paths": [
+      "images/v3-dev/method-7-5-1.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "flow"
+  },
+  {
+    "id": "operation:7.5.2",
+    "title": "Choose a learning design",
+    "path": "pages/7-0-practical-and-transformative-thinking/7-5-experimental-design-and-iterative-learning.md",
+    "anchor": "7-5-2-choose-a-learning-design",
+    "existing_figure_paths": [
+      "images/v3-dev/method-7-5-2.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "operation:7.5.3",
+    "title": "Interpret before expanding",
+    "path": "pages/7-0-practical-and-transformative-thinking/7-5-experimental-design-and-iterative-learning.md",
+    "anchor": "7-5-3-interpret-before-expanding",
+    "existing_figure_paths": [
+      "images/v3-dev/method-7-5-3.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "operation:8.1.1",
+    "title": "Identify the decisive uncertainty",
+    "path": "pages/8-0-meta-methodological-integration/8-1-selection-of-intellectual-operations.md",
+    "anchor": "8-1-1-identify-the-decisive-uncertainty",
+    "existing_figure_paths": [
+      "images/v3-dev/method-8-1-1.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "operation:8.1.2",
+    "title": "Know when to switch",
+    "path": "pages/8-0-meta-methodological-integration/8-1-selection-of-intellectual-operations.md",
+    "anchor": "8-1-2-know-when-to-switch",
+    "existing_figure_paths": [
+      "images/v3-dev/method-8-1-2.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "operation:8.2.1",
+    "title": "Build a connecting explanation",
+    "path": "pages/8-0-meta-methodological-integration/8-2-integration-across-levels-and-perspectives.md",
+    "anchor": "8-2-1-build-a-connecting-explanation",
+    "existing_figure_paths": [
+      "images/v3-dev/method-8-2-1.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "flow"
+  },
+  {
+    "id": "operation:8.2.2",
+    "title": "Preserve differences in scope",
+    "path": "pages/8-0-meta-methodological-integration/8-2-integration-across-levels-and-perspectives.md",
+    "anchor": "8-2-2-preserve-differences-in-scope",
+    "existing_figure_paths": [
+      "images/v3-dev/method-8-2-2.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "operation:8.3.1",
+    "title": "Find the exact point of conflict",
+    "path": "pages/8-0-meta-methodological-integration/8-3-resolution-of-methodological-conflict.md",
+    "anchor": "8-3-1-find-the-exact-point-of-conflict",
+    "existing_figure_paths": [
+      "images/v3-dev/method-8-3-1.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "operation:8.3.2",
+    "title": "Choose a way to adjudicate",
+    "path": "pages/8-0-meta-methodological-integration/8-3-resolution-of-methodological-conflict.md",
+    "anchor": "8-3-2-choose-a-way-to-adjudicate",
+    "existing_figure_paths": [
+      "images/v3-dev/method-8-3-2.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "flow"
+  },
+  {
+    "id": "operation:8.4.1",
+    "title": "State the narrowest warranted conclusion",
+    "path": "pages/8-0-meta-methodological-integration/8-4-synthesis-and-provisional-closure.md",
+    "anchor": "8-4-1-state-the-narrowest-warranted-conclusion",
+    "existing_figure_paths": [
+      "images/v3-dev/method-8-4-1.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "operation:8.4.2",
+    "title": "Set a reopening condition",
+    "path": "pages/8-0-meta-methodological-integration/8-4-synthesis-and-provisional-closure.md",
+    "anchor": "8-4-2-set-a-reopening-condition",
+    "existing_figure_paths": [
+      "images/v3-dev/method-8-4-2.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "flow"
+  },
+  {
+    "id": "operation:8.5.1",
+    "title": "Examine the analyst’s influence",
+    "path": "pages/8-0-meta-methodological-integration/8-5-reflexivity-and-meta-methodological-revision.md",
+    "anchor": "8-5-1-examine-the-analysts-influence",
+    "existing_figure_paths": [
+      "images/v3-dev/method-8-5-1.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "operation:8.5.2",
+    "title": "Test the contribution of CTP",
+    "path": "pages/8-0-meta-methodological-integration/8-5-reflexivity-and-meta-methodological-revision.md",
+    "anchor": "8-5-2-test-the-contribution-of-ctp",
+    "existing_figure_paths": [
+      "images/v3-dev/method-8-5-2.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "operation:8.6.1",
+    "title": "Distribute the intellectual work",
+    "path": "pages/8-0-meta-methodological-integration/8-6-intersubjective-and-collective-inquiry.md",
+    "anchor": "8-6-1-distribute-the-intellectual-work",
+    "existing_figure_paths": [
+      "images/v3-dev/method-8-6-1.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "operation:8.6.2",
+    "title": "Protect independent observation",
+    "path": "pages/8-0-meta-methodological-integration/8-6-intersubjective-and-collective-inquiry.md",
+    "anchor": "8-6-2-protect-independent-observation",
+    "existing_figure_paths": [
+      "images/v3-dev/method-8-6-2.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "operation:8.6.3",
+    "title": "Validate across boundaries",
+    "path": "pages/8-0-meta-methodological-integration/8-6-intersubjective-and-collective-inquiry.md",
+    "anchor": "8-6-3-validate-across-boundaries",
+    "existing_figure_paths": [
+      "images/v3-dev/method-8-6-3.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "flow"
+  },
+  {
+    "id": "operation:8.7.1",
+    "title": "Combine contributions",
+    "path": "pages/8-0-meta-methodological-integration/8-7-methodological-interoperability.md",
+    "anchor": "8-7-1-combine-contributions",
+    "existing_figure_paths": [
+      "images/v3-dev/method-8-7-1.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "operation:8.7.2",
+    "title": "Transfer or replace",
+    "path": "pages/8-0-meta-methodological-integration/8-7-methodological-interoperability.md",
+    "anchor": "8-7-2-transfer-or-replace",
+    "existing_figure_paths": [
+      "images/v3-dev/method-8-7-2.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "operation:8.7.3",
+    "title": "Manage conflict",
+    "path": "pages/8-0-meta-methodological-integration/8-7-methodological-interoperability.md",
+    "anchor": "8-7-3-manage-conflict",
+    "existing_figure_paths": [
+      "images/v3-dev/method-8-7-3.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "operation:8.8.1",
+    "title": "Locate the decision boundary",
+    "path": "pages/8-0-meta-methodological-integration/8-8-methodological-economy-and-closure.md",
+    "anchor": "8-8-1-locate-the-decision-boundary",
+    "existing_figure_paths": [
+      "images/v3-dev/method-8-8-1.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "operation:8.8.2",
+    "title": "Compare the next inquiries",
+    "path": "pages/8-0-meta-methodological-integration/8-8-methodological-economy-and-closure.md",
+    "anchor": "8-8-2-compare-the-next-inquiries",
+    "existing_figure_paths": [
+      "images/v3-dev/method-8-8-2.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "operation:8.8.3",
+    "title": "Close proportionately",
+    "path": "pages/8-0-meta-methodological-integration/8-8-methodological-economy-and-closure.md",
+    "anchor": "8-8-3-close-proportionately",
+    "existing_figure_paths": [
+      "images/v3-dev/method-8-8-3.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "operation:8.9.1",
+    "title": "Make a limited claim",
+    "path": "pages/8-0-meta-methodological-integration/8-9-methodological-validation.md",
+    "anchor": "8-9-1-make-a-limited-claim",
+    "existing_figure_paths": [
+      "images/v3-dev/method-8-9-1.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "flow"
+  },
+  {
+    "id": "operation:8.9.2",
+    "title": "Separate method from practitioner",
+    "path": "pages/8-0-meta-methodological-integration/8-9-methodological-validation.md",
+    "anchor": "8-9-2-separate-method-from-practitioner",
+    "existing_figure_paths": [
+      "images/v3-dev/method-8-9-2.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "operation:8.9.3",
+    "title": "Test contribution and cost",
+    "path": "pages/8-0-meta-methodological-integration/8-9-methodological-validation.md",
+    "anchor": "8-9-3-test-contribution-and-cost",
+    "existing_figure_paths": [
+      "images/v3-dev/method-8-9-3.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "article:mode-of-coordination-and-the-origin-of-ctpbok",
+    "title": "The Mode of Coordination and the origin of the CTPBOK",
+    "path": "pages/introduction-to-the-critical-technical-pluralism-body-of-knowledge-ctpbok/mode-of-coordination-and-the-origin-of-ctpbok.md",
+    "existing_figure_paths": [
+      "images/v3-dev/coordination-cost-redistribution.png"
+    ],
+    "review_state": "integrated draft; visual inspection; rendered browser QA pending",
+    "visual_type": "comparative mechanism and cost accounting flow"
+  },
+  {
+    "id": "article:practitioner-pathways",
+    "title": "Practitioner Pathways",
+    "path": "pages/site/practitioner-pathways.md",
+    "existing_figure_paths": [
+      "images/v3-dev/method-practitioner-pathways.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "article:scholarly-reading-map",
+    "title": "Scholarly Reading Map",
+    "path": "pages/site/scholarly-reading-map.md",
+    "existing_figure_paths": [
+      "images/v3-dev/method-scholarly-reading-map.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "article:adjacent-operations",
+    "title": "Adjacent Operations",
+    "path": "pages/site/adjacent-operations.md",
+    "existing_figure_paths": [
+      "images/v3-dev/method-adjacent-operations.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "compare"
+  },
+  {
+    "id": "article:computational-reference",
+    "title": "Computational Reference",
+    "path": "pages/site/computational-reference.md",
+    "existing_figure_paths": [
+      "images/v3-dev/method-computational-reference.png"
+    ],
+    "review_state": "new draft graphic integrated; rendered browser QA pending",
+    "visual_type": "flow"
+  }
+]

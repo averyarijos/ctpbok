@@ -8,6 +8,12 @@ folder: 1-0-foundations
 
 ## 1.5 Normative transparency
 
+[Scholarly context and related literature](scholarly-reading-map.html#lineage-1-5).
+
+![Consider 1.5.1 The evaluative premise in relation to 1.5.2 Standing and justification; outcome: Normative transparency — complementary focus areas.](images/v3-dev/method-1-5-normative-transparency.png)
+
+*Analytical aid: Consider 1.5.1 The evaluative premise in relation to 1.5.2 Standing and justification; outcome: Normative transparency — complementary focus areas.*
+
 **Whose values guide this decision?**
 
 [**Quick reference   /   Table 10.1.5**](10-1-foundations.html#table-10-1-5-normative-transparency-1-5)     /     [**Normative transparency**](n-glossary-index.html#n-glossary-index)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
@@ -31,6 +37,10 @@ This component becomes central wherever a metric, target, ranking, eligibility r
 Within Domain 1, normative transparency sits between pluralism (1.4), which admits rival accounts, and technical rationality (1.6), which examines means and ends; it supplies the standards by which rival accounts are judged better or worse, and it prepares the ground for 4.5, where contested objectives are traced to their formation, and 6.3, where evaluative premises and distributional consequences must be made explicit in judgment. Its output is not a verdict on which values are correct. It is a judgment whose premises are visible enough to be argued with.
 
 ### 1.5.1 The evaluative premise
+
+![Proposed improvement; Explicit criterion and value premise; Transparent evaluative judgment.](images/v3-dev/method-1-5-1.png)
+
+*Analytical aid: Proposed improvement; Explicit criterion and value premise; Transparent evaluative judgment.*
 
 [**Quick reference  1.5.1**](10-1-foundations.html#table-10-1-5-normative-transparency-1-5)      /      [**Review questions**](1-5-normative-transparency.html#1-5-1-the-evaluative-premise)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 
@@ -93,6 +103,10 @@ What is called good or bad, by what criterion? Can the metric improve while the 
 **Completion check.**  The review is complete when premise, criterion, metric, priority, and one excluded option are written down. Reopen the inquiry when metric, population, or goal changes.
 
 ### 1.5.2 Standing and justification
+
+![Consider Authority to set standard in relation to Affected parties' standing and reasons; outcome: Justifiable or contested evaluation.](images/v3-dev/method-1-5-2.png)
+
+*Analytical aid: Consider Authority to set standard in relation to Affected parties' standing and reasons; outcome: Justifiable or contested evaluation.*
 
 [**Quick reference  1.5.2**](10-1-foundations.html#table-10-1-5-normative-transparency-1-5)      /      [**Review questions**](1-5-normative-transparency.html#1-5-2-standing-and-justification)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 

@@ -1,0 +1,46 @@
+name: CTPBOK v3 candidate checks (no deployment)
+on:
+  workflow_dispatch:
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  validate:
+    if: github.event_name == 'workflow_dispatch' || startsWith(github.head_ref, 'v3-')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Open pinned v2 source for independent comparison
+        run: git worktree add --detach "$RUNNER_TEMP/ctpbok-v2" 5e9dbb49408e6790d481a8d3f4ce75adcdae38ca
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install jsonschema Pillow
+      - name: Decode figures and registry bundle
+        run: python tools/decode_images.py
+      - name: Validate source-derived registry and candidate
+        run: |
+          python tools/v3/validate_registry.py --root "$RUNNER_TEMP/ctpbok-v2" --data data/v3.0-dev --report data/v3.0-dev/validation.json
+          python tools/v3/audit_candidate.py --baseline "$RUNNER_TEMP/ctpbok-v2" --overlay .
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: |
+          node --check assets/js/site.js
+          node tools/v3/test_sidebar.cjs
+          node tools/v3/test_search.cjs
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: '3.3'
+          bundler-cache: true
+      - name: Build site without deploy permissions
+        run: bundle exec jekyll build --baseurl /ctpbok
+        env:
+          JEKYLL_ENV: production
+      - uses: actions/upload-artifact@v4
+        with:
+          name: v3-review-site
+          path: _site

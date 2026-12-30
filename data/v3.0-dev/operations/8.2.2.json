@@ -1,0 +1,127 @@
+{
+  "id": "8.2.2",
+  "name": "Preserve differences in scope",
+  "domain_id": "8.0",
+  "component_id": "8.2",
+  "source": {
+    "edition": "2.0",
+    "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+    "path": "pages/8-0-meta-methodological-integration/8-2-integration-across-levels-and-perspectives.md",
+    "blob_sha": "4c03aaf2b67a8a2fea4b0e7cfecf74ed152be872",
+    "line_start": 97,
+    "line_end": 156,
+    "route": "8-2-integration-across-levels-and-perspectives.html#8-2-2-preserve-differences-in-scope"
+  },
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "status": "draft normalized natural-language contract; formal semantics and author review pending",
+  "source_fields": {
+    "in_practice": "A first-person account can establish what a rule meant to someone without estimating prevalence, and an aggregate estimate can establish a pattern without explaining its meaning. Preserve both contributions at their actual size, and identify what remains unknown between them.",
+    "definition": "Preserving differences in scope is the boundary-keeping operation that tags each finding with the population, place, period, and claim type its support actually covers, aligns findings only where meaning survives alignment, and names the residue that no included account establishes. It differs from 8.2.1, which builds passages between levels: this operation ensures that claims are not resized to ease that passage, and it leaves genuinely incompatible claims in the same scope to 8.3. Preserve the originating scope of each claim; note which implications are cross-level hypotheses rather than established findings.",
+    "purpose": "Integration tempts practitioners to spend each account's warrant on questions it cannot answer: testimony becomes prevalence, an average becomes meaning, one site becomes a system. Each move feels like synthesis and is a scope violation, corrosive because it borrows credibility — the conclusion inherits authority from evidence that never addressed it. This operation keeps each contribution at its actual size, so integration adds connection without counterfeiting warrant.\n\nIt is 8.2's boundary-keeping half: 8.2.1 builds passages between levels; this ensures claims at each end are not resized to ease the passage. It draws on claim discrimination (6.2) and 1.8 — what an observer could perceive from their position — and hands off to 8.4 and 8.7. Bounded claims combine more strongly because each warrant stays intact.",
+    "key_distinctions": "Scope is a claim's reach: the population, period, place, and conditions its support covers. Prevalence, meaning, mechanism, and evaluation are distinct claim types, and evidence for one is not evidence for another without stated bridging reasoning.\n\nAlignment restates findings in common units where meaning survives; forced commensuration, by contrast, converts them to a common metric and destroys the informative distinction. A scope-specific exception qualifies a broader claim from within its boundary without refuting it. And what an account omits by design is not what it contradicts.",
+    "applicability_guidance": "Use it whenever findings from different methods, levels, or positions enter one account — nearly every synthesis, report, or recommendation. It is indispensable when testimony and statistics seem to conflict, since apparent conflicts often dissolve into scope differences, and when prevalence questions are put to meaning evidence or the reverse. Quick use tags each claim: who, where, when, under what conditions. Do not dissolve genuine conflict with it: incompatible claims in the same scope need 8.3 adjudication.",
+    "input_guidance": "You need (1) each finding with original units, population, period, and method; (2) the claim type it supports; (3) production conditions, including who could not appear in it; and (4) the conclusion the synthesis must support, against which scope is checked. A finding stripped of scope — a percentage without a denominator, a quotation without a position — has unknown reach: recover provenance or restrict it to labeled illustration. Unmarked assumed scope turns a gap into a hidden premise.",
+    "procedure_guidance": "**1.**\tTag each finding's scope before combining: population, place, period, unit, claim type. Untaggable findings are flagged, not upgraded.\n\n**2.**\tAlign units, time, and population where meaning is preserved, recording each alignment decision; each is a small interpretation.\n\n**3.**\tWhere alignment changes meaning, retain findings separately and say why. Recorded acceptances and coerced acceptance are not two measures of one thing.\n\n**4.**\tCheck each intended conclusion against findings whose scope covers it. Unsupported conclusions are narrowed, marked hypotheses, or assigned to further inquiry.\n\n**5.**\tState scope-specific exceptions and their relation to broader claims — qualification, boundary condition, or contradiction for 8.3. Never average exceptions away.\n\n**6.**\tName the residue: prevalence no testimony estimated, meaning no aggregate explained, population no method reached. It is part of the output.\n\n**7.**\tRe-read for scope drift, where bounded findings do unbounded work in summary sentences detached from their tags.",
+    "tools_and_techniques": "Section 10 recommends scope comparison: align units, time, and population where justified; retain findings separately where alignment changes meaning. Its distortion is pedantry — tags beyond where they protect an inference become checklist ritual; the test is whether a tag could change a conclusion.\n\nImplied companions: claim-type sorting, denominator checks, provenance tracing. Substitution rule: another tool is acceptable when it preserves the inference — no claim used beyond its supported reach — and fits the setting better. In a meeting, \"who does that number cover, and who is missing?\" may beat a scope table nobody reads.",
+    "output_and_quality_guidance": "Output: shared conclusions where scopes overlap, scope-specific exceptions where they do not, and an explicit residue of unknowns. It passes if conclusions trace to in-scope findings, exceptions survive summarization, and readers can tell which claim types are and are not established. Agreement manufactured by stretching each account to meet the other fails, however harmonious. A complete negative result — findings not combinable without distortion — is valid, directing inquiry to the bridging evidence required.",
+    "worked_example": "A scheduling application's records show most shift swaps approved within a day; management calls the system flexible. Night-shift workers interviewed call swaps effectively unavailable: approval is fast, but a cap bars additional night shifts, so requests are never submitted. The aggregate establishes approval speed among submitted requests, silently excluding deterred ones. The interviews establish what flexibility meant from that position and identify the cap as mechanism, but estimate no prevalence.\n\nAt their scopes, the findings compose: responsiveness within a boundary night-shift workers experience as binding. The synthesis names the unknown — how much demand is deterred, where else caps bind — and directs inquiry there. Averaging into \"mixed views on flexibility\" destroys pattern and meaning; dismissing interviews as anecdotal mistakes a scope boundary for a refutation.",
+    "failure_modes_and_corrections": "In testimony inflation, one account is spent as if it estimated prevalence. In aggregate ventriloquism, a pattern is made to speak of meaning or motive. In denominator disappearance, percentages travel without the population they describe. In exception absorption, qualifying cases are summarized away. In false harmony, scopes are stretched until the accounts agree. The CTP-specific failures are scope-tagging as decoration, recorded and then ignored in the synthesis sentence, and incommensurability invoked to avoid combinations that scope comparison would permit.",
+    "limits_and_handoffs": "Scope discipline can be weaponized: impossible scope-matching may be demanded in order to exclude testimony, or patterns fragmented into exceptions until nothing general survives. The correctives are symmetry — the same scrutiny for favored and disfavored accounts — and recognition that bounded claims can support broader conclusions when the bridging reasoning is stated and supported.\n\nThe operation cannot supply missing bridging evidence; it hands that need to 8.1. Under the handoff rule, findings enter synthesis at their established scope, and broader conclusions must show the reasoning that carries the extra distance.",
+    "review_and_closure": "What does each account establish, for whom, where, and when — and what does it not? Where did alignment preserve meaning, and where would it destroy it? What remains unknown?",
+    "completion_check": "The review is complete when conclusions trace to in-scope findings, exceptions and residue are stated, and summaries are checked for drift. Reopening condition: bridging evidence widening a scope, a new population entering the decision, or an alignment found to conceal a meaning-changing difference. Where constitutive scope changes, record the boundary, mediation and warrant before extending the result."
+  },
+  "procedure_steps": [
+    {
+      "number": 1,
+      "text": "Tag each finding's scope before combining: population, place, period, unit, claim type. Untaggable findings are flagged, not upgraded."
+    },
+    {
+      "number": 2,
+      "text": "Align units, time, and population where meaning is preserved, recording each alignment decision; each is a small interpretation."
+    },
+    {
+      "number": 3,
+      "text": "Where alignment changes meaning, retain findings separately and say why. Recorded acceptances and coerced acceptance are not two measures of one thing."
+    },
+    {
+      "number": 4,
+      "text": "Check each intended conclusion against findings whose scope covers it. Unsupported conclusions are narrowed, marked hypotheses, or assigned to further inquiry."
+    },
+    {
+      "number": 5,
+      "text": "State scope-specific exceptions and their relation to broader claims — qualification, boundary condition, or contradiction for 8.3. Never average exceptions away."
+    },
+    {
+      "number": 6,
+      "text": "Name the residue: prevalence no testimony estimated, meaning no aggregate explained, population no method reached. It is part of the output."
+    },
+    {
+      "number": 7,
+      "text": "Re-read for scope drift, where bounded findings do unbounded work in summary sentences detached from their tags."
+    }
+  ],
+  "semantic_metadata": {
+    "question_types": [
+      "integration",
+      "comparative or discriminating inquiry"
+    ],
+    "applicable_objects": [
+      "Local account and warranted scope",
+      "Aggregate pattern and warranted scope"
+    ],
+    "required_inputs": [
+      "separate findings",
+      "scopes, units and conditions",
+      "intended synthesis"
+    ],
+    "optional_inputs": null,
+    "preconditions": [
+      "Use it whenever findings from different methods, levels, or positions enter one account — nearly every synthesis, report, or recommendation. It is indispensable when testimony and statistics seem to conflict, since apparent conflicts often dissolve into scope differences, and when prevalence questions are put to meaning evidence or the reverse. Quick use tags each claim: who, where, when, under what conditions. Do not dissolve genuine conflict with it: incompatible claims in the same scope need 8.3 adjudication."
+    ],
+    "expected_outputs": [
+      "Combined account without scope inflation"
+    ],
+    "output_quality_criteria": [
+      "Output: shared conclusions where scopes overlap, scope-specific exceptions where they do not, and an explicit residue of unknowns. It passes if conclusions trace to in-scope findings, exceptions survive summarization, and readers can tell which claim types are and are not established. Agreement manufactured by stretching each account to meet the other fails, however harmonious. A complete negative result — findings not combinable without distortion — is valid, directing inquiry to the bridging evidence required."
+    ],
+    "applicability_conditions": [
+      "Use it whenever findings from different methods, levels, or positions enter one account — nearly every synthesis, report, or recommendation. It is indispensable when testimony and statistics seem to conflict, since apparent conflicts often dissolve into scope differences, and when prevalence questions are put to meaning evidence or the reverse. Quick use tags each claim: who, where, when, under what conditions. Do not dissolve genuine conflict with it: incompatible claims in the same scope need 8.3 adjudication."
+    ],
+    "exclusion_conditions": [
+      "Scope discipline can be weaponized: impossible scope-matching may be demanded in order to exclude testimony, or patterns fragmented into exceptions until nothing general survives. The correctives are symmetry — the same scrutiny for favored and disfavored accounts — and recognition that bounded claims can support broader conclusions when the bridging reasoning is stated and supported.\n\nThe operation cannot supply missing bridging evidence; it hands that need to 8.1. Under the handoff rule, findings enter synthesis at their established scope, and broader conclusions must show the reasoning that carries the extra distance."
+    ],
+    "dependencies": null,
+    "complementary_operations": [],
+    "alternative_operations": null,
+    "handoff_conditions": [
+      "Scope discipline can be weaponized: impossible scope-matching may be demanded in order to exclude testimony, or patterns fragmented into exceptions until nothing general survives. The correctives are symmetry — the same scrutiny for favored and disfavored accounts — and recognition that bounded claims can support broader conclusions when the bridging reasoning is stated and supported.\n\nThe operation cannot supply missing bridging evidence; it hands that need to 8.1. Under the handoff rule, findings enter synthesis at their established scope, and broader conclusions must show the reasoning that carries the extra distance."
+    ],
+    "epistemic_limitations": [
+      "Scope discipline can be weaponized: impossible scope-matching may be demanded in order to exclude testimony, or patterns fragmented into exceptions until nothing general survives. The correctives are symmetry — the same scrutiny for favored and disfavored accounts — and recognition that bounded claims can support broader conclusions when the bridging reasoning is stated and supported.\n\nThe operation cannot supply missing bridging evidence; it hands that need to 8.1. Under the handoff rule, findings enter synthesis at their established scope, and broader conclusions must show the reasoning that carries the extra distance."
+    ],
+    "completion_criteria": [
+      "The review is complete when conclusions trace to in-scope findings, exceptions and residue are stated, and summaries are checked for drift. Reopening condition: bridging evidence widening a scope, a new population entering the decision, or an alignment found to conceal a meaning-changing difference. Where constitutive scope changes, record the boundary, mediation and warrant before extending the result."
+    ],
+    "reopening_conditions": null
+  },
+  "scholarly_provenance": [
+    {
+      "source_id": "feminist",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Preserve differences in scope: Local account and warranted scope; Aggregate pattern and warranted scope; Combined account without scope inflation. Component-level rationale: Integrates different levels and situated accounts via warranted connecting processes while preserving scopes. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    },
+    {
+      "source_id": "models",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Preserve differences in scope: Local account and warranted scope; Aggregate pattern and warranted scope; Combined account without scope inflation. Component-level rationale: Integrates different levels and situated accounts via warranted connecting processes while preserving scopes. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    }
+  ],
+  "contract_review": {
+    "input_classification": "provisional information slots; missing evidence must remain explicit",
+    "criteria_form": "natural-language guidance; not machine predicates",
+    "execution_status": "not an executable operation"
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "id": "7.5.3",
+  "name": "Interpret before expanding",
+  "domain_id": "7.0",
+  "component_id": "7.5",
+  "source": {
+    "edition": "2.0",
+    "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+    "path": "pages/7-0-practical-and-transformative-thinking/7-5-experimental-design-and-iterative-learning.md",
+    "blob_sha": "e07cf71244b10eeea4f4278479f4992d4be096bf",
+    "line_start": 175,
+    "line_end": 242,
+    "route": "7-5-experimental-design-and-iterative-learning.html#7-5-3-interpret-before-expanding"
+  },
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "status": "draft normalized natural-language contract; formal semantics and author review pending",
+  "source_fields": {
+    "in_practice": "Check whether the intervention arrived, the mechanism operated, and the outcome changed. Distinguish inconclusive evidence from evidence against a meaningful effect. Preserve failed versions and test revisions on new cases. Give someone authority to halt and repair harm.",
+    "definition": "Interpreting before expanding reads a completed exercise in its prepared sequence — arrival, mechanism, outcome against prior criteria, harms, and rival causes — and classifies the evidence as supporting expansion, revision, repetition, or stopping. It discriminates inconclusive evidence from evidence against a meaningful effect and preserves failed versions so that revisions are tested on new cases.",
+    "purpose": "When results arrive, interpretation is most vulnerable: advocates see vindication, critics see refutation, and expansion rides on the emotional valence of a headline figure. This operation imposes the prepared sequence. First, check delivery and mechanism (7.4.1), because an outcome without arrival proves nothing, while arrival without mechanism movement diagnoses the theory.\n\nSecond, read the outcome against the criteria in 7.5.1 — the consequential improvement and the defeating adverse effect — not criteria invented for the occasion. Third, distinguish inconclusive evidence from evidence against a meaningful effect, because a test too small, short, or contaminated to detect the improvement has not shown it absent. Finally, decide — stop, revise, repeat, or expand — preserving failed versions and testing revisions on new cases.\n\nIt closes 7.5, handing its verdict to 7.1 for commitment, to 7.4.2 for reproduction, and to Domain 5 when revision needs new alternatives.",
+    "key_distinctions": "•\tInconclusive evidence is compatible with both a meaningful effect and none, because of size, duration, contamination, or missing outcomes. It calls for a better test or a decision under uncertainty, not a verdict.\n\n•\tEvidence against a meaningful effect is precise enough to exclude the consequential improvement. It is a genuine negative, ending or fundamentally revising the proposal.\n\n•\tThe mechanism check asks whether the intermediate change occurred. An outcome without the mechanism implicates rival causes; the mechanism without the outcome implicates the theory's second link.\n\n•\tRevision and rescue differ in what happens next. Revision follows a located failure and is tested on new cases, whereas rescue reinterprets the same results until they favor the proposal.\n\n•\tHalt authority is a named party empowered to stop and repair harm, assigned before the pressure to continue builds.",
+    "applicability_guidance": "Use it at every trial's conclusion, before expansion, replication, or abandonment. The signals are expansion on a headline figure without delivery checks, nulls announced as proof of no effect from tests unable to detect one, and harms treated as public-relations problems. Proportionality applies: a rehearsal needs a brief reading, while a pilot informing consequential expansion needs the full sequence, including missing outcomes and spillovers. Do not relitigate pre-fixed criteria; revision is allowed only explicitly, with the original reading preserved.",
+    "input_guidance": "(1) The specification from 7.5.1 and the unsupported-claims statement from 7.5.2. (2) Delivery and exposure records, mechanism observations, and outcome data, including who is missing. (3) Adverse effects assessed against the stop condition. (4) Spillover and contamination evidence. (5) The conditions of achievement — staffing, supervision, and willingness — for reproduction. If outcomes are missing non-randomly, state the effect on the reading, because results over those who remain claim only about those who remain.",
+    "procedure_guidance": "**1.**\tArrival first: did the intervention reach exposed units as designed (7.4.1)? If not, classify before reading outcomes.\n\n**2.**\tMechanism: did the intermediate change occur where arrival was genuine?\n\n**3.**\tRead outcome against pre-stated magnitude: clearly above, precisely below, or inconclusive.\n\n**4.**\tInspect harms against stop condition, missing outcomes, spillovers; headline success with breached stop condition is defeat.\n\n**5.**\tWeigh rival causes — concurrent changes, selection, attention — as energetically as excuses for failure.\n\n**6.**\tDecide stop/revise/repeat/expand by classification: delivery failure → redeliver/redesign; mechanism failure → revise theory; inconclusive → better test or 7.1 decision under uncertainty; exceptional-conditions success → reproduction test (7.4.2) before expansion.\n\n**7.**\tPreserve failed versions; test revisions on new cases, not re-scored old ones; confirm halt-and-repair authority for any continuation.",
+    "tools_and_techniques": "Post-trial review (§10) structures comparison against prior criteria, harm inspection, and the stop, revise, repeat, or expand decision. Its distortion is ceremony: a review held after expansion is already decided.\n\nSchedule it instead as the decision point, with the decision genuinely open. A criteria table — pre-stated threshold, observed result, classification — keeps interpretation honest in contested settings. A missing-outcome audit checks who vanished from the data and why. Substitute formats that force arrival, mechanism, criteria, and harms to be examined before the verdict.",
+    "output_and_quality_guidance": "The output is a learning decision with a recovery action and next test specified. The tests are these: the classification distinguishes inconclusive from negative; expansion, if chosen, states the conditions under which results were achieved and what reproduction requires; and failed versions are preserved and citable. A complete negative result — evidence against a meaningful effect, honestly established — is a successful experiment that saves the cost of expansion. It should be recorded with the same care as a success, so the proposal is not revived later on forgotten evidence.",
+    "worked_example": "The dispatch pilot ends: missed visits fell modestly in alert periods — below threshold, wide uncertainty; timestamps confirm earlier alerts and dispatch, so arrival and mechanism check out; no alert-fatigue breach, but delay rose slightly in comparison periods sharing backup crews — spillover likely understating the effect.\n\nClassification: inconclusive on magnitude, mechanism supported, contamination in a known direction. Neither expand nor abandon: repeat with separated backup pools, longer, including heavier workloads, same criteria; preserve the shared-pool failure in the record. Avoid both misreadings: expanding on a sub-threshold contaminated figure, or declaring alerts \"don't work\" from a test unable to measure its effect.",
+    "failure_modes_and_corrections": "In headline expansion, scaling proceeds on an outcome figure without arrival, mechanism, or criteria checks. In null-as-refutation, an underpowered or contaminated test is treated as evidence of no effect. In criteria drift, success is redefined around whatever moved. In rescue iteration, the proposal is revised and the same cases are re-scored until it passes, instead of revisions being tested on new cases. In harm minimization, breached stop conditions are treated as acceptable costs after the fact, which dissolves the protection specification was meant to provide.",
+    "limits_and_handoffs": "Interpretation cannot exceed the design: unsupported claims stay unsupported however results are read. Nor can it settle whether a confirmed effect is worth its costs, because evaluation, including who bore the cost of error, belongs to Domain 6, and commitment belongs to 7.1. Strict criteria might waste promising messy results, but the inconclusive category and the repeat option preserve promise without inflating it. The handoff rule is that the decision travels with its classification, criteria, and conditions — never as a result stripped of its circumstances.",
+    "review_and_closure": "Did the intervention arrive, the mechanism operate, and the outcome change — each checked separately? Is this inconclusive evidence or evidence against a meaningful effect? Who can halt and repair harm?",
+    "completion_check": "The review is complete when the classification, decision, and next test or recovery action are recorded against prior criteria. Reopen the inquiry when new cases test a revision, reproduction evidence arrives, or harms emerge after expansion."
+  },
+  "procedure_steps": [
+    {
+      "number": 1,
+      "text": "Arrival first: did the intervention reach exposed units as designed (7.4.1)? If not, classify before reading outcomes."
+    },
+    {
+      "number": 2,
+      "text": "Mechanism: did the intermediate change occur where arrival was genuine?"
+    },
+    {
+      "number": 3,
+      "text": "Read outcome against pre-stated magnitude: clearly above, precisely below, or inconclusive."
+    },
+    {
+      "number": 4,
+      "text": "Inspect harms against stop condition, missing outcomes, spillovers; headline success with breached stop condition is defeat."
+    },
+    {
+      "number": 5,
+      "text": "Weigh rival causes — concurrent changes, selection, attention — as energetically as excuses for failure."
+    },
+    {
+      "number": 6,
+      "text": "Decide stop/revise/repeat/expand by classification: delivery failure → redeliver/redesign; mechanism failure → revise theory; inconclusive → better test or 7.1 decision under uncertainty; exceptional-conditions success → reproduction test (7.4.2) before expansion."
+    },
+    {
+      "number": 7,
+      "text": "Preserve failed versions; test revisions on new cases, not re-scored old ones; confirm halt-and-repair authority for any continuation."
+    }
+  ],
+  "semantic_metadata": {
+    "question_types": [
+      "experimental-learning",
+      "comparative or discriminating inquiry"
+    ],
+    "applicable_objects": [
+      "Fidelity and mechanism evidence",
+      "Outcome and uncertainty evidence"
+    ],
+    "required_inputs": [
+      "pilot or experimental evidence",
+      "fidelity and mechanism",
+      "outcome and uncertainty"
+    ],
+    "optional_inputs": null,
+    "preconditions": [
+      "Use it at every trial's conclusion, before expansion, replication, or abandonment. The signals are expansion on a headline figure without delivery checks, nulls announced as proof of no effect from tests unable to detect one, and harms treated as public-relations problems. Proportionality applies: a rehearsal needs a brief reading, while a pilot informing consequential expansion needs the full sequence, including missing outcomes and spillovers. Do not relitigate pre-fixed criteria; revision is allowed only explicitly, with the original reading preserved."
+    ],
+    "expected_outputs": [
+      "Interpret, revise or expand"
+    ],
+    "output_quality_criteria": [
+      "The output is a learning decision with a recovery action and next test specified. The tests are these: the classification distinguishes inconclusive from negative; expansion, if chosen, states the conditions under which results were achieved and what reproduction requires; and failed versions are preserved and citable. A complete negative result — evidence against a meaningful effect, honestly established — is a successful experiment that saves the cost of expansion. It should be recorded with the same care as a success, so the proposal is not revived later on forgotten evidence."
+    ],
+    "applicability_conditions": [
+      "Use it at every trial's conclusion, before expansion, replication, or abandonment. The signals are expansion on a headline figure without delivery checks, nulls announced as proof of no effect from tests unable to detect one, and harms treated as public-relations problems. Proportionality applies: a rehearsal needs a brief reading, while a pilot informing consequential expansion needs the full sequence, including missing outcomes and spillovers. Do not relitigate pre-fixed criteria; revision is allowed only explicitly, with the original reading preserved."
+    ],
+    "exclusion_conditions": [
+      "Interpretation cannot exceed the design: unsupported claims stay unsupported however results are read. Nor can it settle whether a confirmed effect is worth its costs, because evaluation, including who bore the cost of error, belongs to Domain 6, and commitment belongs to 7.1. Strict criteria might waste promising messy results, but the inconclusive category and the repeat option preserve promise without inflating it. The handoff rule is that the decision travels with its classification, criteria, and conditions — never as a result stripped of its circumstances."
+    ],
+    "dependencies": null,
+    "complementary_operations": [],
+    "alternative_operations": null,
+    "handoff_conditions": [
+      "Interpretation cannot exceed the design: unsupported claims stay unsupported however results are read. Nor can it settle whether a confirmed effect is worth its costs, because evaluation, including who bore the cost of error, belongs to Domain 6, and commitment belongs to 7.1. Strict criteria might waste promising messy results, but the inconclusive category and the repeat option preserve promise without inflating it. The handoff rule is that the decision travels with its classification, criteria, and conditions — never as a result stripped of its circumstances."
+    ],
+    "epistemic_limitations": [
+      "Interpretation cannot exceed the design: unsupported claims stay unsupported however results are read. Nor can it settle whether a confirmed effect is worth its costs, because evaluation, including who bore the cost of error, belongs to Domain 6, and commitment belongs to 7.1. Strict criteria might waste promising messy results, but the inconclusive category and the repeat option preserve promise without inflating it. The handoff rule is that the decision travels with its classification, criteria, and conditions — never as a result stripped of its circumstances."
+    ],
+    "completion_criteria": [
+      "The review is complete when the classification, decision, and next test or recovery action are recorded against prior criteria. Reopen the inquiry when new cases test a revision, reproduction evidence arrives, or harms emerge after expansion."
+    ],
+    "reopening_conditions": null
+  },
+  "scholarly_provenance": [
+    {
+      "source_id": "experiment",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Interpret before expanding: Fidelity and mechanism evidence; Outcome and uncertainty evidence; Interpret, revise or expand. Component-level rationale: Tests conjectures through appropriate learning designs and fidelity, outcome and mechanism evidence; experimental controls cannot suit every setting. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    },
+    {
+      "source_id": "validation",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Interpret before expanding: Fidelity and mechanism evidence; Outcome and uncertainty evidence; Interpret, revise or expand. Component-level rationale: Tests conjectures through appropriate learning designs and fidelity, outcome and mechanism evidence; experimental controls cannot suit every setting. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    }
+  ],
+  "contract_review": {
+    "input_classification": "provisional information slots; missing evidence must remain explicit",
+    "criteria_form": "natural-language guidance; not machine predicates",
+    "execution_status": "not an executable operation"
+  }
+}

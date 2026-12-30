@@ -8,6 +8,8 @@ folder: 7-0-practical-and-transformative-thinking
 
 ## 7.5 Experimental design and iterative learning
 
+[Scholarly context and related literature](scholarly-reading-map.html#lineage-7-5).
+
 ![Figure 7.4   A successful local pilot demonstrates delivery under the tested conditions. Attributing its results to a particular change requires a credible comparison (§7.5).](images/figure-7-4.png)
 
 **Figure 7.4**   A successful local pilot demonstrates delivery under the tested conditions. Attributing its results to a particular change requires a credible comparison (§7.5).
@@ -33,6 +35,10 @@ Interpreting before expanding (7.5.3) reads results against prior criteria, dist
 The component becomes central wherever action is justified by claimed learning — service redesigns, organizing tactics, workplace changes, policy pilots — and wherever a single trial is asked to carry an expansion decision. It also protects negative results: a well-specified, well-designed test that excludes a meaningful effect has done real work, saving the costs of expansion and freeing resources for alternatives from Domain 5. Learning, here, includes learning to stop.
 
 ### 7.5.1 Specify the conjecture
+
+![Intervention and comparator; Expected intermediate mechanism and outcome; Testable conjecture and threshold.](images/v3-dev/method-7-5-1.png)
+
+*Analytical aid: Intervention and comparator; Expected intermediate mechanism and outcome; Testable conjecture and threshold.*
 
 [**Quick reference  7.5.1**](10-7-practical-and-transformative-thinking.html#table-10-7-5-experimental-design-and-iterative-learning-7-5)      /      [**Review questions**](7-5-experimental-design-and-iterative-learning.html#7-5-1-specify-the-conjecture)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 
@@ -101,6 +107,10 @@ What exactly would count as success, failure, and inconclusive — agreed in adv
 **Completion check.**  The review is complete when unit, comparison, period, consequential magnitude, and stop condition are recorded. Reopen only by explicit revision, never by silent drift after results are seen.
 
 ### 7.5.2 Choose a learning design
+
+![Consider Learning question and constraints in relation to Prototype, simulation, pilot or experiment; outcome: Appropriate learning design.](images/v3-dev/method-7-5-2.png)
+
+*Analytical aid: Consider Learning question and constraints in relation to Prototype, simulation, pilot or experiment; outcome: Appropriate learning design.*
 
 [**Quick reference  7.5.2**](10-7-practical-and-transformative-thinking.html#table-10-7-5-experimental-design-and-iterative-learning-7-5)      /      [**Review questions**](7-5-experimental-design-and-iterative-learning.html#7-5-2-choose-a-learning-design)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 
@@ -173,6 +183,10 @@ What exactly can this exercise teach, and what can it not? Who bears the cost of
 **Completion check.**  The review is complete when design, comparison justification, spillover handling, and unsupported claims are recorded. Reopen the inquiry when constraints, obligations, or the learning question change.
 
 ### 7.5.3 Interpret before expanding
+
+![Consider Fidelity and mechanism evidence in relation to Outcome and uncertainty evidence; outcome: Interpret, revise or expand.](images/v3-dev/method-7-5-3.png)
+
+*Analytical aid: Consider Fidelity and mechanism evidence in relation to Outcome and uncertainty evidence; outcome: Interpret, revise or expand.*
 
 [**Quick reference  7.5.3**](10-7-practical-and-transformative-thinking.html#table-10-7-5-experimental-design-and-iterative-learning-7-5)      /      [**Review questions**](7-5-experimental-design-and-iterative-learning.html#7-5-3-interpret-before-expanding)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 

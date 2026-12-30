@@ -8,6 +8,10 @@ folder: 1-0-foundations
 
 ## 1.X Integrative exposition
 
+![Consider Reality, material conditions and subject in relation to Evidence, pluralism and normative premises; outcome: Foundational constraints on inquiry.](images/v3-dev/method-1-x-integrative-exposition.png)
+
+*Analytical aid: Consider Reality, material conditions and subject in relation to Evidence, pluralism and normative premises; outcome: Foundational constraints on inquiry.*
+
 From knowledge to warrant. When two capable observers disagree, reconstruct what each could perceive before weighing their claims. A difference in access can explain their disagreement while leaving the truth of both accounts unsettled.
 
 Constitutive orientation. A methodological reference is a revisable unity of shared definitions and interoperable operations, and can support plural methods and purposes without licensing every conclusion. Its unity at the meta-methodological level does not justify unity at a political, organizational or other substantive level. Assess a proposed constraint at the level where it acts and by its effects on inquiry, agency and revision. The reference itself is subject to this test (§1.4, §8.5).

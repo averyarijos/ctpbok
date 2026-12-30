@@ -1,0 +1,130 @@
+{
+  "id": "8.3.1",
+  "name": "Find the exact point of conflict",
+  "domain_id": "8.0",
+  "component_id": "8.3",
+  "source": {
+    "edition": "2.0",
+    "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+    "path": "pages/8-0-meta-methodological-integration/8-3-resolution-of-methodological-conflict.md",
+    "blob_sha": "649fe26eaf6b1a5f639f9131c39e1bd6f6e5ec6a",
+    "line_start": 37,
+    "line_end": 90,
+    "route": "8-3-resolution-of-methodological-conflict.html#8-3-1-find-the-exact-point-of-conflict"
+  },
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "status": "draft normalized natural-language contract; formal semantics and author review pending",
+  "source_fields": {
+    "in_practice": "Restate each claim using the same population, period, definition, and outcome. Rising output per staff hour and growing total waiting time can coexist when arrivals increase faster than completions.",
+    "definition": "Finding the exact point of conflict is the diagnostic operation that restates rival claims on shared population, period, definition, and outcome, and traces each reasoning chain back to its earliest divergence, in order to discriminate apparent conflict, which dissolves under alignment, from genuine conflict, which survives it. It locates and classifies the disputed proposition; settling it belongs to 8.3.2, and a dissolved conflict shows compatibility, not that either claim is true.",
+    "purpose": "Most methodological conflict is mislocated before it is unresolved. Parties argue about conclusions — \"the program works,\" \"the program fails\" — while their disagreement sits upstream, in a definition, a boundary, a time window, or an unstated premise. This operation moves the dispute to its earliest point of divergence, where it can be examined directly.\n\nIt precedes adjudication (8.3.2) and constrains it: the type of divergence found determines which resolution route is eligible.",
+    "key_distinctions": "An apparent conflict disappears under alignment: the claims concern different populations, periods, or outcomes and can both hold. A genuine conflict survives alignment: on the same population, period, definition, and outcome, both cannot be true. The point of conflict is the earliest proposition or premise where the reasoning chains diverge, not the downstream conclusions where divergence becomes visible. Alignment restates claims in shared terms for comparison; assimilation rewrites one claim in the other's vocabulary and decides the dispute by translation.",
+    "applicability_guidance": "Use it whenever two conclusions appear incompatible and a decision or synthesis depends on which is right, whenever aggregate and experiential accounts seem to contradict, and whenever a dispute has survived one round of exchanging evidence. A quick four-slot alignment suffices for routine cases; full tracing suits high stakes or entrenched disputes. If claims are already aligned and plainly incompatible, proceed to 8.3.2. If one claim is simply unsupported, that is a warrant problem (1.7), not a conflict between equals.",
+    "input_guidance": "Two inputs are needed: (1) the rival conclusions, stated as their proponents would recognize them; and (2) each reasoning chain — definitions, data, population, period, outcome, and inferential steps — as far as it can be reconstructed. Where a chain cannot be reconstructed, as with an unattributed figure or a conclusion without method, record the gap: the conflict is then partly about provenance, and what remains unknowable must be stated rather than filled by charitable invention.",
+    "procedure_guidance": "**1.**\tState each conclusion in one sentence, in its proponent's own terms, before translating anything.\n\n**2.**\tFill the four alignment slots for each claim: population, period, definition, outcome.\n\n**3.**\tRestate both claims using shared slot values where meaning is preserved. Mark every place shared wording forces a choice one side would reject.\n\n**4.**\tTrace each reasoning chain backward to premises, data, and definitions, and locate the earliest divergence.\n\n**5.**\tClassify the divergence: factual, conceptual, causal, boundary, temporal, or evaluative.\n\n**6.**\t**Test whether the aligned claims can both hold.** If so, record the conflict as dissolved, with the conditions under which each claim holds. If not, write the single disputed proposition in a form both sides accept.\n\n**7.**\t**Check the restatement with proponents, or against their texts.** A point of conflict one side does not recognize as its position has been manufactured, not found.",
+    "tools_and_techniques": "Section 10 recommends disagreement tracing: reconstructing both reasoning chains, locating their earliest divergence, and restating downstream claims under a shared premise to see what survives. Its characteristic distortion is false symmetry — treating a well-supported chain and a speculative one as equivalent because both can be diagrammed; annotate each link with its warrant. Substitution rule: another tool is acceptable when it preserves the inference — locating the earliest genuine divergence without distorting either claim — and fits the setting better; a structured conversation in which each side restates the other can substitute in small groups.",
+    "output_and_quality_guidance": "The output is a precise point of conflict: either a dissolved apparent conflict with its scope conditions, or one disputed proposition, classified by type, that both sides recognize. Three tests apply. A proponent should be able to say, 'yes, that is my claim'; the disputed proposition should be narrower than the original conclusions; and removing it should reconcile the downstream disagreement.",
+    "worked_example": "A benefits office reports more applications completed per staff hour this quarter and concludes its new intake software works. A tenant association reports residents waiting longer than ever and concludes it fails. Alignment shows the office's population is completed applications and its outcome throughput; the association's population is all applicants, including those still waiting, and its outcome elapsed time to decision.\n\nOn shared terms both can hold: applications surged, completions per hour rose, and the queue grew because arrivals outpaced completions. The apparent conflict dissolves, replaced by a sharper question: whether throughput gains will overtake arrival growth. Had both sides instead measured median days-to-decision for the same cohort and period and still disagreed, alignment would have confirmed a genuine factual conflict, and no reframing should dissolve it.",
+    "failure_modes_and_corrections": "In compromise by averaging, the difference is split between numbers that measure different things. In assimilation, one side is restated in the other's vocabulary so that it loses by definition. In conclusion-level argument, evidence is exchanged about downstream claims while the upstream divergence goes unexamined. In false balance, both chains are traced as if they were equally warranted. And in checklist ritual, the four slots are filled mechanically while the real divergence sits in an unstated premise that no slot captured.",
+    "limits_and_handoffs": "This operation locates conflict; it does not settle it. Alignment can also conceal power, because whose definitions become the shared frame has already won something, which 8.5.1 must examine. The output must not carry a stronger claim than was established: a dissolved apparent conflict shows compatibility, not that either claim is true.",
+    "review_and_closure": "What exact proposition is in dispute? Are the claims genuinely incompatible once aligned? Would each proponent recognize their restated claim?\n\nThe review is complete when both claims are restated on shared slots or the impossibility is demonstrated, the earliest divergence is named and classified, and the residue passes to 8.3.2 as a typed conflict. Reopening condition: a proponent shows the restatement distorted their claim, or an earlier divergence comes to light.",
+    "completion_check": null
+  },
+  "procedure_steps": [
+    {
+      "number": 1,
+      "text": "State each conclusion in one sentence, in its proponent's own terms, before translating anything."
+    },
+    {
+      "number": 2,
+      "text": "Fill the four alignment slots for each claim: population, period, definition, outcome."
+    },
+    {
+      "number": 3,
+      "text": "Restate both claims using shared slot values where meaning is preserved. Mark every place shared wording forces a choice one side would reject."
+    },
+    {
+      "number": 4,
+      "text": "Trace each reasoning chain backward to premises, data, and definitions, and locate the earliest divergence."
+    },
+    {
+      "number": 5,
+      "text": "Classify the divergence: factual, conceptual, causal, boundary, temporal, or evaluative."
+    },
+    {
+      "number": 6,
+      "text": "**Test whether the aligned claims can both hold.** If so, record the conflict as dissolved, with the conditions under which each claim holds. If not, write the single disputed proposition in a form both sides accept."
+    },
+    {
+      "number": 7,
+      "text": "**Check the restatement with proponents, or against their texts.** A point of conflict one side does not recognize as its position has been manufactured, not found."
+    }
+  ],
+  "semantic_metadata": {
+    "question_types": [
+      "method-conflict",
+      "comparative or discriminating inquiry"
+    ],
+    "applicable_objects": [
+      "Claim A with exact scope",
+      "Claim B with same definitions and comparison"
+    ],
+    "required_inputs": [
+      "disagreeing accounts",
+      "definitions and scope",
+      "apparent conflict"
+    ],
+    "optional_inputs": null,
+    "preconditions": [
+      "Use it whenever two conclusions appear incompatible and a decision or synthesis depends on which is right, whenever aggregate and experiential accounts seem to contradict, and whenever a dispute has survived one round of exchanging evidence. A quick four-slot alignment suffices for routine cases; full tracing suits high stakes or entrenched disputes. If claims are already aligned and plainly incompatible, proceed to 8.3.2. If one claim is simply unsupported, that is a warrant problem (1.7), not a conflict between equals."
+    ],
+    "expected_outputs": [
+      "Actual conflict or compatibility"
+    ],
+    "output_quality_criteria": [
+      "The output is a precise point of conflict: either a dissolved apparent conflict with its scope conditions, or one disputed proposition, classified by type, that both sides recognize. Three tests apply. A proponent should be able to say, 'yes, that is my claim'; the disputed proposition should be narrower than the original conclusions; and removing it should reconcile the downstream disagreement."
+    ],
+    "applicability_conditions": [
+      "Use it whenever two conclusions appear incompatible and a decision or synthesis depends on which is right, whenever aggregate and experiential accounts seem to contradict, and whenever a dispute has survived one round of exchanging evidence. A quick four-slot alignment suffices for routine cases; full tracing suits high stakes or entrenched disputes. If claims are already aligned and plainly incompatible, proceed to 8.3.2. If one claim is simply unsupported, that is a warrant problem (1.7), not a conflict between equals."
+    ],
+    "exclusion_conditions": [
+      "This operation locates conflict; it does not settle it. Alignment can also conceal power, because whose definitions become the shared frame has already won something, which 8.5.1 must examine. The output must not carry a stronger claim than was established: a dissolved apparent conflict shows compatibility, not that either claim is true."
+    ],
+    "dependencies": null,
+    "complementary_operations": [],
+    "alternative_operations": null,
+    "handoff_conditions": [
+      "This operation locates conflict; it does not settle it. Alignment can also conceal power, because whose definitions become the shared frame has already won something, which 8.5.1 must examine. The output must not carry a stronger claim than was established: a dissolved apparent conflict shows compatibility, not that either claim is true.",
+      "6.8.1: Where epistemic rivals were already aligned to a common claim, reuse the matching scope record."
+    ],
+    "epistemic_limitations": [
+      "This operation locates conflict; it does not settle it. Alignment can also conceal power, because whose definitions become the shared frame has already won something, which 8.5.1 must examine. The output must not carry a stronger claim than was established: a dissolved apparent conflict shows compatibility, not that either claim is true."
+    ],
+    "completion_criteria": [
+      "What exact proposition is in dispute? Are the claims genuinely incompatible once aligned? Would each proponent recognize their restated claim?\n\nThe review is complete when both claims are restated on shared slots or the impossibility is demonstrated, the earliest divergence is named and classified, and the residue passes to 8.3.2 as a typed conflict. Reopening condition: a proponent shows the restatement distorted their claim, or an earlier divergence comes to light."
+    ],
+    "reopening_conditions": [
+      "Reopening condition: a proponent shows the restatement distorted their claim, or an earlier divergence comes to light."
+    ]
+  },
+  "scholarly_provenance": [
+    {
+      "source_id": "argument",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Find the exact point of conflict: Claim A with exact scope; Claim B with same definitions and comparison; Actual conflict or compatibility. Component-level rationale: Diagnoses conflicting claims, terms, methods or priorities and selects apt resolution; normative disputes are not reducible to experiments. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    },
+    {
+      "source_id": "pluralism",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Find the exact point of conflict: Claim A with exact scope; Claim B with same definitions and comparison; Actual conflict or compatibility. Component-level rationale: Diagnoses conflicting claims, terms, methods or priorities and selects apt resolution; normative disputes are not reducible to experiments. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    }
+  ],
+  "contract_review": {
+    "input_classification": "provisional information slots; missing evidence must remain explicit",
+    "criteria_form": "natural-language guidance; not machine predicates",
+    "execution_status": "not an executable operation"
+  }
+}

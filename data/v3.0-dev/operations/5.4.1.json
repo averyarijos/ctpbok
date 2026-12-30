@@ -1,0 +1,105 @@
+{
+  "id": "5.4.1",
+  "name": "Specify the performance requirement",
+  "domain_id": "5.0",
+  "component_id": "5.4",
+  "source": {
+    "edition": "2.0",
+    "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+    "path": "pages/5-0-analysis-of-possibility/5-4-functional-equivalence-and-substitution.md",
+    "blob_sha": "7345585cd9d1754b7da2c323d0f2be9bd0b4c788",
+    "line_start": 33,
+    "line_end": 82,
+    "route": "5-4-functional-equivalence-and-substitution.html#5-4-1-specify-the-performance-requirement"
+  },
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "status": "draft normalized natural-language contract; formal semantics and author review pending",
+  "source_fields": {
+    "in_practice": "Define the operation, users, conditions, duration, and acceptable failure. Two channels may both receive maintenance requests during business hours, but that limited equivalence says little about urgent requests or people who cannot use either channel.",
+    "definition": "Specifying the performance requirement states a function without naming its current mechanism, together with its users, conditions, duration, checkable thresholds, and acceptable failure, marking which elements are constitutive and which operational. It produces the candidate-independent yardstick that 5.4.2 applies, and it neither generates candidates nor decides whether the function should exist.",
+    "purpose": "Labels such as \"communication\" or \"support\" conceal who must be able to use a mechanism, at what hours, with what capabilities, and with what consequence when it fails. Left vague, comparison is rigged: defenders smuggle every incidental feature of the incumbent into the requirement so no substitute qualifies, while reformers strip it to the easiest output so almost anything qualifies. A candidate-independent specification makes the equivalence claim contestable — readers can see which performance was demanded and which waived.\n\nDone well, the question becomes \"Does this do the required work, for the required people, under the required conditions, reliably enough?\" Components 5.1–5.3 supply candidates, 5.4.1 the yardstick, 5.4.2 its application and residual inventory. Grounding in 3.2–3.3 prevents describing the incumbent's brochure rather than its actual work.",
+    "key_distinctions": "A function is the operation performed, stated without naming its current mechanism, whereas a performance requirement adds users, conditions, duration, thresholds, and acceptable failure, and equivalence is always relative to such a requirement.\n\nWithin that relativity, distinguish output equivalence (the same visible result), access equivalence (the same people can obtain it), and failure equivalence (breakdowns equally rare, detectable, and recoverable). A requirement must be met for a substitute to count at all, while a preference ranks qualifying substitutes and belongs to 6.6. Finally, constitutive requirements define the activity — a hearing without a chance to be heard is not one — while operational requirements such as speed and cost admit trade-offs.",
+    "applicability_guidance": "Use it whenever substitution is proposed or denied: staffed service to digital channel, committee to manager, benefit in kind to cash. Triggers: \"we could just…,\" \"nothing else could…,\" \"it does the same thing.\" Five lines suffice for quick, low-stakes choices; irreversible substitution — closing an office, removing an appeal route — warrants the full procedure with affected users consulted. Do not use it to decide whether the function should exist (4.7) or to generate candidates (5.1, 5.7).",
+    "input_guidance": "You need, first, the incumbent's actual work, including informal work, from 3.2–3.3 or observation, and second, provisional candidates, since a requirement none could meet usually disguises incumbent defense.\n\nYou also need users disaggregated by capability, language, location, and vulnerability; if those are unavailable, state that access equivalence is unknowable and proceed under explicit assumption. Finally, you need failure modes and costs, including rare severe ones, and the rights constraining acceptable performance. Flag records covering only successful users as a selection effect, not satisfaction.",
+    "procedure_guidance": "**1.**\tState the function as verb, object, beneficiary, naming no mechanism: not \"run a help desk\" but \"enable residents to report a fault and learn its status.\"\n\n2.\tEnumerate users, including those currently failing to use the mechanism, and what each needs to succeed.\n\n3.\tSpecify conditions: hours, peak load, connectivity, language, privacy, and the user's state — distressed, hurried, unfamiliar. 4.\tSet checkable thresholds tied to concrete cases, so that \"prompt\" becomes \"acknowledged within one working day.\" 5.\tDefine acceptable failure — its frequency, bearer, detection, and remedy — distinguishing tolerable delay from intolerable exclusion. 6.\tMark elements constitutive or operational, and record who may waive operational ones. 7.\tTest against one routine and one hard case: the draft must neither exclude every candidate nor admit one plainly not doing the work. 8.\tFreeze before scoring, and log amendments with reasons. Order matters at steps 1, 7, and 8.",
+    "tools_and_techniques": "Section 10 recommends performance specification: acceptable timing, reliability, quality, and access defined through a concrete case, requirements separated from familiar means. Its distortion is false precision — measurable thresholds crowding out goods such as trust, which then enter 5.4.2 as residuals. The concrete-case test surfaces disagreement definitions hide; a requirement–preference sort tames long lists. Another tool is acceptable when it preserves the inference — a candidate-independent yardstick — and fits better.",
+    "output_and_quality_guidance": "The output is a written specification — function, users, conditions, thresholds, acceptable failure, and constitutive marking — plus assumptions and unknowns. It passes if a reader favoring another candidate can score that candidate with it, thresholds are checkable, and a hard case is included. A complete negative result, in which the \"function\" bundles incompatible requirements no single mechanism performs, hands separation back to 5.1.1 and counts as success.",
+    "worked_example": "A benefits office proposes replacing its walk-in desk with a web form and phone line, claiming both \"receive enquiries.\" Restated function: enable claimants to establish what to submit, correct errors, and learn a claim's status. Users include people without home internet, with limited literacy in the official language, and with disputed facts. Conditions include the anxious pre-deadline peak.\n\nThresholds: same-day status; correction without restarting the claim; no sensitive disclosure in public. A queue is tolerable failure; silent document loss is not. The web form fails access and failure equivalence; the phone line passes access but fails same-day status at peak without more staffing. Equivalence survives only narrowed — and the narrowing is the product. \"Receive enquiries during business hours\" would pass both and decide nothing.",
+    "failure_modes_and_corrections": "In incumbent capture, every current feature becomes a requirement, while in output reduction only the easiest result counts. In average-user specification, exclusion hides in the tail, and in a moving yardstick thresholds are amended after scores. Checklist ritual fills headings while specifying nothing checkable. The correction throughout is concrete cases, disaggregated users, and a frozen, dated specification.",
+    "limits_and_handoffs": "This cannot settle whether the function is worth performing (4.7), which candidate is best (6.6), or whether a qualifying substitute is materially feasible, historically reachable, sustainably viable, or desirable (5.6). Abstraction does distort goods such as recognition by a known official; route those to 5.4.2 as residuals rather than denying them. Handoff rule: license only \"equivalent relative to this specification,\" never \"equivalent\" unqualified.",
+    "review_and_closure": "What must remain, stated without its mechanism? Who must use it, including who currently cannot? Under what worst credible conditions? What failure is tolerable, for whom, with what remedy? What is constitutive?",
+    "completion_check": "The review is complete when frozen, checkable, case-tested, unknowns listed. Reopen the inquiry when a new user group, failure mode, or candidate exposes a waived requirement."
+  },
+  "procedure_steps": [
+    {
+      "number": 1,
+      "text": "State the function as verb, object, beneficiary, naming no mechanism: not \"run a help desk\" but \"enable residents to report a fault and learn its status.\""
+    },
+    {
+      "number": 2,
+      "text": "Enumerate users, including those currently failing to use the mechanism, and what each needs to succeed."
+    },
+    {
+      "number": 3,
+      "text": "Specify conditions: hours, peak load, connectivity, language, privacy, and the user's state — distressed, hurried, unfamiliar. 4.\tSet checkable thresholds tied to concrete cases, so that \"prompt\" becomes \"acknowledged within one working day.\" 5.\tDefine acceptable failure — its frequency, bearer, detection, and remedy — distinguishing tolerable delay from intolerable exclusion. 6.\tMark elements constitutive or operational, and record who may waive operational ones. 7.\tTest against one routine and one hard case: the draft must neither exclude every candidate nor admit one plainly not doing the work. 8.\tFreeze before scoring, and log amendments with reasons. Order matters at steps 1, 7, and 8."
+    }
+  ],
+  "semantic_metadata": {
+    "question_types": [
+      "functional-equivalence",
+      "comparative or discriminating inquiry"
+    ],
+    "applicable_objects": [
+      "Original function and user need",
+      "Candidate substitute and conditions"
+    ],
+    "required_inputs": [
+      "original function",
+      "users and use conditions",
+      "duration and tolerance for failure"
+    ],
+    "optional_inputs": null,
+    "preconditions": [
+      "Use it whenever substitution is proposed or denied: staffed service to digital channel, committee to manager, benefit in kind to cash. Triggers: \"we could just…,\" \"nothing else could…,\" \"it does the same thing.\" Five lines suffice for quick, low-stakes choices; irreversible substitution — closing an office, removing an appeal route — warrants the full procedure with affected users consulted. Do not use it to decide whether the function should exist (4.7) or to generate candidates (5.1, 5.7)."
+    ],
+    "expected_outputs": [
+      "Explicit performance requirement"
+    ],
+    "output_quality_criteria": [
+      "The output is a written specification — function, users, conditions, thresholds, acceptable failure, and constitutive marking — plus assumptions and unknowns. It passes if a reader favoring another candidate can score that candidate with it, thresholds are checkable, and a hard case is included. A complete negative result, in which the \"function\" bundles incompatible requirements no single mechanism performs, hands separation back to 5.1.1 and counts as success."
+    ],
+    "applicability_conditions": [
+      "Use it whenever substitution is proposed or denied: staffed service to digital channel, committee to manager, benefit in kind to cash. Triggers: \"we could just…,\" \"nothing else could…,\" \"it does the same thing.\" Five lines suffice for quick, low-stakes choices; irreversible substitution — closing an office, removing an appeal route — warrants the full procedure with affected users consulted. Do not use it to decide whether the function should exist (4.7) or to generate candidates (5.1, 5.7)."
+    ],
+    "exclusion_conditions": [
+      "This cannot settle whether the function is worth performing (4.7), which candidate is best (6.6), or whether a qualifying substitute is materially feasible, historically reachable, sustainably viable, or desirable (5.6). Abstraction does distort goods such as recognition by a known official; route those to 5.4.2 as residuals rather than denying them. Handoff rule: license only \"equivalent relative to this specification,\" never \"equivalent\" unqualified."
+    ],
+    "dependencies": null,
+    "complementary_operations": [],
+    "alternative_operations": null,
+    "handoff_conditions": [
+      "This cannot settle whether the function is worth performing (4.7), which candidate is best (6.6), or whether a qualifying substitute is materially feasible, historically reachable, sustainably viable, or desirable (5.6). Abstraction does distort goods such as recognition by a known official; route those to 5.4.2 as residuals rather than denying them. Handoff rule: license only \"equivalent relative to this specification,\" never \"equivalent\" unqualified."
+    ],
+    "epistemic_limitations": [
+      "This cannot settle whether the function is worth performing (4.7), which candidate is best (6.6), or whether a qualifying substitute is materially feasible, historically reachable, sustainably viable, or desirable (5.6). Abstraction does distort goods such as recognition by a known official; route those to 5.4.2 as residuals rather than denying them. Handoff rule: license only \"equivalent relative to this specification,\" never \"equivalent\" unqualified."
+    ],
+    "completion_criteria": [
+      "The review is complete when frozen, checkable, case-tested, unknowns listed. Reopen the inquiry when a new user group, failure mode, or candidate exposes a waived requirement."
+    ],
+    "reopening_conditions": null
+  },
+  "scholarly_provenance": [
+    {
+      "source_id": "designreq",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Specify the performance requirement: Original function and user need; Candidate substitute and conditions; Explicit performance requirement. Component-level rationale: Substitution requires matching stated functions and conditions while noticing incidental services; equivalence depends on the performance criterion. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    }
+  ],
+  "contract_review": {
+    "input_classification": "provisional information slots; missing evidence must remain explicit",
+    "criteria_form": "natural-language guidance; not machine predicates",
+    "execution_status": "not an executable operation"
+  }
+}

@@ -8,6 +8,12 @@ folder: 6-0-evaluation-and-intellectual-judgment
 
 ## 6.5 Feasibility, viability, and robustness reasoning
 
+[Scholarly context and related literature](scholarly-reading-map.html#lineage-6-5).
+
+![Consider 6.5.1 Distinguish launch from continuity in relation to 6.5.2 Stress the arrangement; outcome: Feasibility, viability, and robustness reasoning — complementary focus areas.](images/v3-dev/method-6-5-feasibility-viability-and-robustness-reasoning.png)
+
+*Analytical aid: Consider 6.5.1 Distinguish launch from continuity in relation to 6.5.2 Stress the arrangement; outcome: Feasibility, viability, and robustness reasoning — complementary focus areas.*
+
 **Do we have the resources and authority to deliver this now?**
 
 [**Quick reference   /   Table 10.6.5**](10-6-evaluation-and-intellectual-judgment.html#table-10-6-5-feasibility-viability-and-robustness-reasoning-6-5)     /     [**Feasibility**](f-glossary-index.html#f-glossary-index)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
@@ -27,6 +33,10 @@ The internal logic is sequential but not rigid. Operation 6.5.1 separates launch
 It becomes central whenever something is meant to persist: a service, cooperative, campaign infrastructure, household arrangement, technology deployment. Within Domain 6 it is evaluative judgment: the criteria — how much risk, whose continuity, at whose expense — must be explicit, not smuggled in as technical necessity. It draws on material analysis (3.4), possibility classification (5.6), and intervention design (7.2), and hands failure conditions to distributional analysis (6.7), since interruptions are never borne evenly. It also guards against a common rhetorical move: presenting a preferred design as the only feasible one, when feasibility was assessed against unexamined constraints that a different design, timetable, or distribution of resources would relax. Naming the conditions makes that move visible and contestable.
 
 ### 6.5.1 Distinguish launch from continuity
+
+![Consider Startup resources in relation to Recurring resources and renewal; outcome: Launch feasibility vs enduring viability.](images/v3-dev/method-6-5-1.png)
+
+*Analytical aid: Consider Startup resources in relation to Recurring resources and renewal; outcome: Launch feasibility vs enduring viability.*
 
 [**Quick reference  6.5.1**](10-6-evaluation-and-intellectual-judgment.html#table-10-6-5-feasibility-viability-and-robustness-reasoning-6-5)      /      [**Review questions**](6-5-feasibility-viability-and-robustness-reasoning.html#6-5-1-distinguish-launch-from-continuity)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 
@@ -93,6 +103,10 @@ What expires, and when? What repeats, and what flow covers it? What wears out, w
 **Completion check.**  The review is complete when both judgments stand separately with conditions and every gap has a bridge, wind-down, or explicit accepted risk. Reopen the inquiry when an expiry approaches, a key role turns over, or revenue misses enough to change the gap register.
 
 ### 6.5.2 Stress the arrangement
+
+![Arrangement under disruption; Degradation, response and recovery; Robustness and borne burdens.](images/v3-dev/method-6-5-2.png)
+
+*Analytical aid: Arrangement under disruption; Degradation, response and recovery; Robustness and borne burdens.*
 
 [**Quick reference  6.5.2**](10-6-evaluation-and-intellectual-judgment.html#table-10-6-5-feasibility-viability-and-robustness-reasoning-6-5)      /      [**Review questions**](6-5-feasibility-viability-and-robustness-reasoning.html#6-5-2-stress-the-arrangement)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 

@@ -8,6 +8,12 @@ folder: 3-0-analysis-of-actuality
 
 ## 3.4 Material thinking
 
+[Scholarly context and related literature](scholarly-reading-map.html#lineage-3-4).
+
+![Consider 3.4.1 Distinguish stock from usable capacity in relation to 3.4.2 Account for renewal; outcome: Material thinking — complementary focus areas.](images/v3-dev/method-3-4-material-thinking.png)
+
+*Analytical aid: Consider 3.4.1 Distinguish stock from usable capacity in relation to 3.4.2 Account for renewal; outcome: Material thinking — complementary focus areas.*
+
 **Which physical limit or resource shortage matters here?**
 
 [**Quick reference   /   Table 10.3.4**](10-3-analysis-of-actuality.html#table-10-3-4-material-thinking-3-4)     /     [**Material constraint**](m-glossary-index.html#m-glossary-index)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
@@ -33,6 +39,10 @@ The component supports possibility thinking (5.6), where a proposed arrangement 
 Its limits are stated in the source and bind throughout: do not treat an abstractly coherent institution as already realizable, and do not reduce meaning to physical inputs. A service also runs on trust, legitimacy, and intelligibility; material accounting constrains those claims without replacing them. The discipline is to trace requirements upstream to their suppliers and consequences downstream to their bearers, and to date every capacity claim to the period it covers.
 
 ### 3.4.1 Distinguish stock from usable capacity
+
+![Consider Nominal stock in relation to Availability and complementary inputs; outcome: Usable capacity within time horizon.](images/v3-dev/method-3-4-1.png)
+
+*Analytical aid: Consider Nominal stock in relation to Availability and complementary inputs; outcome: Usable capacity within time horizon.*
 
 [**Quick reference  3.4.1**](10-3-analysis-of-actuality.html#table-10-3-4-material-thinking-3-4)      /      [**Review questions**](3-4-material-thinking.html#3-4-1-distinguish-stock-from-usable-capacity)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 
@@ -97,6 +107,10 @@ What can actually be produced this period, and what stops it being more? Which c
 **Completion check.**  The review is complete when capacity is stated per period with its binding condition, complements are reconciled from stock to availability, and soft inputs carry ranges. Reopen the inquiry when availability, staffing, or the period changes, or when output persistently beats or misses the figure — the reconciliation missed a complement.
 
 ### 3.4.2 Account for renewal
+
+![Operation and resource depletion; Replenishment and renewal rates; Reproduction balance.](images/v3-dev/method-3-4-2.png)
+
+*Analytical aid: Operation and resource depletion; Replenishment and renewal rates; Reproduction balance.*
 
 [**Quick reference  3.4.2**](10-3-analysis-of-actuality.html#table-10-3-4-material-thinking-3-4)      /      [**Review questions**](3-4-material-thinking.html#3-4-2-account-for-renewal)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 

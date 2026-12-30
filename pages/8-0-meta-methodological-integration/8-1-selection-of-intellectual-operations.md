@@ -8,6 +8,8 @@ folder: 8-0-meta-methodological-integration
 
 ## 8.1 Selection of intellectual operations
 
+[Scholarly context and related literature](scholarly-reading-map.html#lineage-8-1).
+
 ![Figure 8.1   Choose the operation whose answer could change the decision. An unresolved definition may need attention before a causal test can help (§8.1).](images/figure-8-1.png)
 
 **Figure 8.1**   Choose the operation whose answer could change the decision. An unresolved definition may need attention before a causal test can help (§8.1).
@@ -37,6 +39,10 @@ What selection forbids at any scale is indiscriminate completeness: running ever
 Selection becomes central whenever capable people disagree despite sharing much of the same evidence, whenever a study is proposed before anyone has said what finding would change the decision, and whenever a favored discipline keeps producing answers that leave the room unmoved. Its output is not a conclusion but a justified allocation of attention, which hands off to whichever domain the diagnosis selects and returns whenever that domain stops making progress on the obstacle that justified it.
 
 ### 8.1.1 Identify the decisive uncertainty
+
+![Consider Current possible judgments in relation to Uncertainty capable of changing judgment; outcome: Decisive question and suitable operation.](images/v3-dev/method-8-1-1.png)
+
+*Analytical aid: Consider Current possible judgments in relation to Uncertainty capable of changing judgment; outcome: Decisive question and suitable operation.*
 
 [**Quick reference  8.1.1**](10-8-meta-methodological-integration.html#table-10-8-1-selection-of-intellectual-operations-8-1)      /      [**Review questions**](8-1-selection-of-intellectual-operations.html#8-1-1-identify-the-decisive-uncertainty)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 
@@ -95,6 +101,10 @@ What finding would change our minds, and what would we then do? Which premise, i
 **Completion check.**  The review is complete when priority, kind, matched operation, and each answer's implications are written down, with set-asides recorded. Reopening condition: a new alternative, changed deadline, or a set-aside premise proving load-bearing.
 
 ### 8.1.2 Know when to switch
+
+![Consider Current operation's contribution in relation to Changed obstacle or question; outcome: Continue, switch or stop.](images/v3-dev/method-8-1-2.png)
+
+*Analytical aid: Consider Current operation's contribution in relation to Changed obstacle or question; outcome: Continue, switch or stop.*
 
 [**Quick reference  8.1.2**](10-8-meta-methodological-integration.html#table-10-8-1-selection-of-intellectual-operations-8-1)      /      [**Review questions**](8-1-selection-of-intellectual-operations.html#8-1-2-know-when-to-switch)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 

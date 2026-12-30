@@ -8,6 +8,10 @@ folder: 5-0-analysis-of-possibility
 
 ## 5.X Integrative exposition
 
+![Consider Alternative configurations and substitutes in relation to Modal constraints, counterfactuals and creativity; outcome: Conditional possibility space.](images/v3-dev/method-5-x-integrative-exposition.png)
+
+*Analytical aid: Consider Alternative configurations and substitutes in relation to Modal constraints, counterfactuals and creativity; outcome: Conditional possibility space.*
+
 From discovery to judgment. Keep a surprising proposal alive long enough to identify what would have to change for it to work. The useful discovery may be a previously hidden dependency even when the proposal itself fails.
 
 Possible constitution. Explore alternative referral rules, local capacities and entire network designs. The four orientations are complementary: actual network and clinics provide a baseline, while possible network architectures and local variations specify alternatives. Vary parameters and composition (§5.3), test functional substitutions (§5.4), and examine interfaces, authority, exception handling and revision (§5.5). An individually feasible clinic design can fail when combined with others that depend on the same pool of specialists. Record shared constraints and distinguish a candidate architecture from a feasible coordinated implementation.

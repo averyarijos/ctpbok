@@ -1,0 +1,131 @@
+{
+  "id": "4.5.1",
+  "name": "Reconstruct the standpoint",
+  "domain_id": "4.0",
+  "component_id": "4.5",
+  "source": {
+    "edition": "2.0",
+    "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+    "path": "pages/4-0-critical-interrogation/4-5-ideological-and-normative-critique.md",
+    "blob_sha": "8b402634b07f09cfd9f38f5b0094ce4d0081d751",
+    "line_start": 33,
+    "line_end": 90,
+    "route": "4-5-ideological-and-normative-critique.html#4-5-1-reconstruct-the-standpoint"
+  },
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "status": "draft normalized natural-language contract; formal semantics and author review pending",
+  "source_fields": {
+    "in_practice": "Give the strongest account of the problem as the standpoint sees it. What injury becomes visible, which standard makes it an injury, and which features of the existing order appear necessary within that account?",
+    "definition": "Standpoint reconstruction is the charitable-reconstruction operation that states a framework in the strongest form its competent adherents could recognize, separating the injury it makes visible, the standard by which that counts as an injury, the features of the existing order it treats as necessary, and the parties or costs it omits. Its output is a map of valid insight, contested premises, and exclusions; reconstruction is neither endorsement nor refutation by origin.",
+    "purpose": "This operation prevents refuting a weaker version of a rival view while leaving its actual insight untouched. A standpoint — an organized position from which some harms, agents, and remedies become salient — is stated in the form competent adherents would recognize, including evidence the inquirer may not share.\n\nReconstruction opens 4.5 and preconditions honest adversarial testing in 4.6: testing is only as good as the account tested. The output is not agreement but a faithful map on which insight, contestable premises, and exclusions can be separately located.",
+    "key_distinctions": "A frame selects and arranges features so that some relations appear central and others peripheral. An evaluative standard — need, desert, liberty, equality, care, or order — is the criterion by which a state of affairs counts as an injury or an improvement. Legitimation presents an arrangement as justified by such a standard, whereas naturalization presents a contingent arrangement as given or inevitable, so that alternatives never arise as options.\n\nExclusion names the affected parties, costs, or knowledge the frame cannot register. Ideology here means a framework of interpretation and evaluation with social effects, not falsehood or bad faith, since a standpoint may disclose real harms accurately. Reconstructing a standpoint therefore differs both from endorsing it and from explaining its social origins, because provenance neither refutes nor validates a view.",
+    "applicability_guidance": "Use it when universal terms carry the argument, opponents talk past each other, a harm claim is dismissed without its standard being stated, or before public rebuttal of a consequential rival. A paragraph — injury, standard, presumed necessities — suits routine disagreement; primary texts and adherent testimony suit contested or unfamiliar standpoints. Skip it where facts and standards are genuinely shared; purely technical disputes go to 4.1 or 4.6 first.",
+    "input_guidance": "Begin with adherents' own articulations — texts, speeches, policies, and testimony — rather than only opponents' summaries of them. You also need the social context, including who bears the named injury; the universal language used and the population it plausibly covers; and a case adherents treat as exemplary. If adherent sources are unavailable, reconstruct provisionally, mark attributed premises as inferred, and state that recognizability remains partly unknowable.",
+    "procedure_guidance": "**1.**\tState the problem in the standpoint's own strongest terms before translating into your vocabulary; premature translation imports your standard and hides the disagreement.\n\n**2.**\tIdentify the injury made visible and who bears it, concretely — lost income, arbitrary discipline, insecurity — not as an abstract slogan.\n\n**3.**\tRecover the evaluative standard: what change would adherents count as remedy, and what would they still condemn even if other measures improved?\n\n**4.**\tList features of the existing order treated as necessary or beyond question, marking whether each necessity is argued or merely assumed. Naturalization, if present, appears here.\n\n**5.**\tCompare universal language with whose experience it represents; check which members fit the account and which become exceptions to explain away.\n\n**6.**\tRecord what the frame foregrounds and neglects — agents, causes, costs, remedies made thinkable or left unregistered. Neglect shows scope; it is not yet refutation.\n\n**7.**\tTest recognizability: would a competent adherent accept this, including its strongest evidence? Revise until plausibly yes, or record why recognition cannot be checked.\n\n**8.**\tSeparate reconstruction from assessment in three lists: valid insight, contested premises, omitted interests. Mixing layers converts reconstruction into disguised rebuttal.",
+    "tools_and_techniques": "Section 10 recommends charitable reconstruction: state the strongest internal rationale, then compare universal language with represented experience. Its distortion is over-charity — supplying coherence or moderation the standpoint lacks — so tie each premise to a source or mark it inferred. Companions: frame analysis, remedy counterfactuals, necessity auditing. A standpoint map — injury, standard, necessities, exclusions — substitutes well when texts are scarce. Any substitute must preserve the inference: what the view discloses, and what it cannot see.",
+    "output_and_quality_guidance": "The output is a reconstructed standpoint, with valid insight and omitted interests stated separately. It passes if an adherent could recognize it, if injury and standard are distinguished, if presumed necessities are named, and if exclusions are concrete parties or costs. A complete negative result — the standpoint is internally divided, lacks a stable standard, or cannot be recovered from available sources — narrows what may be claimed against it and counts as success.",
+    "worked_example": "A hospital disputes nurse scheduling software (illustrative). Management's standpoint, strongly stated: unpredictable staffing injures patients through delayed care and nurses through chaotic call-ins; the standard is reliable coverage with undesirable shifts equally distributed; demand variability and a fixed budget are necessities; algorithmic assignment is neutral fairness.\n\nNurses' standpoint: loss of schedule control injures family life and professional judgment; the standard is autonomy under collegial obligation; tacit knowledge of unit rhythms is a necessity software cannot register. Reconstruction shows not efficiency versus resistance but two real injuries under different standards, each naturalizing something — management the budget, nurses informal swap networks that may exclude newer staff — and each neglecting someone: management, who absorbs variability; nurses, patients and junior colleagues. Standards and necessities can now be contested directly.",
+    "failure_modes_and_corrections": "Caricature substitutes the weakest adherent for the strongest account. Pathologizing treats ideology as deception and so discounts testimony in advance. Over-charity invents a better view than anyone actually holds. Provenance refutation dismisses a view by its origin without engaging its standard. Asymmetric reconstruction examines rivals' necessities while exempting one's own, or the reverse. Misuse of CTP itself includes a ritual reconstruction paragraph placed before a predetermined rebuttal, or citing 4.5.1 while still attacking a straw position.",
+    "limits_and_handoffs": "Reconstruction cannot settle which standard should govern (6.3), whether the injury occurred as described (1.0, 4.6), or which remedy follows (4.5.2). The standing objection is that some standpoints are incoherent or strategic, so charity wastes effort or launders manipulation; the reply is that recognizability shows what a view is, never that it is true.",
+    "review_and_closure": "What injury becomes visible, and to whom? Which standard makes it an injury? What appears necessary, argued or assumed? Whose experience does the universal language represent, and who is omitted?",
+    "completion_check": "The review is complete when injury, standard, necessities, insight, and exclusions are separately stated and recognizability checked or its impossibility recorded. Reopen the inquiry when adherents disown the reconstruction or new primary sources surface."
+  },
+  "procedure_steps": [
+    {
+      "number": 1,
+      "text": "State the problem in the standpoint's own strongest terms before translating into your vocabulary; premature translation imports your standard and hides the disagreement."
+    },
+    {
+      "number": 2,
+      "text": "Identify the injury made visible and who bears it, concretely — lost income, arbitrary discipline, insecurity — not as an abstract slogan."
+    },
+    {
+      "number": 3,
+      "text": "Recover the evaluative standard: what change would adherents count as remedy, and what would they still condemn even if other measures improved?"
+    },
+    {
+      "number": 4,
+      "text": "List features of the existing order treated as necessary or beyond question, marking whether each necessity is argued or merely assumed. Naturalization, if present, appears here."
+    },
+    {
+      "number": 5,
+      "text": "Compare universal language with whose experience it represents; check which members fit the account and which become exceptions to explain away."
+    },
+    {
+      "number": 6,
+      "text": "Record what the frame foregrounds and neglects — agents, causes, costs, remedies made thinkable or left unregistered. Neglect shows scope; it is not yet refutation."
+    },
+    {
+      "number": 7,
+      "text": "Test recognizability: would a competent adherent accept this, including its strongest evidence? Revise until plausibly yes, or record why recognition cannot be checked."
+    },
+    {
+      "number": 8,
+      "text": "Separate reconstruction from assessment in three lists: valid insight, contested premises, omitted interests. Mixing layers converts reconstruction into disguised rebuttal."
+    }
+  ],
+  "semantic_metadata": {
+    "question_types": [
+      "normative-critique",
+      "constructive or trace inquiry"
+    ],
+    "applicable_objects": [
+      "Standpoint's strongest account",
+      "Injury, norm and explanation"
+    ],
+    "required_inputs": [
+      "standpoint or critique",
+      "asserted injury or standard",
+      "strongest supporting account"
+    ],
+    "optional_inputs": null,
+    "preconditions": [
+      "Use it when universal terms carry the argument, opponents talk past each other, a harm claim is dismissed without its standard being stated, or before public rebuttal of a consequential rival. A paragraph — injury, standard, presumed necessities — suits routine disagreement; primary texts and adherent testimony suit contested or unfamiliar standpoints. Skip it where facts and standards are genuinely shared; purely technical disputes go to 4.1 or 4.6 first."
+    ],
+    "expected_outputs": [
+      "Reconstructed critique with limits"
+    ],
+    "output_quality_criteria": [
+      "The output is a reconstructed standpoint, with valid insight and omitted interests stated separately. It passes if an adherent could recognize it, if injury and standard are distinguished, if presumed necessities are named, and if exclusions are concrete parties or costs. A complete negative result — the standpoint is internally divided, lacks a stable standard, or cannot be recovered from available sources — narrows what may be claimed against it and counts as success."
+    ],
+    "applicability_conditions": [
+      "Use it when universal terms carry the argument, opponents talk past each other, a harm claim is dismissed without its standard being stated, or before public rebuttal of a consequential rival. A paragraph — injury, standard, presumed necessities — suits routine disagreement; primary texts and adherent testimony suit contested or unfamiliar standpoints. Skip it where facts and standards are genuinely shared; purely technical disputes go to 4.1 or 4.6 first."
+    ],
+    "exclusion_conditions": [
+      "Reconstruction cannot settle which standard should govern (6.3), whether the injury occurred as described (1.0, 4.6), or which remedy follows (4.5.2). The standing objection is that some standpoints are incoherent or strategic, so charity wastes effort or launders manipulation; the reply is that recognizability shows what a view is, never that it is true."
+    ],
+    "dependencies": null,
+    "complementary_operations": [],
+    "alternative_operations": null,
+    "handoff_conditions": [
+      "Reconstruction cannot settle which standard should govern (6.3), whether the injury occurred as described (1.0, 4.6), or which remedy follows (4.5.2). The standing objection is that some standpoints are incoherent or strategic, so charity wastes effort or launders manipulation; the reply is that recognizability shows what a view is, never that it is true."
+    ],
+    "epistemic_limitations": [
+      "Reconstruction cannot settle which standard should govern (6.3), whether the injury occurred as described (1.0, 4.6), or which remedy follows (4.5.2). The standing objection is that some standpoints are incoherent or strategic, so charity wastes effort or launders manipulation; the reply is that recognizability shows what a view is, never that it is true."
+    ],
+    "completion_criteria": [
+      "The review is complete when injury, standard, necessities, insight, and exclusions are separately stated and recognizability checked or its impossibility recorded. Reopen the inquiry when adherents disown the reconstruction or new primary sources surface."
+    ],
+    "reopening_conditions": null
+  },
+  "scholarly_provenance": [
+    {
+      "source_id": "critical",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Reconstruct the standpoint: Standpoint's strongest account; Injury, norm and explanation; Reconstructed critique with limits. Component-level rationale: Reconstructs a critique and separates evaluative constraints from underdetermined technical arrangements; no particular doctrine is required. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    },
+    {
+      "source_id": "ethics",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Reconstruct the standpoint: Standpoint's strongest account; Injury, norm and explanation; Reconstructed critique with limits. Component-level rationale: Reconstructs a critique and separates evaluative constraints from underdetermined technical arrangements; no particular doctrine is required. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    }
+  ],
+  "contract_review": {
+    "input_classification": "provisional information slots; missing evidence must remain explicit",
+    "criteria_form": "natural-language guidance; not machine predicates",
+    "execution_status": "not an executable operation"
+  }
+}

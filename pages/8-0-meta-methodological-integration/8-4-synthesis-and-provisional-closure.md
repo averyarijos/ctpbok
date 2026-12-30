@@ -8,6 +8,8 @@ folder: 8-0-meta-methodological-integration
 
 ## 8.4 Synthesis and provisional closure
 
+[Scholarly context and related literature](scholarly-reading-map.html#lineage-8-4).
+
 ![Figure 8.4   A team can close the question of recorded punctuality while assigning responsibility for investigating cancellations (§8.4).](images/figure-8-4.png)
 
 **Figure 8.4**   A team can close the question of recorded punctuality while assigning responsibility for investigating cancellations (§8.4).
@@ -35,6 +37,10 @@ The component depends on distinctions between synthesis and consensus — a synt
 Within Domain 8.0 it receives the located conflicts of 8.3 and the integrated accounts of 8.2, and it is priced by the economy considerations of 8.8. Its outputs hand forward to practice (7.1) and back, via reopening conditions, to whichever earlier operation the new evidence implicates. What it must never do is conceal unresolved questions under an appearance of completeness; a partial synthesis that marks its gaps is more useful, and more honest, than a seamless one that hides them.
 
 ### 8.4.1 State the narrowest warranted conclusion
+
+![Consider Established findings in relation to Permissible extensions and unknowns; outcome: Narrow warranted synthesis.](images/v3-dev/method-8-4-1.png)
+
+*Analytical aid: Consider Established findings in relation to Permissible extensions and unknowns; outcome: Narrow warranted synthesis.*
 
 [**Quick reference  8.4.1**](10-8-meta-methodological-integration.html#table-10-8-4-synthesis-and-provisional-closure-8-4)      /      [**Review questions**](8-4-synthesis-and-provisional-closure.html#8-4-1-state-the-narrowest-warranted-conclusion)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 
@@ -91,6 +97,10 @@ What can reasonably be concluded? What does the inquiry merely permit? Which ena
 **Completion check.**  The review is complete when each extension is retained with reasons or removed, established and permitted claims are listed separately, and the quotable sentence carries its qualifications. Reopening condition: evidence from a new site or period, or proof an enabling condition was absent where the claim was applied.
 
 ### 8.4.2 Set a reopening condition
+
+![Provisional conclusion; Relevant observable trigger and owner; Reopening condition and next inquiry.](images/v3-dev/method-8-4-2.png)
+
+*Analytical aid: Provisional conclusion; Relevant observable trigger and owner; Reopening condition and next inquiry.*
 
 [**Quick reference  8.4.2**](10-8-meta-methodological-integration.html#table-10-8-4-synthesis-and-provisional-closure-8-4)      /      [**Review questions**](8-4-synthesis-and-provisional-closure.html#8-4-2-set-a-reopening-condition)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 

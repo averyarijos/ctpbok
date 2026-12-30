@@ -1,0 +1,37 @@
+{
+  "status": "pass",
+  "baseline_routes": 166,
+  "candidate_routes": 171,
+  "preserved_numbered_heading_occurrences": 223,
+  "new_links_and_anchors_checked": 561,
+  "new_graphics_decoded": 220,
+  "all_143_operations_have_graphics": true,
+  "modified_v2_lines": [
+    {
+      "route": "2-background-and-rationale.html",
+      "removed_or_replaced_lines": [
+        "The CTPBOK was developed in response to this methodological problem."
+      ]
+    },
+    {
+      "route": "11-application-to-artificial-intelligence.html",
+      "removed_or_replaced_lines": [
+        "The development of artificial intelligence gives additional significance to organizing intellectual operations systematically."
+      ]
+    },
+    {
+      "route": "index.html",
+      "removed_or_replaced_lines": [
+        "The Critical Technical Pluralism Body of Knowledge (CTPBOK) is a free, open reference for thinking and analysis: a standardized methodological reference system that helps you decide how to investigate a question, assess a claim, or compare possible actions. This site presents **Reference Edition Version 2.0** in full — eight domains, 64 components, and 143 operations — as a set of linked articles you can read, search, and propose corrections to.",
+        "The Word/PDF Reference Edition remains the authoritative publication; this site is a checked derivative of it. The published edition is open access under CC BY 4.0 at [doi:10.5281/zenodo.25736733](https://doi.org/10.5281/zenodo.25736733) (all versions: [doi:10.5281/zenodo.25640933](https://doi.org/10.5281/zenodo.25640933)).",
+        "The CTPBOK is constitutively revisable: its own reflexivity and validation requirements (§§8.5, 8.9) apply to itself. Corrections, clarifications, and proposed extensions are welcome through the contribution process below; substantive changes are versioned and deposited with a DOI rather than silently edited."
+      ]
+    }
+  ],
+  "machine_export_members_verified": 151,
+  "limits": [
+    "Source-level Markdown validation only, not Jekyll rendering or actual browser QA.",
+    "Original binary/legacy assets were not fully materialized; link comparison checks newly introduced links only.",
+    "No independent validation of scholarly lineage, conceptual adequacy, or effectiveness."
+  ]
+}

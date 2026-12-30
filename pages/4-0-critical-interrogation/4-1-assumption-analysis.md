@@ -8,6 +8,8 @@ folder: 4-0-critical-interrogation
 
 ## 4.1 Assumption analysis
 
+[Scholarly context and related literature](scholarly-reading-map.html#lineage-4-1).
+
 ![Figure 4.1   If reporting became harder, the drop in complaints offers weaker support for a claim of better service (§4.1).](images/figure-4-1.png)
 
 **Figure 4.1**   If reporting became harder, the drop in complaints offers weaker support for a claim of better service (§4.1).
@@ -37,6 +39,10 @@ Within Domain 4.0, Critical interrogation, this component is usually the entry p
 It draws on conceptual analysis (2.2), since premises hide inside undefined terms, and hands ranked premises to evidential judgment (6.1). It becomes central whenever a claim travels — pilot to scale, one population to another, model to decision — because travel is where background conditions stop being shared and start being assumed.
 
 ### 4.1.1 Recover the hidden premise
+
+![Conclusion or proposal; Unstated assumption connecting premises; Hidden load-bearing premise.](images/v3-dev/method-4-1-1.png)
+
+*Analytical aid: Conclusion or proposal; Unstated assumption connecting premises; Hidden load-bearing premise.*
 
 [**Quick reference  4.1.1**](10-4-critical-interrogation.html#table-10-4-1-assumption-analysis-4-1)      /      [**Review questions**](4-1-assumption-analysis.html#4-1-1-recover-the-hidden-premise)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 
@@ -99,6 +105,10 @@ What must be true for this claim to hold? Where do reasons hold but the conclusi
 **Completion check.**  The review is complete when scope is fixed, two failure cases tried, premises classified and ranked, and the leading alternative tested likewise. Reopen the inquiry when the claim moves to a new population, a top premise is shown false or made true, or the conclusion is restated.
 
 ### 4.1.2 Vary the premise
+
+![Consider Original premise in relation to Relaxed or varied premise; outcome: Consequences contingent on assumption.](images/v3-dev/method-4-1-2.png)
+
+*Analytical aid: Consider Original premise in relation to Relaxed or varied premise; outcome: Consequences contingent on assumption.*
 
 [**Quick reference  4.1.2**](10-4-critical-interrogation.html#table-10-4-1-assumption-analysis-4-1)      /      [**Review questions**](4-1-assumption-analysis.html#4-1-2-vary-the-premise)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 

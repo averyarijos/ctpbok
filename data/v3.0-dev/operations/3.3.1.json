@@ -1,0 +1,131 @@
+{
+  "id": "3.3.1",
+  "name": "Trace an operation",
+  "domain_id": "3.0",
+  "component_id": "3.3",
+  "source": {
+    "edition": "2.0",
+    "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+    "path": "pages/3-0-analysis-of-actuality/3-3-technical-and-mechanism-oriented-thinking.md",
+    "blob_sha": "bbffcfab0d3060a379e10d00a562829a9be31b9d",
+    "line_start": 37,
+    "line_end": 102,
+    "route": "3-3-technical-and-mechanism-oriented-thinking.html#3-3-1-trace-an-operation"
+  },
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "status": "draft normalized natural-language contract; formal semantics and author review pending",
+  "source_fields": {
+    "in_practice": "Start with a concrete instance. A request arrives, someone classifies it, a rule directs it to a queue, and an authorized person acts. Identify the information and discretion required at each transition.",
+    "definition": "Trace an operation is the mechanism operation that follows one concrete, identifiable instance from trigger to outcome through its ordered transitions of state, recording at each transition who acted, what information was used, what discretion, authority, and access were required, how long the case waited, and how each link is known. Its output is a candidate mechanism chain for the instances traced, with divergences from the formal procedure made explicit; typicality and causal proof require further comparison (3.6).",
+    "purpose": "Accounts of how a service or device works are usually written at the level of purpose: it \"processes applications\" or \"matches supply with demand.\" When outcomes disappoint, they suggest only structure-level remedies — more staff, new software — without showing which transition loses or delays the work. Tracing replaces that vagueness with state changes in one real case: this request arrived in this form, this person classified it on this information, this rule routed it, this queue held it, this authorized person acted or could not.\n\nDone well, the trace relocates argument to inspectable transitions: was the classification correct, did the rule use available information, did the actor hold the assumed access? It sits after functional thinking (3.2), before causal claims (3.6) and intervention design (7.2), and supplies the chain 3.3.2 examines when an instance fails.",
+    "key_distinctions": "**•**\tInstance versus type: one dated, identifiable case, against the general category. Trace an instance; generalize by comparing traces.\n\n**•**\tTransition: where the case's state changes — received, classified, queued, assigned, acted on, closed. Between transitions, work may wait.\n\n**•**\tInformation requirement: what must be known, by whom, in what form, for a transition to occur correctly — not merely information existing somewhere.\n\n**•**\tDiscretion, authority, access: judgment actually exercised; recognized right to act; practical ability to reach tools, records, or places. Lacking any one can stall a transition.\n\n**•**\tMechanism chain: ordered transitions from trigger to outcome, with actor, information, and state change at each link.",
+    "applicability_guidance": "Use it when outcomes are blamed on a whole system but nobody can say where a case changes state, or reform targets a process known only from documentation. A quick trace suits routine diagnosis; contested use traces several differing instances (routine, delayed, rejected). Skip it when the question is whether the function should exist (3.2, 6.0) or only aggregate rates matter.",
+    "input_guidance": "(1) A concrete instance identified well enough to follow; without one, label the output hypothetical. (2) Trigger and outcome as observable states, with time bounds. (3) Records of passage — timestamps, classifications, queue entries — noting which transitions leave none. (4) The formal procedure, treated as a claim about the mechanism, not the mechanism. (5) Access to actors, or a note that the trace rests on records alone. Where records are missing, mark inferred transitions and say what observation would settle them.",
+    "procedure_guidance": "**1.**\tChoose a completed, ordinary instance first; exceptional cases reveal workarounds but misrepresent routine operation. Record why it was chosen.\n\n**2.**\tFix endpoints: what arrived, in what form, when; what state counts as done.\n\n**3.**\tWalk forward transition by transition: who acted, what state changed, how long the case waited beforehand. Waiting is part of the mechanism.\n\n**4.**\tAt each transition, identify information used — source, form, completeness — and what happened when it was missing or ambiguous.\n\n**5.**\tIdentify discretion exercised and the authority and access presupposed; flag unacknowledged discretion and authority the actor lacks.\n\n**6.**\tMark where the case could have exited — rejection, reclassification, abandonment, informal rerouting — and what kept it in.\n\n**7.**\tCompare chain with formal procedure; list divergences without yet judging them. A workaround may be what produces the outcome.\n\n**8.**\tState the chain compactly, marking each link observed, recorded, reported, or inferred.",
+    "tools_and_techniques": "Section 10 recommends the process trace: follow one instance through state changes, identifying who acts and what each action changes. Its distortion is narrative smoothness, so record waiting and near-exits. A state-transition table exposes unexamined requirements as empty cells; a timeline makes waiting visible. Interviews supplement records where discretion is tacit. Substitutes must keep instance, transitions, information, and discretion separately visible.",
+    "output_and_quality_guidance": "The output is a mechanism chain with evidence at each transition. It passes if a reader can say who acted, on what information, with what discretion, and how that is known; if waiting is accounted for; and if divergences from procedure are listed. A transition that leaves no trace and that no actor can describe is itself the output, and it is handed to 3.3.2.",
+    "worked_example": "A tenant reports a leaking pipe. The call handler logs \"plumbing — non-urgent\" from a script asking about visible water but not the flat below. The rule routes it to a contractor queue with a ten-day target; nobody reviews it for escalation unless the tenant calls again. The scheduler batches by postcode, not severity — a second, informal classification.\n\nThe plumber finds the leak above a fuse box, lacks authority to isolate the electrics, and leaves a note returning the case to the queue as a new job. Delay came not from slow workmanship but from two classifications and an authority gap, each now a specific intervention point. A contrasting urgent-classified trace completes in a day, locating the difference in the first classification, not contractor capacity.",
+    "failure_modes_and_corrections": "Tracing the procedure instead of an instance reproduces the formal account rather than testing it. Generalizing from a memorable disaster misrepresents routine operation. Recording actions but not waiting makes queues vanish. Treating discretion as deviation, rather than as information about what the rule omits, discards evidence. Assuming the named actor acted leaves the actual actor unexamined. Decorative tracing wastes effort when the decision turns on a rate or value judgment the chain cannot settle.",
+    "limits_and_handoffs": "One trace shows how this instance moved, not how instances generally move; typicality needs compared traces and, for rates, 1.0 and 6.0. It cannot say whether the mechanism should exist or its outcomes are just (3.2, 6.10). Objection: actors classify by meanings, not only rules — hence recording discretion rather than assuming it (3.10). Hand the chain to 3.3.2, 3.6, and 5.4, claiming only a candidate mechanism for instances traced.",
+    "review_and_closure": "How is the effect generated, transition by transition? Which link is indispensable; what if it is modified or substituted? Where does the case wait, and who can see it?",
+    "completion_check": "The review is complete when one instance is traced end to end, each transition names actor, information, discretion, and evidence status, waiting is accounted for, and divergences are listed. Reopen the inquiry on a new instance type, a procedure change, or an unexplained failure."
+  },
+  "procedure_steps": [
+    {
+      "number": 1,
+      "text": "Choose a completed, ordinary instance first; exceptional cases reveal workarounds but misrepresent routine operation. Record why it was chosen."
+    },
+    {
+      "number": 2,
+      "text": "Fix endpoints: what arrived, in what form, when; what state counts as done."
+    },
+    {
+      "number": 3,
+      "text": "Walk forward transition by transition: who acted, what state changed, how long the case waited beforehand. Waiting is part of the mechanism."
+    },
+    {
+      "number": 4,
+      "text": "At each transition, identify information used — source, form, completeness — and what happened when it was missing or ambiguous."
+    },
+    {
+      "number": 5,
+      "text": "Identify discretion exercised and the authority and access presupposed; flag unacknowledged discretion and authority the actor lacks."
+    },
+    {
+      "number": 6,
+      "text": "Mark where the case could have exited — rejection, reclassification, abandonment, informal rerouting — and what kept it in."
+    },
+    {
+      "number": 7,
+      "text": "Compare chain with formal procedure; list divergences without yet judging them. A workaround may be what produces the outcome."
+    },
+    {
+      "number": 8,
+      "text": "State the chain compactly, marking each link observed, recorded, reported, or inferred."
+    }
+  ],
+  "semantic_metadata": {
+    "question_types": [
+      "mechanistic",
+      "constructive or trace inquiry"
+    ],
+    "applicable_objects": [
+      "Trigger and incoming information",
+      "Rules, actors, handoffs and transformation"
+    ],
+    "required_inputs": [
+      "concrete instance or process trace",
+      "rules and actors",
+      "information, input and output"
+    ],
+    "optional_inputs": null,
+    "preconditions": [
+      "Use it when outcomes are blamed on a whole system but nobody can say where a case changes state, or reform targets a process known only from documentation. A quick trace suits routine diagnosis; contested use traces several differing instances (routine, delayed, rejected). Skip it when the question is whether the function should exist (3.2, 6.0) or only aggregate rates matter."
+    ],
+    "expected_outputs": [
+      "Concrete operating mechanism"
+    ],
+    "output_quality_criteria": [
+      "The output is a mechanism chain with evidence at each transition. It passes if a reader can say who acted, on what information, with what discretion, and how that is known; if waiting is accounted for; and if divergences from procedure are listed. A transition that leaves no trace and that no actor can describe is itself the output, and it is handed to 3.3.2."
+    ],
+    "applicability_conditions": [
+      "Use it when outcomes are blamed on a whole system but nobody can say where a case changes state, or reform targets a process known only from documentation. A quick trace suits routine diagnosis; contested use traces several differing instances (routine, delayed, rejected). Skip it when the question is whether the function should exist (3.2, 6.0) or only aggregate rates matter."
+    ],
+    "exclusion_conditions": [
+      "One trace shows how this instance moved, not how instances generally move; typicality needs compared traces and, for rates, 1.0 and 6.0. It cannot say whether the mechanism should exist or its outcomes are just (3.2, 6.10). Objection: actors classify by meanings, not only rules — hence recording discretion rather than assuming it (3.10). Hand the chain to 3.3.2, 3.6, and 5.4, claiming only a candidate mechanism for instances traced."
+    ],
+    "dependencies": null,
+    "complementary_operations": [],
+    "alternative_operations": null,
+    "handoff_conditions": [
+      "One trace shows how this instance moved, not how instances generally move; typicality needs compared traces and, for rates, 1.0 and 6.0. It cannot say whether the mechanism should exist or its outcomes are just (3.2, 6.10). Objection: actors classify by meanings, not only rules — hence recording discretion rather than assuming it (3.10). Hand the chain to 3.3.2, 3.6, and 5.4, claiming only a candidate mechanism for instances traced."
+    ],
+    "epistemic_limitations": [
+      "One trace shows how this instance moved, not how instances generally move; typicality needs compared traces and, for rates, 1.0 and 6.0. It cannot say whether the mechanism should exist or its outcomes are just (3.2, 6.10). Objection: actors classify by meanings, not only rules — hence recording discretion rather than assuming it (3.10). Hand the chain to 3.3.2, 3.6, and 5.4, claiming only a candidate mechanism for instances traced."
+    ],
+    "completion_criteria": [
+      "The review is complete when one instance is traced end to end, each transition names actor, information, discretion, and evidence status, waiting is accounted for, and divergences are listed. Reopen the inquiry on a new instance type, a procedure change, or an unexplained failure."
+    ],
+    "reopening_conditions": null
+  },
+  "scholarly_provenance": [
+    {
+      "source_id": "complex",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Trace an operation: Trigger and incoming information; Rules, actors, handoffs and transformation; Concrete operating mechanism. Component-level rationale: Mechanistic explanation and functional architecture suggest tracing inputs, transformations and missing links; mere process description need not establish causation. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    },
+    {
+      "source_id": "arch",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Trace an operation: Trigger and incoming information; Rules, actors, handoffs and transformation; Concrete operating mechanism. Component-level rationale: Mechanistic explanation and functional architecture suggest tracing inputs, transformations and missing links; mere process description need not establish causation. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    }
+  ],
+  "contract_review": {
+    "input_classification": "provisional information slots; missing evidence must remain explicit",
+    "criteria_form": "natural-language guidance; not machine predicates",
+    "execution_status": "not an executable operation"
+  }
+}

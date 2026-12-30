@@ -1,0 +1,64 @@
+1.1	realism,identity,definition	Distinguishes object from representation and makes criteria of persistence explicit; metaphysical debates do not uniquely determine inquiry classifications.
+1.2	fallibilism,pragmatism	Relates justified belief and fallible inquiry to calibrated confidence and explicit revision triggers; does not assume a single epistemology.
+1.3	capability,systems	Distinguishes nominal resources and entitlements from their actual exercise and renewal; capability theory's normative evaluative commitments are not prerequisites.
+1.4	pluralism,argument	Methodological diversity is conditioned on relevance and incompatible claims require discrimination; pluralism is not indiscriminate affirmation.
+1.5	ethics,stakeholders	Makes action-guiding premises and the standing to contest them explicit; neither descriptive analysis nor stakeholder elicitation settles normative legitimacy.
+1.6	designreq,ethics	Separates capability and performance requirements from their ends and authority; technical requirements do not independently justify purposes.
+1.7	w3c-prov-dm-2013,purdue-toulmin,hermeneutics	Differentiates provenance, interpretation and inferential warrant in the same chain; neither provenance nor argument layout guarantees truth.
+1.8	feminist,tacit,metacog	Situated access, learned discrimination and reflection on one's judgment are complementary; individual metacognition does not remove structural blind spots.
+2.1	design,stakeholders	Problem discovery and stakeholder divergence precede remedy selection; CTP permits recursive reformulation rather than prescribing a design phase.
+2.2	concept,definition	Conceptual tests and competing definitions reveal boundary conditions and consequences; not every concept admits necessary and sufficient conditions.
+2.3	systems,policy	Boundary and context affect measured consequences and assessed costs; the wider system is not automatically the appropriate scope for every question.
+2.4	systems,complex	Links unit and level of observation to mechanisms of aggregation and mediation; relations across levels require evidence.
+2.5	feminist,hermeneutics	Situated access and interpreted meaning affect understanding and conduct; one standpoint does not determine every relevant fact.
+2.6	argument,ethics,design	Distinguishes question types and adequacy criteria; philosophical argument classifications and design discovery are relevant but not exhaustive.
+2.7	abstraction,concept,systems	Constructs abstractions through shared relations, restores excluded features and links levels; idealization requires a defensible purpose.
+2.8	models,validation,sensitivity	Representation, construction verification and inference validation have different tests; model adequacy is purpose-specific.
+3.1	systems,arch	Decomposition by relationships and reassembly are system-architecture practices; chosen grain changes the structures visible.
+3.2	designreq,counterfactual	Separates intended and actual function and tests necessity through removal; necessity is conditional on requirement and alternatives.
+3.3	complex,arch	Mechanistic explanation and functional architecture suggest tracing inputs, transformations and missing links; mere process description need not establish causation.
+3.4	capability,systems	Resources become usable capacity under enabling conditions and renewal; availability must be defined in context.
+3.5	systems,complex,feedback	Dependency and feedback relate organized parts and outcomes; explicit dependency semantics extend general systems vocabulary.
+3.6	complex,causation,experimental	Separates roles and proposes discriminating tests of rivals; interventionist and mechanistic accounts impose different evidential requirements.
+3.7	feedback,systems	Temporal processes include feedback, accumulation and lag; a qualitative trace does not alone quantify a dynamic model.
+3.8	path,identity	Historical sequence and persistence can depend on path-dependent mechanisms; no necessary destiny follows from a branch point.
+3.9	institution,game	Institutional rules and strategic interdependence illuminate actual authority and interaction; formal equilibrium is not presumed.
+3.10	phenom,hermeneutics,aesthetic	First-person description, part-whole interpretation and perceptual form offer distinct insights; experience does not establish population prevalence.
+4.1	argument,purdue-toulmin	Recovers tacit premises and tests their importance; argument analysis is extended to assumptions embedded in designs and institutions.
+4.2	identity,sensitivity,concept	Constitutive identity differs from parameter change; thresholds can alter function without formal reclassification.
+4.3	systems,feedback,complex	Conflicting requirements and feedback that erodes enabling conditions are system mechanisms; tension alone does not prove systemic collapse.
+4.4	power,institution	Dependence and constrained options bear on leverage; distinguish capacity, observed exercise and normative judgment.
+4.5	critical,ethics,design	Reconstructs a critique and separates evaluative constraints from underdetermined technical arrangements; no particular doctrine is required.
+4.6	argument,experimental	Tests favorable claims with hard cases and symmetry of evidential standards; no single counterexample invalidates all scope.
+4.7	choice,stakeholders,institution	Preferences and purposes can depend on available options and institutional conditions; procedure must distinguish elicitation from authority to revise.
+5.1	design,arch,capability	Recombines functions and alters enabling conditions to generate options; conceivable configurations are not necessarily feasible.
+5.2	counterfactual,causation	Alternative histories require controlled departures and credible comparisons; metaphysical alternatives and empirical counterfactual identification differ.
+5.3	sensitivity,experimental	Parameter variation and interactions are tested independently and jointly; changes may also alter the model structure.
+5.4	designreq,arch	Substitution requires matching stated functions and conditions while noticing incidental services; equivalence depends on the performance criterion.
+5.5	arch,designreq,stakeholders	Interfaces, responsibilities and exception scenarios connect architecture to usable outcomes; structural diagrams alone do not ensure reliable handoffs.
+5.6	modal,evaluation,capability	Distinguishes possibility, readiness, resources and transition; philosophical modality and practical feasibility use different tests.
+5.7	creativity,analogy,design	Surprise, analogical mapping and altering fixed choices generate alternatives; novelty does not establish value or viability.
+6.1	w3c-prov-dm-2013,cochrane-ch4	Reviews chains and independence across evidence streams; system-review rules are domain-sensitive and provenance alone cannot settle reliability.
+6.2	policy,experiment,validation	Requires fair baselines and contextual transfer conditions; comparisons cannot erase relevant institutional or material differences.
+6.3	ethics,policy,designreq	Separates indicators from ends and binding limits from compensable losses; economic valuation alone cannot settle rights.
+6.4	socialchoice,stakeholders	Collective outcomes depend on preference aggregation and authority; formal voting results do not independently legitimate rules.
+6.5	risk,evaluation,robust	Separates startup readiness, continuity and stress performance; readiness ratings are not lifecycle viability guarantees.
+6.6	opportunity,policy,sensitivity	Displaced alternatives and configuration-sensitive trade-offs require explicit scarcity and constraints; common monetary valuation is not always defensible.
+6.7	policy,capability,risk	Traces who receives costs or benefits and differentiates exposure from remedy; aggregated totals may conceal incidence.
+6.8	argument,causation,fallibilism	Aligns competing claims, tests discriminating evidence and qualifies judgments; evidential comparison need not force a winner.
+6.9	decision,robust,risk	Different forms of uncertainty require different responses; probabilities should not be manufactured when structure or knowledge is unclear.
+6.10	ethics,socialchoice,power	Separates the grounds, force and authority of normative propositions; comparative analysis does not presuppose a moral theory.
+7.1	decision,policy,risk	Commitment and delay assessed against stakes, uncertainty and reversibility; not all obligations may be traded off.
+7.2	capability,tacit,org	Possession differs from authorized mobilization and developed competence; instruction alone is not a demonstrated capability.
+7.3	org,path,arch	Backward dependencies and forward feasible actions expose transition gaps; the desired destination may be revised.
+7.4	experiment,validation,systems	Differentiates delivered change from theoretical mechanism and normal reproduction from exceptional support; a successful pilot may not generalize.
+7.5	experimental,experiment,validation	Tests conjectures through appropriate learning designs and fidelity, outcome and mechanism evidence; experimental controls cannot suit every setting.
+8.1	pragmatism,pluralism,decision	Selects a relevant inquiry operation based on uncertainty, not habit; choice and switching remain contextual.
+8.2	systems,complex,feminist	Integrates different levels and situated accounts via warranted connecting processes while preserving scopes.
+8.3	pluralism,argument,ethics	Diagnoses conflicting claims, terms, methods or priorities and selects apt resolution; normative disputes are not reducible to experiments.
+8.4	fallibilism,pragmatism,argument	Provisional closure and explicit revision conditions discipline synthesis without claiming certainty.
+8.5	metacog,feminist,experiment	Analyst influence and incremental method contribution require reflexivity and comparative checks; self-evaluation is not independent validation.
+8.6	collective,feminist,cochrane-ch4	Distributes intellectual labor, protects independent observations and validates handoffs; shared agreement may share failure modes.
+8.7	pluralism,models,designreq	Distinguishes complementarity, translation, substitution and conflict; common representations can lose meaning.
+8.8	decision,opportunity,policy	Compares expected contribution of additional inquiry with time, burden and opportunity cost; independent obligations can override pure economy.
+8.9	experimental,experiment,validation	Formulates bounded claims, controls practitioner variation and compares component contribution and cost; tests require execution, not just protocol.

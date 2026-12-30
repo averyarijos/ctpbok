@@ -1,0 +1,37 @@
+{
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+  "domains": 8,
+  "components": 64,
+  "operations": 143,
+  "source_field_coverage": {
+    "applicability_guidance": 143,
+    "completion_check": 118,
+    "definition": 143,
+    "failure_modes_and_corrections": 143,
+    "in_practice": 143,
+    "input_guidance": 143,
+    "key_distinctions": 143,
+    "limits_and_handoffs": 143,
+    "output_and_quality_guidance": 143,
+    "procedure_guidance": 143,
+    "purpose": 143,
+    "review_and_closure": 143,
+    "tools_and_techniques": 143,
+    "worked_example": 143
+  },
+  "edges_by_type": {
+    "contains": 207,
+    "candidate_reference": 1214
+  },
+  "glossary_terms": 171,
+  "semantic_metadata_reviewed": 0,
+  "scholarly_provenance_reviewed": 0,
+  "limits": "Source extraction is not semantic completion or performance validation.",
+  "candidate_lineage_targets": 215,
+  "candidate_bibliography_entries": 58,
+  "operation_boundary_records": 143,
+  "operation_visual_concepts": 143,
+  "semantic_metadata_draft_labels": 143
+}

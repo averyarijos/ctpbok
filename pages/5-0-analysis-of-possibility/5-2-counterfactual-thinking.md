@@ -8,6 +8,8 @@ folder: 5-0-analysis-of-possibility
 
 ## 5.2 Counterfactual thinking
 
+[Scholarly context and related literature](scholarly-reading-map.html#lineage-5-2).
+
 ![Figure 5.2   The other district provides a useful comparison only if its earlier trajectory and exposure to other changes make it credible (§5.2).](images/figure-5-2.png)
 
 **Figure 5.2**   The other district provides a useful comparison only if its earlier trajectory and exposure to other changes make it credible (§5.2).
@@ -39,6 +41,10 @@ This component becomes central wherever credit, blame, or reform is at stake: wh
 It relates backward to 3.6, where actual causal mechanisms are traced, and forward to 6.2, where rival explanations are weighed. Its characteristic temptation is unconstrained imagination—rewriting history until the desired outcome appears. The discipline against it is the whole component: one departure, propagated consequences, explicit dependencies, and a comparison stating what could defeat it.
 
 ### 5.2.1 Construct a credible alternative history
+
+![Actual departure point; Change specified condition; Coherent alternative trajectory.](images/v3-dev/method-5-2-1.png)
+
+*Analytical aid: Actual departure point; Change specified condition; Coherent alternative trajectory.*
 
 [**Quick reference  5.2.1**](10-5-analysis-of-possibility.html#table-10-5-2-counterfactual-thinking-5-2)      /      [**Review questions**](5-2-counterfactual-thinking.html#5-2-1-construct-a-credible-alternative-history)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 
@@ -107,6 +113,10 @@ Where do the histories diverge, and could that divergence plausibly have occurre
 **Completion check.**  The review is complete when departure and single alteration are stated, consequences propagated including behavior and errors, fixed conditions justified, and speculative links marked. Reopen the inquiry when new records revise the observed history or a comparable case surfaces.
 
 ### 5.2.2 Check the comparison
+
+![Consider Actual case in relation to Comparable counterfactual basis; outcome: Credible comparison and residual differences.](images/v3-dev/method-5-2-2.png)
+
+*Analytical aid: Consider Actual case in relation to Comparable counterfactual basis; outcome: Credible comparison and residual differences.*
 
 [**Quick reference  5.2.2**](10-5-analysis-of-possibility.html#table-10-5-2-counterfactual-thinking-5-2)      /      [**Review questions**](5-2-counterfactual-thinking.html#5-2-2-check-the-comparison)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 

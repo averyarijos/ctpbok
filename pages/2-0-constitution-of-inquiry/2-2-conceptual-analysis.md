@@ -8,6 +8,12 @@ folder: 2-0-constitution-of-inquiry
 
 ## 2.2 Conceptual analysis
 
+[Scholarly context and related literature](scholarly-reading-map.html#lineage-2-2).
+
+![Consider 2.2.1 Boundary cases in relation to 2.2.2 Consequences of definition; outcome: Conceptual analysis — complementary focus areas.](images/v3-dev/method-2-2-conceptual-analysis.png)
+
+*Analytical aid: Consider 2.2.1 Boundary cases in relation to 2.2.2 Consequences of definition; outcome: Conceptual analysis — complementary focus areas.*
+
 **Would two readers classify the same case alike?**
 
 [**Quick reference   /   Table 10.2.2**](10-2-constitution-of-inquiry.html#table-10-2-2-conceptual-analysis-2-2)     /     [**Conceptual analysis**](c-glossary-index.html#c-glossary-index)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
@@ -37,6 +43,10 @@ Conceptual analysis sits early in Domain 2 because problematization (2.1) suppli
 It especially supports the examination of categories and assumptions in 4.2 and the discrimination of claims in 6.1. Done proportionately, it is brief: a borderline case and a rival definition, tested where the argument actually turns. Done excessively, it becomes the verbal dispute detached from consequences that the component itself warns against.
 
 ### 2.2.1 Boundary cases
+
+![Consider Clear instances and exclusions in relation to Ambiguous near-neighbor; outcome: Explicit category boundary.](images/v3-dev/method-2-2-1.png)
+
+*Analytical aid: Consider Clear instances and exclusions in relation to Ambiguous near-neighbor; outcome: Explicit category boundary.*
 
 [**Quick reference  2.2.1**](10-2-constitution-of-inquiry.html#table-10-2-2-conceptual-analysis-2-2)      /      [**Review questions**](2-2-conceptual-analysis.html#2-2-1-boundary-cases)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 
@@ -99,6 +109,10 @@ What are the clear instance, clear exclusion, and difficult case? Which property
 **Completion check.**  The review is complete when criteria are explicit, anchors still sort correctly, and the borderline resolution is recorded. Reopen the inquiry when a real case arrives that the criteria sort in a way their purpose cannot defend.
 
 ### 2.2.2 Consequences of definition
+
+![Consider Argument under definition A in relation to Argument under definition B; outcome: Substantive effect of definitional choice.](images/v3-dev/method-2-2-2.png)
+
+*Analytical aid: Consider Argument under definition A in relation to Argument under definition B; outcome: Substantive effect of definitional choice.*
 
 [**Quick reference  2.2.2**](10-2-constitution-of-inquiry.html#table-10-2-2-conceptual-analysis-2-2)      /      [**Review questions**](2-2-conceptual-analysis.html#2-2-2-consequences-of-definition)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 

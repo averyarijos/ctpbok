@@ -1,0 +1,4361 @@
+[
+  {
+    "id": "term:abstraction",
+    "preferred_label": "Abstraction",
+    "aliases": null,
+    "definition": "An abstraction retains features relevant to a purpose while omitting others. Its transfer to another case depends on whether the omitted features matter there.",
+    "reference_ids": [
+      "2.7"
+    ],
+    "see_also_labels": [
+      "Model"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/a-glossary-index.md",
+      "blob_sha": "07b2e06500804c1a9ff9296ea0a55bad61b1c2eb",
+      "line_start": 11,
+      "line_end": 16,
+      "route": "a-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:model"
+    ]
+  },
+  {
+    "id": "term:access",
+    "preferred_label": "Access",
+    "aliases": null,
+    "definition": "The opportunity to observe an event, use a service or enter a record. An access barrier can make an affected group disappear from the evidence.",
+    "reference_ids": [
+      "6.1"
+    ],
+    "see_also_labels": [
+      "Evidence"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/a-glossary-index.md",
+      "blob_sha": "07b2e06500804c1a9ff9296ea0a55bad61b1c2eb",
+      "line_start": 17,
+      "line_end": 22,
+      "route": "a-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:evidence"
+    ]
+  },
+  {
+    "id": "term:accumulation",
+    "preferred_label": "Accumulation",
+    "aliases": null,
+    "definition": "The buildup of a quantity over time as additions exceed removals. A queue grows whenever arrivals consistently exceed completions.",
+    "reference_ids": [
+      "3.7"
+    ],
+    "see_also_labels": [
+      "Temporal sequence"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/a-glossary-index.md",
+      "blob_sha": "07b2e06500804c1a9ff9296ea0a55bad61b1c2eb",
+      "line_start": 23,
+      "line_end": 28,
+      "route": "a-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:temporal-sequence"
+    ]
+  },
+  {
+    "id": "term:adaptation",
+    "preferred_label": "Adaptation",
+    "aliases": null,
+    "definition": "Adaptation is the revision of an arrangement in response to experience or changing conditions. A useful review identifies what must remain stable during the change.",
+    "reference_ids": [
+      "7.4"
+    ],
+    "see_also_labels": [
+      "Temporal sequence"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/a-glossary-index.md",
+      "blob_sha": "07b2e06500804c1a9ff9296ea0a55bad61b1c2eb",
+      "line_start": 29,
+      "line_end": 34,
+      "route": "a-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:temporal-sequence"
+    ]
+  },
+  {
+    "id": "term:adjudication",
+    "preferred_label": "Adjudication",
+    "aliases": null,
+    "definition": "Adjudication compares competing claims against relevant reasons and evidence. A judgment can resolve part of a disagreement while identifying what remains unsettled.",
+    "reference_ids": [
+      "6.8"
+    ],
+    "see_also_labels": [
+      "Methodological conflict"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/a-glossary-index.md",
+      "blob_sha": "07b2e06500804c1a9ff9296ea0a55bad61b1c2eb",
+      "line_start": 35,
+      "line_end": 40,
+      "route": "a-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:methodological-conflict"
+    ]
+  },
+  {
+    "id": "term:admissibility",
+    "preferred_label": "Admissibility",
+    "aliases": null,
+    "definition": "The conditions a contribution must meet to deserve consideration. Admitting an account leaves its credibility and weight open for assessment.",
+    "reference_ids": [
+      "1.4"
+    ],
+    "see_also_labels": [
+      "Pluralism"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/a-glossary-index.md",
+      "blob_sha": "07b2e06500804c1a9ff9296ea0a55bad61b1c2eb",
+      "line_start": 41,
+      "line_end": 46,
+      "route": "a-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:pluralism"
+    ]
+  },
+  {
+    "id": "term:adversarial-testing",
+    "preferred_label": "Adversarial testing",
+    "aliases": null,
+    "definition": "Adversarial testing develops a serious challenge to a preferred account and seeks evidence that could expose its weaknesses.",
+    "reference_ids": [
+      "4.6"
+    ],
+    "see_also_labels": [
+      "Adjudication"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/a-glossary-index.md",
+      "blob_sha": "07b2e06500804c1a9ff9296ea0a55bad61b1c2eb",
+      "line_start": 47,
+      "line_end": 52,
+      "route": "a-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:adjudication"
+    ]
+  },
+  {
+    "id": "term:agency",
+    "preferred_label": "Agency",
+    "aliases": null,
+    "definition": "Agency is the capacity to act within particular conditions. A formal right to refuse an assignment may offer little practical choice when refusal threatens a livelihood.",
+    "reference_ids": [
+      "3.9"
+    ],
+    "see_also_labels": [
+      "Power"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/a-glossary-index.md",
+      "blob_sha": "07b2e06500804c1a9ff9296ea0a55bad61b1c2eb",
+      "line_start": 53,
+      "line_end": 58,
+      "route": "a-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:power"
+    ]
+  },
+  {
+    "id": "term:aggregation",
+    "preferred_label": "Aggregation",
+    "aliases": null,
+    "definition": "Combining observations into a summary. An overall rate can change when the mix of groups changes, even if every group’s rate stays constant.",
+    "reference_ids": [
+      "2.4"
+    ],
+    "see_also_labels": [
+      "Level of analysis"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/a-glossary-index.md",
+      "blob_sha": "07b2e06500804c1a9ff9296ea0a55bad61b1c2eb",
+      "line_start": 59,
+      "line_end": 64,
+      "route": "a-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:level-of-analysis"
+    ]
+  },
+  {
+    "id": "term:alternative",
+    "preferred_label": "Alternative",
+    "aliases": null,
+    "definition": "A distinct course of action or arrangement against which to compare a proposal. Include continuation of current practice when that remains possible.",
+    "reference_ids": [
+      "5.1"
+    ],
+    "see_also_labels": [
+      "Possibility space"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/a-glossary-index.md",
+      "blob_sha": "07b2e06500804c1a9ff9296ea0a55bad61b1c2eb",
+      "line_start": 65,
+      "line_end": 70,
+      "route": "a-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:possibility-space"
+    ]
+  },
+  {
+    "id": "term:analogy",
+    "preferred_label": "Analogy",
+    "aliases": null,
+    "definition": "A comparison that transfers a relationship from a familiar case to a new one. Check whether the conditions that make the relationship work also transfer.",
+    "reference_ids": [
+      "5.7"
+    ],
+    "see_also_labels": [
+      "Discovery"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/a-glossary-index.md",
+      "blob_sha": "07b2e06500804c1a9ff9296ea0a55bad61b1c2eb",
+      "line_start": 71,
+      "line_end": 76,
+      "route": "a-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:discovery"
+    ]
+  },
+  {
+    "id": "term:analytical-definition",
+    "preferred_label": "Analytical definition",
+    "aliases": null,
+    "definition": "A statement identifying the scope and distinguishing features of a concept. In this manual it establishes what a component or operation covers.",
+    "reference_ids": [
+      "2.2"
+    ],
+    "see_also_labels": [
+      "Conceptual analysis"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/a-glossary-index.md",
+      "blob_sha": "07b2e06500804c1a9ff9296ea0a55bad61b1c2eb",
+      "line_start": 77,
+      "line_end": 82,
+      "route": "a-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:conceptual-analysis"
+    ]
+  },
+  {
+    "id": "term:analytical-purpose",
+    "preferred_label": "Analytical purpose",
+    "aliases": null,
+    "definition": "The analytical purpose identifies what the answer must accomplish. Describing a change, explaining it and deciding whether to repeat it require different kinds of support.",
+    "reference_ids": [
+      "2.6"
+    ],
+    "see_also_labels": [
+      "Method selection"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/a-glossary-index.md",
+      "blob_sha": "07b2e06500804c1a9ff9296ea0a55bad61b1c2eb",
+      "line_start": 83,
+      "line_end": 88,
+      "route": "a-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:method-selection"
+    ]
+  },
+  {
+    "id": "term:anomaly",
+    "preferred_label": "Anomaly",
+    "aliases": null,
+    "definition": "An observation that conflicts with an expectation. Check the record before treating the discrepancy as grounds to revise an explanation.",
+    "reference_ids": [
+      "5.7"
+    ],
+    "see_also_labels": [
+      "Discovery"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/a-glossary-index.md",
+      "blob_sha": "07b2e06500804c1a9ff9296ea0a55bad61b1c2eb",
+      "line_start": 89,
+      "line_end": 94,
+      "route": "a-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:discovery"
+    ]
+  },
+  {
+    "id": "term:architecture",
+    "preferred_label": "Architecture",
+    "aliases": null,
+    "definition": "Architecture describes how the parts of a design fit together, where decisions occur and how information or resources pass between parts.",
+    "reference_ids": [
+      "5.5"
+    ],
+    "see_also_labels": [
+      "Structure"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/a-glossary-index.md",
+      "blob_sha": "07b2e06500804c1a9ff9296ea0a55bad61b1c2eb",
+      "line_start": 95,
+      "line_end": 100,
+      "route": "a-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:structure"
+    ]
+  },
+  {
+    "id": "term:assumption",
+    "preferred_label": "Assumption",
+    "aliases": null,
+    "definition": "An assumption is a proposition an argument takes for granted. Making it explicit lets a reader test whether the conclusion survives a plausible alternative.",
+    "reference_ids": [
+      "4.1"
+    ],
+    "see_also_labels": [
+      "Warrant"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/a-glossary-index.md",
+      "blob_sha": "07b2e06500804c1a9ff9296ea0a55bad61b1c2eb",
+      "line_start": 101,
+      "line_end": 106,
+      "route": "a-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:warrant"
+    ]
+  },
+  {
+    "id": "term:authority",
+    "preferred_label": "Authority",
+    "aliases": null,
+    "definition": "The recognized right to make or enforce a decision within a particular scope. People may hold authority while lacking the resources to exercise it.",
+    "reference_ids": [
+      "4.4"
+    ],
+    "see_also_labels": [
+      "Power",
+      "Legitimacy"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/a-glossary-index.md",
+      "blob_sha": "07b2e06500804c1a9ff9296ea0a55bad61b1c2eb",
+      "line_start": 107,
+      "line_end": 111,
+      "route": "a-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:power",
+      "term:legitimacy"
+    ]
+  },
+  {
+    "id": "term:baseline",
+    "preferred_label": "Baseline",
+    "aliases": null,
+    "definition": "The reference condition used to assess change. A historical baseline may need adjustment when circumstances have changed independently of the intervention.",
+    "reference_ids": [
+      "6.2"
+    ],
+    "see_also_labels": [
+      "Comparability"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/b-glossary-index.md",
+      "blob_sha": "b490b0940b3462c9437ab6c7fe3c360d22f89c41",
+      "line_start": 11,
+      "line_end": 16,
+      "route": "b-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:comparability"
+    ]
+  },
+  {
+    "id": "term:bias",
+    "preferred_label": "Bias",
+    "aliases": null,
+    "definition": "A systematic tendency for a procedure to produce a distorted result. A larger sample cannot by itself repair a selection rule that excludes a relevant group.",
+    "reference_ids": [
+      "6.1"
+    ],
+    "see_also_labels": [
+      "Selection",
+      "Representativeness"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/b-glossary-index.md",
+      "blob_sha": "b490b0940b3462c9437ab6c7fe3c360d22f89c41",
+      "line_start": 17,
+      "line_end": 22,
+      "route": "b-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:selection",
+      "term:representativeness"
+    ]
+  },
+  {
+    "id": "term:bottleneck",
+    "preferred_label": "Bottleneck",
+    "aliases": null,
+    "definition": "The point that limits the rate at which work passes through a system. Adding capacity elsewhere may only increase the queue at that point.",
+    "reference_ids": [
+      "3.5"
+    ],
+    "see_also_labels": [
+      "Dependency"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/b-glossary-index.md",
+      "blob_sha": "b490b0940b3462c9437ab6c7fe3c360d22f89c41",
+      "line_start": 23,
+      "line_end": 28,
+      "route": "b-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:dependency"
+    ]
+  },
+  {
+    "id": "term:boundary",
+    "preferred_label": "Boundary",
+    "aliases": null,
+    "definition": "A boundary sets the people, processes, places and time periods an inquiry includes. Changing it can reveal that a local improvement transfers work elsewhere.",
+    "reference_ids": [
+      "2.3"
+    ],
+    "see_also_labels": [
+      "Distributional analysis"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/b-glossary-index.md",
+      "blob_sha": "b490b0940b3462c9437ab6c7fe3c360d22f89c41",
+      "line_start": 29,
+      "line_end": 34,
+      "route": "b-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:distributional-analysis"
+    ]
+  },
+  {
+    "id": "term:break-even-value",
+    "preferred_label": "Break-even value",
+    "aliases": null,
+    "definition": "The value of an uncertain quantity or weight at which two options have equal scores. Values on either side may favor different choices.",
+    "reference_ids": [
+      "6.6"
+    ],
+    "see_also_labels": [
+      "Trade-off",
+      "Opportunity cost"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/b-glossary-index.md",
+      "blob_sha": "b490b0940b3462c9437ab6c7fe3c360d22f89c41",
+      "line_start": 35,
+      "line_end": 39,
+      "route": "b-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:trade-off",
+      "term:opportunity-cost"
+    ]
+  },
+  {
+    "id": "term:capability",
+    "preferred_label": "Capability",
+    "aliases": null,
+    "definition": "Capability is the effective ability to perform an activity under specified conditions. Equipment contributes only when people can access, operate and maintain it.",
+    "reference_ids": [
+      "7.2"
+    ],
+    "see_also_labels": [
+      "Material grounding"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/c-glossary-index.md",
+      "blob_sha": "9e4b734fbd5499ea889afb792967c501ed687625",
+      "line_start": 11,
+      "line_end": 16,
+      "route": "c-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:material-grounding"
+    ]
+  },
+  {
+    "id": "term:capacity",
+    "preferred_label": "Capacity",
+    "aliases": null,
+    "definition": "The amount of work a person or system can perform over a specified period under stated conditions.",
+    "reference_ids": [
+      "7.2"
+    ],
+    "see_also_labels": [
+      "Capability"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/c-glossary-index.md",
+      "blob_sha": "9e4b734fbd5499ea889afb792967c501ed687625",
+      "line_start": 17,
+      "line_end": 22,
+      "route": "c-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:capability"
+    ]
+  },
+  {
+    "id": "term:causal-attribution",
+    "preferred_label": "Causal attribution",
+    "aliases": null,
+    "definition": "A judgment about how much of an observed change arose from a particular factor. It requires a credible account of what would otherwise have happened.",
+    "reference_ids": [
+      "3.6"
+    ],
+    "see_also_labels": [
+      "Causation"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/c-glossary-index.md",
+      "blob_sha": "9e4b734fbd5499ea889afb792967c501ed687625",
+      "line_start": 23,
+      "line_end": 28,
+      "route": "c-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:causation"
+    ]
+  },
+  {
+    "id": "term:causation",
+    "preferred_label": "Causation",
+    "aliases": null,
+    "definition": "A causal claim says that changing a factor would make a difference to an outcome under specified conditions. A credible account explains why the difference arises.",
+    "reference_ids": [
+      "3.6"
+    ],
+    "see_also_labels": [
+      "Mechanism",
+      "Counterfactual"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/c-glossary-index.md",
+      "blob_sha": "9e4b734fbd5499ea889afb792967c501ed687625",
+      "line_start": 29,
+      "line_end": 34,
+      "route": "c-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:mechanism",
+      "term:counterfactual"
+    ]
+  },
+  {
+    "id": "term:claim",
+    "preferred_label": "Claim",
+    "aliases": null,
+    "definition": "An assertion that someone might rely on. A precise claim identifies the subject, the asserted relationship and the conditions under which it holds.",
+    "reference_ids": [
+      "1.7"
+    ],
+    "see_also_labels": [
+      "Observation",
+      "Inference"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/c-glossary-index.md",
+      "blob_sha": "9e4b734fbd5499ea889afb792967c501ed687625",
+      "line_start": 35,
+      "line_end": 40,
+      "route": "c-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:observation",
+      "term:inference"
+    ]
+  },
+  {
+    "id": "term:closure",
+    "preferred_label": "Closure",
+    "aliases": null,
+    "definition": "A decision to stop inquiry for a particular purpose. State what has been settled, what remains open and who can request further review.",
+    "reference_ids": [
+      "8.4"
+    ],
+    "see_also_labels": [
+      "Reopening trigger",
+      "Stop condition"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/c-glossary-index.md",
+      "blob_sha": "9e4b734fbd5499ea889afb792967c501ed687625",
+      "line_start": 41,
+      "line_end": 46,
+      "route": "c-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:reopening-trigger",
+      "term:stop-condition"
+    ]
+  },
+  {
+    "id": "term:collective-inquiry",
+    "preferred_label": "Collective inquiry",
+    "aliases": null,
+    "definition": "Collective inquiry organizes the contributions of several people so that they can compare evidence, question assumptions and preserve important disagreements.",
+    "reference_ids": [
+      "8.6"
+    ],
+    "see_also_labels": [
+      "Pluralism"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/c-glossary-index.md",
+      "blob_sha": "9e4b734fbd5499ea889afb792967c501ed687625",
+      "line_start": 47,
+      "line_end": 52,
+      "route": "c-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:pluralism"
+    ]
+  },
+  {
+    "id": "term:comparability",
+    "preferred_label": "Comparability",
+    "aliases": null,
+    "definition": "Comparability is the degree to which differences in definitions, populations, time periods and conditions allow a comparison to answer the intended question.",
+    "reference_ids": [
+      "6.2"
+    ],
+    "see_also_labels": [
+      "Boundary"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/c-glossary-index.md",
+      "blob_sha": "9e4b734fbd5499ea889afb792967c501ed687625",
+      "line_start": 53,
+      "line_end": 58,
+      "route": "c-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:boundary"
+    ]
+  },
+  {
+    "id": "term:component",
+    "preferred_label": "Component",
+    "aliases": null,
+    "definition": "A subdivision of a domain that groups operations addressing a shared analytical problem. For example, §6.1 brings together evidence tracing and independence assessment.",
+    "reference_ids": [
+      "8.1"
+    ],
+    "see_also_labels": [
+      "Domain",
+      "Operation"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/c-glossary-index.md",
+      "blob_sha": "9e4b734fbd5499ea889afb792967c501ed687625",
+      "line_start": 59,
+      "line_end": 64,
+      "route": "c-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:domain",
+      "term:operation"
+    ]
+  },
+  {
+    "id": "term:conceptual-analysis",
+    "preferred_label": "Conceptual analysis",
+    "aliases": null,
+    "definition": "Conceptual analysis clarifies how a term is used, which cases it includes and where a change in meaning would alter an argument.",
+    "reference_ids": [
+      "2.2"
+    ],
+    "see_also_labels": [
+      "Problematization"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/c-glossary-index.md",
+      "blob_sha": "9e4b734fbd5499ea889afb792967c501ed687625",
+      "line_start": 65,
+      "line_end": 70,
+      "route": "c-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:problematization"
+    ]
+  },
+  {
+    "id": "term:confidence",
+    "preferred_label": "Confidence",
+    "aliases": null,
+    "definition": "The degree of reliance a judgment merits given its evidence, remaining objections and scope. Explain what would raise or lower that confidence.",
+    "reference_ids": [
+      "6.8"
+    ],
+    "see_also_labels": [
+      "Adjudication"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/c-glossary-index.md",
+      "blob_sha": "9e4b734fbd5499ea889afb792967c501ed687625",
+      "line_start": 71,
+      "line_end": 76,
+      "route": "c-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:adjudication"
+    ]
+  },
+  {
+    "id": "term:configuration",
+    "preferred_label": "Configuration",
+    "aliases": null,
+    "definition": "A configuration is a particular combination of roles, rules, resources and settings. A change that works in one combination may fail in another.",
+    "reference_ids": [
+      "5.3"
+    ],
+    "see_also_labels": [
+      "Architecture"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/c-glossary-index.md",
+      "blob_sha": "9e4b734fbd5499ea889afb792967c501ed687625",
+      "line_start": 77,
+      "line_end": 82,
+      "route": "c-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:architecture"
+    ]
+  },
+  {
+    "id": "term:confounding",
+    "preferred_label": "Confounding",
+    "aliases": null,
+    "definition": "A distortion that arises when a factor influences both exposure to a proposed cause and the outcome under study.",
+    "reference_ids": [
+      "3.6"
+    ],
+    "see_also_labels": [
+      "Causation"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/c-glossary-index.md",
+      "blob_sha": "9e4b734fbd5499ea889afb792967c501ed687625",
+      "line_start": 83,
+      "line_end": 88,
+      "route": "c-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:causation"
+    ]
+  },
+  {
+    "id": "term:constitutive-critique",
+    "preferred_label": "Constitutive critique",
+    "aliases": null,
+    "definition": "Constitutive critique examines the rules and categories that define an arrangement, including who counts, what gets measured and which choices participants may make.",
+    "reference_ids": [
+      "4.2"
+    ],
+    "see_also_labels": [
+      "Parameter",
+      "Parametric critique"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/c-glossary-index.md",
+      "blob_sha": "9e4b734fbd5499ea889afb792967c501ed687625",
+      "line_start": 89,
+      "line_end": 94,
+      "route": "c-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:parameter",
+      "term:parametric-critique"
+    ]
+  },
+  {
+    "id": "term:constitutive-dimension",
+    "preferred_label": "Constitutive dimension",
+    "aliases": null,
+    "definition": "The analytical distinction between a relatively constituted totality and its differentiated particularities, including their relations and mediation. It is independent of modal status.",
+    "reference_ids": [],
+    "see_also_labels": [],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/c-glossary-index.md",
+      "blob_sha": "9e4b734fbd5499ea889afb792967c501ed687625",
+      "line_start": 95,
+      "line_end": 100,
+      "route": "c-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": []
+  },
+  {
+    "id": "term:constraint",
+    "preferred_label": "Constraint",
+    "aliases": null,
+    "definition": "A condition that limits available actions or outcomes. Test whether a rule, resource shortage or physical limit is responsible before deciding how to respond.",
+    "reference_ids": [
+      "4.3"
+    ],
+    "see_also_labels": [
+      "Contradiction"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/c-glossary-index.md",
+      "blob_sha": "9e4b734fbd5499ea889afb792967c501ed687625",
+      "line_start": 101,
+      "line_end": 106,
+      "route": "c-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:contradiction"
+    ]
+  },
+  {
+    "id": "term:context",
+    "preferred_label": "Context",
+    "aliases": null,
+    "definition": "The surrounding conditions that affect the meaning or operation of a relationship. A procedure can depend on local practices absent from another setting.",
+    "reference_ids": [
+      "3.8"
+    ],
+    "see_also_labels": [
+      "Historical contingency"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/c-glossary-index.md",
+      "blob_sha": "9e4b734fbd5499ea889afb792967c501ed687625",
+      "line_start": 107,
+      "line_end": 112,
+      "route": "c-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:historical-contingency"
+    ]
+  },
+  {
+    "id": "term:contradiction",
+    "preferred_label": "Contradiction",
+    "aliases": null,
+    "definition": "A practical contradiction arises when meeting one requirement erodes the conditions for meeting another, as when cutting training hours undermines a service commitment.",
+    "reference_ids": [
+      "4.3"
+    ],
+    "see_also_labels": [
+      "Material constraint"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/c-glossary-index.md",
+      "blob_sha": "9e4b734fbd5499ea889afb792967c501ed687625",
+      "line_start": 113,
+      "line_end": 118,
+      "route": "c-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:material-constraint"
+    ]
+  },
+  {
+    "id": "term:corroboration",
+    "preferred_label": "Corroboration",
+    "aliases": null,
+    "definition": "Additional support for a claim from evidence that can reveal errors in the original source. Repeating a source adds little protection against its blind spots.",
+    "reference_ids": [
+      "6.1"
+    ],
+    "see_also_labels": [
+      "Independence of evidence",
+      "Provenance"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/c-glossary-index.md",
+      "blob_sha": "9e4b734fbd5499ea889afb792967c501ed687625",
+      "line_start": 119,
+      "line_end": 124,
+      "route": "c-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:independence-of-evidence",
+      "term:provenance"
+    ]
+  },
+  {
+    "id": "term:counterfactual",
+    "preferred_label": "Counterfactual",
+    "aliases": null,
+    "definition": "A counterfactual describes a plausible alternative course of events under a specified change. It provides a comparison for judging the difference an intervention made.",
+    "reference_ids": [
+      "5.2"
+    ],
+    "see_also_labels": [
+      "Mechanism",
+      "Causation"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/c-glossary-index.md",
+      "blob_sha": "9e4b734fbd5499ea889afb792967c501ed687625",
+      "line_start": 125,
+      "line_end": 130,
+      "route": "c-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:mechanism",
+      "term:causation"
+    ]
+  },
+  {
+    "id": "term:criterion",
+    "preferred_label": "Criterion",
+    "aliases": null,
+    "definition": "A criterion is a standard for judging an option. Reliable access is a criterion a team might assess using several measures, including cancellations and waiting times.",
+    "reference_ids": [
+      "6.3"
+    ],
+    "see_also_labels": [
+      "Objective",
+      "Indicator"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/c-glossary-index.md",
+      "blob_sha": "9e4b734fbd5499ea889afb792967c501ed687625",
+      "line_start": 131,
+      "line_end": 136,
+      "route": "c-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:objective",
+      "term:indicator"
+    ]
+  },
+  {
+    "id": "term:critical-technical-pluralism-ctp",
+    "preferred_label": "Critical Technical Pluralism (CTP)",
+    "aliases": null,
+    "definition": "A meta-methodology for choosing, combining and revising approaches to inquiry in light of a question, its purpose and its conditions.",
+    "reference_ids": [
+      "8.1"
+    ],
+    "see_also_labels": [
+      "Method",
+      "Methodology"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/c-glossary-index.md",
+      "blob_sha": "9e4b734fbd5499ea889afb792967c501ed687625",
+      "line_start": 137,
+      "line_end": 142,
+      "route": "c-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:method",
+      "term:methodology"
+    ]
+  },
+  {
+    "id": "term:ctp-body-of-knowledge-ctpbok",
+    "preferred_label": "CTP Body of Knowledge (CTPBOK)",
+    "aliases": null,
+    "definition": "The reference manual that organizes CTP into domains, components and operations. Users select relevant entries according to their purpose.",
+    "reference_ids": [
+      "8.1"
+    ],
+    "see_also_labels": [
+      "Method",
+      "Methodology"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/c-glossary-index.md",
+      "blob_sha": "9e4b734fbd5499ea889afb792967c501ed687625",
+      "line_start": 143,
+      "line_end": 147,
+      "route": "c-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:method",
+      "term:methodology"
+    ]
+  },
+  {
+    "id": "term:decision-record",
+    "preferred_label": "Decision record",
+    "aliases": null,
+    "definition": "A record of the alternatives, criteria, evidence and reasons for a choice. It allows a reviewer to identify which change would reverse the decision.",
+    "reference_ids": [
+      "6.6"
+    ],
+    "see_also_labels": [
+      "Trade-off"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/d-glossary-index.md",
+      "blob_sha": "b9f2125bd340c78ab2a560565d177010ab6f6684",
+      "line_start": 11,
+      "line_end": 16,
+      "route": "d-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:trade-off"
+    ]
+  },
+  {
+    "id": "term:delay",
+    "preferred_label": "Delay",
+    "aliases": null,
+    "definition": "The interval between an action and its effect. Reviewing a change too early may miss later benefits or harms.",
+    "reference_ids": [
+      "3.7"
+    ],
+    "see_also_labels": [
+      "Temporal sequence"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/d-glossary-index.md",
+      "blob_sha": "b9f2125bd340c78ab2a560565d177010ab6f6684",
+      "line_start": 17,
+      "line_end": 22,
+      "route": "d-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:temporal-sequence"
+    ]
+  },
+  {
+    "id": "term:denominator",
+    "preferred_label": "Denominator",
+    "aliases": null,
+    "definition": "The quantity against which a count is expressed as a rate or proportion. Its inclusion rules determine whom the result describes.",
+    "reference_ids": [
+      "2.4"
+    ],
+    "see_also_labels": [
+      "Unit of analysis",
+      "Population"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/d-glossary-index.md",
+      "blob_sha": "b9f2125bd340c78ab2a560565d177010ab6f6684",
+      "line_start": 23,
+      "line_end": 28,
+      "route": "d-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:unit-of-analysis",
+      "term:population"
+    ]
+  },
+  {
+    "id": "term:dependency",
+    "preferred_label": "Dependency",
+    "aliases": null,
+    "definition": "A dependency exists when one party needs a condition, resource or action supplied by another. The cost of interruption depends partly on available substitutes.",
+    "reference_ids": [
+      "3.5"
+    ],
+    "see_also_labels": [
+      "Power"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/d-glossary-index.md",
+      "blob_sha": "b9f2125bd340c78ab2a560565d177010ab6f6684",
+      "line_start": 29,
+      "line_end": 34,
+      "route": "d-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:power"
+    ]
+  },
+  {
+    "id": "term:desirability",
+    "preferred_label": "Desirability",
+    "aliases": null,
+    "definition": "The degree to which an option serves defensible aims for the parties concerned. People may agree that a proposal can work while disagreeing about its worth.",
+    "reference_ids": [
+      "5.6"
+    ],
+    "see_also_labels": [
+      "Feasibility",
+      "Viability"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/d-glossary-index.md",
+      "blob_sha": "b9f2125bd340c78ab2a560565d177010ab6f6684",
+      "line_start": 35,
+      "line_end": 40,
+      "route": "d-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:feasibility",
+      "term:viability"
+    ]
+  },
+  {
+    "id": "term:discovery",
+    "preferred_label": "Discovery",
+    "aliases": null,
+    "definition": "Discovery generates new candidate explanations or designs by investigating surprises, borrowing relationships from another setting or changing how the problem is represented.",
+    "reference_ids": [
+      "5.7"
+    ],
+    "see_also_labels": [
+      "Possibility space"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/d-glossary-index.md",
+      "blob_sha": "b9f2125bd340c78ab2a560565d177010ab6f6684",
+      "line_start": 41,
+      "line_end": 46,
+      "route": "d-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:possibility-space"
+    ]
+  },
+  {
+    "id": "term:discriminating-evidence",
+    "preferred_label": "Discriminating evidence",
+    "aliases": null,
+    "definition": "An observation that favors one account because its rivals predict a different result. Evidence expected under every account does little to resolve the dispute.",
+    "reference_ids": [
+      "6.8"
+    ],
+    "see_also_labels": [
+      "Adjudication"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/d-glossary-index.md",
+      "blob_sha": "b9f2125bd340c78ab2a560565d177010ab6f6684",
+      "line_start": 47,
+      "line_end": 52,
+      "route": "d-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:adjudication"
+    ]
+  },
+  {
+    "id": "term:distributional-analysis",
+    "preferred_label": "Distributional analysis",
+    "aliases": null,
+    "definition": "Distributional analysis traces the benefits, burdens and risks of a change to the particular groups that experience them, including those outside the decision process.",
+    "reference_ids": [
+      "6.7"
+    ],
+    "see_also_labels": [
+      "Power"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/d-glossary-index.md",
+      "blob_sha": "b9f2125bd340c78ab2a560565d177010ab6f6684",
+      "line_start": 53,
+      "line_end": 58,
+      "route": "d-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:power"
+    ]
+  },
+  {
+    "id": "term:domain",
+    "preferred_label": "Domain",
+    "aliases": null,
+    "definition": "One of eight broad areas of inquiry in this reference. A single practical question may require operations from several domains.",
+    "reference_ids": [
+      "8.1"
+    ],
+    "see_also_labels": [
+      "Component",
+      "Operation"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/d-glossary-index.md",
+      "blob_sha": "b9f2125bd340c78ab2a560565d177010ab6f6684",
+      "line_start": 59,
+      "line_end": 63,
+      "route": "d-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:component",
+      "term:operation"
+    ]
+  },
+  {
+    "id": "term:emergence",
+    "preferred_label": "Emergence",
+    "aliases": null,
+    "definition": "A pattern that arises through interactions among parts. A traffic jam can develop even when no driver intends to obstruct the road.",
+    "reference_ids": [
+      "3.5"
+    ],
+    "see_also_labels": [
+      "Dependency"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/e-glossary-index.md",
+      "blob_sha": "c54960ee1358ea8c9ddb96b3b90dddbabeb7786e",
+      "line_start": 11,
+      "line_end": 16,
+      "route": "e-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:dependency"
+    ]
+  },
+  {
+    "id": "term:enabling-condition",
+    "preferred_label": "Enabling condition",
+    "aliases": null,
+    "definition": "A circumstance that allows a capability to be exercised. Access to a system may require a current credential even when training is complete.",
+    "reference_ids": [
+      "7.2"
+    ],
+    "see_also_labels": [
+      "Capability"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/e-glossary-index.md",
+      "blob_sha": "c54960ee1358ea8c9ddb96b3b90dddbabeb7786e",
+      "line_start": 17,
+      "line_end": 22,
+      "route": "e-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:capability"
+    ]
+  },
+  {
+    "id": "term:error",
+    "preferred_label": "Error",
+    "aliases": null,
+    "definition": "A discrepancy between what a record or estimate reports and the quantity or event it is meant to represent.",
+    "reference_ids": [
+      "6.1"
+    ],
+    "see_also_labels": [
+      "Evidence"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/e-glossary-index.md",
+      "blob_sha": "c54960ee1358ea8c9ddb96b3b90dddbabeb7786e",
+      "line_start": 23,
+      "line_end": 28,
+      "route": "e-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:evidence"
+    ]
+  },
+  {
+    "id": "term:evaluation",
+    "preferred_label": "Evaluation",
+    "aliases": null,
+    "definition": "An assessment of a claim, option or outcome against stated criteria. Readers need to know why the criteria apply and whose interests they reflect.",
+    "reference_ids": [
+      "6.3"
+    ],
+    "see_also_labels": [
+      "Criterion"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/e-glossary-index.md",
+      "blob_sha": "c54960ee1358ea8c9ddb96b3b90dddbabeb7786e",
+      "line_start": 29,
+      "line_end": 34,
+      "route": "e-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:criterion"
+    ]
+  },
+  {
+    "id": "term:evidence",
+    "preferred_label": "Evidence",
+    "aliases": null,
+    "definition": "Evidence is information that bears on a claim. Its force depends on how people obtained it, what the record omits and how well it distinguishes competing accounts.",
+    "reference_ids": [
+      "6.1"
+    ],
+    "see_also_labels": [
+      "Warrant"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/e-glossary-index.md",
+      "blob_sha": "c54960ee1358ea8c9ddb96b3b90dddbabeb7786e",
+      "line_start": 35,
+      "line_end": 40,
+      "route": "e-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:warrant"
+    ]
+  },
+  {
+    "id": "term:experimental-design",
+    "preferred_label": "Experimental design",
+    "aliases": null,
+    "definition": "Experimental design sets out what will vary, what will be compared and how results will be assessed so the test can answer a specified question.",
+    "reference_ids": [
+      "7.5"
+    ],
+    "see_also_labels": [
+      "Causation"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/e-glossary-index.md",
+      "blob_sha": "c54960ee1358ea8c9ddb96b3b90dddbabeb7786e",
+      "line_start": 41,
+      "line_end": 46,
+      "route": "e-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:causation"
+    ]
+  },
+  {
+    "id": "term:explication",
+    "preferred_label": "Explication",
+    "aliases": null,
+    "definition": "An explanation that develops the meaning of a definition by clarifying its implications, boundaries or use in a concrete case.",
+    "reference_ids": [
+      "2.2"
+    ],
+    "see_also_labels": [
+      "Conceptual analysis"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/e-glossary-index.md",
+      "blob_sha": "c54960ee1358ea8c9ddb96b3b90dddbabeb7786e",
+      "line_start": 47,
+      "line_end": 51,
+      "route": "e-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:conceptual-analysis"
+    ]
+  },
+  {
+    "id": "term:failure-mode",
+    "preferred_label": "Failure mode",
+    "aliases": null,
+    "definition": "A particular way an arrangement or line of reasoning can fail. Identifying the mechanism of failure helps select a correction.",
+    "reference_ids": [
+      "4.3"
+    ],
+    "see_also_labels": [
+      "Contradiction"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/f-glossary-index.md",
+      "blob_sha": "a1278ea8a835ee8f7772ed9d962bf06871e9ec92",
+      "line_start": 11,
+      "line_end": 16,
+      "route": "f-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:contradiction"
+    ]
+  },
+  {
+    "id": "term:fallibilism",
+    "preferred_label": "Fallibilism",
+    "aliases": null,
+    "definition": "Fallibilism holds that even a well-supported belief may require correction. Realism allows that the object of inquiry can resist our preferred interpretation.",
+    "reference_ids": [
+      "1.2"
+    ],
+    "see_also_labels": [
+      "Warrant"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/f-glossary-index.md",
+      "blob_sha": "a1278ea8a835ee8f7772ed9d962bf06871e9ec92",
+      "line_start": 17,
+      "line_end": 22,
+      "route": "f-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:warrant"
+    ]
+  },
+  {
+    "id": "term:feasibility",
+    "preferred_label": "Feasibility",
+    "aliases": null,
+    "definition": "Feasibility is the ability to carry out a proposal with the resources, permissions, knowledge and time available in the specified setting.",
+    "reference_ids": [
+      "6.5"
+    ],
+    "see_also_labels": [
+      "Viability",
+      "Reachability"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/f-glossary-index.md",
+      "blob_sha": "a1278ea8a835ee8f7772ed9d962bf06871e9ec92",
+      "line_start": 23,
+      "line_end": 28,
+      "route": "f-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:viability",
+      "term:reachability"
+    ]
+  },
+  {
+    "id": "term:feedback",
+    "preferred_label": "Feedback",
+    "aliases": null,
+    "definition": "A process in which the effects of an activity influence its later operation. A backlog may generate repeat calls that further slow responses.",
+    "reference_ids": [
+      "3.5"
+    ],
+    "see_also_labels": [
+      "Dependency"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/f-glossary-index.md",
+      "blob_sha": "a1278ea8a835ee8f7772ed9d962bf06871e9ec92",
+      "line_start": 29,
+      "line_end": 34,
+      "route": "f-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:dependency"
+    ]
+  },
+  {
+    "id": "term:framing",
+    "preferred_label": "Framing",
+    "aliases": null,
+    "definition": "The way an inquiry defines its problem, relevant parties and acceptable answers. Framing delay as a staffing issue may hide avoidable approval steps.",
+    "reference_ids": [
+      "2.1"
+    ],
+    "see_also_labels": [
+      "Problematization"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/f-glossary-index.md",
+      "blob_sha": "a1278ea8a835ee8f7772ed9d962bf06871e9ec92",
+      "line_start": 35,
+      "line_end": 40,
+      "route": "f-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:problematization"
+    ]
+  },
+  {
+    "id": "term:function",
+    "preferred_label": "Function",
+    "aliases": null,
+    "definition": "A function is the contribution an activity makes to a specified outcome or system. Its actual contribution can differ from its stated purpose.",
+    "reference_ids": [
+      "3.2"
+    ],
+    "see_also_labels": [
+      "Mechanism"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/f-glossary-index.md",
+      "blob_sha": "a1278ea8a835ee8f7772ed9d962bf06871e9ec92",
+      "line_start": 41,
+      "line_end": 46,
+      "route": "f-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:mechanism"
+    ]
+  },
+  {
+    "id": "term:functional-equivalence",
+    "preferred_label": "Functional equivalence",
+    "aliases": null,
+    "definition": "Two arrangements are functionally equivalent for a purpose when both meet the specified requirement under relevant conditions. They may differ in cost, access or control.",
+    "reference_ids": [
+      "5.4"
+    ],
+    "see_also_labels": [
+      "Function"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/f-glossary-index.md",
+      "blob_sha": "a1278ea8a835ee8f7772ed9d962bf06871e9ec92",
+      "line_start": 47,
+      "line_end": 51,
+      "route": "f-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:function"
+    ]
+  },
+  {
+    "id": "term:handoff",
+    "preferred_label": "Handoff",
+    "aliases": null,
+    "definition": "The transfer of a finding to another person, operation or decision. Include its source, scope and unresolved uncertainty so the recipient can judge its use.",
+    "reference_ids": [
+      "8.7"
+    ],
+    "see_also_labels": [
+      "Output",
+      "Input"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/h-glossary-index.md",
+      "blob_sha": "00841825e12b9d6f9ef374ccafcf93b9324c2a19",
+      "line_start": 11,
+      "line_end": 16,
+      "route": "h-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:output",
+      "term:input"
+    ]
+  },
+  {
+    "id": "term:historical-contingency",
+    "preferred_label": "Historical contingency",
+    "aliases": null,
+    "definition": "An arrangement is historically contingent when its present form depends on a particular sequence of events that could plausibly have unfolded differently.",
+    "reference_ids": [
+      "3.8"
+    ],
+    "see_also_labels": [
+      "Counterfactual"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/h-glossary-index.md",
+      "blob_sha": "00841825e12b9d6f9ef374ccafcf93b9324c2a19",
+      "line_start": 17,
+      "line_end": 22,
+      "route": "h-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:counterfactual"
+    ]
+  },
+  {
+    "id": "term:hypothesis",
+    "preferred_label": "Hypothesis",
+    "aliases": null,
+    "definition": "A proposed explanation or relationship that guides inquiry. Specify what would be expected if it held and what would count against it.",
+    "reference_ids": [
+      "3.6"
+    ],
+    "see_also_labels": [
+      "Causation"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/h-glossary-index.md",
+      "blob_sha": "00841825e12b9d6f9ef374ccafcf93b9324c2a19",
+      "line_start": 23,
+      "line_end": 27,
+      "route": "h-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:causation"
+    ]
+  },
+  {
+    "id": "term:ideology",
+    "preferred_label": "Ideology",
+    "aliases": null,
+    "definition": "Ideology refers here to patterns of interpretation that make particular social arrangements appear natural, necessary or legitimate. Assess specific claims on their evidence as well.",
+    "reference_ids": [
+      "4.5"
+    ],
+    "see_also_labels": [
+      "Normative transparency"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/i-glossary-index.md",
+      "blob_sha": "027de304eb5a4e638f2f06ad934256ce4ef87bfd",
+      "line_start": 11,
+      "line_end": 16,
+      "route": "i-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:normative-transparency"
+    ]
+  },
+  {
+    "id": "term:ignorance",
+    "preferred_label": "Ignorance",
+    "aliases": null,
+    "definition": "A gap in knowledge that matters to a judgment. Some gaps can be named and investigated, while others become visible only after a surprise.",
+    "reference_ids": [
+      "6.9"
+    ],
+    "see_also_labels": [
+      "Uncertainty"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/i-glossary-index.md",
+      "blob_sha": "027de304eb5a4e638f2f06ad934256ce4ef87bfd",
+      "line_start": 17,
+      "line_end": 22,
+      "route": "i-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:uncertainty"
+    ]
+  },
+  {
+    "id": "term:independence-of-evidence",
+    "preferred_label": "Independence of evidence",
+    "aliases": null,
+    "definition": "The extent to which sources can support a claim without sharing the same routes to error. Separate authors may still rely on one underlying register.",
+    "reference_ids": [
+      "6.1"
+    ],
+    "see_also_labels": [
+      "Corroboration",
+      "Provenance"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/i-glossary-index.md",
+      "blob_sha": "027de304eb5a4e638f2f06ad934256ce4ef87bfd",
+      "line_start": 23,
+      "line_end": 28,
+      "route": "i-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:corroboration",
+      "term:provenance"
+    ]
+  },
+  {
+    "id": "term:indicator",
+    "preferred_label": "Indicator",
+    "aliases": null,
+    "definition": "An observable measure used to track an objective. A rise in the indicator supports a claim of improvement only while the relationship to the objective holds.",
+    "reference_ids": [
+      "6.3"
+    ],
+    "see_also_labels": [
+      "Objective",
+      "Criterion"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/i-glossary-index.md",
+      "blob_sha": "027de304eb5a4e638f2f06ad934256ce4ef87bfd",
+      "line_start": 29,
+      "line_end": 34,
+      "route": "i-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:objective",
+      "term:criterion"
+    ]
+  },
+  {
+    "id": "term:inference",
+    "preferred_label": "Inference",
+    "aliases": null,
+    "definition": "The move from evidence or premises to a conclusion. A sound assessment makes the connecting reason explicit and considers competing interpretations.",
+    "reference_ids": [
+      "1.7"
+    ],
+    "see_also_labels": [
+      "Claim",
+      "Observation"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/i-glossary-index.md",
+      "blob_sha": "027de304eb5a4e638f2f06ad934256ce4ef87bfd",
+      "line_start": 35,
+      "line_end": 40,
+      "route": "i-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:claim",
+      "term:observation"
+    ]
+  },
+  {
+    "id": "term:input",
+    "preferred_label": "Input",
+    "aliases": null,
+    "definition": "The evidence, assumptions, decisions or resources an operation requires. A missing input may limit the strength of the output.",
+    "reference_ids": [
+      "8.7"
+    ],
+    "see_also_labels": [
+      "Output",
+      "Handoff"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/i-glossary-index.md",
+      "blob_sha": "027de304eb5a4e638f2f06ad934256ce4ef87bfd",
+      "line_start": 41,
+      "line_end": 46,
+      "route": "i-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:output",
+      "term:handoff"
+    ]
+  },
+  {
+    "id": "term:institution",
+    "preferred_label": "Institution",
+    "aliases": null,
+    "definition": "A durable arrangement of rules, roles and expectations that shapes recurring activity. Informal practices can reinforce or weaken its formal rules.",
+    "reference_ids": [
+      "3.9"
+    ],
+    "see_also_labels": [
+      "Agency"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/i-glossary-index.md",
+      "blob_sha": "027de304eb5a4e638f2f06ad934256ce4ef87bfd",
+      "line_start": 47,
+      "line_end": 52,
+      "route": "i-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:agency"
+    ]
+  },
+  {
+    "id": "term:integration",
+    "preferred_label": "Integration",
+    "aliases": null,
+    "definition": "Integration connects findings while preserving their scope and assumptions. The connecting account explains how one process affects another.",
+    "reference_ids": [
+      "8.2"
+    ],
+    "see_also_labels": [
+      "Level of analysis"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/i-glossary-index.md",
+      "blob_sha": "027de304eb5a4e638f2f06ad934256ce4ef87bfd",
+      "line_start": 53,
+      "line_end": 58,
+      "route": "i-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:level-of-analysis"
+    ]
+  },
+  {
+    "id": "term:intellectual-operation",
+    "preferred_label": "Intellectual operation",
+    "aliases": null,
+    "definition": "A defined act of inquiry, such as tracing evidence or comparing explanations, that changes what someone can understand, decide or do.",
+    "reference_ids": [
+      "8.1"
+    ],
+    "see_also_labels": [
+      "Method selection"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/i-glossary-index.md",
+      "blob_sha": "027de304eb5a4e638f2f06ad934256ce4ef87bfd",
+      "line_start": 59,
+      "line_end": 64,
+      "route": "i-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:method-selection"
+    ]
+  },
+  {
+    "id": "term:interest",
+    "preferred_label": "Interest",
+    "aliases": null,
+    "definition": "A stake a party has in an outcome. People may have interests they have yet to express or recognize.",
+    "reference_ids": [
+      "4.7"
+    ],
+    "see_also_labels": [
+      "Objective formation"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/i-glossary-index.md",
+      "blob_sha": "027de304eb5a4e638f2f06ad934256ce4ef87bfd",
+      "line_start": 65,
+      "line_end": 70,
+      "route": "i-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:objective-formation"
+    ]
+  },
+  {
+    "id": "term:interoperability",
+    "preferred_label": "Interoperability",
+    "aliases": null,
+    "definition": "Methods are interoperable when an output can serve as an input elsewhere without losing the definitions, qualifications or units needed for its use.",
+    "reference_ids": [
+      "8.7"
+    ],
+    "see_also_labels": [
+      "Integration"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/i-glossary-index.md",
+      "blob_sha": "027de304eb5a4e638f2f06ad934256ce4ef87bfd",
+      "line_start": 71,
+      "line_end": 76,
+      "route": "i-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:integration"
+    ]
+  },
+  {
+    "id": "term:interpretive-inquiry",
+    "preferred_label": "Interpretive inquiry",
+    "aliases": null,
+    "definition": "Interpretive inquiry reconstructs how participants understand an action or experience in context. Different roles may give the same event different meanings.",
+    "reference_ids": [
+      "2.5"
+    ],
+    "see_also_labels": [
+      "Lived experience"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/i-glossary-index.md",
+      "blob_sha": "027de304eb5a4e638f2f06ad934256ce4ef87bfd",
+      "line_start": 77,
+      "line_end": 82,
+      "route": "i-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:lived-experience"
+    ]
+  },
+  {
+    "id": "term:intervention",
+    "preferred_label": "Intervention",
+    "aliases": null,
+    "definition": "An intervention is a deliberate change intended to influence an outcome. The case for acting depends on expected effects, possible harms and the consequences of waiting.",
+    "reference_ids": [
+      "7.1"
+    ],
+    "see_also_labels": [
+      "Feasibility"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/i-glossary-index.md",
+      "blob_sha": "027de304eb5a4e638f2f06ad934256ce4ef87bfd",
+      "line_start": 83,
+      "line_end": 88,
+      "route": "i-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:feasibility"
+    ]
+  },
+  {
+    "id": "term:intervention-fidelity",
+    "preferred_label": "Intervention fidelity",
+    "aliases": null,
+    "definition": "The extent to which a team delivered an intervention as planned. Check delivery before attributing a disappointing result to the design.",
+    "reference_ids": [
+      "7.5"
+    ],
+    "see_also_labels": [
+      "Experimental design"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/i-glossary-index.md",
+      "blob_sha": "027de304eb5a4e638f2f06ad934256ce4ef87bfd",
+      "line_start": 89,
+      "line_end": 93,
+      "route": "i-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:experimental-design"
+    ]
+  },
+  {
+    "id": "term:legitimacy",
+    "preferred_label": "Legitimacy",
+    "aliases": null,
+    "definition": "The grounds on which people can justify a rule, authority or decision to those affected by it. Technical success alone leaves this question open.",
+    "reference_ids": [
+      "6.3"
+    ],
+    "see_also_labels": [
+      "Power",
+      "Authority"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/l-glossary-index.md",
+      "blob_sha": "5bb5137dbe421aa5c6e1f0afb227d4e0ebbf4bcf",
+      "line_start": 11,
+      "line_end": 16,
+      "route": "l-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:power",
+      "term:authority"
+    ]
+  },
+  {
+    "id": "term:level-of-analysis",
+    "preferred_label": "Level of analysis",
+    "aliases": null,
+    "definition": "The level of analysis is the scale at which a claim applies. A pattern across teams can arise even when no individual team shows that pattern. A unit may be a relative totality or particular depending on the reference relation.",
+    "reference_ids": [
+      "2.4"
+    ],
+    "see_also_labels": [
+      "Abstraction"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/l-glossary-index.md",
+      "blob_sha": "5bb5137dbe421aa5c6e1f0afb227d4e0ebbf4bcf",
+      "line_start": 17,
+      "line_end": 22,
+      "route": "l-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:abstraction"
+    ]
+  },
+  {
+    "id": "term:lived-experience",
+    "preferred_label": "Lived experience",
+    "aliases": null,
+    "definition": "Lived experience is how a person encounters and makes sense of a situation. A waiting-time average can conceal the strain of waiting without knowing when help will arrive.",
+    "reference_ids": [
+      "3.10"
+    ],
+    "see_also_labels": [
+      "Interpretive inquiry"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/l-glossary-index.md",
+      "blob_sha": "5bb5137dbe421aa5c6e1f0afb227d4e0ebbf4bcf",
+      "line_start": 23,
+      "line_end": 27,
+      "route": "l-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:interpretive-inquiry"
+    ]
+  },
+  {
+    "id": "term:material-constraint",
+    "preferred_label": "Material constraint",
+    "aliases": null,
+    "definition": "A material constraint limits an activity through conditions such as space, equipment, energy or available labor. Identify where the limit binds and over what period.",
+    "reference_ids": [
+      "3.4"
+    ],
+    "see_also_labels": [
+      "Material grounding"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/m-glossary-index.md",
+      "blob_sha": "56bd443267fe9054c2624355e9c99fe93500a49d",
+      "line_start": 11,
+      "line_end": 16,
+      "route": "m-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:material-grounding"
+    ]
+  },
+  {
+    "id": "term:material-feasibility",
+    "preferred_label": "Material feasibility",
+    "aliases": null,
+    "definition": "The availability of the labor, resources, infrastructure and time needed to realize an arrangement in a specific setting.",
+    "reference_ids": [
+      "5.6"
+    ],
+    "see_also_labels": [
+      "Possibility frontier"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/m-glossary-index.md",
+      "blob_sha": "56bd443267fe9054c2624355e9c99fe93500a49d",
+      "line_start": 17,
+      "line_end": 22,
+      "route": "m-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:possibility-frontier"
+    ]
+  },
+  {
+    "id": "term:material-grounding",
+    "preferred_label": "Material grounding",
+    "aliases": null,
+    "definition": "An account is materially grounded when it identifies the labor, time, infrastructure and resources that make an activity possible and keep it going.",
+    "reference_ids": [
+      "1.3"
+    ],
+    "see_also_labels": [
+      "Capability"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/m-glossary-index.md",
+      "blob_sha": "56bd443267fe9054c2624355e9c99fe93500a49d",
+      "line_start": 23,
+      "line_end": 28,
+      "route": "m-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:capability"
+    ]
+  },
+  {
+    "id": "term:mechanism",
+    "preferred_label": "Mechanism",
+    "aliases": null,
+    "definition": "A mechanism is the process through which an outcome comes about. A reminder can improve attendance by giving someone enough time to rearrange a shift.",
+    "reference_ids": [
+      "3.3"
+    ],
+    "see_also_labels": [
+      "Causation",
+      "Counterfactual"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/m-glossary-index.md",
+      "blob_sha": "56bd443267fe9054c2624355e9c99fe93500a49d",
+      "line_start": 29,
+      "line_end": 34,
+      "route": "m-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:causation",
+      "term:counterfactual"
+    ]
+  },
+  {
+    "id": "term:mediation",
+    "preferred_label": "Mediation",
+    "aliases": null,
+    "definition": "A concrete relation or process through which constituent and configuration-level conditions, properties or effects connect: for example coordination, dependency, recognition, aggregation or feedback. A bridge must be warranted, not assumed.",
+    "reference_ids": [
+      "3.5",
+      "8.2"
+    ],
+    "see_also_labels": [],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/m-glossary-index.md",
+      "blob_sha": "56bd443267fe9054c2624355e9c99fe93500a49d",
+      "line_start": 35,
+      "line_end": 40,
+      "route": "m-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": []
+  },
+  {
+    "id": "term:meta-ethics",
+    "preferred_label": "Meta-ethics",
+    "aliases": null,
+    "definition": "Meta-ethics examines what moral claims mean and what could justify them. It helps distinguish disagreement about a principle from disagreement about how to apply it.",
+    "reference_ids": [
+      "6.10"
+    ],
+    "see_also_labels": [
+      "Normative transparency"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/m-glossary-index.md",
+      "blob_sha": "56bd443267fe9054c2624355e9c99fe93500a49d",
+      "line_start": 41,
+      "line_end": 46,
+      "route": "m-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:normative-transparency"
+    ]
+  },
+  {
+    "id": "term:meta-methodology",
+    "preferred_label": "Meta-methodology",
+    "aliases": null,
+    "definition": "Inquiry into how people select, combine, evaluate and revise methodologies, including the assumptions that guide those choices.",
+    "reference_ids": [
+      "8.5"
+    ],
+    "see_also_labels": [
+      "Method",
+      "Methodology"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/m-glossary-index.md",
+      "blob_sha": "56bd443267fe9054c2624355e9c99fe93500a49d",
+      "line_start": 47,
+      "line_end": 52,
+      "route": "m-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:method",
+      "term:methodology"
+    ]
+  },
+  {
+    "id": "term:method",
+    "preferred_label": "Method",
+    "aliases": null,
+    "definition": "An organized way of answering a question, such as observation, comparative analysis or an experiment.",
+    "reference_ids": [
+      "8.1"
+    ],
+    "see_also_labels": [
+      "Methodology",
+      "Meta-methodology"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/m-glossary-index.md",
+      "blob_sha": "56bd443267fe9054c2624355e9c99fe93500a49d",
+      "line_start": 53,
+      "line_end": 58,
+      "route": "m-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:methodology",
+      "term:meta-methodology"
+    ]
+  },
+  {
+    "id": "term:method-selection",
+    "preferred_label": "Method selection",
+    "aliases": null,
+    "definition": "Method selection matches the question that matters most to an operation capable of answering it with the available evidence and resources.",
+    "reference_ids": [
+      "8.1"
+    ],
+    "see_also_labels": [
+      "Analytical purpose"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/m-glossary-index.md",
+      "blob_sha": "56bd443267fe9054c2624355e9c99fe93500a49d",
+      "line_start": 59,
+      "line_end": 64,
+      "route": "m-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:analytical-purpose"
+    ]
+  },
+  {
+    "id": "term:methodological-conflict",
+    "preferred_label": "Methodological conflict",
+    "aliases": null,
+    "definition": "A methodological conflict arises when approaches use incompatible assumptions, definitions or standards of support. Locating the disagreement helps determine whether it can be resolved.",
+    "reference_ids": [
+      "8.3"
+    ],
+    "see_also_labels": [
+      "Adjudication"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/m-glossary-index.md",
+      "blob_sha": "56bd443267fe9054c2624355e9c99fe93500a49d",
+      "line_start": 65,
+      "line_end": 70,
+      "route": "m-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:adjudication"
+    ]
+  },
+  {
+    "id": "term:methodological-economy",
+    "preferred_label": "Methodological economy",
+    "aliases": null,
+    "definition": "Methodological economy weighs the likely value of further inquiry against the time, expense and consequences of delay.",
+    "reference_ids": [
+      "8.8"
+    ],
+    "see_also_labels": [
+      "Provisional closure"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/m-glossary-index.md",
+      "blob_sha": "56bd443267fe9054c2624355e9c99fe93500a49d",
+      "line_start": 71,
+      "line_end": 76,
+      "route": "m-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:provisional-closure"
+    ]
+  },
+  {
+    "id": "term:methodology",
+    "preferred_label": "Methodology",
+    "aliases": null,
+    "definition": "The rationale and arrangement of methods used for a particular inquiry. It explains why the selected methods can answer the question together.",
+    "reference_ids": [
+      "8.1"
+    ],
+    "see_also_labels": [
+      "Method",
+      "Meta-methodology"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/m-glossary-index.md",
+      "blob_sha": "56bd443267fe9054c2624355e9c99fe93500a49d",
+      "line_start": 77,
+      "line_end": 82,
+      "route": "m-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:method",
+      "term:meta-methodology"
+    ]
+  },
+  {
+    "id": "term:modal-differentiation",
+    "preferred_label": "Modal differentiation",
+    "aliases": null,
+    "definition": "Distinguishing the senses in which something is possible. An internally consistent design may remain beyond available technical means or resources.",
+    "reference_ids": [
+      "5.6"
+    ],
+    "see_also_labels": [
+      "Possibility frontier"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/m-glossary-index.md",
+      "blob_sha": "56bd443267fe9054c2624355e9c99fe93500a49d",
+      "line_start": 83,
+      "line_end": 88,
+      "route": "m-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:possibility-frontier"
+    ]
+  },
+  {
+    "id": "term:modal-dimension",
+    "preferred_label": "Modal dimension",
+    "aliases": null,
+    "definition": "The analytical distinction between actuality and possibility under specified conditions, applicable to both totalities and particulars.",
+    "reference_ids": [
+      "5.6"
+    ],
+    "see_also_labels": [],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/m-glossary-index.md",
+      "blob_sha": "56bd443267fe9054c2624355e9c99fe93500a49d",
+      "line_start": 89,
+      "line_end": 94,
+      "route": "m-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": []
+  },
+  {
+    "id": "term:model",
+    "preferred_label": "Model",
+    "aliases": null,
+    "definition": "A model represents selected features and relationships for a defined purpose. A model that forecasts demand accurately may still give poor explanations of its causes.",
+    "reference_ids": [
+      "2.8"
+    ],
+    "see_also_labels": [
+      "Validation"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/m-glossary-index.md",
+      "blob_sha": "56bd443267fe9054c2624355e9c99fe93500a49d",
+      "line_start": 95,
+      "line_end": 100,
+      "route": "m-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:validation"
+    ]
+  },
+  {
+    "id": "term:monitoring",
+    "preferred_label": "Monitoring",
+    "aliases": null,
+    "definition": "Repeated observation of conditions and results so responsible parties can detect change and decide when to intervene.",
+    "reference_ids": [
+      "7.4"
+    ],
+    "see_also_labels": [
+      "Adaptation"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/m-glossary-index.md",
+      "blob_sha": "56bd443267fe9054c2624355e9c99fe93500a49d",
+      "line_start": 101,
+      "line_end": 105,
+      "route": "m-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:adaptation"
+    ]
+  },
+  {
+    "id": "term:necessary-condition",
+    "preferred_label": "Necessary condition",
+    "aliases": null,
+    "definition": "A condition without which the specified outcome cannot occur. Its presence alone may leave other requirements unmet.",
+    "reference_ids": [
+      "3.6"
+    ],
+    "see_also_labels": [
+      "Sufficient condition",
+      "Causation"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/n-glossary-index.md",
+      "blob_sha": "3a27196e227bb365622b84071fb80a55689275ba",
+      "line_start": 11,
+      "line_end": 16,
+      "route": "n-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:sufficient-condition",
+      "term:causation"
+    ]
+  },
+  {
+    "id": "term:need",
+    "preferred_label": "Need",
+    "aliases": null,
+    "definition": "A condition required for a person, activity or system to function or flourish in a specified respect.",
+    "reference_ids": [
+      "4.7"
+    ],
+    "see_also_labels": [
+      "Objective formation"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/n-glossary-index.md",
+      "blob_sha": "3a27196e227bb365622b84071fb80a55689275ba",
+      "line_start": 17,
+      "line_end": 22,
+      "route": "n-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:objective-formation"
+    ]
+  },
+  {
+    "id": "term:normative-judgment",
+    "preferred_label": "Normative judgment",
+    "aliases": null,
+    "definition": "A judgment about what ought to be done or valued. Its justification depends on reasons for accepting the underlying standard.",
+    "reference_ids": [
+      "6.3"
+    ],
+    "see_also_labels": [
+      "Criterion"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/n-glossary-index.md",
+      "blob_sha": "3a27196e227bb365622b84071fb80a55689275ba",
+      "line_start": 23,
+      "line_end": 28,
+      "route": "n-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:criterion"
+    ]
+  },
+  {
+    "id": "term:normative-transparency",
+    "preferred_label": "Normative transparency",
+    "aliases": null,
+    "definition": "A judgment is normatively transparent when readers can identify the values it uses, who endorsed them and how a different priority would change the result.",
+    "reference_ids": [
+      "1.5"
+    ],
+    "see_also_labels": [
+      "Criterion"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/n-glossary-index.md",
+      "blob_sha": "3a27196e227bb365622b84071fb80a55689275ba",
+      "line_start": 29,
+      "line_end": 33,
+      "route": "n-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:criterion"
+    ]
+  },
+  {
+    "id": "term:objective",
+    "preferred_label": "Objective",
+    "aliases": null,
+    "definition": "An outcome a person or group chooses to pursue. A clear objective identifies the intended change and the people it should benefit.",
+    "reference_ids": [
+      "4.7"
+    ],
+    "see_also_labels": [
+      "Indicator",
+      "Criterion"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/o-glossary-index.md",
+      "blob_sha": "b5759761cdd5c59a94cf23d5345d4564d348abdc",
+      "line_start": 11,
+      "line_end": 16,
+      "route": "o-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:indicator",
+      "term:criterion"
+    ]
+  },
+  {
+    "id": "term:objective-formation",
+    "preferred_label": "Objective formation",
+    "aliases": null,
+    "definition": "Objective formation is the process through which people translate needs, interests and values into goals. The choice of a measurable target can shift the original priority.",
+    "reference_ids": [
+      "4.7"
+    ],
+    "see_also_labels": [
+      "Criterion"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/o-glossary-index.md",
+      "blob_sha": "b5759761cdd5c59a94cf23d5345d4564d348abdc",
+      "line_start": 17,
+      "line_end": 22,
+      "route": "o-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:criterion"
+    ]
+  },
+  {
+    "id": "term:objective-plurality",
+    "preferred_label": "Objective plurality",
+    "aliases": null,
+    "definition": "Objective plurality arises when a decision must accommodate several goals that may belong to different parties and resist reduction to a single score.",
+    "reference_ids": [
+      "6.4"
+    ],
+    "see_also_labels": [
+      "Trade-off"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/o-glossary-index.md",
+      "blob_sha": "b5759761cdd5c59a94cf23d5345d4564d348abdc",
+      "line_start": 23,
+      "line_end": 28,
+      "route": "o-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:trade-off"
+    ]
+  },
+  {
+    "id": "term:observation",
+    "preferred_label": "Observation",
+    "aliases": null,
+    "definition": "Something a person or instrument registers under particular conditions. Explain how the event became observable before drawing a wider conclusion.",
+    "reference_ids": [
+      "6.1"
+    ],
+    "see_also_labels": [
+      "Claim",
+      "Inference"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/o-glossary-index.md",
+      "blob_sha": "b5759761cdd5c59a94cf23d5345d4564d348abdc",
+      "line_start": 29,
+      "line_end": 34,
+      "route": "o-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:claim",
+      "term:inference"
+    ]
+  },
+  {
+    "id": "term:ontology",
+    "preferred_label": "Ontology",
+    "aliases": null,
+    "definition": "Ontology concerns what exists and what makes something the kind of thing it is. A building can survive the dissolution of the organization that owns it.",
+    "reference_ids": [
+      "1.1"
+    ],
+    "see_also_labels": [
+      "Material grounding"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/o-glossary-index.md",
+      "blob_sha": "b5759761cdd5c59a94cf23d5345d4564d348abdc",
+      "line_start": 35,
+      "line_end": 40,
+      "route": "o-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:material-grounding"
+    ]
+  },
+  {
+    "id": "term:operation",
+    "preferred_label": "Operation",
+    "aliases": null,
+    "definition": "The smallest numbered unit of practice in the manual. Each operation identifies a purpose, inputs, a procedure and criteria for evaluating the result.",
+    "reference_ids": [
+      "8.1"
+    ],
+    "see_also_labels": [
+      "Domain",
+      "Component"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/o-glossary-index.md",
+      "blob_sha": "b5759761cdd5c59a94cf23d5345d4564d348abdc",
+      "line_start": 41,
+      "line_end": 46,
+      "route": "o-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:domain",
+      "term:component"
+    ]
+  },
+  {
+    "id": "term:opportunity-cost",
+    "preferred_label": "Opportunity cost",
+    "aliases": null,
+    "definition": "The value of the best alternative forgone when resources are committed to a choice. Include displaced work even when it creates no cash expense.",
+    "reference_ids": [
+      "6.6"
+    ],
+    "see_also_labels": [
+      "Trade-off",
+      "Weight"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/o-glossary-index.md",
+      "blob_sha": "b5759761cdd5c59a94cf23d5345d4564d348abdc",
+      "line_start": 47,
+      "line_end": 52,
+      "route": "o-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:trade-off",
+      "term:weight"
+    ]
+  },
+  {
+    "id": "term:output",
+    "preferred_label": "Output",
+    "aliases": null,
+    "definition": "The result an operation makes available for further use. A narrower claim or a precisely identified disagreement can be a useful output.",
+    "reference_ids": [
+      "8.7"
+    ],
+    "see_also_labels": [
+      "Handoff",
+      "Input"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/o-glossary-index.md",
+      "blob_sha": "b5759761cdd5c59a94cf23d5345d4564d348abdc",
+      "line_start": 53,
+      "line_end": 57,
+      "route": "o-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:handoff",
+      "term:input"
+    ]
+  },
+  {
+    "id": "term:parameter",
+    "preferred_label": "Parameter",
+    "aliases": null,
+    "definition": "A setting that can vary while the organizing rules of an arrangement remain fixed, such as the number of staff assigned to a shift.",
+    "reference_ids": [
+      "5.3"
+    ],
+    "see_also_labels": [
+      "Parametric critique",
+      "Constitutive critique"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/p-glossary-index.md",
+      "blob_sha": "8010c8d48d21ac3d9eec5b0a0d6c99ddd9afac21",
+      "line_start": 11,
+      "line_end": 16,
+      "route": "p-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:parametric-critique",
+      "term:constitutive-critique"
+    ]
+  },
+  {
+    "id": "term:parametric-critique",
+    "preferred_label": "Parametric critique",
+    "aliases": null,
+    "definition": "An examination of whether different settings within an existing arrangement would improve its performance.",
+    "reference_ids": [
+      "4.2"
+    ],
+    "see_also_labels": [
+      "Parameter",
+      "Constitutive critique"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/p-glossary-index.md",
+      "blob_sha": "8010c8d48d21ac3d9eec5b0a0d6c99ddd9afac21",
+      "line_start": 17,
+      "line_end": 22,
+      "route": "p-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:parameter",
+      "term:constitutive-critique"
+    ]
+  },
+  {
+    "id": "term:particularity",
+    "preferred_label": "Particularity",
+    "aliases": null,
+    "definition": "The differentiated identity, properties, relations, agency or conditions of an entity or process considered in relation to a specified configuration. A particular may itself constitute a totality at another grain.",
+    "reference_ids": [
+      "2.4"
+    ],
+    "see_also_labels": [],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/p-glossary-index.md",
+      "blob_sha": "8010c8d48d21ac3d9eec5b0a0d6c99ddd9afac21",
+      "line_start": 23,
+      "line_end": 28,
+      "route": "p-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": []
+  },
+  {
+    "id": "term:path-dependence",
+    "preferred_label": "Path dependence",
+    "aliases": null,
+    "definition": "The influence of earlier choices on the cost or availability of later options. A long-standing software platform may make migration expensive.",
+    "reference_ids": [
+      "3.8"
+    ],
+    "see_also_labels": [
+      "Historical contingency"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/p-glossary-index.md",
+      "blob_sha": "8010c8d48d21ac3d9eec5b0a0d6c99ddd9afac21",
+      "line_start": 29,
+      "line_end": 34,
+      "route": "p-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:historical-contingency"
+    ]
+  },
+  {
+    "id": "term:pilot",
+    "preferred_label": "Pilot",
+    "aliases": null,
+    "definition": "A limited implementation that tests delivery in a real setting. The conditions of a pilot may differ substantially from those of full deployment.",
+    "reference_ids": [
+      "7.5"
+    ],
+    "see_also_labels": [
+      "Prototype",
+      "Simulation"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/p-glossary-index.md",
+      "blob_sha": "8010c8d48d21ac3d9eec5b0a0d6c99ddd9afac21",
+      "line_start": 35,
+      "line_end": 40,
+      "route": "p-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:prototype",
+      "term:simulation"
+    ]
+  },
+  {
+    "id": "term:pluralism",
+    "preferred_label": "Pluralism",
+    "aliases": null,
+    "definition": "Pluralism allows several approaches to inform a judgment while requiring each claim to meet standards appropriate to the question it answers.",
+    "reference_ids": [
+      "1.4"
+    ],
+    "see_also_labels": [
+      "Integration"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/p-glossary-index.md",
+      "blob_sha": "8010c8d48d21ac3d9eec5b0a0d6c99ddd9afac21",
+      "line_start": 41,
+      "line_end": 46,
+      "route": "p-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:integration"
+    ]
+  },
+  {
+    "id": "term:population",
+    "preferred_label": "Population",
+    "aliases": null,
+    "definition": "The full set of cases a claim is meant to describe. Compare it with the cases that actually entered the data.",
+    "reference_ids": [
+      "2.4"
+    ],
+    "see_also_labels": [
+      "Unit of analysis",
+      "Denominator"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/p-glossary-index.md",
+      "blob_sha": "8010c8d48d21ac3d9eec5b0a0d6c99ddd9afac21",
+      "line_start": 47,
+      "line_end": 52,
+      "route": "p-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:unit-of-analysis",
+      "term:denominator"
+    ]
+  },
+  {
+    "id": "term:possibility-frontier",
+    "preferred_label": "Possibility frontier",
+    "aliases": null,
+    "definition": "The possibility frontier marks the limit of what appears attainable under stated conditions. New knowledge or investment can change the boundary or reveal an earlier mistake.",
+    "reference_ids": [
+      "5.6"
+    ],
+    "see_also_labels": [
+      "Feasibility"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/p-glossary-index.md",
+      "blob_sha": "8010c8d48d21ac3d9eec5b0a0d6c99ddd9afac21",
+      "line_start": 53,
+      "line_end": 58,
+      "route": "p-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:feasibility"
+    ]
+  },
+  {
+    "id": "term:possibility-space",
+    "preferred_label": "Possibility space",
+    "aliases": null,
+    "definition": "A possibility space contains the arrangements an inquiry can specify under stated assumptions. Changing a rule or a dependency may reveal previously excluded options.",
+    "reference_ids": [
+      "5.1"
+    ],
+    "see_also_labels": [
+      "Configuration"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/p-glossary-index.md",
+      "blob_sha": "8010c8d48d21ac3d9eec5b0a0d6c99ddd9afac21",
+      "line_start": 59,
+      "line_end": 64,
+      "route": "p-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:configuration"
+    ]
+  },
+  {
+    "id": "term:power",
+    "preferred_label": "Power",
+    "aliases": null,
+    "definition": "Power is the capacity to shape other people’s options, decisions or exposure to consequences. Control of a hard-to-replace resource is one source of power.",
+    "reference_ids": [
+      "4.4"
+    ],
+    "see_also_labels": [
+      "Authority",
+      "Legitimacy"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/p-glossary-index.md",
+      "blob_sha": "8010c8d48d21ac3d9eec5b0a0d6c99ddd9afac21",
+      "line_start": 65,
+      "line_end": 70,
+      "route": "p-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:authority",
+      "term:legitimacy"
+    ]
+  },
+  {
+    "id": "term:preference",
+    "preferred_label": "Preference",
+    "aliases": null,
+    "definition": "A ranking or expressed inclination among alternatives. The choices people make can also reflect limited access or pressure.",
+    "reference_ids": [
+      "4.7"
+    ],
+    "see_also_labels": [
+      "Objective formation"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/p-glossary-index.md",
+      "blob_sha": "8010c8d48d21ac3d9eec5b0a0d6c99ddd9afac21",
+      "line_start": 71,
+      "line_end": 76,
+      "route": "p-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:objective-formation"
+    ]
+  },
+  {
+    "id": "term:problematization",
+    "preferred_label": "Problematization",
+    "aliases": null,
+    "definition": "Problematization separates the condition that prompted concern from the expectations, explanations and proposed remedies built into the question.",
+    "reference_ids": [
+      "2.1"
+    ],
+    "see_also_labels": [
+      "Assumption"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/p-glossary-index.md",
+      "blob_sha": "8010c8d48d21ac3d9eec5b0a0d6c99ddd9afac21",
+      "line_start": 77,
+      "line_end": 82,
+      "route": "p-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:assumption"
+    ]
+  },
+  {
+    "id": "term:prototype",
+    "preferred_label": "Prototype",
+    "aliases": null,
+    "definition": "An early version of a design used to investigate a specific feature or interaction before committing to implementation.",
+    "reference_ids": [
+      "7.5"
+    ],
+    "see_also_labels": [
+      "Pilot",
+      "Simulation"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/p-glossary-index.md",
+      "blob_sha": "8010c8d48d21ac3d9eec5b0a0d6c99ddd9afac21",
+      "line_start": 83,
+      "line_end": 88,
+      "route": "p-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:pilot",
+      "term:simulation"
+    ]
+  },
+  {
+    "id": "term:provenance",
+    "preferred_label": "Provenance",
+    "aliases": null,
+    "definition": "The history of how information was produced, selected, transformed and passed on. It helps identify where several reports share an origin.",
+    "reference_ids": [
+      "6.1"
+    ],
+    "see_also_labels": [
+      "Independence of evidence",
+      "Corroboration"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/p-glossary-index.md",
+      "blob_sha": "8010c8d48d21ac3d9eec5b0a0d6c99ddd9afac21",
+      "line_start": 89,
+      "line_end": 94,
+      "route": "p-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:independence-of-evidence",
+      "term:corroboration"
+    ]
+  },
+  {
+    "id": "term:provisional-closure",
+    "preferred_label": "Provisional closure",
+    "aliases": null,
+    "definition": "Provisional closure ends an inquiry for a stated purpose while recording the limits of the answer and the conditions under which it should be reconsidered.",
+    "reference_ids": [
+      "8.4"
+    ],
+    "see_also_labels": [
+      "Methodological economy"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/p-glossary-index.md",
+      "blob_sha": "8010c8d48d21ac3d9eec5b0a0d6c99ddd9afac21",
+      "line_start": 95,
+      "line_end": 99,
+      "route": "p-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:methodological-economy"
+    ]
+  },
+  {
+    "id": "term:reachability",
+    "preferred_label": "Reachability",
+    "aliases": null,
+    "definition": "The existence of a credible path from current conditions to a proposed state, including the resources and permissions needed along the way.",
+    "reference_ids": [
+      "5.6"
+    ],
+    "see_also_labels": [
+      "Feasibility",
+      "Viability"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/r-glossary-index.md",
+      "blob_sha": "bb6531c240db2d9db717edb9e919a9cf8459948f",
+      "line_start": 11,
+      "line_end": 16,
+      "route": "r-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:feasibility",
+      "term:viability"
+    ]
+  },
+  {
+    "id": "term:rebutter",
+    "preferred_label": "Rebutter",
+    "aliases": null,
+    "definition": "A reason to believe a conclusion is false. A dated receipt can rebut a claim that no payment occurred.",
+    "reference_ids": [
+      "1.7"
+    ],
+    "see_also_labels": [
+      "Warrant",
+      "Undercutter"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/r-glossary-index.md",
+      "blob_sha": "bb6531c240db2d9db717edb9e919a9cf8459948f",
+      "line_start": 17,
+      "line_end": 22,
+      "route": "r-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:warrant",
+      "term:undercutter"
+    ]
+  },
+  {
+    "id": "term:reflexivity",
+    "preferred_label": "Reflexivity",
+    "aliases": null,
+    "definition": "Reflexivity examines how the investigator’s position, categories and methods shaped what became visible and how the result was interpreted.",
+    "reference_ids": [
+      "8.5"
+    ],
+    "see_also_labels": [
+      "Standpoint"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/r-glossary-index.md",
+      "blob_sha": "bb6531c240db2d9db717edb9e919a9cf8459948f",
+      "line_start": 23,
+      "line_end": 28,
+      "route": "r-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:standpoint"
+    ]
+  },
+  {
+    "id": "term:relative-constitution",
+    "preferred_label": "Relative constitution",
+    "aliases": null,
+    "definition": "The relation-dependent status of a configuration as a totality or of an entity as a particular. Reference boundary, level and question must be specified; overlapping and non-nested relations are possible.",
+    "reference_ids": [
+      "2.3"
+    ],
+    "see_also_labels": [],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/r-glossary-index.md",
+      "blob_sha": "bb6531c240db2d9db717edb9e919a9cf8459948f",
+      "line_start": 29,
+      "line_end": 34,
+      "route": "r-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": []
+  },
+  {
+    "id": "term:reopening-trigger",
+    "preferred_label": "Reopening trigger",
+    "aliases": null,
+    "definition": "An event or threshold that calls for a fresh review of a provisional conclusion. Assign someone to monitor it and initiate review.",
+    "reference_ids": [
+      "8.4"
+    ],
+    "see_also_labels": [
+      "Closure",
+      "Stop condition"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/r-glossary-index.md",
+      "blob_sha": "bb6531c240db2d9db717edb9e919a9cf8459948f",
+      "line_start": 35,
+      "line_end": 40,
+      "route": "r-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:closure",
+      "term:stop-condition"
+    ]
+  },
+  {
+    "id": "term:representativeness",
+    "preferred_label": "Representativeness",
+    "aliases": null,
+    "definition": "How closely the observed cases reflect the population in respects that matter to the claim. The answer can differ across properties of the same sample.",
+    "reference_ids": [
+      "6.1"
+    ],
+    "see_also_labels": [
+      "Bias",
+      "Selection"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/r-glossary-index.md",
+      "blob_sha": "bb6531c240db2d9db717edb9e919a9cf8459948f",
+      "line_start": 41,
+      "line_end": 46,
+      "route": "r-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:bias",
+      "term:selection"
+    ]
+  },
+  {
+    "id": "term:reproduction",
+    "preferred_label": "Reproduction",
+    "aliases": null,
+    "definition": "The recurring work that renews the resources, skills and relationships an activity depends on over time.",
+    "reference_ids": [
+      "1.3"
+    ],
+    "see_also_labels": [
+      "Material grounding"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/r-glossary-index.md",
+      "blob_sha": "bb6531c240db2d9db717edb9e919a9cf8459948f",
+      "line_start": 47,
+      "line_end": 52,
+      "route": "r-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:material-grounding"
+    ]
+  },
+  {
+    "id": "term:reversibility",
+    "preferred_label": "Reversibility",
+    "aliases": null,
+    "definition": "The extent to which an action and its consequences can be undone within tolerable time and cost. Restoring a rule may leave earlier harms in place.",
+    "reference_ids": [
+      "7.1"
+    ],
+    "see_also_labels": [
+      "Intervention"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/r-glossary-index.md",
+      "blob_sha": "bb6531c240db2d9db717edb9e919a9cf8459948f",
+      "line_start": 53,
+      "line_end": 58,
+      "route": "r-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:intervention"
+    ]
+  },
+  {
+    "id": "term:robustness",
+    "preferred_label": "Robustness",
+    "aliases": null,
+    "definition": "The ability of a conclusion or design to remain acceptable across plausible variations in assumptions or conditions.",
+    "reference_ids": [
+      "6.5"
+    ],
+    "see_also_labels": [
+      "Feasibility"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/r-glossary-index.md",
+      "blob_sha": "bb6531c240db2d9db717edb9e919a9cf8459948f",
+      "line_start": 59,
+      "line_end": 63,
+      "route": "r-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:feasibility"
+    ]
+  },
+  {
+    "id": "term:scope",
+    "preferred_label": "Scope",
+    "aliases": null,
+    "definition": "The range of cases, conditions and periods to which a claim applies. State it explicitly when passing a result to another user.",
+    "reference_ids": [
+      "2.3"
+    ],
+    "see_also_labels": [
+      "Boundary"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/s-glossary-index.md",
+      "blob_sha": "13c8dfc3d143ec8b740bda5e0f70cbabf9c14f6e",
+      "line_start": 11,
+      "line_end": 16,
+      "route": "s-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:boundary"
+    ]
+  },
+  {
+    "id": "term:selection",
+    "preferred_label": "Selection",
+    "aliases": null,
+    "definition": "The process that determines which cases enter an observation or record. Eligibility rules and willingness to participate can both affect selection.",
+    "reference_ids": [
+      "6.1"
+    ],
+    "see_also_labels": [
+      "Bias",
+      "Representativeness"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/s-glossary-index.md",
+      "blob_sha": "13c8dfc3d143ec8b740bda5e0f70cbabf9c14f6e",
+      "line_start": 17,
+      "line_end": 22,
+      "route": "s-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:bias",
+      "term:representativeness"
+    ]
+  },
+  {
+    "id": "term:sensitivity-analysis",
+    "preferred_label": "Sensitivity analysis",
+    "aliases": null,
+    "definition": "Varying assumptions or weights to see when a conclusion changes. Report the threshold and whether reaching it is plausible.",
+    "reference_ids": [
+      "6.6"
+    ],
+    "see_also_labels": [
+      "Trade-off"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/s-glossary-index.md",
+      "blob_sha": "13c8dfc3d143ec8b740bda5e0f70cbabf9c14f6e",
+      "line_start": 23,
+      "line_end": 28,
+      "route": "s-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:trade-off"
+    ]
+  },
+  {
+    "id": "term:simulation",
+    "preferred_label": "Simulation",
+    "aliases": null,
+    "definition": "An investigation of how a model behaves under specified conditions. Applying its results to practice depends on how well the model represents that setting.",
+    "reference_ids": [
+      "7.5"
+    ],
+    "see_also_labels": [
+      "Prototype",
+      "Pilot"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/s-glossary-index.md",
+      "blob_sha": "13c8dfc3d143ec8b740bda5e0f70cbabf9c14f6e",
+      "line_start": 29,
+      "line_end": 34,
+      "route": "s-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:prototype",
+      "term:pilot"
+    ]
+  },
+  {
+    "id": "term:spillover",
+    "preferred_label": "Spillover",
+    "aliases": null,
+    "definition": "An effect on people or activities outside the immediate target of an intervention, such as extra work transferred to another team.",
+    "reference_ids": [
+      "6.7"
+    ],
+    "see_also_labels": [
+      "Distributional analysis"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/s-glossary-index.md",
+      "blob_sha": "13c8dfc3d143ec8b740bda5e0f70cbabf9c14f6e",
+      "line_start": 35,
+      "line_end": 40,
+      "route": "s-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:distributional-analysis"
+    ]
+  },
+  {
+    "id": "term:stakeholder",
+    "preferred_label": "Stakeholder",
+    "aliases": null,
+    "definition": "A person or group that can affect a decision or experience its consequences, including those without formal representation.",
+    "reference_ids": [
+      "6.4"
+    ],
+    "see_also_labels": [
+      "Objective plurality"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/s-glossary-index.md",
+      "blob_sha": "13c8dfc3d143ec8b740bda5e0f70cbabf9c14f6e",
+      "line_start": 41,
+      "line_end": 46,
+      "route": "s-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:objective-plurality"
+    ]
+  },
+  {
+    "id": "term:standpoint",
+    "preferred_label": "Standpoint",
+    "aliases": null,
+    "definition": "A standpoint is the position from which someone encounters a situation. Duties, access and exposure to consequences can shape what that person notices or can safely report.",
+    "reference_ids": [
+      "1.8"
+    ],
+    "see_also_labels": [
+      "Interpretive inquiry"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/s-glossary-index.md",
+      "blob_sha": "13c8dfc3d143ec8b740bda5e0f70cbabf9c14f6e",
+      "line_start": 47,
+      "line_end": 52,
+      "route": "s-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:interpretive-inquiry"
+    ]
+  },
+  {
+    "id": "term:stop-condition",
+    "preferred_label": "Stop condition",
+    "aliases": null,
+    "definition": "An agreed circumstance that requires a trial to pause or end. Specify who can act and how participants will be protected.",
+    "reference_ids": [
+      "7.5"
+    ],
+    "see_also_labels": [
+      "Closure",
+      "Reopening trigger"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/s-glossary-index.md",
+      "blob_sha": "13c8dfc3d143ec8b740bda5e0f70cbabf9c14f6e",
+      "line_start": 53,
+      "line_end": 58,
+      "route": "s-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:closure",
+      "term:reopening-trigger"
+    ]
+  },
+  {
+    "id": "term:structure",
+    "preferred_label": "Structure",
+    "aliases": null,
+    "definition": "Structure is the arrangement of parts and relationships that channels action. A reporting hierarchy, for example, determines who can formally approve a change.",
+    "reference_ids": [
+      "3.1"
+    ],
+    "see_also_labels": [
+      "Function"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/s-glossary-index.md",
+      "blob_sha": "13c8dfc3d143ec8b740bda5e0f70cbabf9c14f6e",
+      "line_start": 59,
+      "line_end": 64,
+      "route": "s-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:function"
+    ]
+  },
+  {
+    "id": "term:sufficient-condition",
+    "preferred_label": "Sufficient condition",
+    "aliases": null,
+    "definition": "A condition or combination of conditions that guarantees a specified outcome within the stated scope.",
+    "reference_ids": [
+      "3.6"
+    ],
+    "see_also_labels": [
+      "Necessary condition",
+      "Causation"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/s-glossary-index.md",
+      "blob_sha": "13c8dfc3d143ec8b740bda5e0f70cbabf9c14f6e",
+      "line_start": 65,
+      "line_end": 70,
+      "route": "s-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:necessary-condition",
+      "term:causation"
+    ]
+  },
+  {
+    "id": "term:synthesis",
+    "preferred_label": "Synthesis",
+    "aliases": null,
+    "definition": "An account that brings findings together into a justified answer while retaining important qualifications and unresolved disagreements.",
+    "reference_ids": [
+      "8.4"
+    ],
+    "see_also_labels": [
+      "Provisional closure"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/s-glossary-index.md",
+      "blob_sha": "13c8dfc3d143ec8b740bda5e0f70cbabf9c14f6e",
+      "line_start": 71,
+      "line_end": 75,
+      "route": "s-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:provisional-closure"
+    ]
+  },
+  {
+    "id": "term:technical-possibility",
+    "preferred_label": "Technical possibility",
+    "aliases": null,
+    "definition": "The existence of a workable means of realizing an idea in principle. Local resources and permissions still require assessment.",
+    "reference_ids": [
+      "5.6"
+    ],
+    "see_also_labels": [
+      "Possibility frontier"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/t-glossary-index.md",
+      "blob_sha": "0725bb78a8fd896ea218410158004e284a5d96e3",
+      "line_start": 11,
+      "line_end": 16,
+      "route": "t-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:possibility-frontier"
+    ]
+  },
+  {
+    "id": "term:technical-rationality",
+    "preferred_label": "Technical rationality",
+    "aliases": null,
+    "definition": "Technical rationality examines how a design or action could achieve an end under specific conditions. It leaves the legitimacy of that end open to separate scrutiny.",
+    "reference_ids": [
+      "1.6"
+    ],
+    "see_also_labels": [
+      "Objective formation"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/t-glossary-index.md",
+      "blob_sha": "0725bb78a8fd896ea218410158004e284a5d96e3",
+      "line_start": 17,
+      "line_end": 22,
+      "route": "t-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:objective-formation"
+    ]
+  },
+  {
+    "id": "term:temporal-sequence",
+    "preferred_label": "Temporal sequence",
+    "aliases": null,
+    "definition": "A temporal sequence describes the order and spacing of events. Delays, repeated exposure and accumulation can change the effect of an otherwise identical action.",
+    "reference_ids": [
+      "3.7"
+    ],
+    "see_also_labels": [
+      "Historical contingency"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/t-glossary-index.md",
+      "blob_sha": "0725bb78a8fd896ea218410158004e284a5d96e3",
+      "line_start": 23,
+      "line_end": 28,
+      "route": "t-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:historical-contingency"
+    ]
+  },
+  {
+    "id": "term:testimony",
+    "preferred_label": "Testimony",
+    "aliases": null,
+    "definition": "Information received through another person’s account. Its value depends on the person’s access to the event and the conditions under which they report it.",
+    "reference_ids": [
+      "6.1"
+    ],
+    "see_also_labels": [
+      "Claim",
+      "Observation"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/t-glossary-index.md",
+      "blob_sha": "0725bb78a8fd896ea218410158004e284a5d96e3",
+      "line_start": 29,
+      "line_end": 34,
+      "route": "t-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:claim",
+      "term:observation"
+    ]
+  },
+  {
+    "id": "term:threshold",
+    "preferred_label": "Threshold",
+    "aliases": null,
+    "definition": "A value at which a decision, classification or ranking changes. Explain who set it and what follows from crossing it.",
+    "reference_ids": [
+      "6.6"
+    ],
+    "see_also_labels": [
+      "Trade-off"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/t-glossary-index.md",
+      "blob_sha": "0725bb78a8fd896ea218410158004e284a5d96e3",
+      "line_start": 35,
+      "line_end": 40,
+      "route": "t-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:trade-off"
+    ]
+  },
+  {
+    "id": "term:tool-or-technique",
+    "preferred_label": "Tool or technique",
+    "aliases": null,
+    "definition": "A means of carrying out an operation. A dependency register, for example, helps a team document who relies on whom.",
+    "reference_ids": [
+      "8.1"
+    ],
+    "see_also_labels": [
+      "Domain",
+      "Component"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/t-glossary-index.md",
+      "blob_sha": "0725bb78a8fd896ea218410158004e284a5d96e3",
+      "line_start": 41,
+      "line_end": 46,
+      "route": "t-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:domain",
+      "term:component"
+    ]
+  },
+  {
+    "id": "term:totality",
+    "preferred_label": "Totality",
+    "aliases": null,
+    "definition": "A relatively bounded, organized configuration of entities, relations, processes and conditions treated as a whole for a specified question. It can itself be a particular in another configuration; no analytical supremacy follows.",
+    "reference_ids": [
+      "3.1"
+    ],
+    "see_also_labels": [],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/t-glossary-index.md",
+      "blob_sha": "0725bb78a8fd896ea218410158004e284a5d96e3",
+      "line_start": 47,
+      "line_end": 52,
+      "route": "t-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": []
+  },
+  {
+    "id": "term:traceability",
+    "preferred_label": "Traceability",
+    "aliases": null,
+    "definition": "The ability to follow a claim back through its supporting records, assumptions and transformations to the original evidence.",
+    "reference_ids": [
+      "6.1"
+    ],
+    "see_also_labels": [
+      "Evidence"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/t-glossary-index.md",
+      "blob_sha": "0725bb78a8fd896ea218410158004e284a5d96e3",
+      "line_start": 53,
+      "line_end": 58,
+      "route": "t-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:evidence"
+    ]
+  },
+  {
+    "id": "term:trade-off",
+    "preferred_label": "Trade-off",
+    "aliases": null,
+    "definition": "A trade-off occurs when gaining more of one valued outcome requires sacrificing another under the options currently available.",
+    "reference_ids": [
+      "6.6"
+    ],
+    "see_also_labels": [
+      "Opportunity cost",
+      "Weight"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/t-glossary-index.md",
+      "blob_sha": "0725bb78a8fd896ea218410158004e284a5d96e3",
+      "line_start": 59,
+      "line_end": 64,
+      "route": "t-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:opportunity-cost",
+      "term:weight"
+    ]
+  },
+  {
+    "id": "term:transition",
+    "preferred_label": "Transition",
+    "aliases": null,
+    "definition": "A transition is the sequence of changes connecting a current arrangement to a proposed one. Each intermediate stage needs support while essential services continue.",
+    "reference_ids": [
+      "7.3"
+    ],
+    "see_also_labels": [
+      "Possibility frontier"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/t-glossary-index.md",
+      "blob_sha": "0725bb78a8fd896ea218410158004e284a5d96e3",
+      "line_start": 65,
+      "line_end": 70,
+      "route": "t-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:possibility-frontier"
+    ]
+  },
+  {
+    "id": "term:transversal-dimension",
+    "preferred_label": "Transversal dimension",
+    "aliases": null,
+    "definition": "An orientation relevant across more than one domain or operation, not itself an extra domain, stage or required procedure.",
+    "reference_ids": [
+      "8.1"
+    ],
+    "see_also_labels": [],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/t-glossary-index.md",
+      "blob_sha": "0725bb78a8fd896ea218410158004e284a5d96e3",
+      "line_start": 71,
+      "line_end": 75,
+      "route": "t-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": []
+  },
+  {
+    "id": "term:uncertainty",
+    "preferred_label": "Uncertainty",
+    "aliases": null,
+    "definition": "Uncertainty concerns what remains unknown or variable in a judgment. The appropriate response depends on what can be learned and what would change the decision.",
+    "reference_ids": [
+      "6.9"
+    ],
+    "see_also_labels": [
+      "Experimental design"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/u-glossary-index.md",
+      "blob_sha": "2819510886cdd129dbaa170a2eec481f6a0f94d7",
+      "line_start": 11,
+      "line_end": 16,
+      "route": "u-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:experimental-design"
+    ]
+  },
+  {
+    "id": "term:undercutter",
+    "preferred_label": "Undercutter",
+    "aliases": null,
+    "definition": "A reason to doubt the connection between evidence and conclusion. A faulty clock weakens an inference about arrival time without proving the person was late.",
+    "reference_ids": [
+      "1.7"
+    ],
+    "see_also_labels": [
+      "Warrant",
+      "Rebutter"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/u-glossary-index.md",
+      "blob_sha": "2819510886cdd129dbaa170a2eec481f6a0f94d7",
+      "line_start": 17,
+      "line_end": 22,
+      "route": "u-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:warrant",
+      "term:rebutter"
+    ]
+  },
+  {
+    "id": "term:unit-of-analysis",
+    "preferred_label": "Unit of analysis",
+    "aliases": null,
+    "definition": "The entity a conclusion describes. A register may count visits while the inquiry concerns households, each of which may make several visits.",
+    "reference_ids": [
+      "2.4"
+    ],
+    "see_also_labels": [
+      "Denominator",
+      "Population"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/u-glossary-index.md",
+      "blob_sha": "2819510886cdd129dbaa170a2eec481f6a0f94d7",
+      "line_start": 23,
+      "line_end": 28,
+      "route": "u-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:denominator",
+      "term:population"
+    ]
+  },
+  {
+    "id": "term:unity-and-plurality",
+    "preferred_label": "Unity and plurality",
+    "aliases": null,
+    "definition": "Unity concerns integration or a common arrangement; plurality concerns differentiated alternatives or constituents. Both may be open to revision or rigid, and neither alone establishes monism, autonomy or desirability.",
+    "reference_ids": [
+      "1.4",
+      "5.5"
+    ],
+    "see_also_labels": [],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/u-glossary-index.md",
+      "blob_sha": "2819510886cdd129dbaa170a2eec481f6a0f94d7",
+      "line_start": 29,
+      "line_end": 33,
+      "route": "u-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": []
+  },
+  {
+    "id": "term:validation",
+    "preferred_label": "Validation",
+    "aliases": null,
+    "definition": "Validation examines whether a method or representation supports the intended use under relevant conditions. The test must address the specific claim made for it.",
+    "reference_ids": [
+      "8.9"
+    ],
+    "see_also_labels": [
+      "Verification",
+      "Model"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/v-glossary-index.md",
+      "blob_sha": "0803844b6ca951d6a5165cf01f8ad18b967d131b",
+      "line_start": 11,
+      "line_end": 16,
+      "route": "v-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:verification",
+      "term:model"
+    ]
+  },
+  {
+    "id": "term:verification",
+    "preferred_label": "Verification",
+    "aliases": null,
+    "definition": "Checking whether an implementation or calculation follows its specification. A verified formula can still answer the wrong question.",
+    "reference_ids": [
+      "2.8"
+    ],
+    "see_also_labels": [
+      "Validation",
+      "Model"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/v-glossary-index.md",
+      "blob_sha": "0803844b6ca951d6a5165cf01f8ad18b967d131b",
+      "line_start": 17,
+      "line_end": 22,
+      "route": "v-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:validation",
+      "term:model"
+    ]
+  },
+  {
+    "id": "term:viability",
+    "preferred_label": "Viability",
+    "aliases": null,
+    "definition": "The ability of an arrangement to continue operating over time as resources are consumed, conditions change and maintenance becomes necessary.",
+    "reference_ids": [
+      "6.5"
+    ],
+    "see_also_labels": [
+      "Feasibility",
+      "Reachability"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/v-glossary-index.md",
+      "blob_sha": "0803844b6ca951d6a5165cf01f8ad18b967d131b",
+      "line_start": 23,
+      "line_end": 27,
+      "route": "v-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:feasibility",
+      "term:reachability"
+    ]
+  },
+  {
+    "id": "term:warrant",
+    "preferred_label": "Warrant",
+    "aliases": null,
+    "definition": "A warrant is the reason a particular observation supports a claim. Inferring demand from registrations requires a reason to believe that people who need the service can register.",
+    "reference_ids": [
+      "1.7"
+    ],
+    "see_also_labels": [
+      "Undercutter",
+      "Rebutter"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/w-glossary-index.md",
+      "blob_sha": "ba0df949a8ca29f77db8a71a092be2c4de4d3bae",
+      "line_start": 11,
+      "line_end": 16,
+      "route": "w-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:undercutter",
+      "term:rebutter"
+    ]
+  },
+  {
+    "id": "term:weight",
+    "preferred_label": "Weight",
+    "aliases": null,
+    "definition": "The relative importance assigned to a criterion in a comparison. Explain whose priorities the weight represents and test plausible alternatives.",
+    "reference_ids": [
+      "6.6"
+    ],
+    "see_also_labels": [
+      "Trade-off",
+      "Opportunity cost"
+    ],
+    "source": {
+      "edition": "2.0",
+      "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+      "path": "pages/appendix-d-cross-referenced-glossary/w-glossary-index.md",
+      "blob_sha": "ba0df949a8ca29f77db8a71a092be2c4de4d3bae",
+      "line_start": 17,
+      "line_end": 21,
+      "route": "w-glossary-index.html"
+    },
+    "status": "source-extracted; exact glossary relations resolved; alias and definition audit pending",
+    "see_also_ids": [
+      "term:trade-off",
+      "term:opportunity-cost"
+    ]
+  }
+]

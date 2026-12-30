@@ -8,6 +8,12 @@ folder: 2-0-constitution-of-inquiry
 
 ## 2.7 Construction and transfer of abstractions
 
+[Scholarly context and related literature](scholarly-reading-map.html#lineage-2-7).
+
+![Consider 2.7.1 Construct by contrast in relation to 2.7.2 Restore an exclusion / 2.7.3 Connect levels; outcome: Construction and transfer of abstractions — complementary focus areas.](images/v3-dev/method-2-7-construction-and-transfer-of-abstractions.png)
+
+*Analytical aid: Consider 2.7.1 Construct by contrast in relation to 2.7.2 Restore an exclusion / 2.7.3 Connect levels; outcome: Construction and transfer of abstractions — complementary focus areas.*
+
 **What did the simplified account leave out?**
 
 [**Quick reference   /   Table 10.2.7**](10-2-constitution-of-inquiry.html#table-10-2-7-construction-and-transfer-of-abstractions-2-7)     /     [**Abstraction**](a-glossary-index.html#a-glossary-index)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
@@ -37,6 +43,10 @@ This component becomes central whenever an explanation, design, or lesson is bor
 Within the domain of conceptual constitution, it follows the choice of level in 2.4 and the clarification of concepts in 2.5–2.6, and it supplies the categories that representation and modeling (2.8) will then formalize. An error here is especially costly because later rigor cannot repair it: a precisely estimated model of the wrong category is precise about the wrong thing.
 
 ### 2.7.1 Construct by contrast
+
+![Consider Distinct cases sharing relation in relation to Near-neighbor lacking relation; outcome: Abstraction founded on contrast.](images/v3-dev/method-2-7-1.png)
+
+*Analytical aid: Consider Distinct cases sharing relation in relation to Near-neighbor lacking relation; outcome: Abstraction founded on contrast.*
 
 [**Quick reference  2.7.1**](10-2-constitution-of-inquiry.html#table-10-2-7-construction-and-transfer-of-abstractions-2-7)      /      [**Review questions**](2-7-construction-and-transfer-of-abstractions.html#2-7-1-construct-by-contrast)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 
@@ -103,6 +113,10 @@ What relation, stated without the label, unites the positives? Why is the near n
 **Completion check.**  The review is complete when the relation, scope, and exclusions are written and a fourth-case search has been attempted. Reopen the inquiry when a case satisfying the relation needs different treatment, or when the inference the category must support changes.
 
 ### 2.7.2 Restore an exclusion
+
+![Consider Abstracted result in relation to Restore an excluded feature; outcome: Retain, narrow or reconstruct abstraction.](images/v3-dev/method-2-7-2.png)
+
+*Analytical aid: Consider Abstracted result in relation to Restore an excluded feature; outcome: Retain, narrow or reconstruct abstraction.*
 
 [**Quick reference  2.7.2**](10-2-constitution-of-inquiry.html#table-10-2-7-construction-and-transfer-of-abstractions-2-7)      /      [**Review questions**](2-7-construction-and-transfer-of-abstractions.html#2-7-2-restore-an-exclusion)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 
@@ -171,6 +185,10 @@ What has been made invisible, and for whom is it visible? Which exclusion, resto
 **Completion check.**  The review is complete when the register exists, the top threats are classified, and repairs are written into the claim itself. Reopen the inquiry when the abstraction moves to a setting where a previously harmless exclusion is stronger.
 
 ### 2.7.3 Connect levels
+
+![Local actions and aggregation; Higher-level constraints on action; Multilevel account with mechanisms.](images/v3-dev/method-2-7-3.png)
+
+*Analytical aid: Local actions and aggregation; Higher-level constraints on action; Multilevel account with mechanisms.*
 
 [**Quick reference  2.7.3**](10-2-constitution-of-inquiry.html#table-10-2-7-construction-and-transfer-of-abstractions-2-7)      /      [**Review questions**](2-7-construction-and-transfer-of-abstractions.html#2-7-3-connect-levels)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 

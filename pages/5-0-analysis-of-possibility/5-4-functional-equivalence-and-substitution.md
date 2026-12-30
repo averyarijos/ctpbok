@@ -8,6 +8,12 @@ folder: 5-0-analysis-of-possibility
 
 ## 5.4 Functional equivalence and substitution
 
+[Scholarly context and related literature](scholarly-reading-map.html#lineage-5-4).
+
+![Consider 5.4.1 Specify the performance requirement in relation to 5.4.2 Identify residual differences; outcome: Functional equivalence and substitution — complementary focus areas.](images/v3-dev/method-5-4-functional-equivalence-and-substitution.png)
+
+*Analytical aid: Consider 5.4.1 Specify the performance requirement in relation to 5.4.2 Identify residual differences; outcome: Functional equivalence and substitution — complementary focus areas.*
+
 **Can another arrangement deliver the same essential service?**
 
 [**Quick reference   /   Table 10.5.4**](10-5-analysis-of-possibility.html#table-10-5-4-functional-equivalence-and-substitution-5-4)     /     [**Functional equivalence**](f-glossary-index.html#f-glossary-index)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
@@ -31,6 +37,10 @@ Within Domain 5, this component sits between generation and architecture. Compon
 Those six levels must not be merged: passing an equivalence test settles none of them by itself. The component becomes central whenever replacement, outsourcing, digitization, professionalization, democratization, or simplification is proposed, and whenever a defender of the status quo argues that no alternative could perform the function at all.
 
 ### 5.4.1 Specify the performance requirement
+
+![Consider Original function and user need in relation to Candidate substitute and conditions; outcome: Explicit performance requirement.](images/v3-dev/method-5-4-1.png)
+
+*Analytical aid: Consider Original function and user need in relation to Candidate substitute and conditions; outcome: Explicit performance requirement.*
 
 [**Quick reference  5.4.1**](10-5-analysis-of-possibility.html#table-10-5-4-functional-equivalence-and-substitution-5-4)      /      [**Review questions**](5-4-functional-equivalence-and-substitution.html#5-4-1-specify-the-performance-requirement)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 
@@ -81,6 +91,10 @@ What must remain, stated without its mechanism? Who must use it, including who c
 **Completion check.**  The review is complete when frozen, checkable, case-tested, unknowns listed. Reopen the inquiry when a new user group, failure mode, or candidate exposes a waived requirement.
 
 ### 5.4.2 Identify residual differences
+
+![Consider Original primary and incidental services in relation to Replacement services and omissions; outcome: Residual differences and mitigation.](images/v3-dev/method-5-4-2.png)
+
+*Analytical aid: Consider Original primary and incidental services in relation to Replacement services and omissions; outcome: Residual differences and mitigation.*
 
 [**Quick reference  5.4.2**](10-5-analysis-of-possibility.html#table-10-5-4-functional-equivalence-and-substitution-5-4)      /      [**Review questions**](5-4-functional-equivalence-and-substitution.html#5-4-2-identify-residual-differences)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 

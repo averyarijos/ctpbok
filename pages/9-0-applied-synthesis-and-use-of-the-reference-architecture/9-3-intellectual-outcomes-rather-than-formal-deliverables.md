@@ -8,6 +8,10 @@ folder: 9-0-applied-synthesis-and-use-of-the-reference-architecture
 
 ## 9.3 Intellectual outcomes rather than formal deliverables
 
+![Consider Completed artifact or form in relation to Actual change in understanding or decision; outcome: Evaluate intellectual contribution.](images/v3-dev/method-9-3-intellectual-outcomes-rather-than-formal-deliverables.png)
+
+*Analytical aid: Consider Completed artifact or form in relation to Actual change in understanding or decision; outcome: Evaluate intellectual contribution.*
+
 **Application.**  A useful inquiry produces distinctions, explanations, identified dependencies, clarified uncertainty, plausible alternatives, conditional judgments, or practical understanding. These outcomes need not be written as a mathematical model or formal artifact. A conversation, essay, working analysis, comparative judgment, or practical decision may exhibit the relevant intellectual competence. The quality of application depends on whether the reasoning is adequate to the phenomenon and the inquiry's purpose, not how many components have been mentioned.
 
 What the example shows.  This short entry is a defense against two opposite corruptions of method. The first is formalism: the belief that inquiry has succeeded when it has produced an artifact of the approved shape — a model, a dashboard, a scored matrix — regardless of whether the artifact's distinctions match the phenomenon. The second is component-counting: the belief that CTP has been applied when its vocabulary has been displayed. Against both, the entry relocates quality in adequacy — of reasoning to phenomenon, and of product to purpose. A conversation that leaves participants able to distinguish a mechanism dispute from a value dispute has done real work. By contrast, a forty-page report that mentions every component while conflating the two has not.

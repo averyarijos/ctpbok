@@ -1,0 +1,131 @@
+{
+  "id": "8.7.1",
+  "name": "Combine contributions",
+  "domain_id": "8.0",
+  "component_id": "8.7",
+  "source": {
+    "edition": "2.0",
+    "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+    "path": "pages/8-0-meta-methodological-integration/8-7-methodological-interoperability.md",
+    "blob_sha": "0d74523f4898d287c9ab7620155df99ee04fa948",
+    "line_start": 33,
+    "line_end": 100,
+    "route": "8-7-methodological-interoperability.html#8-7-1-combine-contributions"
+  },
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "status": "draft normalized natural-language contract; formal semantics and author review pending",
+  "source_fields": {
+    "in_practice": "Complementarity joins different questions about one problem. Triangulation checks a shared claim through routes with different vulnerabilities. Nesting places one inquiry inside another, as when observation of selected cases investigates a pattern found in a larger survey. Explain how selection affects what the smaller study can establish.",
+    "definition": "Combining contributions classifies the relation between methods before any joint claim is made: complementarity where they answer different questions about one problem, triangulation where independent routes check a shared claim, and nesting where a smaller inquiry sits inside a larger frame under a declared selection rule. Its output is a joint inference limited to what that stated relation licenses, with dependencies and selection effects explicit.",
+    "purpose": "Single methods have characteristic blindnesses: audits see recorded actions but not the choice situation, interviews recover meaning but not prevalence, surveys estimate patterns but not mechanisms. Yet combination is where findings acquire unearned warrant — vividness lending credibility to a count, agreement mistaken for truth when all routes share one source. This operation specifies which relation is being claimed between contributions, because each relation licenses a different inference and fails in a different way.\n\nWithin 8.7 it precedes transfer (8.7.2) and conflict management (8.7.3), depends on 8.2's preservation of scope, and supplies 8.4 a combined account with explicit reliance.",
+    "key_distinctions": "**•**\tComplementarity: different questions about one problem — how often, and what it meant. The joint inference is a fuller account, not a stronger version of either claim.\n\n**•**\tTriangulation: one shared claim, routes with different vulnerabilities. Agreement corroborates only insofar as errors are independent; three readings of one register are one route.\n\n**•**\t**Nesting: a smaller inquiry inside a larger frame.** Selection governs reach: extreme, typical, or deviant cases support different inferences.\n\n**•**\tThe interface is where meaning can change: unit, period, population, definition, or intended inference shifting between methods.",
+    "applicability_guidance": "Use it when no single method reaches all dimensions, a claim admits an independent check, or a pattern needs mechanism-level investigation. Quick use is naming the relation before citing two findings together. Do not combine to compensate for a weak primary method whose defect the second method shares, and do not add methods whose findings cannot change any conclusion — that is decoration, and 8.8 prices it. If methods answer the same question incompatibly, that is competition (8.7.3), not combination.",
+    "input_guidance": "For each method, state the object, unit, period, population, intended inference, and standard of adequacy before any combination. State also the claim or questions the combination serves, so that complementarity is judged against a problem rather than asserted generally. Record the known dependencies between routes, such as shared records, shared informants, or shared coding, since these cap the value of triangulation. For nesting, give the selection rule for the inner cases and what it excludes.",
+    "procedure_guidance": "**1.**\t**State each side's conditions.** Object, unit, period, inference, adequacy standard, in comparable terms, before any joint claim.\n\n**2.**\t**Classify the relation.** Different questions (complementarity), shared claim (triangulation), or inquiry within inquiry (nesting). Mixed relations are separated, not blended.\n\n**3.**\tFor complementarity, map coverage and gaps and the joint account the pairing licenses.\n\n**4.**\t**For triangulation, audit independence.** List each route's vulnerabilities and shared dependencies; agreement counts only where errors could differ.\n\n**5.**\t**For nesting, declare selection.** Why these cases — typical, extreme, deviant, convenient — and what the inner study therefore can and cannot establish about the outer pattern.\n\n**6.**\tAlign only where meaning survives; record alignments as transformations (8.7.2).\n\n**7.**\t**State the joint inference and its limits.** What the combination establishes that neither side did, and what remains method-specific.\n\n**8.**\t**Preserve non-convergence.** Where complementary findings sit in tension, report the tension; it often marks the real phenomenon.",
+    "tools_and_techniques": "Triangulation and nesting (§10) name the design tools: independent-route checking and embedded case inquiry. Their distortions are, respectively, false corroboration through hidden dependence, and selection effects read as general findings. A coverage matrix supports complementarity but implies filled cells are adequately answered; a dependence audit must accompany triangulation. Substitution rule: another tool is acceptable when it preserves the inference — the stated relation between contributions and what it licenses — and fits better; a narrative joint account may preserve complementarity where a matrix would force false symmetry.",
+    "output_and_quality_guidance": "The output is combined evidence with the reliance between methods made explicit: the relation claimed, each side's conditions, the dependencies, the selection effects, the alignments performed, and the joint inference with its limits.\n\nThree tests apply: could a reader say what would happen to the conclusion if one method were removed, is the independence of agreement demonstrated rather than assumed, and does the inner study's selection match the inference drawn from it? A complete negative result, with findings side by side and the interface problem stated, beats forced synthesis.",
+    "worked_example": "A city examines why a benefits renewal process loses eligible households. Administrative data show where in the sequence cases close; that is one question. Interviews with households who did and did not renew answer a different one — what the notices meant, what gathering documents cost — complementarity, jointly licensing an account of both pattern and experience.\n\nThe claim that notices arrive after deadlines is triangulated: mailing records, household recollection, and postmark dates on returned envelopes, routes whose errors differ, though mailing records and postmarks share the postal process and so corroborate less than three independent routes would. Nesting follows: cases closed at the document stage are selected, deliberately including both typical closures and rare successful appeals, for observation of how households assemble evidence; because appeals are oversampled, the inner study can explain mechanisms of success and failure but cannot estimate their frequency.",
+    "failure_modes_and_corrections": "Method counting announces that 'three methods agree' where the routes share a source; audit dependence first. In vividness transfer, interview force lends scale to a count, or a count lends prevalence to a story; keep each claim at its own method's reach.\n\nSelection amnesia cites nested cases chosen for extremity as if they were typical; restate the selection wherever the findings travel. Forced convergence edits complementary tension into agreement; preserve it as a finding. CTP misuse combines methods to display pluralism when one method already settles the question, or when the combination's cost exceeds its decision value (8.8).",
+    "limits_and_handoffs": "Combination cannot repair a finding invalid on its own terms; adequacy within each method (Domain 6) precedes interoperability between them. Genuine incompatibility passes to 8.7.3, substitution questions to 8.7.2, level-bridging explanations to 8.2. Handoff rule: a combined account carries the warrant of its stated relation, never the sum of its methods.",
+    "review_and_closure": "Are these methods answering the same question or different ones? If both are wrong, could one source explain both errors? How does selection limit the nested study?",
+    "completion_check": "The review is complete when the relation is named, conditions and dependencies stated, and the joint inference distinguished from each side's own. Reopen the inquiry when a hidden dependency surfaces, selection is shown to bias the inner inference, or a complementary tension proves to be outright competition."
+  },
+  "procedure_steps": [
+    {
+      "number": 1,
+      "text": "**State each side's conditions.** Object, unit, period, inference, adequacy standard, in comparable terms, before any joint claim."
+    },
+    {
+      "number": 2,
+      "text": "**Classify the relation.** Different questions (complementarity), shared claim (triangulation), or inquiry within inquiry (nesting). Mixed relations are separated, not blended."
+    },
+    {
+      "number": 3,
+      "text": "For complementarity, map coverage and gaps and the joint account the pairing licenses."
+    },
+    {
+      "number": 4,
+      "text": "**For triangulation, audit independence.** List each route's vulnerabilities and shared dependencies; agreement counts only where errors could differ."
+    },
+    {
+      "number": 5,
+      "text": "**For nesting, declare selection.** Why these cases — typical, extreme, deviant, convenient — and what the inner study therefore can and cannot establish about the outer pattern."
+    },
+    {
+      "number": 6,
+      "text": "Align only where meaning survives; record alignments as transformations (8.7.2)."
+    },
+    {
+      "number": 7,
+      "text": "**State the joint inference and its limits.** What the combination establishes that neither side did, and what remains method-specific."
+    },
+    {
+      "number": 8,
+      "text": "**Preserve non-convergence.** Where complementary findings sit in tension, report the tension; it often marks the real phenomenon."
+    }
+  ],
+  "semantic_metadata": {
+    "question_types": [
+      "interoperability",
+      "comparative or discriminating inquiry"
+    ],
+    "applicable_objects": [
+      "Different questions or levels",
+      "Independent routes to a shared claim"
+    ],
+    "required_inputs": [
+      "methods or findings",
+      "their questions and scopes",
+      "shared vulnerabilities and purpose"
+    ],
+    "optional_inputs": null,
+    "preconditions": [
+      "Use it when no single method reaches all dimensions, a claim admits an independent check, or a pattern needs mechanism-level investigation. Quick use is naming the relation before citing two findings together. Do not combine to compensate for a weak primary method whose defect the second method shares, and do not add methods whose findings cannot change any conclusion — that is decoration, and 8.8 prices it. If methods answer the same question incompatibly, that is competition (8.7.3), not combination."
+    ],
+    "expected_outputs": [
+      "Complementarity, nesting or triangulation"
+    ],
+    "output_quality_criteria": [
+      "The output is combined evidence with the reliance between methods made explicit: the relation claimed, each side's conditions, the dependencies, the selection effects, the alignments performed, and the joint inference with its limits.\n\nThree tests apply: could a reader say what would happen to the conclusion if one method were removed, is the independence of agreement demonstrated rather than assumed, and does the inner study's selection match the inference drawn from it? A complete negative result, with findings side by side and the interface problem stated, beats forced synthesis."
+    ],
+    "applicability_conditions": [
+      "Use it when no single method reaches all dimensions, a claim admits an independent check, or a pattern needs mechanism-level investigation. Quick use is naming the relation before citing two findings together. Do not combine to compensate for a weak primary method whose defect the second method shares, and do not add methods whose findings cannot change any conclusion — that is decoration, and 8.8 prices it. If methods answer the same question incompatibly, that is competition (8.7.3), not combination."
+    ],
+    "exclusion_conditions": [
+      "Combination cannot repair a finding invalid on its own terms; adequacy within each method (Domain 6) precedes interoperability between them. Genuine incompatibility passes to 8.7.3, substitution questions to 8.7.2, level-bridging explanations to 8.2. Handoff rule: a combined account carries the warrant of its stated relation, never the sum of its methods."
+    ],
+    "dependencies": null,
+    "complementary_operations": [],
+    "alternative_operations": null,
+    "handoff_conditions": [
+      "Combination cannot repair a finding invalid on its own terms; adequacy within each method (Domain 6) precedes interoperability between them. Genuine incompatibility passes to 8.7.3, substitution questions to 8.7.2, level-bridging explanations to 8.2. Handoff rule: a combined account carries the warrant of its stated relation, never the sum of its methods."
+    ],
+    "epistemic_limitations": [
+      "Combination cannot repair a finding invalid on its own terms; adequacy within each method (Domain 6) precedes interoperability between them. Genuine incompatibility passes to 8.7.3, substitution questions to 8.7.2, level-bridging explanations to 8.2. Handoff rule: a combined account carries the warrant of its stated relation, never the sum of its methods."
+    ],
+    "completion_criteria": [
+      "The review is complete when the relation is named, conditions and dependencies stated, and the joint inference distinguished from each side's own. Reopen the inquiry when a hidden dependency surfaces, selection is shown to bias the inner inference, or a complementary tension proves to be outright competition."
+    ],
+    "reopening_conditions": null
+  },
+  "scholarly_provenance": [
+    {
+      "source_id": "pluralism",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Combine contributions: Different questions or levels; Independent routes to a shared claim; Complementarity, nesting or triangulation. Component-level rationale: Distinguishes complementarity, translation, substitution and conflict; common representations can lose meaning. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    },
+    {
+      "source_id": "cochrane-ch4",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Combine contributions: Different questions or levels; Independent routes to a shared claim; Complementarity, nesting or triangulation. Component-level rationale: Distinguishes complementarity, translation, substitution and conflict; common representations can lose meaning. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    }
+  ],
+  "contract_review": {
+    "input_classification": "provisional information slots; missing evidence must remain explicit",
+    "criteria_form": "natural-language guidance; not machine predicates",
+    "execution_status": "not an executable operation"
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "id": "6.10.3",
+  "name": "Interrogate authority",
+  "domain_id": "6.0",
+  "component_id": "6.10",
+  "source": {
+    "edition": "2.0",
+    "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+    "path": "pages/6-0-evaluation-and-intellectual-judgment/6-10-meta-ethics-of-evaluation.md",
+    "blob_sha": "5971bdb669794d06a621f993e603d5f02c91798c",
+    "line_start": 175,
+    "line_end": 248,
+    "route": "6-10-meta-ethics-of-evaluation.html#6-10-3-interrogate-authority"
+  },
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "status": "draft normalized natural-language contract; formal semantics and author review pending",
+  "source_fields": {
+    "in_practice": "Separate agreement on an outcome from authorization to impose it. Test the rule with roles reversed. Examine representation, meaningful refusal, appeal, and the standing of absent parties. Name any disputed premise that survives deliberation.",
+    "definition": "Interrogating authority is the legitimacy-examining operation that tests whether an evaluative claim whose grounds and force have been specified may be imposed on those it binds, by separating agreement on an outcome from authorization to impose it and examining representation, meaningful refusal under dependency, independent appeal, the standing of absent parties, exception powers, and the rule under role reversal.\n\nIts characteristic output is the defensible reach of the authority claimed, together with any disputed premise surviving deliberation; it judges warranted authority, not the outcome's merits, and it does not demand unanimity as the price of collective action.",
+    "purpose": "Majority agreement on an outcome, expert confidence, and even genuine benefit do not by themselves constitute authorization. This operation examines legitimacy — the grounds on which someone may exercise authority over others — so that decisions binding dissenters carry their warrant openly rather than borrowing it from popularity or technical competence.\n\nIt closes the component, consuming grounds (6.10.1) and force (6.10.2) and asking whether the resulting obligation may legitimately be enforced, by whom, and with what recourse.",
+    "key_distinctions": "•\tAgreement differs from authorization: endorsing an outcome is not the same as granting someone power to impose it, including on those who dissent.\n\n•\tRepresentation asks whether affected parties had voice in making the rule, through presence, through delegation they can revoke, or through neither.\n\n•\tMeaningful refusal asks whether declining is practically possible without ruinous cost. Formal opt-outs under dependency may not be meaningful.\n\n•\tAppeal is a route by which a dissenter can challenge the application or the rule itself, before a body other than its author.\n\n•\tThe standing of absent parties asks how those not present — future people, excluded groups, the unorganized — are counted, and who speaks for them on what warrant.\n\n•\tRole reversal tests the rule by exchanging the positions of imposer and imposed-upon. Selective principles fail this test.\n\n•\tA surviving disputed premise is a premise deliberation did not dissolve. It must be named rather than buried in a consensus report.",
+    "applicability_guidance": "Use it whenever a rule will bind people who did not choose it, exceptions are authorized, enforcement is proposed, or consensus is claimed under unequal conditions. Do not use it to demand unanimity as the price of any collective action — that standard would itself impose the status quo on those it burdens, a distributional choice requiring its own defense. The question is warranted authority, not the abolition of authority.",
+    "input_guidance": "You need (1) the proposed rule with its grounds and specified force from 6.10.1–6.10.2; (2) the authorization process: who decided, by what procedure, and with whose participation; (3) the affected parties, including absent ones, and their practical options for refusal or exit; (4) appeal routes and their independence; and (5) exception powers: who may grant them and what is owed afterward. Unverifiable legitimacy claims are recorded as such, not assumed.",
+    "procedure_guidance": "**1.**\tSeparate the outcome's merits from the authority to impose it; argue each on its own grounds.\n\n**2.**\tTrace authorization: who made the rule, through what process, answerable to whom.\n\n**3.**\tExamine representation of affected parties, including how representatives are chosen and removed.\n\n**4.**\tTest meaningful refusal: what declining actually costs, given dependency and alternatives.\n\n**5.**\tTrace an appeal by a dissenter, step by step, to a body independent of the rule's author.\n\n**6.**\tApply role reversal, including a case involving an unpopular minority.\n\n**7.**\tAsk who may authorize exceptions and what is owed to those burdened by them afterward.\n\n8.\tName the disputed premises surviving deliberation, and state the defensible reach of the authority claimed. Order matters: putting merits before authority invites the slide this operation exists to block, so keep them separate from the first step. Reversal and appeal-tracing can iterate as weaknesses surface.",
+    "tools_and_techniques": "Section 10 recommends legitimacy review: reversing roles, inspecting representation, and tracing a dissenter's appeal. Its strength is making authority answer concrete cases; its distortion is proceduralism — a clean process mistaken for a just outcome, or an imperfect process used to dismiss a defensible rule. Pair it with the distributional tracing of 6.10.2 so that procedure and burden are judged together. Substitutes must preserve the core test: authority must answer to those it binds, especially those who dissent or were absent.",
+    "output_and_quality_guidance": "The output is the defensible reach of authority and the unresolved legitimacy claims. It passes if a dissenter can see by what warrant the rule binds them, what refusal or appeal genuinely offers, and which premises remain disputed. A complete negative result — no defensible authorization for imposing this on these people — is legitimate and consequential: the outcome may still be pursued voluntarily, by persuasion, or under a different authority, but not imposed under a borrowed warrant. Even unanimous assent under unequal bargaining conditions leaves legitimacy open, and the output must say so where it applies.",
+    "worked_example": "A majority of residents favors moving a few residents' appointments without permission to shorten a queue. Grounds and force are specified: aggregate hours saved, against a promise-based claim by each resident. Authority interrogation then asks who authorized the majority to dispose of others' appointments; whether the affected few were represented when the rule was proposed; whether refusal is meaningful for residents dependent on the service; and what appeal exists beyond the body that moved them.\n\nRole reversal — the majority's own appointments moved by a future majority — tests whether the principle is general or merely convenient. A voluntary exchange scheme satisfies the aggregate, promise, and authority concerns in many cases, leaving emergency exceptions contested and named as such.",
+    "failure_modes_and_corrections": "In majority laundering, numerical assent is treated as authorization over minorities. In the expertise slide, technical competence is converted into political warrant. In consent theater, assent extracted under dependency or unequal bargaining is then cited as legitimacy.\n\nIn appeal capture, recourse is controlled by the rule's author. In absent-party erasure, future or unorganized people are counted as zero. And in consensus burial, disputed premises are omitted from the report to manufacture closure. The corrections restore the dissenter's standpoint as a test every authority claim must pass.",
+    "limits_and_handoffs": "Legitimacy review cannot manufacture agreement where premises genuinely conflict; it establishes what may be imposed, on whom, and with what recourse. The objection that scrutiny paralyzes action is answered by proportionality, and by noting that the status quo also binds people. Hand to practical thinking (7.0) only authority whose reach is stated, with surviving disputed premises attached. Never let a legitimate process claim a just outcome, or a just outcome claim legitimate imposition; each must earn its own warrant.",
+    "review_and_closure": "Why should this reason bind a dissenter? Can a benefit to many override a burden on one, and who decided so? Who can authorize an exception, and what is owed afterward?",
+    "completion_check": "The review is complete when authorization, representation, refusal, appeal, absent parties, and surviving disputed premises are all addressed. Reopen the inquiry when the rule, its exceptions, or the conditions of assent change."
+  },
+  "procedure_steps": [
+    {
+      "number": 1,
+      "text": "Separate the outcome's merits from the authority to impose it; argue each on its own grounds."
+    },
+    {
+      "number": 2,
+      "text": "Trace authorization: who made the rule, through what process, answerable to whom."
+    },
+    {
+      "number": 3,
+      "text": "Examine representation of affected parties, including how representatives are chosen and removed."
+    },
+    {
+      "number": 4,
+      "text": "Test meaningful refusal: what declining actually costs, given dependency and alternatives."
+    },
+    {
+      "number": 5,
+      "text": "Trace an appeal by a dissenter, step by step, to a body independent of the rule's author."
+    },
+    {
+      "number": 6,
+      "text": "Apply role reversal, including a case involving an unpopular minority."
+    },
+    {
+      "number": 7,
+      "text": "Ask who may authorize exceptions and what is owed to those burdened by them afterward."
+    },
+    {
+      "number": 8,
+      "text": "Name the disputed premises surviving deliberation, and state the defensible reach of the authority claimed. Order matters: putting merits before authority invites the slide this operation exists to block, so keep them separate from the first step. Reversal and appeal-tracing can iterate as weaknesses surface."
+    }
+  ],
+  "semantic_metadata": {
+    "question_types": [
+      "metaethical",
+      "comparative or discriminating inquiry"
+    ],
+    "applicable_objects": [
+      "Agreement on desired outcome",
+      "Authority, representation, appeal and refusal"
+    ],
+    "required_inputs": [
+      "proposed authority and decision rule",
+      "affected constituencies",
+      "refusal, representation and appeal conditions"
+    ],
+    "optional_inputs": null,
+    "preconditions": [
+      "Use it whenever a rule will bind people who did not choose it, exceptions are authorized, enforcement is proposed, or consensus is claimed under unequal conditions. Do not use it to demand unanimity as the price of any collective action — that standard would itself impose the status quo on those it burdens, a distributional choice requiring its own defense. The question is warranted authority, not the abolition of authority."
+    ],
+    "expected_outputs": [
+      "Justification of authority"
+    ],
+    "output_quality_criteria": [
+      "The output is the defensible reach of authority and the unresolved legitimacy claims. It passes if a dissenter can see by what warrant the rule binds them, what refusal or appeal genuinely offers, and which premises remain disputed. A complete negative result — no defensible authorization for imposing this on these people — is legitimate and consequential: the outcome may still be pursued voluntarily, by persuasion, or under a different authority, but not imposed under a borrowed warrant. Even unanimous assent under unequal bargaining conditions leaves legitimacy open, and the output must say so where it applies."
+    ],
+    "applicability_conditions": [
+      "Use it whenever a rule will bind people who did not choose it, exceptions are authorized, enforcement is proposed, or consensus is claimed under unequal conditions. Do not use it to demand unanimity as the price of any collective action — that standard would itself impose the status quo on those it burdens, a distributional choice requiring its own defense. The question is warranted authority, not the abolition of authority."
+    ],
+    "exclusion_conditions": [
+      "Legitimacy review cannot manufacture agreement where premises genuinely conflict; it establishes what may be imposed, on whom, and with what recourse. The objection that scrutiny paralyzes action is answered by proportionality, and by noting that the status quo also binds people. Hand to practical thinking (7.0) only authority whose reach is stated, with surviving disputed premises attached. Never let a legitimate process claim a just outcome, or a just outcome claim legitimate imposition; each must earn its own warrant."
+    ],
+    "dependencies": null,
+    "complementary_operations": [],
+    "alternative_operations": null,
+    "handoff_conditions": [
+      "Legitimacy review cannot manufacture agreement where premises genuinely conflict; it establishes what may be imposed, on whom, and with what recourse. The objection that scrutiny paralyzes action is answered by proportionality, and by noting that the status quo also binds people. Hand to practical thinking (7.0) only authority whose reach is stated, with surviving disputed premises attached. Never let a legitimate process claim a just outcome, or a just outcome claim legitimate imposition; each must earn its own warrant."
+    ],
+    "epistemic_limitations": [
+      "Legitimacy review cannot manufacture agreement where premises genuinely conflict; it establishes what may be imposed, on whom, and with what recourse. The objection that scrutiny paralyzes action is answered by proportionality, and by noting that the status quo also binds people. Hand to practical thinking (7.0) only authority whose reach is stated, with surviving disputed premises attached. Never let a legitimate process claim a just outcome, or a just outcome claim legitimate imposition; each must earn its own warrant."
+    ],
+    "completion_criteria": [
+      "The review is complete when authorization, representation, refusal, appeal, absent parties, and surviving disputed premises are all addressed. Reopen the inquiry when the rule, its exceptions, or the conditions of assent change."
+    ],
+    "reopening_conditions": null
+  },
+  "scholarly_provenance": [
+    {
+      "source_id": "ethics",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Interrogate authority: Agreement on desired outcome; Authority, representation, appeal and refusal; Justification of authority. Component-level rationale: Separates the grounds, force and authority of normative propositions; comparative analysis does not presuppose a moral theory. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    },
+    {
+      "source_id": "power",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Interrogate authority: Agreement on desired outcome; Authority, representation, appeal and refusal; Justification of authority. Component-level rationale: Separates the grounds, force and authority of normative propositions; comparative analysis does not presuppose a moral theory. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    }
+  ],
+  "contract_review": {
+    "input_classification": "provisional information slots; missing evidence must remain explicit",
+    "criteria_form": "natural-language guidance; not machine predicates",
+    "execution_status": "not an executable operation"
+  }
+}

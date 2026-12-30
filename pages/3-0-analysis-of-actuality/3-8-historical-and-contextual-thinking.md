@@ -8,6 +8,12 @@ folder: 3-0-analysis-of-actuality
 
 ## 3.8 Historical and contextual thinking
 
+[Scholarly context and related literature](scholarly-reading-map.html#lineage-3-8).
+
+![Consider 3.8.1 Recover the branch point in relation to 3.8.2 Explain persistence; outcome: Historical and contextual thinking — complementary focus areas.](images/v3-dev/method-3-8-historical-and-contextual-thinking.png)
+
+*Analytical aid: Consider 3.8.1 Recover the branch point in relation to 3.8.2 Explain persistence; outcome: Historical and contextual thinking — complementary focus areas.*
+
 **Which earlier choices still shape the options available?**
 
 [**Quick reference   /   Table 10.3.8**](10-3-analysis-of-actuality.html#table-10-3-8-historical-and-contextual-thinking-3-8)     /     [**Historical contingency**](h-glossary-index.html#h-glossary-index)     /     [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
@@ -31,6 +37,10 @@ This component becomes central when reform repeatedly fails against an arrangeme
 It links to critical interrogation of naturalized arrangements (4.2), which needs exactly the denaturalizing evidence history supplies, and to possibility generation (5.3), where recovered branch points furnish alternatives that were once real rather than merely conceivable. Its limits are the historian's limits: records are partial, survivors write them, and the discipline must refuse teleology — reading the present backward as the past's destination — as firmly as it refuses presentism.
 
 ### 3.8.1 Recover the branch point
+
+![Historical branch point; Then-available alternatives and constraints; Contingent path rather than hindsight.](images/v3-dev/method-3-8-1.png)
+
+*Analytical aid: Historical branch point; Then-available alternatives and constraints; Contingent path rather than hindsight.*
 
 [**Quick reference  3.8.1**](10-3-analysis-of-actuality.html#table-10-3-8-historical-and-contextual-thinking-3-8)      /      [**Review questions**](3-8-historical-and-contextual-thinking.html#3-8-1-recover-the-branch-point)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 
@@ -95,6 +105,10 @@ When was more than one arrangement genuinely available? Who could choose, what d
 **Completion check.**  The review is complete when each alternative carries contemporaneous evidence and an authorized actor, constraints are period-accurate, and retrospective possibilities are labeled. Reopen the review if new archives surface or a claimed constraint proves to have been a preference.
 
 ### 3.8.2 Explain persistence
+
+![Consider Conditions of origin in relation to Current reproduction and switching cost; outcome: Mechanism of persistence.](images/v3-dev/method-3-8-2.png)
+
+*Analytical aid: Consider Conditions of origin in relation to Current reproduction and switching cost; outcome: Mechanism of persistence.*
 
 [**Quick reference  3.8.2**](10-3-analysis-of-actuality.html#table-10-3-8-historical-and-contextual-thinking-3-8)      /      [**Review questions**](3-8-historical-and-contextual-thinking.html#3-8-2-explain-persistence)      /      [**Glossary**](appendix-d-cross-referenced-glossary.html#appendix-d-cross-referenced-glossary)
 

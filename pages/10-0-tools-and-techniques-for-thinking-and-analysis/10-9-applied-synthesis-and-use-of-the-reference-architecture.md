@@ -8,6 +8,10 @@ folder: 10-0-tools-and-techniques-for-thinking-and-analysis
 
 ## 10.9 Applied synthesis and use of the reference architecture
 
+![Concrete inquiry purpose; Combine relevant tools and operations; Result with traceable basis and residual uncertainty.](images/v3-dev/method-10-9-applied-synthesis-and-use-of-the-reference-architecture.png)
+
+*Analytical aid: Concrete inquiry purpose; Combine relevant tools and operations; Result with traceable basis and residual uncertainty.*
+
 Use these entries to select an application, and follow the linked title for the full reasoning, assumptions, and limits. If a required input is missing, record the gap before drawing a conclusion.
 
 Input — a question that spans domains, the evidence available, and a practical or interpretive purpose. Process — select the operations that address the outstanding difficulty, connect their findings, and test the resulting argument. Output — a defensible answer whose remaining uncertainty is visible to the reader. These grouped tables are a routing and checking device for the applications in §9, not a substitute for them. Read a row across to see what material an application needs, which tool carries its decisive move, how that move proceeds in compressed form, and what form a defensible result takes. Then turn to the corresponding §9 entry (9.1–9.11) for the full reasoning, qualifications, worked figures, and limits that a table cell cannot hold. The grouping follows the work being done: framing and learning set up and revise inquiry; deciding and reviewing move from stall or proposal to a testable judgment; and testing judgments and methods asks whether an apparent gain, or CTP itself, survives comparison. Use only the rows addressing the outstanding difficulty. If a cell's input is unavailable, state what remains unknowable or proceed under an explicit assumption, and never let the output claim more than the full entry established.

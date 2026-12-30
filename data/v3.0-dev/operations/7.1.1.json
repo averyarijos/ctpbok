@@ -1,0 +1,127 @@
+{
+  "id": "7.1.1",
+  "name": "Match commitment to evidence",
+  "domain_id": "7.0",
+  "component_id": "7.1",
+  "source": {
+    "edition": "2.0",
+    "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+    "path": "pages/7-0-practical-and-transformative-thinking/7-1-practical-judgment-and-intervention.md",
+    "blob_sha": "83a7a7e539c1b3b681538d6c3ba0716d28f1a3c3",
+    "line_start": 33,
+    "line_end": 98,
+    "route": "7-1-practical-judgment-and-intervention.html#7-1-1-match-commitment-to-evidence"
+  },
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "status": "draft normalized natural-language contract; formal semantics and author review pending",
+  "source_fields": {
+    "in_practice": "Compare the cost of delay with the consequences of being wrong. A reversible scheduling trial can proceed with more uncertainty than a permanent transfer of decision rights, because the former can be undone if the evidence turns. Identify who can reverse the action in practice.",
+    "definition": "Matching commitment to evidence is the proportionality operation that sizes a proposed step — from observation through trial to full adoption — by comparing its evidence and warrant with its practical reversibility, the cost and bearer of being wrong, and the cost of delay. Its characteristic output is the smallest need-meeting commitment, with its limit, reverser, and criteria for enlargement or reversal, rather than a verdict that the underlying claim is established.",
+    "purpose": "Decisions fail in opposite directions: strong commitment on weak evidence, or refusal until evidence exceeds what time allows obtaining. Both failures can masquerade as virtues — decisiveness in the first case, rigor in the second. This operation replaces both with a proportionality test. Ask not whether the evidence is sufficient in the abstract, but whether it is sufficient for this commitment, given error cost, reversibility, and delay cost.\n\nEvidence too weak for an irreversible transfer of authority may amply support a bounded, evidence-producing trial. Done well, the operation turns disagreement about certainty into a negotiable question of step size: parties rejecting full adoption may accept the smallest commitment that meets the need and generates information.\n\nAt the head of Domain 7, this operation precedes capability analysis (7.2), which is wasted on steps nobody will take and dangerous if sized beyond warrant. It also precedes experimental design (7.5), which is an institutionalized form of graduated commitment. It draws its evidence assessment from Domain 6 (6.1, 6.9) and returns a decision, not a finding.",
+    "key_distinctions": "•\tCommitment is how far a step binds future options through resources spent, rights transferred, and expectations and dependencies created. It is a continuum, not a simple choice between acting and not acting.\n\n•\tReversibility in practice is whether a named party can undo the step, with what authority, resources, and time, and what residue — spent funds, broken trust, departed staff — would remain. Formal reversibility, such as the claim that \"the policy can be repealed,\" often conceals practical irreversibility.\n\n•\tThe cost of being wrong is the harm if the claim is false, identified by bearer. In particular, distinguish harm to the decision-maker from harm exported to others.\n\n•\tThe cost of delay is what changes while waiting. It is priced in 7.1.2 and imported here as the comparison term.",
+    "applicability_guidance": "Use it when an action's scale is contested, when evidence is incomplete but a deadline or accumulating harm presses, or when a large commitment is justified by evidence gathered for a smaller one. Signals such as \"we can't wait for certainty\" and its mirror, \"we can't act until we're sure,\" are claims to test, not to accept.\n\nProportionality applies: a sentence of comparison suffices for quick, low-stakes, easily reversed choices, while contested or irreversible steps need the comparison written, with reversal authority named. Do not launder a predetermined decision: if no evidence state would change the step size, this is decoration. If the objective is contested, return to 4.7 and 6.10 first.",
+    "input_guidance": "(1) Candidate actions at several scales — observe, trial, partial adoption, full adoption — not only the preferred one. (2) Current evidence and warrant, with scope and limits attached from Domain 6; if warrant is unassessed, state the assumption. (3) Reversibility facts: who can reverse each scale, how, how quickly, and at what cost. (4) A cost-of-delay estimate from 7.1.2. (5) Who bears error costs at each scale, including absent parties. Unknown reversibility counts as irreversible until shown otherwise, because such claims are cheap to assert and expensive to test afterward.",
+    "procedure_guidance": "**1.**\tState the decision and smallest need it must meet; many oversized commitments serve needs a smaller step satisfies.\n\n**2.**\tLay out graduated options—observation, trial, full adoption—including a time-limited commitment with review date.\n\n**3.**\tFor each, record error cost and bearer, separating recoverable from unrecoverable losses.\n\n**4.**\tTest reversibility concretely: reversing party, authority, resources required, residue left. Discount reversibility depending on beneficiaries' goodwill.\n\n**5.**\tImport delay cost from 7.1.2; judged only against perfection, any commitment looks premature.\n\n**6.**\tChoose the smallest commitment meeting the need without unacceptable exposure; specify evidence justifying enlargement, shrinkage, or reversal.\n\n**7.**\tRecord decision, evidence state, and reversal arrangement, so later readers can judge proportionality to what was known. Order matters once: test reversibility before acting, since afterward the test may be unavailable.",
+    "tools_and_techniques": "Graduated commitment (§10) is an explicit ladder of step sizes with evidence thresholds for climbing. Its distortion is ladder-thinking: assuming movement is only upward, when stepping down or off must stay live. A reversal audit, which walks through the actual mechanics of undoing, corrects formal claims. An exposure table (option × error cost × bearer × reversibility) suits contested cases, clarifying disagreement without aggregating it away. Substitute freely if the inference survives: explicit comparison is required, not a particular form.",
+    "output_and_quality_guidance": "The output is a chosen commitment with a stated limit: scale, duration or review point, reversal authority, and the evidence that would change it. The tests are these: a reader can say what would warrant a larger step; the reverser is a person or body, not \"the organization\"; and error costs are assigned to bearers, not absorbed into a total. A complete negative result is a justified refusal or deferral with interim protection — a decision that no commitment is proportionate yet, not indecision.",
+    "worked_example": "A clinic considers direct online booking of follow-ups. One site's evidence suggests fewer missed appointments, but its population differs and no-show effects are uncertain. Full adoption would retire the phone-booking team—practically irreversible once staff disperse. Options: observe another clinic for a quarter; trial online follow-up booking only, phone team intact, a named manager able to switch it off within a day; full adoption.\n\nTrial-scale error costs modest confusion and double-bookings; full-scale error costs access for patients unable to book online. Delay costs continued phone queues. Proportionate: the bounded trial, expanding only if missed appointments fall without rising access complaints from older patients. The same evidence cannot justify immediately closing phone booking; that irreversibility demands warrant a single-site result lacks.",
+    "failure_modes_and_corrections": "In formal reversibility, a repeal clause is cited while dispersed staff, contracts, and dependencies are ignored. In evidence laundering, warrant gathered for a trial is spent on full adoption. In the symmetry error, delay is treated as costless (see 7.1.2), or action is treated as costless because it is \"doing something.\" In the checklist ritual, the table is completed after deciding, as decoration. The correction throughout is comparison before commitment, with bearers and reversers named.",
+    "limits_and_handoffs": "Proportionality cannot settle whether the objective is right (4.7, 6.10), whether the evidence is sound (6.1, 6.8), or whether the step is performable (7.2) and reachable (7.3). Graduated steps may also entrench what they test, as trials create constituencies; 7.3.2 addresses that dynamic. The handoff rule is that the record carries its evidence state, so the commitment is never later cited as proof that the claim was established.",
+    "review_and_closure": "Smallest need-meeting step? Who reverses it in practice, leaving what residue? Who bears error costs?",
+    "completion_check": "The review is complete when commitment, limit, reverser, and enlargement criteria are recorded. Reopen the inquiry on material evidence change, decaying reversibility, or the review date."
+  },
+  "procedure_steps": [
+    {
+      "number": 1,
+      "text": "State the decision and smallest need it must meet; many oversized commitments serve needs a smaller step satisfies."
+    },
+    {
+      "number": 2,
+      "text": "Lay out graduated options—observation, trial, full adoption—including a time-limited commitment with review date."
+    },
+    {
+      "number": 3,
+      "text": "For each, record error cost and bearer, separating recoverable from unrecoverable losses."
+    },
+    {
+      "number": 4,
+      "text": "Test reversibility concretely: reversing party, authority, resources required, residue left. Discount reversibility depending on beneficiaries' goodwill."
+    },
+    {
+      "number": 5,
+      "text": "Import delay cost from 7.1.2; judged only against perfection, any commitment looks premature."
+    },
+    {
+      "number": 6,
+      "text": "Choose the smallest commitment meeting the need without unacceptable exposure; specify evidence justifying enlargement, shrinkage, or reversal."
+    },
+    {
+      "number": 7,
+      "text": "Record decision, evidence state, and reversal arrangement, so later readers can judge proportionality to what was known. Order matters once: test reversibility before acting, since afterward the test may be unavailable."
+    }
+  ],
+  "semantic_metadata": {
+    "question_types": [
+      "practical-commitment",
+      "comparative or discriminating inquiry"
+    ],
+    "applicable_objects": [
+      "Evidential warrant and uncertainty",
+      "Consequence, reversibility and cost of delay"
+    ],
+    "required_inputs": [
+      "proposed commitment",
+      "available evidence",
+      "reversibility, stakes and delay"
+    ],
+    "optional_inputs": null,
+    "preconditions": [
+      "Use it when an action's scale is contested, when evidence is incomplete but a deadline or accumulating harm presses, or when a large commitment is justified by evidence gathered for a smaller one. Signals such as \"we can't wait for certainty\" and its mirror, \"we can't act until we're sure,\" are claims to test, not to accept.\n\nProportionality applies: a sentence of comparison suffices for quick, low-stakes, easily reversed choices, while contested or irreversible steps need the comparison written, with reversal authority named. Do not launder a predetermined decision: if no evidence state would change the step size, this is decoration. If the objective is contested, return to 4.7 and 6.10 first."
+    ],
+    "expected_outputs": [
+      "Proportionate commitment"
+    ],
+    "output_quality_criteria": [
+      "The output is a chosen commitment with a stated limit: scale, duration or review point, reversal authority, and the evidence that would change it. The tests are these: a reader can say what would warrant a larger step; the reverser is a person or body, not \"the organization\"; and error costs are assigned to bearers, not absorbed into a total. A complete negative result is a justified refusal or deferral with interim protection — a decision that no commitment is proportionate yet, not indecision."
+    ],
+    "applicability_conditions": [
+      "Use it when an action's scale is contested, when evidence is incomplete but a deadline or accumulating harm presses, or when a large commitment is justified by evidence gathered for a smaller one. Signals such as \"we can't wait for certainty\" and its mirror, \"we can't act until we're sure,\" are claims to test, not to accept.\n\nProportionality applies: a sentence of comparison suffices for quick, low-stakes, easily reversed choices, while contested or irreversible steps need the comparison written, with reversal authority named. Do not launder a predetermined decision: if no evidence state would change the step size, this is decoration. If the objective is contested, return to 4.7 and 6.10 first."
+    ],
+    "exclusion_conditions": [
+      "Proportionality cannot settle whether the objective is right (4.7, 6.10), whether the evidence is sound (6.1, 6.8), or whether the step is performable (7.2) and reachable (7.3). Graduated steps may also entrench what they test, as trials create constituencies; 7.3.2 addresses that dynamic. The handoff rule is that the record carries its evidence state, so the commitment is never later cited as proof that the claim was established."
+    ],
+    "dependencies": null,
+    "complementary_operations": [],
+    "alternative_operations": null,
+    "handoff_conditions": [
+      "Proportionality cannot settle whether the objective is right (4.7, 6.10), whether the evidence is sound (6.1, 6.8), or whether the step is performable (7.2) and reachable (7.3). Graduated steps may also entrench what they test, as trials create constituencies; 7.3.2 addresses that dynamic. The handoff rule is that the record carries its evidence state, so the commitment is never later cited as proof that the claim was established."
+    ],
+    "epistemic_limitations": [
+      "Proportionality cannot settle whether the objective is right (4.7, 6.10), whether the evidence is sound (6.1, 6.8), or whether the step is performable (7.2) and reachable (7.3). Graduated steps may also entrench what they test, as trials create constituencies; 7.3.2 addresses that dynamic. The handoff rule is that the record carries its evidence state, so the commitment is never later cited as proof that the claim was established."
+    ],
+    "completion_criteria": [
+      "The review is complete when commitment, limit, reverser, and enlargement criteria are recorded. Reopen the inquiry on material evidence change, decaying reversibility, or the review date."
+    ],
+    "reopening_conditions": null
+  },
+  "scholarly_provenance": [
+    {
+      "source_id": "risk",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Match commitment to evidence: Evidential warrant and uncertainty; Consequence, reversibility and cost of delay; Proportionate commitment. Component-level rationale: Commitment and delay assessed against stakes, uncertainty and reversibility; not all obligations may be traded off. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    },
+    {
+      "source_id": "decision",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Match commitment to evidence: Evidential warrant and uncertainty; Consequence, reversibility and cost of delay; Proportionate commitment. Component-level rationale: Commitment and delay assessed against stakes, uncertainty and reversibility; not all obligations may be traded off. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    }
+  ],
+  "contract_review": {
+    "input_classification": "provisional information slots; missing evidence must remain explicit",
+    "criteria_form": "natural-language guidance; not machine predicates",
+    "execution_status": "not an executable operation"
+  }
+}

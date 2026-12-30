@@ -8,6 +8,10 @@ folder: 7-0-practical-and-transformative-thinking
 
 ## 7.X Integrative exposition
 
+![Consider Practical commitment and capacities in relation to Transition, experiment and reproduction; outcome: Feasible adaptive action.](images/v3-dev/method-7-x-integrative-exposition.png)
+
+*Analytical aid: Consider Practical commitment and capacities in relation to Transition, experiment and reproduction; outcome: Feasible adaptive action.*
+
 Learning through action. A failed trial can expose a missing capability, a mistaken explanation, or an unacceptable purpose, and each finding leads somewhere different: build the capability, revise the explanation, or return the purpose to deliberation.
 
 Constitutive transformation. A pilot may improve a single clinic but change referral loads elsewhere. Specify enabling conditions at the clinic and network levels (§7.2), stage distinct transitions and preserve continuity (§7.3), and monitor feedback, spillovers and exception pathways (§7.4–7.5). If the pilot changes the composition of participants, reconsider the evaluation boundary. Revision rights and rollback responsibilities need explicit owners.

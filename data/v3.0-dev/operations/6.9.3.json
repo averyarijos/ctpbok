@@ -1,0 +1,131 @@
+{
+  "id": "6.9.3",
+  "name": "Prepare for surprise",
+  "domain_id": "6.0",
+  "component_id": "6.9",
+  "source": {
+    "edition": "2.0",
+    "baseline_commit": "5e9dbb49408e6790d481a8d3f4ce75adcdae38ca",
+    "path": "pages/6-0-evaluation-and-intellectual-judgment/6-9-uncertainty-ignorance-and-adaptive-judgment.md",
+    "blob_sha": "779af34c71d4a01d6366a0a39d566490024fc6af",
+    "line_start": 175,
+    "line_end": 248,
+    "route": "6-9-uncertainty-ignorance-and-adaptive-judgment.html#6-9-3-prepare-for-surprise"
+  },
+  "source_edition": "2.0",
+  "target_edition": "3.0",
+  "status": "draft normalized natural-language contract; formal semantics and author review pending",
+  "source_fields": {
+    "in_practice": "Preserve spare capacity, dissent channels, and reversible commitments. Name an observable signal, who interprets it, and how much time remains to act. Allow people to report an event that fits none of the anticipated categories.",
+    "definition": "Preparing for surprise is the readiness operation that, for the residual exposure left by diagnosis and matched response, preserves spare capacity, protected dissent and category-free reporting channels, and reversible commitments, and pairs each early observable signal with an interpreter authorized to act within the response window before harm becomes irreversible.\n\nIt is distinguished from 6.9.2's slack for known variation by its object — events outside the anticipated categories — and it preserves the means to respond rather than predicting what will occur or excusing known defects left unrepaired.",
+    "purpose": "Even good diagnosis and matched response leave ignorance: unformulated possibilities, unmodeled interactions, and failures visible only after recovery is impossible. This operation addresses the tendency to spend all capacity on the anticipated plan, so that the first unanticipated event finds no slack, nobody authorized to name it, and commitments too rigid to revise. Preparation is not prediction; it is preserving the means to notice, interpret, and respond when the plan's categories fail.\n\nDone well, it converts surprise from a catastrophe of recognition — the event is happening but cannot be said within the reporting system — into a governed moment: a signal is observed, an interpreter with authority reads it, and a fallback engages while time remains.",
+    "key_distinctions": "•\tSurprise is an event outside the anticipated categories, not a bad draw within them. A worse value is variation; an event the system cannot record is surprise.\n\n•\tSpare capacity is uncommitted time, staff, stock, or attention held against the unanticipated. It is distinct from slack sized to known variation (6.9.2), though the two share a budget.\n\n•\tA dissent channel is a protected route for reporting that the plan's categories are failing, without penalty for contradicting the prevailing account.\n\n•\tA reversible commitment is structured to be undone or redirected at tolerable cost when signals turn. It is designed and priced, not indecision.\n\n•\tSignal and interpreter form a pair: an observable indicator together with someone authorized to interpret it and act. A dashboard without an interpreter is decoration.\n\n•\tThe response window is the time between a signal becoming observable and harm becoming irreversible. Detection plus decision must fit inside it.",
+    "applicability_guidance": "Use it when commitments are hard to reverse, failure costs are asymmetric or borne by people with little recourse, reporting categories are rigid, or past surprises were recognized late. Scale it to the stakes: a small team may need only a named signal, a weekly open-report slot, and one reversible element, whereas a large service needs rehearsed fallbacks. Do not justify unlimited reserves — spare capacity consumes resources that could serve present needs, and that trade-off must be argued. Nor is preparation a substitute for fixing known defects.",
+    "input_guidance": "You need (1) the residual exposure from 6.9.2; (2) response capacity — spare resources, where they are held, and how fast they can be mobilized; (3) the current reporting categories and the events they cannot express; (4) the commitment structure: what locks in, when, and at what reversal cost; and (5) past surprises and near-misses, including recognition time. Where capacity is unknown, audit before promising a fallback; an unstaffable fallback is fiction, and the honest output states the exposure plainly.",
+    "procedure_guidance": "**1.**\tFor each residual exposure, imagine an unanticipated version — not a worse number, a different kind of event.\n\n**2.**\tName an early observable signal for each; test whether current recording would capture it.\n\n**3.**\tAssign an interpreter authorized to act without seeking fresh permission.\n\n**4.**\tCompute the response window honestly, including reporting and decision delay, against time to irreversible harm.\n\n**5.**\tPreserve spare capacity explicitly in budgets and rosters, with cost and rationale stated against silent reabsorption.\n\n**6.**\tStructure commitments for reversibility where the window is short: staged rollouts, break clauses, temporary reassignment.\n\n**7.**\tOpen dissent and category-free reporting routes; rehearse them so first use is not during crisis.\n\n8.\tRehearse a surprise outside the routine categories, record the recognition time, and revise signals, authority, or capacity accordingly. Signals and authority precede rehearsal, and the window calculation precedes fallback promises; rehearsal then feeds back into every earlier step.",
+    "tools_and_techniques": "Section 10 recommends contingency rehearsal: walking a category-defying surprise through detection, interpretation, decision, and fallback, timing each stage. It exposes recognition and authority gaps that plans conceal; its distortion is rehearsal capture, in which the practiced surprise becomes the anticipated one and is mistaken for readiness in general.\n\nRotate scenarios, include one proposed by frontline staff or affected people, and sometimes rehearse the reporting route itself. Substitutes must preserve the inference: measured recognition-and-response time set against the window.",
+    "output_and_quality_guidance": "The output is a signal, observer, authority, and fallback, with spare capacity and reversibility stated and priced. It passes if rehearsal shows detection plus decision inside the response window and a category-defying event can be reported without inventing a form. A complete negative result — no timely signal, no capacity to hold — is important: the commitment should then be restructured, or its exposure explicitly accepted by those bearing it, not papered over with a contingency paragraph.",
+    "worked_example": "A tenants' advice service prepares for a benefits-rule change with deeply uncertain effects. Its signals are daily counts of first-time callers citing the new rule, plus a free-text log for anything fitting no category. The interpreter is the duty coordinator, authorized to open extra sessions and reassign two advisers without committee approval.\n\nSpare capacity takes the form of one unbooked session weekly, defended in the budget as surprise capacity, and reversibility takes the form of temporary session changes for eight weeks before any permanent roster change. Rehearsal then reveals that the free-text log is reviewed monthly — outside the window — so review moves to twice weekly. In the contrasting case, a large reserve fund requiring board approval to spend exists on paper while the window closes.",
+    "failure_modes_and_corrections": "In category lock-in, systems force novel events into old boxes, destroying the signal. In an authority gap, signals are monitored by people who cannot act. In slack erosion, spare capacity is absorbed by routine demand. In rehearsal theater, only the comfortable scenario is practiced. In dissent in name only, use of the channel is remembered against the reporter. And in preparation as alibi, resilience is invoked to avoid repairing known failures.\n\nThe corrections are structural — review cadence, delegated authority, protected budgets — not exhortations to vigilance.",
+    "limits_and_handoffs": "Preparation cannot enumerate the unformulated; it preserves response capacity, not knowledge of what will occur. Spare capacity under scarcity may indeed be waste, and the operation requires that argument to be had with costs and bearers explicit, rather than settled by labeling reserves prudent or wasteful. Surprises must be recorded and fed to boundary revision (2.3) and re-diagnosis (6.9.1). Never let readiness claims exceed rehearsal evidence: an untested fallback is a hypothesis, and downstream plans must treat it as one.",
+    "review_and_closure": "What event could our categories not record? Who may act on a signal without asking, and how long would recognition take? What is kept uncommitted, at what cost, borne by whom?",
+    "completion_check": "The review is complete when signal, interpreter, authority, fallback, and window are named and rehearsed, and category-free reporting demonstrably works. Reopen after any surprise, near-miss, capacity change, or rehearsal failure."
+  },
+  "procedure_steps": [
+    {
+      "number": 1,
+      "text": "For each residual exposure, imagine an unanticipated version — not a worse number, a different kind of event."
+    },
+    {
+      "number": 2,
+      "text": "Name an early observable signal for each; test whether current recording would capture it."
+    },
+    {
+      "number": 3,
+      "text": "Assign an interpreter authorized to act without seeking fresh permission."
+    },
+    {
+      "number": 4,
+      "text": "Compute the response window honestly, including reporting and decision delay, against time to irreversible harm."
+    },
+    {
+      "number": 5,
+      "text": "Preserve spare capacity explicitly in budgets and rosters, with cost and rationale stated against silent reabsorption."
+    },
+    {
+      "number": 6,
+      "text": "Structure commitments for reversibility where the window is short: staged rollouts, break clauses, temporary reassignment."
+    },
+    {
+      "number": 7,
+      "text": "Open dissent and category-free reporting routes; rehearse them so first use is not during crisis."
+    },
+    {
+      "number": 8,
+      "text": "Rehearse a surprise outside the routine categories, record the recognition time, and revise signals, authority, or capacity accordingly. Signals and authority precede rehearsal, and the window calculation precedes fallback promises; rehearsal then feeds back into every earlier step."
+    }
+  ],
+  "semantic_metadata": {
+    "question_types": [
+      "uncertainty",
+      "constructive or trace inquiry"
+    ],
+    "applicable_objects": [
+      "Plausible surprise",
+      "Signals, reversible commitments, spare capacity"
+    ],
+    "required_inputs": [
+      "commitment and possible shocks",
+      "monitoring signals",
+      "response and slack capacity"
+    ],
+    "optional_inputs": null,
+    "preconditions": [
+      "Use it when commitments are hard to reverse, failure costs are asymmetric or borne by people with little recourse, reporting categories are rigid, or past surprises were recognized late. Scale it to the stakes: a small team may need only a named signal, a weekly open-report slot, and one reversible element, whereas a large service needs rehearsed fallbacks. Do not justify unlimited reserves — spare capacity consumes resources that could serve present needs, and that trade-off must be argued. Nor is preparation a substitute for fixing known defects."
+    ],
+    "expected_outputs": [
+      "Readiness and adaptive response"
+    ],
+    "output_quality_criteria": [
+      "The output is a signal, observer, authority, and fallback, with spare capacity and reversibility stated and priced. It passes if rehearsal shows detection plus decision inside the response window and a category-defying event can be reported without inventing a form. A complete negative result — no timely signal, no capacity to hold — is important: the commitment should then be restructured, or its exposure explicitly accepted by those bearing it, not papered over with a contingency paragraph."
+    ],
+    "applicability_conditions": [
+      "Use it when commitments are hard to reverse, failure costs are asymmetric or borne by people with little recourse, reporting categories are rigid, or past surprises were recognized late. Scale it to the stakes: a small team may need only a named signal, a weekly open-report slot, and one reversible element, whereas a large service needs rehearsed fallbacks. Do not justify unlimited reserves — spare capacity consumes resources that could serve present needs, and that trade-off must be argued. Nor is preparation a substitute for fixing known defects."
+    ],
+    "exclusion_conditions": [
+      "Preparation cannot enumerate the unformulated; it preserves response capacity, not knowledge of what will occur. Spare capacity under scarcity may indeed be waste, and the operation requires that argument to be had with costs and bearers explicit, rather than settled by labeling reserves prudent or wasteful. Surprises must be recorded and fed to boundary revision (2.3) and re-diagnosis (6.9.1). Never let readiness claims exceed rehearsal evidence: an untested fallback is a hypothesis, and downstream plans must treat it as one."
+    ],
+    "dependencies": null,
+    "complementary_operations": [],
+    "alternative_operations": null,
+    "handoff_conditions": [
+      "Preparation cannot enumerate the unformulated; it preserves response capacity, not knowledge of what will occur. Spare capacity under scarcity may indeed be waste, and the operation requires that argument to be had with costs and bearers explicit, rather than settled by labeling reserves prudent or wasteful. Surprises must be recorded and fed to boundary revision (2.3) and re-diagnosis (6.9.1). Never let readiness claims exceed rehearsal evidence: an untested fallback is a hypothesis, and downstream plans must treat it as one."
+    ],
+    "epistemic_limitations": [
+      "Preparation cannot enumerate the unformulated; it preserves response capacity, not knowledge of what will occur. Spare capacity under scarcity may indeed be waste, and the operation requires that argument to be had with costs and bearers explicit, rather than settled by labeling reserves prudent or wasteful. Surprises must be recorded and fed to boundary revision (2.3) and re-diagnosis (6.9.1). Never let readiness claims exceed rehearsal evidence: an untested fallback is a hypothesis, and downstream plans must treat it as one."
+    ],
+    "completion_criteria": [
+      "The review is complete when signal, interpreter, authority, fallback, and window are named and rehearsed, and category-free reporting demonstrably works. Reopen after any surprise, near-miss, capacity change, or rehearsal failure."
+    ],
+    "reopening_conditions": null
+  },
+  "scholarly_provenance": [
+    {
+      "source_id": "robust",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Prepare for surprise: Plausible surprise; Signals, reversible commitments, spare capacity; Readiness and adaptive response. Component-level rationale: Different forms of uncertainty require different responses; probabilities should not be manufactured when structure or knowledge is unclear. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    },
+    {
+      "source_id": "risk",
+      "relation_type": "conceptual_affinity",
+      "rationale": "Candidate disciplinary comparison for Prepare for surprise: Plausible surprise; Signals, reversible commitments, spare capacity; Readiness and adaptive response. Component-level rationale: Different forms of uncertainty require different responses; probabilities should not be manufactured when structure or knowledge is unclear. Verify the source-specific link and limitations before release.",
+      "verification_status": "candidate"
+    }
+  ],
+  "contract_review": {
+    "input_classification": "provisional information slots; missing evidence must remain explicit",
+    "criteria_form": "natural-language guidance; not machine predicates",
+    "execution_status": "not an executable operation"
+  }
+}
