@@ -6,7 +6,7 @@
 // the current corpus without bundling a copy. Override with CTPBOK_BASE_URL.
 import readline from "node:readline";
 
-const BASE = (process.env.CTPBOK_BASE_URL || "https://averyarijos.github.io/ctpbok/").replace(/\/?$/, "/");
+const BASE = (process.env.CTPBOK_BASE_URL || "https://ctpbok.org/").replace(/\/?$/, "/");
 const cache = new Map();
 async function fetchJSON(path) {
   if (cache.has(path)) return cache.get(path);

@@ -2,7 +2,7 @@
 
 **The Critical Technical Pluralism Body of Knowledge (CTPBOK), Version 3.0 web edition**, by Avery Rijos.
 
-👉 **Read it online: https://averyarijos.github.io/ctpbok/**
+👉 **Read it online: https://ctpbok.org/**
 
 ## What is this?
 
@@ -39,17 +39,17 @@ after the Version 3.0 Zenodo deposit, which retains the 171-term glossary).
 
 ## Where should a first-time reader start?
 
-1. **[Introduction](https://averyarijos.github.io/ctpbok/introduction-to-the-critical-technical-pluralism-body-of-knowledge-ctpbok.html)**
+1. **[Introduction](https://ctpbok.org/introduction-to-the-critical-technical-pluralism-body-of-knowledge-ctpbok.html)**
    — what the CTPBOK is, why it was built, and how it is structured.
-2. **[How to use this reference](https://averyarijos.github.io/ctpbok/how-to-use-this-reference.html)**
+2. **[How to use this reference](https://ctpbok.org/how-to-use-this-reference.html)**
    — how to find the operation that matches your problem instead of reading
    linearly.
-3. **[1.0 Foundations](https://averyarijos.github.io/ctpbok/1-0-foundations.html)**
+3. **[1.0 Foundations](https://ctpbok.org/1-0-foundations.html)**
    — the ground concepts (evidence, warrant, actuality, dependency) the
    rest of the reference builds on.
-4. **[9.0 Applied synthesis](https://averyarijos.github.io/ctpbok/9-0-applied-synthesis-and-use-of-the-reference-architecture.html)**
+4. **[9.0 Applied synthesis](https://ctpbok.org/9-0-applied-synthesis-and-use-of-the-reference-architecture.html)**
    — worked applications showing the reference in use.
-5. **[10.0 Tools and techniques](https://averyarijos.github.io/ctpbok/10-0-tools-and-techniques-for-thinking-and-analysis.html)**
+5. **[10.0 Tools and techniques](https://ctpbok.org/10-0-tools-and-techniques-for-thinking-and-analysis.html)**
    — for each operation: its input, a suggested tool or technique, the
    process, and the output it should produce.
 
@@ -96,7 +96,7 @@ a pull request. See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines.
 ## For maintainers: how this repository works
 
 This repository is the Jekyll documentation site behind
-https://averyarijos.github.io/ctpbok/ , published December 29, 2026,
+https://ctpbok.org/ , published December 29, 2026,
 replacing the previous site. The earlier v1.4.2 digital platform and
 Obsidian vault are preserved exactly on the
 `archive/v1.4.2-platform-2026-12-29` branch; the old `obsidian/` vault and

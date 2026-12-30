@@ -21,5 +21,5 @@ the current corpus.
 }
 ```
 
-See https://averyarijos.github.io/ctpbok/connect-via-mcp.html for the full
+See https://ctpbok.org/connect-via-mcp.html for the full
 guide. CC BY 4.0, Avery Rijos.
