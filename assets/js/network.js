@@ -177,11 +177,18 @@
         var list = byType[type].slice().sort(function (a, b) {
           return (b.degree || 0) - (a.degree || 0);
         });
+        /* Architectures A–G keep label order on fixed, evenly spaced rows:
+         * edge springs otherwise pull A and G to the same height and their
+         * labels collide deterministically at the default view. */
+        if (type === 'architecture') {
+          list.sort(function (a, b) { return a.label < b.label ? -1 : 1; });
+        }
         list.forEach(function (n, i) {
           var frac = list.length === 1 ? 0.5 : i / (list.length - 1);
           n.anchorX = COLUMN_X[type] || 0;
-          n.x = n.anchorX + ((i % 3) - 1) * 26;
-          n.y = -430 + frac * 860;
+          n.anchorY = type === 'architecture' ? -360 + frac * 720 : null;
+          n.x = n.anchorX + (type === 'architecture' ? 0 : ((i % 3) - 1) * 26);
+          n.y = n.anchorY !== null ? n.anchorY : -430 + frac * 860;
           n.vx = 0; n.vy = 0;
           n.r = n.type === 'field' ? 9 : n.type === 'parameter' ? 7 :
                 n.type === 'architecture' ? 8 : n.type === 'tradition' ? 5 : 4;
@@ -223,7 +230,14 @@
             a.vx += dx / d * f; a.vy += dy / d * f;
             b.vx -= dx / d * f; b.vy -= dy / d * f;
           }
-          a.vx += ((a.anchorX || 0) - a.x) * 0.03; a.vy -= a.y * 0.0016;
+          if (a.anchorY !== null && a.anchorY !== undefined &&
+              !(drag && drag.node === a)) {
+            /* Strong row anchor: architecture labels cannot collide. */
+            a.vx += ((a.anchorX || 0) - a.x) * 0.09;
+            a.vy += (a.anchorY - a.y) * 0.09;
+          } else {
+            a.vx += ((a.anchorX || 0) - a.x) * 0.03; a.vy -= a.y * 0.0016;
+          }
         }
         edges.forEach(function (e) {
           if (!visSet.has(e.source) || !visSet.has(e.target)) return;

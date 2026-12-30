@@ -291,6 +291,12 @@ is approved, merged, and deposited.
   versioned deposit. *(Substantive: carry into future
   PDF/EPUB/Obsidian.)*
 
+- Network Analysis label fix (Dec. 30, live-verification follow-up):
+  architecture nodes A–G on the full diagram now keep label order on
+  fixed, evenly spaced rows with a strong row anchor, so the A and G
+  labels cannot collide at the default view. Asset version bumped to
+  `?v=3.1.11`. *(Web interface only.)*
+
 ## Divergence summary for the next deposit
 
 | Layer | Zenodo v3.0 deposit | Live site | v3.1 branch |
