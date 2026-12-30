@@ -20,6 +20,7 @@ sidebars:
 defaults:
   - scope:
       path: ""
+      type: "pages"
     values:
       layout: page
       sidebar: mydoc_sidebar
