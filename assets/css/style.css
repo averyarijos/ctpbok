@@ -961,3 +961,8 @@ body.search-dialog-open{overflow:hidden}
   .network-home .network-toolbar>*{max-width:100%;min-width:0}
   .network-home .network-search input{width:100%}
 }
+
+/* CSS-only tooltip boxes can create scrollable overflow even at visibility:
+   hidden. Narrow input layouts already expose the controls' accessible names;
+   omit these redundant overlays instead of clipping the entire page. */
+@media(max-width:560px){[data-tooltip]::after{content:none;display:none}}

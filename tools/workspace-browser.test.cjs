@@ -36,7 +36,7 @@ const routes=['index.html','3-1-structural-thinking.html','search.html?q=5.6.1',
        header:document.querySelector('.topnav').getBoundingClientRect().height, menu:document.querySelector('#nav-explore summary').getBoundingClientRect().width,lab:window.__ctpbokLab}));
      assert.equal(m.theme,theme);
      if(m.scroll>width+1){
-       const offenders=await page.evaluate(()=>Array.from(document.querySelectorAll('body *')).filter(e=>{let r=e.getBoundingClientRect();return r.width&&r.right>innerWidth+1&&getComputedStyle(e).position!=='fixed'&&!e.closest('[hidden]')}).map(e=>({tag:e.tagName,id:e.id,cls:typeof e.className==='string'?e.className:'',right:Math.round(e.getBoundingClientRect().right)})).sort((a,b)=>b.right-a.right).slice(0,10));
+       const offenders=await page.evaluate(()=>Array.from(document.querySelectorAll('body *')).filter(e=>{let r=e.getBoundingClientRect();return r.width&&r.right>innerWidth+1&&!e.closest('[hidden]')}).map(e=>({tag:e.tagName,id:e.id,cls:typeof e.className==='string'?e.className:'',right:Math.round(e.getBoundingClientRect().right),position:getComputedStyle(e).position})).sort((a,b)=>b.right-a.right).slice(0,10));
        layoutFailures.push({route,width,theme,...m,offenders});console.error('Viewport overflow:',JSON.stringify(layoutFailures.at(-1)));
      }
      assert(m.menu>0,'Explore access lost at '+width);
