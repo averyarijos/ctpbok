@@ -159,7 +159,7 @@
   }
   function kindLabel(p){
     if(p.kind==='operation') return 'Operation '+(p.id||'');
-    if((p.url||'').indexOf('appendix-d')===0) return 'Glossary';
+    if(p.kind==='glossary' || (p.url||'').indexOf('appendix-d')===0) return 'Glossary';
     return 'Article';
   }
   function appendHighlighted(parent,text,terms){
@@ -896,14 +896,27 @@
   var preview=null, previewTimer=null, hideTimer=null, previewFor=null, indexByKey=null;
   function ensureIndexMap(){
     if(indexByKey || !search) return Promise.resolve(indexByKey);
-    return search.load().then(function(result){
+    var glossary=fetch('assets/data/glossary.json').then(function(r){
+      if(!r.ok) throw Error('glossary');
+      return r.json();
+    }).then(function(entries){
+      return entries.map(function(e){
+        return {title:e.term,content:e.definition,url:e.url,kind:'glossary'};
+      });
+    });
+    return Promise.allSettled([search.load(),glossary]).then(function(results){
       indexByKey={};
-      result.entries.forEach(function(p){
+      var entries=[];
+      if(results[0].status==='fulfilled') entries=entries.concat(results[0].value.entries);
+      // Glossary entries last so a #glossary-<term> anchor resolves to the
+      // term definition, not the letter-index article that contains it.
+      if(results[1].status==='fulfilled') entries=entries.concat(results[1].value);
+      entries.forEach(function(p){
         var key=baseKey(p.url);
         if(!key) return;
-        // Operation entries (with anchors) win their exact key; article
-        // entries fill the page-only key.
-        if(!indexByKey[key] || p.kind==='operation') indexByKey[key]=p;
+        // Operation and glossary entries (with anchors) win their exact
+        // key; article entries fill the page-only key.
+        if(!indexByKey[key] || p.kind==='operation' || p.kind==='glossary') indexByKey[key]=p;
       });
       return indexByKey;
     }).catch(function(){ return null; });
@@ -954,7 +967,11 @@
     title.className='xref-preview-title'; title.textContent=entry.title||'';
     var body=document.createElement('span');
     body.className='xref-preview-body';
-    var text=(entry.content||'').replace(/\s+/g,' ').trim();
+    // Search-index content is stripped HTML; block boundaries can lose
+    // their separating space ("indexParameter"). Restore the obvious ones.
+    var text=(entry.content||'').replace(/\s+/g,' ')
+      .replace(/([.!?])([A-Z])/g,'$1 $2')
+      .replace(/([a-z])([A-Z][a-z])/g,'$1 $2').trim();
     if(entry.title && text.indexOf(entry.title)===0) text=text.slice(entry.title.length).trim();
     body.textContent=text.length>240?text.slice(0,240).replace(/\s+\S*$/,'')+'…':text;
     var open=document.createElement('a');
@@ -969,6 +986,12 @@
   }
   function schedulePreview(link){
     clearTimeout(hideTimer); clearTimeout(previewTimer);
+    // Never leave a previous link's card or aria label in place while the
+    // next preview is pending.
+    if(previewFor && previewFor!==link){
+      previewFor.removeAttribute('aria-describedby');
+      if(preview) preview.hidden=true;
+    }
     previewTimer=setTimeout(function(){
       ensureIndexMap().then(function(){
         if(previewFor===link || document.activeElement===link || link.matches(':hover')){
@@ -1007,6 +1030,14 @@
     window.addEventListener('scroll',function(){
       if(preview && !preview.hidden) hidePreview();
     },{passive:true});
+    // Warm the preview indexes during idle time so the first hover is
+    // instant; skipped when the reader asked to save data.
+    var saveData=navigator.connection && navigator.connection.saveData;
+    if(!saveData){
+      var warm=function(){ ensureIndexMap(); };
+      if(window.requestIdleCallback) requestIdleCallback(warm,{timeout:4000});
+      else setTimeout(warm,2500);
+    }
   }
 
   // ---- command palette (Ctrl/Cmd+K) ----
