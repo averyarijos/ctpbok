@@ -437,9 +437,24 @@ body.home .home-post>.post-content,body.home .home-post>.post-trust,body.home .h
 @media(min-width:600px){.domain-map ol{grid-template-columns:repeat(2,1fr)}}
 @media(min-width:1080px){
   .domain-map ol{grid-template-columns:repeat(4,1fr)}
-  /* Reserve two name lines so meta and description baselines align
+  /* Fallback where subgrid is unavailable: reserve two name lines
+     (2 x 1.34 line-height) so meta and description baselines align
      across each row whether a name wraps or not. */
   .domain-name{min-height:2.68em}
+}
+/* Subgrid alignment: each card spans four shared row tracks
+   (number, name, meta, description), so meta and description start
+   at the same height across every card in a band by construction —
+   regardless of how many lines a name wraps to or which font loads.
+   The reserved-name-height fallback above only applies without it. */
+@supports(grid-template-rows:subgrid){
+  .domain-map ol{row-gap:.75rem}
+  .domain-map ol li{display:grid;grid-row:span 4;grid-template-rows:subgrid}
+  .domain-map a{display:grid;grid-row:span 4;grid-template-rows:subgrid;height:auto;padding:0}
+  .domain-map .domain-num{margin:1.1rem 1.15rem 0}
+  .domain-map .domain-name{min-height:0;margin:0 1.15rem}
+  .domain-map .domain-meta{margin:0 1.15rem}
+  .domain-map .domain-fn{margin:0 1.15rem 1.15rem}
 }
 
 /* Differentiation lead: editorial numbered rows (not cards) so the

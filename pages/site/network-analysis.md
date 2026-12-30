@@ -16,8 +16,8 @@ Every node links into the corpus. Selecting a tradition highlights its full path
 
 The data is generated reproducibly from the corpus by `tools/build_network_data.py` into `assets/data/network.json`; it is not hand-maintained. Section 12 is published in the web edition (December 30, 2026) and awaits a versioned deposit: every register entry shown here is still proposed, none is author-approved or implemented, and outcomes may be retention, revision, or supersession.
 
-<div data-network data-mode="full" data-src="assets/data/network.json?v=3.1.11"></div>
-<script src="assets/js/network.js?v=3.1.11" defer></script>
+<div data-network data-mode="full" data-src="assets/data/network.json?v=3.1.12"></div>
+<script src="assets/js/network.js?v=3.1.12" defer></script>
 
 ## How to read this network
 

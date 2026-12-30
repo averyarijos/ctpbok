@@ -297,6 +297,14 @@ is approved, merged, and deposited.
   labels cannot collide at the default view. Asset version bumped to
   `?v=3.1.11`. *(Web interface only.)*
 
+- Eight-domains grid alignment fix (Dec. 30, live-verification
+  follow-up): homepage domain cards now use CSS subgrid — each card
+  spans four shared row tracks (number, name, meta, description) —
+  so meta and description baselines align across every card in a
+  row at all widths, replacing reliance on a reserved two-line
+  name height (kept as the no-subgrid fallback). Asset version
+  bumped to `?v=3.1.12`. *(Web interface only.)*
+
 ## Divergence summary for the next deposit
 
 | Layer | Zenodo v3.0 deposit | Live site | v3.1 branch |
