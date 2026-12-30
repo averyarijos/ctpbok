@@ -52,6 +52,8 @@ Consider a hospital introducing automated medication dispensing. Classical analy
 
 This tradition asks CTP where its own failure analysis is. CTP has no hazard analysis for inquiry: no account of how pluralist analysis itself produces harm — through delay when decision is urgent, through false equivalence between warranted and unwarranted claims, through analysis that legitimates a predetermined outcome. It specifies no defenses, no monitoring of its own drift, no incident learning from inquiries that went wrong. Its robustness reasoning is generic where safety engineering is specific about constraints and feedback. The tradition also challenges CTP's treatment of error: CTP's fallibilism is epistemic, but it lacks the organizational theory of how errors are produced by conditions and therefore how inquiry environments should be designed. A meta-methodology without its own safety case has not applied failure analysis reflexively.
 
+*Adjudication:* this reciprocal critique is adjudicated in [12.4.7.6 Adjudication: Resilience and safety engineering](adjudication-resilience-and-safety-engineering.html), with its register entry [CR-11.7.6](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-7-6).
+
 ## References
 
 - Perrow, C. *Normal Accidents: Living with High-Risk Technologies*. Basic Books, 1984.

@@ -52,6 +52,8 @@ Consider persistent understaffing in a hospital. A managerial account sees a sch
 
 Marxism presses CTP on three points. First, pluralism can become a neutral marketplace of methods that ignores who owns the means of inquiry — funding, data, platforms, and publication — and whose questions get asked. Second, CTP's language of "selection" of operations may understate that the menu itself is historically produced and interest-laden; [4.7 Formation and revision of objectives](4-7-formation-and-revision-of-objectives.html#47-formation-and-revision-of-objectives) gestures at this but lacks a theory of material interest. Third, CTP risks treating power as one component (4.4) among many rather than a constitutive condition of every component. A Marxist revision would add material-interest and reproduction audits to methodological selection itself.
 
+*Adjudication:* this reciprocal critique is adjudicated in [12.4.6.1 Adjudication: Historical materialism and Marxism](adjudication-historical-materialism-and-marxism.html), with its register entry [CR-11.6.1](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-6-1).
+
 ## References
 
 - Marx, Karl, and Friedrich Engels. *The German Ideology* (1845–46).

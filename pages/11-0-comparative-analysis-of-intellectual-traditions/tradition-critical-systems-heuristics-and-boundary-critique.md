@@ -52,6 +52,8 @@ Consider a city evaluating a flood-defence scheme by cost-benefit analysis. Boun
 
 CSH turns its questions on CTP itself, and they bite. Who is CTP's client, and who is merely affected by its framings? Its components privilege a literate, institutionally situated inquirer; the affected of inquiry — those studied, managed, or designed for — appear as objects of components (4.4, 6.7) more than as witnesses with standing to contest the framework. CTP's normative transparency (1.5) requires values to be stated, but CSH asks the harder question: stated to whom, in what forum, with what power to change the boundary? A transparency that no one affected can act on is disclosure without legitimacy. CSH also exposes CTP's boundary around "thinking" itself: by framing its subject as intellectual operations, CTP excludes the material and institutional conditions that decide whose thinking counts, a framing its own critical domain should have caught.
 
+*Adjudication:* this reciprocal critique is adjudicated in [12.4.5.8 Adjudication: Critical systems heuristics and boundary critique](adjudication-critical-systems-heuristics-and-boundary-critique.html), with its register entry [CR-11.5.8](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-5-8).
+
 ## References
 
 - Ulrich, Werner. *Critical Heuristics of Social Planning: A New Approach to Practical Philosophy*. 1983.

@@ -52,6 +52,8 @@ Consider a city building a permit-application portal. Agile development delivers
 
 Software engineering asks CTP why it has no version control discipline for itself in practice, no test suite for its operations, no continuous integration of revisions, and no deprecation policy for superseded components. CTP's operations are stated without executable examples against which a revision could be regression-tested; a change to one component can silently break the guidance of another. Agile practice also challenges CTP's tempo: CTP theorizes adaptive judgment but provides no cadence, no feedback mechanism from practitioners, and no backlog by which proposed improvements are prioritized against evidence of use. Finally, the tradition notes that CTP's artifact is maintained like a book in a domain that learned, painfully, that artifacts maintained like books decay. A meta-methodology for thinking in a computational age should meet the maintenance standards of the systems it analyzes.
 
+*Adjudication:* this reciprocal critique is adjudicated in [12.4.7.7 Adjudication: Software engineering and agile methods](adjudication-software-engineering-and-agile-methods.html), with its register entry [CR-11.7.7](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-7-7).
+
 ## References
 
 - Beck, K., et al. "Manifesto for Agile Software Development." 2001.

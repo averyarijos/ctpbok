@@ -52,6 +52,8 @@ Consider the introduction of an electronic health record in a hospital. ANT foll
 
 ANT's critique of CTP is architectural. CTP presents domains, components, and operations as a reference structure, but ANT asks how that structure was black-boxed: which actors — author, publisher, platform, glossary, search index — hold it together, and what work maintains its apparent unity? A body of knowledge, on this account, is a network effect, and CTP's self-description omits its own material carriers. ANT also challenges CTP's human-centred inquirer: thinking is done with inscriptions, instruments, and infrastructures that make a difference, and a methodology of intellectual operations that treats tools as aids (Section 10.0) understates their constitutive role. Finally, ANT presses CTP's pluralism: coordinating perspectives still assumes perspectives are the units, where ANT would follow associations across the human/nonhuman boundary CTP quietly maintains. These criticisms identify real omissions in CTP's account of itself.
 
+*Adjudication:* this reciprocal critique is adjudicated in [12.4.5.9 Adjudication: Actor-network theory](adjudication-actor-network-theory.html), with its register entry [CR-11.5.9](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-5-9).
+
 ## References
 
 - Callon, Michel. "Some Elements of a Sociology of Translation." In *Power, Action and Belief*, 1986.

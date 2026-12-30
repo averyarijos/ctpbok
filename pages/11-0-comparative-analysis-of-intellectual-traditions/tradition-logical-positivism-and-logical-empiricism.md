@@ -52,6 +52,8 @@ Consider a hospital claiming that a new triage protocol "reduces harm." A logica
 
 Logical empiricism presses CTP at its most vulnerable point: terminological discipline. A body of knowledge with hundreds of glossary terms and dozens of components risks generating distinctions that feel precise but have no discriminating application — the very pseudo-clarity the Vienna Circle attacked. It would ask, for each CTP operation, what observable difference in an inquiry's conduct or outcome would count for or against its usefulness, and it would find [8.9 Methodological validation](8-9-methodological-validation.html#89-methodological-validation) underdeveloped relative to the architecture it is meant to validate. It would also challenge CTP's comfort with normative and metaphysical vocabulary that has not passed a meaningfulness test. CTP need not accept the verification principle to accept the discipline: every distinction should state what it excludes and what would show it idle.
 
+*Adjudication:* this reciprocal critique is adjudicated in [12.4.4.1 Adjudication: Logical positivism and logical empiricism](adjudication-logical-positivism-and-logical-empiricism.html), with its register entry [CR-11.4.1](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-4-1).
+
 ## References
 
 - Carnap, Rudolf. *The Logical Structure of the World*. 1928.

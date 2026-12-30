@@ -52,6 +52,8 @@ Consider why a city adopts a regressive transit fare increase with little protes
 
 Gramsci asks whose common sense CTP speaks. A body of knowledge that presents itself as neutral technique can function hegemonically: professionalizing thinking may install a particular class of experts as organic intellectuals of the existing order, translating political conflicts into methodological ones. CTP's pluralism, on this critique, offers every tradition a seat while the architecture — domains, components, certification-like standardization — quietly decides what counts as a legitimate contribution. The remedy Gramsci suggests is not abandoning rigor but building counter-hegemonic capacity: asking who can use the CTPBOK, in whose institutions, against which common sense, and whether subaltern knowers appear as authors or only as objects of analysis.
 
+*Adjudication:* this reciprocal critique is adjudicated in [12.4.6.4 Adjudication: Gramscian hegemony theory](adjudication-gramscian-hegemony-theory.html), with its register entry [CR-11.6.4](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-6-4).
+
 ## References
 
 - Gramsci, Antonio. *Selections from the Prison Notebooks* (written 1929–35; English edition 1971).

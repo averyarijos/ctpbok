@@ -52,6 +52,8 @@ A public-health agency must choose between funding a mainstream epidemiological 
 
 Feyerabend's critique of CTP writes itself, and it is the sharpest in this field. A "body of knowledge" for thinking, with domains, components, operations, tools, and a glossary, is a bid for the professionalization of thought — the conversion of a plurality of practices into a licensed jurisdiction. However pluralist its content, its form centralizes: one architecture, one vocabulary, one standard of what counts as an intellectual operation. Traditions that do not decompose into operations — contemplative, artistic, ritual, or craft knowledge — will be represented only insofar as they can be translated, and translation is a quiet form of conquest. He would ask who is excluded when CTP becomes a credential, and whether its revisability clauses would survive institutional success. CTP's honest defense is limited: keep the architecture explicitly provisional, refuse licensing ambitions, preserve untranslated remainder in comparative work such as this section, and treat its own categories as one tradition among others. Whether that defense is stable is an open question this section should not pretend to close.
 
+*Adjudication:* this reciprocal critique is adjudicated in [12.4.4.5 Adjudication: Feyerabendian methodological pluralism](adjudication-feyerabendian-methodological-pluralism.html), with its register entry [CR-11.4.5](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-4-5).
+
 ## References
 
 - Feyerabend, Paul. *Against Method*. 1975.

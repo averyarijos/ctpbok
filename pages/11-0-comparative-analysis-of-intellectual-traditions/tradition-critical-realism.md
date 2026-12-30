@@ -58,6 +58,8 @@ Consider why a well designed job training program shows no average effect on emp
 
 Critical realism charges CTP with the epistemic fallacy in architectural form: CTP organizes ways of knowing without stating what reality must be like for those ways of knowing to work. Its domains describe operations of thought, but the CTPBOK is comparatively silent on stratified ontology, emergence, and the causal powers of the structures inquiry investigates. As a result, CTP can coordinate methods while leaving unexamined whether the methods' ontological presuppositions are compatible. Critical realism also asks whether CTP's pluralism has judgmental rationality: if rival accounts cannot be rationally ranked, pluralism collapses into the relativism CTP disavows; if they can, CTP owes an account of the reality against which they are ranked.
 
+*Adjudication:* this reciprocal critique is adjudicated in [12.4.2.8 Adjudication: Critical realism](adjudication-critical-realism.html), with its register entry [CR-11.2.8](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-2-8).
+
 ## References
 
 - Bhaskar, Roy. *A Realist Theory of Science*. 1975.

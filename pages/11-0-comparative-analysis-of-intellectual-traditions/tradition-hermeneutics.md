@@ -58,6 +58,8 @@ Consider a founding charter of a cooperative, disputed by members who disagree a
 
 Hermeneutics observes that the CTPBOK is itself a text within a tradition, written in a particular managerial and engineering idiom, and that its readers will understand it from horizons the architecture does not control. CTP's aspiration to standardize methodological vocabulary assumes meanings can be stabilized by definition, whereas hermeneutics predicts they will drift in use and that this drift is not merely error. More sharply, CTP treats interpretation as one operation among others, to be selected when appropriate; hermeneutics argues interpretation is the condition of selecting anything, since the situation must already be understood before operations can be chosen. If that is right, CTP's architecture rests on an unexamined interpretive foundation.
 
+*Adjudication:* this reciprocal critique is adjudicated in [12.4.2.5 Adjudication: Hermeneutics](adjudication-hermeneutics.html), with its register entry [CR-11.2.5](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-2-5).
+
 ## References
 
 - Dilthey, Wilhelm. *Introduction to the Human Sciences*. 1883.

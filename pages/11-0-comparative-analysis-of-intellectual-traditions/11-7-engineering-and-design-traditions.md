@@ -41,3 +41,16 @@ This field draws together the existing glossary schools: [Engineering, design an
 | [Architecture and urban design](tradition-architecture-and-urban-design.html) | Buildings, cities, publics | Form shapes conduct | Possibility as spatial alternatives | Whole place over elements |
 
 The matrix is a finding aid, not a verdict. Each cell compresses an analysis that qualifies it, and several traditions would contest their own row; that contest is recorded in the individual treatments and in the synthesis at [11.11](11-11-comparative-methodological-synthesis.html).
+
+## Adjudications in Section 12
+
+Each reciprocal critique in this field is adjudicated in [12.4 Adjudication of criticisms from intellectual traditions](12-4-adjudication-of-criticisms-from-intellectual-traditions.html), with register entries in [12.11](12-11-constitutive-revision-register-and-architectural-traceability.html):
+
+- [12.4.7.1 Adjudication: Systems engineering](adjudication-systems-engineering.html) — adjudicates the reciprocal critique in [11.7.1 Systems engineering](tradition-systems-engineering.html)
+- [12.4.7.2 Adjudication: Design science and the sciences of the artificial](adjudication-design-science-and-the-sciences-of-the-artificial.html) — adjudicates the reciprocal critique in [11.7.2 Design science and the sciences of the artificial](tradition-design-science-and-the-sciences-of-the-artificial.html)
+- [12.4.7.3 Adjudication: Human-centered design and design thinking](adjudication-human-centered-design-and-design-thinking.html) — adjudicates the reciprocal critique in [11.7.3 Human-centered design and design thinking](tradition-human-centered-design-and-design-thinking.html)
+- [12.4.7.4 Adjudication: Requirements engineering](adjudication-requirements-engineering.html) — adjudicates the reciprocal critique in [11.7.4 Requirements engineering](tradition-requirements-engineering.html)
+- [12.4.7.5 Adjudication: Model-based systems engineering](adjudication-model-based-systems-engineering.html) — adjudicates the reciprocal critique in [11.7.5 Model-based systems engineering](tradition-model-based-systems-engineering.html)
+- [12.4.7.6 Adjudication: Resilience and safety engineering](adjudication-resilience-and-safety-engineering.html) — adjudicates the reciprocal critique in [11.7.6 Resilience and safety engineering](tradition-resilience-and-safety-engineering.html)
+- [12.4.7.7 Adjudication: Software engineering and agile methods](adjudication-software-engineering-and-agile-methods.html) — adjudicates the reciprocal critique in [11.7.7 Software engineering and agile methods](tradition-software-engineering-and-agile-methods.html)
+- [12.4.7.8 Adjudication: Architecture and urban design](adjudication-architecture-and-urban-design.html) — adjudicates the reciprocal critique in [11.7.8 Architecture and urban design](tradition-architecture-and-urban-design.html)

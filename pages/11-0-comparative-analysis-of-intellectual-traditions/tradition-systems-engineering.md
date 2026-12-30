@@ -52,6 +52,8 @@ Consider a regional flood-warning system: sensors, telemetry, forecasting models
 
 Systems engineering exposes gaps in CTP. CTP has no equivalent of configuration management: its components and operations can be revised, but it specifies no baseline, change authority, or impact analysis for revisions, so a user cannot tell which version of an operation they applied. Its validation component names the need for evidence without defining verification methods, acceptance criteria, or traceability from claim to evidence. It lacks life-cycle thinking about its own maintenance, obsolescence, and disposal of superseded operations. And where systems engineering assigns accountable roles, CTP distributes judgment to an unspecified practitioner, leaving unanswered who is responsible when a pluralist inquiry fails. These are engineering disciplines CTP has not yet internalized.
 
+*Adjudication:* this reciprocal critique is adjudicated in [12.4.7.1 Adjudication: Systems engineering](adjudication-systems-engineering.html), with its register entry [CR-11.7.1](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-7-1).
+
 ## References
 
 - INCOSE. *Systems Engineering Handbook: A Guide for System Life Cycle Processes and Activities*. Wiley.

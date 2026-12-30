@@ -1007,6 +1007,10 @@
    {
     "term": "Rebutter",
     "url": "r-glossary-index.html#glossary-rebutter"
+   },
+   {
+    "term": "Meta-methodological adjudication",
+    "url": "m-glossary-index.html#glossary-meta-methodological-adjudication"
    }
   ],
   "sections": [
@@ -1601,7 +1605,7 @@
    "aggregates",
    "aggregated"
   ],
-  "definition": "Combining observations into a summary. An overall rate can change when the mix of groups changes, even if every group’s rate stays constant.",
+  "definition": "Combining observations into a summary. An overall rate can change when the mix of groups changes, even if every group\u2019s rate stays constant.",
   "distinction": "A combined average can hide opposite movements in the groups inside it.",
   "url": "a-glossary-index.html#glossary-aggregation",
   "mark": true,
@@ -3335,6 +3339,10 @@
    {
     "term": "Input",
     "url": "i-glossary-index.html#glossary-input"
+   },
+   {
+    "term": "Methodological immunization",
+    "url": "m-glossary-index.html#glossary-methodological-immunization"
    }
   ],
   "sections": [
@@ -6293,7 +6301,7 @@
    },
    {
     "id": "9.1",
-    "title": "9.1 Worked inquiry — housing provision",
+    "title": "9.1 Worked inquiry \u2014 housing provision",
     "url": "9-1-worked-inquiry-housing-provision.html#91-worked-inquiry-housing-provision"
    }
   ],
@@ -7578,6 +7586,10 @@
    {
     "term": "Dissent",
     "url": "d-glossary-index.html#glossary-dissent"
+   },
+   {
+    "term": "Retention, revision, supersession",
+    "url": "r-glossary-index.html#glossary-retention-revision-supersession"
    }
   ],
   "sections": [
@@ -8847,7 +8859,7 @@
   "aliases": [
    "components"
   ],
-  "definition": "A subdivision of a domain that groups operations addressing a shared analytical problem. For example, §6.1 brings together evidence tracing and independence assessment.",
+  "definition": "A subdivision of a domain that groups operations addressing a shared analytical problem. For example, \u00a76.1 brings together evidence tracing and independence assessment.",
   "distinction": "In the CTPBOK, a component groups related operations inside a domain.",
   "url": "c-glossary-index.html#glossary-component",
   "mark": true,
@@ -9644,6 +9656,14 @@
    {
     "term": "Equifinality",
     "url": "e-glossary-index.html#glossary-equifinality"
+   },
+   {
+    "term": "Constitutive parameter",
+    "url": "c-glossary-index.html#glossary-constitutive-parameter"
+   },
+   {
+    "term": "Constitutive reconfiguration",
+    "url": "c-glossary-index.html#glossary-constitutive-reconfiguration"
    }
   ],
   "sections": [
@@ -10512,6 +10532,10 @@
    {
     "term": "Constitutive",
     "url": "c-glossary-index.html#glossary-constitutive"
+   },
+   {
+    "term": "Constitutive parameter",
+    "url": "c-glossary-index.html#glossary-constitutive-parameter"
    }
   ],
   "sections": [
@@ -10532,7 +10556,7 @@
   "term": "Constitutive dimension",
   "aliases": [
    "constitutive dimensions",
-   "Totality–Particularity"
+   "Totality\u2013Particularity"
   ],
   "definition": "The analytical distinction between a relatively constituted totality and its differentiated particularities, including their relations and mediation. It is independent of modal status.",
   "distinction": "The whole-versus-part orientation, independent of whether something is actual or possible.",
@@ -10601,6 +10625,163 @@
     "id": "8.2",
     "title": "8.2 Integration across levels and perspectives",
     "url": "8-2-integration-across-levels-and-perspectives.html#82-integration-across-levels-and-perspectives"
+   }
+  ],
+  "operations": []
+ },
+ {
+  "term": "Constitutive parameter",
+  "aliases": [
+   "constitutive parameters"
+  ],
+  "definition": "A constitutive parameter is one of the settings through which a methodology is constituted: a foundational commitment, an architectural choice, an operational rule, an evaluative standard, a normative stance, or a governance arrangement that could, in principle, be configured otherwise.",
+  "distinction": "A parameter that helps make the methodology what it is, not merely a setting varied inside it.",
+  "url": "c-glossary-index.html#glossary-constitutive-parameter",
+  "mark": true,
+  "schools": [
+   {
+    "name": "Critical Technical Pluralism",
+    "url": "school-critical-technical-pluralism.html"
+   }
+  ],
+  "related": [
+   {
+    "term": "Parameter",
+    "url": "p-glossary-index.html#glossary-parameter"
+   },
+   {
+    "term": "Configuration",
+    "url": "c-glossary-index.html#glossary-configuration"
+   },
+   {
+    "term": "Constitutive critique",
+    "url": "c-glossary-index.html#glossary-constitutive-critique"
+   },
+   {
+    "term": "Methodology",
+    "url": "m-glossary-index.html#glossary-methodology"
+   },
+   {
+    "term": "Constitutive reconfiguration",
+    "url": "c-glossary-index.html#glossary-constitutive-reconfiguration"
+   }
+  ],
+  "sections": [
+   {
+    "id": "12.6",
+    "title": "12.6 Constitutive parameter analysis",
+    "url": "12-6-constitutive-parameter-analysis.html#126-constitutive-parameter-analysis"
+   },
+   {
+    "id": "12.0",
+    "title": "12.0 Constitutive Reconfiguration and Meta-Methodological Adjudication",
+    "url": "12-0-constitutive-reconfiguration-and-meta-methodological-adjudication.html#120-constitutive-reconfiguration-and-meta-methodological-adjudication"
+   }
+  ],
+  "operations": []
+ },
+ {
+  "term": "Constitutive reconfiguration",
+  "aliases": [],
+  "definition": "Constitutive reconfiguration is change to the parameters that constitute a methodology itself \u2014 its foundations, architecture, operations, evaluative criteria, or governance \u2014 as distinct from applying the methodology to a new problem.",
+  "distinction": "Rebuilding the instrument, not just using it on a new object.",
+  "url": "c-glossary-index.html#glossary-constitutive-reconfiguration",
+  "mark": true,
+  "schools": [
+   {
+    "name": "Critical Technical Pluralism",
+    "url": "school-critical-technical-pluralism.html"
+   }
+  ],
+  "related": [
+   {
+    "term": "Constitutive parameter",
+    "url": "c-glossary-index.html#glossary-constitutive-parameter"
+   },
+   {
+    "term": "Constitutive revisability",
+    "url": "c-glossary-index.html#glossary-constitutive-revisability"
+   },
+   {
+    "term": "Revision",
+    "url": "r-glossary-index.html#glossary-revision"
+   },
+   {
+    "term": "Configuration",
+    "url": "c-glossary-index.html#glossary-configuration"
+   },
+   {
+    "term": "Retention, revision, supersession",
+    "url": "r-glossary-index.html#glossary-retention-revision-supersession"
+   },
+   {
+    "term": "Supersession",
+    "url": "s-glossary-index.html#glossary-supersession"
+   }
+  ],
+  "sections": [
+   {
+    "id": "12.0",
+    "title": "12.0 Constitutive Reconfiguration and Meta-Methodological Adjudication",
+    "url": "12-0-constitutive-reconfiguration-and-meta-methodological-adjudication.html#120-constitutive-reconfiguration-and-meta-methodological-adjudication"
+   },
+   {
+    "id": "12.9",
+    "title": "12.9 Constitutive revision and architectural transformation",
+    "url": "12-9-constitutive-revision-and-architectural-transformation.html#129-constitutive-revision-and-architectural-transformation"
+   }
+  ],
+  "operations": []
+ },
+ {
+  "term": "Constitutive revisability",
+  "aliases": [],
+  "definition": "Constitutive revisability is the standing capacity of a methodology to have its own constitutive parameters criticized, corrected, reconfigured, displaced, or superseded through an explicit, evidence-governed mechanism, rather than only asserted as openness in principle.",
+  "distinction": "Revisability that can actually change the architecture, not only redescribe it.",
+  "url": "c-glossary-index.html#glossary-constitutive-revisability",
+  "mark": true,
+  "schools": [
+   {
+    "name": "Critical Technical Pluralism",
+    "url": "school-critical-technical-pluralism.html"
+   },
+   {
+    "name": "Philosophy and epistemology",
+    "url": "school-philosophy-and-epistemology.html"
+   }
+  ],
+  "related": [
+   {
+    "term": "Reflexivity",
+    "url": "r-glossary-index.html#glossary-reflexivity"
+   },
+   {
+    "term": "Revision",
+    "url": "r-glossary-index.html#glossary-revision"
+   },
+   {
+    "term": "Methodological self-sealing",
+    "url": "m-glossary-index.html#glossary-methodological-self-sealing"
+   },
+   {
+    "term": "Validation",
+    "url": "v-glossary-index.html#glossary-validation"
+   },
+   {
+    "term": "Constitutive reconfiguration",
+    "url": "c-glossary-index.html#glossary-constitutive-reconfiguration"
+   }
+  ],
+  "sections": [
+   {
+    "id": "12.9",
+    "title": "12.9 Constitutive revision and architectural transformation",
+    "url": "12-9-constitutive-revision-and-architectural-transformation.html#129-constitutive-revision-and-architectural-transformation"
+   },
+   {
+    "id": "12.13",
+    "title": "12.13 Reflexive critique of constitutive revisability",
+    "url": "12-13-reflexive-critique-of-constitutive-revisability.html#1213-reflexive-critique-of-constitutive-revisability"
    }
   ],
   "operations": []
@@ -11565,7 +11746,7 @@
   "sections": [
    {
     "id": "9.10",
-    "title": "9.10 Worked adjudication — what did the cooperative improve?",
+    "title": "9.10 Worked adjudication \u2014 what did the cooperative improve?",
     "url": "9-10-worked-adjudication-what-did-the-cooperative-improve.html#910-worked-adjudication-what-did-the-cooperative-improve"
    },
    {
@@ -12670,6 +12851,18 @@
    {
     "term": "Dialectical",
     "url": "d-glossary-index.html#glossary-dialectical"
+   },
+   {
+    "term": "Meta-methodological adjudication",
+    "url": "m-glossary-index.html#glossary-meta-methodological-adjudication"
+   },
+   {
+    "term": "Methodological immunization",
+    "url": "m-glossary-index.html#glossary-methodological-immunization"
+   },
+   {
+    "term": "Reciprocal critique",
+    "url": "r-glossary-index.html#glossary-reciprocal-critique"
    }
   ],
   "sections": [
@@ -16114,7 +16307,7 @@
    },
    {
     "id": "9.10",
-    "title": "9.10 Worked adjudication — what did the cooperative improve?",
+    "title": "9.10 Worked adjudication \u2014 what did the cooperative improve?",
     "url": "9-10-worked-adjudication-what-did-the-cooperative-improve.html#910-worked-adjudication-what-did-the-cooperative-improve"
    }
   ],
@@ -21781,7 +21974,7 @@
   "sections": [
    {
     "id": "9.1",
-    "title": "9.1 Worked inquiry — housing provision",
+    "title": "9.1 Worked inquiry \u2014 housing provision",
     "url": "9-1-worked-inquiry-housing-provision.html#91-worked-inquiry-housing-provision"
    },
    {
@@ -23822,6 +24015,10 @@
    {
     "term": "Transversal dimension",
     "url": "t-glossary-index.html#glossary-transversal-dimension"
+   },
+   {
+    "term": "Methodological deferral",
+    "url": "m-glossary-index.html#glossary-methodological-deferral"
    }
   ],
   "sections": [
@@ -24444,7 +24641,7 @@
    "interoperable"
   ],
   "definition": "Methods are interoperable when an output can serve as an input elsewhere without losing the definitions, qualifications or units needed for its use.",
-  "distinction": "Parts or methods can exchange and use each other’s outputs without losing their limits.",
+  "distinction": "Parts or methods can exchange and use each other\u2019s outputs without losing their limits.",
   "url": "i-glossary-index.html#glossary-interoperability",
   "mark": true,
   "schools": [
@@ -24493,6 +24690,10 @@
    {
     "term": "Translation",
     "url": "t-glossary-index.html#glossary-translation"
+   },
+   {
+    "term": "Methodological deferral",
+    "url": "m-glossary-index.html#glossary-methodological-deferral"
    }
   ],
   "sections": [
@@ -25884,7 +26085,7 @@
   "sections": [
    {
     "id": "9.1",
-    "title": "9.1 Worked inquiry — housing provision",
+    "title": "9.1 Worked inquiry \u2014 housing provision",
     "url": "9-1-worked-inquiry-housing-provision.html#91-worked-inquiry-housing-provision"
    },
    {
@@ -27003,7 +27204,7 @@
    },
    {
     "id": "8.5.1",
-    "title": "8.5.1 Examine the analyst’s influence",
+    "title": "8.5.1 Examine the analyst\u2019s influence",
     "url": "8-5-reflexivity-and-meta-methodological-revision.html#851-examine-the-analysts-influence"
    }
   ]
@@ -28623,6 +28824,55 @@
   "operations": []
  },
  {
+  "term": "Meta-methodological adjudication",
+  "aliases": [],
+  "definition": "Meta-methodological adjudication is the disciplined judgment of criticisms directed at a methodology itself: reconstructing each criticism at full strength, classifying it, answering it, stating the limits of the answer, and recording a provisional disposition with its evidential requirements.",
+  "distinction": "Judging claims about the method, not only claims made with the method.",
+  "url": "m-glossary-index.html#glossary-meta-methodological-adjudication",
+  "mark": true,
+  "schools": [
+   {
+    "name": "Critical Technical Pluralism",
+    "url": "school-critical-technical-pluralism.html"
+   },
+   {
+    "name": "Philosophy and epistemology",
+    "url": "school-philosophy-and-epistemology.html"
+   }
+  ],
+  "related": [
+   {
+    "term": "Adjudication",
+    "url": "a-glossary-index.html#glossary-adjudication"
+   },
+   {
+    "term": "Reciprocal critique",
+    "url": "r-glossary-index.html#glossary-reciprocal-critique"
+   },
+   {
+    "term": "Critique",
+    "url": "c-glossary-index.html#glossary-critique"
+   },
+   {
+    "term": "Warrant",
+    "url": "w-glossary-index.html#glossary-warrant"
+   }
+  ],
+  "sections": [
+   {
+    "id": "12.4",
+    "title": "12.4 Adjudication of criticisms from intellectual traditions",
+    "url": "12-4-adjudication-of-criticisms-from-intellectual-traditions.html#124-adjudication-of-criticisms-from-intellectual-traditions"
+   },
+   {
+    "id": "12.11",
+    "title": "12.11 Constitutive revision register and architectural traceability",
+    "url": "12-11-constitutive-revision-register-and-architectural-traceability.html#1211-constitutive-revision-register-and-architectural-traceability"
+   }
+  ],
+  "operations": []
+ },
+ {
   "term": "Meta-methodological integration",
   "aliases": [],
   "definition": "The CTP domain concerned with selecting operations, combining results across levels and perspectives, resolving methodological conflict, and closing inquiry provisionally. Integration preserves differences between accounts instead of forcing them into one flattened view.",
@@ -29016,6 +29266,10 @@
    {
     "term": "Meta-methodology",
     "url": "m-glossary-index.html#glossary-meta-methodology"
+   },
+   {
+    "term": "Methodological deferral",
+    "url": "m-glossary-index.html#glossary-methodological-deferral"
    }
   ],
   "sections": [
@@ -29165,6 +29419,57 @@
   "operations": []
  },
  {
+  "term": "Methodological deferral",
+  "aliases": [
+   "deferral"
+  ],
+  "definition": "Methodological deferral is the decision that another methodology, discipline, or narrower framework should govern a question instead of the present framework incorporating it \u2014 because specialization, autonomy, incompatibility, or cost makes incorporation the worse option.",
+  "distinction": "Handing the question over, rather than absorbing every approach into one architecture.",
+  "url": "m-glossary-index.html#glossary-methodological-deferral",
+  "mark": true,
+  "schools": [
+   {
+    "name": "Critical Technical Pluralism",
+    "url": "school-critical-technical-pluralism.html"
+   }
+  ],
+  "related": [
+   {
+    "term": "Method selection",
+    "url": "m-glossary-index.html#glossary-method-selection"
+   },
+   {
+    "term": "Integration",
+    "url": "i-glossary-index.html#glossary-integration"
+   },
+   {
+    "term": "Pluralism",
+    "url": "p-glossary-index.html#glossary-pluralism"
+   },
+   {
+    "term": "Interoperability",
+    "url": "i-glossary-index.html#glossary-interoperability"
+   },
+   {
+    "term": "Supersession",
+    "url": "s-glossary-index.html#glossary-supersession"
+   }
+  ],
+  "sections": [
+   {
+    "id": "12.8",
+    "title": "12.8 The limits of pluralism and methodological integration",
+    "url": "12-8-the-limits-of-pluralism-and-methodological-integration.html#128-the-limits-of-pluralism-and-methodological-integration"
+   },
+   {
+    "id": "12.7",
+    "title": "12.7 Alternative methodological architectures",
+    "url": "12-7-alternative-methodological-architectures.html#127-alternative-methodological-architectures"
+   }
+  ],
+  "operations": []
+ },
+ {
   "term": "Methodological economy",
   "aliases": [],
   "definition": "Methodological economy weighs the likely value of further inquiry against the time, expense and consequences of delay.",
@@ -29234,6 +29539,104 @@
   "operations": []
  },
  {
+  "term": "Methodological immunization",
+  "aliases": [
+   "immunization"
+  ],
+  "definition": "Methodological immunization is the protection of a framework's commitments from refutation by reinterpreting every failure as a fault of application, scope, or the critic, so that no possible result counts against the framework itself.",
+  "distinction": "Explaining away counterevidence by rule, rather than answering it.",
+  "url": "m-glossary-index.html#glossary-methodological-immunization",
+  "mark": true,
+  "schools": [
+   {
+    "name": "Critical Technical Pluralism",
+    "url": "school-critical-technical-pluralism.html"
+   },
+   {
+    "name": "Philosophy and epistemology",
+    "url": "school-philosophy-and-epistemology.html"
+   }
+  ],
+  "related": [
+   {
+    "term": "Methodological self-sealing",
+    "url": "m-glossary-index.html#glossary-methodological-self-sealing"
+   },
+   {
+    "term": "Assumption",
+    "url": "a-glossary-index.html#glossary-assumption"
+   },
+   {
+    "term": "Validation",
+    "url": "v-glossary-index.html#glossary-validation"
+   },
+   {
+    "term": "Critique",
+    "url": "c-glossary-index.html#glossary-critique"
+   }
+  ],
+  "sections": [
+   {
+    "id": "12.1",
+    "title": "12.1 The problem of methodological self-sealing",
+    "url": "12-1-the-problem-of-methodological-self-sealing.html#121-the-problem-of-methodological-self-sealing"
+   }
+  ],
+  "operations": []
+ },
+ {
+  "term": "Methodological self-sealing",
+  "aliases": [
+   "self-sealing",
+   "epistemological self-sealing"
+  ],
+  "definition": "Methodological self-sealing is the condition in which a framework interprets every external criticism through its own existing categories, assimilates alternatives into its own vocabulary, and treats that capacity for assimilation as evidence of its superiority, so criticism can never reach its constitution.",
+  "distinction": "A framework that can absorb everything and be changed by nothing.",
+  "url": "m-glossary-index.html#glossary-methodological-self-sealing",
+  "mark": true,
+  "schools": [
+   {
+    "name": "Critical Technical Pluralism",
+    "url": "school-critical-technical-pluralism.html"
+   },
+   {
+    "name": "Philosophy and epistemology",
+    "url": "school-philosophy-and-epistemology.html"
+   }
+  ],
+  "related": [
+   {
+    "term": "Methodological immunization",
+    "url": "m-glossary-index.html#glossary-methodological-immunization"
+   },
+   {
+    "term": "Constitutive revisability",
+    "url": "c-glossary-index.html#glossary-constitutive-revisability"
+   },
+   {
+    "term": "Reflexivity",
+    "url": "r-glossary-index.html#glossary-reflexivity"
+   },
+   {
+    "term": "Pluralism",
+    "url": "p-glossary-index.html#glossary-pluralism"
+   }
+  ],
+  "sections": [
+   {
+    "id": "12.1",
+    "title": "12.1 The problem of methodological self-sealing",
+    "url": "12-1-the-problem-of-methodological-self-sealing.html#121-the-problem-of-methodological-self-sealing"
+   },
+   {
+    "id": "12.0",
+    "title": "12.0 Constitutive Reconfiguration and Meta-Methodological Adjudication",
+    "url": "12-0-constitutive-reconfiguration-and-meta-methodological-adjudication.html#120-constitutive-reconfiguration-and-meta-methodological-adjudication"
+   }
+  ],
+  "operations": []
+ },
+ {
   "term": "Methodology",
   "aliases": [
    "methodologies",
@@ -29289,6 +29692,10 @@
    {
     "term": "Monism",
     "url": "m-glossary-index.html#glossary-monism"
+   },
+   {
+    "term": "Constitutive parameter",
+    "url": "c-glossary-index.html#glossary-constitutive-parameter"
    }
   ],
   "sections": [
@@ -29653,7 +30060,7 @@
  {
   "term": "Modal dimension",
   "aliases": [
-   "Actuality–Possibility",
+   "Actuality\u2013Possibility",
    "actuality and possibility"
   ],
   "definition": "The analytical distinction between actuality and possibility under specified conditions, applicable to both totalities and particulars.",
@@ -33031,6 +33438,10 @@
    {
     "term": "Parametric",
     "url": "p-glossary-index.html#glossary-parametric"
+   },
+   {
+    "term": "Constitutive parameter",
+    "url": "c-glossary-index.html#glossary-constitutive-parameter"
    }
   ],
   "sections": [
@@ -34315,6 +34726,18 @@
    {
     "term": "Synthesis",
     "url": "s-glossary-index.html#glossary-synthesis"
+   },
+   {
+    "term": "Methodological deferral",
+    "url": "m-glossary-index.html#glossary-methodological-deferral"
+   },
+   {
+    "term": "Methodological self-sealing",
+    "url": "m-glossary-index.html#glossary-methodological-self-sealing"
+   },
+   {
+    "term": "Reciprocal critique",
+    "url": "r-glossary-index.html#glossary-reciprocal-critique"
    }
   ],
   "sections": [
@@ -34778,7 +35201,7 @@
    "powers",
    "powerful"
   ],
-  "definition": "Power is the capacity to shape other people’s options, decisions or exposure to consequences. Control of a hard-to-replace resource is one source of power.",
+  "definition": "Power is the capacity to shape other people\u2019s options, decisions or exposure to consequences. Control of a hard-to-replace resource is one source of power.",
   "distinction": "The capacity to shape outcomes and options, including by setting the agenda or the rules.",
   "url": "p-glossary-index.html#glossary-power",
   "mark": false,
@@ -35327,7 +35750,7 @@
    },
    {
     "id": "8.5.1",
-    "title": "8.5.1 Examine the analyst’s influence",
+    "title": "8.5.1 Examine the analyst\u2019s influence",
     "url": "8-5-reflexivity-and-meta-methodological-revision.html#851-examine-the-analysts-influence"
    },
    {
@@ -38843,6 +39266,55 @@
   ]
  },
  {
+  "term": "Reciprocal critique",
+  "aliases": [],
+  "definition": "Reciprocal critique is two-way criticism: a framework examines other intellectual traditions, and those traditions are then used to examine the framework itself, with neither side occupying a position beyond criticism.",
+  "distinction": "Criticism that runs in both directions, not only outward.",
+  "url": "r-glossary-index.html#glossary-reciprocal-critique",
+  "mark": true,
+  "schools": [
+   {
+    "name": "Critical Technical Pluralism",
+    "url": "school-critical-technical-pluralism.html"
+   },
+   {
+    "name": "Philosophy and epistemology",
+    "url": "school-philosophy-and-epistemology.html"
+   }
+  ],
+  "related": [
+   {
+    "term": "Critique",
+    "url": "c-glossary-index.html#glossary-critique"
+   },
+   {
+    "term": "Meta-methodological adjudication",
+    "url": "m-glossary-index.html#glossary-meta-methodological-adjudication"
+   },
+   {
+    "term": "Reflexivity",
+    "url": "r-glossary-index.html#glossary-reflexivity"
+   },
+   {
+    "term": "Pluralism",
+    "url": "p-glossary-index.html#glossary-pluralism"
+   }
+  ],
+  "sections": [
+   {
+    "id": "11.0",
+    "title": "11.0 Comparative Analysis of Intellectual Traditions",
+    "url": "11-0-comparative-analysis-of-intellectual-traditions.html#110-comparative-analysis-of-intellectual-traditions"
+   },
+   {
+    "id": "12.4",
+    "title": "12.4 Adjudication of criticisms from intellectual traditions",
+    "url": "12-4-adjudication-of-criticisms-from-intellectual-traditions.html#124-adjudication-of-criticisms-from-intellectual-traditions"
+   }
+  ],
+  "operations": []
+ },
+ {
   "term": "Reciprocity",
   "aliases": [],
   "definition": "A pattern of giving, receiving, and returning benefits, care, recognition, or obligations over time. Reciprocity need not be immediate or exactly equal, but persistent one-way extraction presented as mutual exchange undermines trust and fairness.",
@@ -39299,7 +39771,7 @@
    "reflexive",
    "reflexively"
   ],
-  "definition": "Reflexivity examines how the investigator’s position, categories and methods shaped what became visible and how the result was interpreted.",
+  "definition": "Reflexivity examines how the investigator\u2019s position, categories and methods shaped what became visible and how the result was interpreted.",
   "distinction": "Turning the same scrutiny on your own method, position, and categories.",
   "url": "r-glossary-index.html#glossary-reflexivity",
   "mark": true,
@@ -39349,6 +39821,18 @@
    {
     "term": "Metacognition",
     "url": "m-glossary-index.html#glossary-metacognition"
+   },
+   {
+    "term": "Constitutive revisability",
+    "url": "c-glossary-index.html#glossary-constitutive-revisability"
+   },
+   {
+    "term": "Methodological self-sealing",
+    "url": "m-glossary-index.html#glossary-methodological-self-sealing"
+   },
+   {
+    "term": "Reciprocal critique",
+    "url": "r-glossary-index.html#glossary-reciprocal-critique"
    }
   ],
   "sections": [
@@ -39366,7 +39850,7 @@
   "operations": [
    {
     "id": "8.5.1",
-    "title": "8.5.1 Examine the analyst’s influence",
+    "title": "8.5.1 Examine the analyst\u2019s influence",
     "url": "8-5-reflexivity-and-meta-methodological-revision.html#851-examine-the-analysts-influence"
    }
   ]
@@ -39433,7 +39917,7 @@
    },
    {
     "id": "8.5.1",
-    "title": "8.5.1 Examine the analyst’s influence",
+    "title": "8.5.1 Examine the analyst\u2019s influence",
     "url": "8-5-reflexivity-and-meta-methodological-revision.html#851-examine-the-analysts-influence"
    },
    {
@@ -40191,7 +40675,7 @@
   "sections": [
    {
     "id": "9.1",
-    "title": "9.1 Worked inquiry — housing provision",
+    "title": "9.1 Worked inquiry \u2014 housing provision",
     "url": "9-1-worked-inquiry-housing-provision.html#91-worked-inquiry-housing-provision"
    },
    {
@@ -41142,6 +41626,53 @@
   ]
  },
  {
+  "term": "Retention, revision, supersession",
+  "aliases": [
+   "retention/revision/supersession"
+  ],
+  "definition": "Retention, revision, and supersession are the three outcomes of constitutive adjudication: the existing form is kept, the form is modified, or an alternative form replaces it. Naming all three in advance prevents inquiry from presupposing that the present architecture must survive.",
+  "distinction": "Keep, modify, or replace \u2014 decided by adjudication, not assumed beforehand.",
+  "url": "r-glossary-index.html#glossary-retention-revision-supersession",
+  "mark": true,
+  "schools": [
+   {
+    "name": "Critical Technical Pluralism",
+    "url": "school-critical-technical-pluralism.html"
+   }
+  ],
+  "related": [
+   {
+    "term": "Supersession",
+    "url": "s-glossary-index.html#glossary-supersession"
+   },
+   {
+    "term": "Revision",
+    "url": "r-glossary-index.html#glossary-revision"
+   },
+   {
+    "term": "Constitutive reconfiguration",
+    "url": "c-glossary-index.html#glossary-constitutive-reconfiguration"
+   },
+   {
+    "term": "Closure",
+    "url": "c-glossary-index.html#glossary-closure"
+   }
+  ],
+  "sections": [
+   {
+    "id": "12.0",
+    "title": "12.0 Constitutive Reconfiguration and Meta-Methodological Adjudication",
+    "url": "12-0-constitutive-reconfiguration-and-meta-methodological-adjudication.html#120-constitutive-reconfiguration-and-meta-methodological-adjudication"
+   },
+   {
+    "id": "12.9",
+    "title": "12.9 Constitutive revision and architectural transformation",
+    "url": "12-9-constitutive-revision-and-architectural-transformation.html#129-constitutive-revision-and-architectural-transformation"
+   }
+  ],
+  "operations": []
+ },
+ {
   "term": "Reverse causation",
   "aliases": [],
   "definition": "Reverse causation occurs when the supposed effect actually causes the supposed cause, or influences it strongly enough to distort the apparent direction. Checking timing and mechanism helps avoid reversing the arrow.",
@@ -41344,6 +41875,22 @@
    {
     "term": "Provisional",
     "url": "p-glossary-index.html#glossary-provisional"
+   },
+   {
+    "term": "Constitutive reconfiguration",
+    "url": "c-glossary-index.html#glossary-constitutive-reconfiguration"
+   },
+   {
+    "term": "Constitutive revisability",
+    "url": "c-glossary-index.html#glossary-constitutive-revisability"
+   },
+   {
+    "term": "Retention, revision, supersession",
+    "url": "r-glossary-index.html#glossary-retention-revision-supersession"
+   },
+   {
+    "term": "Supersession",
+    "url": "s-glossary-index.html#glossary-supersession"
    }
   ],
   "sections": [
@@ -43766,7 +44313,7 @@
    "simulated"
   ],
   "definition": "An investigation of how a model behaves under specified conditions. Applying its results to practice depends on how well the model represents that setting.",
-  "distinction": "A model run forward to explore behavior; its results inherit the model’s assumptions.",
+  "distinction": "A model run forward to explore behavior; its results inherit the model\u2019s assumptions.",
   "url": "s-glossary-index.html#glossary-simulation",
   "mark": true,
   "schools": [
@@ -46012,6 +46559,53 @@
   "operations": []
  },
  {
+  "term": "Supersession",
+  "aliases": [
+   "architectural supersession"
+  ],
+  "definition": "Supersession is the replacement of a methodology or its reference architecture by an alternative that better serves inquiry, where preserving the existing system's identity is not treated as a superior objective to advancing inquiry itself.",
+  "distinction": "Replacement of the framework, not revision within it.",
+  "url": "s-glossary-index.html#glossary-supersession",
+  "mark": true,
+  "schools": [
+   {
+    "name": "Critical Technical Pluralism",
+    "url": "school-critical-technical-pluralism.html"
+   }
+  ],
+  "related": [
+   {
+    "term": "Retention, revision, supersession",
+    "url": "r-glossary-index.html#glossary-retention-revision-supersession"
+   },
+   {
+    "term": "Constitutive reconfiguration",
+    "url": "c-glossary-index.html#glossary-constitutive-reconfiguration"
+   },
+   {
+    "term": "Methodological deferral",
+    "url": "m-glossary-index.html#glossary-methodological-deferral"
+   },
+   {
+    "term": "Revision",
+    "url": "r-glossary-index.html#glossary-revision"
+   }
+  ],
+  "sections": [
+   {
+    "id": "12.7",
+    "title": "12.7 Alternative methodological architectures",
+    "url": "12-7-alternative-methodological-architectures.html#127-alternative-methodological-architectures"
+   },
+   {
+    "id": "12.9",
+    "title": "12.9 Constitutive revision and architectural transformation",
+    "url": "12-9-constitutive-revision-and-architectural-transformation.html#129-constitutive-revision-and-architectural-transformation"
+   }
+  ],
+  "operations": []
+ },
+ {
   "term": "Supplier",
   "aliases": [
    "suppliers"
@@ -46455,7 +47049,7 @@
    },
    {
     "id": "8.5.1",
-    "title": "8.5.1 Examine the analyst’s influence",
+    "title": "8.5.1 Examine the analyst\u2019s influence",
     "url": "8-5-reflexivity-and-meta-methodological-revision.html#851-examine-the-analysts-influence"
    }
   ]
@@ -47217,7 +47811,7 @@
   "aliases": [
    "testify"
   ],
-  "definition": "Information received through another person’s account. Its value depends on the person’s access to the event and the conditions under which they report it.",
+  "definition": "Information received through another person\u2019s account. Its value depends on the person\u2019s access to the event and the conditions under which they report it.",
   "distinction": "What someone reports from their position; neither automatically true nor dismissible.",
   "url": "t-glossary-index.html#glossary-testimony",
   "mark": true,
@@ -47289,7 +47883,7 @@
    },
    {
     "id": "8.5.1",
-    "title": "8.5.1 Examine the analyst’s influence",
+    "title": "8.5.1 Examine the analyst\u2019s influence",
     "url": "8-5-reflexivity-and-meta-methodological-revision.html#851-examine-the-analysts-influence"
    }
   ]
@@ -50018,6 +50612,14 @@
    {
     "term": "Failure mode",
     "url": "f-glossary-index.html#glossary-failure-mode"
+   },
+   {
+    "term": "Constitutive revisability",
+    "url": "c-glossary-index.html#glossary-constitutive-revisability"
+   },
+   {
+    "term": "Methodological immunization",
+    "url": "m-glossary-index.html#glossary-methodological-immunization"
    }
   ],
   "sections": [
@@ -50848,7 +51450,7 @@
    },
    {
     "id": "9.5",
-    "title": "9.5 Worked decision — who should control the work schedule?",
+    "title": "9.5 Worked decision \u2014 who should control the work schedule?",
     "url": "9-5-worked-decision-who-should-control-the-work-schedule.html#95-worked-decision-who-should-control-the-work-schedule"
    }
   ],
@@ -50982,6 +51584,10 @@
    {
     "term": "Confidence",
     "url": "c-glossary-index.html#glossary-confidence"
+   },
+   {
+    "term": "Meta-methodological adjudication",
+    "url": "m-glossary-index.html#glossary-meta-methodological-adjudication"
    }
   ],
   "sections": [
@@ -51098,7 +51704,7 @@
    "weighting"
   ],
   "definition": "The relative importance assigned to a criterion in a comparison. Explain whose priorities the weight represents and test plausible alternatives.",
-  "distinction": "Relative importance assigned to a criterion, representing someone’s priorities.",
+  "distinction": "Relative importance assigned to a criterion, representing someone\u2019s priorities.",
   "url": "w-glossary-index.html#glossary-weight",
   "mark": false,
   "schools": [
@@ -51300,7 +51906,7 @@
    },
    {
     "id": "9.1",
-    "title": "9.1 Worked inquiry — housing provision",
+    "title": "9.1 Worked inquiry \u2014 housing provision",
     "url": "9-1-worked-inquiry-housing-provision.html#91-worked-inquiry-housing-provision"
    }
   ],
@@ -51365,7 +51971,7 @@
    },
    {
     "id": "9.5",
-    "title": "9.5 Worked decision — who should control the work schedule?",
+    "title": "9.5 Worked decision \u2014 who should control the work schedule?",
     "url": "9-5-worked-decision-who-should-control-the-work-schedule.html#95-worked-decision-who-should-control-the-work-schedule"
    }
   ],
@@ -51411,12 +52017,12 @@
   "sections": [
    {
     "id": "9.1",
-    "title": "9.1 Worked inquiry — housing provision",
+    "title": "9.1 Worked inquiry \u2014 housing provision",
     "url": "9-1-worked-inquiry-housing-provision.html#91-worked-inquiry-housing-provision"
    },
    {
     "id": "9.5",
-    "title": "9.5 Worked decision — who should control the work schedule?",
+    "title": "9.5 Worked decision \u2014 who should control the work schedule?",
     "url": "9-5-worked-decision-who-should-control-the-work-schedule.html#95-worked-decision-who-should-control-the-work-schedule"
    }
   ],

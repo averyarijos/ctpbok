@@ -58,6 +58,8 @@ Consider a city deciding whether a bus network is "accessible." A pragmatist tre
 
 Pragmatism asks what difference CTP makes, and to whom. A body of knowledge with 64 components and 143 operations imposes learning and application costs; the pragmatist test is whether inquiries conducted with it reach better reconstructions than inquiries conducted without it, and CTP currently offers architecture rather than comparative evidence of that kind. Pragmatism also exposes a tension in CTP's self-description: CTP claims to be a reference system rather than a methodology, yet its operations prescribe. A pragmatist would say the distinction must cash out in different consequences for users or be abandoned. Finally, pragmatism warns that CTP's pluralism could become a habit of deferral, in which selecting among operations substitutes for acting under uncertainty.
 
+*Adjudication:* this reciprocal critique is adjudicated in [12.4.2.3 Adjudication: Pragmatism](adjudication-pragmatism.html), with its register entry [CR-11.2.3](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-2-3).
+
 ## References
 
 - Peirce, Charles Sanders. "How to Make Our Ideas Clear." 1878.

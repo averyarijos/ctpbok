@@ -6,6 +6,13 @@ permalink: index.html
 folder: site
 ---
 
+<section class="network-home" aria-labelledby="network-home-title">
+<h2 id="network-home-title">Network Analysis: how criticism reaches the architecture</h2>
+<p>Section 12 adjudicates the reciprocal criticisms of all 73 intellectual traditions in Section 11. This live diagram maps that traceability structure — traditions, the constitutive parameters they criticize, register entries, and alternative architectures — computed from the corpus itself. Select a tradition to trace its path: criticism → parameter → register entry → alternative architecture. Outcomes may be retention, revision, or supersession; every proposal is recorded for authorial review, none is silently implemented.</p>
+<div data-network data-mode="embed" data-src="assets/data/network.json?v=3.1.5"></div>
+<script src="assets/js/network.js?v=3.1.5" defer></script>
+</section>
+
 <a class="mcp-banner" href="connect-via-mcp.html">
 <span class="mcp-eyebrow">Start here · Model Context Protocol</span>
 <span class="mcp-title">Connect the CTPBOK to your AI tools</span>

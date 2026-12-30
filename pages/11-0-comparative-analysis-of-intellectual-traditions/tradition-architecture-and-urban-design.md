@@ -52,6 +52,8 @@ Consider redesigning a neighborhood library branch. Architectural inquiry progra
 
 Architecture exposes CTP's thin account of form. CTP analyzes operations and judgments but has little to say about how the form of an artifact — a document's structure, a taxonomy's shape, a site's navigation — itself enables or defeats thought; yet the CTPBOK is a built environment for inquiry, inhabited daily, whose wayfinding and thresholds matter as much as its content. The tradition also challenges CTP's temporality: CTP imagines revision as cheap, while architecture knows that configurations harden, that inhabitants adapt to and are constrained by inherited form, and that maintenance is a design problem, not an afterthought. Architecture also insists aesthetic judgment is knowledge, not decoration; CTP names it in one component and rarely lets it govern. A meta-methodology that cannot judge its own house's form is missing a room.
 
+*Adjudication:* this reciprocal critique is adjudicated in [12.4.7.8 Adjudication: Architecture and urban design](adjudication-architecture-and-urban-design.html), with its register entry [CR-11.7.8](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-7-8).
+
 ## References
 
 - Vitruvius. *De Architectura* (*Ten Books on Architecture*).

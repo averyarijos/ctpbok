@@ -52,6 +52,8 @@ Consider algorithmic management in a warehouse: scanners set pace, software allo
 
 Frankfurt School theory poses the sharpest internal challenge to CTP: a "technical" pluralism may itself be an instance of instrumental reason — method as administration, thinking professionalized into technique, critique absorbed as one component among others. Standardization, however well-intentioned, can become reification: living inquiry frozen into a body of knowledge with operations, tools, and compliance. CTP's defenses — fallibilism, revisability, normative transparency — are procedural; critical theory asks whether they can resist the social forces that reward administrable thought. It would press CTP to examine its own institutional conditions: who funds, certifies, and benefits from professionalized thinking, and what forms of thought the architecture renders invisible.
 
+*Adjudication:* this reciprocal critique is adjudicated in [12.4.6.3 Adjudication: Frankfurt School critical theory](adjudication-frankfurt-school-critical-theory.html), with its register entry [CR-11.6.3](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-6-3).
+
 ## References
 
 - Horkheimer, Max. "Traditional and Critical Theory" (1937).

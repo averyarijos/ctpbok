@@ -8,7 +8,7 @@ folder: appendix-d-cross-referenced-glossary
 
 # Appendix D   /   Cross-referenced glossary
 
-No knowledge is assumed. This glossary defines 715 terms already used in the CTPBOK — from basic technical words such as system, input, and output to the reference's own vocabulary — in plain language. Every entry links to the sections that use the term, to related terms, and to its [school of thought](glossary-schools.html). In articles, the first mention of a defined term carries a tap-definition, and each article ends with a Cross-references panel. The full section governs interpretation where a summary and the text differ.
+No knowledge is assumed. This glossary defines 725 terms already used in the CTPBOK — from basic technical words such as system, input, and output to the reference's own vocabulary — in plain language. Every entry links to the sections that use the term, to related terms, and to its [school of thought](glossary-schools.html). In articles, the first mention of a defined term carries a tap-definition, and each article ends with a Cross-references panel. The full section governs interpretation where a summary and the text differ.
 
 *Web-edition apparatus note (December 30, 2026): this expanded glossary and cross-link system were added to the web edition after the Version 3.0 Zenodo deposit, using only terms already in the CTPBOK. The body text is unchanged; the archived deposit retains the 171-term glossary until a future versioned deposit.*
 

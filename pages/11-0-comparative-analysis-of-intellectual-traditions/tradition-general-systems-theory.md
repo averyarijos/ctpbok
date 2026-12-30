@@ -52,6 +52,8 @@ Consider a hospital emergency department with chronic waiting times. A GST analy
 
 GST exposes a genuine gap in CTP: CTP has no developed account of levels of organization as real strata with their own principles. Its components treat level as an analytical choice (2.4), which protects against reification but may understate how biological, technical, and social organization differ in kind, not merely in framing. GST also presses CTP on integration: a pluralism that coordinates operations still needs some account of how the phenomena those operations study hang together, or coordination remains procedural. Finally, GST's history is a warning CTP should heed about itself: a unifying vocabulary can drift into unfalsifiable generality, where every problem is redescribed in the framework's terms and nothing counts as evidence against it. CTP's validation component (8.9) is the intended safeguard, but GST shows how easily such safeguards become ceremonial.
 
+*Adjudication:* this reciprocal critique is adjudicated in [12.4.5.1 Adjudication: General systems theory](adjudication-general-systems-theory.html), with its register entry [CR-11.5.1](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-5-1).
+
 ## References
 
 - Bertalanffy, Ludwig von. *General System Theory: Foundations, Development, Applications*. 1968.

@@ -8,7 +8,7 @@ folder: appendix-d-cross-referenced-glossary
 
 ## M      Glossary index
 
-51 terms. No knowledge is assumed: each entry defines the term in plain language, links to the sections that use it, to related terms, and to its school of thought. [All letters](appendix-d-cross-referenced-glossary.html) · [By school of thought](glossary-schools.html)
+55 terms. No knowledge is assumed: each entry defines the term in plain language, links to the sections that use it, to related terms, and to its school of thought. [All letters](appendix-d-cross-referenced-glossary.html) · [By school of thought](glossary-schools.html)
 
 ### Maintenance
 {: #glossary-maintenance .glossary-term-heading}
@@ -477,6 +477,23 @@ Concerned with choosing, comparing, combining, and revising methods themselves, 
 **Schools of thought:** [Critical Technical Pluralism](school-critical-technical-pluralism.html)
 {: .glossary-meta}
 
+### Meta-methodological adjudication
+{: #glossary-meta-methodological-adjudication .glossary-term-heading}
+
+Meta-methodological adjudication is the disciplined judgment of criticisms directed at a methodology itself: reconstructing each criticism at full strength, classifying it, answering it, stating the limits of the answer, and recording a provisional disposition with its evidential requirements.
+
+*Judging claims about the method, not only claims made with the method.*
+{: .glossary-distinction}
+
+**Used in:** [§12.4 Adjudication of criticisms from intellectual traditions](12-4-adjudication-of-criticisms-from-intellectual-traditions.html#124-adjudication-of-criticisms-from-intellectual-traditions) · [§12.11 Constitutive revision register and architectural traceability](12-11-constitutive-revision-register-and-architectural-traceability.html#1211-constitutive-revision-register-and-architectural-traceability)
+{: .glossary-meta}
+
+**Related terms:** [Adjudication](a-glossary-index.html#glossary-adjudication) · [Reciprocal critique](r-glossary-index.html#glossary-reciprocal-critique) · [Critique](c-glossary-index.html#glossary-critique) · [Warrant](w-glossary-index.html#glossary-warrant)
+{: .glossary-meta}
+
+**Schools of thought:** [Critical Technical Pluralism](school-critical-technical-pluralism.html) · [Philosophy and epistemology](school-philosophy-and-epistemology.html)
+{: .glossary-meta}
+
 ### Meta-methodological integration
 {: #glossary-meta-methodological-integration .glossary-term-heading}
 
@@ -622,6 +639,23 @@ A methodological conflict arises when approaches use incompatible assumptions, d
 **Schools of thought:** [Critical Technical Pluralism](school-critical-technical-pluralism.html) · [Philosophy and epistemology](school-philosophy-and-epistemology.html) · [Philosophy of science and research methods](school-philosophy-of-science-and-research-methods.html)
 {: .glossary-meta}
 
+### Methodological deferral
+{: #glossary-methodological-deferral .glossary-term-heading}
+
+Methodological deferral is the decision that another methodology, discipline, or narrower framework should govern a question instead of the present framework incorporating it — because specialization, autonomy, incompatibility, or cost makes incorporation the worse option.
+
+*Handing the question over, rather than absorbing every approach into one architecture.*
+{: .glossary-distinction}
+
+**Used in:** [§12.8 The limits of pluralism and methodological integration](12-8-the-limits-of-pluralism-and-methodological-integration.html#128-the-limits-of-pluralism-and-methodological-integration) · [§12.7 Alternative methodological architectures](12-7-alternative-methodological-architectures.html#127-alternative-methodological-architectures)
+{: .glossary-meta}
+
+**Related terms:** [Method selection](m-glossary-index.html#glossary-method-selection) · [Integration](i-glossary-index.html#glossary-integration) · [Pluralism](p-glossary-index.html#glossary-pluralism) · [Interoperability](i-glossary-index.html#glossary-interoperability)
+{: .glossary-meta}
+
+**Schools of thought:** [Critical Technical Pluralism](school-critical-technical-pluralism.html)
+{: .glossary-meta}
+
 ### Methodological economy
 {: #glossary-methodological-economy .glossary-term-heading}
 
@@ -637,6 +671,40 @@ Methodological economy weighs the likely value of further inquiry against the ti
 {: .glossary-meta}
 
 **Schools of thought:** [Critical Technical Pluralism](school-critical-technical-pluralism.html) · [Economics and decision theory](school-economics-and-decision-theory.html) · [Management, operations and organizations](school-management-operations-and-organizations.html)
+{: .glossary-meta}
+
+### Methodological immunization
+{: #glossary-methodological-immunization .glossary-term-heading}
+
+Methodological immunization is the protection of a framework's commitments from refutation by reinterpreting every failure as a fault of application, scope, or the critic, so that no possible result counts against the framework itself.
+
+*Explaining away counterevidence by rule, rather than answering it.*
+{: .glossary-distinction}
+
+**Used in:** [§12.1 The problem of methodological self-sealing](12-1-the-problem-of-methodological-self-sealing.html#121-the-problem-of-methodological-self-sealing)
+{: .glossary-meta}
+
+**Related terms:** [Methodological self-sealing](m-glossary-index.html#glossary-methodological-self-sealing) · [Assumption](a-glossary-index.html#glossary-assumption) · [Validation](v-glossary-index.html#glossary-validation) · [Critique](c-glossary-index.html#glossary-critique)
+{: .glossary-meta}
+
+**Schools of thought:** [Critical Technical Pluralism](school-critical-technical-pluralism.html) · [Philosophy and epistemology](school-philosophy-and-epistemology.html)
+{: .glossary-meta}
+
+### Methodological self-sealing
+{: #glossary-methodological-self-sealing .glossary-term-heading}
+
+Methodological self-sealing is the condition in which a framework interprets every external criticism through its own existing categories, assimilates alternatives into its own vocabulary, and treats that capacity for assimilation as evidence of its superiority, so criticism can never reach its constitution.
+
+*A framework that can absorb everything and be changed by nothing.*
+{: .glossary-distinction}
+
+**Used in:** [§12.1 The problem of methodological self-sealing](12-1-the-problem-of-methodological-self-sealing.html#121-the-problem-of-methodological-self-sealing) · [§12.0 Constitutive Reconfiguration and Meta-Methodological Adjudication](12-0-constitutive-reconfiguration-and-meta-methodological-adjudication.html#120-constitutive-reconfiguration-and-meta-methodological-adjudication)
+{: .glossary-meta}
+
+**Related terms:** [Methodological immunization](m-glossary-index.html#glossary-methodological-immunization) · [Constitutive revisability](c-glossary-index.html#glossary-constitutive-revisability) · [Reflexivity](r-glossary-index.html#glossary-reflexivity) · [Pluralism](p-glossary-index.html#glossary-pluralism)
+{: .glossary-meta}
+
+**Schools of thought:** [Critical Technical Pluralism](school-critical-technical-pluralism.html) · [Philosophy and epistemology](school-philosophy-and-epistemology.html)
 {: .glossary-meta}
 
 ### Methodology

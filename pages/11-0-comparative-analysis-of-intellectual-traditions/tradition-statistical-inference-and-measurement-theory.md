@@ -52,6 +52,8 @@ A school district pilots a tutoring programme in some schools and wants to know 
 
 Statistics presses CTP where it is vaguest: warrant. CTP speaks of proportioning claims to evidence, of decisive uncertainty, of discriminating evidence, but offers no calibration — no way to say how often its judgments would be right, how large an effect must be to matter, or whether two CTP analysts would reach the same conclusion from the same record. Measurement theory adds a sharper point: CTP's own vocabulary of levels, dimensions, and components invites scoring and comparison without any account of what its categories preserve or whether they can bear quantitative weight. A meta-methodology that cannot state its error properties, its inter-rater reliability, or the validity of its constructs asks for trust it has not earned by the standards it applies to others. [8.9 Methodological validation](8-9-methodological-validation.html) names this obligation; the tradition shows what meeting it actually requires.
 
+*Adjudication:* this reciprocal critique is adjudicated in [12.4.9.5 Adjudication: Statistical inference and measurement theory](adjudication-statistical-inference-and-measurement-theory.html), with its register entry [CR-11.9.5](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-9-5).
+
 ## References
 
 - Fisher, Ronald A. (1935). *The Design of Experiments*.

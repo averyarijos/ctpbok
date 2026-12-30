@@ -366,7 +366,7 @@
  },
  {
   "id": "9.1",
-  "title": "9.1 Worked inquiry — housing provision",
+  "title": "9.1 Worked inquiry \u2014 housing provision",
   "url": "9-1-worked-inquiry-housing-provision.html#91-worked-inquiry-housing-provision"
  },
  {
@@ -386,7 +386,7 @@
  },
  {
   "id": "9.5",
-  "title": "9.5 Worked decision — who should control the work schedule?",
+  "title": "9.5 Worked decision \u2014 who should control the work schedule?",
   "url": "9-5-worked-decision-who-should-control-the-work-schedule.html#95-worked-decision-who-should-control-the-work-schedule"
  },
  {
@@ -411,7 +411,7 @@
  },
  {
   "id": "9.10",
-  "title": "9.10 Worked adjudication — what did the cooperative improve?",
+  "title": "9.10 Worked adjudication \u2014 what did the cooperative improve?",
   "url": "9-10-worked-adjudication-what-did-the-cooperative-improve.html#910-worked-adjudication-what-did-the-cooperative-improve"
  },
  {
@@ -478,5 +478,875 @@
   "id": "10.11",
   "title": "10.11 Worked sequence from a record to a decision",
   "url": "10-11-worked-sequence-from-a-record-to-a-decision.html#1011-worked-sequence-from-a-record-to-a-decision"
+ },
+ {
+  "id": "11.0",
+  "title": "11.0 Comparative Analysis of Intellectual Traditions",
+  "url": "11-0-comparative-analysis-of-intellectual-traditions.html#110-comparative-analysis-of-intellectual-traditions"
+ },
+ {
+  "id": "11.1",
+  "title": "11.1 Purpose, scope, and methodology of comparative inquiry",
+  "url": "11-1-purpose-scope-and-methodology-of-comparative-inquiry.html#111-purpose-scope-and-methodology-of-comparative-inquiry"
+ },
+ {
+  "id": "11.2",
+  "title": "11.2 Philosophy and epistemology",
+  "url": "11-2-philosophy-and-epistemology.html#112-philosophy-and-epistemology"
+ },
+ {
+  "id": "11.3",
+  "title": "11.3 Logic and argumentation",
+  "url": "11-3-logic-and-argumentation.html#113-logic-and-argumentation"
+ },
+ {
+  "id": "11.4",
+  "title": "11.4 Philosophy of science",
+  "url": "11-4-philosophy-of-science.html#114-philosophy-of-science"
+ },
+ {
+  "id": "11.5",
+  "title": "11.5 Systems and cybernetic traditions",
+  "url": "11-5-systems-and-cybernetic-traditions.html#115-systems-and-cybernetic-traditions"
+ },
+ {
+  "id": "11.6",
+  "title": "11.6 Critical and dialectical traditions",
+  "url": "11-6-critical-and-dialectical-traditions.html#116-critical-and-dialectical-traditions"
+ },
+ {
+  "id": "11.7",
+  "title": "11.7 Engineering and design traditions",
+  "url": "11-7-engineering-and-design-traditions.html#117-engineering-and-design-traditions"
+ },
+ {
+  "id": "11.8",
+  "title": "11.8 Management and organizational traditions",
+  "url": "11-8-management-and-organizational-traditions.html#118-management-and-organizational-traditions"
+ },
+ {
+  "id": "11.9",
+  "title": "11.9 Decision and mathematical traditions",
+  "url": "11-9-decision-and-mathematical-traditions.html#119-decision-and-mathematical-traditions"
+ },
+ {
+  "id": "11.10",
+  "title": "11.10 Social and interpretive traditions",
+  "url": "11-10-social-and-interpretive-traditions.html#1110-social-and-interpretive-traditions"
+ },
+ {
+  "id": "11.11",
+  "title": "11.11 Comparative methodological synthesis",
+  "url": "11-11-comparative-methodological-synthesis.html#1111-comparative-methodological-synthesis"
+ },
+ {
+  "id": "11.12",
+  "title": "11.12 Reflexive analysis of Critical Technical Pluralism",
+  "url": "11-12-reflexive-analysis-of-critical-technical-pluralism.html#1112-reflexive-analysis-of-critical-technical-pluralism"
+ },
+ {
+  "id": "12.0",
+  "title": "12.0 Constitutive Reconfiguration and Meta-Methodological Adjudication",
+  "url": "12-0-constitutive-reconfiguration-and-meta-methodological-adjudication.html#120-constitutive-reconfiguration-and-meta-methodological-adjudication"
+ },
+ {
+  "id": "12.1",
+  "title": "12.1 The problem of methodological self-sealing",
+  "url": "12-1-the-problem-of-methodological-self-sealing.html#121-the-problem-of-methodological-self-sealing"
+ },
+ {
+  "id": "12.2",
+  "title": "12.2 CTP as an object of inquiry",
+  "url": "12-2-ctp-as-an-object-of-inquiry.html#122-ctp-as-an-object-of-inquiry"
+ },
+ {
+  "id": "12.3",
+  "title": "12.3 Constitution of the methodological possibility space",
+  "url": "12-3-constitution-of-the-methodological-possibility-space.html#123-constitution-of-the-methodological-possibility-space"
+ },
+ {
+  "id": "12.4",
+  "title": "12.4 Adjudication of criticisms from intellectual traditions",
+  "url": "12-4-adjudication-of-criticisms-from-intellectual-traditions.html#124-adjudication-of-criticisms-from-intellectual-traditions"
+ },
+ {
+  "id": "12.5",
+  "title": "12.5 Cross-traditional convergence and contradiction",
+  "url": "12-5-cross-traditional-convergence-and-contradiction.html#125-cross-traditional-convergence-and-contradiction"
+ },
+ {
+  "id": "12.6",
+  "title": "12.6 Constitutive parameter analysis",
+  "url": "12-6-constitutive-parameter-analysis.html#126-constitutive-parameter-analysis"
+ },
+ {
+  "id": "12.7",
+  "title": "12.7 Alternative methodological architectures",
+  "url": "12-7-alternative-methodological-architectures.html#127-alternative-methodological-architectures"
+ },
+ {
+  "id": "12.8",
+  "title": "12.8 The limits of pluralism and methodological integration",
+  "url": "12-8-the-limits-of-pluralism-and-methodological-integration.html#128-the-limits-of-pluralism-and-methodological-integration"
+ },
+ {
+  "id": "12.9",
+  "title": "12.9 Constitutive revision and architectural transformation",
+  "url": "12-9-constitutive-revision-and-architectural-transformation.html#129-constitutive-revision-and-architectural-transformation"
+ },
+ {
+  "id": "12.10",
+  "title": "12.10 Methodological validation and adversarial testing",
+  "url": "12-10-methodological-validation-and-adversarial-testing.html#1210-methodological-validation-and-adversarial-testing"
+ },
+ {
+  "id": "12.11",
+  "title": "12.11 Constitutive revision register and architectural traceability",
+  "url": "12-11-constitutive-revision-register-and-architectural-traceability.html#1211-constitutive-revision-register-and-architectural-traceability"
+ },
+ {
+  "id": "12.12",
+  "title": "12.12 Worked example of constitutive reconfiguration",
+  "url": "12-12-worked-example-of-constitutive-reconfiguration.html#1212-worked-example-of-constitutive-reconfiguration"
+ },
+ {
+  "id": "12.13",
+  "title": "12.13 Reflexive critique of constitutive revisability",
+  "url": "12-13-reflexive-critique-of-constitutive-revisability.html#1213-reflexive-critique-of-constitutive-revisability"
+ },
+ {
+  "id": "12.14",
+  "title": "12.14 Provisional synthesis: an open methodological architecture",
+  "url": "12-14-provisional-synthesis-an-open-methodological-architecture.html#1214-provisional-synthesis-an-open-methodological-architecture"
+ },
+ {
+  "id": "11.2.1",
+  "title": "11.2.1 Analytic philosophy",
+  "url": "tradition-analytic-philosophy.html#1121-analytic-philosophy"
+ },
+ {
+  "id": "12.4.2.1",
+  "title": "12.4.2.1 Adjudication: Analytic philosophy",
+  "url": "adjudication-analytic-philosophy.html#12421-adjudication-analytic-philosophy"
+ },
+ {
+  "id": "11.2.2",
+  "title": "11.2.2 Continental philosophy",
+  "url": "tradition-continental-philosophy.html#1122-continental-philosophy"
+ },
+ {
+  "id": "12.4.2.2",
+  "title": "12.4.2.2 Adjudication: Continental philosophy",
+  "url": "adjudication-continental-philosophy.html#12422-adjudication-continental-philosophy"
+ },
+ {
+  "id": "11.2.3",
+  "title": "11.2.3 Pragmatism",
+  "url": "tradition-pragmatism.html#1123-pragmatism"
+ },
+ {
+  "id": "12.4.2.3",
+  "title": "12.4.2.3 Adjudication: Pragmatism",
+  "url": "adjudication-pragmatism.html#12423-adjudication-pragmatism"
+ },
+ {
+  "id": "11.2.4",
+  "title": "11.2.4 Phenomenology",
+  "url": "tradition-phenomenology.html#1124-phenomenology"
+ },
+ {
+  "id": "12.4.2.4",
+  "title": "12.4.2.4 Adjudication: Phenomenology",
+  "url": "adjudication-phenomenology.html#12424-adjudication-phenomenology"
+ },
+ {
+  "id": "11.2.5",
+  "title": "11.2.5 Hermeneutics",
+  "url": "tradition-hermeneutics.html#1125-hermeneutics"
+ },
+ {
+  "id": "12.4.2.5",
+  "title": "12.4.2.5 Adjudication: Hermeneutics",
+  "url": "adjudication-hermeneutics.html#12425-adjudication-hermeneutics"
+ },
+ {
+  "id": "11.2.6",
+  "title": "11.2.6 Empiricism",
+  "url": "tradition-empiricism.html#1126-empiricism"
+ },
+ {
+  "id": "12.4.2.6",
+  "title": "12.4.2.6 Adjudication: Empiricism",
+  "url": "adjudication-empiricism.html#12426-adjudication-empiricism"
+ },
+ {
+  "id": "11.2.7",
+  "title": "11.2.7 Rationalism",
+  "url": "tradition-rationalism.html#1127-rationalism"
+ },
+ {
+  "id": "12.4.2.7",
+  "title": "12.4.2.7 Adjudication: Rationalism",
+  "url": "adjudication-rationalism.html#12427-adjudication-rationalism"
+ },
+ {
+  "id": "11.2.8",
+  "title": "11.2.8 Critical realism",
+  "url": "tradition-critical-realism.html#1128-critical-realism"
+ },
+ {
+  "id": "12.4.2.8",
+  "title": "12.4.2.8 Adjudication: Critical realism",
+  "url": "adjudication-critical-realism.html#12428-adjudication-critical-realism"
+ },
+ {
+  "id": "11.2.9",
+  "title": "11.2.9 Constructivism and social constructionism",
+  "url": "tradition-constructivism-and-social-constructionism.html#1129-constructivism-and-social-constructionism"
+ },
+ {
+  "id": "12.4.2.9",
+  "title": "12.4.2.9 Adjudication: Constructivism and social constructionism",
+  "url": "adjudication-constructivism-and-social-constructionism.html#12429-adjudication-constructivism-and-social-constructionism"
+ },
+ {
+  "id": "11.3.1",
+  "title": "11.3.1 Formal logic",
+  "url": "tradition-formal-logic.html#1131-formal-logic"
+ },
+ {
+  "id": "12.4.3.1",
+  "title": "12.4.3.1 Adjudication: Formal logic",
+  "url": "adjudication-formal-logic.html#12431-adjudication-formal-logic"
+ },
+ {
+  "id": "11.3.2",
+  "title": "11.3.2 Informal logic and argumentation theory",
+  "url": "tradition-informal-logic-and-argumentation-theory.html#1132-informal-logic-and-argumentation-theory"
+ },
+ {
+  "id": "12.4.3.2",
+  "title": "12.4.3.2 Adjudication: Informal logic and argumentation theory",
+  "url": "adjudication-informal-logic-and-argumentation-theory.html#12432-adjudication-informal-logic-and-argumentation-theory"
+ },
+ {
+  "id": "11.3.3",
+  "title": "11.3.3 Rhetoric",
+  "url": "tradition-rhetoric.html#1133-rhetoric"
+ },
+ {
+  "id": "12.4.3.3",
+  "title": "12.4.3.3 Adjudication: Rhetoric",
+  "url": "adjudication-rhetoric.html#12433-adjudication-rhetoric"
+ },
+ {
+  "id": "11.3.4",
+  "title": "11.3.4 Dialectic as a method of argument",
+  "url": "tradition-dialectic-as-a-method-of-argument.html#1134-dialectic-as-a-method-of-argument"
+ },
+ {
+  "id": "12.4.3.4",
+  "title": "12.4.3.4 Adjudication: Dialectic as a method of argument",
+  "url": "adjudication-dialectic-as-a-method-of-argument.html#12434-adjudication-dialectic-as-a-method-of-argument"
+ },
+ {
+  "id": "11.3.5",
+  "title": "11.3.5 Bayesian reasoning",
+  "url": "tradition-bayesian-reasoning.html#1135-bayesian-reasoning"
+ },
+ {
+  "id": "12.4.3.5",
+  "title": "12.4.3.5 Adjudication: Bayesian reasoning",
+  "url": "adjudication-bayesian-reasoning.html#12435-adjudication-bayesian-reasoning"
+ },
+ {
+  "id": "11.3.6",
+  "title": "11.3.6 The critical thinking movement",
+  "url": "tradition-the-critical-thinking-movement.html#1136-the-critical-thinking-movement"
+ },
+ {
+  "id": "12.4.3.6",
+  "title": "12.4.3.6 Adjudication: The critical thinking movement",
+  "url": "adjudication-the-critical-thinking-movement.html#12436-adjudication-the-critical-thinking-movement"
+ },
+ {
+  "id": "11.4.1",
+  "title": "11.4.1 Logical positivism and logical empiricism",
+  "url": "tradition-logical-positivism-and-logical-empiricism.html#1141-logical-positivism-and-logical-empiricism"
+ },
+ {
+  "id": "12.4.4.1",
+  "title": "12.4.4.1 Adjudication: Logical positivism and logical empiricism",
+  "url": "adjudication-logical-positivism-and-logical-empiricism.html#12441-adjudication-logical-positivism-and-logical-empiricism"
+ },
+ {
+  "id": "11.4.2",
+  "title": "11.4.2 Popperian falsificationism",
+  "url": "tradition-popperian-falsificationism.html#1142-popperian-falsificationism"
+ },
+ {
+  "id": "12.4.4.2",
+  "title": "12.4.4.2 Adjudication: Popperian falsificationism",
+  "url": "adjudication-popperian-falsificationism.html#12442-adjudication-popperian-falsificationism"
+ },
+ {
+  "id": "11.4.3",
+  "title": "11.4.3 Kuhnian paradigms and scientific revolutions",
+  "url": "tradition-kuhnian-paradigms-and-scientific-revolutions.html#1143-kuhnian-paradigms-and-scientific-revolutions"
+ },
+ {
+  "id": "12.4.4.3",
+  "title": "12.4.4.3 Adjudication: Kuhnian paradigms and scientific revolutions",
+  "url": "adjudication-kuhnian-paradigms-and-scientific-revolutions.html#12443-adjudication-kuhnian-paradigms-and-scientific-revolutions"
+ },
+ {
+  "id": "11.4.4",
+  "title": "11.4.4 Lakatosian research programmes",
+  "url": "tradition-lakatosian-research-programmes.html#1144-lakatosian-research-programmes"
+ },
+ {
+  "id": "12.4.4.4",
+  "title": "12.4.4.4 Adjudication: Lakatosian research programmes",
+  "url": "adjudication-lakatosian-research-programmes.html#12444-adjudication-lakatosian-research-programmes"
+ },
+ {
+  "id": "11.4.5",
+  "title": "11.4.5 Feyerabendian methodological pluralism",
+  "url": "tradition-feyerabendian-methodological-pluralism.html#1145-feyerabendian-methodological-pluralism"
+ },
+ {
+  "id": "12.4.4.5",
+  "title": "12.4.4.5 Adjudication: Feyerabendian methodological pluralism",
+  "url": "adjudication-feyerabendian-methodological-pluralism.html#12445-adjudication-feyerabendian-methodological-pluralism"
+ },
+ {
+  "id": "11.4.6",
+  "title": "11.4.6 Scientific realism and instrumentalism",
+  "url": "tradition-scientific-realism-and-instrumentalism.html#1146-scientific-realism-and-instrumentalism"
+ },
+ {
+  "id": "12.4.4.6",
+  "title": "12.4.4.6 Adjudication: Scientific realism and instrumentalism",
+  "url": "adjudication-scientific-realism-and-instrumentalism.html#12446-adjudication-scientific-realism-and-instrumentalism"
+ },
+ {
+  "id": "11.4.7",
+  "title": "11.4.7 Feminist and standpoint philosophy of science",
+  "url": "tradition-feminist-and-standpoint-philosophy-of-science.html#1147-feminist-and-standpoint-philosophy-of-science"
+ },
+ {
+  "id": "12.4.4.7",
+  "title": "12.4.4.7 Adjudication: Feminist and standpoint philosophy of science",
+  "url": "adjudication-feminist-and-standpoint-philosophy-of-science.html#12447-adjudication-feminist-and-standpoint-philosophy-of-science"
+ },
+ {
+  "id": "11.4.8",
+  "title": "11.4.8 Science and technology studies",
+  "url": "tradition-science-and-technology-studies.html#1148-science-and-technology-studies"
+ },
+ {
+  "id": "12.4.4.8",
+  "title": "12.4.4.8 Adjudication: Science and technology studies",
+  "url": "adjudication-science-and-technology-studies.html#12448-adjudication-science-and-technology-studies"
+ },
+ {
+  "id": "11.5.1",
+  "title": "11.5.1 General systems theory",
+  "url": "tradition-general-systems-theory.html#1151-general-systems-theory"
+ },
+ {
+  "id": "12.4.5.1",
+  "title": "12.4.5.1 Adjudication: General systems theory",
+  "url": "adjudication-general-systems-theory.html#12451-adjudication-general-systems-theory"
+ },
+ {
+  "id": "11.5.2",
+  "title": "11.5.2 First-order cybernetics",
+  "url": "tradition-first-order-cybernetics.html#1152-first-order-cybernetics"
+ },
+ {
+  "id": "12.4.5.2",
+  "title": "12.4.5.2 Adjudication: First-order cybernetics",
+  "url": "adjudication-first-order-cybernetics.html#12452-adjudication-first-order-cybernetics"
+ },
+ {
+  "id": "11.5.3",
+  "title": "11.5.3 Second-order cybernetics",
+  "url": "tradition-second-order-cybernetics.html#1153-second-order-cybernetics"
+ },
+ {
+  "id": "12.4.5.3",
+  "title": "12.4.5.3 Adjudication: Second-order cybernetics",
+  "url": "adjudication-second-order-cybernetics.html#12453-adjudication-second-order-cybernetics"
+ },
+ {
+  "id": "11.5.4",
+  "title": "11.5.4 System dynamics",
+  "url": "tradition-system-dynamics.html#1154-system-dynamics"
+ },
+ {
+  "id": "12.4.5.4",
+  "title": "12.4.5.4 Adjudication: System dynamics",
+  "url": "adjudication-system-dynamics.html#12454-adjudication-system-dynamics"
+ },
+ {
+  "id": "11.5.5",
+  "title": "11.5.5 Complexity science and complex adaptive systems",
+  "url": "tradition-complexity-science-and-complex-adaptive-systems.html#1155-complexity-science-and-complex-adaptive-systems"
+ },
+ {
+  "id": "12.4.5.5",
+  "title": "12.4.5.5 Adjudication: Complexity science and complex adaptive systems",
+  "url": "adjudication-complexity-science-and-complex-adaptive-systems.html#12455-adjudication-complexity-science-and-complex-adaptive-systems"
+ },
+ {
+  "id": "11.5.6",
+  "title": "11.5.6 Soft systems methodology",
+  "url": "tradition-soft-systems-methodology.html#1156-soft-systems-methodology"
+ },
+ {
+  "id": "12.4.5.6",
+  "title": "12.4.5.6 Adjudication: Soft systems methodology",
+  "url": "adjudication-soft-systems-methodology.html#12456-adjudication-soft-systems-methodology"
+ },
+ {
+  "id": "11.5.7",
+  "title": "11.5.7 Management cybernetics and the viable system model",
+  "url": "tradition-management-cybernetics-and-the-viable-system-model.html#1157-management-cybernetics-and-the-viable-system-model"
+ },
+ {
+  "id": "12.4.5.7",
+  "title": "12.4.5.7 Adjudication: Management cybernetics and the viable system model",
+  "url": "adjudication-management-cybernetics-and-the-viable-system-model.html#12457-adjudication-management-cybernetics-and-the-viable-system-model"
+ },
+ {
+  "id": "11.5.8",
+  "title": "11.5.8 Critical systems heuristics and boundary critique",
+  "url": "tradition-critical-systems-heuristics-and-boundary-critique.html#1158-critical-systems-heuristics-and-boundary-critique"
+ },
+ {
+  "id": "12.4.5.8",
+  "title": "12.4.5.8 Adjudication: Critical systems heuristics and boundary critique",
+  "url": "adjudication-critical-systems-heuristics-and-boundary-critique.html#12458-adjudication-critical-systems-heuristics-and-boundary-critique"
+ },
+ {
+  "id": "11.5.9",
+  "title": "11.5.9 Actor-network theory",
+  "url": "tradition-actor-network-theory.html#1159-actor-network-theory"
+ },
+ {
+  "id": "12.4.5.9",
+  "title": "12.4.5.9 Adjudication: Actor-network theory",
+  "url": "adjudication-actor-network-theory.html#12459-adjudication-actor-network-theory"
+ },
+ {
+  "id": "11.5.10",
+  "title": "11.5.10 Socio-technical systems theory",
+  "url": "tradition-socio-technical-systems-theory.html#11510-socio-technical-systems-theory"
+ },
+ {
+  "id": "12.4.5.10",
+  "title": "12.4.5.10 Adjudication: Socio-technical systems theory",
+  "url": "adjudication-socio-technical-systems-theory.html#124510-adjudication-socio-technical-systems-theory"
+ },
+ {
+  "id": "11.6.1",
+  "title": "11.6.1 Historical materialism and Marxism",
+  "url": "tradition-historical-materialism-and-marxism.html#1161-historical-materialism-and-marxism"
+ },
+ {
+  "id": "12.4.6.1",
+  "title": "12.4.6.1 Adjudication: Historical materialism and Marxism",
+  "url": "adjudication-historical-materialism-and-marxism.html#12461-adjudication-historical-materialism-and-marxism"
+ },
+ {
+  "id": "11.6.2",
+  "title": "11.6.2 The dialectical method",
+  "url": "tradition-the-dialectical-method.html#1162-the-dialectical-method"
+ },
+ {
+  "id": "12.4.6.2",
+  "title": "12.4.6.2 Adjudication: The dialectical method",
+  "url": "adjudication-the-dialectical-method.html#12462-adjudication-the-dialectical-method"
+ },
+ {
+  "id": "11.6.3",
+  "title": "11.6.3 Frankfurt School critical theory",
+  "url": "tradition-frankfurt-school-critical-theory.html#1163-frankfurt-school-critical-theory"
+ },
+ {
+  "id": "12.4.6.3",
+  "title": "12.4.6.3 Adjudication: Frankfurt School critical theory",
+  "url": "adjudication-frankfurt-school-critical-theory.html#12463-adjudication-frankfurt-school-critical-theory"
+ },
+ {
+  "id": "11.6.4",
+  "title": "11.6.4 Gramscian hegemony theory",
+  "url": "tradition-gramscian-hegemony-theory.html#1164-gramscian-hegemony-theory"
+ },
+ {
+  "id": "12.4.6.4",
+  "title": "12.4.6.4 Adjudication: Gramscian hegemony theory",
+  "url": "adjudication-gramscian-hegemony-theory.html#12464-adjudication-gramscian-hegemony-theory"
+ },
+ {
+  "id": "11.6.5",
+  "title": "11.6.5 Feminist theory",
+  "url": "tradition-feminist-theory.html#1165-feminist-theory"
+ },
+ {
+  "id": "12.4.6.5",
+  "title": "12.4.6.5 Adjudication: Feminist theory",
+  "url": "adjudication-feminist-theory.html#12465-adjudication-feminist-theory"
+ },
+ {
+  "id": "11.6.6",
+  "title": "11.6.6 Postcolonial and decolonial theory",
+  "url": "tradition-postcolonial-and-decolonial-theory.html#1166-postcolonial-and-decolonial-theory"
+ },
+ {
+  "id": "12.4.6.6",
+  "title": "12.4.6.6 Adjudication: Postcolonial and decolonial theory",
+  "url": "adjudication-postcolonial-and-decolonial-theory.html#12466-adjudication-postcolonial-and-decolonial-theory"
+ },
+ {
+  "id": "11.6.7",
+  "title": "11.6.7 Foucauldian genealogy and analytics of power",
+  "url": "tradition-foucauldian-genealogy-and-analytics-of-power.html#1167-foucauldian-genealogy-and-analytics-of-power"
+ },
+ {
+  "id": "12.4.6.7",
+  "title": "12.4.6.7 Adjudication: Foucauldian genealogy and analytics of power",
+  "url": "adjudication-foucauldian-genealogy-and-analytics-of-power.html#12467-adjudication-foucauldian-genealogy-and-analytics-of-power"
+ },
+ {
+  "id": "11.6.8",
+  "title": "11.6.8 Critical race theory",
+  "url": "tradition-critical-race-theory.html#1168-critical-race-theory"
+ },
+ {
+  "id": "12.4.6.8",
+  "title": "12.4.6.8 Adjudication: Critical race theory",
+  "url": "adjudication-critical-race-theory.html#12468-adjudication-critical-race-theory"
+ },
+ {
+  "id": "11.7.1",
+  "title": "11.7.1 Systems engineering",
+  "url": "tradition-systems-engineering.html#1171-systems-engineering"
+ },
+ {
+  "id": "12.4.7.1",
+  "title": "12.4.7.1 Adjudication: Systems engineering",
+  "url": "adjudication-systems-engineering.html#12471-adjudication-systems-engineering"
+ },
+ {
+  "id": "11.7.2",
+  "title": "11.7.2 Design science and the sciences of the artificial",
+  "url": "tradition-design-science-and-the-sciences-of-the-artificial.html#1172-design-science-and-the-sciences-of-the-artificial"
+ },
+ {
+  "id": "12.4.7.2",
+  "title": "12.4.7.2 Adjudication: Design science and the sciences of the artificial",
+  "url": "adjudication-design-science-and-the-sciences-of-the-artificial.html#12472-adjudication-design-science-and-the-sciences-of-the-artificial"
+ },
+ {
+  "id": "11.7.3",
+  "title": "11.7.3 Human-centered design and design thinking",
+  "url": "tradition-human-centered-design-and-design-thinking.html#1173-human-centered-design-and-design-thinking"
+ },
+ {
+  "id": "12.4.7.3",
+  "title": "12.4.7.3 Adjudication: Human-centered design and design thinking",
+  "url": "adjudication-human-centered-design-and-design-thinking.html#12473-adjudication-human-centered-design-and-design-thinking"
+ },
+ {
+  "id": "11.7.4",
+  "title": "11.7.4 Requirements engineering",
+  "url": "tradition-requirements-engineering.html#1174-requirements-engineering"
+ },
+ {
+  "id": "12.4.7.4",
+  "title": "12.4.7.4 Adjudication: Requirements engineering",
+  "url": "adjudication-requirements-engineering.html#12474-adjudication-requirements-engineering"
+ },
+ {
+  "id": "11.7.5",
+  "title": "11.7.5 Model-based systems engineering",
+  "url": "tradition-model-based-systems-engineering.html#1175-model-based-systems-engineering"
+ },
+ {
+  "id": "12.4.7.5",
+  "title": "12.4.7.5 Adjudication: Model-based systems engineering",
+  "url": "adjudication-model-based-systems-engineering.html#12475-adjudication-model-based-systems-engineering"
+ },
+ {
+  "id": "11.7.6",
+  "title": "11.7.6 Resilience and safety engineering",
+  "url": "tradition-resilience-and-safety-engineering.html#1176-resilience-and-safety-engineering"
+ },
+ {
+  "id": "12.4.7.6",
+  "title": "12.4.7.6 Adjudication: Resilience and safety engineering",
+  "url": "adjudication-resilience-and-safety-engineering.html#12476-adjudication-resilience-and-safety-engineering"
+ },
+ {
+  "id": "11.7.7",
+  "title": "11.7.7 Software engineering and agile methods",
+  "url": "tradition-software-engineering-and-agile-methods.html#1177-software-engineering-and-agile-methods"
+ },
+ {
+  "id": "12.4.7.7",
+  "title": "12.4.7.7 Adjudication: Software engineering and agile methods",
+  "url": "adjudication-software-engineering-and-agile-methods.html#12477-adjudication-software-engineering-and-agile-methods"
+ },
+ {
+  "id": "11.7.8",
+  "title": "11.7.8 Architecture and urban design",
+  "url": "tradition-architecture-and-urban-design.html#1178-architecture-and-urban-design"
+ },
+ {
+  "id": "12.4.7.8",
+  "title": "12.4.7.8 Adjudication: Architecture and urban design",
+  "url": "adjudication-architecture-and-urban-design.html#12478-adjudication-architecture-and-urban-design"
+ },
+ {
+  "id": "11.8.1",
+  "title": "11.8.1 Scientific management",
+  "url": "tradition-scientific-management.html#1181-scientific-management"
+ },
+ {
+  "id": "12.4.8.1",
+  "title": "12.4.8.1 Adjudication: Scientific management",
+  "url": "adjudication-scientific-management.html#12481-adjudication-scientific-management"
+ },
+ {
+  "id": "11.8.2",
+  "title": "11.8.2 Human relations and organizational behavior",
+  "url": "tradition-human-relations-and-organizational-behavior.html#1182-human-relations-and-organizational-behavior"
+ },
+ {
+  "id": "12.4.8.2",
+  "title": "12.4.8.2 Adjudication: Human relations and organizational behavior",
+  "url": "adjudication-human-relations-and-organizational-behavior.html#12482-adjudication-human-relations-and-organizational-behavior"
+ },
+ {
+  "id": "11.8.3",
+  "title": "11.8.3 Organizational theory: contingency and institutional schools",
+  "url": "tradition-organizational-theory-contingency-and-institutional-schools.html#1183-organizational-theory-contingency-and-institutional-schools"
+ },
+ {
+  "id": "12.4.8.3",
+  "title": "12.4.8.3 Adjudication: Organizational theory: contingency and institutional schools",
+  "url": "adjudication-organizational-theory-contingency-and-institutional-schools.html#12483-adjudication-organizational-theory-contingency-and-institutional-schools"
+ },
+ {
+  "id": "11.8.4",
+  "title": "11.8.4 Operations research and management science",
+  "url": "tradition-operations-research-and-management-science.html#1184-operations-research-and-management-science"
+ },
+ {
+  "id": "12.4.8.4",
+  "title": "12.4.8.4 Adjudication: Operations research and management science",
+  "url": "adjudication-operations-research-and-management-science.html#12484-adjudication-operations-research-and-management-science"
+ },
+ {
+  "id": "11.8.5",
+  "title": "11.8.5 Lean production and quality management",
+  "url": "tradition-lean-production-and-quality-management.html#1185-lean-production-and-quality-management"
+ },
+ {
+  "id": "12.4.8.5",
+  "title": "12.4.8.5 Adjudication: Lean production and quality management",
+  "url": "adjudication-lean-production-and-quality-management.html#12485-adjudication-lean-production-and-quality-management"
+ },
+ {
+  "id": "11.8.6",
+  "title": "11.8.6 Organizational learning",
+  "url": "tradition-organizational-learning.html#1186-organizational-learning"
+ },
+ {
+  "id": "12.4.8.6",
+  "title": "12.4.8.6 Adjudication: Organizational learning",
+  "url": "adjudication-organizational-learning.html#12486-adjudication-organizational-learning"
+ },
+ {
+  "id": "11.8.7",
+  "title": "11.8.7 Strategic management",
+  "url": "tradition-strategic-management.html#1187-strategic-management"
+ },
+ {
+  "id": "12.4.8.7",
+  "title": "12.4.8.7 Adjudication: Strategic management",
+  "url": "adjudication-strategic-management.html#12487-adjudication-strategic-management"
+ },
+ {
+  "id": "11.8.8",
+  "title": "11.8.8 Professional bodies of knowledge: project, business analysis, and systems engineering",
+  "url": "tradition-professional-bodies-of-knowledge-project-business-analysis-and-systems-engineering.html#1188-professional-bodies-of-knowledge-project-business-analysis-and-systems-engineering"
+ },
+ {
+  "id": "12.4.8.8",
+  "title": "12.4.8.8 Adjudication: Professional bodies of knowledge: project, business analysis, and systems engineering",
+  "url": "adjudication-professional-bodies-of-knowledge-project-business-analysis-and-systems-engineering.html#12488-adjudication-professional-bodies-of-knowledge-project-business-analysis-and-systems-engineering"
+ },
+ {
+  "id": "11.9.1",
+  "title": "11.9.1 Decision theory and expected utility",
+  "url": "tradition-decision-theory-and-expected-utility.html#1191-decision-theory-and-expected-utility"
+ },
+ {
+  "id": "12.4.9.1",
+  "title": "12.4.9.1 Adjudication: Decision theory and expected utility",
+  "url": "adjudication-decision-theory-and-expected-utility.html#12491-adjudication-decision-theory-and-expected-utility"
+ },
+ {
+  "id": "11.9.2",
+  "title": "11.9.2 Behavioral decision research",
+  "url": "tradition-behavioral-decision-research.html#1192-behavioral-decision-research"
+ },
+ {
+  "id": "12.4.9.2",
+  "title": "12.4.9.2 Adjudication: Behavioral decision research",
+  "url": "adjudication-behavioral-decision-research.html#12492-adjudication-behavioral-decision-research"
+ },
+ {
+  "id": "11.9.3",
+  "title": "11.9.3 Game theory",
+  "url": "tradition-game-theory.html#1193-game-theory"
+ },
+ {
+  "id": "12.4.9.3",
+  "title": "12.4.9.3 Adjudication: Game theory",
+  "url": "adjudication-game-theory.html#12493-adjudication-game-theory"
+ },
+ {
+  "id": "11.9.4",
+  "title": "11.9.4 Multi-criteria decision analysis",
+  "url": "tradition-multi-criteria-decision-analysis.html#1194-multi-criteria-decision-analysis"
+ },
+ {
+  "id": "12.4.9.4",
+  "title": "12.4.9.4 Adjudication: Multi-criteria decision analysis",
+  "url": "adjudication-multi-criteria-decision-analysis.html#12494-adjudication-multi-criteria-decision-analysis"
+ },
+ {
+  "id": "11.9.5",
+  "title": "11.9.5 Statistical inference and measurement theory",
+  "url": "tradition-statistical-inference-and-measurement-theory.html#1195-statistical-inference-and-measurement-theory"
+ },
+ {
+  "id": "12.4.9.5",
+  "title": "12.4.9.5 Adjudication: Statistical inference and measurement theory",
+  "url": "adjudication-statistical-inference-and-measurement-theory.html#12495-adjudication-statistical-inference-and-measurement-theory"
+ },
+ {
+  "id": "11.9.6",
+  "title": "11.9.6 Mathematical modeling and simulation",
+  "url": "tradition-mathematical-modeling-and-simulation.html#1196-mathematical-modeling-and-simulation"
+ },
+ {
+  "id": "12.4.9.6",
+  "title": "12.4.9.6 Adjudication: Mathematical modeling and simulation",
+  "url": "adjudication-mathematical-modeling-and-simulation.html#12496-adjudication-mathematical-modeling-and-simulation"
+ },
+ {
+  "id": "11.9.7",
+  "title": "11.9.7 Information theory",
+  "url": "tradition-information-theory.html#1197-information-theory"
+ },
+ {
+  "id": "12.4.9.7",
+  "title": "12.4.9.7 Adjudication: Information theory",
+  "url": "adjudication-information-theory.html#12497-adjudication-information-theory"
+ },
+ {
+  "id": "11.9.8",
+  "title": "11.9.8 Computation and artificial intelligence",
+  "url": "tradition-computation-and-artificial-intelligence.html#1198-computation-and-artificial-intelligence"
+ },
+ {
+  "id": "12.4.9.8",
+  "title": "12.4.9.8 Adjudication: Computation and artificial intelligence",
+  "url": "adjudication-computation-and-artificial-intelligence.html#12498-adjudication-computation-and-artificial-intelligence"
+ },
+ {
+  "id": "11.10.1",
+  "title": "11.10.1 Classical sociology",
+  "url": "tradition-classical-sociology.html#11101-classical-sociology"
+ },
+ {
+  "id": "12.4.10.1",
+  "title": "12.4.10.1 Adjudication: Classical sociology",
+  "url": "adjudication-classical-sociology.html#124101-adjudication-classical-sociology"
+ },
+ {
+  "id": "11.10.2",
+  "title": "11.10.2 Interpretive social inquiry and ethnography",
+  "url": "tradition-interpretive-social-inquiry-and-ethnography.html#11102-interpretive-social-inquiry-and-ethnography"
+ },
+ {
+  "id": "12.4.10.2",
+  "title": "12.4.10.2 Adjudication: Interpretive social inquiry and ethnography",
+  "url": "adjudication-interpretive-social-inquiry-and-ethnography.html#124102-adjudication-interpretive-social-inquiry-and-ethnography"
+ },
+ {
+  "id": "11.10.3",
+  "title": "11.10.3 Institutional economics and the theory of the commons",
+  "url": "tradition-institutional-economics-and-the-theory-of-the-commons.html#11103-institutional-economics-and-the-theory-of-the-commons"
+ },
+ {
+  "id": "12.4.10.3",
+  "title": "12.4.10.3 Adjudication: Institutional economics and the theory of the commons",
+  "url": "adjudication-institutional-economics-and-the-theory-of-the-commons.html#124103-adjudication-institutional-economics-and-the-theory-of-the-commons"
+ },
+ {
+  "id": "11.10.4",
+  "title": "11.10.4 Political economy",
+  "url": "tradition-political-economy.html#11104-political-economy"
+ },
+ {
+  "id": "12.4.10.4",
+  "title": "12.4.10.4 Adjudication: Political economy",
+  "url": "adjudication-political-economy.html#124104-adjudication-political-economy"
+ },
+ {
+  "id": "11.10.5",
+  "title": "11.10.5 Cognitive science and metacognition",
+  "url": "tradition-cognitive-science-and-metacognition.html#11105-cognitive-science-and-metacognition"
+ },
+ {
+  "id": "12.4.10.5",
+  "title": "12.4.10.5 Adjudication: Cognitive science and metacognition",
+  "url": "adjudication-cognitive-science-and-metacognition.html#124105-adjudication-cognitive-science-and-metacognition"
+ },
+ {
+  "id": "11.10.6",
+  "title": "11.10.6 Futures studies and foresight",
+  "url": "tradition-futures-studies-and-foresight.html#11106-futures-studies-and-foresight"
+ },
+ {
+  "id": "12.4.10.6",
+  "title": "12.4.10.6 Adjudication: Futures studies and foresight",
+  "url": "adjudication-futures-studies-and-foresight.html#124106-adjudication-futures-studies-and-foresight"
+ },
+ {
+  "id": "11.10.7",
+  "title": "11.10.7 Ethics and political philosophy",
+  "url": "tradition-ethics-and-political-philosophy.html#11107-ethics-and-political-philosophy"
+ },
+ {
+  "id": "12.4.10.7",
+  "title": "12.4.10.7 Adjudication: Ethics and political philosophy",
+  "url": "adjudication-ethics-and-political-philosophy.html#124107-adjudication-ethics-and-political-philosophy"
+ },
+ {
+  "id": "11.10.8",
+  "title": "11.10.8 Ecological and resilience thought",
+  "url": "tradition-ecological-and-resilience-thought.html#11108-ecological-and-resilience-thought"
+ },
+ {
+  "id": "12.4.10.8",
+  "title": "12.4.10.8 Adjudication: Ecological and resilience thought",
+  "url": "adjudication-ecological-and-resilience-thought.html#124108-adjudication-ecological-and-resilience-thought"
  }
 ]

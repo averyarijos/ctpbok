@@ -52,6 +52,8 @@ Consider designing a decision-support artifact for hospital bed management. Desi
 
 Design science presses CTP on the status of its own artifact. The CTPBOK is itself a designed artifact — a reference architecture meant to improve inquiry — yet CTP rarely evaluates it as one: no stated design principles with scope conditions, no evaluation criteria fixed in advance, no comparison against rival artifacts such as existing bodies of knowledge. Its claims to improve thinking remain, by design-science standards, unevaluated conjectures. The tradition also exposes a missing operation: CTP analyzes possibility extensively but has no disciplined procedure for embodying an alternative in a testable artifact and learning from its failure, beyond the general language of [7.4 Experimental, adaptive, and reproductive thinking](7-4-experimental-adaptive-and-reproductive-thinking.html#74-experimental-adaptive-and-reproductive-thinking). A meta-methodology that cannot specify how its own usefulness would be demonstrated has a warrant gap at its center.
 
+*Adjudication:* this reciprocal critique is adjudicated in [12.4.7.2 Adjudication: Design science and the sciences of the artificial](adjudication-design-science-and-the-sciences-of-the-artificial.html), with its register entry [CR-11.7.2](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-7-2).
+
 ## References
 
 - Simon, H. A. *The Sciences of the Artificial*. MIT Press, 1969.

@@ -37,3 +37,14 @@ This field draws together the existing glossary schools: [Logic and argumentatio
 | [The critical thinking movement](tradition-the-critical-thinking-movement.html) | Claims, evidence, fallacies | Reason-giving and evaluation | Possibility as considered alternatives | Particular judgments, trained disposition |
 
 The matrix is a finding aid, not a verdict. Each cell compresses an analysis that qualifies it, and several traditions would contest their own row; that contest is recorded in the individual treatments and in the synthesis at [11.11](11-11-comparative-methodological-synthesis.html).
+
+## Adjudications in Section 12
+
+Each reciprocal critique in this field is adjudicated in [12.4 Adjudication of criticisms from intellectual traditions](12-4-adjudication-of-criticisms-from-intellectual-traditions.html), with register entries in [12.11](12-11-constitutive-revision-register-and-architectural-traceability.html):
+
+- [12.4.3.1 Adjudication: Formal logic](adjudication-formal-logic.html) — adjudicates the reciprocal critique in [11.3.1 Formal logic](tradition-formal-logic.html)
+- [12.4.3.2 Adjudication: Informal logic and argumentation theory](adjudication-informal-logic-and-argumentation-theory.html) — adjudicates the reciprocal critique in [11.3.2 Informal logic and argumentation theory](tradition-informal-logic-and-argumentation-theory.html)
+- [12.4.3.3 Adjudication: Rhetoric](adjudication-rhetoric.html) — adjudicates the reciprocal critique in [11.3.3 Rhetoric](tradition-rhetoric.html)
+- [12.4.3.4 Adjudication: Dialectic as a method of argument](adjudication-dialectic-as-a-method-of-argument.html) — adjudicates the reciprocal critique in [11.3.4 Dialectic as a method of argument](tradition-dialectic-as-a-method-of-argument.html)
+- [12.4.3.5 Adjudication: Bayesian reasoning](adjudication-bayesian-reasoning.html) — adjudicates the reciprocal critique in [11.3.5 Bayesian reasoning](tradition-bayesian-reasoning.html)
+- [12.4.3.6 Adjudication: The critical thinking movement](adjudication-the-critical-thinking-movement.html) — adjudicates the reciprocal critique in [11.3.6 The critical thinking movement](tradition-the-critical-thinking-movement.html)

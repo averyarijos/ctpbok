@@ -33,7 +33,7 @@ revise, and share.
   critical, purely managerial — keeps missing part of the problem.
 
 No specialist background is assumed. Technical terms are defined where they
-are used and collected in a cross-referenced glossary (715 terms, grouped
+are used and collected in a cross-referenced glossary (725 terms, grouped
 by school of thought; expanded in the web edition on December 30, 2026,
 after the Version 3.0 Zenodo deposit, which retains the 171-term glossary).
 
@@ -65,6 +65,8 @@ do?" router suggests entry points by situation.
 > reflexive analysis), plus an MCP server for connecting AI tools to the
 > corpus. Draft for authorial review; Version 3.0 remains authoritative
 > until v3.1 is approved, merged, and deposited.
+
+> **Section 12 draft (review branch):** Section 12, Constitutive Reconfiguration and Meta-Methodological Adjudication — adjudications of all 73 Section 11 reciprocal criticisms, a constitutive parameter inventory, alternative architectures, and a revision register extending R-01–R-18. Outcomes may be retention, revision, or supersession. Draft for authorial review; nothing in §§1–10 is changed by the draft.
 
 ## The authoritative edition
 

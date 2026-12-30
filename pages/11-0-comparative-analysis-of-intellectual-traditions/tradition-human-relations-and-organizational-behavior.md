@@ -52,6 +52,8 @@ A logistics firm faces high turnover among warehouse staff despite pay at the lo
 
 This tradition notes that CTP analyzes inquiry as if inquirers were disembodied reasoners: it has components for warrant and adjudication but little on fatigue, belonging, status threat, or the group norms that decide which operations a team will actually perform. A methodologically perfect inquiry that humiliates participants will be sabotaged, and CTP has no account of that. It also observes that CTP's own adoption would be a human-relations problem — a matter of identity, professional belonging, and informal norms — which its architecture treats as external to methodology. Finally, it warns that CTP's vocabulary of operations can itself become a managerial dialect: fluent in process, silent about how the work feels.
 
+*Adjudication:* this reciprocal critique is adjudicated in [12.4.8.2 Adjudication: Human relations and organizational behavior](adjudication-human-relations-and-organizational-behavior.html), with its register entry [CR-11.8.2](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-8-2).
+
 ## References
 
 - Mayo, Elton. *The Human Problems of an Industrial Civilization*. 1933.

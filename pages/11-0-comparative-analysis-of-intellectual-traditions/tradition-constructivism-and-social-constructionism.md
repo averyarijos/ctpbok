@@ -58,6 +58,8 @@ Consider the category of the "gifted child" in education. Constructionist treatm
 
 Constructionism observes that CTP's own categories, domains, components, operations, are constructions, and asks what work their presentation as a body of knowledge performs. The architecture's air of completeness may stabilize a particular, managerially inflected construction of thinking as the natural one, marginalizing forms of inquiry that do not decompose into operations. Constructionism also presses CTP's pluralism: if traditions construct their objects differently, then coordinating them is not a neutral act of selection but an intervention that privileges some constructions over others. CTP's framework lacks an account of its own classificatory power, including the power exercised by this comparative section in deciding what counts as a tradition.
 
+*Adjudication:* this reciprocal critique is adjudicated in [12.4.2.9 Adjudication: Constructivism and social constructionism](adjudication-constructivism-and-social-constructionism.html), with its register entry [CR-11.2.9](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-2-9).
+
 ## References
 
 - Piaget, Jean. *The Construction of Reality in the Child*. 1937.

@@ -52,6 +52,8 @@ A public health agency must persuade a skeptical community to accept a vaccinati
 
 Rhetoric exposes CTP's presentational innocence. The CTPBOK is written as if its readers were disembodied inquirers who need only the right operations; it has almost nothing to say about audience, occasion, genre, or the ethos of the analyst, and its own considerable rhetorical choices — the body-of-knowledge form, numbered components, technical vocabulary — go unexamined as persuasive devices that borrow institutional authority. A rhetorician would note that CTP's core promise, better judgment through methodological selection, must itself persuade practitioners, organizations, and publics, and that CTP provides no account of how methodological recommendations win adherence against entrenched professional identities. Its treatment of meaning (3.10) acknowledges experience and aesthetic judgment but not the constitutive role of address: who is being spoken to, as whom, and to do what.
 
+*Adjudication:* this reciprocal critique is adjudicated in [12.4.3.3 Adjudication: Rhetoric](adjudication-rhetoric.html), with its register entry [CR-11.3.3](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-3-3).
+
 ## References
 
 - Aristotle, *Rhetoric*.

@@ -12,6 +12,9 @@ entries:
     - title: Connect via MCP
       url: /connect-via-mcp.html
       output: web
+    - title: Network Analysis
+      url: /network-analysis.html
+      output: web
     - title: Install & offline use
       url: /install-ctpbok.html
       output: web
@@ -761,6 +764,273 @@ entries:
       output: web
     - title: "11.10.8 Ecological and resilience thought"
       url: /tradition-ecological-and-resilience-thought.html
+      output: web
+  - title: "12.0 Constitutive Reconfiguration and Meta-Methodological Adjudication"
+    output: web
+    folderitems:
+    - title: "12.0 Constitutive Reconfiguration and Meta-Methodological Adjudication"
+      url: /12-0-constitutive-reconfiguration-and-meta-methodological-adjudication.html
+      output: web
+    - title: "12.1 The problem of methodological self-sealing"
+      url: /12-1-the-problem-of-methodological-self-sealing.html
+      output: web
+    - title: "12.2 CTP as an object of inquiry"
+      url: /12-2-ctp-as-an-object-of-inquiry.html
+      output: web
+    - title: "12.3 Constitution of the methodological possibility space"
+      url: /12-3-constitution-of-the-methodological-possibility-space.html
+      output: web
+    - title: "12.4 Adjudication of criticisms from intellectual traditions"
+      url: /12-4-adjudication-of-criticisms-from-intellectual-traditions.html
+      output: web
+    - title: "12.5 Cross-traditional convergence and contradiction"
+      url: /12-5-cross-traditional-convergence-and-contradiction.html
+      output: web
+    - title: "12.6 Constitutive parameter analysis"
+      url: /12-6-constitutive-parameter-analysis.html
+      output: web
+    - title: "12.7 Alternative methodological architectures"
+      url: /12-7-alternative-methodological-architectures.html
+      output: web
+    - title: "12.8 The limits of pluralism and methodological integration"
+      url: /12-8-the-limits-of-pluralism-and-methodological-integration.html
+      output: web
+    - title: "12.9 Constitutive revision and architectural transformation"
+      url: /12-9-constitutive-revision-and-architectural-transformation.html
+      output: web
+    - title: "12.10 Methodological validation and adversarial testing"
+      url: /12-10-methodological-validation-and-adversarial-testing.html
+      output: web
+    - title: "12.11 Constitutive revision register and architectural traceability"
+      url: /12-11-constitutive-revision-register-and-architectural-traceability.html
+      output: web
+    - title: "12.12 Worked example of constitutive reconfiguration"
+      url: /12-12-worked-example-of-constitutive-reconfiguration.html
+      output: web
+    - title: "12.13 Reflexive critique of constitutive revisability"
+      url: /12-13-reflexive-critique-of-constitutive-revisability.html
+      output: web
+    - title: "12.14 Provisional synthesis: an open methodological architecture"
+      url: /12-14-provisional-synthesis-an-open-methodological-architecture.html
+      output: web
+    - title: "12.4.2.1 Adjudication: Analytic philosophy"
+      url: /adjudication-analytic-philosophy.html
+      output: web
+    - title: "12.4.2.2 Adjudication: Continental philosophy"
+      url: /adjudication-continental-philosophy.html
+      output: web
+    - title: "12.4.2.3 Adjudication: Pragmatism"
+      url: /adjudication-pragmatism.html
+      output: web
+    - title: "12.4.2.4 Adjudication: Phenomenology"
+      url: /adjudication-phenomenology.html
+      output: web
+    - title: "12.4.2.5 Adjudication: Hermeneutics"
+      url: /adjudication-hermeneutics.html
+      output: web
+    - title: "12.4.2.6 Adjudication: Empiricism"
+      url: /adjudication-empiricism.html
+      output: web
+    - title: "12.4.2.7 Adjudication: Rationalism"
+      url: /adjudication-rationalism.html
+      output: web
+    - title: "12.4.2.8 Adjudication: Critical realism"
+      url: /adjudication-critical-realism.html
+      output: web
+    - title: "12.4.2.9 Adjudication: Constructivism and social constructionism"
+      url: /adjudication-constructivism-and-social-constructionism.html
+      output: web
+    - title: "12.4.3.1 Adjudication: Formal logic"
+      url: /adjudication-formal-logic.html
+      output: web
+    - title: "12.4.3.2 Adjudication: Informal logic and argumentation theory"
+      url: /adjudication-informal-logic-and-argumentation-theory.html
+      output: web
+    - title: "12.4.3.3 Adjudication: Rhetoric"
+      url: /adjudication-rhetoric.html
+      output: web
+    - title: "12.4.3.4 Adjudication: Dialectic as a method of argument"
+      url: /adjudication-dialectic-as-a-method-of-argument.html
+      output: web
+    - title: "12.4.3.5 Adjudication: Bayesian reasoning"
+      url: /adjudication-bayesian-reasoning.html
+      output: web
+    - title: "12.4.3.6 Adjudication: The critical thinking movement"
+      url: /adjudication-the-critical-thinking-movement.html
+      output: web
+    - title: "12.4.4.1 Adjudication: Logical positivism and logical empiricism"
+      url: /adjudication-logical-positivism-and-logical-empiricism.html
+      output: web
+    - title: "12.4.4.2 Adjudication: Popperian falsificationism"
+      url: /adjudication-popperian-falsificationism.html
+      output: web
+    - title: "12.4.4.3 Adjudication: Kuhnian paradigms and scientific revolutions"
+      url: /adjudication-kuhnian-paradigms-and-scientific-revolutions.html
+      output: web
+    - title: "12.4.4.4 Adjudication: Lakatosian research programmes"
+      url: /adjudication-lakatosian-research-programmes.html
+      output: web
+    - title: "12.4.4.5 Adjudication: Feyerabendian methodological pluralism"
+      url: /adjudication-feyerabendian-methodological-pluralism.html
+      output: web
+    - title: "12.4.4.6 Adjudication: Scientific realism and instrumentalism"
+      url: /adjudication-scientific-realism-and-instrumentalism.html
+      output: web
+    - title: "12.4.4.7 Adjudication: Feminist and standpoint philosophy of science"
+      url: /adjudication-feminist-and-standpoint-philosophy-of-science.html
+      output: web
+    - title: "12.4.4.8 Adjudication: Science and technology studies"
+      url: /adjudication-science-and-technology-studies.html
+      output: web
+    - title: "12.4.5.1 Adjudication: General systems theory"
+      url: /adjudication-general-systems-theory.html
+      output: web
+    - title: "12.4.5.2 Adjudication: First-order cybernetics"
+      url: /adjudication-first-order-cybernetics.html
+      output: web
+    - title: "12.4.5.3 Adjudication: Second-order cybernetics"
+      url: /adjudication-second-order-cybernetics.html
+      output: web
+    - title: "12.4.5.4 Adjudication: System dynamics"
+      url: /adjudication-system-dynamics.html
+      output: web
+    - title: "12.4.5.5 Adjudication: Complexity science and complex adaptive systems"
+      url: /adjudication-complexity-science-and-complex-adaptive-systems.html
+      output: web
+    - title: "12.4.5.6 Adjudication: Soft systems methodology"
+      url: /adjudication-soft-systems-methodology.html
+      output: web
+    - title: "12.4.5.7 Adjudication: Management cybernetics and the viable system model"
+      url: /adjudication-management-cybernetics-and-the-viable-system-model.html
+      output: web
+    - title: "12.4.5.8 Adjudication: Critical systems heuristics and boundary critique"
+      url: /adjudication-critical-systems-heuristics-and-boundary-critique.html
+      output: web
+    - title: "12.4.5.9 Adjudication: Actor-network theory"
+      url: /adjudication-actor-network-theory.html
+      output: web
+    - title: "12.4.5.10 Adjudication: Socio-technical systems theory"
+      url: /adjudication-socio-technical-systems-theory.html
+      output: web
+    - title: "12.4.6.1 Adjudication: Historical materialism and Marxism"
+      url: /adjudication-historical-materialism-and-marxism.html
+      output: web
+    - title: "12.4.6.2 Adjudication: The dialectical method"
+      url: /adjudication-the-dialectical-method.html
+      output: web
+    - title: "12.4.6.3 Adjudication: Frankfurt School critical theory"
+      url: /adjudication-frankfurt-school-critical-theory.html
+      output: web
+    - title: "12.4.6.4 Adjudication: Gramscian hegemony theory"
+      url: /adjudication-gramscian-hegemony-theory.html
+      output: web
+    - title: "12.4.6.5 Adjudication: Feminist theory"
+      url: /adjudication-feminist-theory.html
+      output: web
+    - title: "12.4.6.6 Adjudication: Postcolonial and decolonial theory"
+      url: /adjudication-postcolonial-and-decolonial-theory.html
+      output: web
+    - title: "12.4.6.7 Adjudication: Foucauldian genealogy and analytics of power"
+      url: /adjudication-foucauldian-genealogy-and-analytics-of-power.html
+      output: web
+    - title: "12.4.6.8 Adjudication: Critical race theory"
+      url: /adjudication-critical-race-theory.html
+      output: web
+    - title: "12.4.7.1 Adjudication: Systems engineering"
+      url: /adjudication-systems-engineering.html
+      output: web
+    - title: "12.4.7.2 Adjudication: Design science and the sciences of the artificial"
+      url: /adjudication-design-science-and-the-sciences-of-the-artificial.html
+      output: web
+    - title: "12.4.7.3 Adjudication: Human-centered design and design thinking"
+      url: /adjudication-human-centered-design-and-design-thinking.html
+      output: web
+    - title: "12.4.7.4 Adjudication: Requirements engineering"
+      url: /adjudication-requirements-engineering.html
+      output: web
+    - title: "12.4.7.5 Adjudication: Model-based systems engineering"
+      url: /adjudication-model-based-systems-engineering.html
+      output: web
+    - title: "12.4.7.6 Adjudication: Resilience and safety engineering"
+      url: /adjudication-resilience-and-safety-engineering.html
+      output: web
+    - title: "12.4.7.7 Adjudication: Software engineering and agile methods"
+      url: /adjudication-software-engineering-and-agile-methods.html
+      output: web
+    - title: "12.4.7.8 Adjudication: Architecture and urban design"
+      url: /adjudication-architecture-and-urban-design.html
+      output: web
+    - title: "12.4.8.1 Adjudication: Scientific management"
+      url: /adjudication-scientific-management.html
+      output: web
+    - title: "12.4.8.2 Adjudication: Human relations and organizational behavior"
+      url: /adjudication-human-relations-and-organizational-behavior.html
+      output: web
+    - title: "12.4.8.3 Adjudication: Organizational theory: contingency and institutional schools"
+      url: /adjudication-organizational-theory-contingency-and-institutional-schools.html
+      output: web
+    - title: "12.4.8.4 Adjudication: Operations research and management science"
+      url: /adjudication-operations-research-and-management-science.html
+      output: web
+    - title: "12.4.8.5 Adjudication: Lean production and quality management"
+      url: /adjudication-lean-production-and-quality-management.html
+      output: web
+    - title: "12.4.8.6 Adjudication: Organizational learning"
+      url: /adjudication-organizational-learning.html
+      output: web
+    - title: "12.4.8.7 Adjudication: Strategic management"
+      url: /adjudication-strategic-management.html
+      output: web
+    - title: "12.4.8.8 Adjudication: Professional bodies of knowledge: project, business analysis, and systems engineering"
+      url: /adjudication-professional-bodies-of-knowledge-project-business-analysis-and-systems-engineering.html
+      output: web
+    - title: "12.4.9.1 Adjudication: Decision theory and expected utility"
+      url: /adjudication-decision-theory-and-expected-utility.html
+      output: web
+    - title: "12.4.9.2 Adjudication: Behavioral decision research"
+      url: /adjudication-behavioral-decision-research.html
+      output: web
+    - title: "12.4.9.3 Adjudication: Game theory"
+      url: /adjudication-game-theory.html
+      output: web
+    - title: "12.4.9.4 Adjudication: Multi-criteria decision analysis"
+      url: /adjudication-multi-criteria-decision-analysis.html
+      output: web
+    - title: "12.4.9.5 Adjudication: Statistical inference and measurement theory"
+      url: /adjudication-statistical-inference-and-measurement-theory.html
+      output: web
+    - title: "12.4.9.6 Adjudication: Mathematical modeling and simulation"
+      url: /adjudication-mathematical-modeling-and-simulation.html
+      output: web
+    - title: "12.4.9.7 Adjudication: Information theory"
+      url: /adjudication-information-theory.html
+      output: web
+    - title: "12.4.9.8 Adjudication: Computation and artificial intelligence"
+      url: /adjudication-computation-and-artificial-intelligence.html
+      output: web
+    - title: "12.4.10.1 Adjudication: Classical sociology"
+      url: /adjudication-classical-sociology.html
+      output: web
+    - title: "12.4.10.2 Adjudication: Interpretive social inquiry and ethnography"
+      url: /adjudication-interpretive-social-inquiry-and-ethnography.html
+      output: web
+    - title: "12.4.10.3 Adjudication: Institutional economics and the theory of the commons"
+      url: /adjudication-institutional-economics-and-the-theory-of-the-commons.html
+      output: web
+    - title: "12.4.10.4 Adjudication: Political economy"
+      url: /adjudication-political-economy.html
+      output: web
+    - title: "12.4.10.5 Adjudication: Cognitive science and metacognition"
+      url: /adjudication-cognitive-science-and-metacognition.html
+      output: web
+    - title: "12.4.10.6 Adjudication: Futures studies and foresight"
+      url: /adjudication-futures-studies-and-foresight.html
+      output: web
+    - title: "12.4.10.7 Adjudication: Ethics and political philosophy"
+      url: /adjudication-ethics-and-political-philosophy.html
+      output: web
+    - title: "12.4.10.8 Adjudication: Ecological and resilience thought"
+      url: /adjudication-ecological-and-resilience-thought.html
       output: web
   - title: "Conclusion"
     output: web

@@ -58,6 +58,8 @@ Consider chronic pain in a clinical trial. Phenomenological interviews describe 
 
 Phenomenology exposes CTP's thin account of the experiencing subject. CTP's operations are described from the standpoint of an analyst who selects, integrates, and closes, but the CTPBOK says little about how inquiry is lived: the fatigue, confusion, embodiment, and temporal pressure under which judgment actually occurs. Its categories risk what Husserl called the substitution of idealizations for the lifeworld, in which the map of 143 operations is mistaken for the territory of thinking. Phenomenology also challenges CTP's confidence that experience can be decomposed into operations without remainder. If meaning is constituted holistically in lived situations, an architecture of separable operations may misdescribe its object at the foundation.
 
+*Adjudication:* this reciprocal critique is adjudicated in [12.4.2.4 Adjudication: Phenomenology](adjudication-phenomenology.html), with its register entry [CR-11.2.4](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-2-4).
+
 ## References
 
 - Husserl, Edmund. *Logical Investigations*. 1900–1901.

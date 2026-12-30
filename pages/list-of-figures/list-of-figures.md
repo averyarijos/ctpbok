@@ -142,4 +142,24 @@ Select a figure title to open its discussion. Each caption explains what you can
 
 [**Figure 10.4   How a record informs a decision**](10-11-worked-sequence-from-a-record-to-a-decision.html#1011-worked-sequence-from-a-record-to-a-decision)	673
 
+[**Figure 12.1   Architectural relationship**](12-0-constitutive-reconfiguration-and-meta-methodological-adjudication.html#120-constitutive-reconfiguration-and-meta-methodological-adjudication)
+
+[**Figure 12.10   Worked-example transformation**](12-12-worked-example-of-constitutive-reconfiguration.html#1212-worked-example-of-constitutive-reconfiguration)
+
+[**Figure 12.2   Self-sealing versus constitutively open architecture**](12-1-the-problem-of-methodological-self-sealing.html#121-the-problem-of-methodological-self-sealing)
+
+[**Figure 12.3   The methodological possibility space**](12-3-constitution-of-the-methodological-possibility-space.html#123-constitution-of-the-methodological-possibility-space)
+
+[**Figure 12.4   Cross-traditional criticism/convergence matrix: adjudications evidencing each convergen…**](12-5-cross-traditional-convergence-and-contradiction.html#125-cross-traditional-convergence-and-contradiction)
+
+[**Figure 12.5   Parameter dependency map, simplified to group level: solid arrows, main dependence; das…**](12-6-constitutive-parameter-analysis.html#126-constitutive-parameter-analysis)
+
+[**Figure 12.6   Alternative architectures from retention to supersession**](12-7-alternative-methodological-architectures.html#127-alternative-methodological-architectures)
+
+[**Figure 12.7   Revision classification and escalation**](12-9-constitutive-revision-and-architectural-transformation.html#129-constitutive-revision-and-architectural-transformation)
+
+[**Figure 12.8   Validation and adversarial testing**](12-10-methodological-validation-and-adversarial-testing.html#1210-methodological-validation-and-adversarial-testing)
+
+[**Figure 12.9   Criticism-to-architecture traceability, from tradition criticism to reconstituted archi…**](12-11-constitutive-revision-register-and-architectural-traceability.html#1211-constitutive-revision-register-and-architectural-traceability)
+
 [**Figure C.1   Development of the reference edition**](appendix-c-document-history-and-editorial-notes.html#appendix-c--document-history-and-editorial-notes)	683

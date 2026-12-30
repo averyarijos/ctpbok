@@ -58,6 +58,8 @@ Consider the category of the "unemployed person" in labor statistics. A continen
 
 Continental philosophy presses CTP on its own conditions of emergence. CTP presents itself as a neutral architecture for coordinating methods, but a genealogical reading asks what historical formation made "methodological coordination" appear as the problem, and whose institutional interests a body of knowledge serves. CTP's vocabulary of operations, components, and integration borrows from engineering and management; continental critique asks whether that borrowing quietly constitutes thinking as a production process with inputs and outputs, and what forms of experience that constitution excludes. CTP also assumes a subject who selects operations, whereas this tradition argues the selecting subject is itself formed by language, institutions, and power. That assumption is load-bearing in §8.1 Selection of intellectual operations and is not defended there.
 
+*Adjudication:* this reciprocal critique is adjudicated in [12.4.2.2 Adjudication: Continental philosophy](adjudication-continental-philosophy.html), with its register entry [CR-11.2.2](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-2-2).
+
 ## References
 
 - Kant, Immanuel. *Critique of Pure Reason*. 1781.

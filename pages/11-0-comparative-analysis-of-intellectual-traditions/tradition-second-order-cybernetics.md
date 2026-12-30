@@ -52,6 +52,8 @@ Consider a consultant hired to fix "poor communication" in a firm. A first-order
 
 Second-order cybernetics exposes CTP's residual externality. CTP includes the knowing subject (1.8) and reflexivity (8.5), but its architecture still positions the inquirer as selecting operations upon a situation, as if the selection itself did not reconstitute the situation and the inquirer. A cybernetician would ask for CTP's account of its own operational closure: what distinctions can CTP not draw, given its organization, and how would it know? The tradition also challenges CTP's realism from the other side: if every component's output is a construction, the appeal to warrant (1.7) needs an account of how constructions are compared that does not quietly reintroduce the observer-free standpoint CTP officially rejects. Finally, autopoiesis suggests CTP lacks a theory of the unity of its own subject matter — inquiry as a self-producing process — and so cannot say what makes an inquiry one inquiry. These are substantive gaps, not terminological ones.
 
+*Adjudication:* this reciprocal critique is adjudicated in [12.4.5.3 Adjudication: Second-order cybernetics](adjudication-second-order-cybernetics.html), with its register entry [CR-11.5.3](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-5-3).
+
 ## References
 
 - Maturana, Humberto R., and Francisco J. Varela. *Autopoiesis and Cognition: The Realization of the Living*. 1980.

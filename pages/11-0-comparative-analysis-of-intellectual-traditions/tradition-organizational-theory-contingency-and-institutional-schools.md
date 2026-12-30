@@ -52,6 +52,8 @@ A university adopts a learning-analytics platform after peer institutions do, cr
 
 These schools deliver the sharpest external challenge in this field: CTP itself will be subject to isomorphism. If it spreads, it will spread partly because it looks like a legitimate body of knowledge — numbered components, tools tables, glossaries — and organizations will adopt its forms ceremonially while inquiry proceeds unchanged. CTP has no theory of its own diffusion, decoupling, or field position, and its validation component, 8.9 Methodological validation, does not yet distinguish genuine use from legitimacy display. Contingency theory adds that CTP's architecture may fit some inquiry environments and misfit others, a hypothesis CTP's universal presentation discourages it from testing.
 
+*Adjudication:* this reciprocal critique is adjudicated in [12.4.8.3 Adjudication: Organizational theory: contingency and institutional schools](adjudication-organizational-theory-contingency-and-institutional-schools.html), with its register entry [CR-11.8.3](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-8-3).
+
 ## References
 
 - Burns, Tom, and G. M. Stalker. *The Management of Innovation*. 1961.

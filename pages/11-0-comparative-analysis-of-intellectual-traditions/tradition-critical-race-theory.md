@@ -52,6 +52,8 @@ Consider a city's formally neutral policy of funding schools from local property
 
 CRT asks whether CTP's neutrality is colorblindness in methodological form. A framework that treats all traditions symmetrically, selects methods by abstract fit to questions, and discloses values without judging arrangements can reproduce baseline inequality: whose questions are funded, whose knowledge counts as a tradition, whose experience is data and whose is theory. Formal pluralism applied to an unequal intellectual baseline yields unequal outcomes with clean hands. The proposed revision: baseline and disparate-impact audits of methodological selection itself — who benefits, who is burdened, whose counter-stories are admitted as evidence — under [8.5 Reflexivity and meta-methodological revision](8-5-reflexivity-and-meta-methodological-revision.html#85-reflexivity-and-meta-methodological-revision) and [8.9 Methodological validation](8-9-methodological-validation.html#89-methodological-validation).
 
+*Adjudication:* this reciprocal critique is adjudicated in [12.4.6.8 Adjudication: Critical race theory](adjudication-critical-race-theory.html), with its register entry [CR-11.6.8](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-6-8).
+
 ## References
 
 - Bell, Derrick A. "Brown v. Board of Education and the Interest-Convergence Dilemma" (1980).

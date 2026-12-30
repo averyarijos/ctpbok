@@ -58,6 +58,8 @@ Consider a claim that a new reading program improves literacy. Empiricist treatm
 
 Empiricism presses CTP for its evidence. CTP asserts that organizing inquiry through its domains and operations improves judgment, but the CTPBOK presents few observations that would discriminate that claim from the rival claim that experienced practitioners already do this tacitly, or that the architecture adds cost without benefit. By empiricist standards, CTP's central practical claim is under-tested, and its vocabulary of components and operations risks becoming a scholastic system insulated from refutation. Empiricism also asks which of CTP's 143 operations have observable consequences distinct from their neighbors; operations that make no discriminable difference to inquiry are, on this view, candidates for elimination.
 
+*Adjudication:* this reciprocal critique is adjudicated in [12.4.2.6 Adjudication: Empiricism](adjudication-empiricism.html), with its register entry [CR-11.2.6](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-2-6).
+
 ## References
 
 - Locke, John. *An Essay Concerning Human Understanding*. 1689.

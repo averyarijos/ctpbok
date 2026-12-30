@@ -52,6 +52,8 @@ Consider developing an electric bus fleet system: vehicles, chargers, depot powe
 
 MBSE asks why CTP, an architecture of 8 domains, 64 components, and 143 operations, maintains no formal model of itself: no typed relations between operations, no consistency checking across components, no impact analysis when a definition changes, no generated views for different practitioners. Its cross-references are textual and manually maintained, so contradictions and orphaned operations can persist undetected. The tradition also challenges CTP's informality about representation: CTP theorizes abstraction yet does not specify, for its own diagrams and taxonomies, the semantics a modeler would demand — what a link means, what a level contains, what would count as an inconsistency. A body of knowledge about technical thinking that cannot be queried as a structure is, by MBSE standards, a document pretending to be a system.
 
+*Adjudication:* this reciprocal critique is adjudicated in [12.4.7.5 Adjudication: Model-based systems engineering](adjudication-model-based-systems-engineering.html), with its register entry [CR-11.7.5](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-7-5).
+
 ## References
 
 - INCOSE. *Systems Engineering Handbook: A Guide for System Life Cycle Processes and Activities*. Wiley.

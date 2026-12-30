@@ -8,7 +8,7 @@ folder: appendix-d-cross-referenced-glossary
 
 ## S      Glossary index
 
-65 terms. No knowledge is assumed: each entry defines the term in plain language, links to the sections that use it, to related terms, and to its school of thought. [All letters](appendix-d-cross-referenced-glossary.html) · [By school of thought](glossary-schools.html)
+66 terms. No knowledge is assumed: each entry defines the term in plain language, links to the sections that use it, to related terms, and to its school of thought. [All letters](appendix-d-cross-referenced-glossary.html) · [By school of thought](glossary-schools.html)
 
 ### Safety
 {: #glossary-safety .glossary-term-heading}
@@ -1018,6 +1018,23 @@ Money, time, or effort already spent that cannot be recovered. A sunk cost shoul
 {: .glossary-meta}
 
 **Schools of thought:** [Economics and decision theory](school-economics-and-decision-theory.html) · [Cognitive science and psychology](school-cognitive-science-and-psychology.html)
+{: .glossary-meta}
+
+### Supersession
+{: #glossary-supersession .glossary-term-heading}
+
+Supersession is the replacement of a methodology or its reference architecture by an alternative that better serves inquiry, where preserving the existing system's identity is not treated as a superior objective to advancing inquiry itself.
+
+*Replacement of the framework, not revision within it.*
+{: .glossary-distinction}
+
+**Used in:** [§12.7 Alternative methodological architectures](12-7-alternative-methodological-architectures.html#127-alternative-methodological-architectures) · [§12.9 Constitutive revision and architectural transformation](12-9-constitutive-revision-and-architectural-transformation.html#129-constitutive-revision-and-architectural-transformation)
+{: .glossary-meta}
+
+**Related terms:** [Retention, revision, supersession](r-glossary-index.html#glossary-retention-revision-supersession) · [Constitutive reconfiguration](c-glossary-index.html#glossary-constitutive-reconfiguration) · [Methodological deferral](m-glossary-index.html#glossary-methodological-deferral) · [Revision](r-glossary-index.html#glossary-revision)
+{: .glossary-meta}
+
+**Schools of thought:** [Critical Technical Pluralism](school-critical-technical-pluralism.html)
 {: .glossary-meta}
 
 ### Supplier

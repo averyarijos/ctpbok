@@ -52,6 +52,8 @@ A groundwater basin is being depleted. A market analysis proposes tradable pumpi
 
 This tradition shows CTP what an empirically cumulative research programme looks like — and that CTP is not one. Ostrom's design principles were revised against hundreds of cases; CTP's operations have no comparable case base, no registry of applications with outcomes, and no mechanism by which failure revises the framework (8.9 names validation but supplies no data). Institutional economics also exposes CTP's thin account of rules: CTP analyzes assumptions and objectives but lacks the operational/collective-choice/constitutional level distinction, so its interventions cannot say at which level a change must occur to stick. Finally, it demonstrates that pluralism can be institutionalized — polycentric governance — where CTP leaves pluralism as an individual cognitive virtue.
 
+*Adjudication:* this reciprocal critique is adjudicated in [12.4.10.3 Adjudication: Institutional economics and the theory of the commons](adjudication-institutional-economics-and-the-theory-of-the-commons.html), with its register entry [CR-11.10.3](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-10-3).
+
 ## References
 
 - Veblen, Thorstein. *The Theory of the Leisure Class* (1899).

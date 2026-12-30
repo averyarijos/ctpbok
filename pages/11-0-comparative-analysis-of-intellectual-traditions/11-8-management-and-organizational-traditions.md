@@ -41,3 +41,16 @@ This field draws together the existing glossary schools: [Management, operations
 | [Professional bodies of knowledge: project, business analysis, and systems engineering](tradition-professional-bodies-of-knowledge-project-business-analysis-and-systems-engineering.html) | Practices, competencies, standards | Professional consensus | Possibility as codified good practice | Body of knowledge as whole |
 
 The matrix is a finding aid, not a verdict. Each cell compresses an analysis that qualifies it, and several traditions would contest their own row; that contest is recorded in the individual treatments and in the synthesis at [11.11](11-11-comparative-methodological-synthesis.html).
+
+## Adjudications in Section 12
+
+Each reciprocal critique in this field is adjudicated in [12.4 Adjudication of criticisms from intellectual traditions](12-4-adjudication-of-criticisms-from-intellectual-traditions.html), with register entries in [12.11](12-11-constitutive-revision-register-and-architectural-traceability.html):
+
+- [12.4.8.1 Adjudication: Scientific management](adjudication-scientific-management.html) — adjudicates the reciprocal critique in [11.8.1 Scientific management](tradition-scientific-management.html)
+- [12.4.8.2 Adjudication: Human relations and organizational behavior](adjudication-human-relations-and-organizational-behavior.html) — adjudicates the reciprocal critique in [11.8.2 Human relations and organizational behavior](tradition-human-relations-and-organizational-behavior.html)
+- [12.4.8.3 Adjudication: Organizational theory: contingency and institutional schools](adjudication-organizational-theory-contingency-and-institutional-schools.html) — adjudicates the reciprocal critique in [11.8.3 Organizational theory: contingency and institutional schools](tradition-organizational-theory-contingency-and-institutional-schools.html)
+- [12.4.8.4 Adjudication: Operations research and management science](adjudication-operations-research-and-management-science.html) — adjudicates the reciprocal critique in [11.8.4 Operations research and management science](tradition-operations-research-and-management-science.html)
+- [12.4.8.5 Adjudication: Lean production and quality management](adjudication-lean-production-and-quality-management.html) — adjudicates the reciprocal critique in [11.8.5 Lean production and quality management](tradition-lean-production-and-quality-management.html)
+- [12.4.8.6 Adjudication: Organizational learning](adjudication-organizational-learning.html) — adjudicates the reciprocal critique in [11.8.6 Organizational learning](tradition-organizational-learning.html)
+- [12.4.8.7 Adjudication: Strategic management](adjudication-strategic-management.html) — adjudicates the reciprocal critique in [11.8.7 Strategic management](tradition-strategic-management.html)
+- [12.4.8.8 Adjudication: Professional bodies of knowledge: project, business analysis, and systems engineering](adjudication-professional-bodies-of-knowledge-project-business-analysis-and-systems-engineering.html) — adjudicates the reciprocal critique in [11.8.8 Professional bodies of knowledge: project, business analysis, and systems engineering](tradition-professional-bodies-of-knowledge-project-business-analysis-and-systems-engineering.html)

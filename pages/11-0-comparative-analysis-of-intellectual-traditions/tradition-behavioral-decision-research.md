@@ -52,6 +52,8 @@ A pension system finds that few employees enroll in a retirement plan although m
 
 Behavioral decision research turns an uncomfortable mirror on CTP: the analyst who is to select operations, weigh perspectives, and close provisionally is the same bounded, anchor-prone, framing-sensitive judge the experiments describe. CTP's reflexivity requirements assume a capacity for self-correction that the evidence shows is weak when exercised by unaided introspection; knowing about anchoring does not remove it. The tradition therefore presses CTP to specify external correctives — structured elicitation, pre-registered criteria, adversarial review, checklists with demonstrated effect — rather than exhortations to be reflexive, and to test whether its own procedures improve judgment in controlled comparisons, as [9.11 A comparative test of the framework](9-11-a-comparative-test-of-the-framework.html) envisages but has not yet performed. A meta-methodology that cannot show it debiases its user has an unmet burden.
 
+*Adjudication:* this reciprocal critique is adjudicated in [12.4.9.2 Adjudication: Behavioral decision research](adjudication-behavioral-decision-research.html), with its register entry [CR-11.9.2](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-9-2).
+
 ## References
 
 - Simon, Herbert A. (1955). "A Behavioral Model of Rational Choice."
