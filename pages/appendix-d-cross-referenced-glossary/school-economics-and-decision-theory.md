@@ -142,3 +142,8 @@ How scarce resources are allocated and how choices are compared when every optio
 [Management, operations and organizations](school-management-operations-and-organizations.html) · [Ethics and political philosophy](school-ethics-and-political-philosophy.html) · [Statistics, measurement and data](school-statistics-measurement-and-data.html)
 
 [All schools of thought](glossary-schools.html) · [Full glossary A–Z](appendix-d-cross-referenced-glossary.html)
+
+
+## Comparative analysis (Section 11)
+
+This school is a vocabulary entry point. The substantive comparative analyses of the traditions behind it are in Section 11: [11.9 Decision and mathematical traditions](11-9-decision-and-mathematical-traditions.html). See [11.0 Comparative Analysis of Intellectual Traditions](11-0-comparative-analysis-of-intellectual-traditions.html).

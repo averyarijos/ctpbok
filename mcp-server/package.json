@@ -1,0 +1,14 @@
+{
+  "name": "ctpbok-mcp",
+  "version": "3.1.0",
+  "description": "MCP server for the Critical Technical Pluralism Body of Knowledge (CTPBOK): search and read the corpus from any MCP client.",
+  "type": "module",
+  "bin": { "ctpbok-mcp": "index.mjs" },
+  "main": "index.mjs",
+  "license": "CC-BY-4.0",
+  "author": "Avery Rijos",
+  "homepage": "https://averyarijos.github.io/ctpbok/connect-via-mcp.html",
+  "repository": { "type": "git", "url": "https://github.com/averyarijos/ctpbok" },
+  "engines": { "node": ">=18" },
+  "keywords": ["mcp", "model-context-protocol", "ctpbok", "methodology", "critical-technical-pluralism"]
+}

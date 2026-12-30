@@ -12,6 +12,10 @@ The Critical Technical Pluralism Body of Knowledge (CTPBOK) is a free, open refe
 
 ![The eight domains contain 64 components and 143 operations.](images/figure-0-8.png)
 
+## Use it in your AI tools
+
+**[Connect via MCP](connect-via-mcp.html)** — plug the CTPBOK into Claude Desktop, Cursor, or another MCP client and have your assistant search the corpus, read the tradition analyses, and apply the reference to your question, citing sections by number. Two minutes, no account, no API key.
+
 ## Start with the inquiry you face
 
 **What are you trying to do?** Choose the situation closest to yours. The reference is organized so you start where your uncertainty actually blocks judgment, not at page one.

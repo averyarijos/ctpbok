@@ -199,3 +199,8 @@ The study of what exists, what can be known, and what makes a belief justified r
 [Logic and argumentation](school-logic-and-argumentation.html) · [Philosophy of science and research methods](school-philosophy-of-science-and-research-methods.html) · [Ethics and political philosophy](school-ethics-and-political-philosophy.html)
 
 [All schools of thought](glossary-schools.html) · [Full glossary A–Z](appendix-d-cross-referenced-glossary.html)
+
+
+## Comparative analysis (Section 11)
+
+This school is a vocabulary entry point. The substantive comparative analyses of the traditions behind it are in Section 11: [11.2 Philosophy and epistemology](11-2-philosophy-and-epistemology.html). See [11.0 Comparative Analysis of Intellectual Traditions](11-0-comparative-analysis-of-intellectual-traditions.html).

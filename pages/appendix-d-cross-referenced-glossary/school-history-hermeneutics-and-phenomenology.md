@@ -75,3 +75,8 @@ Ways of understanding meaning in context: how the past constrains the present, h
 [Philosophy and epistemology](school-philosophy-and-epistemology.html) · [Social theory, institutions and power](school-social-theory-institutions-and-power.html) · [Critical theory, Marxism and political economy](school-critical-theory-marxism-and-political-economy.html)
 
 [All schools of thought](glossary-schools.html) · [Full glossary A–Z](appendix-d-cross-referenced-glossary.html)
+
+
+## Comparative analysis (Section 11)
+
+This school is a vocabulary entry point. The substantive comparative analyses of the traditions behind it are in Section 11: [11.10 Social and interpretive traditions](11-10-social-and-interpretive-traditions.html). See [11.0 Comparative Analysis of Intellectual Traditions](11-0-comparative-analysis-of-intellectual-traditions.html).

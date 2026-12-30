@@ -54,6 +54,10 @@ folder: contents
 
 [**10.11  From a record to a decision**](10-11-worked-sequence-from-a-record-to-a-decision.html#1011-worked-sequence-from-a-record-to-a-decision)	673
 
+[**11.0  Comparative Analysis of Intellectual Traditions**](11-0-comparative-analysis-of-intellectual-traditions.html) — new in v3.1 (draft for authorial review)
+
+[11.1 Purpose, scope, and methodology of comparative inquiry](11-1-purpose-scope-and-methodology-of-comparative-inquiry.html) · [11.2 Philosophy and epistemology](11-2-philosophy-and-epistemology.html) · [11.3 Logic and argumentation](11-3-logic-and-argumentation.html) · [11.4 Philosophy of science](11-4-philosophy-of-science.html) · [11.5 Systems and cybernetic traditions](11-5-systems-and-cybernetic-traditions.html) · [11.6 Critical and dialectical traditions](11-6-critical-and-dialectical-traditions.html) · [11.7 Engineering and design traditions](11-7-engineering-and-design-traditions.html) · [11.8 Management and organizational traditions](11-8-management-and-organizational-traditions.html) · [11.9 Decision and mathematical traditions](11-9-decision-and-mathematical-traditions.html) · [11.10 Social and interpretive traditions](11-10-social-and-interpretive-traditions.html) · [11.11 Comparative methodological synthesis](11-11-comparative-methodological-synthesis.html) · [11.12 Reflexive analysis of Critical Technical Pluralism](11-12-reflexive-analysis-of-critical-technical-pluralism.html)
+
 [**Conclusion**](conclusion.html#conclusion)	677
 
 [**Appendix A  /  Fifteen extensions**](appendix-a-reference-index-for-the-fifteen-extensions.html#appendix-a--reference-index-for-the-fifteen-extensions)	678
