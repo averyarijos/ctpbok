@@ -44,3 +44,16 @@ Before migrations and weekly, export D1 to a protected local file: `npx wrangler
 - No CAPTCHA/device reputation or distributed abuse mitigation; authenticated spam is queued and rate-limited. Large traffic can exhaust free quotas. Pagination is bounded; heavy usage requires query profiling and policy.
 - Snapshot quote anchoring is manual/version-aware, not a corpus-wide live inline overlay or automatic cross-version reanchoring. Peer reviews are single per reviewer per contribution. Moderator audit is application-level, not tamper-evident. ARR drafts require separate author review/integration.
 - User deletion and retention policy require operational procedures and legal/privacy review; self-service export, withdrawal and directory visibility are implemented. GitHub account recovery/compromise remains a dependency; enable MFA/passkeys for owner.
+
+## Workspace review application
+
+The additive Workspace extension is served at `/workspace/` on the same
+Worker. See [engineering review and deployment gates](../../docs/ctpbok-workspace.md)
+and [Workspace API](API.md#workspace-versioned-inquiry-api-review-baseline).
+Migration `0003_workspace_documents.sql` must be applied **only in an
+authorized development/staging database** during review. The configuration
+in `wrangler.toml` names existing production resources; do not run remote
+migration or deploy without explicit approval. No new service or AI API is
+required. Run `npm test`, and after installing the Playwright browser,
+`npm run test:browser`. Local tests exercise SQLite through a D1-shaped
+adapter; staging must independently test actual D1 and OAuth behavior.

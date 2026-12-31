@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light dark"><title>CTPBOK Workspace</title><link rel="stylesheet" href="/workspace/workspace.css"><script type="module" src="/workspace/workspace.js"></script></head>
+<body>
+<a class="skip" href="#main">Skip to workspace</a>
+<header class="top"><a class="brand" href="/workspace/"><span class="brandmark">⊞</span> CTPBOK <strong>Workspace</strong></a><div class="navlinks"><a href="https://ctpbok.org/">Reference</a><a href="/">Social</a></div><span class="stretch"></span><button id="command" title="Command palette (Ctrl+K)">Commands <kbd>Ctrl K</kbd></button><button id="theme" aria-label="Toggle appearance">◐</button><span id="identity"></span></header>
+<div class="layout">
+  <aside class="sidebar" aria-label="Inquiry navigation"><div class="pane-title"><h2>Inquiries</h2><button id="create" class="primary" type="button">+ New</button></div><label class="sr-only" for="filter">Filter inquiries</label><input id="filter" placeholder="Find inquiry…" autocomplete="off"><div id="inquiries"></div><button id="more" hidden>Load more inquiries</button><div class="rule"></div><nav id="modules" aria-label="Workspace modules"></nav><div class="rule"></div><button id="import" class="quiet">Import inquiry package</button><input id="file" type="file" accept=".json,application/json" hidden></aside>
+  <main id="main" tabindex="-1"><div id="notice" role="status" aria-live="polite"></div><div id="view"><p>Loading Workspace…</p></div></main>
+  <aside class="context" id="context" aria-label="Contextual reference"><div class="pane-title"><h2>Reference context</h2></div><div id="reference"></div></aside>
+</div>
+<footer><span>Private inquiries by default. Workspace content is separate from the authoritative reference.</span><span>CTPBOK Workspace · development review</span></footer>
+<dialog id="modal" aria-labelledby="modal-title"><form id="modal-form"><div class="pane-title"><h2 id="modal-title"></h2><button id="dismiss" type="button" aria-label="Close dialog">×</button></div><div id="fields"></div><p id="error" role="alert"></p><div class="actions"><button id="cancel" type="button">Cancel</button><button id="submit" class="primary" type="submit">Save</button></div></form></dialog>
+<dialog id="palette" aria-labelledby="palette-title"><h2 id="palette-title">Command palette</h2><label for="command-search" class="sr-only">Search commands</label><input id="command-search" placeholder="Search modules and actions" autocomplete="off"><div id="commands"></div><button id="close-palette">Close</button></dialog>
+</body></html>

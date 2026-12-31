@@ -1,0 +1,27 @@
+name: Workspace checks
+on:
+  pull_request:
+    paths:
+      - 'tools/ctpbok-social/**'
+      - 'data/v3.0-dev/operations/**'
+      - '.github/workflows/workspace-checks.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  workspace:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: tools/ctpbok-social
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: npm install --ignore-scripts
+      - run: npm run build:registry
+      - run: git diff --exit-code -- public/workspace/registry public/workspace/schema.json src/workspace-registry.mjs
+      - run: npm test
+      - run: npx playwright install --with-deps chromium
+      - run: npm run test:browser
