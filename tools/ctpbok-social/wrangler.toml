@@ -18,3 +18,5 @@ database_id = "968eae5e-882b-4db0-9531-b1fdc44cb71f"
 migrations_dir = "migrations"
 [triggers]
 crons = ["17 3 * * *"]
+
+# Staging acceptance: deploy only through the guarded staging build.
