@@ -7,7 +7,7 @@
     "test": "node --test test/worker.test.mjs test/workspace.test.mjs test/workspace-conflict.test.mjs",
     "dev": "wrangler dev",
     "migrate:local": "wrangler d1 migrations apply DB --local",
-    "test:browser": "node --test test/workspace-browser.test.mjs",
+    "test:browser": "node --test --test-force-exit test/workspace-browser.test.mjs",
     "build:registry": "node build-workspace-registry.mjs"
   },
   "devDependencies": {
