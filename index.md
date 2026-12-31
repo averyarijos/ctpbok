@@ -6,6 +6,13 @@ permalink: index.html
 folder: site
 ---
 
+<a class="mcp-banner" href="https://ctpbok-social.averyarijos.workers.dev/">
+<span class="mcp-eyebrow">Work in progress · CTPBOK Social</span>
+<span class="mcp-title">CTPBOK Social is live — and still being built</span>
+<span class="mcp-body">CTPBOK Social is the companion social workspace for this reference: a place to discuss sections, claims, evidence, and open questions; organize collective inquiry that preserves independent observations and minority accounts; develop contributions for structured peer review; assemble reading-list collections; follow other researchers' work; and, once signed in, keep private inquiry workspaces. It is a work in progress and is being integrated slowly into the main CTPBOK architecture, so expect some empty sections, changing features, and rough edges for now. Community discussion and contributions there remain separate from the authoritative corpus — nothing posted there is an author-approved revision unless it is reviewed and incorporated through the CTPBOK's normal versioned process. Sign-in is with GitHub.</span>
+<span class="mcp-cta">Visit CTPBOK Social →</span>
+</a>
+
 <section class="diff-lead" aria-labelledby="what-makes-this-different">
 <p class="diff-eyebrow">Why this reference exists</p>
 <h2 class="diff-title" id="what-makes-this-different">What makes this system different</h2>
