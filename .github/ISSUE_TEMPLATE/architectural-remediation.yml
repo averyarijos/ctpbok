@@ -1,0 +1,30 @@
+name: Architectural remediation
+description: Propose work on an existing ARR package or identify a new architectural weakness
+title: "[ARR] "
+body:
+  - type: input
+    id: package
+    attributes:
+      label: Work package or new criticism
+      description: ARR identifier, or section/source for a new criticism
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence and architectural impact
+      description: Include source links, contrary evidence, affected parameters and uncertainty.
+    validations:
+      required: true
+  - type: textarea
+    id: remediation
+    attributes:
+      label: Proposed remediation and acceptance criteria
+      description: Include alternatives, dependencies, cost and a falsification or reopening condition.
+    validations:
+      required: true
+  - type: textarea
+    id: roles
+    attributes:
+      label: Responsibility and independent verification
+      description: Name proposed roles only with their consent; do not include private participant information.

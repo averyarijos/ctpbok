@@ -1,0 +1,75 @@
+---
+title: "Architectural Remediation Register"
+keywords: CTPBOK, governance, remediation, constitutive revision, priorities, RACI
+sidebar: mydoc_sidebar
+permalink: /architectural-remediation.html
+folder: site
+---
+<link rel="stylesheet" href="{{ '/assets/css/remediation.css' | relative_url }}">
+{% assign arr = site.data.remediation %}
+{% assign packages = arr.packages | sort: 'sequence' %}
+{% assign p1 = packages | where: 'priority', 'P1' %}
+{% assign proposed = packages | where: 'status', 'proposed' %}
+{% assign accepted_count = 0 %}
+{% assign all_sources = '' | split: ',' %}
+{% assign all_cross = '' | split: ',' %}
+{% assign all_r = '' | split: ',' %}
+{% for package in packages %}
+  {% assign all_sources = all_sources | concat: package.sources %}
+  {% assign all_cross = all_cross | concat: package.cross %}
+  {% assign all_r = all_r | concat: package.r %}
+  {% if package.status == 'implemented' or package.status == 'published' or package.status == 'deposited' or package.status == 'monitored' %}{% assign accepted_count = accepted_count | plus: 1 %}{% endif %}
+{% endfor %}
+{% assign all_sources = all_sources | uniq %}
+{% assign all_cross = all_cross | uniq %}
+{% assign all_r = all_r | uniq %}
+<section class="arr" id="arr-register" aria-label="Architectural remediation register">
+  <p class="arr-intro">Operational work packages for the architectural criticisms and unresolved questions in Sections 12 and 13. The <a href="{{ '/12-11-constitutive-revision-register-and-architectural-traceability.html' | relative_url }}">constitutive revision register</a> remains the intellectual source of record; this tool tracks decisions, evidence, responsibilities and implementation.</p>
+  <div class="arr-summary" aria-label="Register summary">
+    <div><span>Work packages</span><strong>{{ packages.size }}</strong></div>
+    <div><span>Critical priority</span><strong>{{ p1.size }}</strong></div>
+    <div><span>Proposed</span><strong>{{ proposed.size }}</strong></div>
+    <div><span>Implemented</span><strong>{{ accepted_count }}</strong></div>
+  </div>
+  <p class="arr-note">Priorities are provisional analytical judgments. Accountable custodian and functional roles are proposed; verification requires independent evidence. The register does not assert that any underlying criticism has been resolved.</p>
+  <nav class="arr-nav" aria-label="Register views"><a href="#arr-backlog">Backlog</a><a href="#arr-method">Prioritization</a><a href="#arr-governance">Governance</a><a href="#arr-sources">Sources</a></nav>
+  <h2 id="arr-backlog">Remediation backlog</h2>
+  <div class="arr-controls" hidden>
+    <label for="arr-query">Search<input id="arr-query" type="search" placeholder="Title, identifier, source, requirement"></label>
+    <label for="arr-priority">Priority<select id="arr-priority"><option value="">All</option><option>P1</option><option>P2</option><option>P3</option><option>P4</option></select></label>
+    <label for="arr-status">Status<select id="arr-status"><option value="">All</option>{% assign statuses = packages | map: 'status' | uniq | sort %}{% for status in statuses %}<option value="{{ status | escape }}">{{ status | replace: '-', ' ' | capitalize }}</option>{% endfor %}</select></label>
+    <label for="arr-order">Order<select id="arr-order"><option value="sequence">Dependency sequence</option><option value="score">Priority score</option><option value="id">Identifier</option></select></label>
+    <button type="button" id="arr-reset">Reset</button>
+  </div>
+  <p id="arr-count" class="arr-count" aria-live="polite">{{ packages.size }} work packages</p>
+  <div id="arr-list">
+  {% for item in packages %}
+    <details class="arr-item" id="{{ item.id | downcase }}" data-id="{{ item.id }}" data-priority="{{ item.priority }}" data-status="{{ item.status }}" data-score="{{ item.score }}" data-sequence="{{ item.sequence }}">
+      <summary>
+        <span class="arr-seq">{{ item.sequence }}</span>
+        <span class="arr-item-title"><span class="arr-id">{{ item.id }}</span><strong>{{ item.title | escape }}</strong><small>{{ item.status | replace: '-', ' ' | capitalize }}{% if item.prerequisites.size > 0 %} · After {{ item.prerequisites | join: ', ' }}{% else %} · No prerequisites{% endif %}</small></span>
+        <span class="arr-priority" data-priority="{{ item.priority }}">{{ item.priority }} <b>{{ item.score }}</b><small>/100</small></span>
+      </summary>
+      <div class="arr-detail">
+        <div class="arr-two"><section><h3>Remediation requirement</h3><p>{{ item.requirement | escape }}</p><h3>Acceptance criteria</h3><p>{{ item.acceptance | escape }}</p><h3>Priority rationale</h3><p>{{ item.basis | escape }}</p><p class="arr-muted">{{ item.evidence | escape }}</p><div class="arr-scores">{% for criterion in arr.method.labels %}<span>{{ criterion }} <b>{% assign criterion_index = forloop.index0 %}{{ item.criteria[criterion_index] }}/5</b></span>{% endfor %}</div></section>
+        <section><h3>RACI-V</h3><dl class="arr-raci"><dt>Responsible</dt><dd>{{ item.responsible | escape }}</dd><dt>Accountable</dt><dd>{{ item.accountable | escape }}</dd><dt>Consulted</dt><dd>{{ item.consulted | escape }}</dd><dt>Informed</dt><dd>{{ item.informed | escape }}</dd><dt>Verifier</dt><dd>{{ item.verifier | escape }}</dd></dl></section></div>
+        <h3>Dependencies and traceability</h3>
+        {% if item.prerequisites.size > 0 %}<p>Prerequisites: {% for dep in item.prerequisites %}<a class="arr-chip" href="#{{ dep | downcase }}">{{ dep }}</a> {% endfor %}</p>{% endif %}
+        {% assign refs = item.sources | concat: item.cross | concat: item.r %}
+        {% if refs.size > 0 %}<p class="arr-chip-list">{% for ref in refs %}{% assign anchor = ref | downcase | replace: '.', '-' %}<a class="arr-chip" href="{{ '/12-11-constitutive-revision-register-and-architectural-traceability.html' | relative_url }}#{{ anchor }}">{{ ref }}</a>{% endfor %}</p>{% endif %}
+        {% if item.parameters.size > 0 %}<p class="arr-muted">Constitutive parameters: {{ item.parameters | join: ', ' }} · <a href="{{ '/12-6-constitutive-parameter-analysis.html' | relative_url }}">Parameter analysis</a></p>{% endif %}
+        <p class="arr-chip-list">{% for sid in item.sections %}{% assign section = arr.sections[sid] %}<a class="arr-chip" href="{{ section.url | relative_url }}" title="{{ section.title | escape }}">§{{ sid }}</a>{% endfor %}</p>
+        {% if item.additional.size > 0 %}<ul>{% for finding in item.additional %}{% assign section = arr.sections[finding.section] %}<li><a href="{{ section.url | relative_url }}">{{ finding.id }}</a> — {{ finding.title | escape }}</li>{% endfor %}</ul>{% endif %}
+        <h3>Decision and execution</h3><p>Decision: {{ item.decision | default: 'Not recorded' | escape }} · Review date: {{ item.reviewDate | default: 'Not assigned' | escape }} · Independent reviewer: {{ item.reviewer | default: 'Not assigned' | escape }}</p>
+        {% if item.verification %}<p>Verification: {{ item.verification | escape }}</p>{% endif %}{% if item.reopenTrigger %}<p>Reopening trigger: {{ item.reopenTrigger | escape }}</p>{% endif %}
+        {% if item.githubIssue %}<p><a href="https://github.com/{{ site.repository }}/issues/{{ item.githubIssue }}">Execution issue #{{ item.githubIssue }}</a></p>{% else %}{% assign issue_title = item.id | append: ': ' | append: item.title | url_encode %}{% assign issue_body = 'Work package: ' | append: item.id | append: '. Reference the ARR record, evidence, dependency impact and acceptance criteria.' | url_encode %}<p><a href="https://github.com/{{ site.repository }}/issues/new?title={{ issue_title }}&amp;body={{ issue_body }}">Propose an execution issue on GitHub</a> <span class="arr-muted">— opens a draft; does not submit it.</span></p>{% endif %}
+        {% if item.implementationPR %}<p><a href="https://github.com/{{ site.repository }}/pull/{{ item.implementationPR }}">Implementation PR #{{ item.implementationPR }}</a></p>{% endif %}
+      </div>
+    </details>
+  {% endfor %}
+  </div>
+  <section class="arr-panel" id="arr-method"><h2>Prioritization methodology</h2><p>Weighted ordinal score: sum of weight × criterion rating ÷ 5. {{ arr.method.scale | escape }}</p><div class="arr-weights">{% for label in arr.method.labels %}<div><strong>{{ label }}</strong><span>{% assign weight_index = forloop.index0 %}{{ arr.method.weights[weight_index] }}%</span></div>{% endfor %}</div><p>{{ arr.method.thresholds | escape }}</p><p>Dependency sequence is a topological ordering of the backlog, selecting the highest-scoring eligible item first. It is a decision/design queue, not a delivery deadline or universal serial plan.</p><p class="arr-muted">Methodological grounding: {{ arr.method.source | escape }}.</p></section>
+  <section class="arr-panel" id="arr-governance"><h2>Governance and lifecycle</h2><p>{{ arr.method.lifecycle | escape }}</p><p>RACI-V distinguishes execution, decision authority, consultation, communication and independent verification. Record evidence, adverse findings, dissent, uncertainty and review dates before closing a package. A merged PR is not independent validation. GitHub issues coordinate work; the version-controlled ARR record governs formal lifecycle status.</p><h3>Systemic trade-offs</h3><ul>{% for constraint in arr.constraints %}<li>{{ constraint | escape }}</li>{% endfor %}</ul></section>
+  <section class="arr-panel" id="arr-sources"><h2>Source coverage</h2><p>All {{ all_sources.size }} tradition criticisms, {{ all_cross.size }} cross-cutting entries and {{ all_r.size }} carried-forward R-items in §12.11 are mapped. Section 13 findings and proposals are linked separately in each relevant package. The register does not duplicate original criticism text.</p><p>Analysis baseline: <a href="https://github.com/{{ site.repository }}/commit/{{ arr.analysis_baseline }}">{{ arr.analysis_baseline | slice: 0, 8 }}</a> · Reconciled review baseline: <a href="https://github.com/{{ site.repository }}/commit/{{ arr.review_baseline }}">{{ arr.review_baseline | slice: 0, 8 }}</a>.</p><p><a href="{{ '/network-analysis.html' | relative_url }}">Explore the criticism network</a> · <a href="{{ '/13-12-positioning-statement-unresolved-questions-and-controlled-vocabulary.html' | relative_url }}">Section 13.12</a> · <a href="https://github.com/{{ site.repository }}/blob/main/_data/remediation.json">Operational record in GitHub</a></p></section>
+</section>
+<script src="{{ '/assets/js/remediation.js' | relative_url }}" defer></script>

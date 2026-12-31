@@ -15,6 +15,9 @@ entries:
     - title: Network Analysis
       url: /network-analysis.html
       output: web
+    - title: Architectural Remediation Register
+      url: /architectural-remediation.html
+      output: web
     - title: Install & offline use
       url: /install-ctpbok.html
       output: web
