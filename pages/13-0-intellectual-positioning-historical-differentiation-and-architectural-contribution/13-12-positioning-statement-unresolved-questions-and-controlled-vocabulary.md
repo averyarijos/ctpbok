@@ -40,6 +40,10 @@ The pattern is consistent: clauses describing the reference's *form* survive bec
 
 This statement was adopted by the author as their own positioning on December 30, 2026. Adoption is authorial ratification, not peer validation: its distinctiveness claims remain hypotheses awaiting comparative validation. Propagation to the Introduction, site framing, and summaries should proceed through the ordinary revision mechanism rather than silent substitution, so the change itself is traceable.
 
+## Philosophical interpretation of the positioning statement
+
+On December 31, 2026, the author directed a revision of the web edition's philosophical framing: CTP is a philosophy of architecture, and the CTPBOK is its organized, domain-general reference architecture of intellectual inquiry. Architecture concerns the consequential constitution and interdependence of configurations, the principles governing their relations, and the evaluation of alternative arrangements under material, epistemic, and normative constraints. Architecting, detailed design, and engineering realization are distinguishable but related activities. Systems engineering and systems science remain important antecedents; the wider philosophical scope neither subsumes their expertise nor claims superiority over them. The canonical December 30 statement above remains the bounded claim about the reference's form, contribution, and untested distinctiveness. This revision is recorded in [Appendix C](appendix-c-document-history-and-editorial-notes.html), without altering the deposited edition or implementing any of the proposed register entries.
+
 ## Unresolved questions
 
 1. Does finer operational granularity actually improve selection and judgment, or does it mainly increase the cost of finding the relevant operation? What grain would the evidence support if 143 is wrong?

@@ -16,7 +16,7 @@ folder: key-terms-and-conventions
 
 **Figure 0.5**   The section number connects the figure to the full discussion. The caption explains how to interpret the example.
 
-Critical Technical Pluralism (CTP) addresses the choice of methods. The CTP Body of Knowledge (CTPBOK), in turn, organizes the capabilities a practitioner can draw on when making that choice.
+Critical Technical Pluralism (CTP) is a [philosophy of architecture](introduction-to-the-critical-technical-pluralism-body-of-knowledge-ctpbok.html#the-ctpbok-as-a-philosophy-of-architecture) expressed at the methodological level through the choice and combination of methods. The CTP Body of Knowledge (CTPBOK), in turn, organizes the capabilities a practitioner can draw on when making that choice. The key distinction is that **architecture** concerns the consequential configuration of a whole, **architecting** concerns examining and choosing that configuration, **design** elaborates particular arrangements, and **engineering** realizes, verifies, and sustains solutions under concrete constraints. These activities overlap; none exhausts the others.
 
 | **Term** | **Meaning in this guide** |
 | --- | --- |

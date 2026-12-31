@@ -22,7 +22,7 @@ Critical Technical Pluralism draws upon a broad range of intellectual traditions
 
 - Systems thinking and complexity science.
 
-- Engineering and design science.
+- Architecture, architectural reasoning, systems engineering, and design science.
 
 - Management science and operations research.
 
@@ -42,6 +42,6 @@ The CTPBOK does not claim that the intellectual operations it organizes are whol
 
 Its intended contribution lies principally elsewhere: in their systematic organization, methodological articulation, contextual selection, and operational elaboration, and in their integration within a general architecture of inquiry.
 
-CTP consequently treats established bodies of knowledge as complementary resources, rather than as intellectual competitors that must be displaced.
+This positioning as a philosophy of architecture preserves these traditions as antecedents and complementary disciplines rather than redefining all architectural inquiry as engineering or design. CTP consequently treats established bodies of knowledge as complementary resources, rather than as intellectual competitors that must be displaced.
 
 *Cross-reference: [Section 13, Intellectual Positioning, Historical Differentiation, and Architectural Contribution](13-0-intellectual-positioning-historical-differentiation-and-architectural-contribution.html) examines this relationship historically and comparatively, including the critical systems thinking and multimethodology antecedents Section 11 omitted, and states the positioning claim in a form evidence could refute.*

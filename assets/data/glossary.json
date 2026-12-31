@@ -2837,8 +2837,8 @@
    "architectures",
    "architectural"
   ],
-  "definition": "Architecture describes how the parts of a design fit together, where decisions occur and how information or resources pass between parts.",
-  "distinction": "How parts, decisions, and flows fit together, not only buildings or software.",
+  "definition": "Architecture describes the consequential configuration of a whole: its elements, dependency relations, interfaces, governing principles, and the ways information, authority, or resources pass between them. It can characterize an existing, historically emergent, or proposed arrangement.",
+  "distinction": "Architecture concerns the constitution of a whole; architecting addresses its consequential choices, design elaborates arrangements, and engineering realizes and verifies solutions under constraints.",
   "url": "a-glossary-index.html#glossary-architecture",
   "mark": true,
   "schools": [

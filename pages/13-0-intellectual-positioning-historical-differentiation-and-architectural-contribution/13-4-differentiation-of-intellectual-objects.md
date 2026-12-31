@@ -18,6 +18,10 @@ Section 13 exists to position the CTPBOK without manufactured originality. That 
 
 The proposition is plausible, quotable, and — in its unqualified form — not defensible. This page states where it holds, where it breaks down, and what bounded reformulation survives. The verdict is provisional and for authorial review; the facts about systems engineering's own standards and bodies of knowledge on which it rests are established and cited.
 
+## Architecture, design, and engineering
+
+The comparison below concerns the intellectual objects of systems engineering and CTPBOK, not a claim that architecture is a subset of systems engineering or that architecting is synonymous with design. CTP's philosophy of architecture examines the constitution and governing relations of configurations, whether deliberately created or historically emergent. Architecting an inquiry allocates consequential responsibilities, functions, dependencies, and interfaces; design elaborates particular ways to realize a configuration; engineering supplies the methods and evidence needed to realize, integrate, verify, and sustain engineered systems. These are overlapping concerns, not a hierarchy of professions or an assertion that all phenomena are engineered. The CTPBOK compares with systems engineering here because of actual methodological affinities, while its philosophical object is broader.
+
 ## Four levels of intellectual object
 
 The proposition can be made precise by distinguishing four levels at which intellectual work takes an object:

@@ -29,7 +29,7 @@ The reciprocal criticisms of the traditions in this school are adjudicated in [1
 ## All 96 terms from this school
 
 - [Acceptance criteria](a-glossary-index.html#glossary-acceptance-criteria) — Acceptance criteria are the stated conditions a result must meet to be accepted as complete, such as accuracy limits, required features, or response times.
-- [Architecture](a-glossary-index.html#glossary-architecture) — Architecture describes how the parts of a design fit together, where decisions occur and how information or resources pass between parts.
+- [Architecture](a-glossary-index.html#glossary-architecture) — Architecture describes the consequential configuration of a whole: its elements, dependency relations, interfaces, governing principles, and the ways information, authority, or resources pass between them. It can characterize an existing, historically emergent, or proposed arrangement.
 - [Automation](a-glossary-index.html#glossary-automation) — Automation means having machines or software carry out tasks previously done by people, following rules or learned patterns.
 - [Backup](b-glossary-index.html#glossary-backup) — A backup is a spare copy, person, supply, or pathway kept so work can continue if the main one fails.
 - [Bottleneck](b-glossary-index.html#glossary-bottleneck) — The point that limits the rate at which work passes through a system.

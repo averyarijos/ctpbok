@@ -370,3 +370,8 @@ is approved, merged, and deposited.
 A v3.1 deposit should therefore regenerate PDF, EPUB, and Obsidian corpus
 from the merged site (body + Section 11 + 715-term glossary + school
 indexes), with a validation document, following the v3.0 package pattern.
+
+## December 31, 2026 — philosophical positioning (substantive web-edition text)
+
+- Author-directed revision of the framing from a philosophy of systems engineering to a philosophy of architecture. The homepage, Introduction and related orientation articles, Conclusion, reference architecture, §5.5, Sections 13.0, 13.4, 13.8 and 13.12, README, metadata, title page, key terms, architecture glossary and its machine-readable mirror, and Appendix C are aligned. Systems engineering remains a legitimate antecedent and application discipline; architecting, design, and engineering are distinguished without ranking them. Dependency, coordination, material conditions, pluralism, tradeoffs, and recursive revision remain central. The previous entry records the earlier positioning as history, not the current philosophical claim.
+- No numbered domains, components or operations are added, removed or renumbered; the existing Section 12 proposals and unmet comparative validation are unchanged. Search content and offline manifest regenerate with the Jekyll site; the app-shell version is advanced to refresh cached homepage content. The deposited Version 3.0 PDF, EPUB and Obsidian corpus are unchanged; carry the substantive revision forward in a future versioned deposit.

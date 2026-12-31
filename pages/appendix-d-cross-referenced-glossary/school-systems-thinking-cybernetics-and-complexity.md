@@ -30,7 +30,7 @@ The reciprocal criticisms of the traditions in this school are adjudicated in [1
 
 - [Accumulation](a-glossary-index.html#glossary-accumulation) — The buildup of a quantity over time as additions exceed removals.
 - [Adaptation](a-glossary-index.html#glossary-adaptation) — Adaptation is the revision of an arrangement in response to experience or changing conditions.
-- [Architecture](a-glossary-index.html#glossary-architecture) — Architecture describes how the parts of a design fit together, where decisions occur and how information or resources pass between parts.
+- [Architecture](a-glossary-index.html#glossary-architecture) — Architecture describes the consequential configuration of a whole: its elements, dependency relations, interfaces, governing principles, and the ways information, authority, or resources pass between them. It can characterize an existing, historically emergent, or proposed arrangement.
 - [Arrangement](a-glossary-index.html#glossary-arrangement) — How parts, roles, rules, and resources are organized in a particular case, such as a staffing pattern or ownership structure.
 - [Bottleneck](b-glossary-index.html#glossary-bottleneck) — The point that limits the rate at which work passes through a system.
 - [Boundary](b-glossary-index.html#glossary-boundary) — A boundary sets the people, processes, places and time periods an inquiry includes.
