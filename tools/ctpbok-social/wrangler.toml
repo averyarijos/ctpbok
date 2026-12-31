@@ -8,12 +8,12 @@ binding = "ASSETS"
 run_worker_first = true
 [vars]
 # Configure the exact HTTPS origin before running remotely.
-APP_ORIGIN = "https://social.ctpbok.org"
+APP_ORIGIN = "https://ctpbok-social.averyarijos.workers.dev"
 GITHUB_CLIENT_ID = "CONFIGURE_ME"
 [[d1_databases]]
 binding = "DB"
 database_name = "ctpbok-social"
-database_id = "00000000-0000-0000-0000-000000000000"
+database_id = "8057d9c6-c8f3-4c17-9c8e-3b9181c38a5e"
 migrations_dir = "migrations"
 
 [triggers]
