@@ -10,7 +10,7 @@ folder: 12-0-constitutive-reconfiguration-and-meta-methodological-adjudication
 
 [12.0 Constitutive Reconfiguration and Meta-Methodological Adjudication](12-0-constitutive-reconfiguration-and-meta-methodological-adjudication.html) › [12.4 Adjudication of criticisms from intellectual traditions](12-4-adjudication-of-criticisms-from-intellectual-traditions.html) › [11.10 Social and interpretive traditions](11-10-social-and-interpretive-traditions.html)
 
-This page adjudicates the reciprocal critique in [11.10.7 Ethics and political philosophy](tradition-ethics-and-political-philosophy.html), in the field [11.10 Social and interpretive traditions](11-10-social-and-interpretive-traditions.html). Section 12 is published in the web edition (December 30, 2026) and awaits a versioned deposit; the Zenodo Version 3.0 deposit remains the authoritative deposited edition. Nothing proposed here is author-approved or implemented. Related vocabulary: [Ethics and political philosophy](school-ethics-and-political-philosophy.html). Register entry: [CR-11.10.7](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-10-7).
+This page adjudicates the reciprocal critique in [11.10.7 Ethics and political philosophy](tradition-ethics-and-political-philosophy.html), in the field [11.10 Social and interpretive traditions](11-10-social-and-interpretive-traditions.html). Related vocabulary: [Ethics and political philosophy](school-ethics-and-political-philosophy.html). Register entry: [CR-11.10.7](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-10-7).
 
 ## 1. The strongest defensible criticism
 
@@ -52,7 +52,7 @@ Normative claims require argumentative, not empirical, warrant: premises stated,
 
 ## 10. Provisional disposition
 
-**Refine and extend; defer the substantive choice.** Refine the foundational text to argue for pluralism, transparency, and revisability with their limits, extend §6.6 and §6.10 with non-tradeable constraints and a standing rule, and defer adoption of substantive normative foundations pending authorial decision, proposed as [CR-11.10.7](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-10-7). Proposed, not approved, not implemented.
+**Refine and extend; defer the substantive choice.** Refine the foundational text to argue for pluralism, transparency, and revisability with their limits, extend §6.6 and §6.10 with non-tradeable constraints and a standing rule, and defer adoption of substantive normative foundations pending authorial decision, proposed as [CR-11.10.7](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-10-7).
 
 ## References
 

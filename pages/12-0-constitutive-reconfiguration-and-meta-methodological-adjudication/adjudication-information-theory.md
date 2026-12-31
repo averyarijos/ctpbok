@@ -10,7 +10,7 @@ folder: 12-0-constitutive-reconfiguration-and-meta-methodological-adjudication
 
 [12.0 Constitutive Reconfiguration and Meta-Methodological Adjudication](12-0-constitutive-reconfiguration-and-meta-methodological-adjudication.html) › [12.4 Adjudication of criticisms from intellectual traditions](12-4-adjudication-of-criticisms-from-intellectual-traditions.html) › [11.9 Decision and mathematical traditions](11-9-decision-and-mathematical-traditions.html)
 
-This page adjudicates the reciprocal critique in [11.9.7 Information theory](tradition-information-theory.html), within the [11.9 field analysis](11-9-decision-and-mathematical-traditions.html). Related vocabulary sits in [Computation, information and AI](school-computation-information-and-ai.html) and [Statistics, measurement and data](school-statistics-measurement-and-data.html). The register entry is [CR-11.9.7](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-9-7). Section 12 is published in the web edition (December 30, 2026) and awaits a versioned deposit; the Zenodo Version 3.0 deposit remains the authoritative deposited edition. Nothing proposed here is author-approved or implemented.
+This page adjudicates the reciprocal critique in [11.9.7 Information theory](tradition-information-theory.html), within the [11.9 field analysis](11-9-decision-and-mathematical-traditions.html). Related vocabulary sits in [Computation, information and AI](school-computation-information-and-ai.html) and [Statistics, measurement and data](school-statistics-measurement-and-data.html). The register entry is [CR-11.9.7](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-9-7).
 
 ## 1. The strongest defensible criticism
 
@@ -50,7 +50,7 @@ Measurable requirements come first: reader misclassification rates for core dist
 
 ## 10. Provisional disposition
 
-**Refine and investigate further.** Refine terminology for "information" and compression losses in summaries and diagrams; investigate redundancy, transmission error, and learning cost before defending the apparatus at its present size. Recorded as [CR-11.9.7](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-9-7). Proposed, not approved, not implemented. The semantic incompatibility is retained as a boundary, not used as a reason to refuse the measurable parts of the criticism.
+**Refine and investigate further.** Refine terminology for "information" and compression losses in summaries and diagrams; investigate redundancy, transmission error, and learning cost before defending the apparatus at its present size. Recorded as [CR-11.9.7](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-9-7). The semantic incompatibility is retained as a boundary, not used as a reason to refuse the measurable parts of the criticism.
 
 ## References
 

@@ -10,7 +10,7 @@ folder: 12-0-constitutive-reconfiguration-and-meta-methodological-adjudication
 
 [12.0 Constitutive Reconfiguration and Meta-Methodological Adjudication](12-0-constitutive-reconfiguration-and-meta-methodological-adjudication.html) › [12.4 Adjudication of criticisms from intellectual traditions](12-4-adjudication-of-criticisms-from-intellectual-traditions.html) › [11.6 Critical and dialectical traditions](11-6-critical-and-dialectical-traditions.html)
 
-This page adjudicates the reciprocal critique in [11.6.5 Feminist theory](tradition-feminist-theory.html), in the field [11.6 Critical and dialectical traditions](11-6-critical-and-dialectical-traditions.html) and the schools [Critical theory, Marxism and political economy](school-critical-theory-marxism-and-political-economy.html) and [Social theory, institutions and power](school-social-theory-institutions-and-power.html). Section 12 is published in the web edition (December 30, 2026) and awaits a versioned deposit; the Zenodo Version 3.0 deposit remains the authoritative deposited edition. Every revision proposed here is proposed only: not approved, not implemented, and recorded for traceability as [CR-11.6.5](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-6-5).
+This page adjudicates the reciprocal critique in [11.6.5 Feminist theory](tradition-feminist-theory.html), in the field [11.6 Critical and dialectical traditions](11-6-critical-and-dialectical-traditions.html) and the schools [Critical theory, Marxism and political economy](school-critical-theory-marxism-and-political-economy.html) and [Social theory, institutions and power](school-social-theory-institutions-and-power.html). The corresponding register entry is [CR-11.6.5](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-6-5).
 
 ## 1. The strongest defensible criticism
 
@@ -52,7 +52,7 @@ The deficiency claim is verifiable against the corpus: trace whether situatednes
 
 ## 10. Provisional disposition
 
-**Extend** problematization and selection with a proposed standpoint audit of question formation, and **refine** §1.8 toward the embodied, encumbered subject, as recorded in [CR-11.6.5](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-6-5); **investigate further** citation, maintenance labor, and whose experience counts as evidence in the reference itself; **retain** pluralism disciplined by structure, with the incompatibility over substantive commitment stated. All of this is proposed, not approved, and not implemented.
+**Extend** problematization and selection with a proposed standpoint audit of question formation, and **refine** §1.8 toward the embodied, encumbered subject, as recorded in [CR-11.6.5](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-6-5); **investigate further** citation, maintenance labor, and whose experience counts as evidence in the reference itself; **retain** pluralism disciplined by structure, with the incompatibility over substantive commitment stated.
 
 ## References
 

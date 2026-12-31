@@ -10,7 +10,7 @@ folder: 12-0-constitutive-reconfiguration-and-meta-methodological-adjudication
 
 [12.0 Constitutive Reconfiguration and Meta-Methodological Adjudication](12-0-constitutive-reconfiguration-and-meta-methodological-adjudication.html) › [12.4 Adjudication of criticisms from intellectual traditions](12-4-adjudication-of-criticisms-from-intellectual-traditions.html) › [11.9 Decision and mathematical traditions](11-9-decision-and-mathematical-traditions.html)
 
-This page adjudicates the reciprocal critique in [11.9.5 Statistical inference and measurement theory](tradition-statistical-inference-and-measurement-theory.html), within the [11.9 field analysis](11-9-decision-and-mathematical-traditions.html). Related vocabulary sits in [Statistics, measurement and data](school-statistics-measurement-and-data.html). The register entry is [CR-11.9.5](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-9-5). Section 12 is published in the web edition (December 30, 2026) and awaits a versioned deposit; the Zenodo Version 3.0 deposit remains the authoritative deposited edition. Nothing proposed here is author-approved or implemented.
+This page adjudicates the reciprocal critique in [11.9.5 Statistical inference and measurement theory](tradition-statistical-inference-and-measurement-theory.html), within the [11.9 field analysis](11-9-decision-and-mathematical-traditions.html). Related vocabulary sits in [Statistics, measurement and data](school-statistics-measurement-and-data.html). The register entry is [CR-11.9.5](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-9-5).
 
 ## 1. The strongest defensible criticism
 
@@ -50,7 +50,7 @@ First, inter-rater reliability for decisive-uncertainty diagnosis and operation 
 
 ## 10. Provisional disposition
 
-**Investigate further and extend.** Investigate reliability and calibration before extending validation claims, and extend §8.9 with a specified measurement program beginning with inter-rater studies. Recorded as [CR-11.9.5](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-9-5), linked to R-01 and R-06. Proposed, not approved, not implemented. Until such evidence exists, CTP's warrant language should be read as a standard it sets itself, not a property it has demonstrated.
+**Investigate further and extend.** Investigate reliability and calibration before extending validation claims, and extend §8.9 with a specified measurement program beginning with inter-rater studies. Recorded as [CR-11.9.5](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-9-5), linked to R-01 and R-06. Until such evidence exists, CTP's warrant language should be read as a standard it sets itself, not a property it has demonstrated.
 
 ## References
 

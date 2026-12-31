@@ -10,7 +10,7 @@ folder: 12-0-constitutive-reconfiguration-and-meta-methodological-adjudication
 
 [12.0 Constitutive Reconfiguration and Meta-Methodological Adjudication](12-0-constitutive-reconfiguration-and-meta-methodological-adjudication.html) › [12.4 Adjudication of criticisms from intellectual traditions](12-4-adjudication-of-criticisms-from-intellectual-traditions.html) › [11.6 Critical and dialectical traditions](11-6-critical-and-dialectical-traditions.html)
 
-This page adjudicates the reciprocal critique in [11.6.2 The dialectical method](tradition-the-dialectical-method.html), in the field [11.6 Critical and dialectical traditions](11-6-critical-and-dialectical-traditions.html) and the schools [Critical theory, Marxism and political economy](school-critical-theory-marxism-and-political-economy.html) and [Social theory, institutions and power](school-social-theory-institutions-and-power.html). Section 12 is published in the web edition (December 30, 2026) and awaits a versioned deposit; the Zenodo Version 3.0 deposit remains the authoritative deposited edition. Every revision proposed here is proposed only: not approved, not implemented, and recorded for traceability as [CR-11.6.2](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-6-2).
+This page adjudicates the reciprocal critique in [11.6.2 The dialectical method](tradition-the-dialectical-method.html), in the field [11.6 Critical and dialectical traditions](11-6-critical-and-dialectical-traditions.html) and the schools [Critical theory, Marxism and political economy](school-critical-theory-marxism-and-political-economy.html) and [Social theory, institutions and power](school-social-theory-institutions-and-power.html). The corresponding register entry is [CR-11.6.2](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-6-2).
 
 ## 1. The strongest defensible criticism
 
@@ -50,7 +50,7 @@ The dialectical side must specify, for at least one named CTP tension, the mecha
 
 ## 10. Provisional disposition
 
-**Refine** §5.0 with proposed tendency analysis and **extend** reopening conditions to named internal tensions, as recorded in [CR-11.6.2](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-6-2); **investigate further** whether determinate negation can be given a falsifiable methodological form; **retain** the reference architecture meanwhile, explicitly as a dated and revisable organization rather than a permanent one. All of this is proposed, not approved, and not implemented.
+**Refine** §5.0 with proposed tendency analysis and **extend** reopening conditions to named internal tensions, as recorded in [CR-11.6.2](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-6-2); **investigate further** whether determinate negation can be given a falsifiable methodological form; **retain** the reference architecture meanwhile, explicitly as a dated and revisable organization rather than a permanent one.
 
 ## References
 

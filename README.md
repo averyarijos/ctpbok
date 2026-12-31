@@ -1,6 +1,6 @@
 # Welcome to the CTPBOK
 
-**The Critical Technical Pluralism Body of Knowledge (CTPBOK) web edition**, by Avery Rijos. Version 3.0 is the authoritative deposited edition; the web edition runs ahead of that deposit, with Sections 11–13 awaiting a versioned deposit.
+**The Critical Technical Pluralism Body of Knowledge (CTPBOK) web edition**, by Avery Rijos. Version 3.0 is the authoritative deposited edition; the web edition runs ahead of that deposit.
 
 👉 **Read it online: https://ctpbok.org/**
 
@@ -63,18 +63,15 @@ do?" router suggests entry points by situation.
 > **Section 11 (web edition, December 30, 2026):** Section 11, Comparative
 > Analysis of Intellectual Traditions (nine fields, 73 tradition
 > analyses, synthesis, reflexive analysis), plus an MCP server for
-> connecting AI tools to the corpus. Published in the web edition; the
-> Zenodo Version 3.0 deposit remains the authoritative deposited
-> edition until Sections 11–13 are incorporated into a versioned
-> deposit.
+> connecting AI tools to the corpus. Published in the web edition.
 
-> **Section 12 (web edition, December 30, 2026):** Section 12, Constitutive Reconfiguration and Meta-Methodological Adjudication — adjudications of all 73 Section 11 reciprocal criticisms, a constitutive parameter inventory, alternative architectures, and a revision register extending R-01–R-18. Outcomes may be retention, revision, or supersession. Published in the web edition and awaiting a versioned deposit; nothing in §§1–10 is changed by this section, and every register disposition remains proposed, none author-approved or implemented.
+> **Section 12 (web edition, December 30, 2026):** Section 12, Constitutive Reconfiguration and Meta-Methodological Adjudication — adjudications of all 73 Section 11 reciprocal criticisms, a constitutive parameter inventory, alternative architectures, and a revision register extending R-01–R-18. Outcomes may be retention, revision, or supersession. Published in the web edition; nothing in §§1–10 is changed by this section.
 
-> **Section 13 (web edition, December 30, 2026):** Section 13, Intellectual Positioning, Historical Differentiation, and Architectural Contribution — genealogy, differentiation, and positioning of the CTPBOK relative to systems engineering, systems science, and meta-methodological traditions. Published in the web edition and awaiting a versioned deposit, together with Sections 11–12. The Section 13 positioning was adopted by the author as their own positioning on December 30, 2026 (authorial ratification, not peer validation).
+> **Section 13 (web edition, December 30, 2026):** Section 13, Intellectual Positioning, Historical Differentiation, and Architectural Contribution — genealogy, differentiation, and positioning of the CTPBOK relative to systems engineering, systems science, and meta-methodological traditions. Published in the web edition. The Section 13 positioning was adopted by the author as their own positioning on December 30, 2026 (authorial ratification, not peer validation).
 
 ## The authoritative edition
 
-**Version 3.0 is the authoritative deposited edition,** archived on Zenodo as a PDF, an EPUB, an Obsidian corpus, and a validation document. This website is the web edition and now runs ahead of that deposit (Sections 11–13, published December 30, 2026, awaiting a versioned deposit):
+**Version 3.0 is the authoritative deposited edition,** archived on Zenodo as a PDF, an EPUB, an Obsidian corpus, and a validation document. This website is the web edition and now runs ahead of that deposit (Sections 11–13, published December 30, 2026):
 
 - **Version 3.0:** [doi:10.5281/zenodo.25776736](https://doi.org/10.5281/zenodo.25776736)
 - **All versions:** [doi:10.5281/zenodo.25640933](https://doi.org/10.5281/zenodo.25640933)

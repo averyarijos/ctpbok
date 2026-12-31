@@ -10,7 +10,7 @@ folder: 12-0-constitutive-reconfiguration-and-meta-methodological-adjudication
 
 [12.0 Constitutive Reconfiguration and Meta-Methodological Adjudication](12-0-constitutive-reconfiguration-and-meta-methodological-adjudication.html) › [12.4 Adjudication of Criticisms from Intellectual Traditions](12-4-adjudication-of-criticisms-from-intellectual-traditions.html) › [11.7 Engineering and design traditions](11-7-engineering-and-design-traditions.html)
 
-This page adjudicates the reciprocal criticism in [11.7.7 Software engineering and agile methods](tradition-software-engineering-and-agile-methods.html), in the field [11.7 Engineering and design traditions](11-7-engineering-and-design-traditions.html) and the school [Engineering, design and architecture](school-engineering-design-and-architecture.html). Section 12 is published in the web edition (December 30, 2026) and awaits a versioned deposit; the Zenodo Version 3.0 deposit remains the authoritative deposited edition. Nothing proposed here is author-approved or implemented. The register entry is [CR-11.7.7](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-7-7).
+This page adjudicates the reciprocal criticism in [11.7.7 Software engineering and agile methods](tradition-software-engineering-and-agile-methods.html), in the field [11.7 Engineering and design traditions](11-7-engineering-and-design-traditions.html) and the school [Engineering, design and architecture](school-engineering-design-and-architecture.html). The register entry is [CR-11.7.7](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-7-7).
 
 ## 1. The strongest defensible criticism
 
@@ -64,7 +64,7 @@ Evidence required: revisions run against the corpus with breaks reported and adj
 
 ## 10. Provisional disposition
 
-**Refine, and extend.** Provisionally record [CR-11.7.7](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-7-7) as a proposal for a structural regression corpus, a deprecation policy, and an evidence-prioritized revision backlog on a stated cadence, while rejecting velocity metrics and sprint ritual for inquiry. This is proposed for authorial review, not approved or implemented.
+**Refine, and extend.** Provisionally record [CR-11.7.7](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-7-7) as a proposal for a structural regression corpus, a deprecation policy, and an evidence-prioritized revision backlog on a stated cadence, while rejecting velocity metrics and sprint ritual for inquiry. This is proposed for authorial review.
 
 ## References
 

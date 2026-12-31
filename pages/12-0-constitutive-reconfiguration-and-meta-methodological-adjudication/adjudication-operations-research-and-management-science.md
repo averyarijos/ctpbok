@@ -10,7 +10,7 @@ folder: 12-0-constitutive-reconfiguration-and-meta-methodological-adjudication
 
 [12.0 Constitutive Reconfiguration and Meta-Methodological Adjudication](12-0-constitutive-reconfiguration-and-meta-methodological-adjudication.html) › [12.4 Adjudication of criticisms from intellectual traditions](12-4-adjudication-of-criticisms-from-intellectual-traditions.html) › [11.8 Management and organizational traditions](11-8-management-and-organizational-traditions.html)
 
-This page adjudicates the reciprocal critique in [11.8.4 Operations research and management science](tradition-operations-research-and-management-science.html), within [11.8 Management and organizational traditions](11-8-management-and-organizational-traditions.html) and the school [Management, operations and organizations](school-management-operations-and-organizations.html). Section 12 is published in the web edition (December 30, 2026) and awaits a versioned deposit; the Zenodo Version 3.0 deposit remains the authoritative deposited edition. Nothing proposed here is author-approved or implemented. The register entry is [CR-11.8.4](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-8-4).
+This page adjudicates the reciprocal critique in [11.8.4 Operations research and management science](tradition-operations-research-and-management-science.html), within [11.8 Management and organizational traditions](11-8-management-and-organizational-traditions.html) and the school [Management, operations and organizations](school-management-operations-and-organizations.html). The register entry is [CR-11.8.4](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-8-4).
 
 ## 1. The strongest defensible criticism
 
@@ -58,7 +58,7 @@ Three kinds of evidence would settle the matter. First, decision audits: in allo
 
 ## 10. Provisional disposition
 
-**Defer**, **extend**, and **clarify**. Proposed for [CR-11.8.4](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-8-4), not approved and not implemented: state explicit deferral conditions for allocative decisions, require formulation and sensitivity discipline where quantities are claimed, and add model verification and post-implementation audit to §8.9, paired with objective and distributional checks so that deferral does not import the sponsor's standpoint unexamined.
+**Defer**, **extend**, and **clarify**. Proposed for [CR-11.8.4](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-8-4): state explicit deferral conditions for allocative decisions, require formulation and sensitivity discipline where quantities are claimed, and add model verification and post-implementation audit to §8.9, paired with objective and distributional checks so that deferral does not import the sponsor's standpoint unexamined.
 
 ## References
 

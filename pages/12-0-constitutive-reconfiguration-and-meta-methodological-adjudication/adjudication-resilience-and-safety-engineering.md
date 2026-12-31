@@ -10,7 +10,7 @@ folder: 12-0-constitutive-reconfiguration-and-meta-methodological-adjudication
 
 [12.0 Constitutive Reconfiguration and Meta-Methodological Adjudication](12-0-constitutive-reconfiguration-and-meta-methodological-adjudication.html) › [12.4 Adjudication of Criticisms from Intellectual Traditions](12-4-adjudication-of-criticisms-from-intellectual-traditions.html) › [11.7 Engineering and design traditions](11-7-engineering-and-design-traditions.html)
 
-This page adjudicates the reciprocal criticism in [11.7.6 Resilience and safety engineering](tradition-resilience-and-safety-engineering.html), in the field [11.7 Engineering and design traditions](11-7-engineering-and-design-traditions.html) and the school [Engineering, design and architecture](school-engineering-design-and-architecture.html). Section 12 is published in the web edition (December 30, 2026) and awaits a versioned deposit; the Zenodo Version 3.0 deposit remains the authoritative deposited edition. Nothing proposed here is author-approved or implemented. The register entry is [CR-11.7.6](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-7-6), related to R-05 in §11.12.
+This page adjudicates the reciprocal criticism in [11.7.6 Resilience and safety engineering](tradition-resilience-and-safety-engineering.html), in the field [11.7 Engineering and design traditions](11-7-engineering-and-design-traditions.html) and the school [Engineering, design and architecture](school-engineering-design-and-architecture.html). The register entry is [CR-11.7.6](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-7-6), related to R-05 in §11.12.
 
 ## 1. The strongest defensible criticism
 
@@ -66,7 +66,7 @@ Invented probabilities for inquiry hazards would not meet this requirement; qual
 
 ## 10. Provisional disposition
 
-**Extend.** Provisionally record [CR-11.7.6](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-7-6) as a proposal for an inquiry hazard analysis, named defenses with owners and indicators, and a failure-mode and incident registry linked to R-05, with deferral to safety engineering where high-hazard decisions are informed. This is proposed for authorial review, not approved or implemented.
+**Extend.** Provisionally record [CR-11.7.6](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-7-6) as a proposal for an inquiry hazard analysis, named defenses with owners and indicators, and a failure-mode and incident registry linked to R-05, with deferral to safety engineering where high-hazard decisions are informed. This is proposed for authorial review.
 
 ## References
 

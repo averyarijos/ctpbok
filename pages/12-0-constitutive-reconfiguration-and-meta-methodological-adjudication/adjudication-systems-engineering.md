@@ -10,7 +10,7 @@ folder: 12-0-constitutive-reconfiguration-and-meta-methodological-adjudication
 
 [12.0 Constitutive Reconfiguration and Meta-Methodological Adjudication](12-0-constitutive-reconfiguration-and-meta-methodological-adjudication.html) › [12.4 Adjudication of Criticisms from Intellectual Traditions](12-4-adjudication-of-criticisms-from-intellectual-traditions.html) › [11.7 Engineering and design traditions](11-7-engineering-and-design-traditions.html)
 
-This page adjudicates the reciprocal criticism in [11.7.1 Systems engineering](tradition-systems-engineering.html), in the field [11.7 Engineering and design traditions](11-7-engineering-and-design-traditions.html) and the school [Engineering, design and architecture](school-engineering-design-and-architecture.html). Section 12 is published in the web edition (December 30, 2026) and awaits a versioned deposit; the Zenodo Version 3.0 deposit remains the authoritative deposited edition. Nothing proposed here is author-approved or implemented. The register entry is [CR-11.7.1](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-7-1), related to R-05 in §11.12.
+This page adjudicates the reciprocal criticism in [11.7.1 Systems engineering](tradition-systems-engineering.html), in the field [11.7 Engineering and design traditions](11-7-engineering-and-design-traditions.html) and the school [Engineering, design and architecture](school-engineering-design-and-architecture.html). The register entry is [CR-11.7.1](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-7-1), related to R-05 in §11.12.
 
 ## 1. The strongest defensible criticism
 
@@ -66,7 +66,7 @@ Argumentatively, proponents must state the consequence threshold in advance and 
 
 ## 10. Provisional disposition
 
-**Extend.** Provisionally extend CTP with a tiered baseline, decision-trace, and change-impact discipline, recorded as [CR-11.7.1](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-7-1) and linked to R-05, while deferring to systems engineering as governing method for baselined safety-critical delivery. This is proposed for authorial review, not approved or implemented. Retention of the uncontrolled form for consequential inquiry is rejected on the evidence of the text itself.
+**Extend.** Provisionally extend CTP with a tiered baseline, decision-trace, and change-impact discipline, recorded as [CR-11.7.1](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-7-1) and linked to R-05, while deferring to systems engineering as governing method for baselined safety-critical delivery. This is proposed for authorial review. Retention of the uncontrolled form for consequential inquiry is rejected on the evidence of the text itself.
 
 ## References
 

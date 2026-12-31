@@ -10,7 +10,7 @@ folder: 12-0-constitutive-reconfiguration-and-meta-methodological-adjudication
 
 [12.0 Constitutive Reconfiguration and Meta-Methodological Adjudication](12-0-constitutive-reconfiguration-and-meta-methodological-adjudication.html) › [12.4 Adjudication of criticisms from intellectual traditions](12-4-adjudication-of-criticisms-from-intellectual-traditions.html) › [11.3 Logic and argumentation](11-3-logic-and-argumentation.html)
 
-This page adjudicates the reciprocal critique in [11.3.1 Formal logic](tradition-formal-logic.html), in the field [11.3 Logic and argumentation](11-3-logic-and-argumentation.html) and the [Logic and argumentation](school-logic-and-argumentation.html) school. Section 12 is published in the web edition (December 30, 2026) and awaits a versioned deposit; the Zenodo Version 3.0 deposit remains the authoritative deposited edition. Nothing proposed here is author-approved or implemented.
+This page adjudicates the reciprocal critique in [11.3.1 Formal logic](tradition-formal-logic.html), in the field [11.3 Logic and argumentation](11-3-logic-and-argumentation.html) and the [Logic and argumentation](school-logic-and-argumentation.html) school.
 
 ## 1. The strongest defensible criticism
 
@@ -56,7 +56,7 @@ What would settle this is comparative, not rhetorical. Take completed CTP synthe
 
 ## 10. Provisional disposition
 
-**Refine and extend; defer where consequence is the question.** The proposed register entry is [CR-11.3.1](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-3-1): specify semi-formal handoff records for synthesis and adjudication interfaces, fix local semantics for warrant, rebutter, and undercutter, and state explicit deferral to formal logic for formalizable consequence-checking. This is a proposal for authorial review. It is not approved and not implemented. The underlying tension, between checkability and lossy formalization, is preserved rather than reconciled.
+**Refine and extend; defer where consequence is the question.** The proposed register entry is [CR-11.3.1](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-3-1): specify semi-formal handoff records for synthesis and adjudication interfaces, fix local semantics for warrant, rebutter, and undercutter, and state explicit deferral to formal logic for formalizable consequence-checking. This is a proposal for authorial review. The underlying tension, between checkability and lossy formalization, is preserved rather than reconciled.
 
 ## References
 

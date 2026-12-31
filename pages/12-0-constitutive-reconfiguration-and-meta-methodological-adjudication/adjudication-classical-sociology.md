@@ -10,7 +10,7 @@ folder: 12-0-constitutive-reconfiguration-and-meta-methodological-adjudication
 
 [12.0 Constitutive Reconfiguration and Meta-Methodological Adjudication](12-0-constitutive-reconfiguration-and-meta-methodological-adjudication.html) › [12.4 Adjudication of criticisms from intellectual traditions](12-4-adjudication-of-criticisms-from-intellectual-traditions.html) › [11.10 Social and interpretive traditions](11-10-social-and-interpretive-traditions.html)
 
-This page adjudicates the reciprocal critique in [11.10.1 Classical sociology](tradition-classical-sociology.html), in the field [11.10 Social and interpretive traditions](11-10-social-and-interpretive-traditions.html). Section 12 is published in the web edition (December 30, 2026) and awaits a versioned deposit; the Zenodo Version 3.0 deposit remains the authoritative deposited edition. Nothing proposed here is author-approved or implemented, and Version 3.0 remains authoritative. Related vocabulary: [Social theory, institutions and power](school-social-theory-institutions-and-power.html). Register entry: [CR-11.10.1](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-10-1).
+This page adjudicates the reciprocal critique in [11.10.1 Classical sociology](tradition-classical-sociology.html), in the field [11.10 Social and interpretive traditions](11-10-social-and-interpretive-traditions.html). Related vocabulary: [Social theory, institutions and power](school-social-theory-institutions-and-power.html). Register entry: [CR-11.10.1](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-10-1).
 
 ## 1. The strongest defensible criticism
 
@@ -52,7 +52,7 @@ What would settle the matter is comparative, not rhetorical. A proposed check sh
 
 ## 10. Provisional disposition
 
-**Refine and extend; investigate further.** Retain the architecture and the knowing-subject component, refine §1.8 to name institutional formation and credibility distribution explicitly, and extend §10 working forms with an authority-typology and question-formation check, recorded as proposed entry [CR-11.10.1](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-10-1). Whether CTP should adopt a substantive sociology of knowledge is deferred pending application evidence. This disposition is proposed, not approved and not implemented.
+**Refine and extend; investigate further.** Retain the architecture and the knowing-subject component, refine §1.8 to name institutional formation and credibility distribution explicitly, and extend §10 working forms with an authority-typology and question-formation check, recorded as proposed entry [CR-11.10.1](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-10-1). Whether CTP should adopt a substantive sociology of knowledge is deferred pending application evidence.
 
 ## References
 

@@ -10,7 +10,7 @@ folder: 13-0-intellectual-positioning-historical-differentiation-and-architectur
 
 [13.0 Intellectual Positioning, Historical Differentiation, and Architectural Contribution](13-0-intellectual-positioning-historical-differentiation-and-architectural-contribution.html) › 13.6 Critical systems thinking, multimethodology, and the case against distinctiveness
 
-*Status: published in the web edition (December 30, 2026). The Zenodo Version 3.0 deposit remains the authoritative deposited edition; Sections 11–13 await a versioned deposit. AI-assisted elaboration under the author's direction.*
+*Status: published in the web edition (December 30, 2026). AI-assisted elaboration under the author's direction.*
 
 Section 11 analyzed seventy-three intellectual traditions and gave none of them the name critical systems thinking, critical systems practice, total systems intervention, or multimethodology. Adjacent carriers were analyzed — critical systems heuristics, soft systems methodology, second-order cybernetics — but the traditions that most directly anticipated Critical Technical Pluralism's central moves were not confronted as traditions in their own right. That gap is the most serious comparative weakness in the reference as it stands, because these are not distant analogues. They are, on the evidence assembled below, the strongest antecedents CTP has: bodies of work that contextualized method choice, orchestrated heterogeneous methodologies, theorized pluralism philosophically, and practiced reflexivity, decades before the CTPBOK, inside communities that tested the ideas in interventions and argued about them in print.
 

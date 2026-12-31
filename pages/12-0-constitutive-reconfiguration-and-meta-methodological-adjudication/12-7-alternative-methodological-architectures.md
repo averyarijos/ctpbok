@@ -10,7 +10,7 @@ folder: 12-0-constitutive-reconfiguration-and-meta-methodological-adjudication
 
 [12.0 Constitutive Reconfiguration and Meta-Methodological Adjudication](12-0-constitutive-reconfiguration-and-meta-methodological-adjudication.html) › 12.7 Alternative methodological architectures
 
-*Status: published in the web edition (December 30, 2026). The Zenodo Version 3.0 deposit remains the authoritative deposited edition; Sections 11–13 await a versioned deposit. No architecture on this page is adopted. All seven are candidates for authorial review, and Architecture G, supersession and deferral, may be superior for some purposes or broadly.*
+*Status: published in the web edition (December 30, 2026). No architecture on this page is adopted. All seven are candidates for authorial review, and Architecture G, supersession and deferral, may be superior for some purposes or broadly.*
 
 The [parameter inventory](12-6-constitutive-parameter-analysis.html) shows that CTP's choices can be varied one at a time. In practice, changes arrive bundled: a new foundation drags a new architecture behind it, and a new governance model changes what validation can mean. This page therefore constructs seven alternative methodological architectures, ordered roughly from retention through revision to supersession. The ordering is not a ranking. A modest architecture is not thereby timid, and a radical one is not thereby serious; each must earn its place against the criticisms that motivate it, which are adjudicated in [12.4](12-4-adjudication-of-criticisms-from-intellectual-traditions.html) and traced in the [register](12-11-constitutive-revision-register-and-architectural-traceability.html).
 

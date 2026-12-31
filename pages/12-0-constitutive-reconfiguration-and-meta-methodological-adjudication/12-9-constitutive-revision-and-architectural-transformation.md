@@ -10,7 +10,7 @@ folder: 12-0-constitutive-reconfiguration-and-meta-methodological-adjudication
 
 [12.0 Constitutive Reconfiguration and Meta-Methodological Adjudication](12-0-constitutive-reconfiguration-and-meta-methodological-adjudication.html) › 12.9 Constitutive revision and architectural transformation
 
-*Status: published in the web edition (December 30, 2026). The Zenodo Version 3.0 deposit remains the authoritative deposited edition; Sections 11–13 await a versioned deposit. Nothing proposed here is author-approved or implemented unless already true in the corpus.*
+*Status: published in the web edition (December 30, 2026).*
 
 Criticism that cannot change anything is decoration. Sections 12.1–12.8 assemble criticism, classify it, and compare architectures; this section specifies the mechanism by which a criticism, once adjudicated, produces an actual change to the CTPBOK, or a recorded decision not to change it. The mechanism extends §8.5, which requires that pluralism not immunize CTP against criticism and that a category which impedes understanding be revised rather than defended, and §8.9, which makes claims about CTP's contribution comparative and testable. It also operationalizes the register begun in [§11.12](11-12-reflexive-analysis-of-critical-technical-pluralism.html), whose eighteen items R-01–R-18 are proposals, hypotheses, and deficiencies awaiting decision, none of them validated and none silently incorporated.
 

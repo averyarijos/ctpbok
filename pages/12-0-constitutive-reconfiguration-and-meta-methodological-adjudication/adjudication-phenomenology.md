@@ -10,7 +10,7 @@ folder: 12-0-constitutive-reconfiguration-and-meta-methodological-adjudication
 
 [12.0 Constitutive Reconfiguration and Meta-Methodological Adjudication](12-0-constitutive-reconfiguration-and-meta-methodological-adjudication.html) › [12.4 Adjudication of Criticisms from Intellectual Traditions](12-4-adjudication-of-criticisms-from-intellectual-traditions.html) › [11.2 Philosophy and epistemology](11-2-philosophy-and-epistemology.html)
 
-This page adjudicates the reciprocal criticism of Critical Technical Pluralism (CTP) stated in [11.2.4 Phenomenology](tradition-phenomenology.html), in the field [11.2 Philosophy and epistemology](11-2-philosophy-and-epistemology.html) and the [Philosophy and epistemology](school-philosophy-and-epistemology.html) school of thought, with related material in [History, hermeneutics and phenomenology](school-history-hermeneutics-and-phenomenology.html). The corresponding register entry is [CR-11.2.4](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-2-4). Section 12 is published in the web edition (December 30, 2026) and awaits a versioned deposit; the Zenodo Version 3.0 deposit remains the authoritative deposited edition. Nothing proposed here is author-approved or implemented.
+This page adjudicates the reciprocal criticism of Critical Technical Pluralism (CTP) stated in [11.2.4 Phenomenology](tradition-phenomenology.html), in the field [11.2 Philosophy and epistemology](11-2-philosophy-and-epistemology.html) and the [Philosophy and epistemology](school-philosophy-and-epistemology.html) school of thought, with related material in [History, hermeneutics and phenomenology](school-history-hermeneutics-and-phenomenology.html). The corresponding register entry is [CR-11.2.4](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-2-4).
 
 ## 1. The strongest defensible criticism
 
@@ -50,7 +50,7 @@ The criticism would be strengthened by worked cases in which operational framing
 
 ## 10. Provisional disposition
 
-**Disposition: extend.** Extend §3.10 and §1.8 with disciplined first-person and embodied method, and state explicitly where phenomenological description governs and operational decomposition assists. The foundational incompatibility is preserved, not reconciled: for lived meaning, decomposition is not primary. Residual uncertainty concerns how much descriptive method can be specified without becoming another operation list that repeats the original substitution. This disposition is proposed, not approved, and not implemented; it is recorded for authorial review at [CR-11.2.4](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-2-4).
+**Disposition: extend.** Extend §3.10 and §1.8 with disciplined first-person and embodied method, and state explicitly where phenomenological description governs and operational decomposition assists. The foundational incompatibility is preserved, not reconciled: for lived meaning, decomposition is not primary. Residual uncertainty concerns how much descriptive method can be specified without becoming another operation list that repeats the original substitution. This proposed disposition is recorded at [CR-11.2.4](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-2-4).
 
 ## References
 

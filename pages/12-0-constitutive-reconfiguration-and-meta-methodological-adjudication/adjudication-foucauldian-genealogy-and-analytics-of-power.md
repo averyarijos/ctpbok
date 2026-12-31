@@ -10,7 +10,7 @@ folder: 12-0-constitutive-reconfiguration-and-meta-methodological-adjudication
 
 [12.0 Constitutive Reconfiguration and Meta-Methodological Adjudication](12-0-constitutive-reconfiguration-and-meta-methodological-adjudication.html) › [12.4 Adjudication of criticisms from intellectual traditions](12-4-adjudication-of-criticisms-from-intellectual-traditions.html) › [11.6 Critical and dialectical traditions](11-6-critical-and-dialectical-traditions.html)
 
-This page adjudicates the reciprocal critique in [11.6.7 Foucauldian genealogy and analytics of power](tradition-foucauldian-genealogy-and-analytics-of-power.html), in the field [11.6 Critical and dialectical traditions](11-6-critical-and-dialectical-traditions.html) and the schools [Critical theory, Marxism and political economy](school-critical-theory-marxism-and-political-economy.html) and [Social theory, institutions and power](school-social-theory-institutions-and-power.html). Section 12 is published in the web edition (December 30, 2026) and awaits a versioned deposit; the Zenodo Version 3.0 deposit remains the authoritative deposited edition. Every revision proposed here is proposed only: not approved, not implemented, and recorded for traceability as [CR-11.6.7](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-6-7).
+This page adjudicates the reciprocal critique in [11.6.7 Foucauldian genealogy and analytics of power](tradition-foucauldian-genealogy-and-analytics-of-power.html), in the field [11.6 Critical and dialectical traditions](11-6-critical-and-dialectical-traditions.html) and the schools [Critical theory, Marxism and political economy](school-critical-theory-marxism-and-political-economy.html) and [Social theory, institutions and power](school-social-theory-institutions-and-power.html). The corresponding register entry is [CR-11.6.7](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-6-7).
 
 ## 1. The strongest defensible criticism
 
@@ -52,7 +52,7 @@ Genealogy must do its archival work on this case: show, from documents and pract
 
 ## 10. Provisional disposition
 
-**Extend** reflexive provisions with a proposed genealogy of the framework itself, and **clarify** that the architecture is a classifying regime with normalizing effects, not a neutral container, as recorded in [CR-11.6.7](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-6-7); **investigate further** the subject the norms produce and the thought they exclude; **retain** fallibilism, and preserve the incompatibility over standardization rather than incorporating genealogy as a component. All of this is proposed, not approved, and not implemented.
+**Extend** reflexive provisions with a proposed genealogy of the framework itself, and **clarify** that the architecture is a classifying regime with normalizing effects, not a neutral container, as recorded in [CR-11.6.7](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-6-7); **investigate further** the subject the norms produce and the thought they exclude; **retain** fallibilism, and preserve the incompatibility over standardization rather than incorporating genealogy as a component.
 
 ## References
 

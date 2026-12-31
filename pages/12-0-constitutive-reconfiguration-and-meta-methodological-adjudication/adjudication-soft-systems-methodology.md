@@ -10,7 +10,7 @@ folder: 12-0-constitutive-reconfiguration-and-meta-methodological-adjudication
 
 [12.0 Constitutive Reconfiguration and Meta-Methodological Adjudication](12-0-constitutive-reconfiguration-and-meta-methodological-adjudication.html) › [12.4 Adjudication of criticisms from intellectual traditions](12-4-adjudication-of-criticisms-from-intellectual-traditions.html) › [11.5 Systems and cybernetic traditions](11-5-systems-and-cybernetic-traditions.html)
 
-This page adjudicates the reciprocal critique in [11.5.6 Soft systems methodology](tradition-soft-systems-methodology.html), within [11.5 Systems and cybernetic traditions](11-5-systems-and-cybernetic-traditions.html) and the [Systems thinking, cybernetics and complexity](school-systems-thinking-cybernetics-and-complexity.html) school. Section 12 is published in the web edition (December 30, 2026) and awaits a versioned deposit; the Zenodo Version 3.0 deposit remains the authoritative deposited edition. Nothing proposed here is author-approved or implemented.
+This page adjudicates the reciprocal critique in [11.5.6 Soft systems methodology](tradition-soft-systems-methodology.html), within [11.5 Systems and cybernetic traditions](11-5-systems-and-cybernetic-traditions.html) and the [Systems thinking, cybernetics and complexity](school-systems-thinking-cybernetics-and-complexity.html) school.
 
 ## 1. The strongest defensible criticism
 
@@ -56,7 +56,7 @@ Evidence would include messy-situation inquiries conducted with and without root
 
 ## 10. Provisional disposition
 
-**Extend**, as a proposal for authorial review: add facilitated root-definition and accommodation working forms with selection triggers, recorded at [CR-11.5.6](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-5-6). It is proposed only, not approved and not implemented. In contested-purpose situations, SSM presently offers the more concrete practice, and CTP should not claim equivalence on the basis of shared vocabulary.
+**Extend**, as a proposal for authorial review: add facilitated root-definition and accommodation working forms with selection triggers, recorded at [CR-11.5.6](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-5-6). In contested-purpose situations, SSM presently offers the more concrete practice, and CTP should not claim equivalence on the basis of shared vocabulary.
 
 ## References
 

@@ -10,7 +10,7 @@ folder: 12-0-constitutive-reconfiguration-and-meta-methodological-adjudication
 
 [12.0 Constitutive Reconfiguration and Meta-Methodological Adjudication](12-0-constitutive-reconfiguration-and-meta-methodological-adjudication.html) › [12.4 Adjudication of criticisms from intellectual traditions](12-4-adjudication-of-criticisms-from-intellectual-traditions.html) › [11.10 Social and interpretive traditions](11-10-social-and-interpretive-traditions.html)
 
-This page adjudicates the reciprocal critique in [11.10.2 Interpretive social inquiry and ethnography](tradition-interpretive-social-inquiry-and-ethnography.html), in the field [11.10 Social and interpretive traditions](11-10-social-and-interpretive-traditions.html). Section 12 is published in the web edition (December 30, 2026) and awaits a versioned deposit; the Zenodo Version 3.0 deposit remains the authoritative deposited edition. Nothing proposed here is author-approved or implemented. Related vocabulary: [History, hermeneutics and phenomenology](school-history-hermeneutics-and-phenomenology.html) and [Social theory, institutions and power](school-social-theory-institutions-and-power.html). Register entry: [CR-11.10.2](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-10-2).
+This page adjudicates the reciprocal critique in [11.10.2 Interpretive social inquiry and ethnography](tradition-interpretive-social-inquiry-and-ethnography.html), in the field [11.10 Social and interpretive traditions](11-10-social-and-interpretive-traditions.html). Related vocabulary: [History, hermeneutics and phenomenology](school-history-hermeneutics-and-phenomenology.html) and [Social theory, institutions and power](school-social-theory-institutions-and-power.html). Register entry: [CR-11.10.2](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-10-2).
 
 ## 1. The strongest defensible criticism
 
@@ -52,7 +52,7 @@ The gap can be shown textually, but the remedy needs practice evidence: inquirie
 
 ## 10. Provisional disposition
 
-**Extend and defer; investigate further.** Extend §2.5, §3.10, and §10 working forms with access, representation, and tacit-competence records, proposed as [CR-11.10.2](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-10-2); defer to ethnography as leading method for meaning claims; investigate whether demonstrative warrant can be adjudicated within §6.8 without flattening. Proposed, not approved, not implemented.
+**Extend and defer; investigate further.** Extend §2.5, §3.10, and §10 working forms with access, representation, and tacit-competence records, proposed as [CR-11.10.2](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-10-2); defer to ethnography as leading method for meaning claims; investigate whether demonstrative warrant can be adjudicated within §6.8 without flattening.
 
 ## References
 

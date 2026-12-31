@@ -10,7 +10,7 @@ folder: 12-0-constitutive-reconfiguration-and-meta-methodological-adjudication
 
 [12.0 Constitutive Reconfiguration and Meta-Methodological Adjudication](12-0-constitutive-reconfiguration-and-meta-methodological-adjudication.html) › [12.4 Adjudication of criticisms from intellectual traditions](12-4-adjudication-of-criticisms-from-intellectual-traditions.html) › [11.8 Management and organizational traditions](11-8-management-and-organizational-traditions.html)
 
-This page adjudicates the reciprocal critique in [11.8.6 Organizational learning](tradition-organizational-learning.html), within [11.8 Management and organizational traditions](11-8-management-and-organizational-traditions.html) and the school [Management, operations and organizations](school-management-operations-and-organizations.html). Section 12 is published in the web edition (December 30, 2026) and awaits a versioned deposit; the Zenodo Version 3.0 deposit remains the authoritative deposited edition. Nothing proposed here is author-approved or implemented. The register entry is [CR-11.8.6](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-8-6).
+This page adjudicates the reciprocal critique in [11.8.6 Organizational learning](tradition-organizational-learning.html), within [11.8 Management and organizational traditions](11-8-management-and-organizational-traditions.html) and the school [Management, operations and organizations](school-management-operations-and-organizations.html). The register entry is [CR-11.8.6](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-8-6).
 
 ## 1. The strongest defensible criticism
 
@@ -58,7 +58,7 @@ Evidence must break the circle between learning and success. Inquiry records sho
 
 ## 10. Provisional disposition
 
-**Extend** and **investigate further**. Proposed for [CR-11.8.6](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-8-6), not approved and not implemented: convert the revision register into an outcome-linked learning record, add competency-trap, superstitious-learning, and espoused-enacted checks to §8.5, maintain a tacit-knowledge register beside the glossary, and track inquiry capability longitudinally, including loss on departure, before claiming that CTP learns.
+**Extend** and **investigate further**. Proposed for [CR-11.8.6](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-8-6): convert the revision register into an outcome-linked learning record, add competency-trap, superstitious-learning, and espoused-enacted checks to §8.5, maintain a tacit-knowledge register beside the glossary, and track inquiry capability longitudinally, including loss on departure, before claiming that CTP learns.
 
 ## References
 

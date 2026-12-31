@@ -10,7 +10,7 @@ folder: 12-0-constitutive-reconfiguration-and-meta-methodological-adjudication
 
 [12.0 Constitutive Reconfiguration and Meta-Methodological Adjudication](12-0-constitutive-reconfiguration-and-meta-methodological-adjudication.html) › [12.4 Adjudication of criticisms from intellectual traditions](12-4-adjudication-of-criticisms-from-intellectual-traditions.html) › [11.8 Management and organizational traditions](11-8-management-and-organizational-traditions.html)
 
-This page adjudicates the reciprocal critique in [11.8.7 Strategic management](tradition-strategic-management.html), within [11.8 Management and organizational traditions](11-8-management-and-organizational-traditions.html) and the school [Management, operations and organizations](school-management-operations-and-organizations.html). Section 12 is published in the web edition (December 30, 2026) and awaits a versioned deposit; the Zenodo Version 3.0 deposit remains the authoritative deposited edition. Nothing proposed here is author-approved or implemented. The register entry is [CR-11.8.7](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-8-7), with [R-15](12-11-constitutive-revision-register-and-architectural-traceability.html#r-15) on managerial standpoint.
+This page adjudicates the reciprocal critique in [11.8.7 Strategic management](tradition-strategic-management.html), within [11.8 Management and organizational traditions](11-8-management-and-organizational-traditions.html) and the school [Management, operations and organizations](school-management-operations-and-organizations.html). The register entry is [CR-11.8.7](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-8-7), with [R-15](12-11-constitutive-revision-register-and-architectural-traceability.html#r-15) on managerial standpoint.
 
 ## 1. The strongest defensible criticism
 
@@ -58,7 +58,7 @@ Evidence would come from contested settings. Do CTP-guided actors allocate atten
 
 ## 10. Provisional disposition
 
-**Clarify**, **extend**, and **investigate further**. Proposed for [CR-11.8.7](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-8-7), not approved and not implemented: extend §7.3 with commitment under rivalry and attention allocation, distinguish epistemic closure from strategic commitment, and publish CTP's own audiences, arenas, non-goals, and refusal conditions, with a standpoint note under R-15 identifying whose strategy the inquirer is serving.
+**Clarify**, **extend**, and **investigate further**. Proposed for [CR-11.8.7](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-8-7): extend §7.3 with commitment under rivalry and attention allocation, distinguish epistemic closure from strategic commitment, and publish CTP's own audiences, arenas, non-goals, and refusal conditions, with a standpoint note under R-15 identifying whose strategy the inquirer is serving.
 
 ## References
 

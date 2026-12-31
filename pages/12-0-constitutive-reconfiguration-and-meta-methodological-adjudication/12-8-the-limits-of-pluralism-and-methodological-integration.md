@@ -10,7 +10,7 @@ folder: 12-0-constitutive-reconfiguration-and-meta-methodological-adjudication
 
 [12.0 Constitutive Reconfiguration and Meta-Methodological Adjudication](12-0-constitutive-reconfiguration-and-meta-methodological-adjudication.html) › 12.8 The limits of pluralism and methodological integration
 
-*Status: published in the web edition (December 30, 2026). The Zenodo Version 3.0 deposit remains the authoritative deposited edition; Sections 11–13 await a versioned deposit. Nothing here is author-approved or implemented.*
+*Status: published in the web edition (December 30, 2026).*
 
 Pluralism is CTP's founding commitment ([P-F3](12-6-constitutive-parameter-analysis.html#p-f3-pluralism-and-non-monism)) and its most likely dogma. A methodology that defines itself against monism can come to treat every boundary as a failure of openness, every exclusion as a prejudice, and every refusal to integrate as a defect to be repaired by a wider synthesis. That posture would be self-sealing in exactly the sense [12.1](12-1-the-problem-of-methodological-self-sealing.html) defines: the commitment that was meant to keep inquiry open would decide in advance what criticism may conclude. This page therefore argues the other side. Specialization, exclusion, incompatibility, disciplinary autonomy, and narrower frameworks are sometimes better than integration, and a pluralism that cannot say when is not a methodology but a temperament.
 

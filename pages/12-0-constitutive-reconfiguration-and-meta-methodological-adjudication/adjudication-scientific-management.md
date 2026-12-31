@@ -10,7 +10,7 @@ folder: 12-0-constitutive-reconfiguration-and-meta-methodological-adjudication
 
 [12.0 Constitutive Reconfiguration and Meta-Methodological Adjudication](12-0-constitutive-reconfiguration-and-meta-methodological-adjudication.html) › [12.4 Adjudication of criticisms from intellectual traditions](12-4-adjudication-of-criticisms-from-intellectual-traditions.html) › [11.8 Management and organizational traditions](11-8-management-and-organizational-traditions.html)
 
-This page adjudicates the reciprocal critique in [11.8.1 Scientific management](tradition-scientific-management.html), within the field [11.8 Management and organizational traditions](11-8-management-and-organizational-traditions.html) and the school [Management, operations and organizations](school-management-operations-and-organizations.html). Section 12 is published in the web edition (December 30, 2026) and awaits a versioned deposit; the Zenodo Version 3.0 deposit remains the authoritative deposited edition. Nothing proposed here is author-approved or implemented. The register entry is [CR-11.8.1](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-8-1), and the cross-cutting standpoint item is [R-15](12-11-constitutive-revision-register-and-architectural-traceability.html#r-15).
+This page adjudicates the reciprocal critique in [11.8.1 Scientific management](tradition-scientific-management.html), within the field [11.8 Management and organizational traditions](11-8-management-and-organizational-traditions.html) and the school [Management, operations and organizations](school-management-operations-and-organizations.html). The register entry is [CR-11.8.1](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-8-1), and the cross-cutting standpoint item is [R-15](12-11-constitutive-revision-register-and-architectural-traceability.html#r-15).
 
 ## 1. The strongest defensible criticism
 
@@ -59,7 +59,7 @@ What would settle this is comparative and distributional evidence, not further e
 
 ## 10. Provisional disposition
 
-**Extend** and **investigate further**; **reject** the one-best-way doctrine. Proposed for [CR-11.8.1](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-8-1), not approved and not implemented: add a work-observation requirement with an explicit waiver rationale, a dominance-to-standard rule specifying criteria, threshold, ownership, and reopening conditions, and a distributional audit of CTP's own certification effects under R-15. Pluralism is retained, but its use to defer standardization must henceforth carry a burden of justification.
+**Extend** and **investigate further**; **reject** the one-best-way doctrine. Proposed for [CR-11.8.1](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-8-1): add a work-observation requirement with an explicit waiver rationale, a dominance-to-standard rule specifying criteria, threshold, ownership, and reopening conditions, and a distributional audit of CTP's own certification effects under R-15. Pluralism is retained, but its use to defer standardization must henceforth carry a burden of justification.
 
 ## References
 
