@@ -14,7 +14,7 @@ folder: introduction-to-the-critical-technical-pluralism-body-of-knowledge-ctpbo
 
 The CTPBOK is intended for individuals and institutions engaged in intellectual, analytical, professional, educational, or practical inquiry.
 
-Its potential users include researchers, analysts, engineers, project managers, systems practitioners, organizational leaders, educators, policymakers, philosophers, students, and developers of artificial intelligence systems.
+Its potential users include researchers, analysts, architects, engineers, project managers, systems practitioners, organizational leaders, educators, policymakers, philosophers, students, and developers of artificial intelligence systems.
 
 Its applications likewise extend across scientific, technical, organizational, philosophical, economic, political, social, and practical domains.
 

@@ -6,7 +6,7 @@
 
 ## What is this?
 
-The CTPBOK is a reference for thinking well about hard problems. It does not
+Critical Technical Pluralism (CTP) is a philosophy of architecture: inquiry into how configurations are constituted, how dependencies and governing relations shape their capabilities and constraints, and how alternative arrangements can be evaluated and revised. The CTPBOK is its proposed, domain-general reference architecture for intellectual inquiry and a reference for thinking well about hard problems. It does not
 give you one method to apply to everything. Instead, it helps you notice
 *what kind of uncertainty is blocking your judgment* — a missing fact, a
 hidden assumption, a contested value, an unexamined alternative — and choose
@@ -28,7 +28,7 @@ revise, and share.
 - Analysts, researchers, and practitioners whose work involves contested
   evidence, complex systems, or decisions that are hard to reverse.
 - Students and teachers of critical thinking, systems analysis, management,
-  and the philosophy and methodology of inquiry.
+  architecture, and the philosophy and methodology of inquiry.
 - Anyone who has felt that a single framework — purely statistical, purely
   critical, purely managerial — keeps missing part of the problem.
 
@@ -68,6 +68,8 @@ do?" router suggests entry points by situation.
 > **Section 12 (web edition, December 30, 2026):** Section 12, Constitutive Reconfiguration and Meta-Methodological Adjudication — adjudications of all 73 Section 11 reciprocal criticisms, a constitutive parameter inventory, alternative architectures, and a revision register extending R-01–R-18. Outcomes may be retention, revision, or supersession. Published in the web edition; nothing in §§1–10 is changed by this section.
 
 > **Section 13 (web edition, December 30, 2026):** Section 13, Intellectual Positioning, Historical Differentiation, and Architectural Contribution — genealogy, differentiation, and positioning of the CTPBOK relative to systems engineering, systems science, and meta-methodological traditions. Published in the web edition. The Section 13 positioning was adopted by the author as their own positioning on December 30, 2026 (authorial ratification, not peer validation).
+
+> **Philosophical positioning (web edition, December 31, 2026):** The author directed a shift from a philosophy of systems engineering to a philosophy of architecture. The reference now distinguishes architecting, design, and engineering while preserving systems engineering as a methodological antecedent and application domain. The eight domains, 64 components, 143 operations, and comparative validation status are unchanged. See the [Introduction](https://ctpbok.org/introduction-to-the-critical-technical-pluralism-body-of-knowledge-ctpbok.html) and [Section 13.12](https://ctpbok.org/13-12-positioning-statement-unresolved-questions-and-controlled-vocabulary.html).
 
 ## The authoritative edition
 

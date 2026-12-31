@@ -12,7 +12,7 @@ folder: introduction-to-the-critical-technical-pluralism-body-of-knowledge-ctpbo
 
 *Analytical aid: Consider Complementary perspectives in relation to Conflicting or incomplete claims; outcome: Critical, context-sensitive methodological judgment.*
 
-Critical Technical Pluralism is a meta-methodology of thinking and analysis. It is concerned with how intellectual operations are selected, applied, integrated, evaluated, and revised in context.
+Critical Technical Pluralism is a meta-methodology of thinking and analysis. It is concerned with how intellectual operations are selected, applied, integrated, evaluated, and revised in context. At the philosophical level, CTP is a [philosophy of architecture](introduction-to-the-critical-technical-pluralism-body-of-knowledge-ctpbok.html#the-ctpbok-as-a-philosophy-of-architecture): it examines the constitution, dependencies, governing principles, alternatives, and tradeoffs of configurations, including the configuration of inquiry itself. Its critical, technical, and pluralistic commitments constrain that architectural reasoning.
 
 Its designation reflects three mutually constraining methodological commitments.
 

@@ -6,7 +6,7 @@ permalink: about-the-author.html
 folder: site
 ---
 
-**Avery Rijos** is the author and architect of Critical Technical Pluralism and the maintainer of the Critical Technical Pluralism Body of Knowledge (CTPBOK), the standardized methodological reference system presented on this site. It organizes intellectual operations across eight domains, 64 components, and 143 operations, so readers can choose how to investigate a question, assess a claim, or compare possible actions according to the uncertainty blocking their judgment — rather than by allegiance to any single discipline's method.
+**Avery Rijos** is the author and architect of Critical Technical Pluralism and the maintainer of the Critical Technical Pluralism Body of Knowledge (CTPBOK), the standardized methodological reference system presented on this site and an expression of Critical Technical Pluralism as a [philosophy of architecture](introduction-to-the-critical-technical-pluralism-body-of-knowledge-ctpbok.html#the-ctpbok-as-a-philosophy-of-architecture). It organizes intellectual operations across eight domains, 64 components, and 143 operations, so readers can choose how to investigate a question, assess a claim, or compare possible actions according to the uncertainty blocking their judgment — rather than by allegiance to any single discipline's method.
 
 ## Background
 

@@ -18,6 +18,8 @@ folder: reference-architecture-of-the-ctp-body-of-knowledge
 
 The Critical Technical Pluralism Body of Knowledge (CTPBOK) organizes 64 components across eight domains. Its hierarchy borrows the decomposition used in a work breakdown structure, but here the units are intellectual capabilities. Each has a primary home for ease of reference, and many contribute to several domains. Section 9 shows how to combine them in practice, and Appendix A locates the fifteen extensions by their original identifiers. Figure 0.9 depicts the transversal dimensions that orient the selection of these capabilities without increasing their number.
 
+The reference is a concrete expression of CTP's [philosophy of architecture](introduction-to-the-critical-technical-pluralism-body-of-knowledge-ctpbok.html#the-ctpbok-as-a-philosophy-of-architecture). Its numbered hierarchy is a repertoire, not the architecture of every inquiry: particular inquiries configure operations according to their objectives, dependencies, available evidence, constraints, and criteria. Architecting an inquiry means choosing and justifying that consequential arrangement; detailed instruments and their implementation remain matters of design and practice. The reference architecture is itself subject to evaluation and revision.
+
 Each component begins with a practical question and a link to its quick-reference table. The numbered operations explain how to carry out the work and assess the result. Appendix A identifies the fifteen extensions to the original 49 components. Appendix B provides a section index, and Appendix D lets you look up a concept by name.
 
 **Modal and constitutive dimensions of inquiry**

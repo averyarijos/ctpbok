@@ -745,9 +745,9 @@ Worked use of the full CTP reference architecture on concrete inquiries and deci
 ### Architecture
 {: #glossary-architecture .glossary-term-heading}
 
-Architecture describes how the parts of a design fit together, where decisions occur and how information or resources pass between parts.
+Architecture describes the consequential configuration of a whole: its elements, dependency relations, interfaces, governing principles, and the ways information, authority, or resources pass between them. It can characterize an existing, historically emergent, or proposed arrangement.
 
-*How parts, decisions, and flows fit together, not only buildings or software.*
+*Architecture concerns the constitution of a whole; architecting addresses its consequential choices, design elaborates arrangements, and engineering realizes and verifies solutions under constraints.*
 {: .glossary-distinction}
 
 **Used in:** [§5.5 Architectural and design thinking](5-5-architectural-and-design-thinking.html#55-architectural-and-design-thinking) · [§3.1 Structural thinking](3-1-structural-thinking.html#31-structural-thinking) · [§3.5 Relational and systemic thinking](3-5-relational-and-systemic-thinking.html#35-relational-and-systemic-thinking)
