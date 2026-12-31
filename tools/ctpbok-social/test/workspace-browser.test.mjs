@@ -1,6 +1,7 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
-import {createServer} from 'node:http';
+import {createServer} from 'node:https';
+import {execFileSync} from 'node:child_process';
 import {readFileSync,mkdtempSync,rmSync} from 'node:fs';
 import {tmpdir} from 'node:os';
 import {join,resolve,extname} from 'node:path';
@@ -17,14 +18,16 @@ async function fixture(){
  const DB={prepare(s){return{bind(...a){return{first:async()=>sql.prepare(s).get(...a)||null,all:async()=>({results:sql.prepare(s).all(...a)}),run:async()=>sql.prepare(s).run(...a)}}}},async batch(a){sql.exec('BEGIN');try{const out=[];for(let x of a)out.push(await x.run());sql.exec('COMMIT');return out}catch(e){sql.exec('ROLLBACK');throw e}}};
  sql.prepare('INSERT INTO profiles(id,login,name,created_at) VALUES(?,?,?,?)').run('1','review-user','Review User',1);
  sql.prepare('INSERT INTO sessions VALUES(?,?,?)').run(await digest(token),'1',Math.floor(Date.now()/1000)+3600);
- let origin;
- const server=createServer(async(req,res)=>{try{let chunks=[];for await(let c of req)chunks.push(c);let r=await worker.fetch(new Request(origin+req.url,{method:req.method,headers:req.headers,body:['GET','HEAD'].includes(req.method)?undefined:Buffer.concat(chunks)}),{APP_ORIGIN:origin,DB,ASSETS:assets});res.writeHead(r.status,Object.fromEntries(r.headers));res.end(Buffer.from(await r.arrayBuffer()))}catch(e){res.writeHead(500);res.end(e.message)}});
- await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));origin='http://127.0.0.1:'+server.address().port;return {server,origin,sql}
+ let origin;const directory=mkdtempSync(join(tmpdir(),'ctpbok-workspace-test-'));const key=join(directory,'key.pem'),cert=join(directory,'cert.pem');
+ execFileSync('openssl',['req','-x509','-newkey','rsa:2048','-nodes','-keyout',key,'-out',cert,'-days','1','-subj','/CN=localhost'],{stdio:'ignore'});
+ const tls={key:readFileSync(key),cert:readFileSync(cert)};rmSync(directory,{recursive:true,force:true});
+ const server=createServer(tls,async(req,res)=>{try{if(req.url==='/__fixture-login'){res.writeHead(303,{'Location':'/workspace/','Set-Cookie':'__Host-session='+token+'; Path=/; HttpOnly; Secure; SameSite=Lax'});res.end();return}let chunks=[];for await(let c of req)chunks.push(c);let r=await worker.fetch(new Request(origin+req.url,{method:req.method,headers:req.headers,body:['GET','HEAD'].includes(req.method)?undefined:Buffer.concat(chunks)}),{APP_ORIGIN:origin,DB,ASSETS:assets});res.writeHead(r.status,Object.fromEntries(r.headers));res.end(Buffer.from(await r.arrayBuffer()))}catch(e){res.writeHead(500);res.end(e.message)}});
+ await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));origin='https://127.0.0.1:'+server.address().port;return {server,origin,sql}
 }
 test('browser vertical slice, accessibility semantics, responsive layout and export', {timeout:120000}, async t=>{
  const {chromium}=require('playwright');const {server,origin,sql}=await fixture();let browser;server.unref();t.after(async()=>{if(browser)await browser.close();server.closeAllConnections();await new Promise(r=>server.close(r));sql.close()});browser=await chromium.launch({headless:true,executablePath:process.env.CHROMIUM_PATH||undefined,args:['--no-sandbox']});
- const context=await browser.newContext({viewport:{width:1440,height:900},acceptDownloads:true,serviceWorkers:'block'});
- await context.addCookies([{name:'__Host-session',value:token,url:origin,secure:true,httpOnly:true,sameSite:'Lax'}]);const page=await context.newPage();page.setDefaultTimeout(12000);const sessionCheck=await page.request.get(origin+'/api/workspace');assert.equal(sessionCheck.status(),200,'Fixture browser session must authenticate before UI tests');let errors=[];page.on('pageerror',e=>errors.push(e.message));page.on('dialog',d=>d.accept());
+ const context=await browser.newContext({viewport:{width:1440,height:900},acceptDownloads:true,serviceWorkers:'block',ignoreHTTPSErrors:true});
+ const page=await context.newPage();page.setDefaultTimeout(12000);await page.goto(origin+'/__fixture-login');const sessionCheck=await page.request.get(origin+'/api/workspace');assert.equal(sessionCheck.status(),200,'Fixture browser session must authenticate before UI tests');let errors=[];page.on('pageerror',e=>errors.push(e.message));page.on('dialog',d=>d.accept());
  const dialog=page.locator('#modal');
  const module=async name=>{await page.locator('#modules').getByRole('button',{name,exact:true}).click()};
  const set=async (name,value)=>dialog.locator('[name="'+name+'"]').fill(value);
