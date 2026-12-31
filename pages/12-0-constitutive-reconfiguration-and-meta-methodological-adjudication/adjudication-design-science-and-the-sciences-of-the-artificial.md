@@ -10,7 +10,7 @@ folder: 12-0-constitutive-reconfiguration-and-meta-methodological-adjudication
 
 [12.0 Constitutive Reconfiguration and Meta-Methodological Adjudication](12-0-constitutive-reconfiguration-and-meta-methodological-adjudication.html) › [12.4 Adjudication of Criticisms from Intellectual Traditions](12-4-adjudication-of-criticisms-from-intellectual-traditions.html) › [11.7 Engineering and design traditions](11-7-engineering-and-design-traditions.html)
 
-This page adjudicates the reciprocal criticism in [11.7.2 Design science and the sciences of the artificial](tradition-design-science-and-the-sciences-of-the-artificial.html), in the field [11.7 Engineering and design traditions](11-7-engineering-and-design-traditions.html) and the school [Engineering, design and architecture](school-engineering-design-and-architecture.html). Section 12 is published in the web edition (December 30, 2026) and awaits a versioned deposit; the Zenodo Version 3.0 deposit remains the authoritative deposited edition. Nothing proposed here is author-approved or implemented. The register entry is [CR-11.7.2](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-7-2).
+This page adjudicates the reciprocal criticism in [11.7.2 Design science and the sciences of the artificial](tradition-design-science-and-the-sciences-of-the-artificial.html), in the field [11.7 Engineering and design traditions](11-7-engineering-and-design-traditions.html) and the school [Engineering, design and architecture](school-engineering-design-and-architecture.html). The register entry is [CR-11.7.2](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-7-2).
 
 ## 1. The strongest defensible criticism
 
@@ -66,7 +66,7 @@ A demonstration that practitioners can navigate the site, or that worked example
 
 ## 10. Provisional disposition
 
-**Investigate further, and extend.** Provisionally record [CR-11.7.2](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-7-2) as a proposal to reformulate architectural claims as testable design principles and to run the comparative evaluation §9.11 already demands, linked to R-01. Until such evidence exists, claims of improved thinking should be clarified as conjectures. This disposition is proposed for authorial review, not approved or implemented.
+**Investigate further, and extend.** Provisionally record [CR-11.7.2](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-7-2) as a proposal to reformulate architectural claims as testable design principles and to run the comparative evaluation §9.11 already demands, linked to R-01. Until such evidence exists, claims of improved thinking should be clarified as conjectures. This disposition is proposed for authorial review.
 
 ## References
 

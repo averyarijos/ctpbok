@@ -10,7 +10,7 @@ folder: 13-0-intellectual-positioning-historical-differentiation-and-architectur
 
 [13.0 Intellectual Positioning, Historical Differentiation, and Architectural Contribution](13-0-intellectual-positioning-historical-differentiation-and-architectural-contribution.html) / 13.4 Differentiation of Intellectual Objects
 
-*Status: published in the web edition (December 30, 2026). The Zenodo Version 3.0 deposit remains the authoritative deposited edition; Sections 11–13 await a versioned deposit. AI-assisted elaboration under the author's direction.*
+*Status: published in the web edition (December 30, 2026). AI-assisted elaboration under the author's direction.*
 
 Section 13 exists to position the CTPBOK without manufactured originality. That requires testing, not merely asserting, the differentiation most often used to explain what the reference is for. The working proposition under test on this page is:
 

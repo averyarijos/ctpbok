@@ -10,7 +10,7 @@ folder: 12-0-constitutive-reconfiguration-and-meta-methodological-adjudication
 
 [12.0 Constitutive Reconfiguration and Meta-Methodological Adjudication](12-0-constitutive-reconfiguration-and-meta-methodological-adjudication.html) › [12.4 Adjudication of criticisms from intellectual traditions](12-4-adjudication-of-criticisms-from-intellectual-traditions.html) › [11.5 Systems and cybernetic traditions](11-5-systems-and-cybernetic-traditions.html)
 
-This page adjudicates the reciprocal critique recorded in [11.5.1 General systems theory](tradition-general-systems-theory.html), within [11.5 Systems and cybernetic traditions](11-5-systems-and-cybernetic-traditions.html) and the [Systems thinking, cybernetics and complexity](school-systems-thinking-cybernetics-and-complexity.html) school. Section 12 is published in the web edition (December 30, 2026) and awaits a versioned deposit; the Zenodo Version 3.0 deposit remains the authoritative deposited edition. Nothing proposed here is author-approved or implemented.
+This page adjudicates the reciprocal critique recorded in [11.5.1 General systems theory](tradition-general-systems-theory.html), within [11.5 Systems and cybernetic traditions](11-5-systems-and-cybernetic-traditions.html) and the [Systems thinking, cybernetics and complexity](school-systems-thinking-cybernetics-and-complexity.html) school.
 
 ## 1. The strongest defensible criticism
 
@@ -56,7 +56,7 @@ Three kinds of evidence would move this adjudication. First, worked inquiries in
 
 ## 10. Provisional disposition
 
-**Investigate further**, with a proposed **refine** of the level discipline if investigation confirms the gap. The proposal, recorded at [CR-11.5.1](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-5-1), is to draft a level-justification check and a statement of failure conditions for CTP's own generality, for authorial review. It is proposed only: not approved and not implemented. Retention of the present text remains possible, but only as a defended decision, not as a default protected by vocabulary.
+**Investigate further**, with a proposed **refine** of the level discipline if investigation confirms the gap. The proposal, recorded at [CR-11.5.1](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-5-1), is to draft a level-justification check and a statement of failure conditions for CTP's own generality, for authorial review. Retention of the present text remains possible, but only as a defended decision, not as a default protected by vocabulary.
 
 ## References
 

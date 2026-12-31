@@ -10,7 +10,7 @@ folder: 12-0-constitutive-reconfiguration-and-meta-methodological-adjudication
 
 [12.0 Constitutive Reconfiguration and Meta-Methodological Adjudication](12-0-constitutive-reconfiguration-and-meta-methodological-adjudication.html) › [12.4 Adjudication of criticisms from intellectual traditions](12-4-adjudication-of-criticisms-from-intellectual-traditions.html) › [11.8 Management and organizational traditions](11-8-management-and-organizational-traditions.html)
 
-This page adjudicates the reciprocal critique in [11.8.2 Human relations and organizational behavior](tradition-human-relations-and-organizational-behavior.html), within [11.8 Management and organizational traditions](11-8-management-and-organizational-traditions.html) and the school [Management, operations and organizations](school-management-operations-and-organizations.html). Section 12 is published in the web edition (December 30, 2026) and awaits a versioned deposit; the Zenodo Version 3.0 deposit remains the authoritative deposited edition. Nothing proposed here is author-approved or implemented. The register entry is [CR-11.8.2](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-8-2), with [R-15](12-11-constitutive-revision-register-and-architectural-traceability.html#r-15) on managerial standpoint.
+This page adjudicates the reciprocal critique in [11.8.2 Human relations and organizational behavior](tradition-human-relations-and-organizational-behavior.html), within [11.8 Management and organizational traditions](11-8-management-and-organizational-traditions.html) and the school [Management, operations and organizations](school-management-operations-and-organizations.html). The register entry is [CR-11.8.2](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-8-2), with [R-15](12-11-constitutive-revision-register-and-architectural-traceability.html#r-15) on managerial standpoint.
 
 ## 1. The strongest defensible criticism
 
@@ -58,7 +58,7 @@ Evidence would come from observed inquiries, not from testimonials. Do CTP-guide
 
 ## 10. Provisional disposition
 
-**Extend** and **investigate further**. Proposed for [CR-11.8.2](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-8-2), not approved and not implemented: add group-process and adoption conditions to §8.6 and §3.9, including status, fatigue, belonging, and sabotage-as-information, together with an explicit guardrail that such knowledge serves candor and contestation, never consent production, and a standpoint note under R-15 on whose coordination the inquiry is optimizing.
+**Extend** and **investigate further**. Proposed for [CR-11.8.2](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-8-2): add group-process and adoption conditions to §8.6 and §3.9, including status, fatigue, belonging, and sabotage-as-information, together with an explicit guardrail that such knowledge serves candor and contestation, never consent production, and a standpoint note under R-15 on whose coordination the inquiry is optimizing.
 
 ## References
 

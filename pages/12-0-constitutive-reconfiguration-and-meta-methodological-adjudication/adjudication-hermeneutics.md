@@ -10,7 +10,7 @@ folder: 12-0-constitutive-reconfiguration-and-meta-methodological-adjudication
 
 [12.0 Constitutive Reconfiguration and Meta-Methodological Adjudication](12-0-constitutive-reconfiguration-and-meta-methodological-adjudication.html) › [12.4 Adjudication of Criticisms from Intellectual Traditions](12-4-adjudication-of-criticisms-from-intellectual-traditions.html) › [11.2 Philosophy and epistemology](11-2-philosophy-and-epistemology.html)
 
-This page adjudicates the reciprocal criticism of Critical Technical Pluralism (CTP) stated in [11.2.5 Hermeneutics](tradition-hermeneutics.html), in the field [11.2 Philosophy and epistemology](11-2-philosophy-and-epistemology.html) and the [Philosophy and epistemology](school-philosophy-and-epistemology.html) school of thought, with related material in [History, hermeneutics and phenomenology](school-history-hermeneutics-and-phenomenology.html). The corresponding register entry is [CR-11.2.5](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-2-5). Section 12 is published in the web edition (December 30, 2026) and awaits a versioned deposit; the Zenodo Version 3.0 deposit remains the authoritative deposited edition. Nothing proposed here is author-approved or implemented.
+This page adjudicates the reciprocal criticism of Critical Technical Pluralism (CTP) stated in [11.2.5 Hermeneutics](tradition-hermeneutics.html), in the field [11.2 Philosophy and epistemology](11-2-philosophy-and-epistemology.html) and the [Philosophy and epistemology](school-philosophy-and-epistemology.html) school of thought, with related material in [History, hermeneutics and phenomenology](school-history-hermeneutics-and-phenomenology.html). The corresponding register entry is [CR-11.2.5](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-2-5).
 
 ## 1. The strongest defensible criticism
 
@@ -50,7 +50,7 @@ Evidence for drift is obtainable: track how CTP's central terms are actually use
 
 ## 10. Provisional disposition
 
-**Disposition: investigate further.** The incompatibility is real and should be preserved rather than synthesized: whether interpretation becomes a transversal condition, with domain restructuring, or remains a component with an acknowledged foundation beneath it, is a constitutive choice for authorial review, not a refinement. The interim minimum is clarification that selection presupposes interpretation. Residual uncertainty is high, because the restructuring option's consequences for the eight-domain form are not yet worked out. This disposition is proposed, not approved, and not implemented; it is recorded for authorial review at [CR-11.2.5](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-2-5).
+**Disposition: investigate further.** The incompatibility is real and should be preserved rather than synthesized: whether interpretation becomes a transversal condition, with domain restructuring, or remains a component with an acknowledged foundation beneath it, is a constitutive choice for authorial review, not a refinement. The interim minimum is clarification that selection presupposes interpretation. Residual uncertainty is high, because the restructuring option's consequences for the eight-domain form are not yet worked out. This proposed disposition is recorded at [CR-11.2.5](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-2-5).
 
 ## References
 

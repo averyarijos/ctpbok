@@ -14,7 +14,7 @@ This page is an analytical instrument for [Section 12, Constitutive Reconfigurat
 
 Every node links into the corpus. Selecting a tradition highlights its full path — criticism → parameter → register entry → alternative architecture — so a reader can trace how an external criticism reaches CTP's constitution, and where it stops. The insights panel below the diagram is computed from the same generated data, not asserted: most-targeted parameters are the convergence hubs analyzed in [§12.5](12-5-cross-traditional-convergence-and-contradiction.html), and the disposition distribution matches the counts stated in [§12.4](12-4-adjudication-of-criticisms-from-intellectual-traditions.html) and §12.11.
 
-The data is generated reproducibly from the corpus by `tools/build_network_data.py` into `assets/data/network.json`; it is not hand-maintained. Sections 11–13 are published in the web edition (December 30, 2026) and await a versioned deposit; the Zenodo Version 3.0 deposit remains the authoritative deposited edition: every register entry shown here is still proposed, none is author-approved or implemented, and outcomes may be retention, revision, or supersession.
+The data is generated reproducibly from the corpus by `tools/build_network_data.py` into `assets/data/network.json`; it is not hand-maintained. Sections 11–13 are published in the web edition (December 30, 2026). Register outcomes may be retention, revision, or supersession.
 
 <div id="network-workspace" data-network data-mode="full" data-src="assets/data/network.json?v=3.1.13"></div>
 <script src="assets/js/network.js?v=3.1.17" defer></script>

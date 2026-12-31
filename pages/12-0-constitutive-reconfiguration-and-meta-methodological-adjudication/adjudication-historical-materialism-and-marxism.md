@@ -10,7 +10,7 @@ folder: 12-0-constitutive-reconfiguration-and-meta-methodological-adjudication
 
 [12.0 Constitutive Reconfiguration and Meta-Methodological Adjudication](12-0-constitutive-reconfiguration-and-meta-methodological-adjudication.html) › [12.4 Adjudication of criticisms from intellectual traditions](12-4-adjudication-of-criticisms-from-intellectual-traditions.html) › [11.6 Critical and dialectical traditions](11-6-critical-and-dialectical-traditions.html)
 
-This page adjudicates the reciprocal critique in [11.6.1 Historical materialism and Marxism](tradition-historical-materialism-and-marxism.html), in the field [11.6 Critical and dialectical traditions](11-6-critical-and-dialectical-traditions.html) and the schools [Critical theory, Marxism and political economy](school-critical-theory-marxism-and-political-economy.html) and [Social theory, institutions and power](school-social-theory-institutions-and-power.html). Section 12 is published in the web edition (December 30, 2026) and awaits a versioned deposit; the Zenodo Version 3.0 deposit remains the authoritative deposited edition. Every revision proposed here is proposed only: not approved, not implemented, and recorded for traceability as [CR-11.6.1](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-6-1).
+This page adjudicates the reciprocal critique in [11.6.1 Historical materialism and Marxism](tradition-historical-materialism-and-marxism.html), in the field [11.6 Critical and dialectical traditions](11-6-critical-and-dialectical-traditions.html) and the schools [Critical theory, Marxism and political economy](school-critical-theory-marxism-and-political-economy.html) and [Social theory, institutions and power](school-social-theory-institutions-and-power.html). The corresponding register entry is [CR-11.6.1](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-6-1).
 
 ## 1. The strongest defensible criticism
 
@@ -52,7 +52,7 @@ The deficiency claim is testable against the corpus: does any operation require 
 
 ## 10. Provisional disposition
 
-**Extend** selection with a proposed material-interest and reproduction audit, and **clarify** the totality claim and its refusal, as recorded in [CR-11.6.1](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-6-1); **investigate further** whether symmetric pluralism under material inequality has the exclusionary effects alleged; **retain** non-monism, with the incompatibility with a privileged explanatory level stated rather than dissolved. All of this is proposed, not approved, and not implemented. Retention, revision, and supersession all remain live outcomes for the affected parameters.
+**Extend** selection with a proposed material-interest and reproduction audit, and **clarify** the totality claim and its refusal, as recorded in [CR-11.6.1](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-6-1); **investigate further** whether symmetric pluralism under material inequality has the exclusionary effects alleged; **retain** non-monism, with the incompatibility with a privileged explanatory level stated rather than dissolved. Retention, revision, and supersession all remain live outcomes for the affected parameters.
 
 ## References
 

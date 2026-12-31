@@ -10,7 +10,7 @@ folder: 12-0-constitutive-reconfiguration-and-meta-methodological-adjudication
 
 [12.0 Constitutive Reconfiguration and Meta-Methodological Adjudication](12-0-constitutive-reconfiguration-and-meta-methodological-adjudication.html) › [12.4 Adjudication of criticisms from intellectual traditions](12-4-adjudication-of-criticisms-from-intellectual-traditions.html) › [11.9 Decision and mathematical traditions](11-9-decision-and-mathematical-traditions.html)
 
-This page adjudicates the reciprocal critique in [11.9.8 Computation and artificial intelligence](tradition-computation-and-artificial-intelligence.html), within the [11.9 field analysis](11-9-decision-and-mathematical-traditions.html). Related vocabulary sits in [Computation, information and AI](school-computation-information-and-ai.html). The register entry is [CR-11.9.8](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-9-8). Section 12 is published in the web edition (December 30, 2026) and awaits a versioned deposit; the Zenodo Version 3.0 deposit remains the authoritative deposited edition. Nothing proposed here is author-approved or implemented.
+This page adjudicates the reciprocal critique in [11.9.8 Computation and artificial intelligence](tradition-computation-and-artificial-intelligence.html), within the [11.9 field analysis](11-9-decision-and-mathematical-traditions.html). Related vocabulary sits in [Computation, information and AI](school-computation-information-and-ai.html). The register entry is [CR-11.9.8](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-9-8).
 
 ## 1. The strongest defensible criticism
 
@@ -50,7 +50,7 @@ Benchmarks are required before delegation claims: machine versus human performan
 
 ## 10. Provisional disposition
 
-**Extend, investigate further, and defer where warranted.** Extend §8.7 with delegation criteria, provenance, and verification standards for machine outputs; investigate benchmark performance operation by operation; defer bounded, checkable operations to systems that demonstrably outperform unaided analysts, recording each deferral. Recorded as [CR-11.9.8](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-9-8). Proposed, not approved, not implemented. Silence about mechanization and dependence is not retained; neither is any claim that AI-assisted production is self-validating.
+**Extend, investigate further, and defer where warranted.** Extend §8.7 with delegation criteria, provenance, and verification standards for machine outputs; investigate benchmark performance operation by operation; defer bounded, checkable operations to systems that demonstrably outperform unaided analysts, recording each deferral. Recorded as [CR-11.9.8](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-9-8). Silence about mechanization and dependence is not retained; neither is any claim that AI-assisted production is self-validating.
 
 ## References
 

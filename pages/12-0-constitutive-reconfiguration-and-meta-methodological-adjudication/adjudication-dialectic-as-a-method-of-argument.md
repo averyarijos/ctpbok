@@ -10,7 +10,7 @@ folder: 12-0-constitutive-reconfiguration-and-meta-methodological-adjudication
 
 [12.0 Constitutive Reconfiguration and Meta-Methodological Adjudication](12-0-constitutive-reconfiguration-and-meta-methodological-adjudication.html) › [12.4 Adjudication of criticisms from intellectual traditions](12-4-adjudication-of-criticisms-from-intellectual-traditions.html) › [11.3 Logic and argumentation](11-3-logic-and-argumentation.html)
 
-This page adjudicates the reciprocal critique in [11.3.4 Dialectic as a method of argument](tradition-dialectic-as-a-method-of-argument.html), in the field [11.3 Logic and argumentation](11-3-logic-and-argumentation.html) and the [Logic and argumentation](school-logic-and-argumentation.html) school. Section 12 is published in the web edition (December 30, 2026) and awaits a versioned deposit; the Zenodo Version 3.0 deposit remains the authoritative deposited edition. Nothing proposed here is author-approved or implemented.
+This page adjudicates the reciprocal critique in [11.3.4 Dialectic as a method of argument](tradition-dialectic-as-a-method-of-argument.html), in the field [11.3 Logic and argumentation](11-3-logic-and-argumentation.html) and the [Logic and argumentation](school-logic-and-argumentation.html) school.
 
 ## 1. The strongest defensible criticism
 
@@ -56,7 +56,7 @@ Evidence would compare simulated against real opposition on the same questions: 
 
 ## 10. Provisional disposition
 
-**Extend and clarify; defer to real dialectical practice where contest is decisive.** The proposed register entry is [CR-11.3.4](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-3-4): distinguish simulated from real opposition, specify standing, commitment, and protection conditions for collective inquiry, discriminate kinds of ending with their epistemic values, and name gaming as a validation failure mode. This is a proposal for authorial review. It is not approved and not implemented.
+**Extend and clarify; defer to real dialectical practice where contest is decisive.** The proposed register entry is [CR-11.3.4](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-3-4): distinguish simulated from real opposition, specify standing, commitment, and protection conditions for collective inquiry, discriminate kinds of ending with their epistemic values, and name gaming as a validation failure mode. This is a proposal for authorial review.
 
 ## References
 

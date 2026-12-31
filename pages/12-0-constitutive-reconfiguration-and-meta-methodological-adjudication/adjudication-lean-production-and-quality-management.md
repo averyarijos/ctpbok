@@ -10,7 +10,7 @@ folder: 12-0-constitutive-reconfiguration-and-meta-methodological-adjudication
 
 [12.0 Constitutive Reconfiguration and Meta-Methodological Adjudication](12-0-constitutive-reconfiguration-and-meta-methodological-adjudication.html) › [12.4 Adjudication of criticisms from intellectual traditions](12-4-adjudication-of-criticisms-from-intellectual-traditions.html) › [11.8 Management and organizational traditions](11-8-management-and-organizational-traditions.html)
 
-This page adjudicates the reciprocal critique in [11.8.5 Lean production and quality management](tradition-lean-production-and-quality-management.html), within [11.8 Management and organizational traditions](11-8-management-and-organizational-traditions.html) and the school [Management, operations and organizations](school-management-operations-and-organizations.html). Section 12 is published in the web edition (December 30, 2026) and awaits a versioned deposit; the Zenodo Version 3.0 deposit remains the authoritative deposited edition. Nothing proposed here is author-approved or implemented. The register entry is [CR-11.8.5](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-8-5), with [R-15](12-11-constitutive-revision-register-and-architectural-traceability.html#r-15) on managerial standpoint.
+This page adjudicates the reciprocal critique in [11.8.5 Lean production and quality management](tradition-lean-production-and-quality-management.html), within [11.8 Management and organizational traditions](11-8-management-and-organizational-traditions.html) and the school [Management, operations and organizations](school-management-operations-and-organizations.html). The register entry is [CR-11.8.5](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-8-5), with [R-15](12-11-constitutive-revision-register-and-architectural-traceability.html#r-15) on managerial standpoint.
 
 ## 1. The strongest defensible criticism
 
@@ -58,7 +58,7 @@ Evidence should be gathered at the point of work. Inquiries conducted with and w
 
 ## 10. Provisional disposition
 
-**Extend** and **refine**. Proposed for [CR-11.8.5](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-8-5), not approved and not implemented: add a go-and-see observation obligation with a stated waiver rationale, a small-cycle method by which users own and revise their current standard for inquiry, and guarded process measures for inquiry itself, bounded by anti-intensification and gain-sharing checks under §4.4 and §6.7 and the standpoint note required by R-15.
+**Extend** and **refine**. Proposed for [CR-11.8.5](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-8-5): add a go-and-see observation obligation with a stated waiver rationale, a small-cycle method by which users own and revise their current standard for inquiry, and guarded process measures for inquiry itself, bounded by anti-intensification and gain-sharing checks under §4.4 and §6.7 and the standpoint note required by R-15.
 
 ## References
 

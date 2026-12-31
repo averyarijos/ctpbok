@@ -10,7 +10,7 @@ folder: 12-0-constitutive-reconfiguration-and-meta-methodological-adjudication
 
 [12.0 Constitutive Reconfiguration and Meta-Methodological Adjudication](12-0-constitutive-reconfiguration-and-meta-methodological-adjudication.html) › [12.4 Adjudication of criticisms from intellectual traditions](12-4-adjudication-of-criticisms-from-intellectual-traditions.html) › [11.5 Systems and cybernetic traditions](11-5-systems-and-cybernetic-traditions.html)
 
-This page adjudicates the reciprocal critique in [11.5.9 Actor-network theory](tradition-actor-network-theory.html), within [11.5 Systems and cybernetic traditions](11-5-systems-and-cybernetic-traditions.html) and the [Systems thinking, cybernetics and complexity](school-systems-thinking-cybernetics-and-complexity.html) school. Section 12 is published in the web edition (December 30, 2026) and awaits a versioned deposit; the Zenodo Version 3.0 deposit remains the authoritative deposited edition. Nothing proposed here is author-approved or implemented.
+This page adjudicates the reciprocal critique in [11.5.9 Actor-network theory](tradition-actor-network-theory.html), within [11.5 Systems and cybernetic traditions](11-5-systems-and-cybernetic-traditions.html) and the [Systems thinking, cybernetics and complexity](school-systems-thinking-cybernetics-and-complexity.html) school.
 
 ## 1. The strongest defensible criticism
 
@@ -56,7 +56,7 @@ Evidence would include an actor-network tracing of CTP itself, identifying passa
 
 ## 10. Provisional disposition
 
-**Investigate further**, and **defer** assimilation of ANT into CTP vocabulary. The proposal recorded at [CR-11.5.9](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-5-9), carrying forward R-12, is a level-justification check plus a material-carriers account of the reference, for authorial review. It is proposed only, not approved and not implemented. The incompatibility between flat ontology and the domain architecture is preserved as an open question, not resolved by relabeling ANT a component.
+**Investigate further**, and **defer** assimilation of ANT into CTP vocabulary. The proposal recorded at [CR-11.5.9](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-5-9), carrying forward R-12, is a level-justification check plus a material-carriers account of the reference, for authorial review. The incompatibility between flat ontology and the domain architecture is preserved as an open question, not resolved by relabeling ANT a component.
 
 ## References
 

@@ -10,7 +10,7 @@ folder: 12-0-constitutive-reconfiguration-and-meta-methodological-adjudication
 
 [12.0 Constitutive Reconfiguration and Meta-Methodological Adjudication](12-0-constitutive-reconfiguration-and-meta-methodological-adjudication.html) › [12.4 Adjudication of criticisms from intellectual traditions](12-4-adjudication-of-criticisms-from-intellectual-traditions.html) › [11.5 Systems and cybernetic traditions](11-5-systems-and-cybernetic-traditions.html)
 
-This page adjudicates the reciprocal critique in [11.5.2 First-order cybernetics](tradition-first-order-cybernetics.html), within [11.5 Systems and cybernetic traditions](11-5-systems-and-cybernetic-traditions.html) and the [Systems thinking, cybernetics and complexity](school-systems-thinking-cybernetics-and-complexity.html) school. Section 12 is published in the web edition (December 30, 2026) and awaits a versioned deposit; the Zenodo Version 3.0 deposit remains the authoritative deposited edition. Nothing proposed here is author-approved or implemented.
+This page adjudicates the reciprocal critique in [11.5.2 First-order cybernetics](tradition-first-order-cybernetics.html), within [11.5 Systems and cybernetic traditions](11-5-systems-and-cybernetic-traditions.html) and the [Systems thinking, cybernetics and complexity](school-systems-thinking-cybernetics-and-complexity.html) school.
 
 ## 1. The strongest defensible criticism
 
@@ -56,7 +56,7 @@ The proposal needs worked cases: inquiries where a variety audit would have chan
 
 ## 10. Provisional disposition
 
-**Extend**, as a proposal for authorial review: add a requisite-variety and feedback check to selection and economy, recorded at [CR-11.5.2](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-5-2). The extension is proposed only, not approved and not implemented. The wider cybernetic program is neither adopted nor rejected here; where its conditions hold, deferral to it remains an available and sometimes superior configuration.
+**Extend**, as a proposal for authorial review: add a requisite-variety and feedback check to selection and economy, recorded at [CR-11.5.2](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-5-2). The wider cybernetic program is neither adopted nor rejected here; where its conditions hold, deferral to it remains an available and sometimes superior configuration.
 
 ## References
 

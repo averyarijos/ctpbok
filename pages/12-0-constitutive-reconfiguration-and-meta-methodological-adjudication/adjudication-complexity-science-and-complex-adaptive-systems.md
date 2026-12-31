@@ -10,7 +10,7 @@ folder: 12-0-constitutive-reconfiguration-and-meta-methodological-adjudication
 
 [12.0 Constitutive Reconfiguration and Meta-Methodological Adjudication](12-0-constitutive-reconfiguration-and-meta-methodological-adjudication.html) › [12.4 Adjudication of criticisms from intellectual traditions](12-4-adjudication-of-criticisms-from-intellectual-traditions.html) › [11.5 Systems and cybernetic traditions](11-5-systems-and-cybernetic-traditions.html)
 
-This page adjudicates the reciprocal critique in [11.5.5 Complexity science and complex adaptive systems](tradition-complexity-science-and-complex-adaptive-systems.html), within [11.5 Systems and cybernetic traditions](11-5-systems-and-cybernetic-traditions.html) and the [Systems thinking, cybernetics and complexity](school-systems-thinking-cybernetics-and-complexity.html) school. Section 12 is published in the web edition (December 30, 2026) and awaits a versioned deposit; the Zenodo Version 3.0 deposit remains the authoritative deposited edition. Nothing proposed here is author-approved or implemented.
+This page adjudicates the reciprocal critique in [11.5.5 Complexity science and complex adaptive systems](tradition-complexity-science-and-complex-adaptive-systems.html), within [11.5 Systems and cybernetic traditions](11-5-systems-and-cybernetic-traditions.html) and the [Systems thinking, cybernetics and complexity](school-systems-thinking-cybernetics-and-complexity.html) school.
 
 ## 1. The strongest defensible criticism
 
@@ -56,7 +56,7 @@ Evidence would include inquiries in which threshold or regime analysis changed s
 
 ## 10. Provisional disposition
 
-**Refine**, as a proposal, the frontier and uncertainty discipline, and **investigate further** the scale-transfer question for collective inquiry. The proposal is recorded at [CR-11.5.5](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-5-5), carrying forward R-09 from §11.12. It is proposed only, not approved and not implemented. Where adaptive dynamics are decisive, complexity science is not an ornament on CTP. It is, on current showing, the stronger method for that uncertainty.
+**Refine**, as a proposal, the frontier and uncertainty discipline, and **investigate further** the scale-transfer question for collective inquiry. The proposal is recorded at [CR-11.5.5](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-5-5), carrying forward R-09 from §11.12. Where adaptive dynamics are decisive, complexity science is not an ornament on CTP. It is, on current showing, the stronger method for that uncertainty.
 
 ## References
 

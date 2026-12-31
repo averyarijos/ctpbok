@@ -10,7 +10,7 @@ folder: 12-0-constitutive-reconfiguration-and-meta-methodological-adjudication
 
 [12.0 Constitutive Reconfiguration and Meta-Methodological Adjudication](12-0-constitutive-reconfiguration-and-meta-methodological-adjudication.html) › [12.4 Adjudication of criticisms from intellectual traditions](12-4-adjudication-of-criticisms-from-intellectual-traditions.html) › [11.9 Decision and mathematical traditions](11-9-decision-and-mathematical-traditions.html)
 
-This page adjudicates the reciprocal critique in [11.9.4 Multi-criteria decision analysis](tradition-multi-criteria-decision-analysis.html), within the [11.9 field analysis](11-9-decision-and-mathematical-traditions.html). Related vocabulary sits in [Economics and decision theory](school-economics-and-decision-theory.html) and [Statistics, measurement and data](school-statistics-measurement-and-data.html). The register entry is [CR-11.9.4](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-9-4). Section 12 is published in the web edition (December 30, 2026) and awaits a versioned deposit; the Zenodo Version 3.0 deposit remains the authoritative deposited edition. Nothing proposed here is author-approved or implemented.
+This page adjudicates the reciprocal critique in [11.9.4 Multi-criteria decision analysis](tradition-multi-criteria-decision-analysis.html), within the [11.9 field analysis](11-9-decision-and-mathematical-traditions.html). Related vocabulary sits in [Economics and decision theory](school-economics-and-decision-theory.html) and [Statistics, measurement and data](school-statistics-measurement-and-data.html). The register entry is [CR-11.9.4](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-9-4).
 
 ## 1. The strongest defensible criticism
 
@@ -50,7 +50,7 @@ CTP would need worked cases where a matrix changed a conclusion, exposed a domin
 
 ## 10. Provisional disposition
 
-**Extend and refine.** Extend the §10 working forms with a multi-criteria matrix, dominance and sensitivity checks, and an exclusion record; refine §6.4 and §6.6 to state when the form is owed and when a partial order is the honest output. Recorded as [CR-11.9.4](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-9-4). Proposed, not approved, not implemented. Qualitative pluralism without an auditable procedure is not retained as sufficient where criteria are stable enough to state.
+**Extend and refine.** Extend the §10 working forms with a multi-criteria matrix, dominance and sensitivity checks, and an exclusion record; refine §6.4 and §6.6 to state when the form is owed and when a partial order is the honest output. Recorded as [CR-11.9.4](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-9-4). Qualitative pluralism without an auditable procedure is not retained as sufficient where criteria are stable enough to state.
 
 ## References
 

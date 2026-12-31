@@ -10,7 +10,7 @@ folder: 12-0-constitutive-reconfiguration-and-meta-methodological-adjudication
 
 [12.0 Constitutive Reconfiguration and Meta-Methodological Adjudication](12-0-constitutive-reconfiguration-and-meta-methodological-adjudication.html) › 12.6 Constitutive parameter analysis
 
-*Status: published in the web edition (December 30, 2026). The Zenodo Version 3.0 deposit remains the authoritative deposited edition; Sections 11–13 await a versioned deposit. Nothing here is author-approved or implemented.*
+*Status: published in the web edition (December 30, 2026).*
 
 A constitutive parameter is a settled choice that makes Critical Technical Pluralism the methodology it is, such that changing it changes what counts as good inquiry within CTP, not merely how a page is worded. This page inventories thirty-four such parameters in six groups: foundational, architectural, operational, evaluative, normative, and governance.
 

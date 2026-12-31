@@ -10,7 +10,7 @@ folder: 12-0-constitutive-reconfiguration-and-meta-methodological-adjudication
 
 [12.0 Constitutive Reconfiguration and Meta-Methodological Adjudication](12-0-constitutive-reconfiguration-and-meta-methodological-adjudication.html) › [12.4 Adjudication of criticisms from intellectual traditions](12-4-adjudication-of-criticisms-from-intellectual-traditions.html) › [11.3 Logic and argumentation](11-3-logic-and-argumentation.html)
 
-This page adjudicates the reciprocal critique in [11.3.6 The critical thinking movement](tradition-the-critical-thinking-movement.html), in the field [11.3 Logic and argumentation](11-3-logic-and-argumentation.html) and the [Logic and argumentation](school-logic-and-argumentation.html) school. Section 12 is published in the web edition (December 30, 2026) and awaits a versioned deposit; the Zenodo Version 3.0 deposit remains the authoritative deposited edition. Nothing proposed here is author-approved or implemented.
+This page adjudicates the reciprocal critique in [11.3.6 The critical thinking movement](tradition-the-critical-thinking-movement.html), in the field [11.3 Logic and argumentation](11-3-logic-and-argumentation.html) and the [Logic and argumentation](school-logic-and-argumentation.html) school.
 
 ## 1. The strongest defensible criticism
 
@@ -56,7 +56,7 @@ Evidence would require defined performance tasks, baseline and follow-up measure
 
 ## 10. Provisional disposition
 
-**Extend and investigate further; defer for pedagogy and assessment.** The proposed register entry is [CR-11.3.6](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-3-6): add a formation and disposition account with novice failure modes, define observable performance indicators for validation, confront transfer evidence in any benefit claim, and state the intended audience and its exclusions explicitly. This is a proposal for authorial review. It is not approved and not implemented.
+**Extend and investigate further; defer for pedagogy and assessment.** The proposed register entry is [CR-11.3.6](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-3-6): add a formation and disposition account with novice failure modes, define observable performance indicators for validation, confront transfer evidence in any benefit claim, and state the intended audience and its exclusions explicitly. This is a proposal for authorial review.
 
 ## References
 

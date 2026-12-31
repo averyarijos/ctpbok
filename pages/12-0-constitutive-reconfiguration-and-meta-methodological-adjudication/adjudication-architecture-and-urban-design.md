@@ -10,7 +10,7 @@ folder: 12-0-constitutive-reconfiguration-and-meta-methodological-adjudication
 
 [12.0 Constitutive Reconfiguration and Meta-Methodological Adjudication](12-0-constitutive-reconfiguration-and-meta-methodological-adjudication.html) › [12.4 Adjudication of Criticisms from Intellectual Traditions](12-4-adjudication-of-criticisms-from-intellectual-traditions.html) › [11.7 Engineering and design traditions](11-7-engineering-and-design-traditions.html)
 
-This page adjudicates the reciprocal criticism in [11.7.8 Architecture and urban design](tradition-architecture-and-urban-design.html), in the field [11.7 Engineering and design traditions](11-7-engineering-and-design-traditions.html) and the school [Engineering, design and architecture](school-engineering-design-and-architecture.html). Section 12 is published in the web edition (December 30, 2026) and awaits a versioned deposit; the Zenodo Version 3.0 deposit remains the authoritative deposited edition. Nothing proposed here is author-approved or implemented. The register entry is [CR-11.7.8](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-7-8).
+This page adjudicates the reciprocal criticism in [11.7.8 Architecture and urban design](tradition-architecture-and-urban-design.html), in the field [11.7 Engineering and design traditions](11-7-engineering-and-design-traditions.html) and the school [Engineering, design and architecture](school-engineering-design-and-architecture.html). The register entry is [CR-11.7.8](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-7-8).
 
 ## 1. The strongest defensible criticism
 
@@ -66,7 +66,7 @@ Designer intention, visual polish, and download counts do not meet this requirem
 
 ## 10. Provisional disposition
 
-**Refine, and investigate further.** Provisionally record [CR-11.7.8](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-7-8) as a proposal for post-occupancy evaluation of the reference form, pattern-like worked configurations, and a maintenance and hardening account, with domain restructuring investigated only on such evidence. This is proposed for authorial review, not approved or implemented.
+**Refine, and investigate further.** Provisionally record [CR-11.7.8](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-7-8) as a proposal for post-occupancy evaluation of the reference form, pattern-like worked configurations, and a maintenance and hardening account, with domain restructuring investigated only on such evidence. This is proposed for authorial review.
 
 ## References
 

@@ -10,7 +10,7 @@ folder: 13-0-intellectual-positioning-historical-differentiation-and-architectur
 
 [13.0 Intellectual Positioning, Historical Differentiation, and Architectural Contribution](13-0-intellectual-positioning-historical-differentiation-and-architectural-contribution.html) › 13.5 Architectural differentiation
 
-*Status: published in the web edition (December 30, 2026). The Zenodo Version 3.0 deposit remains the authoritative deposited edition; Sections 11–13 await a versioned deposit. AI-assisted elaboration under the author's direction.*
+*Status: published in the web edition (December 30, 2026). AI-assisted elaboration under the author's direction.*
 
 Section 11 compared Critical Technical Pluralism with seventy-three intellectual traditions and concluded, in [11.12](11-12-reflexive-analysis-of-critical-technical-pluralism.html), that it is "a coherent, unusually self-aware synthesis" whose validation, cost, adjudication, and standpoint disciplines are not yet equal to its claims. That judgment was reached without dedicated analyses of the traditions closest to CTP's own center: critical systems thinking, critical systems practice, total systems intervention, and multimethodology. Those traditions do not appear as individual analyses in Section 11, although adjacent carriers do — critical systems heuristics and boundary critique, soft systems methodology, second-order cybernetics, general systems theory. The omission matters, because a claim of differentiation tested only against distant traditions is untested where it counts. This page therefore asks a narrower question than originality in general: along which dimensions, if any, does the CTPBOK's architecture differ from its closest antecedents, and how should each difference be classified?
 

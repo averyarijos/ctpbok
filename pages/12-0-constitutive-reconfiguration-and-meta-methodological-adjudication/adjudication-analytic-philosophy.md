@@ -10,7 +10,7 @@ folder: 12-0-constitutive-reconfiguration-and-meta-methodological-adjudication
 
 [12.0 Constitutive Reconfiguration and Meta-Methodological Adjudication](12-0-constitutive-reconfiguration-and-meta-methodological-adjudication.html) › [12.4 Adjudication of Criticisms from Intellectual Traditions](12-4-adjudication-of-criticisms-from-intellectual-traditions.html) › [11.2 Philosophy and epistemology](11-2-philosophy-and-epistemology.html)
 
-This page adjudicates the reciprocal criticism of Critical Technical Pluralism (CTP) stated in [11.2.1 Analytic philosophy](tradition-analytic-philosophy.html), in the field [11.2 Philosophy and epistemology](11-2-philosophy-and-epistemology.html) and the [Philosophy and epistemology](school-philosophy-and-epistemology.html) school of thought. The corresponding register entry is [CR-11.2.1](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-2-1). Section 12 is published in the web edition (December 30, 2026) and awaits a versioned deposit; the Zenodo Version 3.0 deposit remains the authoritative deposited edition. Nothing proposed here is author-approved or implemented.
+This page adjudicates the reciprocal criticism of Critical Technical Pluralism (CTP) stated in [11.2.1 Analytic philosophy](tradition-analytic-philosophy.html), in the field [11.2 Philosophy and epistemology](11-2-philosophy-and-epistemology.html) and the [Philosophy and epistemology](school-philosophy-and-epistemology.html) school of thought. The corresponding register entry is [CR-11.2.1](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-2-1).
 
 ## 1. The strongest defensible criticism
 
@@ -50,7 +50,7 @@ What would settle the matter is partly argumentative and partly empirical. Argum
 
 ## 10. Provisional disposition
 
-**Disposition: refine.** The criticism identifies a genuine deficiency that incremental refinement can address without abandoning the architecture: declare the status of load-bearing terms, supply failure cases, and state defeat and burden rules for §6.8. Residual uncertainty remains about how far regimentation can go before it distorts the interpretive work §3.10 protects, and that boundary should be drawn case by case rather than by a general rule. This disposition is proposed, not approved, and not implemented; it is recorded for authorial review at [CR-11.2.1](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-2-1).
+**Disposition: refine.** The criticism identifies a genuine deficiency that incremental refinement can address without abandoning the architecture: declare the status of load-bearing terms, supply failure cases, and state defeat and burden rules for §6.8. Residual uncertainty remains about how far regimentation can go before it distorts the interpretive work §3.10 protects, and that boundary should be drawn case by case rather than by a general rule. This proposed disposition is recorded at [CR-11.2.1](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-2-1).
 
 ## References
 

@@ -10,7 +10,7 @@ folder: 12-0-constitutive-reconfiguration-and-meta-methodological-adjudication
 
 [12.0 Constitutive Reconfiguration and Meta-Methodological Adjudication](12-0-constitutive-reconfiguration-and-meta-methodological-adjudication.html) › [12.4 Adjudication of criticisms from intellectual traditions](12-4-adjudication-of-criticisms-from-intellectual-traditions.html) › [11.10 Social and interpretive traditions](11-10-social-and-interpretive-traditions.html)
 
-This page adjudicates the reciprocal critique in [11.10.3 Institutional economics and the theory of the commons](tradition-institutional-economics-and-the-theory-of-the-commons.html), in the field [11.10 Social and interpretive traditions](11-10-social-and-interpretive-traditions.html). Section 12 is published in the web edition (December 30, 2026) and awaits a versioned deposit; the Zenodo Version 3.0 deposit remains the authoritative deposited edition. Nothing proposed here is author-approved or implemented. Related vocabulary: [Social theory, institutions and power](school-social-theory-institutions-and-power.html) and [Economics and decision theory](school-economics-and-decision-theory.html). Register entry: [CR-11.10.3](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-10-3).
+This page adjudicates the reciprocal critique in [11.10.3 Institutional economics and the theory of the commons](tradition-institutional-economics-and-the-theory-of-the-commons.html), in the field [11.10 Social and interpretive traditions](11-10-social-and-interpretive-traditions.html). Related vocabulary: [Social theory, institutions and power](school-social-theory-institutions-and-power.html) and [Economics and decision theory](school-economics-and-decision-theory.html). Register entry: [CR-11.10.3](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-10-3).
 
 ## 1. The strongest defensible criticism
 
@@ -52,7 +52,7 @@ The remedy is testable. A registry should pre-commit to recording failures and n
 
 ## 10. Provisional disposition
 
-**Extend and restructure; investigate further.** Extend §3.9 and §7.2 with the three rule levels, restructure governance toward a case registry with failure recording and polycentric review, and investigate the labor and authority such a registry requires, proposed as [CR-11.10.3](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-10-3). Defer to institutional economics on commons design. Proposed, not approved, not implemented.
+**Extend and restructure; investigate further.** Extend §3.9 and §7.2 with the three rule levels, restructure governance toward a case registry with failure recording and polycentric review, and investigate the labor and authority such a registry requires, proposed as [CR-11.10.3](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-10-3). Defer to institutional economics on commons design.
 
 ## References
 

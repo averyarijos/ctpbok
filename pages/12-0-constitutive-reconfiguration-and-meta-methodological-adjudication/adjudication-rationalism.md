@@ -10,7 +10,7 @@ folder: 12-0-constitutive-reconfiguration-and-meta-methodological-adjudication
 
 [12.0 Constitutive Reconfiguration and Meta-Methodological Adjudication](12-0-constitutive-reconfiguration-and-meta-methodological-adjudication.html) › [12.4 Adjudication of Criticisms from Intellectual Traditions](12-4-adjudication-of-criticisms-from-intellectual-traditions.html) › [11.2 Philosophy and epistemology](11-2-philosophy-and-epistemology.html)
 
-This page adjudicates the reciprocal criticism of Critical Technical Pluralism (CTP) stated in [11.2.7 Rationalism](tradition-rationalism.html), in the field [11.2 Philosophy and epistemology](11-2-philosophy-and-epistemology.html) and the [Philosophy and epistemology](school-philosophy-and-epistemology.html) school of thought. The corresponding register entry is [CR-11.2.7](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-2-7). Section 12 is published in the web edition (December 30, 2026) and awaits a versioned deposit; the Zenodo Version 3.0 deposit remains the authoritative deposited edition. Nothing proposed here is author-approved or implemented.
+This page adjudicates the reciprocal criticism of Critical Technical Pluralism (CTP) stated in [11.2.7 Rationalism](tradition-rationalism.html), in the field [11.2 Philosophy and epistemology](11-2-philosophy-and-epistemology.html) and the [Philosophy and epistemology](school-philosophy-and-epistemology.html) school of thought. The corresponding register entry is [CR-11.2.7](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-2-7).
 
 ## 1. The strongest defensible criticism
 
@@ -50,7 +50,7 @@ The requirement is argumentative: a statement of principles, the derivation or s
 
 ## 10. Provisional disposition
 
-**Disposition: clarify.** Clarify the necessity status of the architecture, domain by domain, with stated defeaters, while retaining fallibilist refusal of strong rationalist certainty. The incompatibility with strong rationalism is preserved. Residual uncertainty concerns whether a foundations statement can be written without either hardening into foundationalism or dissolving into mere autobiography of the enumeration. This disposition is proposed, not approved, and not implemented; it is recorded for authorial review at [CR-11.2.7](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-2-7).
+**Disposition: clarify.** Clarify the necessity status of the architecture, domain by domain, with stated defeaters, while retaining fallibilist refusal of strong rationalist certainty. The incompatibility with strong rationalism is preserved. Residual uncertainty concerns whether a foundations statement can be written without either hardening into foundationalism or dissolving into mere autobiography of the enumeration. This proposed disposition is recorded at [CR-11.2.7](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-2-7).
 
 ## References
 

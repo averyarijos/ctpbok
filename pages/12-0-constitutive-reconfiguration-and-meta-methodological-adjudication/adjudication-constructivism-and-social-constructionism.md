@@ -10,7 +10,7 @@ folder: 12-0-constitutive-reconfiguration-and-meta-methodological-adjudication
 
 [12.0 Constitutive Reconfiguration and Meta-Methodological Adjudication](12-0-constitutive-reconfiguration-and-meta-methodological-adjudication.html) › [12.4 Adjudication of Criticisms from Intellectual Traditions](12-4-adjudication-of-criticisms-from-intellectual-traditions.html) › [11.2 Philosophy and epistemology](11-2-philosophy-and-epistemology.html)
 
-This page adjudicates the reciprocal criticism of Critical Technical Pluralism (CTP) stated in [11.2.9 Constructivism and social constructionism](tradition-constructivism-and-social-constructionism.html), in the field [11.2 Philosophy and epistemology](11-2-philosophy-and-epistemology.html) and the [Philosophy and epistemology](school-philosophy-and-epistemology.html) school of thought. The corresponding register entry is [CR-11.2.9](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-2-9). Section 12 is published in the web edition (December 30, 2026) and awaits a versioned deposit; the Zenodo Version 3.0 deposit remains the authoritative deposited edition. Nothing proposed here is author-approved or implemented.
+This page adjudicates the reciprocal criticism of Critical Technical Pluralism (CTP) stated in [11.2.9 Constructivism and social constructionism](tradition-constructivism-and-social-constructionism.html), in the field [11.2 Philosophy and epistemology](11-2-philosophy-and-epistemology.html) and the [Philosophy and epistemology](school-philosophy-and-epistemology.html) school of thought. The corresponding register entry is [CR-11.2.9](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-2-9).
 
 ## 1. The strongest defensible criticism
 
@@ -50,7 +50,7 @@ Evidence would include documented uses of CTP categories to sort people, work, o
 
 ## 10. Provisional disposition
 
-**Disposition: clarify**, with extension of governance as the substantive follow-through. Clarify the status and effects of CTP's categories and state a contestation process for the classified; whether category-making should then be decentralized is a further constitutive choice. The incompatibility with strong constructionism is preserved, and material grounding retained. Residual uncertainty concerns whether a maintainer-held register can ever adequately answer a criticism of maintainer-held classification. This disposition is proposed, not approved, and not implemented; it is recorded for authorial review at [CR-11.2.9](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-2-9).
+**Disposition: clarify**, with extension of governance as the substantive follow-through. Clarify the status and effects of CTP's categories and state a contestation process for the classified; whether category-making should then be decentralized is a further constitutive choice. The incompatibility with strong constructionism is preserved, and material grounding retained. Residual uncertainty concerns whether a maintainer-held register can ever adequately answer a criticism of maintainer-held classification. This proposed disposition is recorded at [CR-11.2.9](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-2-9).
 
 ## References
 

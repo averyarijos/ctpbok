@@ -10,7 +10,7 @@ folder: 12-0-constitutive-reconfiguration-and-meta-methodological-adjudication
 
 [12.0 Constitutive Reconfiguration and Meta-Methodological Adjudication](12-0-constitutive-reconfiguration-and-meta-methodological-adjudication.html) › [12.4 Adjudication of criticisms from intellectual traditions](12-4-adjudication-of-criticisms-from-intellectual-traditions.html) › [11.9 Decision and mathematical traditions](11-9-decision-and-mathematical-traditions.html)
 
-This page adjudicates the reciprocal critique in [11.9.2 Behavioral decision research](tradition-behavioral-decision-research.html), within the [11.9 field analysis](11-9-decision-and-mathematical-traditions.html). Related vocabulary sits in [Economics and decision theory](school-economics-and-decision-theory.html) and [Cognitive science and psychology](school-cognitive-science-and-psychology.html). The register entry is [CR-11.9.2](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-9-2). Section 12 is published in the web edition (December 30, 2026) and awaits a versioned deposit; the Zenodo Version 3.0 deposit remains the authoritative deposited edition. Nothing proposed here is author-approved or implemented.
+This page adjudicates the reciprocal critique in [11.9.2 Behavioral decision research](tradition-behavioral-decision-research.html), within the [11.9 field analysis](11-9-decision-and-mathematical-traditions.html). Related vocabulary sits in [Economics and decision theory](school-economics-and-decision-theory.html) and [Cognitive science and psychology](school-cognitive-science-and-psychology.html). The register entry is [CR-11.9.2](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-9-2).
 
 ## 1. The strongest defensible criticism
 
@@ -50,7 +50,7 @@ The requirement is a comparative test with pre-registered quality criteria, matc
 
 ## 10. Provisional disposition
 
-**Extend and investigate further.** Extend §1.8 and the §10 working forms with named external correctives, and investigate whether they improve judgment under controlled comparison before claiming that they do. Recorded as [CR-11.9.2](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-9-2), linked to R-01 and R-17. Proposed, not approved, not implemented. The exhortative form of reflexivity is retained only as a supplement to procedure, not as the corrective itself.
+**Extend and investigate further.** Extend §1.8 and the §10 working forms with named external correctives, and investigate whether they improve judgment under controlled comparison before claiming that they do. Recorded as [CR-11.9.2](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-9-2), linked to R-01 and R-17. The exhortative form of reflexivity is retained only as a supplement to procedure, not as the corrective itself.
 
 ## References
 

@@ -10,7 +10,7 @@ folder: 13-0-intellectual-positioning-historical-differentiation-and-architectur
 
 [13.0 Intellectual Positioning, Historical Differentiation, and Architectural Contribution](13-0-intellectual-positioning-historical-differentiation-and-architectural-contribution.html) › 13.10 Comparative evaluation
 
-*Status: published in the web edition (December 30, 2026). The Zenodo Version 3.0 deposit remains the authoritative deposited edition; Sections 11–13 await a versioned deposit. AI-assisted elaboration under the author's direction.*
+*Status: published in the web edition (December 30, 2026). AI-assisted elaboration under the author's direction.*
 
 Section 11 compared Critical Technical Pluralism with seventy-three intellectual traditions one at a time, and §11.11 synthesized across them. This page does something narrower and more exposed: it places the CTPBOK beside its six closest methodological antecedents — Critical Systems Thinking and Critical Systems Practice (CST/CSP), multimethodology, Soft Systems Methodology (SSM), systems engineering as codified in the Guide to the Systems Engineering Body of Knowledge (SEBoK), design science, and second-order cybernetics — on eleven stated criteria, and records where the CTPBOK is plausibly stronger, where it is plausibly weaker, and where no honest rating is yet possible. The comparison is qualitative by design. Assigning numeric scores would manufacture precision that the evidence does not contain, particularly for a framework with no practice literature of its own.
 

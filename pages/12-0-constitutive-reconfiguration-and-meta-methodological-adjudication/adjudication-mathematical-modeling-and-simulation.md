@@ -10,7 +10,7 @@ folder: 12-0-constitutive-reconfiguration-and-meta-methodological-adjudication
 
 [12.0 Constitutive Reconfiguration and Meta-Methodological Adjudication](12-0-constitutive-reconfiguration-and-meta-methodological-adjudication.html) › [12.4 Adjudication of criticisms from intellectual traditions](12-4-adjudication-of-criticisms-from-intellectual-traditions.html) › [11.9 Decision and mathematical traditions](11-9-decision-and-mathematical-traditions.html)
 
-This page adjudicates the reciprocal critique in [11.9.6 Mathematical modeling and simulation](tradition-mathematical-modeling-and-simulation.html), within the [11.9 field analysis](11-9-decision-and-mathematical-traditions.html). Related vocabulary sits in [Computation, information and AI](school-computation-information-and-ai.html) and [Statistics, measurement and data](school-statistics-measurement-and-data.html). The register entry is [CR-11.9.6](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-9-6). Section 12 is published in the web edition (December 30, 2026) and awaits a versioned deposit; the Zenodo Version 3.0 deposit remains the authoritative deposited edition. Nothing proposed here is author-approved or implemented.
+This page adjudicates the reciprocal critique in [11.9.6 Mathematical modeling and simulation](tradition-mathematical-modeling-and-simulation.html), within the [11.9 field analysis](11-9-decision-and-mathematical-traditions.html). Related vocabulary sits in [Computation, information and AI](school-computation-information-and-ai.html) and [Statistics, measurement and data](school-statistics-measurement-and-data.html). The register entry is [CR-11.9.6](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-9-6).
 
 ## 1. The strongest defensible criticism
 
@@ -50,7 +50,7 @@ CTP owes at least one worked formalization of its own structural claim, for exam
 
 ## 10. Provisional disposition
 
-**Extend and clarify.** Extend §2.8 and §5.3 with an execution-and-sensitivity requirement for structural claims, and clarify non-execution criteria for interpretive, normative, and historical claims so the exemption is argued, not assumed. Recorded as [CR-11.9.6](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-9-6). Proposed, not approved, not implemented. Verbal plausibility is not retained as a sufficient standard for claims that could be run.
+**Extend and clarify.** Extend §2.8 and §5.3 with an execution-and-sensitivity requirement for structural claims, and clarify non-execution criteria for interpretive, normative, and historical claims so the exemption is argued, not assumed. Recorded as [CR-11.9.6](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-9-6). Verbal plausibility is not retained as a sufficient standard for claims that could be run.
 
 ## References
 

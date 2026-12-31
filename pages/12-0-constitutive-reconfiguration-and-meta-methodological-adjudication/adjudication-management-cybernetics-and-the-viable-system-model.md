@@ -10,7 +10,7 @@ folder: 12-0-constitutive-reconfiguration-and-meta-methodological-adjudication
 
 [12.0 Constitutive Reconfiguration and Meta-Methodological Adjudication](12-0-constitutive-reconfiguration-and-meta-methodological-adjudication.html) › [12.4 Adjudication of criticisms from intellectual traditions](12-4-adjudication-of-criticisms-from-intellectual-traditions.html) › [11.5 Systems and cybernetic traditions](11-5-systems-and-cybernetic-traditions.html)
 
-This page adjudicates the reciprocal critique in [11.5.7 Management cybernetics and the viable system model](tradition-management-cybernetics-and-the-viable-system-model.html), within [11.5 Systems and cybernetic traditions](11-5-systems-and-cybernetic-traditions.html) and the [Systems thinking, cybernetics and complexity](school-systems-thinking-cybernetics-and-complexity.html) school. Section 12 is published in the web edition (December 30, 2026) and awaits a versioned deposit; the Zenodo Version 3.0 deposit remains the authoritative deposited edition. Nothing proposed here is author-approved or implemented.
+This page adjudicates the reciprocal critique in [11.5.7 Management cybernetics and the viable system model](tradition-management-cybernetics-and-the-viable-system-model.html), within [11.5 Systems and cybernetic traditions](11-5-systems-and-cybernetic-traditions.html) and the [Systems thinking, cybernetics and complexity](school-systems-thinking-cybernetics-and-complexity.html) school.
 
 ## 1. The strongest defensible criticism
 
@@ -56,7 +56,7 @@ Evidence would include failed and successful inquiries analyzed for missing func
 
 ## 10. Provisional disposition
 
-**Investigate further**, with a proposed viability and algedonic check to be drafted for authorial review and recorded at [CR-11.5.7](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-5-7). It is proposed only, not approved and not implemented. The VSM's necessity claim is neither adopted nor dismissed here. What is established is that CTP has no comparable test, and permissiveness is not itself a test.
+**Investigate further**, with a proposed viability and algedonic check to be drafted for authorial review and recorded at [CR-11.5.7](12-11-constitutive-revision-register-and-architectural-traceability.html#cr-11-5-7). The VSM's necessity claim is neither adopted nor dismissed here. What is established is that CTP has no comparable test, and permissiveness is not itself a test.
 
 ## References
 
