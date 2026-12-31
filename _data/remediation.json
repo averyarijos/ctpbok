@@ -1,0 +1,1756 @@
+{
+  "date": "2026-12-30",
+  "packages": [
+    {
+      "id": "ARR-01",
+      "title": "Authority, positioning and non-licensing",
+      "sources": [
+        "CR-11.3.3",
+        "CR-11.4.5",
+        "CR-11.8.8"
+      ],
+      "cross": [
+        "CR-X3"
+      ],
+      "r": [
+        "R-13"
+      ],
+      "prerequisites": [],
+      "criteria": [
+        5,
+        5,
+        5,
+        4
+      ],
+      "score": 96,
+      "responsible": "Editorial steward",
+      "accountable": "Avery Rijos (proposed, until governance changes)",
+      "consulted": "Rhetoric, CST, open-knowledge reviewers",
+      "informed": "Corpus users and contributors",
+      "verifier": "Independent reviewer(s), not yet appointed; no self-verification",
+      "requirement": "Publish bounded claims and non-certification policy; propagate adopted §13.12 wording, remove unsupported unity and achieved-revisability claims; preserve authorial ratification vs validation.",
+      "acceptance": "Corpus-wide diff and reader comprehension check; all claims tied to evidence status; dated decision; no implied licensing of inquiry.",
+      "basis": "Direct documented authority gap; low implementation effort; essential prerequisite for governance.",
+      "sections": [
+        "12.0",
+        "12.1",
+        "12.2",
+        "12.5",
+        "12.11",
+        "12.13",
+        "13.0",
+        "13.6",
+        "13.7",
+        "13.12"
+      ],
+      "evidence": "Documented criticism; remediation effectiveness not established",
+      "githubIssue": null,
+      "sequence": 1,
+      "status": "proposed",
+      "decision": null,
+      "reviewer": null,
+      "verification": null,
+      "reviewDate": null,
+      "reopenTrigger": null,
+      "implementationPR": null,
+      "priority": "P1",
+      "parameters": [
+        "P-A1",
+        "P-A2",
+        "P-A3",
+        "P-A7",
+        "P-E1",
+        "P-F3",
+        "P-F4",
+        "P-F5",
+        "P-F7",
+        "P-G1",
+        "P-G3",
+        "P-G5",
+        "P-N2",
+        "P-N3",
+        "P-O6"
+      ],
+      "additional": [
+        {
+          "id": "13-P02",
+          "title": "Propagate author-adopted canonical positioning",
+          "section": "13.12"
+        },
+        {
+          "id": "13-P03",
+          "title": "Qualify achieved revisability",
+          "section": "13.12"
+        },
+        {
+          "id": "13-P04",
+          "title": "Remove unified claim",
+          "section": "13.12"
+        }
+      ]
+    },
+    {
+      "id": "ARR-02",
+      "title": "Independent governance, dissent and failure registry",
+      "sources": [
+        "CR-11.2.9",
+        "CR-11.4.3",
+        "CR-11.4.8",
+        "CR-11.7.1",
+        "CR-11.7.6",
+        "CR-11.7.7",
+        "CR-11.10.3"
+      ],
+      "cross": [
+        "CR-X6"
+      ],
+      "r": [
+        "R-05"
+      ],
+      "prerequisites": [
+        "ARR-01"
+      ],
+      "criteria": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "score": 100,
+      "responsible": "Governance steward",
+      "accountable": "Avery Rijos (proposed, until governance changes)",
+      "consulted": "Independent rival practitioners; affected users; configuration manager",
+      "informed": "Corpus users and contributors",
+      "verifier": "Independent reviewer(s), not yet appointed; no self-verification",
+      "requirement": "Establish plain-language intake, external reviewer-controlled publication, conflict-of-interest rules, decision deadlines, escalation, failure/incident registry, version baselines, deprecation, succession and fork policy.",
+      "acceptance": "An independently selected criticism changes or challenges a decision; dissent preserved verbatim; evidence/approval/version distinguished; overdue and rejected items auditable; succession test.",
+      "basis": "Single-author bottleneck and absent independent challenge directly documented.",
+      "sections": [
+        "12.1",
+        "12.2",
+        "12.5",
+        "12.9",
+        "12.11",
+        "12.13",
+        "12.14",
+        "13.7",
+        "13.10",
+        "13.11",
+        "13.12"
+      ],
+      "evidence": "Documented criticism; remediation effectiveness not established",
+      "githubIssue": null,
+      "sequence": 2,
+      "status": "proposed",
+      "decision": null,
+      "reviewer": null,
+      "verification": null,
+      "reviewDate": null,
+      "reopenTrigger": null,
+      "implementationPR": null,
+      "priority": "P1",
+      "parameters": [
+        "P-A1",
+        "P-A7",
+        "P-E1",
+        "P-E2",
+        "P-E3",
+        "P-F1",
+        "P-F2",
+        "P-F3",
+        "P-G1",
+        "P-G2",
+        "P-G3",
+        "P-G4",
+        "P-G5",
+        "P-N2",
+        "P-N3",
+        "P-O2",
+        "P-O3",
+        "P-O4",
+        "P-O5",
+        "P-O6"
+      ],
+      "additional": [
+        {
+          "id": "13-Q07",
+          "title": "Trace records change behavior or document it only",
+          "section": "13.12"
+        },
+        {
+          "id": "13-Q09",
+          "title": "Independent review, forks, succession",
+          "section": "13.12"
+        },
+        {
+          "id": "13.7-P02",
+          "title": "Disposition deadlines and breach events",
+          "section": "13.7"
+        },
+        {
+          "id": "13.7-P03",
+          "title": "Independent reviewer role",
+          "section": "13.7"
+        },
+        {
+          "id": "13.11-S1",
+          "title": "External adversarial review",
+          "section": "13.11"
+        },
+        {
+          "id": "13.11-S5",
+          "title": "Governance transition (precondition for full study)",
+          "section": "13.11"
+        }
+      ]
+    },
+    {
+      "id": "ARR-03",
+      "title": "Comparative validation and falsification",
+      "sources": [
+        "CR-11.2.3",
+        "CR-11.2.6",
+        "CR-11.4.2",
+        "CR-11.4.4",
+        "CR-11.7.2",
+        "CR-11.9.5"
+      ],
+      "cross": [
+        "CR-X1"
+      ],
+      "r": [
+        "R-01"
+      ],
+      "prerequisites": [
+        "ARR-01",
+        "ARR-02"
+      ],
+      "criteria": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "score": 100,
+      "responsible": "Research lead",
+      "accountable": "Avery Rijos (proposed, until governance changes)",
+      "consulted": "Comparator practitioners; independent raters; measurement specialist",
+      "informed": "Corpus users and contributors",
+      "verifier": "Independent reviewer(s), not yet appointed; no self-verification",
+      "requirement": "Pre-register architecture, operation and orchestration tests separately; compare against competent practice and fair CST/CSP/multimethodology baselines, include clean cases, cost, reliability, omission and replication; publish negative results.",
+      "acceptance": "Externally reviewed protocol with thresholds, anonymous rubric, cost logs, version, deviations and data restrictions; at least one pilot reported as pilot; validated claims require suitable comparative evidence.",
+      "basis": "No comparative trials or independent validation; scope or supersession must be possible.",
+      "sections": [
+        "12.1",
+        "12.4",
+        "12.5",
+        "12.10",
+        "12.11",
+        "12.14",
+        "13.5",
+        "13.6",
+        "13.10",
+        "13.11",
+        "13.12"
+      ],
+      "evidence": "Documented criticism; remediation effectiveness not established",
+      "githubIssue": null,
+      "sequence": 3,
+      "status": "proposed",
+      "decision": null,
+      "reviewer": null,
+      "verification": null,
+      "reviewDate": null,
+      "reopenTrigger": null,
+      "implementationPR": null,
+      "priority": "P1",
+      "parameters": [
+        "P-A1",
+        "P-A2",
+        "P-A7",
+        "P-A8",
+        "P-E1",
+        "P-E2",
+        "P-E4",
+        "P-F3",
+        "P-F6",
+        "P-G3",
+        "P-G4",
+        "P-O2",
+        "P-O4",
+        "P-O6"
+      ],
+      "additional": [
+        {
+          "id": "13.11-S0",
+          "title": "Instrumentation and feedback, privacy-preserving",
+          "section": "13.11"
+        },
+        {
+          "id": "13.11-S2",
+          "title": "Controlled pilot",
+          "section": "13.11"
+        }
+      ]
+    },
+    {
+      "id": "ARR-04",
+      "title": "Self-sealing, external criteria and supersession",
+      "sources": [
+        "CR-11.3.4",
+        "CR-11.4.6"
+      ],
+      "cross": [
+        "CR-X1",
+        "CR-X3",
+        "CR-X6"
+      ],
+      "r": [],
+      "prerequisites": [
+        "ARR-01",
+        "ARR-02",
+        "ARR-03"
+      ],
+      "criteria": [
+        5,
+        5,
+        4,
+        5
+      ],
+      "score": 95,
+      "responsible": "Independent review coordinator",
+      "accountable": "Avery Rijos (proposed, until governance changes)",
+      "consulted": "Philosophy of science; rival traditions",
+      "informed": "Corpus users and contributors",
+      "verifier": "Independent reviewer(s), not yet appointed; no self-verification",
+      "requirement": "Distinguish registration from revision; log untranslated remainder; bind symmetric defeat/retention thresholds, periodic age audit, standing of external criteria, independent forks and exit paths; protect stability from endless revision.",
+      "acceptance": "Publish adjudication of a serious loss, rejection, removal or scoped deferral under predeclared rules; audit review aging and author-preference overrides; no fabricated loss required.",
+      "basis": "§12.1, §12.13, §13.7 explicitly identify mechanism and incumbent bias.",
+      "sections": [
+        "12.0",
+        "12.1",
+        "12.3",
+        "12.5",
+        "12.7",
+        "12.8",
+        "12.9",
+        "12.10",
+        "12.13",
+        "12.14",
+        "13.7",
+        "13.11",
+        "13.12"
+      ],
+      "evidence": "Documented criticism; remediation effectiveness not established",
+      "githubIssue": null,
+      "sequence": 4,
+      "status": "proposed",
+      "decision": null,
+      "reviewer": null,
+      "verification": null,
+      "reviewDate": null,
+      "reopenTrigger": null,
+      "implementationPR": null,
+      "priority": "P1",
+      "parameters": [
+        "P-A1",
+        "P-A2",
+        "P-A3",
+        "P-E1",
+        "P-F1",
+        "P-F7",
+        "P-F8",
+        "P-N3",
+        "P-O4",
+        "P-O5"
+      ],
+      "additional": [
+        {
+          "id": "13-Q03",
+          "title": "Revision contrary to authorial preference; age/deadline",
+          "section": "13.12"
+        },
+        {
+          "id": "13-Q10",
+          "title": "Scoped displacement/supersession when rivals win",
+          "section": "13.12"
+        }
+      ]
+    },
+    {
+      "id": "ARR-06",
+      "title": "Standpoint, formation and situated knowing subject",
+      "sources": [
+        "CR-11.2.2",
+        "CR-11.4.7",
+        "CR-11.5.3",
+        "CR-11.6.4",
+        "CR-11.6.5",
+        "CR-11.6.6",
+        "CR-11.6.7",
+        "CR-11.6.8",
+        "CR-11.10.1"
+      ],
+      "cross": [
+        "CR-X2"
+      ],
+      "r": [
+        "R-03"
+      ],
+      "prerequisites": [
+        "ARR-02"
+      ],
+      "criteria": [
+        5,
+        5,
+        4,
+        5
+      ],
+      "score": 95,
+      "responsible": "Foundations lead",
+      "accountable": "Avery Rijos (proposed, until governance changes)",
+      "consulted": "Standpoint, decolonial and affected-party reviewers",
+      "informed": "Corpus users and contributors",
+      "verifier": "Independent reviewer(s), not yet appointed; no self-verification",
+      "requirement": "Compare transversal standpoint gate, component-local audit and refusal; disclose formation, positionality, blind spots, language/citation and disparate impacts; permit local category-setting and refusal.",
+      "acceptance": "Cases where gate changes question and where it does not; affected participants can challenge framing; compare burden and privacy risks; record choice and reopening trigger.",
+      "basis": "Strong convergence; gate can create ritual and exclusion.",
+      "sections": [
+        "12.2",
+        "12.5",
+        "12.6",
+        "12.12",
+        "12.13",
+        "12.14",
+        "13.7",
+        "13.8",
+        "13.12"
+      ],
+      "evidence": "Documented criticism; remediation effectiveness not established",
+      "githubIssue": null,
+      "sequence": 5,
+      "status": "proposed",
+      "decision": null,
+      "reviewer": null,
+      "verification": null,
+      "reviewDate": null,
+      "reopenTrigger": null,
+      "implementationPR": null,
+      "priority": "P1",
+      "parameters": [
+        "P-A1",
+        "P-A2",
+        "P-A3",
+        "P-A7",
+        "P-E2",
+        "P-E3",
+        "P-F1",
+        "P-F3",
+        "P-F4",
+        "P-F5",
+        "P-F6",
+        "P-F7",
+        "P-F8",
+        "P-G1",
+        "P-G3",
+        "P-G5",
+        "P-N1",
+        "P-N2",
+        "P-N3",
+        "P-O1",
+        "P-O5",
+        "P-O6"
+      ],
+      "additional": [
+        {
+          "id": "13.7-P06",
+          "title": "Standpoint gating decision",
+          "section": "13.7"
+        }
+      ]
+    },
+    {
+      "id": "ARR-08",
+      "title": "Epistemic adjudication and warrant discipline",
+      "sources": [
+        "CR-11.2.1",
+        "CR-11.3.1",
+        "CR-11.3.2"
+      ],
+      "cross": [
+        "CR-X4"
+      ],
+      "r": [
+        "R-16"
+      ],
+      "prerequisites": [
+        "ARR-03",
+        "ARR-04"
+      ],
+      "criteria": [
+        5,
+        5,
+        4,
+        5
+      ],
+      "score": 95,
+      "responsible": "Epistemic methods lead",
+      "accountable": "Avery Rijos (proposed, until governance changes)",
+      "consulted": "Logic, argumentation and interpretive specialists",
+      "informed": "Corpus users and contributors",
+      "verifier": "Independent reviewer(s), not yet appointed; no self-verification",
+      "requirement": "Regiment core concepts; define application/exclusion/failure cases, burdens, rebutters/undercutters, challenge/refusal and closure; separate description/prescription; include non-trivial CTP losses and expert deferral.",
+      "acceptance": "Adversarial traces distinguish symmetric evidence, legitimate challenge and unsupported inference; independent raters can localize disagreements; no claim-strength inflation.",
+      "basis": "§6.8 is a load-bearing bottleneck explicitly identified in §§12.14/13.12.",
+      "sections": [
+        "12.1",
+        "12.5",
+        "12.6",
+        "12.8",
+        "12.10",
+        "12.12",
+        "12.14",
+        "13.5",
+        "13.7",
+        "13.9",
+        "13.12"
+      ],
+      "evidence": "Documented criticism; remediation effectiveness not established",
+      "githubIssue": null,
+      "sequence": 6,
+      "status": "proposed",
+      "decision": null,
+      "reviewer": null,
+      "verification": null,
+      "reviewDate": null,
+      "reopenTrigger": null,
+      "implementationPR": null,
+      "priority": "P1",
+      "parameters": [
+        "P-A2",
+        "P-A3",
+        "P-E2",
+        "P-E4",
+        "P-F6",
+        "P-N3",
+        "P-O3",
+        "P-O5"
+      ],
+      "additional": [
+        {
+          "id": "13-Q04",
+          "title": "Adjudication carries pluralism's load",
+          "section": "13.12"
+        },
+        {
+          "id": "13.7-P05",
+          "title": "Non-trivial CTP losses in adjudication",
+          "section": "13.7"
+        }
+      ]
+    },
+    {
+      "id": "ARR-07",
+      "title": "Boundary standing and representation",
+      "sources": [
+        "CR-11.5.6",
+        "CR-11.5.8",
+        "CR-11.10.2"
+      ],
+      "cross": [
+        "CR-X8"
+      ],
+      "r": [
+        "R-10"
+      ],
+      "prerequisites": [
+        "ARR-02",
+        "ARR-06"
+      ],
+      "criteria": [
+        5,
+        4,
+        4,
+        5
+      ],
+      "score": 90,
+      "responsible": "Participatory inquiry lead",
+      "accountable": "Avery Rijos (proposed, until governance changes)",
+      "consulted": "Affected participants; SSM, CSH and ethnographic practitioners",
+      "informed": "Corpus users and contributors",
+      "verifier": "Independent reviewer(s), not yet appointed; no self-verification",
+      "requirement": "Define client, purpose, affected/absent parties, guarantor, mandate, challenge rights and representation/access ethics; provide contestation and reasoned refusals.",
+      "acceptance": "Test boundary reopening and justified refusal in actual or facilitated cases; record participant meanings and limitations; no claim that consultation equals authorization.",
+      "basis": "Source explicitly requires a forum and standpoint audit.",
+      "sections": [
+        "12.5",
+        "12.8",
+        "12.11",
+        "12.12",
+        "12.13",
+        "13.2",
+        "13.8"
+      ],
+      "evidence": "Documented criticism; remediation effectiveness not established",
+      "githubIssue": null,
+      "sequence": 7,
+      "status": "proposed",
+      "decision": null,
+      "reviewer": null,
+      "verification": null,
+      "reviewDate": null,
+      "reopenTrigger": null,
+      "implementationPR": null,
+      "priority": "P1",
+      "parameters": [
+        "P-A3",
+        "P-A6",
+        "P-F4",
+        "P-F6",
+        "P-F7",
+        "P-N2",
+        "P-N3",
+        "P-O6"
+      ],
+      "additional": []
+    },
+    {
+      "id": "ARR-05",
+      "title": "Antecedent and novelty gap",
+      "sources": [],
+      "cross": [],
+      "r": [],
+      "prerequisites": [
+        "ARR-01",
+        "ARR-02"
+      ],
+      "criteria": [
+        4,
+        5,
+        4,
+        5
+      ],
+      "score": 89,
+      "responsible": "Comparative research lead",
+      "accountable": "Avery Rijos (proposed, until governance changes)",
+      "consulted": "CST/CSP, TSI, multimethodology and Interactive Planning specialists",
+      "informed": "Corpus users and contributors",
+      "verifier": "Independent reviewer(s), not yet appointed; no self-verification",
+      "requirement": "Resolve inconsistency between §13.7 and §13.12 grouping of four additions; compare CST, CSP, TSI, multimethodology and Interactive Planning on own terms, produce four analyses as author-approved scope, reciprocal adjudications and updated counts/indexes.",
+      "acceptance": "External comparator checks faithful characterization; each added tradition has §11 and §12 record, unique identifiers, no renumbering, count and search/network checks; narrow novelty if warranted.",
+      "basis": "Closest antecedents under-analyzed; explicit proposed repair; sequencing must not displace governance.",
+      "sections": [
+        "13.0",
+        "13.1",
+        "13.2",
+        "13.3",
+        "13.6",
+        "13.7",
+        "13.12"
+      ],
+      "evidence": "Documented criticism; remediation effectiveness not established",
+      "githubIssue": null,
+      "sequence": 8,
+      "status": "proposed",
+      "decision": null,
+      "reviewer": null,
+      "verification": null,
+      "reviewDate": null,
+      "reopenTrigger": null,
+      "implementationPR": null,
+      "priority": "P2",
+      "parameters": [],
+      "additional": [
+        {
+          "id": "13-P01",
+          "title": "Four missing antecedent analyses; grouping discrepancy resolved first",
+          "section": "13.12"
+        },
+        {
+          "id": "13.7-P01",
+          "title": "Antecedent addition (overlap with 13-P01)",
+          "section": "13.7"
+        }
+      ]
+    },
+    {
+      "id": "ARR-09",
+      "title": "Cognitive budget, usability and training",
+      "sources": [
+        "CR-11.3.6",
+        "CR-11.5.10",
+        "CR-11.7.3",
+        "CR-11.7.8",
+        "CR-11.8.2",
+        "CR-11.9.2",
+        "CR-11.9.7",
+        "CR-11.10.5"
+      ],
+      "cross": [
+        "CR-X5"
+      ],
+      "r": [
+        "R-17"
+      ],
+      "prerequisites": [
+        "ARR-03"
+      ],
+      "criteria": [
+        4,
+        5,
+        4,
+        4
+      ],
+      "score": 85,
+      "responsible": "Human factors lead",
+      "accountable": "Avery Rijos (proposed, until governance changes)",
+      "consulted": "Practitioners, cognitive scientists, educators",
+      "informed": "Corpus users and contributors",
+      "verifier": "Independent reviewer(s), not yet appointed; no self-verification",
+      "requirement": "Measure learning, application, maintenance and information costs, fatigue, bias, transfer and abandonment; test external correctives, minimum critical specification, progressive disclosure, group-process conditions.",
+      "acceptance": "Usability observation and independent task comparison with workload/time/error; separate training and application; no rigid universal cap or adoption-as-validation.",
+      "basis": "Known absent data; 143 operations may increase coordination costs.",
+      "sections": [
+        "12.2",
+        "12.5",
+        "12.7",
+        "12.8",
+        "12.13",
+        "13.3",
+        "13.5",
+        "13.6",
+        "13.7",
+        "13.10",
+        "13.11",
+        "13.12"
+      ],
+      "evidence": "Documented criticism; remediation effectiveness not established",
+      "githubIssue": null,
+      "sequence": 9,
+      "status": "proposed",
+      "decision": null,
+      "reviewer": null,
+      "verification": null,
+      "reviewDate": null,
+      "reopenTrigger": null,
+      "implementationPR": null,
+      "priority": "P2",
+      "parameters": [
+        "P-A1",
+        "P-A2",
+        "P-A3",
+        "P-A7",
+        "P-E1",
+        "P-E3",
+        "P-E4",
+        "P-F2",
+        "P-F5",
+        "P-F7",
+        "P-G5",
+        "P-N2",
+        "P-N3",
+        "P-O1",
+        "P-O2",
+        "P-O3",
+        "P-O6"
+      ],
+      "additional": [
+        {
+          "id": "13.7-P04",
+          "title": "Cost accounting",
+          "section": "13.7"
+        }
+      ]
+    },
+    {
+      "id": "ARR-10",
+      "title": "Granularity, operation identity and architecture economy",
+      "sources": [
+        "CR-11.2.7",
+        "CR-11.4.1"
+      ],
+      "cross": [
+        "CR-X5"
+      ],
+      "r": [
+        "R-04"
+      ],
+      "prerequisites": [
+        "ARR-03",
+        "ARR-08",
+        "ARR-09"
+      ],
+      "criteria": [
+        4,
+        5,
+        4,
+        4
+      ],
+      "score": 85,
+      "responsible": "Reference architect",
+      "accountable": "Avery Rijos (proposed, until governance changes)",
+      "consulted": "Ontology, measurement, practitioners",
+      "informed": "Corpus users and contributors",
+      "verifier": "Independent reviewer(s), not yet appointed; no self-verification",
+      "requirement": "Audit all operation identities and near neighbors, distinguish stipulation/derivation/necessity, test independent decomposition, usage and ablation; evaluate merge/demote/remove/substitute/restructure.",
+      "acceptance": "Versioned mapping of every affected identifier; omission and use evidence by task family; threshold-triggered removal where warranted; no count preservation objective.",
+      "basis": "Section 13 granularity hypothesis; counts are designed facts, not natural-kind evidence.",
+      "sections": [
+        "12.2",
+        "12.3",
+        "12.5",
+        "12.6",
+        "12.7",
+        "12.9",
+        "12.10",
+        "12.12",
+        "12.14",
+        "13.4",
+        "13.5",
+        "13.6",
+        "13.11",
+        "13.12"
+      ],
+      "evidence": "Documented criticism; remediation effectiveness not established",
+      "githubIssue": null,
+      "sequence": 10,
+      "status": "proposed",
+      "decision": null,
+      "reviewer": null,
+      "verification": null,
+      "reviewDate": null,
+      "reopenTrigger": null,
+      "implementationPR": null,
+      "priority": "P2",
+      "parameters": [
+        "P-A1",
+        "P-A2",
+        "P-A4",
+        "P-A7",
+        "P-A8",
+        "P-E1",
+        "P-E4",
+        "P-F1",
+        "P-F4",
+        "P-F6"
+      ],
+      "additional": [
+        {
+          "id": "13-Q01",
+          "title": "Granularity and correct grain",
+          "section": "13.12"
+        },
+        {
+          "id": "13-Q06",
+          "title": "Independent decomposition/operation natural kind",
+          "section": "13.12"
+        }
+      ]
+    },
+    {
+      "id": "ARR-14",
+      "title": "Normative commitments and managerial capture",
+      "sources": [
+        "CR-11.6.3",
+        "CR-11.8.1",
+        "CR-11.8.7",
+        "CR-11.10.4",
+        "CR-11.10.7"
+      ],
+      "cross": [],
+      "r": [
+        "R-15"
+      ],
+      "prerequisites": [
+        "ARR-01",
+        "ARR-06",
+        "ARR-07"
+      ],
+      "criteria": [
+        5,
+        4,
+        3,
+        5
+      ],
+      "score": 85,
+      "responsible": "Normative governance lead",
+      "accountable": "Avery Rijos (proposed, until governance changes)",
+      "consulted": "Ethics, political economy, affected parties, labor and organizational practitioners",
+      "informed": "Corpus users and contributors",
+      "verifier": "Independent reviewer(s), not yet appointed; no self-verification",
+      "requirement": "Argue procedural values and their limits; disclose interests, funding, power, distribution, nontradeable constraints, authorization; inspect work and separate strategic from epistemic closure; no certification or coerced consent.",
+      "acceptance": "Cases with competing values, legitimate veto or refusal and distribution impacts; documented mandate separate from evidence; explicit non-goals and epistemic vs strategic closure.",
+      "basis": "Neutrality/emancipation incompatibility; normative legitimacy not a technical score.",
+      "sections": [
+        "12.2",
+        "12.5",
+        "12.6",
+        "12.7",
+        "12.8",
+        "12.13",
+        "13.2",
+        "13.6",
+        "13.8"
+      ],
+      "evidence": "Documented criticism; remediation effectiveness not established",
+      "githubIssue": null,
+      "sequence": 11,
+      "status": "proposed",
+      "decision": null,
+      "reviewer": null,
+      "verification": null,
+      "reviewDate": null,
+      "reopenTrigger": null,
+      "implementationPR": null,
+      "priority": "P2",
+      "parameters": [
+        "P-A1",
+        "P-A6",
+        "P-A7",
+        "P-E2",
+        "P-E3",
+        "P-F2",
+        "P-F3",
+        "P-F4",
+        "P-F5",
+        "P-G3",
+        "P-N1",
+        "P-N2",
+        "P-N3",
+        "P-O1",
+        "P-O2"
+      ],
+      "additional": []
+    },
+    {
+      "id": "ARR-16",
+      "title": "Inquiry requirements, interoperability and configuration model",
+      "sources": [
+        "CR-11.7.4",
+        "CR-11.7.5"
+      ],
+      "cross": [],
+      "r": [],
+      "prerequisites": [
+        "ARR-08",
+        "ARR-10"
+      ],
+      "criteria": [
+        4,
+        4,
+        4,
+        5
+      ],
+      "score": 84,
+      "responsible": "Systems architecture lead",
+      "accountable": "Avery Rijos (proposed, until governance changes)",
+      "consulted": "Requirements and MBSE practitioners",
+      "informed": "Corpus users and contributors",
+      "verifier": "Independent reviewer(s), not yet appointed; no self-verification",
+      "requirement": "Pilot operation contracts with requirement/assumption/acceptance/change authority; typed partial registry, impact/orphan/consistency checks, paradigm conflict and claim-strength boundaries.",
+      "acceptance": "Trace requirement to source, contract, test and authorized decision; checker detects missing dependency and invalid handoff; reject unsupported full executability.",
+      "basis": "Model and process specifications absent or partial; integration is not established.",
+      "sections": [
+        "12.2",
+        "12.6",
+        "12.7",
+        "12.9",
+        "12.10",
+        "13.1",
+        "13.5",
+        "13.8",
+        "13.9"
+      ],
+      "evidence": "Documented criticism; remediation effectiveness not established",
+      "githubIssue": null,
+      "sequence": 12,
+      "status": "proposed",
+      "decision": null,
+      "reviewer": null,
+      "verification": null,
+      "reviewDate": null,
+      "reopenTrigger": null,
+      "implementationPR": null,
+      "priority": "P2",
+      "parameters": [
+        "P-A2",
+        "P-A3",
+        "P-A7",
+        "P-E2",
+        "P-F6",
+        "P-O4",
+        "P-O5",
+        "P-O6"
+      ],
+      "additional": []
+    },
+    {
+      "id": "ARR-11",
+      "title": "Formalization boundary and decision discipline",
+      "sources": [
+        "CR-11.3.5",
+        "CR-11.5.2",
+        "CR-11.8.4",
+        "CR-11.9.1",
+        "CR-11.9.3",
+        "CR-11.9.4",
+        "CR-11.9.6"
+      ],
+      "cross": [
+        "CR-X4"
+      ],
+      "r": [
+        "R-06"
+      ],
+      "prerequisites": [
+        "ARR-03",
+        "ARR-08",
+        "ARR-09"
+      ],
+      "criteria": [
+        4,
+        4,
+        3,
+        5
+      ],
+      "score": 79,
+      "responsible": "Formal methods lead",
+      "accountable": "Avery Rijos (proposed, until governance changes)",
+      "consulted": "Decision scientists, OR, systems modelers",
+      "informed": "Corpus users and contributors",
+      "verifier": "Independent reviewer(s), not yet appointed; no self-verification",
+      "requirement": "Specify triggers for Bayesian, MCDA, decision/game theory, feedback, simulation and optimization; use base rates, dependence checks, stability, verification, sensitivity, VOI and explicit costs; preserve noncommensurable values.",
+      "acceptance": "Comparative formal vs qualitative cases with reversals and error; weights and disagreement disclosed, no false precision; specialist deferral trigger and waiver documented.",
+      "basis": "Formalization reduces ambiguity but can increase cognitive cost and exclusion.",
+      "sections": [
+        "12.5",
+        "12.6",
+        "12.7",
+        "12.8",
+        "12.11",
+        "13.1",
+        "13.8",
+        "13.9"
+      ],
+      "evidence": "Documented criticism; remediation effectiveness not established",
+      "githubIssue": null,
+      "sequence": 13,
+      "status": "proposed",
+      "decision": null,
+      "reviewer": null,
+      "verification": null,
+      "reviewDate": null,
+      "reopenTrigger": null,
+      "implementationPR": null,
+      "priority": "P2",
+      "parameters": [
+        "P-A3",
+        "P-A4",
+        "P-E1",
+        "P-E2",
+        "P-E3",
+        "P-E4",
+        "P-F2",
+        "P-F3",
+        "P-F4",
+        "P-F6",
+        "P-F8",
+        "P-O1",
+        "P-O2",
+        "P-O4",
+        "P-O5",
+        "P-O6"
+      ],
+      "additional": []
+    },
+    {
+      "id": "ARR-12",
+      "title": "Ontological levels, totality and historical specificity",
+      "sources": [
+        "CR-11.2.8",
+        "CR-11.5.1",
+        "CR-11.5.9",
+        "CR-11.6.1"
+      ],
+      "cross": [],
+      "r": [
+        "R-02",
+        "R-11",
+        "R-12"
+      ],
+      "prerequisites": [
+        "ARR-04",
+        "ARR-06"
+      ],
+      "criteria": [
+        4,
+        4,
+        3,
+        5
+      ],
+      "score": 79,
+      "responsible": "Foundational architecture lead",
+      "accountable": "Avery Rijos (proposed, until governance changes)",
+      "consulted": "Critical realism, historical materialism, ANT, systems theorists",
+      "informed": "Corpus users and contributors",
+      "verifier": "Independent reviewer(s), not yet appointed; no self-verification",
+      "requirement": "Compare stratified powers/events/records, relational/flat accounts and historical totality vs scale discipline; name material carriers and levels; state alternatives/refusals and implications for transversal dimensions.",
+      "acceptance": "Worked cases with distinct predictions or interpretive consequences; independent objections retained; corpus-wide dependency and foundational decision record.",
+      "basis": "Incompatible ontologies cannot be silently combined.",
+      "sections": [
+        "12.2",
+        "12.3",
+        "12.5",
+        "12.6",
+        "12.7",
+        "12.14",
+        "13.1",
+        "13.4",
+        "13.8"
+      ],
+      "evidence": "Documented criticism; remediation effectiveness not established",
+      "githubIssue": null,
+      "sequence": 14,
+      "status": "proposed",
+      "decision": null,
+      "reviewer": null,
+      "verification": null,
+      "reviewDate": null,
+      "reopenTrigger": null,
+      "implementationPR": null,
+      "priority": "P2",
+      "parameters": [
+        "P-A1",
+        "P-A2",
+        "P-A3",
+        "P-A4",
+        "P-A5",
+        "P-A7",
+        "P-E1",
+        "P-E2",
+        "P-E3",
+        "P-F1",
+        "P-F2",
+        "P-F3",
+        "P-F7",
+        "P-F8",
+        "P-N2",
+        "P-O1",
+        "P-O5"
+      ],
+      "additional": []
+    },
+    {
+      "id": "ARR-18",
+      "title": "Computational semantics and responsible AI orchestration",
+      "sources": [
+        "CR-11.9.8"
+      ],
+      "cross": [],
+      "r": [],
+      "prerequisites": [
+        "ARR-08",
+        "ARR-11",
+        "ARR-16"
+      ],
+      "criteria": [
+        4,
+        4,
+        3,
+        5
+      ],
+      "score": 79,
+      "responsible": "Computational research lead",
+      "accountable": "Avery Rijos (proposed, until governance changes)",
+      "consulted": "AI, ontology, human factors and independent domain experts",
+      "informed": "Corpus users and contributors",
+      "verifier": "Independent reviewer(s), not yet appointed; no self-verification",
+      "requirement": "Roadmap: typed operation schema → dependency/handoff conditions → evidence/warrant types → uncertainty/selection representation → authorization records; retain human judgment, tacit interpretation, missing evidence and provenance; audit infrastructure concentration.",
+      "acceptance": "Independent encoder agreement, test hypothesis upgrade rejection, represent §9.10 unresolved case, selection agreement/disagreement, reconstruct authorizations; separate retrieval prototype from validated inquiry system.",
+      "basis": "§13.9 explicitly identifies five missing representations and automation risks.",
+      "sections": [
+        "12.2",
+        "12.6",
+        "12.8",
+        "12.13",
+        "13.3",
+        "13.5",
+        "13.8",
+        "13.9",
+        "13.12"
+      ],
+      "evidence": "Documented criticism; remediation effectiveness not established",
+      "githubIssue": null,
+      "sequence": 15,
+      "status": "proposed",
+      "decision": null,
+      "reviewer": null,
+      "verification": null,
+      "reviewDate": null,
+      "reopenTrigger": null,
+      "implementationPR": null,
+      "priority": "P2",
+      "parameters": [
+        "P-E1",
+        "P-F2",
+        "P-F5",
+        "P-G1",
+        "P-G5",
+        "P-O5"
+      ],
+      "additional": [
+        {
+          "id": "13-Q08",
+          "title": "Computational assistance vs machine judgment",
+          "section": "13.12"
+        },
+        {
+          "id": "13.9-P01",
+          "title": "Typed operation schema",
+          "section": "13.9"
+        },
+        {
+          "id": "13.9-P02",
+          "title": "Dependency and handoff semantics",
+          "section": "13.9"
+        },
+        {
+          "id": "13.9-P03",
+          "title": "Evidence/warrant types",
+          "section": "13.9"
+        },
+        {
+          "id": "13.9-P04",
+          "title": "Selection representation",
+          "section": "13.9"
+        },
+        {
+          "id": "13.9-P05",
+          "title": "Authorization/record layer",
+          "section": "13.9"
+        }
+      ]
+    },
+    {
+      "id": "ARR-13",
+      "title": "Interpretation, embodiment and tacit inquiry",
+      "sources": [
+        "CR-11.2.4",
+        "CR-11.2.5",
+        "CR-11.8.6"
+      ],
+      "cross": [],
+      "r": [
+        "R-14"
+      ],
+      "prerequisites": [
+        "ARR-06",
+        "ARR-07",
+        "ARR-09"
+      ],
+      "criteria": [
+        4,
+        4,
+        3,
+        4
+      ],
+      "score": 75,
+      "responsible": "Interpretive methods lead",
+      "accountable": "Avery Rijos (proposed, until governance changes)",
+      "consulted": "Phenomenologists, hermeneutic and field practitioners",
+      "informed": "Corpus users and contributors",
+      "verifier": "Independent reviewer(s), not yet appointed; no self-verification",
+      "requirement": "Test interpretation as condition of selection vs operation; add first-person/tacit/embodied accounts and semantic drift guards; identify craft, art and fieldwork limits.",
+      "acceptance": "Independent interpretive review finds fidelity and retained disagreement; cases where decomposition distorts prompt scoped deferral; no universal reduction.",
+      "basis": "Contextual limits and foundational disagreements remain live.",
+      "sections": [
+        "12.5",
+        "12.6",
+        "12.7",
+        "12.8",
+        "13.3",
+        "13.4",
+        "13.8",
+        "13.9",
+        "13.10",
+        "13.12"
+      ],
+      "evidence": "Documented criticism; remediation effectiveness not established",
+      "githubIssue": null,
+      "sequence": 16,
+      "status": "proposed",
+      "decision": null,
+      "reviewer": null,
+      "verification": null,
+      "reviewDate": null,
+      "reopenTrigger": null,
+      "implementationPR": null,
+      "priority": "P2",
+      "parameters": [
+        "P-A3",
+        "P-A4",
+        "P-A5",
+        "P-A6",
+        "P-A7",
+        "P-E1",
+        "P-E2",
+        "P-F7",
+        "P-G4",
+        "P-G5",
+        "P-O1",
+        "P-O2",
+        "P-O3",
+        "P-O6"
+      ],
+      "additional": []
+    },
+    {
+      "id": "ARR-19",
+      "title": "Scope, distinctiveness and transfer",
+      "sources": [],
+      "cross": [],
+      "r": [],
+      "prerequisites": [
+        "ARR-03",
+        "ARR-05",
+        "ARR-10",
+        "ARR-13"
+      ],
+      "criteria": [
+        5,
+        5,
+        3,
+        5
+      ],
+      "score": 90,
+      "responsible": "Comparative validation lead",
+      "accountable": "Avery Rijos (proposed, until governance changes)",
+      "consulted": "CST/CSP, SSM, SE, proof, clinical, craft and aesthetic domain specialists",
+      "informed": "Corpus users and contributors",
+      "verifier": "Independent reviewer(s), not yet appointed; no self-verification",
+      "requirement": "Test all three distinctiveness claims separately (granularity, scope, traceability/revisability); include counterexamples and comparisons, scope to supported tasks, prefer rivals where superior; distinguish operations from architecture from orchestration.",
+      "acceptance": "Matched comparator report and explicit refutation rules; scope statement changed if evidence warrants; preserve rival strengths and domain restrictions; no claims of universal reach.",
+      "basis": "§13.12 records ten unresolved questions; scope and comparative value are not proven.",
+      "sections": [
+        "12.7",
+        "12.8",
+        "12.10",
+        "12.14",
+        "13.0",
+        "13.1",
+        "13.2",
+        "13.3",
+        "13.4",
+        "13.5",
+        "13.6",
+        "13.10",
+        "13.11",
+        "13.12"
+      ],
+      "evidence": "Documented criticism; remediation effectiveness not established",
+      "githubIssue": null,
+      "sequence": 17,
+      "status": "proposed",
+      "decision": null,
+      "reviewer": null,
+      "verification": null,
+      "reviewDate": null,
+      "reopenTrigger": null,
+      "implementationPR": null,
+      "priority": "P1",
+      "parameters": [],
+      "additional": [
+        {
+          "id": "13-Q02",
+          "title": "Scope: proof, diagnosis, craft, aesthetic judgment",
+          "section": "13.12"
+        },
+        {
+          "id": "13-Q05",
+          "title": "CSP/multimethodology comparative outcomes and cost",
+          "section": "13.12"
+        },
+        {
+          "id": "13-P05",
+          "title": "Track granularity, scope and revisability hypotheses",
+          "section": "13.12"
+        },
+        {
+          "id": "13.11-S3",
+          "title": "Comparative cases",
+          "section": "13.11"
+        },
+        {
+          "id": "13.11-S4",
+          "title": "Full controlled research program (funding required)",
+          "section": "13.11"
+        }
+      ]
+    },
+    {
+      "id": "ARR-15",
+      "title": "Dynamic possibility generation and ecological limits",
+      "sources": [
+        "CR-11.5.4",
+        "CR-11.5.5",
+        "CR-11.6.2",
+        "CR-11.10.6",
+        "CR-11.10.8"
+      ],
+      "cross": [
+        "CR-X7"
+      ],
+      "r": [
+        "R-07",
+        "R-08",
+        "R-09",
+        "R-18"
+      ],
+      "prerequisites": [
+        "ARR-07",
+        "ARR-11",
+        "ARR-12"
+      ],
+      "criteria": [
+        4,
+        4,
+        3,
+        4
+      ],
+      "score": 75,
+      "responsible": "Possibility analysis lead",
+      "accountable": "Avery Rijos (proposed, until governance changes)",
+      "consulted": "Foresight, complexity, ecological and dialectical specialists",
+      "informed": "Corpus users and contributors",
+      "verifier": "Independent reviewer(s), not yet appointed; no self-verification",
+      "requirement": "Add scenario/weak-signal methods, tendency analysis, stocks/delays and regime thresholds, endogenous frontiers, ecological constraints, diversity reserves and reopening triggers.",
+      "acceptance": "Retrospective and prospective cases distinguish generation from classification; identify relevant alternatives before outcome where possible; document nonlinear failures and material limits.",
+      "basis": "Current classification stronger than generation; avoid multiplying alternatives without benefit.",
+      "sections": [
+        "12.3",
+        "12.5",
+        "12.6",
+        "12.7",
+        "12.8",
+        "13.1",
+        "13.5",
+        "13.8"
+      ],
+      "evidence": "Documented criticism; remediation effectiveness not established",
+      "githubIssue": null,
+      "sequence": 18,
+      "status": "proposed",
+      "decision": null,
+      "reviewer": null,
+      "verification": null,
+      "reviewDate": null,
+      "reopenTrigger": null,
+      "implementationPR": null,
+      "priority": "P2",
+      "parameters": [
+        "P-A1",
+        "P-A2",
+        "P-A4",
+        "P-A5",
+        "P-A6",
+        "P-E1",
+        "P-E2",
+        "P-F2",
+        "P-F8",
+        "P-N3",
+        "P-O1",
+        "P-O3",
+        "P-O4",
+        "P-O5"
+      ],
+      "additional": []
+    },
+    {
+      "id": "ARR-17",
+      "title": "Operational deployment, viability and learning",
+      "sources": [
+        "CR-11.5.7",
+        "CR-11.8.3",
+        "CR-11.8.5"
+      ],
+      "cross": [],
+      "r": [],
+      "prerequisites": [
+        "ARR-02",
+        "ARR-09",
+        "ARR-16"
+      ],
+      "criteria": [
+        4,
+        4,
+        3,
+        4
+      ],
+      "score": 75,
+      "responsible": "Practice improvement lead",
+      "accountable": "Avery Rijos (proposed, until governance changes)",
+      "consulted": "Organizational learning, lean, VSM and end users",
+      "informed": "Corpus users and contributors",
+      "verifier": "Independent reviewer(s), not yet appointed; no self-verification",
+      "requirement": "Observe real inquiry, instantiate or waive viable-system safeguards, escalation channels, user-owned standard work, outcome-linked learning, adoption/decoupling and competency-trap audits.",
+      "acceptance": "At least one observed application with feedback, failure response and outcome comparison; adoption not treated as effectiveness; track maintenance and readiness.",
+      "basis": "Practice and institutional fit untested.",
+      "sections": [
+        "12.2",
+        "12.5",
+        "12.8",
+        "12.10",
+        "13.2",
+        "13.3",
+        "13.10",
+        "13.11"
+      ],
+      "evidence": "Documented criticism; remediation effectiveness not established",
+      "githubIssue": null,
+      "sequence": 19,
+      "status": "proposed",
+      "decision": null,
+      "reviewer": null,
+      "verification": null,
+      "reviewDate": null,
+      "reopenTrigger": null,
+      "implementationPR": null,
+      "priority": "P2",
+      "parameters": [
+        "P-A1",
+        "P-A2",
+        "P-A7",
+        "P-E1",
+        "P-F2",
+        "P-F3",
+        "P-G2",
+        "P-G3",
+        "P-N3",
+        "P-O1",
+        "P-O3",
+        "P-O6"
+      ],
+      "additional": []
+    },
+    {
+      "id": "ARR-20",
+      "title": "Controlled vocabulary and cross-reference integrity",
+      "sources": [],
+      "cross": [],
+      "r": [],
+      "prerequisites": [
+        "ARR-01",
+        "ARR-08"
+      ],
+      "criteria": [
+        3,
+        3,
+        2,
+        4
+      ],
+      "score": 59,
+      "responsible": "Editorial and taxonomy lead",
+      "accountable": "Avery Rijos (proposed, until governance changes)",
+      "consulted": "Lexicographic and intellectual tradition reviewers",
+      "informed": "Corpus users and contributors",
+      "verifier": "Independent reviewer(s), not yet appointed; no self-verification",
+      "requirement": "Add orchestration, architectural synthesis, functional underdetermination and methodological pluralism to glossary; clarify revisability qualification and claim-type/grain terms; update references and indexes.",
+      "acceptance": "Four definitions consistent with §13.12, searchable and cross-linked; no incompatible duplicate definitions; count/URLs and evidence status regression-tested.",
+      "basis": "Explicit missing glossary terms and terminology drift.",
+      "sections": [
+        "12.5",
+        "12.6",
+        "13.12"
+      ],
+      "evidence": "Documented criticism; remediation effectiveness not established",
+      "githubIssue": null,
+      "sequence": 20,
+      "status": "proposed",
+      "decision": null,
+      "reviewer": null,
+      "verification": null,
+      "reviewDate": null,
+      "reopenTrigger": null,
+      "implementationPR": null,
+      "priority": "P4",
+      "parameters": [],
+      "additional": [
+        {
+          "id": "13-P06",
+          "title": "Four missing glossary entries",
+          "section": "13.12"
+        }
+      ]
+    }
+  ],
+  "constraints": [
+    "§12.5: formalization can increase cognitive cost and exclude participants; test burden and error, not consistency alone.",
+    "§12.5: standpoint gating can ritualize, delay or create veto points; combine with standing and independent review.",
+    "§12.5: decentralized review can undermine baseline comparability; fixed test baselines and distributed category-setting must coexist.",
+    "§12.5: 50 extension dispositions may enlarge the architecture without demonstrating utility; compare removal, simplification and deferral.",
+    "§12.13: stability has epistemic value; avoid perpetual revision and track decisions rather than pages.",
+    "§13.10: choose competent practice for well-structured/time-limited work; specialist methods for single-paradigm depth; established CST for existing CST environments; disclose no demonstrated validation or independent governance."
+  ],
+  "method": {
+    "weights": [
+      30,
+      25,
+      25,
+      20
+    ],
+    "labels": [
+      "Severity",
+      "Systemic reach",
+      "Dependency criticality",
+      "Epistemic consequences"
+    ],
+    "scale": "1 = isolated/negligible; 2 = local; 3 = meaningful but bounded; 4 = multi-component or major judgment consequence; 5 = threatens architecture validity, legitimacy, or gates broad work; scores analyst judgments, not measurements.",
+    "thresholds": "P1 ≥ 90; P2 75–89; P3 60–74; P4 <60. Evidence confidence separate from urgency; untested risk triggers investigation, not low priority. Sensitivity: vary weights ±10 points with rebalance; preserve rank uncertainty. No risk score substitutes for non-tradeable requirements, independent judgment or prerequisite ordering.",
+    "source": "Reference Edition §§8.8.1–8.8.3, 8.9.1–8.9.3; web §§12.5–12.11, 13.8, 13.11",
+    "lifecycle": "Proposed → triaged → assigned / investigation approved → evidence gathering → independent verification → disposition decision → implementation authorized → implemented in review baseline → published → deposited (when required) → monitored; alternatives: retained, rejected, deferred, scoped deferral/superseded, reopened. Validation evidence can be inconclusive or adverse; author approval never equals validation. Every deferral has trigger/date."
+  },
+  "analysis_baseline": "b497ee69a74bf7c974352062a7deb8be1bf343ad",
+  "review_baseline": "07840072399cae8f47cf6517f31d98f6af1517ec",
+  "sections": {
+    "12.0": {
+      "title": "12.0 Constitutive Reconfiguration and Meta-Methodological Adjudication",
+      "url": "/12-0-constitutive-reconfiguration-and-meta-methodological-adjudication.html",
+      "path": "pages/12-0-constitutive-reconfiguration-and-meta-methodological-adjudication/12-0-constitutive-reconfiguration-and-meta-methodological-adjudication.md"
+    },
+    "12.1": {
+      "title": "12.1 The problem of methodological self-sealing",
+      "url": "/12-1-the-problem-of-methodological-self-sealing.html",
+      "path": "pages/12-0-constitutive-reconfiguration-and-meta-methodological-adjudication/12-1-the-problem-of-methodological-self-sealing.md"
+    },
+    "12.10": {
+      "title": "12.10 Methodological validation and adversarial testing",
+      "url": "/12-10-methodological-validation-and-adversarial-testing.html",
+      "path": "pages/12-0-constitutive-reconfiguration-and-meta-methodological-adjudication/12-10-methodological-validation-and-adversarial-testing.md"
+    },
+    "12.11": {
+      "title": "12.11 Constitutive revision register and architectural traceability",
+      "url": "/12-11-constitutive-revision-register-and-architectural-traceability.html",
+      "path": "pages/12-0-constitutive-reconfiguration-and-meta-methodological-adjudication/12-11-constitutive-revision-register-and-architectural-traceability.md"
+    },
+    "12.12": {
+      "title": "12.12 Worked example of constitutive reconfiguration",
+      "url": "/12-12-worked-example-of-constitutive-reconfiguration.html",
+      "path": "pages/12-0-constitutive-reconfiguration-and-meta-methodological-adjudication/12-12-worked-example-of-constitutive-reconfiguration.md"
+    },
+    "12.13": {
+      "title": "12.13 Reflexive critique of constitutive revisability",
+      "url": "/12-13-reflexive-critique-of-constitutive-revisability.html",
+      "path": "pages/12-0-constitutive-reconfiguration-and-meta-methodological-adjudication/12-13-reflexive-critique-of-constitutive-revisability.md"
+    },
+    "12.14": {
+      "title": "12.14 Provisional synthesis: an open methodological architecture",
+      "url": "/12-14-provisional-synthesis-an-open-methodological-architecture.html",
+      "path": "pages/12-0-constitutive-reconfiguration-and-meta-methodological-adjudication/12-14-provisional-synthesis-an-open-methodological-architecture.md"
+    },
+    "12.2": {
+      "title": "12.2 CTP as an object of inquiry",
+      "url": "/12-2-ctp-as-an-object-of-inquiry.html",
+      "path": "pages/12-0-constitutive-reconfiguration-and-meta-methodological-adjudication/12-2-ctp-as-an-object-of-inquiry.md"
+    },
+    "12.3": {
+      "title": "12.3 Constitution of the methodological possibility space",
+      "url": "/12-3-constitution-of-the-methodological-possibility-space.html",
+      "path": "pages/12-0-constitutive-reconfiguration-and-meta-methodological-adjudication/12-3-constitution-of-the-methodological-possibility-space.md"
+    },
+    "12.4": {
+      "title": "12.4 Adjudication of criticisms from intellectual traditions",
+      "url": "/12-4-adjudication-of-criticisms-from-intellectual-traditions.html",
+      "path": "pages/12-0-constitutive-reconfiguration-and-meta-methodological-adjudication/12-4-adjudication-of-criticisms-from-intellectual-traditions.md"
+    },
+    "12.5": {
+      "title": "12.5 Cross-traditional convergence and contradiction",
+      "url": "/12-5-cross-traditional-convergence-and-contradiction.html",
+      "path": "pages/12-0-constitutive-reconfiguration-and-meta-methodological-adjudication/12-5-cross-traditional-convergence-and-contradiction.md"
+    },
+    "12.6": {
+      "title": "12.6 Constitutive parameter analysis",
+      "url": "/12-6-constitutive-parameter-analysis.html",
+      "path": "pages/12-0-constitutive-reconfiguration-and-meta-methodological-adjudication/12-6-constitutive-parameter-analysis.md"
+    },
+    "12.7": {
+      "title": "12.7 Alternative methodological architectures",
+      "url": "/12-7-alternative-methodological-architectures.html",
+      "path": "pages/12-0-constitutive-reconfiguration-and-meta-methodological-adjudication/12-7-alternative-methodological-architectures.md"
+    },
+    "12.8": {
+      "title": "12.8 The limits of pluralism and methodological integration",
+      "url": "/12-8-the-limits-of-pluralism-and-methodological-integration.html",
+      "path": "pages/12-0-constitutive-reconfiguration-and-meta-methodological-adjudication/12-8-the-limits-of-pluralism-and-methodological-integration.md"
+    },
+    "12.9": {
+      "title": "12.9 Constitutive revision and architectural transformation",
+      "url": "/12-9-constitutive-revision-and-architectural-transformation.html",
+      "path": "pages/12-0-constitutive-reconfiguration-and-meta-methodological-adjudication/12-9-constitutive-revision-and-architectural-transformation.md"
+    },
+    "13.0": {
+      "title": "13.0 Intellectual Positioning, Historical Differentiation, and Architectural Contribution",
+      "url": "/13-0-intellectual-positioning-historical-differentiation-and-architectural-contribution.html",
+      "path": "pages/13-0-intellectual-positioning-historical-differentiation-and-architectural-contribution/13-0-intellectual-positioning-historical-differentiation-and-architectural-contribution.md"
+    },
+    "13.1": {
+      "title": "13.1 Genealogy I: Systems, Cybernetics, and Engineering",
+      "url": "/13-1-genealogy-i-systems-cybernetics-and-engineering.html",
+      "path": "pages/13-0-intellectual-positioning-historical-differentiation-and-architectural-contribution/13-1-genealogy-i-systems-cybernetics-and-engineering.md"
+    },
+    "13.10": {
+      "title": "13.10 Comparative evaluation",
+      "url": "/13-10-comparative-evaluation.html",
+      "path": "pages/13-0-intellectual-positioning-historical-differentiation-and-architectural-contribution/13-10-comparative-evaluation.md"
+    },
+    "13.11": {
+      "title": "13.11 Validation research program",
+      "url": "/13-11-validation-research-program.html",
+      "path": "pages/13-0-intellectual-positioning-historical-differentiation-and-architectural-contribution/13-11-validation-research-program.md"
+    },
+    "13.12": {
+      "title": "13.12 Positioning statement, unresolved questions, and controlled vocabulary",
+      "url": "/13-12-positioning-statement-unresolved-questions-and-controlled-vocabulary.html",
+      "path": "pages/13-0-intellectual-positioning-historical-differentiation-and-architectural-contribution/13-12-positioning-statement-unresolved-questions-and-controlled-vocabulary.md"
+    },
+    "13.2": {
+      "title": "13.2 Genealogy II: Soft, Critical, and Multimethodological Systems Thinking",
+      "url": "/13-2-genealogy-ii-soft-critical-and-multimethodological-systems-thinking.html",
+      "path": "pages/13-0-intellectual-positioning-historical-differentiation-and-architectural-contribution/13-2-genealogy-ii-soft-critical-and-multimethodological-systems-thinking.md"
+    },
+    "13.3": {
+      "title": "13.3 Genealogy III: Design, Pluralism, and Cognition",
+      "url": "/13-3-genealogy-iii-design-pluralism-and-cognition.html",
+      "path": "pages/13-0-intellectual-positioning-historical-differentiation-and-architectural-contribution/13-3-genealogy-iii-design-pluralism-and-cognition.md"
+    },
+    "13.4": {
+      "title": "13.4 Differentiation of Intellectual Objects",
+      "url": "/13-4-differentiation-of-intellectual-objects.html",
+      "path": "pages/13-0-intellectual-positioning-historical-differentiation-and-architectural-contribution/13-4-differentiation-of-intellectual-objects.md"
+    },
+    "13.5": {
+      "title": "13.5 Architectural differentiation",
+      "url": "/13-5-architectural-differentiation.html",
+      "path": "pages/13-0-intellectual-positioning-historical-differentiation-and-architectural-contribution/13-5-architectural-differentiation.md"
+    },
+    "13.6": {
+      "title": "13.6 Critical systems thinking, multimethodology, and the case against distinctiveness",
+      "url": "/13-6-critical-systems-thinking-multimethodology-and-the-case-against-distinctiveness.html",
+      "path": "pages/13-0-intellectual-positioning-historical-differentiation-and-architectural-contribution/13-6-critical-systems-thinking-multimethodology-and-the-case-against-distinctiveness.md"
+    },
+    "13.7": {
+      "title": "13.7 Constitutive revisability and recursive critique",
+      "url": "/13-7-constitutive-revisability-and-recursive-critique.html",
+      "path": "pages/13-0-intellectual-positioning-historical-differentiation-and-architectural-contribution/13-7-constitutive-revisability-and-recursive-critique.md"
+    },
+    "13.8": {
+      "title": "13.8 Intellectual inquiry as an architectural object",
+      "url": "/13-8-intellectual-inquiry-as-an-architectural-object.html",
+      "path": "pages/13-0-intellectual-positioning-historical-differentiation-and-architectural-contribution/13-8-intellectual-inquiry-as-an-architectural-object.md"
+    },
+    "13.9": {
+      "title": "13.9 Computational implications",
+      "url": "/13-9-computational-implications.html",
+      "path": "pages/13-0-intellectual-positioning-historical-differentiation-and-architectural-contribution/13-9-computational-implications.md"
+    }
+  }
+}

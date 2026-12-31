@@ -1,0 +1,40 @@
+const assert = require('node:assert/strict');
+const packages = require('../_data/remediation.json').packages;
+const {chromium} = require('playwright');
+(async () => {
+  const browser=await chromium.launch({headless:true});
+  try {
+    const url='http://127.0.0.1:8765/ctpbok/architectural-remediation.html';
+    const page=await browser.newPage({viewport:{width:1280,height:900}});
+    const errors=[]; page.on('pageerror',err=>errors.push(err.message));
+    await page.goto(url);
+    const items=page.locator('.arr-item');
+    assert.equal(await items.count(),packages.length);
+    await page.locator('#arr-query').fill('ARR-01');
+    assert.ok((await page.locator('.arr-item:visible').count())>0);
+    await page.locator('#arr-query').fill('nonexistent-zzzz');
+    assert.equal(await page.locator('.arr-item:visible').count(),0);
+    await page.locator('#arr-reset').click();
+    assert.equal(await page.locator('.arr-item:visible').count(),packages.length);
+    await page.locator('#arr-priority').selectOption('P1');
+    assert.equal(await page.locator('.arr-item:visible:not([data-priority=P1])').count(),0);
+    await page.locator('#arr-reset').click();
+    await page.locator('#arr-order').selectOption('score');
+    assert.equal(await items.first().getAttribute('data-score'),String(Math.max(...packages.map(p=>p.score))));
+    await page.locator('#arr-reset').click();
+    await page.locator('#arr-01 summary').click();
+    assert.equal(await page.locator('#arr-01').getAttribute('open'),'');
+    await page.goto(url+'#arr-02');
+    await page.locator('#arr-02[open]').waitFor();
+    await page.setViewportSize({width:375,height:812});
+    assert.ok(await page.locator('.arr').evaluate(el=>el.scrollWidth<=el.clientWidth+2),'mobile dashboard overflow');
+    assert.deepEqual(errors,[]);
+    const fallback=await browser.newPage({javaScriptEnabled:false});
+    await fallback.goto(url);
+    assert.equal(await fallback.locator('.arr-item').count(),packages.length);
+    await fallback.locator('#arr-01 summary').click();
+    assert.equal(await fallback.locator('#arr-01').getAttribute('open'),'');
+    await fallback.close();
+    console.log('ARR browser checks passed: filter, sort, details, deep link, mobile and no-JS.');
+  } finally {await browser.close();}
+})().catch(err=>{console.error(err);process.exit(1);});

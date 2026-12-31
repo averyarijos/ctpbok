@@ -1,0 +1,46 @@
+name: Architectural remediation checks (no deployment)
+on:
+  pull_request:
+    paths:
+      - '_data/remediation.json'
+      - 'pages/**'
+      - 'assets/css/remediation.css'
+      - 'assets/js/remediation.js'
+      - 'tools/validate_remediation.py'
+      - 'tools/remediation-browser.test.cjs'
+      - '.github/workflows/remediation-checks.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: '3.3'
+          bundler-cache: true
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Validate data and build site
+        run: |
+          python3 tools/validate_remediation.py
+          node --check assets/js/remediation.js
+          python3 tools/decode_images.py
+          bundle exec jekyll build --baseurl /ctpbok
+          python3 tools/validate_remediation.py --built _site
+      - name: Install test-only browser tooling
+        run: |
+          npm install --no-save --no-package-lock playwright@1.56.1
+          npx playwright install --with-deps chromium
+      - name: Test dashboard in the built site
+        run: |
+          mkdir -p /tmp/arr-preview
+          ln -s "$PWD/_site" /tmp/arr-preview/ctpbok
+          python3 -m http.server 8765 --bind 127.0.0.1 --directory /tmp/arr-preview &
+          trap 'kill $!' EXIT
+          for i in $(seq 1 20); do curl -fsS http://127.0.0.1:8765/ctpbok/architectural-remediation.html >/dev/null && break; sleep 1; done
+          node tools/remediation-browser.test.cjs
