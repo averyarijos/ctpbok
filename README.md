@@ -105,6 +105,14 @@ Corrections, clarifications, and improvements are welcome. Use the
 "Edit me" link on any article on the website, edit the Markdown, and open
 a pull request. See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines.
 
+## Workspace development
+
+The CTPBOK Social development implementation includes a private inquiry
+workspace vertical slice in `tools/ctpbok-social/`. It supports inquiry
+constitutions, operation records, evidence registration, analytical artifacts,
+revision snapshots, reopening, and JSON export. The implementation reuses the
+authoritative operation-search registry and does not change the corpus.
+
 ---
 
 ## For maintainers: how this repository works
